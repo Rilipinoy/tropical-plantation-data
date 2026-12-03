@@ -108,6 +108,7 @@ CSS = """<style>
 .pd p.pd-lead{font-size:clamp(20px,2.6vw,24px)!important}.pd p.pd-meta{font-size:15px!important}.pd p.pd-out{font-size:17px!important}.pd .pd-card p,.pd .pd-box,.pd .pd-box p{font-size:16px!important}
 [data-cp-body]:has(>.pd){max-width:none!important}.pd>p{max-width:72ch}.pd.pd .pd-card.pd-card h3{margin-top:0!important}.pd.pd .pd-cta.pd-cta h2{margin:0 0 8px!important;color:#fff!important}.pd.pd .pd-cta.pd-cta p{color:#fff!important}
 .pd.pd.pd table td,.pd.pd.pd table th{min-width:0}@media(max-width:600px){.pd.pd.pd table td,.pd.pd.pd table th{padding:10px 8px!important}}
+.pd .pd-key svg{display:inline-block;width:14px;height:4px;margin-right:6px;vertical-align:middle}
 </style>"""
 
 def jsonld(obj):
@@ -272,13 +273,13 @@ def page_prices(brand):
     axis = '<div class="pd-axis"><span>%s</span><span>%s</span></div>' % (mname(ten[0]["month"]), mname(ten[-1]["month"]))
     svg, top = lines(ten, ["urea", "dap", "potash"], [B["b"], "#d97706", "#64748b"])
     body.append('<h2 id="%s">%s prices over ten years</h2><p>Urea, DAP and potash in US dollars a tonne. The top of the chart is US$%s.</p>' % (B["fert"], B["Fert"], n(top)))
-    body.append('<div class="pd-chart"><ul class="pd-key"><li><i style="background:%s"></i>Urea</li><li><i style="background:#d97706"></i>DAP</li><li><i style="background:#64748b"></i>Potash (MOP)</li></ul>%s%s</div>' % (B["b"], svg, axis))
+    body.append('<div class="pd-chart"><ul class="pd-key"><li><svg viewBox="0 0 14 4" width="14" height="4" aria-hidden="true"><rect width="14" height="4" fill="%s"/></svg>Urea</li><li><svg viewBox="0 0 14 4" width="14" height="4" aria-hidden="true"><rect width="14" height="4" fill="#d97706"/></svg>DAP</li><li><svg viewBox="0 0 14 4" width="14" height="4" aria-hidden="true"><rect width="14" height="4" fill="#64748b"/></svg>Potash (MOP)</li></ul>%s%s</div>' % (B["b"], svg, axis))
     hi = max(ten, key=lambda r: r["urea"])
     body.append('<p>Over these ten years urea peaked at US$%s a tonne in %s. A legume cover crop supplies part of a young planting\'s nitrogen from the air, which is why growers watch this line. '
                 'The <a href="%s">Nitrogen Fixation Calculator</a> lets you enter the current urea price and see what that nitrogen is worth.</p>' % (n(hi["urea"]), mname(hi["month"]), B["ncalc"]))
     svg, top = lines(ten, ["palm_oil", "coconut_oil"], [B["b"], "#d97706"])
     body.append('<h2 id="crops">Palm oil and coconut oil prices over ten years</h2><p>US dollars a tonne. The top of the chart is US$%s.</p>' % n(top))
-    body.append('<div class="pd-chart"><ul class="pd-key"><li><i style="background:%s"></i>Palm oil</li><li><i style="background:#d97706"></i>Coconut oil</li></ul>%s%s</div>' % (B["b"], svg, axis))
+    body.append('<div class="pd-chart"><ul class="pd-key"><li><svg viewBox="0 0 14 4" width="14" height="4" aria-hidden="true"><rect width="14" height="4" fill="%s"/></svg>Palm oil</li><li><svg viewBox="0 0 14 4" width="14" height="4" aria-hidden="true"><rect width="14" height="4" fill="#d97706"/></svg>Coconut oil</li></ul>%s%s</div>' % (B["b"], svg, axis))
     trs = ""
     for r in reversed(rows[-12:]):
         trs += "<tr><td>%s %s</td>%s</tr>" % (MONTHS[int(r["month"][5:]) - 1], r["month"][:4],
