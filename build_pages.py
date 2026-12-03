@@ -164,6 +164,19 @@ def lines(rows, keys, colors, w=640, h=220):
     return out + "</svg>", top
 
 # ------------------------------------------------------------------ pages
+FLAG = {"A": "Official", "E": "Estimated", "I": "Imputed", "X": "External source"}
+
+def basis(c, names):
+    g = {}
+    for nm in names:
+        g.setdefault(FLAG.get(c.get("flags", {}).get(nm, ""), "Not flagged"), []).append(nm.replace(", mainland", " (mainland)"))
+    return ". ".join("%s: %s" % (k, ", ".join(g[k])) for k in ["Official", "Estimated", "Imputed", "External source", "Not flagged"] if k in g)
+
+def flag_note(c, name):
+    f = c.get("flags", {}).get(name, "")
+    return {"E": " FAO flags this figure as estimated.", "I": " FAO flags this figure as imputed.",
+            "X": " FAO flags this figure as coming from an external source."}.get(f, "")
+
 def page_area(brand):
     B, H = BRANDS[brand], handles(brand)
     d = load("fao_area.json")
@@ -196,20 +209,21 @@ def page_area(brand):
                     % (spark(c["world"]), min(c["world"]), mha(c["world"][min(c["world"])]), y, mha(w)))
         rows = ""
         for i, (v, name) in enumerate(r[:10]):
-            rows += ('<tr><td>%d</td><td>%s</td><td class="pd-r">%s</td><td class="pd-r">%.1f%%</td><td class="pd-r pd-hide">%s</td>'
+            rows += ('<tr><td>%d</td><td>%s</td><td class="pd-r">%s</td><td class="pd-r">%.1f%%</td><td class="pd-r pd-hide">%s</td><td class="pd-hide">%s</td>'
                      '<td class="pd-barcell pd-hide"><span class="pd-bar" style="width:%.0f%%"></span></td></tr>'
-                     % (i + 1, e(name), n(v), v / w * 100, pct(v, c["countries"][name].get(y0)), v / top * 100))
+                     % (i + 1, e(name), n(v), v / w * 100, pct(v, c["countries"][name].get(y0)), FLAG.get(c.get("flags", {}).get(name, ""), ""), v / top * 100))
         body.append('<div class="pd-scroll"><table><thead><tr><th>#</th><th>Country</th><th class="pd-r">Hectares</th><th class="pd-r">World share</th>'
-                    '<th class="pd-r pd-hide">Since %s</th><th class="pd-hide">Relative size</th></tr></thead><tbody>%s</tbody></table></div>' % (y0, rows))
+                    '<th class="pd-r pd-hide">Since %s</th><th class="pd-hide">FAO flag</th><th class="pd-hide">Relative size</th></tr></thead><tbody>%s</tbody></table></div>' % (y0, rows))
+        body.append('<p class="pd-meta">FAO flags on the %s figures. %s.</p>' % (y, e(basis(c, [x[1] for x in r[:10]]))))
         qa.append(("Which country has the largest %s area?" % nm.lower(),
-                   "%s, with %s hectares harvested in %s, %.0f%% of the world total (FAOSTAT)." % (r[0][1], n(r[0][0]), y, r[0][0] / w * 100)))
+                   "%s, with %s hectares harvested in %s, %.0f%% of the world total (FAOSTAT)." % (r[0][1], n(r[0][0]), y, r[0][0] / w * 100) + flag_note(c, r[0][1])))
     body.append('<h2 id="explore">Look up a country</h2><p>Pick a crop and a country to see its harvested area for each year since 1961.</p>'
                 '<div class="pd-pick"><label>Crop<select id="pd-crop">%s</select></label><label>Country<select id="pd-ctry"><option>Loading</option></select></label></div>'
                 '<div class="pd-chart"><div id="pd-plot"></div><div class="pd-axis"><span id="pd-x0"></span><span id="pd-x1"></span></div><p class="pd-out" id="pd-out" aria-live="polite">The full table is also in the CSV file linked below.</p></div>'
                 % "".join('<option value="%s">%s</option>' % (k, e(d["crops"][k]["name"])) for k in order))
     body.append(credit('FAO. %s. FAOSTAT: Crops and livestock products. <a href="https://www.fao.org/faostat/en/#data/QCL" rel="noopener">fao.org/faostat</a>. '
                        'Licence: CC BY 4.0. "Area harvested" counts land a crop was gathered from in the year, so young plantings that are not yet bearing are not included, '
-                       'and some country figures are FAO estimates.' % d["pulled"][:4], "fao_area.csv", d["pulled"]))
+                       'and FAO flags each figure as official, estimated, imputed by the receiving agency, or taken from an external source.' % d["pulled"][:4], "fao_area.csv", d["pulled"]))
     qa.append(("What does area harvested mean?", "It is the land a crop was actually gathered from in that year. Immature plantings that have not started bearing are left out, so the planted area of a tree crop is usually larger."))
     qa.append(("Where do these figures come from?", "From FAOSTAT, the statistics database of the Food and Agriculture Organization of the United Nations, under a CC BY 4.0 licence. %s compiles the tables and refreshes them when FAO publishes a new year." % B["co"]))
     body.append(faq_html(qa))
@@ -227,7 +241,7 @@ function draw(){var cr=D.crops[c.value],ser=cr.countries[s.value];if(!ser)return
 var pts=ys.map(function(y,i){return (ys.length>1?i*640/(ys.length-1):0).toFixed(1)+','+(194-ser[y]/(m||1)*188).toFixed(1)}).join(' ');
 p.innerHTML=`<svg viewBox='0 0 640 200' role=img aria-label='Harvested area by year'><polygon points='-9,209 -9,${pts.split(' ')[0].split(',')[1]} ${pts} 649,${pts.split(' ').pop().split(',')[1]} 649,209' fill=var(--tint) stroke=var(--b) stroke-width=2.5 vector-effect=non-scaling-stroke /></svg>`;
 var a=ys[0],b=ys[ys.length-1];document.getElementById('pd-x0').textContent=a+': '+f(ser[a])+' ha';document.getElementById('pd-x1').textContent=b+': '+f(ser[b])+' ha';
-o.textContent=s.value+' harvested '+f(ser[b])+' hectares of '+cr.name.toLowerCase()+' in '+b+'. Peak: '+f(m)+' hectares.'}
+o.textContent=s.value+' harvested '+f(ser[b])+' hectares of '+cr.name.toLowerCase()+' in '+b+'. Peak: '+f(m)+' hectares.'+(cr.flags&&cr.flags[s.value]&&b==cr.latest_year?' FAO flag: '+({A:'official',E:'estimated',I:'imputed',X:'external source'}[cr.flags[s.value]]||'none')+'.':'')}
 function fill(){var cr=D.crops[c.value],y=cr.latest_year,ns=Object.keys(cr.countries).sort(function(a,b){return (cr.countries[b][y]||0)-(cr.countries[a][y]||0)});
 s.innerHTML=ns.map(function(n){return '<option>'+n.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</option>'}).join('');draw()}
 fetch('%s').then(function(r){return r.json()}).then(function(j){D=j;c.onchange=fill;s.onchange=draw;fill()}).catch(function(){s.innerHTML='<option>Not available right now</option>'})})();</script>""" % (CDN + "fao_area.json"))

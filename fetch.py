@@ -53,6 +53,7 @@ def fao():
     z = zipfile.ZipFile(io.BytesIO(raw))
     name = [n for n in z.namelist() if n.endswith("(Normalized).csv")][0]
     out = {c: {"name": CROP_NAMES[c], "world": {}, "countries": {}} for c in CROPS.values()}
+    flags = {}
     with z.open(name) as fh:
         rd = csv.DictReader(io.TextIOWrapper(fh, encoding="utf-8", errors="replace"))
         for r in rd:
@@ -70,23 +71,27 @@ def fao():
             elif code < 5000 and code != 351:  # 351 is the China aggregate
                 c = crop["countries"].setdefault(r["Area"], {})
                 c[year] = round(v)
+                flags[(CROPS[r["Item Code"]], r["Area"], year)] = (r.get("Flag") or "").strip()
     old = read_json("fao_area.json")
     for key, crop in out.items():
         years = sorted(crop["world"])
         crop["latest_year"] = years[-1]
         crop["countries"] = {k: v for k, v in crop["countries"].items() if max(v.values()) >= 1000}
+        crop["flags"] = {k: flags.get((key, k, crop["latest_year"]), "") for k, v in crop["countries"].items() if crop["latest_year"] in v}
         if old and key in old["crops"]:
             y = old["crops"][key]["latest_year"]
             guard("FAO world %s %s" % (key, y), old["crops"][key]["world"].get(y), crop["world"].get(y))
     write_json("fao_area.json", {"source": "FAO. FAOSTAT: Crops and livestock products.", "licence": "CC BY 4.0",
-        "url": "https://www.fao.org/faostat/en/#data/QCL", "element": "Area harvested (hectares)", "pulled": TODAY, "crops": out})
+        "url": "https://www.fao.org/faostat/en/#data/QCL", "element": "Area harvested (hectares)",
+        "flag_key": {"A": "Official figure", "E": "Estimated value", "I": "Value imputed by a receiving agency", "X": "Figure from external organization"},
+        "flags_note": "FAO flags, given for each country's latest_year figure", "pulled": TODAY, "crops": out})
     with open(os.path.join(DATA, "fao_area.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["crop", "country", "year", "area_harvested_ha"])
+        w.writerow(["crop", "country", "year", "area_harvested_ha", "fao_flag"])
         for key, crop in out.items():
             for country in sorted(crop["countries"]):
                 for year in sorted(crop["countries"][country]):
-                    w.writerow([key, country, year, crop["countries"][country][year]])
+                    w.writerow([key, country, year, crop["countries"][country][year], flags.get((key, country, year), "")])
     print("fao ok", {k: (v["latest_year"], len(v["countries"])) for k, v in out.items()})
 
 # ---------------------------------------------------------------- World Bank

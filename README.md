@@ -5,7 +5,7 @@ Maintained by Kudzu Seeds Trading (Philippines) and its sister company Chemiseed
 
 | File | What it holds | Source | Licence |
 | --- | --- | --- | --- |
-| `data/fao_area.csv` | Harvested area of oil palm, coconut, natural rubber, cocoa and banana by country, 1961 to the latest year | FAO. FAOSTAT: Crops and livestock products. https://www.fao.org/faostat/en/#data/QCL | CC BY 4.0 |
+| `data/fao_area.csv` | Harvested area of oil palm, coconut, natural rubber, cocoa and banana by country, 1961 to the latest year, with FAO's flag for each figure (A official, E estimated, I imputed, X external source) | FAO. FAOSTAT: Crops and livestock products. https://www.fao.org/faostat/en/#data/QCL | CC BY 4.0 |
 | `data/prices.csv` | Monthly world prices for urea, DAP, TSP, potash, palm oil, coconut oil and rubber since 1990 | World Bank Commodity Price Data (The Pink Sheet). https://www.worldbank.org/en/research/commodity-markets | CC BY 4.0 |
 | `data/rainfall.csv` | Average monthly rainfall and mean temperature for plantation regions | NASA Langley Research Center (LaRC) POWER Project. https://power.larc.nasa.gov/ | CC BY 4.0 |
 | `data/papers.csv` | Recent journal articles on five tropical legume cover crops | OpenAlex. https://openalex.org/ | CC0 |
