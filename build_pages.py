@@ -106,6 +106,7 @@ CSS = """<style>
 .pd .pd-list a{font-weight:600}
 @media(max-width:600px){.pd{font-size:16px}.pd th,.pd td{padding:9px 10px}.pd .pd-hide{display:none}.pd .pd-stat b{font-size:22px}}
 .pd p.pd-lead{font-size:clamp(20px,2.6vw,24px)!important}.pd p.pd-meta{font-size:15px!important}.pd p.pd-out{font-size:17px!important}.pd .pd-card p,.pd .pd-box,.pd .pd-box p{font-size:16px!important}
+[data-cp-body]:has(>.pd){max-width:none!important}.pd>p{max-width:72ch}.pd.pd .pd-card.pd-card h3{margin-top:0!important}.pd.pd .pd-cta.pd-cta h2{margin:0 0 8px!important;color:#fff!important}.pd.pd .pd-cta.pd-cta p{color:#fff!important}
 </style>"""
 
 def jsonld(obj):
@@ -440,6 +441,13 @@ def jsq(obj):
     assert "'" not in t and "\\" not in t, "quote in data"
     return t.replace('"', "'")
 
+def themefit(body):
+    """Mark buttons and jump links with the hook the store themes use to leave buttons alone."""
+    body = re.sub(r'<a class="(pd-btn2?)"', r'<a class="\1" data-cp-btn', body)
+    def nav(m):
+        return m.group(0).replace("<a href=", "<a data-cp-btn href=")
+    return re.sub(r'<ul class="pd-nav">.*?</ul>', nav, body, flags=re.S)
+
 def transit(body):
     """One line, no backslashes, double quotes only inside JSON-LD. Keeps the body safe to pass through any API client."""
     parts = re.split(r"(<script[^>]*>.*?</script>)", body, flags=re.S)
@@ -496,7 +504,7 @@ if __name__ == "__main__":
         manifest[brand] = {}
         for key, fn in (("hub", page_hub), ("area", page_area), ("prices", page_prices), ("rain", page_rain), ("papers", page_papers)):
             handle, body = fn(brand)
-            body = shrink(body)
+            body = shrink(themefit(body))
             if brand == "kudzu":
                 body = american(body)
             body = transit(body)
