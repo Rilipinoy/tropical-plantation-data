@@ -88,7 +88,11 @@ class Canon(HTMLParser):
         if tag in ("script", "style"):
             self.raw = tag
     def handle_startendtag(self, tag, attrs):
+        # <line/> in the file comes back from Shopify as <line></line>: the same element
         self.handle_starttag(tag, attrs)
+        self.raw = None
+        if tag not in VOID:
+            self.out.append("</%s>" % tag)
     def handle_endtag(self, tag):
         self.flush()
         if tag == self.raw:
