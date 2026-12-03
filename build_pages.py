@@ -126,8 +126,8 @@ CSS = """<style>
 .pd .pd-res .pd-chart,.pd .pd-res .pd-scroll{margin:12px 0}
 .pd.pd .pd-chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px!important;padding:0!important;list-style:none}
 .pd.pd .pd-chips li{margin:0!important;padding:0!important}
-.pd .pd-chip{display:inline-flex;align-items:center;min-height:44px;margin:0;padding:8px 14px;border:1px solid var(--b);border-radius:999px;background:#fff;color:var(--b);font:inherit;font-size:16px;font-weight:600;line-height:1.2;white-space:nowrap;cursor:pointer}
-.pd .pd-chip[aria-pressed=true]{background:var(--b);color:#fff}
+.pd .pd-chip{display:inline-flex;align-items:center;min-height:48px;margin:0;padding:8px 14px;border:1px solid var(--b);border-radius:999px;background:transparent;color:var(--b);font:inherit;font-size:16px;font-weight:600;line-height:1.2;white-space:nowrap;cursor:pointer}
+.pd .pd-chip[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--b);font-weight:700;color:var(--ink)}
 .pd details{border:1px solid var(--line);border-radius:12px;margin:8px 0;background:#fff}
 .pd summary{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:2px 12px;min-height:52px;padding:10px 48px 10px 16px;font-weight:700;cursor:pointer;list-style:none}
 .pd summary::-webkit-details-marker{display:none}
@@ -424,7 +424,7 @@ document.getElementById('pd-out').textContent=disp(cur)+' harvested '+f(ser[b])+
 Array.prototype.forEach.call(document.getElementById('pd-crops').querySelectorAll('button'),function(x){x.setAttribute('aria-pressed',x.dataset.k==k?'true':'false')})}
 function show(n){cur=n;var rows='',ch='',first;O.forEach(function(k){if(!has(k,n)){return}var cr=D.crops[k],y=cr.latest_year,v=cr.countries[n][y],r=1,t=0,x;for(x in cr.countries){if(cr.countries[x][y]!=null){t++;if(cr.countries[x][y]>v){r++}}}if(!first){first=k}
 rows+='<tr><td>'+cr.name+'</td><td>'+f(v)+'</td><td>'+r+' of '+t+'</td><td>'+(v/cr.world[y]*100).toFixed(1)+'%</td><td class=pd-hide>'+pc(v,cr.countries[n][String(y-10)])+'</td><td class=pd-hide>'+(FL[cr.flags[n]]||'')+'</td></tr>';
-ch+='<li><button type=button class=pd-chip data-cp-btn data-k='+k+'>'+cr.name+'</button></li>'});
+ch+='<li><button type=button class=pd-chip data-k='+k+'>'+cr.name+'</button></li>'});
 document.getElementById('pd-cn').textContent=disp(n);document.getElementById('pd-cr').innerHTML=rows;document.getElementById('pd-crops').innerHTML=ch;draw(first);history.replaceState(null,'','#country='+sl(n))}
 function load(cb){if(D){if(cb){cb()}return}if(cb){wait.push(cb)}if(busy){return}busy=1;fetch(U).then(function(r){return r.json()}).then(function(j){D=j;var s={},a=[];O.forEach(function(k){var c=j.crops[k],n;for(n in c.countries){if(c.countries[n][c.latest_year]!=null){(s[n]=s[n]||[]).push(c.name.toLowerCase())}}});
 names=Object.keys(s).sort();names.forEach(function(n){a.push({t:disp(n),s:s[n].join(', '),k:fold(n)+' '+(AL[sl(n)]||''),kind:'country',n:n})});F.set(a);wait.forEach(function(g){g()});wait=[]}).catch(function(){busy=0;F.fail()})}
@@ -584,17 +584,19 @@ for(j=0;j<12;j++){tot+=v[j];if(v[j]>v[hi]){hi=j}if(v[j]<v[lo]){lo=j}if(v[j]<100)
 document.getElementById('pd-bars').innerHTML=h;
 document.getElementById('pd-rt').textContent=p[1]+(p[2]&&p[2]!=p[1]?', '+p[2]:'')+', '+c[1];
 document.getElementById('pd-out').textContent=tot.toLocaleString('en-US')+' mm in an average year. Wettest month '+M[hi]+' ('+v[hi]+' mm), driest '+M[lo]+' ('+v[lo]+' mm). '+dry+(dry==1?' month':' months')+' under 100 mm. Mean temperature '+p[4]+' C.'+(p[5]?' Selected plantation region.':'');
-D.places.forEach(function(x,k){if(x[0]==p[0]){ch+='<li><button type=button class=pd-chip data-cp-btn data-i='+k+' aria-pressed='+(k==i?'true':'false')+'>'+esc(x[1])+'</button></li>'}});
+D.places.forEach(function(x,k){if(x[0]==p[0]){ch+='<li><button type=button class=pd-chip data-i='+k+' aria-pressed='+(k==i?'true':'false')+'>'+esc(x[1])+'</button></li>'}});
 document.getElementById('pd-plist').innerHTML=ch;document.getElementById('pd-ct').textContent='Places in '+c[1];
 a=document.getElementById('pd-all');a.setAttribute('href','#c-'+c[0].toLowerCase());a.textContent='See the table for '+c[1];
 history.replaceState(null,'','#place='+sl(p[1],c[0]))}
 function load(cb){if(D){if(cb){cb()}return}if(cb){wait.push(cb)}if(busy){return}busy=1;fetch(U).then(function(r){return r.json()}).then(function(j){D=j;var a=[],n={},i,p,c;
 for(i=0;i<j.places.length;i++){n[j.places[i][0]]=(n[j.places[i][0]]||0)+1}
 for(i=0;i<j.countries.length;i++){c=j.countries[i];a.push({t:c[1],s:n[i]+(n[i]==1?' place, ':' places, ')+c[2],k:fold(c[1])+' '+(AL[c[0]]||''),kind:'country',c:i})}
-for(i=0;i<j.places.length;i++){p=j.places[i];c=j.countries[p[0]];a.push({t:p[1],s:(p[2]&&p[2]!=p[1]?p[2]+', ':'')+c[1],k:fold(p[1])+' '+fold(p[3])+' '+fold(p[2]),kind:'place',i:i})}
+var rg={},ro=[];for(i=0;i<j.places.length;i++){p=j.places[i];if(p[2]){var rk=p[0]+'|'+p[2];if(!rg[rk]){rg[rk]={c:p[0],r:p[2],i:i,n:0,same:0};ro.push(rk)}rg[rk].n++;if(fold(p[1])==fold(p[2])){rg[rk].same=1}}}
+ro.forEach(function(rk){var g=rg[rk];if(!g.same){a.push({t:g.r,s:'Region in '+j.countries[g.c][1]+', '+g.n+(g.n==1?' place':' places'),k:fold(g.r),kind:'region',i:g.i})}});
+for(i=0;i<j.places.length;i++){p=j.places[i];c=j.countries[p[0]];a.push({t:p[1],s:(p[2]&&p[2]!=p[1]?p[2]+', ':'')+c[1],k:fold(p[1])+' '+fold(p[3]),kind:'place',i:i})}
 F.set(a);wait.forEach(function(g){g()});wait=[]}).catch(function(){busy=0;F.fail()})}
 function open(id){var d=document.getElementById(id);if(d&&d.tagName=='DETAILS'){d.open=true}return d}
-var F=finder({page:'rainfall',none:'Try the country name or the nearest large town.',load:load,pick:function(it){var i;if(it.kind=='country'){for(i=0;i<D.places.length;i++){if(D.places[i][0]==it.c){break}}show(i);open('c-'+D.countries[it.c][0].toLowerCase())}else{show(it.i)}}});
+var F=finder({page:'rainfall',none:'Try the country name or the nearest large town.',load:load,pick:function(it){var i;if(it.kind=='country'){for(i=0;i<D.places.length;i++){if(D.places[i][0]==it.c){break}}show(i);open('c-'+D.countries[it.c][0].toLowerCase())}else{show(it.i);if(it.kind=='region'){F.show(it.t)}}}});
 document.getElementById('pd-plist').addEventListener('click',function(ev){var b=ev.target.closest('button');if(b){load(function(){show(+b.dataset.i)})}});
 function hash(){var h=location.hash.slice(1),d;if(h.indexOf('place=')==0){load(function(){var s=h.slice(6),i;for(i=0;i<D.places.length;i++){if(sl(D.places[i][1],D.countries[D.places[i][0]][0])==s){show(i);F.show(D.places[i][1]);document.getElementById('explore').scrollIntoView();break}}})}
 else if(h.indexOf('c-')==0){d=open(h);if(d){d.scrollIntoView()}}}
@@ -729,7 +731,6 @@ def jsq(obj):
 def themefit(body):
     """Mark buttons and jump links with the hook the store themes use to leave buttons alone."""
     body = re.sub(r'<a class="(pd-btn2?)"', r'<a class="\1" data-cp-btn', body)
-    body = body.replace('<button type="button" class="pd-chip"', '<button type="button" class="pd-chip" data-cp-btn')
     def nav(m):
         return m.group(0).replace("<a href=", "<a data-cp-btn href=")
     return re.sub(r'<ul class="pd-nav">.*?</ul>', nav, body, flags=re.S)
