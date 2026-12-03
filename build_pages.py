@@ -148,7 +148,7 @@ CSS = """<style>
 .pd.pd .pd-ctry li{margin:0!important;padding:0!important;break-inside:avoid}
 .pd .pd-ctry a{display:flex;align-items:center;min-height:44px}
 @media(max-width:599px){.pd .pd-nav{flex-wrap:nowrap;overflow-x:auto;margin-right:-12px;padding:0 12px 4px 0;scrollbar-width:none}.pd .pd-nav a{white-space:nowrap}.pd .pd-stats{grid-template-columns:1fr 1fr}.pd td:first-child{white-space:normal}
-.pd .pd-lock td:first-child,.pd .pd-lock th:first-child{position:sticky;left:0;z-index:1}.pd .pd-lock td:first-child{background:#fff;box-shadow:1px 0 0 var(--line);white-space:nowrap}.pd .pd-lock tr:nth-child(even) td:first-child{background:var(--soft)}
+.pd .pd-lock td:first-child,.pd .pd-lock th:first-child{position:sticky;left:0;z-index:1}.pd.pd.pd .pd-lock td:first-child{background:#fff!important;box-shadow:1px 0 0 var(--line);white-space:nowrap}
 .pd .pd-pl td:nth-child(3),.pd .pd-pl th:nth-child(3),.pd .pd-pl td:nth-child(4),.pd .pd-pl th:nth-child(4),.pd .pd-pl td:nth-child(6),.pd .pd-pl th:nth-child(6){display:none}
 .pd p.pd-swipe{display:block}.pd .pd-wide{display:none}.pd .pd-find,.pd .pd-res{padding:14px}.pd.pd .pd-res .pd-chips{flex-wrap:nowrap;overflow-x:auto;margin-right:-14px!important;padding:0 14px 6px 0!important}}
 @media(min-width:600px){.pd .pd-res2{display:grid;grid-template-columns:5fr 6fr;gap:20px;align-items:start}.pd .pd-res2>:first-child{order:2}.pd .pd-res2 .pd-chart{margin:0}}
