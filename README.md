@@ -53,3 +53,7 @@ You may reuse these tables under the licences above. Credit the original source 
 `GO_PUBLIC: <store>` in the workflow removes the search-engine block (`seo.hidden`) that first-time set-up puts on that store's pages. Like `CREATE_MISSING` and `LINK_TOOLS`, it is set for one run and then taken out again.
 
 Every page ends with a quote form that posts to the store's own `/contact` endpoint, with the same field names, hidden tracking fields and honeypot field as the stores' other forms. The themes add the supplier note to it.
+
+## Search titles and descriptions
+
+Each page's search title and description are set in `build_pages.py` and written to `site/manifest.json`. `push_shopify.py` compares them with the store on every run and updates the store when they differ, so do not edit them in Shopify: the next run would put the repo's wording back. Keep descriptions within 160 characters.

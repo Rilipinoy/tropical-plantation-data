@@ -963,7 +963,7 @@ def american(body):
     return body
 
 META = {
-    "hub": ("Tropical Plantation Data", "Tropical Plantation Data: Area, Prices, Rainfall, Research", "Open data for tropical plantations: crop area by country, {fert} and commodity prices, rainfall for 144 countries and a cover crop research index. Sourced and credited."),
+    "hub": ("Tropical Plantation Data", "Tropical Plantation Data: Area, Prices, Rainfall, Research", "Open data for tropical plantations: crop area by country, {fert} and commodity prices, rainfall for 144 countries and a cover crop research index."),
     "area": ("Plantation Area by Country", "Oil Palm, Coconut and Rubber Area by Country (FAOSTAT)", "Harvested area of oil palm, coconut, rubber, cocoa and banana for every producing country, 1961 to the latest year. FAOSTAT figures with a country search."),
     "prices": ("{Fert} and Commodity Prices", "Urea, {Fert} and Palm Oil Prices by Month (World Bank)", "Monthly world prices for urea, DAP, potash, palm oil, coconut oil and rubber, with ten-year charts. World Bank Commodity Price Data, refreshed monthly."),
     "rain": ("Tropical Rainfall by Region", "Monthly Rainfall by Country: 144 Tropical Countries (NASA POWER)", "Average monthly rainfall for more than 900 places in 144 tropical countries across Asia, Africa, the Americas and the Pacific. Search by country or town."),

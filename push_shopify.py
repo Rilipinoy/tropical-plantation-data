@@ -68,6 +68,8 @@ CREATE = {x.strip().lower() for x in os.environ.get("CREATE_MISSING", "").split(
 LINK = {x.strip().lower() for x in os.environ.get("LINK_TOOLS", "").split(",") if x.strip()}
 PUBLIC = {x.strip().lower() for x in os.environ.get("GO_PUBLIC", "").split(",") if x.strip()}
 BLOCK = "query($id: ID!) { page(id: $id) { metafield(namespace: \"seo\", key: \"hidden\") { value } } }"
+SEOQ = "query($id: ID!) { page(id: $id) { t: metafield(namespace: \"global\", key: \"title_tag\") { value } d: metafield(namespace: \"global\", key: \"description_tag\") { value } } }"
+SEOSET = "mutation($m: [MetafieldsSetInput!]!) { metafieldsSet(metafields: $m) { metafields { key } userErrors { field message } } }"
 UNBLOCK = "mutation($m: [MetafieldIdentifierInput!]!) { metafieldsDelete(metafields: $m) { deletedMetafields { key } userErrors { field message } } }"
 FERT = {"kudzu": "fertilizer", "chemiseed": "fertiliser"}
 BASE = {"kudzu": "https://kudzuseeds.com", "chemiseed": "https://chemiseed.com"}
@@ -205,6 +207,15 @@ def run(brand, manifest):
             bad += 0 if same and res["page"]["handle"] == handle else 1
             continue
         page = nodes[0]
+        if not DRY:
+            # The search title and description follow site/manifest.json on every run, so a change made in
+            # build_pages.py reaches both stores without anyone editing the page in Shopify.
+            cur = gql(shop, tok, SEOQ, {"id": page["id"]})["page"]
+            need = [(k, v) for k, v, c in (("title_tag", meta["seo_title"], cur["t"]), ("description_tag", meta["seo_description"], cur["d"])) if not c or c["value"] != v]
+            if need:
+                res = gql(shop, tok, SEOSET, {"m": [{"ownerId": page["id"], "namespace": "global", "key": k, "type": "single_line_text_field", "value": v} for k, v in need]})["metafieldsSet"]
+                print("%s/%s: search %s %s" % (brand, handle, " and ".join(k.replace("_tag", "") for k, _ in need), "updated" if not res["userErrors"] else "NOT updated: %s" % json.dumps(res["userErrors"])[:200]))
+                bad += 1 if res["userErrors"] else 0
         if brand in PUBLIC and not DRY:
             # Going public (GO_PUBLIC names the store): take away the search-engine block that first-time set-up puts on the page.
             if gql(shop, tok, BLOCK, {"id": page["id"]})["page"]["metafield"]:
