@@ -105,6 +105,7 @@ CSS = """<style>
 .pd .pd-list li span{display:block;font-size:15px;color:var(--mut)}
 .pd .pd-list a{font-weight:600}
 @media(max-width:600px){.pd{font-size:16px}.pd th,.pd td{padding:9px 10px}.pd .pd-hide{display:none}.pd .pd-stat b{font-size:22px}}
+.pd p.pd-lead{font-size:clamp(20px,2.6vw,24px)!important}.pd p.pd-meta{font-size:15px!important}.pd p.pd-out{font-size:17px!important}.pd .pd-card p,.pd .pd-box,.pd .pd-box p{font-size:16px!important}
 </style>"""
 
 def jsonld(obj):
@@ -244,7 +245,7 @@ var a=ys[0],b=ys[ys.length-1];document.getElementById('pd-x0').textContent=a+': 
 o.textContent=s.value+' harvested '+f(ser[b])+' hectares of '+cr.name.toLowerCase()+' in '+b+'. Peak: '+f(m)+' hectares.'+(cr.flags&&cr.flags[s.value]&&b==cr.latest_year?' FAO flag: '+({A:'official',E:'estimated',I:'imputed',X:'external source'}[cr.flags[s.value]]||'none')+'.':'')}
 function fill(){var cr=D.crops[c.value],y=cr.latest_year,ns=Object.keys(cr.countries).sort(function(a,b){return (cr.countries[b][y]||0)-(cr.countries[a][y]||0)});
 s.innerHTML=ns.map(function(n){return '<option>'+n.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</option>'}).join('');draw()}
-fetch('%s').then(function(r){return r.json()}).then(function(j){D=j;c.onchange=fill;s.onchange=draw;fill()}).catch(function(){s.innerHTML='<option>Not available right now</option>'})})();</script>""" % (CDN + "fao_area.json"))
+fetch('%s').then(function(r){return r.json()}).then(function(j){D=j;c.onchange=fill;s.onchange=draw;fill()}).catch(function(){s.innerHTML='<option>Not available right now</option>'})})();</script>""" % (CDN + "fao_area.json?v=" + d["pulled"].replace("-", "")))
     return H["area"], "".join(body)
 
 def page_prices(brand):

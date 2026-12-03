@@ -28,3 +28,8 @@ jobs:
           git diff --cached --quiet || git commit -m "Data refresh $(date -u +%Y-%m-%d)"
           git pull --rebase -X theirs
           git push
+      - name: Refresh the CDN copy of the data
+        run: |
+          for f in data/*.json; do
+            curl -s "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/$f" > /dev/null || true
+          done
