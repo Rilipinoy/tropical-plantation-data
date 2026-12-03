@@ -13,12 +13,12 @@ CDN = "https://cdn.jsdelivr.net/gh/%s@main/data/" % REPO
 GH = "https://github.com/%s" % REPO
 
 BRANDS = {
-    "kudzu": dict(co="Kudzu Seeds Trading", base="https://www.kudzuseeds.com", b="#1b4332", a="#f59e0b", at="#0f172a",
+    "kudzu": dict(co="Kudzu Seeds Trading", base="https://www.kudzuseeds.com", b="#1b4332", a="#f59e0b", at="#0f172a", fb="#f59e0b", ft="#0f172a", name="kudzu",
                   soft="#faf7f2", tint="#eef5f0", fert="fertilizer", Fert="Fertilizer", contact="/pages/contact",
                   seeds="/collections/all", tools="/pages/tools", ncalc="/pages/nitrogen-fixation-calculator",
                   ecalc="/pages/soil-erosion-calculator", climate="/pages/climate-suitability-checker",
                   pj="/pages/about-pueraria-javanica", cta="Request a quote", home="PH", homefao="Philippines"),
-    "chemiseed": dict(co="Chemiseed Sdn. Bhd.", base="https://chemiseed.com", b="#0f4c3a", a="#10b981", at="#ffffff",
+    "chemiseed": dict(co="Chemiseed Sdn. Bhd.", base="https://chemiseed.com", b="#0f4c3a", a="#10b981", at="#ffffff", fb="#0f4c3a", ft="#ffffff", name="chemiseed",
                       soft="#f7fafc", tint="#f0f7f4", fert="fertiliser", Fert="Fertiliser", contact="/pages/contact-us",
                       seeds="/collections/cover-crop-seeds", tools="/pages/tools", ncalc="/pages/nitrogen-fixation-calculator",
                       ecalc="/pages/soil-erosion-calculator", climate="/pages/climate-suitability-calculator",
@@ -58,7 +58,7 @@ def handles(brand):
                 rain="tropical-rainfall-by-region", papers="cover-crop-research-index")
 
 CSS = """<style>
-.pd{container:pd/inline-size;--b:%(b)s;--a:%(a)s;--at:%(at)s;--ink:#0f172a;--mut:#475569;--line:#e2e8f0;--soft:%(soft)s;--tint:%(tint)s;color:var(--ink);font-size:17px;line-height:1.6;max-width:1120px;margin:0 auto;text-align:left}
+.pd{container:pd/inline-size;--b:%(b)s;--a:%(a)s;--at:%(at)s;--fb:%(fb)s;--ft:%(ft)s;--ink:#0f172a;--mut:#475569;--line:#e2e8f0;--soft:%(soft)s;--tint:%(tint)s;color:var(--ink);font-size:17px;line-height:1.6;max-width:1120px;margin:0 auto;text-align:left}
 .pd *{box-sizing:border-box}
 .pd p{margin:0 0 16px}
 .pd h2{font-size:clamp(22px,3.2vw,28px);line-height:1.25;color:var(--b);margin:44px 0 12px;scroll-margin-top:90px}
@@ -155,6 +155,27 @@ CSS = """<style>
 @container pd (max-width:759px){.pd .pd-pl td:nth-child(6),.pd .pd-pl th:nth-child(6){display:none}}
 @container pd (min-width:960px){.pd .pd-band{display:grid;grid-template-columns:280px minmax(0,1fr);gap:24px;align-items:start;margin:20px 0}.pd .pd-band .pd-find,.pd .pd-band .pd-res{margin:0}}
 @media(hover:hover) and (pointer:fine){.pd tbody tr:hover td{background:var(--tint)}.pd.pd.pd .pd-pt td,.pd.pd.pd .pd-sort td{padding-top:7px!important;padding-bottom:7px!important}}
+.pd .pd-qf{border:1px solid var(--line);border-top:4px solid var(--b);border-radius:14px;padding:22px;margin:40px 0 8px;background:#fff;scroll-margin-top:96px}
+.pd.pd .pd-qf.pd-qf h2{margin:0 0 8px!important}
+.pd .pd-qf form{margin:18px 0 0;padding:0}
+.pd .pd-fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%%,230px),1fr));gap:0 16px}
+.pd .pd-fr{margin:0 0 16px;min-width:0}
+.pd .pd-qf label{display:block;margin:0 0 6px;font-weight:600;font-size:16px;line-height:1.4;color:var(--ink)}
+.pd .pd-fh{display:block;font-weight:400;color:var(--mut);font-size:16px}
+.pd .pd-req{color:#b42318;font-weight:700}
+.pd .pd-qf input[type=text],.pd .pd-qf input[type=email],.pd .pd-qf input[type=tel],.pd .pd-qf select,.pd .pd-qf textarea{display:block;width:100%%;max-width:100%%;min-height:48px;margin:0;padding:12px 14px;border:1px solid #94a3b8;border-radius:8px;font:inherit;font-size:16px;line-height:1.4;color:var(--ink);background-color:#fff;box-shadow:none}
+.pd .pd-qf textarea{min-height:120px;resize:vertical}
+.pd .pd-qf input:focus-visible,.pd .pd-qf select:focus-visible,.pd .pd-qf textarea:focus-visible,.pd .pd-qf button:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+.pd .pd-qf .iti{display:block;width:100%%}
+.pd .pd-opt{display:flex;gap:10px;align-items:flex-start;margin:4px 0 18px}
+.pd .pd-qf .pd-opt input{width:22px;height:22px;min-width:22px;min-height:22px;margin:2px 0 0;padding:0;flex:0 0 auto;accent-color:var(--b)}
+.pd .pd-qf .pd-opt label{font-weight:400;color:var(--mut);margin:0;line-height:1.5}
+.pd .pd-qf button[type=submit]{display:inline-flex;align-items:center;justify-content:center;min-height:52px;margin:0;padding:12px 32px;border:0;border-radius:8px;background:var(--fb);color:var(--ft);font:inherit;font-size:17px;font-weight:700;cursor:pointer}
+.pd p.pd-fn{font-size:16px!important;color:var(--mut);margin:14px 0 0}
+.pd .pd-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.pd .pd-ok{border:1px solid var(--b);border-left:6px solid var(--a);border-radius:8px;background:var(--tint);padding:16px 18px;margin:12px 0 0;font-size:17px}
+.pd .pd-ok strong{display:block;font-size:19px;margin:0 0 4px}
+@media(max-width:599px){.pd .pd-qf{padding:16px}.pd .pd-qf button[type=submit]{width:100%%}}
 </style>"""
 
 def jsonld(obj):
@@ -179,9 +200,83 @@ def credit(text, csv, pulled):
             '<a href="%s%s" rel="noopener">Download the full table (CSV)</a> or see <a href="%s" rel="noopener">how the figures are collected</a>.</div>'
             % (text, nice_date(pulled), RAW, csv, GH))
 
-def cta(B, text):
-    return ('<div class="pd-cta"><h2>Planning ground cover for a planting?</h2><p>%s</p>'
-            '<a class="pd-btn" href="%s">%s</a></div>' % (text, B["contact"], B["cta"]))
+# ------------------------------------------------------------------ quote form on every data page
+# Built like the stores' own contact forms: posts to /contact, same field names, same hidden tracking fields, a honeypot field,
+# and the same success handling. The themes add the supplier note to the first form in a page body by themselves, so it is not repeated here.
+COUNTRIES = ("Malaysia|Indonesia|Philippines|Thailand|Vietnam|Myanmar|Cambodia|Laos|Brunei|Singapore|Timor-Leste|Papua New Guinea|Solomon Islands|Fiji|Vanuatu|Samoa|Tonga|New Caledonia|Australia|New Zealand|"
+             "India|Sri Lanka|Bangladesh|Pakistan|Nepal|Bhutan|Maldives|Afghanistan|China|Hong Kong SAR|Taiwan|Japan|South Korea|Mongolia|Macao SAR|United Arab Emirates|Saudi Arabia|Oman|Qatar|Kuwait|Bahrain|Yemen|"
+             "Iraq|Iran|Jordan|Lebanon|Syria|Israel|Palestine|Türkiye|Egypt|Libya|Tunisia|Algeria|Morocco|Sudan|Nigeria|Ghana|Côte d'Ivoire|Senegal|Mali|Burkina Faso|Niger|Guinea|Guinea-Bissau|Sierra Leone|Liberia|"
+             "Togo|Benin|The Gambia|Cabo Verde|Mauritania|Cameroon|Gabon|Republic of the Congo|Democratic Republic of the Congo|Central African Republic|Chad|Equatorial Guinea|São Tomé and Príncipe|Kenya|Tanzania|"
+             "Uganda|Rwanda|Burundi|Ethiopia|Eritrea|Djibouti|Somalia|South Sudan|Madagascar|Mauritius|Seychelles|Comoros|South Africa|Namibia|Botswana|Zimbabwe|Zambia|Malawi|Mozambique|Angola|Lesotho|Eswatini|"
+             "Mexico|Guatemala|Belize|Honduras|El Salvador|Nicaragua|Costa Rica|Panama|Colombia|Venezuela|Ecuador|Peru|Bolivia|Brazil|Paraguay|Uruguay|Argentina|Chile|Guyana|Suriname|Cuba|Dominican Republic|Haiti|"
+             "Jamaica|Trinidad and Tobago|Puerto Rico|Barbados|Bahamas|Antigua and Barbuda|Dominica|Grenada|Saint Lucia|Saint Kitts and Nevis|Saint Vincent and the Grenadines|United Kingdom|Ireland|France|Germany|"
+             "Netherlands|Belgium|Luxembourg|Spain|Portugal|Italy|Switzerland|Austria|Denmark|Sweden|Norway|Finland|Iceland|Poland|Czechia|Slovakia|Hungary|Romania|Bulgaria|Greece|Croatia|Slovenia|Serbia|"
+             "Bosnia and Herzegovina|Montenegro|North Macedonia|Albania|Kosovo|Estonia|Latvia|Lithuania|Ukraine|Moldova|Belarus|Russia|Georgia|Armenia|Azerbaijan|Cyprus|Malta|Kazakhstan|Uzbekistan|Turkmenistan|"
+             "Kyrgyzstan|Tajikistan|United States|Canada").split("|")
+QF = {
+    "kudzu": dict(home="Philippines", r1="KZROUTEPH", r2="KZROUTEEXPORT", blank="1", gt="0", cls="", name_l="Your name", company_l="Company or estate",
+                  phone_h="Include your country code", pick="Please choose", qty="area_or_quantity", qty_l="Area (ha) or quantity", qty_h="For example 120 ha, 40 bags or 200 lures",
+                  msg_l="Your message", msg_h="Crop, planting date and soil type all help us answer properly.",
+                  optin='Send me occasional agronomy updates from Kudzu Seeds Trading. Optional, we will answer your inquiry either way. See our <a href="/pages/privacy-policy">privacy policy</a>.',
+                  btn="Send inquiry", note='We reply within one business day (Philippine time). We use what you send here only to answer your inquiry. We do not sell or share it. See our <a href="/pages/privacy-policy">privacy policy</a>.',
+                  ok_h="Thank you, your request is in.", ok_t='We reply within one business day (Philippine time). For anything urgent, message us on <a href="https://wa.me/60172374058">WhatsApp</a>.',
+                  products=["mucuna-bracteata-mb=Mucuna bracteata (MB)", "pueraria-javanica-pj=Pueraria javanica (PJ)", "calopogonium-mucunoides-cm=Calopogonium mucunoides (CM)",
+                            "calopogonium-caeruleum-cc=Calopogonium caeruleum (CC)", "centrosema-pubescens-cp=Centrosema pubescens (CP)", "soilboost-ea=SoilBoost EA soil conditioner",
+                            "hyacinth-plus=Hyacinth Plus", "kudzu-rb-lure=Kudzu RB Lure (rhinoceros beetle pheromone lure)", "oil-palm-harvesting-pole=Oil palm harvesting pole",
+                            "eggplant-long-purple-seeds=Eggplant Long Purple seeds", "squash-extra-maligat-seeds=Squash Extra Maligat seeds", "okra-smooth-green-seeds=Okra Smooth Green seeds",
+                            "pechay-black-behi-seeds=Pechay Black Behi seeds", "pole-sitao-super-green-xl-seeds=Pole Sitao Super Green XL seeds", "coconet=Coconet (coco coir net)", "other=Other / not sure"]),
+    "chemiseed": dict(home="Malaysia", r1="CSROUTEMY", r2="CSROUTEINTL", blank="", gt="1", cls=' class="tracked-form"', name_l="Full name", company_l="Company or organisation",
+                      phone_h="Include your country code, e.g. +60 17-237-4058", pick="Select", qty="quantity", qty_l="Area (ha) or quantity needed", qty_h="For example 200 ha, 40 bags of 25 kg or 2 tonnes",
+                      msg_l="Message", msg_h="Your crop, the planting date and what you need from us.",
+                      optin='Send me occasional agronomy updates from Chemiseed. Optional. We will answer your enquiry either way. See our <a href="/pages/privacy-policy">privacy policy</a>.',
+                      btn="Send enquiry", note="We reply within one business day (Malaysia time). We use your details only to answer your enquiry and route it to the right team.",
+                      ok_h="Thank you, your enquiry has been sent.", ok_t='We reply within one business day (Malaysia time). If it is urgent, message us on <a href="https://wa.me/60172374058?text=Hello%20Chemiseed%2C%20I%20just%20sent%20an%20enquiry%20through%20your%20website">WhatsApp</a>.',
+                      products=["Mucuna bracteata (MB)", "Pueraria javanica (PJ)", "Calopogonium mucunoides (CM)", "Calopogonium caeruleum (CC)", "Centrosema pubescens (CP)",
+                                "Cover crop seeds=Cover crop seeds, species not decided yet", "Coconut Fibre Net=Coconut fibre net (coir netting)", "SoilBoost EA=SoilBoost EA soil conditioner",
+                                "Rootlife biostimulant", "Seed Activator", "CSB Organico", "Hyacinth Plus", "RB Lure=RB Lure pheromone trap", "Eggplant Long Purple", "Squash Extra Maligat",
+                                "Okra Smooth Green", "Pechay Black Behi", "Pole Sitao Super Green XL", "More than one - see message=More than one (described in my message)", "Not sure yet"]),
+}
+QPAGE = {"hub": ("Data hub", "hub"), "area": ("Crop area", "crop-area"), "prices": ("Prices", "prices"), "rain": ("Rainfall", "rainfall"), "papers": ("Research index", "research-index")}
+
+def opts(items):
+    out = []
+    for it in items:
+        v, _, t = it.partition("=")
+        out.append(('<option value="%s">%s</option>' % (e(v), e(t))) if t else ("<option>%s</option>" % e(v)))
+    return "".join(out)
+
+def cta(B, text, key):
+    F, (label, tag) = QF[B["name"]], QPAGE[key]
+    H = handles(B["name"])
+    countries = [F["home"]] + [c for c in COUNTRIES if c != F["home"]]
+    star = ' <span class="pd-req" aria-hidden="true">*</span>'
+    hid = [("form_type", "contact"), ("utf8", "✓"), ("return_to", "/pages/" + H[key]), ("contact[form_name]", "Plantation data: " + label),
+           ("contact[Lead route]", F["r1"] if F["blank"] else F["r2"]), ("contact[Was viewing]", ""), ("contact[Page locale]", "en")]
+    hid += [("contact[%s_%s]" % (a, k), "") for a in ("ft", "lt") for k in "source medium campaign content term id landing date".split()]
+    hid += [("contact[%s]" % k, "") for k in ("gclid", "ga_client_id", "referrer", "page_path", "page_title")] + [("contact[form_type_label]", "plantation-data-" + tag)]
+    def row(i, lab, field, hint="", req=False):
+        return ('<div class="pd-fr"><label for="pdq-%s">%s%s%s</label>%s</div>'
+                % (i, e(lab), star if req else "", (' <span class="pd-fh">%s</span>' % e(hint)) if hint else "", field))
+    out = ['<div class="pd-qf" id="pd-quote"><h2>Planning ground cover for a planting?</h2><p>', text, "</p>",
+           '<div class="pd-ok" id="pdq-ok" role="status" tabindex="-1" hidden><strong>', F["ok_h"], "</strong>", F["ok_t"], "</div>",
+           '<form method="post" action="/contact#pd-quote" id="contact_form"', F["cls"], ' accept-charset="UTF-8" data-home="', F["home"], '" data-r1="', F["r1"], '" data-r2="', F["r2"],
+           '" data-blank="', F["blank"], '" data-gt="', F["gt"], '" data-lead="plantation-data-', tag, '">']
+    out += ['<input type="hidden" name="%s" value="%s">' % (k, e(v)) for k, v in hid]
+    out.append('<div class="pd-hp" aria-hidden="true"><label for="pdq-hp">Leave this field empty</label><input type="text" id="pdq-hp" name="contact[hp_url]" tabindex="-1" autocomplete="off"></div>')
+    out.append('<div class="pd-fg">')
+    out.append(row("name", F["name_l"], '<input type="text" id="pdq-name" name="contact[name]" autocomplete="name" required>', req=True))
+    out.append(row("company", F["company_l"], '<input type="text" id="pdq-company" name="contact[company]" autocomplete="organization">'))
+    out.append(row("email", "Email", '<input type="email" id="pdq-email" name="contact[email]" autocomplete="email" required>', req=True))
+    out.append(row("phone", "Phone or WhatsApp", '<input type="tel" id="pdq-phone" name="contact[phone]" autocomplete="tel">', F["phone_h"]))
+    out.append(row("country", "Country", '<select id="pdq-country" name="contact[Country]" autocomplete="country-name" required><option value="">Select your country or region</option>'
+                   + opts(countries) + '<option value="Other">Other or not listed</option></select>', req=True))
+    out.append(row("product", "Product of interest", '<select id="pdq-product" name="contact[products_of_interest]"><option value="">%s</option>' % F["pick"] + opts(F["products"]) + "</select>"))
+    out.append("</div>")
+    out.append(row("qty", F["qty_l"], '<input type="text" id="pdq-qty" name="contact[%s]" maxlength="120">' % F["qty"], F["qty_h"]))
+    out.append(row("body", F["msg_l"], '<textarea id="pdq-body" name="contact[body]"></textarea>', F["msg_h"]))
+    out += ['<div class="pd-opt"><input type="checkbox" id="pdq-optin" name="contact[marketing_optin]" value="yes"><label for="pdq-optin">', F["optin"], "</label></div>",
+            '<button type="submit">', F["btn"], '</button><p class="pd-fn">', F["note"], "</p></form></div>"]
+    return "".join(out)
 
 def more(B, H, skip):
     items = [("area", "Plantation area by country", "Oil palm, coconut, rubber, cocoa and banana hectares for every producing country, with a country search."),
@@ -295,6 +390,25 @@ if(e.closest('th')){t('sort',x)}else if(k.contains('pd-chip')){t('chip',x)}else 
 else if(e.closest('.pd-cta')){t('cta',x)}else if(k.contains('pd-btn')||k.contains('pd-btn2')){t('button',x)}else if(e.closest('.pd-nav')){t('jump',x)}else if(e.closest('.pd-list')){t('paper',x)}
 else if(/[.]csv([?#]|$)/.test(e.getAttribute('href')||'')){t('csv',e.getAttribute('href').split('/').pop().split('?')[0])}else{t('link',x||e.getAttribute('href'))}});
 R.addEventListener('toggle',function(ev){var d=ev.target,m;if(d.open&&d.tagName=='DETAILS'){m=d.querySelector('summary');t('fold_open',m&&m.firstChild?m.firstChild.nodeValue:'')}},true);return t}
+function quote(pg){var f=document.getElementById('contact_form'),ok=document.getElementById('pdq-ok'),d,began=0,go;
+if(!f){return function(){}}d=f.dataset;
+function ck(n){var a=document.cookie.split('; '),i,p;for(i=0;i<a.length;i++){p=a[i].indexOf('=');if(a[i].slice(0,p)==n){try{return decodeURIComponent(a[i].slice(p+1))}catch(e){return a[i].slice(p+1)}}}return ''}
+function set(n,v){var e=f.elements['contact['+n+']'];if(e){e.value=v||''}}
+if(location.search.indexOf('contact_posted=true')>=0&&ok){ok.hidden=false;f.hidden=true;setTimeout(function(){ok.scrollIntoView({block:'center'})},400);
+try{go=sessionStorage.getItem('pdq');sessionStorage.removeItem('pdq')}catch(e){go=1}
+if(go){window.dataLayer=window.dataLayer||[];
+if(d.gt=='1'){window.dataLayer.push({event:'generate_lead',event_category:'lead_gen',method:'contact_form',form_name:d.lead});ga('generate_lead',{event_category:'lead_gen',method:'contact_form',form_name:d.lead,currency:'MYR',value:1})}
+else{window.dataLayer.push({event:'generate_lead',event_category:'lead_gen',method:'contact_form',form_name:d.lead,lead_form:d.lead,form_destination:location.pathname})}
+ga('data_interaction',{data_page:pg,data_action:'form_sent',data_label:d.lead})}}
+f.addEventListener('focusin',function(){if(!began){began=1;ga('data_interaction',{data_page:pg,data_action:'form_start',data_label:d.lead})}});
+f.addEventListener('submit',function(){var c=f.elements['contact[Country]'].value,g=ck('_ga').split('.');
+set('Lead route',c==d.home||(!c&&d.blank=='1')?d.r1:d.r2);
+'source medium campaign content term id landing date'.split(' ').forEach(function(k){set('ft_'+k,ck('ft_'+k));set('lt_'+k,ck('lt_'+k))});
+set('gclid',ck('cs_gclid')||ck('gclid'));set('ga_client_id',g.length==4?g[2]+'.'+g[3]:'');set('referrer',document.referrer.slice(0,200));set('page_path',location.pathname);set('page_title',document.title.slice(0,120));
+set('Page locale',String((window.Shopify&&window.Shopify.locale)||document.documentElement.lang||'en').toLowerCase().slice(0,12));
+f.elements.return_to.value=location.pathname;try{sessionStorage.setItem('pdq','1')}catch(e){}
+ga('data_interaction',{data_page:pg,data_action:'form_submit',data_label:c})});
+return function(t){set('Was viewing',t)}}
 function sortable(){var R=document.querySelector('.pd');if(!R){return}
 window.addEventListener('load',function(){Array.prototype.forEach.call(R.querySelectorAll('.pd-chip'),function(b){b.removeAttribute('style')})});
 function heads(t){if(t.dataset.s||!t.tHead){return}t.dataset.s=1;Array.prototype.forEach.call(t.tHead.rows[0].cells,function(th){th.innerHTML='<button type=button>'+th.innerHTML+'</button>'})}
@@ -405,7 +519,7 @@ def page_area(brand):
     qa.append(("What does area harvested mean?", "It is the land a crop was actually gathered from in that year. Immature plantings that have not started bearing are left out, so the planted area of a tree crop is usually larger."))
     qa.append(("Where do these figures come from?", "From FAOSTAT, the statistics database of the Food and Agriculture Organization of the United Nations, under a CC BY 4.0 licence. %s compiles the tables and refreshes them when FAO publishes a new year." % B["co"]))
     body.append(faq_html(qa))
-    body.append(cta(B, "Legume cover crops protect the soil between young palms, coconuts and rubber. Tell us the crop, the area and the country and we will reply with a quotation."))
+    body.append(cta(B, "Legume cover crops protect the soil between young palms, coconuts and rubber. Tell us the crop, the area and the country and we will reply with a quotation.", "area"))
     body.append(more(B, H, "area"))
     body.append("</div>")
     body.append(dataset_ld(B, url, "Harvested area of tropical plantation crops by country, 1961 to %s" % y,
@@ -421,7 +535,7 @@ def page_area(brand):
         if k:
             al[slug(name)] = k
     js = """(function(){@@LIB@@
-var U='@@URL@@',AL=@@AL@@,O=['oil-palm','coconut','rubber','cocoa','banana'],FL={A:'Official',E:'Estimated',I:'Imputed',X:'External source'},D,busy,wait=[],names=[],cur='@@HOME@@',PR=@@PR@@,T=track('crop area');
+var U='@@URL@@',AL=@@AL@@,O=['oil-palm','coconut','rubber','cocoa','banana'],FL={A:'Official',E:'Estimated',I:'Imputed',X:'External source'},D,busy,wait=[],names=[],cur='@@HOME@@',PR=@@PR@@,T=track('crop area'),QV=quote('crop area');
 function f(v){return Math.round(v).toLocaleString('en-US')}
 function sl(n){return fold(n).replace(/ /g,'-')}
 function disp(n){return n.replace(', mainland',' (mainland)')}
@@ -436,7 +550,7 @@ Array.prototype.forEach.call(document.getElementById('pd-crops').querySelectorAl
 function show(n){cur=n;var rows='',ch='',first;O.forEach(function(k){if(!has(k,n)){return}var cr=D.crops[k],y=cr.latest_year,v=cr.countries[n][y],r=1,t=0,x;for(x in cr.countries){if(cr.countries[x][y]!=null){t++;if(cr.countries[x][y]>v){r++}}}if(!first){first=k}
 rows+='<tr><td>'+cr.name+'</td><td>'+f(v)+'</td><td>'+r+' of '+t+'</td><td>'+(v/cr.world[y]*100).toFixed(1)+'%</td><td class=pd-hide>'+pc(v,cr.countries[n][String(y-10)])+'</td><td class=pd-hide>'+(FL[cr.flags[n]]||'')+'</td></tr>';
 ch+='<li><button type=button class=pd-chip data-k='+k+'>'+cr.name+'</button></li>'});
-document.getElementById('pd-cn').textContent=disp(n);document.getElementById('pd-cr').innerHTML=rows;document.getElementById('pd-crops').innerHTML=ch;draw(first);var pf=document.getElementById('pd-pf'),ps=PR[sl(n)];pf.hidden=!ps;if(ps){pf.setAttribute('href','/pages/@@HUB@@?country='+ps);pf.textContent=disp(n)+' country profile'}history.replaceState(null,'','#country='+sl(n))}
+QV('Crop area: '+disp(n));document.getElementById('pd-cn').textContent=disp(n);document.getElementById('pd-cr').innerHTML=rows;document.getElementById('pd-crops').innerHTML=ch;draw(first);var pf=document.getElementById('pd-pf'),ps=PR[sl(n)];pf.hidden=!ps;if(ps){pf.setAttribute('href','/pages/@@HUB@@?country='+ps);pf.textContent=disp(n)+' country profile'}history.replaceState(null,'','#country='+sl(n))}
 function load(cb){if(D){if(cb){cb()}return}if(cb){wait.push(cb)}if(busy){return}busy=1;fetch(U).then(function(r){return r.json()}).then(function(j){D=j;var s={},a=[];O.forEach(function(k){var c=j.crops[k],n;for(n in c.countries){if(c.countries[n][c.latest_year]!=null){(s[n]=s[n]||[]).push(c.name.toLowerCase())}}});
 names=Object.keys(s).sort();names.forEach(function(n){a.push({t:disp(n),s:s[n].join(', '),k:fold(n)+' '+(AL[sl(n)]||''),kind:'country',n:n})});F.set(a);wait.forEach(function(g){g()});wait=[]}).catch(function(){busy=0;F.fail()})}
 var F=finder({page:'crop area',none:'Try the English name of the country.',load:load,pick:function(it){show(it.n)}});
@@ -492,7 +606,7 @@ def page_prices(brand):
           ("What is the current world price of palm oil?", "Palm oil averaged US$%s a tonne in %s, %s on a year earlier, according to World Bank Commodity Price Data." % (n(last["palm_oil"]), mname(last["month"]), pct(last["palm_oil"], yago["palm_oil"]))),
           ("How often are these prices updated?", "The World Bank publishes the series early each month. This page is refreshed after each release.")]
     body.append(faq_html(qa))
-    body.append(cta(B, "Cover crops and soil conditioners are planned around input costs. Tell us your crop and area and we will reply with a quotation."))
+    body.append(cta(B, "Cover crops and soil conditioners are planned around input costs. Tell us your crop and area and we will reply with a quotation.", "prices"))
     body.append(more(B, H, "prices"))
     body.append("</div>")
     body.append(dataset_ld(B, url, "Monthly %s and plantation commodity prices" % B["fert"],
@@ -500,7 +614,7 @@ def page_prices(brand):
                            "World Bank", "https://www.worldbank.org/en/research/commodity-markets", "https://creativecommons.org/licenses/by/4.0/",
                            "prices.csv", d["pulled"], "1990-01/%s" % last["month"]))
     body.append(faq_ld(qa))
-    body.append("<script>(function(){" + CORE + "track('prices')})();</script>")
+    body.append("<script>(function(){" + CORE + "track('prices');quote('prices')})();</script>")
     return H["prices"], "".join(body)
 
 def page_rain(brand):
@@ -578,7 +692,7 @@ def page_rain(brand):
           ("How accurate is the rainfall data?", "It is a modelled average on a grid of about 50 km, not a station record. It is reliable for comparing regions and seasons, and less so for a single estate."),
           ("Can you add my town?", "Yes. Send us the name of the town through the contact page and it will be added at the next refresh.")]
     body.append(faq_html(qa))
-    body.append(cta(B, "Tell us where the planting is and when the rains start. We will reply with a quotation and the seed quantity for your area."))
+    body.append(cta(B, "Tell us where the planting is and when the rains start. We will reply with a quotation and the seed quantity for your area.", "rain"))
     body.append(more(B, H, "rain"))
     body.append("</div>")
     body.append(dataset_ld(B, url, "Average monthly rainfall for %s places in %d tropical countries and territories" % (n(len(R)), nc),
@@ -589,12 +703,13 @@ def page_rain(brand):
     C = root("countries.json")
     al = {cc: fold(" ".join([ALIAS.get(cc, ""), C[cc]["iso3"]])) for cc in by}
     js = """(function(){@@LIB@@
-var U='@@URL@@',AL=@@AL@@,M=@@M@@,D,busy,wait=[],T=track('rainfall');
+var U='@@URL@@',AL=@@AL@@,M=@@M@@,D,busy,wait=[],T=track('rainfall'),QV=quote('rainfall');
 function sl(p,c){return fold(p).replace(/ /g,'-')+'-'+c.toLowerCase()}
 function show(i){var p=D.places[i],c=D.countries[p[0]],v=p.slice(6),m=Math.max.apply(null,v)||1,tot=0,hi=0,lo=0,dry=0,h='',ch='',j,b,a;
 for(j=0;j<12;j++){tot+=v[j];if(v[j]>v[hi]){hi=j}if(v[j]<v[lo]){lo=j}if(v[j]<100){dry++}b=v[j]/m*176;h+=`<rect x=${8+j*53} y=${(180-b).toFixed(1)} width=38 height=${b.toFixed(1)} rx=3 fill=var(--b) />`}
 document.getElementById('pd-bars').innerHTML=h;
 document.getElementById('pd-rt').textContent=p[1]+(p[2]&&p[2]!=p[1]?', '+p[2]:'')+', '+c[1];
+QV('Rainfall: '+document.getElementById('pd-rt').textContent);
 document.getElementById('pd-out').textContent=tot.toLocaleString('en-US')+' mm in an average year. Wettest month '+M[hi]+' ('+v[hi]+' mm), driest '+M[lo]+' ('+v[lo]+' mm). '+dry+(dry==1?' month':' months')+' under 100 mm. Mean temperature '+p[4]+' C.'+(p[5]?' Selected plantation region.':'');
 D.places.forEach(function(x,k){if(x[0]==p[0]){ch+='<li><button type=button class=pd-chip data-i='+k+' aria-pressed='+(k==i?'true':'false')+'>'+esc(x[1])+'</button></li>'}});
 document.getElementById('pd-plist').innerHTML=ch;document.getElementById('pd-ct').textContent='Places in '+c[1];
@@ -660,14 +775,14 @@ def page_papers(brand):
           ("How many papers are there on Mucuna bracteata?", "OpenAlex indexes %s journal articles and reviews that name Mucuna bracteata in the title or abstract." % n(S["mb"]["total"])),
           ("How is the list kept current?", "A scheduled job queries OpenAlex each month and adds any newly indexed articles.")]
     body.append(faq_html(qa))
-    body.append(cta(B, "We supply seed of all five species, germination- and purity-tested to ISTA and AOSA methods. Tell us the species and area and we will reply with a quotation."))
+    body.append(cta(B, "We supply seed of all five species, germination- and purity-tested to ISTA and AOSA methods. Tell us the species and area and we will reply with a quotation.", "papers"))
     body.append(more(B, H, "papers"))
     body.append("</div>")
     body.append(dataset_ld(B, url, "Research index for tropical legume cover crops",
                            "Recent journal articles and reviews on Mucuna bracteata, Pueraria javanica, Calopogonium mucunoides, Calopogonium caeruleum and Centrosema pubescens, compiled from OpenAlex.",
                            "OpenAlex", "https://openalex.org/", "https://creativecommons.org/publicdomain/zero/1.0/", "papers.csv", d["pulled"], "../%s" % d["pulled"][:4]))
     body.append(faq_ld(qa))
-    body.append("<script>(function(){" + CORE + "track('research index')})();</script>")
+    body.append("<script>(function(){" + CORE + "track('research index');quote('research index')})();</script>")
     return H["papers"], "".join(body)
 
 def write_profiles():
@@ -740,14 +855,14 @@ def page_hub(brand):
                 '<tr><td>Research index</td><td><a href="https://openalex.org/" rel="noopener">OpenAlex</a></td><td>CC0</td><td class="pd-hide">Monthly</td></tr></tbody></table></div>')
     body.append('<p>The cleaned tables and the script that collects them are public at <a href="%s" rel="noopener">github.com/%s</a>. You may reuse them under the same licences, with credit to the original source.</p>' % (GH, REPO))
     body.append('<h2>Planning tools</h2><p>The data pages sit beside our free calculators: the <a href="%s">Nitrogen Fixation Calculator</a>, the <a href="%s">Soil Erosion Calculator</a> and the <a href="%s">climate suitability tool</a>. <a href="%s">See all tools</a>.</p>' % (B["ncalc"], B["ecalc"], B["climate"], B["tools"]))
-    body.append(cta(B, "We supply legume cover crop seed for oil palm, coconut and rubber plantings. Tell us the crop, the area and the country and we will reply with a quotation."))
+    body.append(cta(B, "We supply legume cover crop seed for oil palm, coconut and rubber plantings. Tell us the crop, the area and the country and we will reply with a quotation.", "hub"))
     body.append("</div>")
     body.append(jsonld({"@context": "https://schema.org", "@type": "DataCatalog", "name": "Tropical plantation data", "url": url,
                         "description": "Open data on tropical plantation crops compiled from FAOSTAT, the World Bank, NASA POWER and OpenAlex.",
                         "publisher": {"@type": "Organization", "name": B["co"], "url": B["base"]}, "dateModified": max(a["pulled"], p["pulled"], r["pulled"], s["pulled"]),
                         "dataset": [{"@type": "Dataset", "name": t, "url": "%s/pages/%s" % (B["base"], H[k])} for k, t, _, _ in cards]}))
     js = """(function(){@@LIB@@
-var T=track('data hub'),U='@@URL@@',P,busy,wait=[],a=[],H0=document.getElementById('pd-ho').innerHTML,N0=document.getElementById('pd-hn').textContent,T0=document.title;
+var T=track('data hub'),QV=quote('data hub'),U='@@URL@@',P,busy,wait=[],a=[],H0=document.getElementById('pd-ho').innerHTML,N0=document.getElementById('pd-hn').textContent,T0=document.title;
 Array.prototype.forEach.call(document.querySelectorAll('.pd-ctry a'),function(l){a.push({t:l.textContent,s:l.dataset.s,k:fold(l.textContent)+' '+(l.dataset.k||''),kind:'country',c:l.dataset.c})});
 function f(v){return Math.round(v).toLocaleString('en-US')}
 function load(cb){if(P){cb();return}wait.push(cb);if(busy){return}busy=1;fetch(U).then(function(r){return r.json()}).then(function(j){P=j;wait.forEach(function(g){g()});wait=[]}).catch(function(){busy=0;wait=[];F.fail()})}
@@ -760,8 +875,8 @@ o=`<p class=pd-meta>${esc(c.g)}. Rainfall for ${c.p} ${c.p==1?'place':'places'}$
 +`<p><a class=pd-btn2 data-cp-btn href=/pages/@@RAIN@@#c-${cc}>Rainfall table for ${esc(c.n)}</a></p></div></div>`;
 if(rows){o+=`<p class=pd-meta>Area harvested in ${P.year}, FAOSTAT. Rank among producing countries and share of the world area.</p><div class=pd-scroll><table class='pd-pt pd-lock'><thead><tr><th>Crop</th><th>Hectares</th><th>Rank</th><th>Share</th></tr></thead><tbody>${rows}</tbody></table></div>`
 +`<p><a class=pd-btn2 data-cp-btn href=/pages/@@AREA@@#country=${c.fao}>Crop area by year for ${esc(c.n)}</a></p>`}
-o+=`<p><a class=pd-btn2 data-cp-btn href=@@CONTACT@@>Request a quote for a planting in ${esc(c.n)}</a></p>`;
-document.getElementById('pd-hn').textContent=c.n;document.getElementById('pd-ho').innerHTML=o;F.show(c.n);
+o+=`<p><a class=pd-btn2 data-cp-btn href=#pd-quote>Request a quote for a planting in ${esc(c.n)}</a></p>`;
+QV('Country profile: '+c.n);document.getElementById('pd-hn').textContent=c.n;document.getElementById('pd-ho').innerHTML=o;F.show(c.n);
 document.title=c.n+' rainfall and crop area | Tropical Plantation Data';
 if(how!='pop'&&new URLSearchParams(location.search).get('country')!=c.s){history.pushState({c:cc},'',location.pathname+'?country='+c.s)}
 ga('country_view',{data_page:'data hub',data_action:how,data_label:c.n});
@@ -780,7 +895,8 @@ if(location.search.indexOf('country=')>=0){fromUrl('link')}})();"""
 NAMES = ["pd-barcell", "pd-scroll", "pd-stats", "pd-cards", "pd-btn2", "pd-chart", "pd-lead", "pd-meta", "pd-stat", "pd-card", "pd-axis",
          "pd-pick", "pd-list", "pd-hide", "pd-nav", "pd-key", "pd-box", "pd-btn", "pd-cta", "pd-bar", "pd-r",
          "pd-find", "pd-cb", "pd-x", "pd-lb", "pd-hint", "pd-res2", "pd-res", "pd-chips", "pd-chip", "pd-pt", "pd-pl", "pd-n", "pd-sort",
-         "pd-swipe", "pd-wide", "pd-band", "pd-lock", "pd-ctry"]
+         "pd-swipe", "pd-wide", "pd-band", "pd-lock", "pd-ctry",
+         "pd-qf", "pd-fg", "pd-fr", "pd-fh", "pd-req", "pd-opt", "pd-fn", "pd-hp", "pd-ok"]
 
 def jsq(obj):
     """JSON as a JavaScript literal with single quotes, so the page body carries no double quotes outside JSON-LD."""
