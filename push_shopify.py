@@ -65,6 +65,44 @@ SAVE = "mutation($id: ID!, $page: PageUpdateInput!) { pageUpdate(id: $id, page: 
 READ = "query($id: ID!) { page(id: $id) { body } }"
 MAKE = "mutation($page: PageCreateInput!) { pageCreate(page: $page) { page { id handle templateSuffix isPublished } userErrors { field message } } }"
 CREATE = {x.strip().lower() for x in os.environ.get("CREATE_MISSING", "").split(",") if x.strip()}
+LINK = {x.strip().lower() for x in os.environ.get("LINK_TOOLS", "").split(",") if x.strip()}
+FERT = {"kudzu": "fertilizer", "chemiseed": "fertiliser"}
+BASE = {"kudzu": "https://kudzuseeds.com", "chemiseed": "https://chemiseed.com"}
+
+def link_tools(shop, tok, brand):
+    """Add the data hub to the store's tools page: a card, a list entry and an ItemList entry.
+    Runs only when LINK_TOOLS names the store, changes nothing if the link is already there,
+    and edits the stored body in place so the rest of the page is untouched."""
+    nodes = [n for n in gql(shop, tok, FIND, {"q": "handle:tools"})["pages"]["nodes"] if n["handle"] == "tools"]
+    if not nodes:
+        print("%s/tools: no tools page, nothing linked" % brand)
+        return 0
+    body = nodes[0]["body"]
+    if "/pages/plantation-data" in body:
+        print("%s/tools: already links to the data hub" % brand)
+        return 0
+    text = "Open figures for 144 tropical countries: crop area, %s and commodity prices, monthly rainfall and a cover crop research index." % FERT[brand]
+    card = ('\n    <div class="cht-card">\n      <div class="cht-ico"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'
+            '<path d="M4 20V10"></path><path d="M10 20V4"></path><path d="M16 20v-7"></path><path d="M22 20H2"></path></svg></div>\n      <h2>Plantation Data</h2>\n      <p>%s</p>\n'
+            '      <a class="cht-open" href="/pages/plantation-data">Open the data</a>\n    </div>\n' % text)
+    new, n1 = re.subn(r'(\s*</div>\s*<div class="cht-help">)', lambda m: card + m.group(1), body, count=1)
+    if not n1:
+        print("%s/tools: the page has no tool cards in the expected form, nothing linked" % brand)
+        return 0
+    new, n2 = re.subn(r'(<h2>The tools</h2>.*?)(\s*</ul>)', lambda m: m.group(1) + '\n    <li>\n<a href="/pages/plantation-data">Plantation data</a>: %s</li>' % (text[0].lower() + text[1:]) + m.group(2), new, count=1, flags=re.S)
+    new, n3 = re.subn(r'("@type":"ItemList".*?"position":(\d+),"name":"[^"]*","url":"[^"]*"\})(\s*\]\})',
+                      lambda m: '%s,\n{"@type":"ListItem","position":%d,"name":"Tropical Plantation Data","url":"%s/pages/plantation-data"}%s' % (m.group(1), int(m.group(2)) + 1, BASE[brand], m.group(3)), new, count=1, flags=re.S)
+    if DRY:
+        print("%s/tools: would add the data hub (card %d, list %d, item list %d)" % (brand, n1, n2, n3))
+        return 0
+    res = gql(shop, tok, SAVE, {"id": nodes[0]["id"], "page": {"body": new}})["pageUpdate"]
+    if res["userErrors"]:
+        print("%s/tools: NOT saved: %s" % (brand, json.dumps(res["userErrors"])[:300]))
+        return 1
+    got = gql(shop, tok, READ, {"id": nodes[0]["id"]})["page"]["body"]
+    ok = canon(got) == canon(new)
+    print("%s/tools: data hub added (card %d, list %d, item list %d), %d -> %d bytes, %s" % (brand, n1, n2, n3, len(body.encode()), len(got.encode()), "verified" if ok else "stored body DIFFERS"))
+    return 0 if ok else 1
 
 def sha(s):
     return hashlib.sha256(s.encode("utf-8")).hexdigest()[:12]
@@ -139,6 +177,8 @@ def run(brand, manifest):
         print("%s: the app has no page write scope (has: %s)" % (brand, scope))
         return 1
     bad = 0
+    if brand in LINK:
+        bad += link_tools(shop, tok, brand)
     for key, meta in manifest.items():
         handle = meta["handle"]
         want = open(os.path.join(ROOT, "site", brand, handle + ".html"), encoding="utf-8").read()
