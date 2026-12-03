@@ -351,9 +351,10 @@ def page_area(brand):
     ys = sorted(ser)
     body.append('<h2 id="explore">Look up a country</h2><div class="pd-band">'
                 + finder("Find a country", "For example: %s" % ("Ghana" if brand == "kudzu" else "Indonesia"), "%d countries. Start typing a name." % len(every))
-                + '<div class="pd-res"><h3 id="pd-cn">%s</h3><div class="pd-scroll"><table class="pd-pt"><thead><tr><th>Crop</th><th>Hectares, %s</th><th>World rank</th><th>World share</th>'
+                + '<div class="pd-res"><h3 id="pd-cn">%s</h3><p class="pd-meta">Area harvested in %s. Rank among producing countries and share of the world area.</p>'
+                  '<div class="pd-scroll"><table class="pd-pt pd-lock"><thead><tr><th>Crop</th><th>Hectares</th><th>Rank</th><th>Share</th>'
                   '<th class="pd-hide">Since %s</th><th class="pd-hide">FAO flag</th></tr></thead><tbody id="pd-cr">%s</tbody></table></div>'
-                  '<p class="pd-meta">Area harvested by year. Pick a crop.</p><ul class="pd-chips" id="pd-crops">%s</ul>'
+                  '<p class="pd-meta">Area by year. Pick a crop.</p><ul class="pd-chips" id="pd-crops">%s</ul>'
                   '<div class="pd-chart"><div id="pd-plot">%s</div><div class="pd-axis"><span id="pd-x0">%s: %s ha</span><span id="pd-x1">%s: %s ha</span></div>'
                   '<p class="pd-out" id="pd-out">%s harvested %s hectares of %s in %s. Peak: %s hectares.</p></div></div></div>'
                 % (e(disp(home)), y, int(y) - 10, crow, chips, spark(ser, 640, 200), ys[0], n(ser[ys[0]]), ys[-1], n(ser[ys[-1]]),
@@ -708,8 +709,8 @@ def page_hub(brand):
                         "dataset": [{"@type": "Dataset", "name": t, "url": "%s/pages/%s" % (B["base"], H[k])} for k, t, _, _ in cards]}))
     js = """(function(){@@LIB@@
 var a=[];Array.prototype.forEach.call(document.querySelectorAll('.pd-ctry a'),function(l){a.push({t:l.textContent,s:l.dataset.s,k:fold(l.textContent)+' '+(l.dataset.k||''),kind:'country',l:l})});
-var F=finder({page:'data hub',none:'Try the English name of the country.',pick:function(it){var l=it.l,h='<a href='+l.getAttribute('href')+'>Rainfall in '+esc(it.t)+'</a>, '+esc(l.dataset.s.split(',')[0])+'.';
-if(l.dataset.a){h+=' <a href=/pages/@@AREA@@#country='+l.dataset.a+'>Plantation crop area in '+esc(it.t)+'</a>, from FAOSTAT.'}
+var F=finder({page:'data hub',none:'Try the English name of the country.',pick:function(it){var l=it.l,h='<a class=pd-btn2 data-cp-btn href='+l.getAttribute('href')+'>Rainfall in '+esc(it.t)+', '+esc(l.dataset.s.split(',')[0])+'</a>';
+if(l.dataset.a){h+='<br><a class=pd-btn2 data-cp-btn href=/pages/@@AREA@@#country='+l.dataset.a+'>Plantation crop area in '+esc(it.t)+'</a>'}
 document.getElementById('pd-hn').textContent=it.t;document.getElementById('pd-ho').innerHTML=h}});F.set(a)})();"""
     body.append("<script>%s</script>" % js.replace("@@LIB@@", LIB).replace("@@AREA@@", H["area"]))
     return H["hub"], "".join(body)
