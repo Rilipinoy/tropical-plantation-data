@@ -15,11 +15,13 @@ What it does, and what it never does:
   - never creates a page, never publishes or unpublishes one, never changes
     a title, a handle, a template or an SEO field
   - reads the page back after saving and reports whether the stored body
-    matches the file byte for byte
+    holds the same tags, attributes, text and scripts as the file (Shopify
+    re-writes quotes and line breaks when it saves, so bytes always differ)
 
 App scopes needed: read_online_store_pages, write_online_store_pages.
 """
 import json, os, re, sys, hashlib, urllib.request, urllib.parse, urllib.error
+from html.parser import HTMLParser
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 API = "2026-10"
@@ -65,6 +67,44 @@ READ = "query($id: ID!) { page(id: $id) { body } }"
 def sha(s):
     return hashlib.sha256(s.encode("utf-8")).hexdigest()[:12]
 
+VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
+
+class Canon(HTMLParser):
+    """Shopify re-writes page HTML when it saves it (double quotes on attributes,
+    line breaks between tags). This reduces a body to its tags, attributes, text and
+    script or style content, so two bodies can be compared for what they contain."""
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.out, self.buf, self.raw = [], [], None
+    def flush(self):
+        text = "".join(self.buf)
+        self.buf = []
+        text = text.strip() if self.raw else " ".join(text.split())
+        if text:
+            self.out.append(("R:" if self.raw else "T:") + text)
+    def handle_starttag(self, tag, attrs):
+        self.flush()
+        self.out.append("<%s%s>" % (tag, "".join(sorted(" %s=%s" % (k, v if v is not None else "") for k, v in attrs))))
+        if tag in ("script", "style"):
+            self.raw = tag
+    def handle_startendtag(self, tag, attrs):
+        self.handle_starttag(tag, attrs)
+    def handle_endtag(self, tag):
+        self.flush()
+        if tag == self.raw:
+            self.raw = None
+        if tag not in VOID:
+            self.out.append("</%s>" % tag)
+    def handle_data(self, data):
+        self.buf.append(data)
+
+def canon(html):
+    c = Canon()
+    c.feed(html)
+    c.close()
+    c.flush()
+    return c.out
+
 def run(brand, manifest):
     env = lambda k: os.environ.get("SHOPIFY_%s_%s" % (brand.upper(), k), "").strip()
     shop, cid, secret = env("SHOP"), env("CLIENT_ID"), env("CLIENT_SECRET")
@@ -102,7 +142,8 @@ def run(brand, manifest):
             continue
         page = nodes[0]
         state = "published" if page["isPublished"] else "hidden"
-        if page["body"] == want:
+        target = canon(want)
+        if canon(page["body"]) == target:
             print("%s/%s: already current (%s, %s)" % (brand, handle, state, sha(want)))
             continue
         if DRY:
@@ -114,10 +155,16 @@ def run(brand, manifest):
             bad += 1
             continue
         got = gql(shop, tok, READ, {"id": page["id"]})["page"]["body"]
-        if got == want:
-            print("%s/%s: updated and verified (%s, %s)" % (brand, handle, state, sha(want)))
+        have = canon(got)
+        if have == target:
+            print("%s/%s: updated and verified (%s, %s, %d parts match)" % (brand, handle, state, sha(want), len(target)))
         else:
-            print("%s/%s: saved, but the stored body differs from the file (%s vs %s)" % (brand, handle, sha(got), sha(want)))
+            i = 0
+            while i < len(have) and i < len(target) and have[i] == target[i]:
+                i += 1
+            print("%s/%s: saved, but the stored body differs from the file at part %d of %d" % (brand, handle, i + 1, len(target)))
+            print("   file:   %s" % (target[i] if i < len(target) else "(end)")[:200])
+            print("   stored: %s" % (have[i] if i < len(have) else "(end)")[:200])
             bad += 1
     return bad
 
