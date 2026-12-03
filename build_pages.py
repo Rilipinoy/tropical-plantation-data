@@ -124,7 +124,7 @@ CSS = """<style>
 .pd .pd-res{border:1px solid var(--line);border-radius:14px;padding:18px;margin:20px 0;background:#fff}
 .pd.pd .pd-res.pd-res h3{margin:0 0 8px!important;color:var(--b);font-size:22px}
 .pd .pd-res .pd-chart,.pd .pd-res .pd-scroll{margin:12px 0}
-.pd .pd-chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px;padding:0;list-style:none}
+.pd.pd .pd-chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px!important;padding:0!important;list-style:none}
 .pd .pd-chips li{margin:0;padding:0}
 .pd .pd-chip{display:inline-flex;align-items:center;min-height:44px;margin:0;padding:8px 14px;border:1px solid var(--b);border-radius:999px;background:#fff;color:var(--b);font:inherit;font-size:16px;font-weight:600;line-height:1.2;white-space:nowrap;cursor:pointer}
 .pd .pd-chip[aria-pressed=true]{background:var(--b);color:#fff}
@@ -144,17 +144,17 @@ CSS = """<style>
 .pd th[aria-sort=ascending] button::after{border-top-color:transparent;border-bottom-color:currentColor;margin-top:-4px;opacity:1}
 .pd th button:focus-visible{outline:2px solid #fff;outline-offset:3px}
 .pd p.pd-swipe{display:none;font-size:14px!important;color:var(--mut);margin:0 0 4px}
-.pd .pd-ctry{columns:4 150px;column-gap:20px;margin:0;padding:4px 16px 12px;list-style:none}
+.pd.pd .pd-ctry{columns:4 150px;column-gap:20px;margin:0!important;padding:4px 16px 12px!important;list-style:none}
 .pd .pd-ctry li{margin:0;padding:0;break-inside:avoid}
 .pd .pd-ctry a{display:flex;align-items:center;min-height:44px}
 @media(max-width:599px){.pd .pd-nav{flex-wrap:nowrap;overflow-x:auto;margin-right:-12px;padding:0 12px 4px 0;scrollbar-width:none}.pd .pd-nav a{white-space:nowrap}.pd .pd-stats{grid-template-columns:1fr 1fr}.pd td:first-child{white-space:normal}
 .pd .pd-lock td:first-child,.pd .pd-lock th:first-child{position:sticky;left:0;z-index:1}.pd .pd-lock td:first-child{background:#fff;box-shadow:1px 0 0 var(--line);white-space:nowrap}.pd .pd-lock tr:nth-child(even) td:first-child{background:var(--soft)}
 .pd .pd-pl td:nth-child(3),.pd .pd-pl th:nth-child(3),.pd .pd-pl td:nth-child(4),.pd .pd-pl th:nth-child(4),.pd .pd-pl td:nth-child(6),.pd .pd-pl th:nth-child(6){display:none}
-.pd p.pd-swipe{display:block}.pd .pd-wide{display:none}.pd .pd-find,.pd .pd-res{padding:14px}.pd .pd-res .pd-chips{flex-wrap:nowrap;overflow-x:auto;margin-right:-14px;padding:0 14px 6px 0}}
+.pd p.pd-swipe{display:block}.pd .pd-wide{display:none}.pd .pd-find,.pd .pd-res{padding:14px}.pd.pd .pd-res .pd-chips{flex-wrap:nowrap;overflow-x:auto;margin-right:-14px!important;padding:0 14px 6px 0!important}}
 @media(min-width:600px){.pd .pd-res2{display:grid;grid-template-columns:5fr 6fr;gap:20px;align-items:start}.pd .pd-res2>:first-child{order:2}.pd .pd-res2 .pd-chart{margin:0}}
 @container pd (max-width:699px){.pd .pd-wide{display:none}}
 @container pd (min-width:900px){.pd .pd-band{display:grid;grid-template-columns:340px minmax(0,1fr);gap:24px;align-items:start;margin:20px 0}.pd .pd-band .pd-find,.pd .pd-band .pd-res{margin:0}}
-@media(hover:hover) and (pointer:fine){.pd tbody tr:hover td{background:var(--tint)}.pd.pd.pd .pd-pt td,.pd.pd.pd .pd-sort td{padding-top:7px;padding-bottom:7px}}
+@media(hover:hover) and (pointer:fine){.pd tbody tr:hover td{background:var(--tint)}.pd.pd.pd .pd-pt td,.pd.pd.pd .pd-sort td{padding-top:7px!important;padding-bottom:7px!important}}
 </style>"""
 
 def jsonld(obj):
@@ -350,7 +350,7 @@ def page_area(brand):
     ser = fc["countries"][home]
     ys = sorted(ser)
     body.append('<h2 id="explore">Look up a country</h2><div class="pd-band">'
-                + finder("Find a country", "Type a country, for example %s" % ("Ghana" if brand == "kudzu" else "Indonesia"), "%d countries. Start typing a name." % len(every))
+                + finder("Find a country", "For example: %s" % ("Ghana" if brand == "kudzu" else "Indonesia"), "%d countries. Start typing a name." % len(every))
                 + '<div class="pd-res"><h3 id="pd-cn">%s</h3><div class="pd-scroll"><table class="pd-pt"><thead><tr><th>Crop</th><th>Hectares, %s</th><th>World rank</th><th>World share</th>'
                   '<th class="pd-hide">Since %s</th><th class="pd-hide">FAO flag</th></tr></thead><tbody id="pd-cr">%s</tbody></table></div>'
                   '<p class="pd-meta">Area harvested by year. Pick a crop.</p><ul class="pd-chips" id="pd-crops">%s</ul>'
@@ -522,7 +522,7 @@ def page_rain(brand):
     chips = "".join('<li><button type="button" class="pd-chip" data-i="%d" aria-pressed="%s">%s</button></li>' % (i, "true" if i == i0 else "false", e(r["place"]))
                     for i, r in enumerate(R) if r["cc"] == r0["cc"])
     body.append('<h2 id="explore">Find a country or a town</h2><div class="pd-band">'
-                + finder("Country, region or town", "Type a place, for example %s" % ("Ghana" if brand == "kudzu" else "Sabah"), "%s places in %d countries. Start typing a name." % (n(len(R)), nc))
+                + finder("Country, region or town", "For example: %s" % ("Ghana" if brand == "kudzu" else "Sabah"), "%s places in %d countries. Start typing a name." % (n(len(R)), nc))
                 + '<div class="pd-res"><h3 id="pd-rt">%s</h3><div class="pd-res2"><div class="pd-chart"><svg id="pd-bars" viewBox="0 0 640 180" role="img" aria-label="Monthly rainfall bars">%s</svg>'
                   '<div class="pd-axis">%s</div></div><div><p class="pd-out" id="pd-out">%s</p><p class="pd-meta" id="pd-ct">Places in %s</p><ul class="pd-chips" id="pd-plist">%s</ul>'
                   '<p><a id="pd-all" href="#c-%s">See the table for %s</a></p></div></div></div></div>'
@@ -679,7 +679,7 @@ def page_hub(brand):
     body = [CSS % B, '<div class="pd">']
     body.append('<p class="pd-lead">Open figures for people who plan and manage tropical plantations: crop area, input and crop prices, rainfall and published research. '
                 'Every number comes from a public source, carries its credit and is refreshed on a schedule.</p>')
-    body.append('<div class="pd-band">' + finder("Find your country", "Type a country, for example %s" % ("Ghana" if brand == "kudzu" else "Indonesia"), "%d tropical countries and territories. Start typing a name." % len(by))
+    body.append('<div class="pd-band">' + finder("Find your country", "For example: %s" % ("Ghana" if brand == "kudzu" else "Indonesia"), "%d tropical countries and territories. Start typing a name." % len(by))
                 + '<div class="pd-res" id="pd-hres"><h3 id="pd-hn">What we hold for each country</h3><p id="pd-ho">Rainfall for %s places in %d tropical countries and territories, and plantation crop area for %d producing countries. Type a country to go straight to its figures.</p></div></div>'
                 % (n(len(R)), len(by), len(every)))
     body.append('<div class="pd-cards">' + "".join('<div class="pd-card"><h3>%s</h3><p>%s</p><p class="pd-meta">Source: %s</p><a class="pd-btn" href="/pages/%s">Open</a></div>' % (e(t), e(dsc), src, H[k]) for k, t, dsc, src in cards) + "</div>")
