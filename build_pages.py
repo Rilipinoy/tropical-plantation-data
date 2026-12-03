@@ -181,6 +181,14 @@ CSS = """<style>
 def jsonld(obj):
     return '<script type="application/ld+json">%s</script>' % json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
 
+# Source and licence of each dataset, for the entries listed in the hub's DataCatalog.
+# Google reports a Dataset without a description as invalid, and asks for creator and license.
+CAT_SRC = {"area": ("Food and Agriculture Organization of the United Nations", "https://www.fao.org/faostat/", "https://creativecommons.org/licenses/by/4.0/"),
+           "prices": ("World Bank", "https://www.worldbank.org/en/research/commodity-markets", "https://creativecommons.org/licenses/by/4.0/"),
+           "rain": ("NASA Langley Research Center POWER Project", "https://power.larc.nasa.gov/", "https://creativecommons.org/licenses/by/4.0/"),
+           "papers": ("OpenAlex", "https://openalex.org/", "https://creativecommons.org/publicdomain/zero/1.0/")}
+
+
 def dataset_ld(B, url, name, desc, src_name, src_url, licence_url, csv, pulled, coverage, based=None):
     return jsonld({"isBasedOn": based or [src_url], "@context": "https://schema.org", "@type": "Dataset", "name": name, "description": desc, "url": url,
                    "license": licence_url, "isAccessibleForFree": True, "dateModified": pulled, "temporalCoverage": coverage,
@@ -862,7 +870,9 @@ def page_hub(brand):
     body.append(jsonld({"@context": "https://schema.org", "@type": "DataCatalog", "name": "Tropical plantation data", "url": url,
                         "description": "Open data on tropical plantation crops compiled from FAOSTAT, the World Bank, NASA POWER and OpenAlex.",
                         "publisher": {"@type": "Organization", "name": B["co"], "url": B["base"]}, "dateModified": max(a["pulled"], p["pulled"], r["pulled"], s["pulled"]),
-                        "dataset": [{"@type": "Dataset", "name": t, "url": "%s/pages/%s" % (B["base"], H[k])} for k, t, _, _ in cards]}))
+                        "dataset": [{"@type": "Dataset", "name": t, "description": dsc, "url": "%s/pages/%s" % (B["base"], H[k]),
+                                     "license": CAT_SRC[k][2], "isAccessibleForFree": True,
+                                     "creator": {"@type": "Organization", "name": CAT_SRC[k][0], "url": CAT_SRC[k][1]}} for k, t, dsc, _ in cards]}))
     js = """(function(){@@LIB@@
 var T=track('data hub'),QV=quote('data hub'),U='@@URL@@',P,busy,wait=[],a=[],H0=document.getElementById('pd-ho').innerHTML,N0=document.getElementById('pd-hn').textContent,T0=document.title;
 Array.prototype.forEach.call(document.querySelectorAll('.pd-ctry a'),function(l){a.push({t:l.textContent,s:l.dataset.s,k:fold(l.textContent)+' '+(l.dataset.k||''),kind:'country',c:l.dataset.c})});
