@@ -43,8 +43,10 @@ def mha(v):
 def pct(a, b):
     if not a or not b:
         return ""
-    p = (a - b) / b * 100
-    return ("+" if p >= 0 else "-") + ("%.0f%%" % abs(p))
+    p = round((a - b) / b * 100)
+    if p == 0:
+        return "unchanged"
+    return ("+" if p > 0 else "-") + ("%d%%" % abs(p))
 
 def nice_date(iso):
     y, m, d = iso.split("-")
@@ -75,6 +77,7 @@ CSS = """<style>
 .pd th{background:var(--b);color:#fff;text-align:left;padding:11px 12px;font-weight:600;white-space:nowrap}
 .pd td{padding:10px 12px;border-top:1px solid var(--line);vertical-align:middle}
 .pd tr:nth-child(even) td{background:var(--soft)}
+.pd td:first-child{white-space:nowrap}
 .pd .pd-r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .pd .pd-bar{display:block;height:10px;border-radius:5px;background:var(--b);min-width:2px}
 .pd .pd-barcell{width:28%%;min-width:90px}
@@ -427,6 +430,14 @@ def shrink(body):
         body = re.sub(r"(?<![\w-])%s(?![\w-])" % re.escape(nm), short, body)
     return body
 
+US = [("Licence", "License"), ("licence", "license"), ("a tonne", "a metric ton"), ("per tonne", "per metric ton"),
+      ("Millimetres", "Millimeters"), ("millimetres", "millimeters"), ("modelled", "modeled"), ("kilogram", "kilogram")]
+
+def american(body):
+    for a, b in US:
+        body = body.replace(a, b)
+    return body
+
 META = {
     "hub": ("Tropical Plantation Data", "Tropical Plantation Data: Area, Prices, Rainfall, Research", "Open data for tropical plantations: crop area by country, {fert} and commodity prices, rainfall by region and a cover crop research index. Sourced and credited."),
     "area": ("Plantation Area by Country", "Oil Palm, Coconut and Rubber Area by Country (FAOSTAT)", "Harvested area of oil palm, coconut, rubber, cocoa and banana for every producing country, 1961 to the latest year. FAOSTAT figures with a country lookup."),
@@ -445,6 +456,8 @@ if __name__ == "__main__":
         for key, fn in (("hub", page_hub), ("area", page_area), ("prices", page_prices), ("rain", page_rain), ("papers", page_papers)):
             handle, body = fn(brand)
             body = shrink(body)
+            if brand == "kudzu":
+                body = american(body)
             bad = [c for c in ("—", "–") if c in body]
             assert not bad, "dash found in %s %s" % (brand, key)
             with open(os.path.join(out, handle + ".html"), "w", encoding="utf-8") as f:
