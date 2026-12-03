@@ -63,6 +63,8 @@ def gql(shop, tok, query, variables):
 FIND = "query($q: String!) { pages(first: 5, query: $q) { nodes { id handle isPublished body } } }"
 SAVE = "mutation($id: ID!, $page: PageUpdateInput!) { pageUpdate(id: $id, page: $page) { page { id } userErrors { field message } } }"
 READ = "query($id: ID!) { page(id: $id) { body } }"
+MAKE = "mutation($page: PageCreateInput!) { pageCreate(page: $page) { page { id handle templateSuffix isPublished } userErrors { field message } } }"
+CREATE = {x.strip().lower() for x in os.environ.get("CREATE_MISSING", "").split(",") if x.strip()}
 
 def sha(s):
     return hashlib.sha256(s.encode("utf-8")).hexdigest()[:12]
@@ -142,7 +144,22 @@ def run(brand, manifest):
         want = open(os.path.join(ROOT, "site", brand, handle + ".html"), encoding="utf-8").read()
         nodes = [n for n in gql(shop, tok, FIND, {"q": "handle:%s" % handle})["pages"]["nodes"] if n["handle"] == handle]
         if not nodes:
-            print("%s/%s: no page with this handle yet, skipped" % (brand, handle))
+            if brand not in CREATE or DRY:
+                print("%s/%s: no page with this handle yet, skipped" % (brand, handle))
+                continue
+            # First-time set-up only (CREATE_MISSING names the store): the page is created live but
+            # hidden from search engines and sitemaps, and nothing links to it.
+            res = gql(shop, tok, MAKE, {"page": {"title": meta["title"], "handle": handle, "body": want, "isPublished": True, "templateSuffix": "",
+                "metafields": [{"namespace": "seo", "key": "hidden", "type": "number_integer", "value": "1"},
+                               {"namespace": "global", "key": "title_tag", "type": "single_line_text_field", "value": meta["seo_title"]},
+                               {"namespace": "global", "key": "description_tag", "type": "single_line_text_field", "value": meta["seo_description"]}]}})["pageCreate"]
+            if res["userErrors"] or not res["page"]:
+                print("%s/%s: NOT created: %s" % (brand, handle, json.dumps(res["userErrors"])[:300]))
+                bad += 1
+                continue
+            same = canon(gql(shop, tok, READ, {"id": res["page"]["id"]})["page"]["body"]) == canon(want)
+            print("%s/%s: created %s, hidden from search, handle %s, template '%s', body %s" % (brand, handle, res["page"]["id"], res["page"]["handle"], res["page"]["templateSuffix"] or "", "verified" if same else "DIFFERS"))
+            bad += 0 if same and res["page"]["handle"] == handle else 1
             continue
         page = nodes[0]
         state = "published" if page["isPublished"] else "hidden"
