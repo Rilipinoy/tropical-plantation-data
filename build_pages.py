@@ -108,7 +108,7 @@ CSS = """<style>
 </style>"""
 
 def jsonld(obj):
-    return '<script type="application/ld+json">%s</script>' % json.dumps(obj, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    return '<script type="application/ld+json">%s</script>' % json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
 
 def dataset_ld(B, url, name, desc, src_name, src_url, licence_url, csv, pulled, coverage):
     return jsonld({"@context": "https://schema.org", "@type": "Dataset", "name": name, "description": desc, "url": url,
@@ -225,7 +225,7 @@ def page_area(brand):
 function f(v){return Math.round(v).toLocaleString('en-US')}
 function draw(){var cr=D.crops[c.value],ser=cr.countries[s.value];if(!ser)return;var ys=Object.keys(ser).sort(),m=0,i;for(i=0;i<ys.length;i++)m=Math.max(m,ser[ys[i]]);
 var pts=ys.map(function(y,i){return (ys.length>1?i*640/(ys.length-1):0).toFixed(1)+','+(194-ser[y]/(m||1)*188).toFixed(1)}).join(' ');
-p.innerHTML='<svg viewBox="0 0 640 200" role="img" aria-label="Harvested area by year"><polygon points="0,200 '+pts+' 640,200" fill="var(--tint)"/><polyline points="'+pts+'" fill="none" stroke="var(--b)" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>';
+p.innerHTML=`<svg viewBox='0 0 640 200' role=img aria-label='Harvested area by year'><polygon points='-9,209 -9,${pts.split(' ')[0].split(',')[1]} ${pts} 649,${pts.split(' ').pop().split(',')[1]} 649,209' fill=var(--tint) stroke=var(--b) stroke-width=2.5 vector-effect=non-scaling-stroke /></svg>`;
 var a=ys[0],b=ys[ys.length-1];document.getElementById('pd-x0').textContent=a+': '+f(ser[a])+' ha';document.getElementById('pd-x1').textContent=b+': '+f(ser[b])+' ha';
 o.textContent=s.value+' harvested '+f(ser[b])+' hectares of '+cr.name.toLowerCase()+' in '+b+'. Peak: '+f(m)+' hectares.'}
 function fill(){var cr=D.crops[c.value],y=cr.latest_year,ns=Object.keys(cr.countries).sort(function(a,b){return (cr.countries[b][y]||0)-(cr.countries[a][y]||0)});
@@ -331,9 +331,9 @@ def page_rain(brand):
     body.append(faq_ld(qa))
     compact = [[r["place"], r["region"], r["annual_mm"]] + r["rain_mm"] for r in R]
     body.append("""<script>(function(){var R=%s,M=%s,s=document.getElementById('pd-reg'),g=document.getElementById('pd-bars'),o=document.getElementById('pd-out');
-function d(){var r=R[+s.value],v=r.slice(3),m=Math.max.apply(null,v)||1,h='',i,hi=0,lo=0;for(i=0;i<12;i++){var b=v[i]/m*176;h+='<rect x="'+(8+i*53)+'" y="'+(180-b).toFixed(1)+'" width="38" height="'+b.toFixed(1)+'" rx="3" fill="var(--b)"/>';if(v[i]>v[hi])hi=i;if(v[i]<v[lo])lo=i}
+function d(){var r=R[+s.value],v=r.slice(3),m=Math.max.apply(null,v)||1,h='',i,hi=0,lo=0;for(i=0;i<12;i++){var b=v[i]/m*176;h+=`<rect x=${8+i*53} y=${(180-b).toFixed(1)} width=38 height=${b.toFixed(1)} rx=3 fill=var(--b) />`;if(v[i]>v[hi])hi=i;if(v[i]<v[lo])lo=i}
 g.innerHTML=h;o.textContent=r[0]+', '+r[1]+': '+r[2].toLocaleString('en-US')+' mm in an average year. Wettest month '+M[hi]+' ('+v[hi]+' mm), driest '+M[lo]+' ('+v[lo]+' mm).'}
-s.onchange=d;d()})();</script>""" % (json.dumps(compact, ensure_ascii=False, separators=(",", ":")), json.dumps(FULLM)))
+s.onchange=d;d()})();</script>""" % (jsq(compact), jsq(FULLM)))
     return H["rain"], "".join(body)
 
 def page_papers(brand):
@@ -419,6 +419,32 @@ def page_hub(brand):
 NAMES = ["pd-barcell", "pd-scroll", "pd-stats", "pd-cards", "pd-btn2", "pd-chart", "pd-lead", "pd-meta", "pd-stat", "pd-card", "pd-axis",
          "pd-pick", "pd-list", "pd-hide", "pd-nav", "pd-key", "pd-box", "pd-btn", "pd-cta", "pd-bar", "pd-r"]
 
+def jsq(obj):
+    """JSON as a JavaScript literal with single quotes, so the page body carries no double quotes outside JSON-LD."""
+    t = json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
+    assert "'" not in t and "\\" not in t, "quote in data"
+    return t.replace('"', "'")
+
+def transit(body):
+    """One line, no backslashes, double quotes only inside JSON-LD. Keeps the body safe to pass through any API client."""
+    parts = re.split(r"(<script[^>]*>.*?</script>)", body, flags=re.S)
+    out = []
+    for part in parts:
+        if part.startswith("<script type=\"application/ld+json\">"):
+            inner = part[len('<script type="application/ld+json">'):-len("</script>")]
+            assert "</" not in inner
+            part = "<script type='application/ld+json'>" + inner + "</script>"
+        elif part.startswith("<script"):
+            part = part.replace("\n", "")
+            assert '"' not in part, "double quote in script"
+        else:
+            part = re.sub(r'=\"([^\"\']*)\"', r"='\1'", part)
+            part = part.replace('"', "&quot;").replace("\n", "")
+        out.append(part)
+    body = "".join(out)
+    assert "\\" not in body and "\n" not in body
+    return body
+
 def shrink(body):
     """Minify the style block and shorten class names. Ids used by the scripts are left alone."""
     def css(m):
@@ -458,6 +484,7 @@ if __name__ == "__main__":
             body = shrink(body)
             if brand == "kudzu":
                 body = american(body)
+            body = transit(body)
             bad = [c for c in ("—", "–") if c in body]
             assert not bad, "dash found in %s %s" % (brand, key)
             with open(os.path.join(out, handle + ".html"), "w", encoding="utf-8") as f:
