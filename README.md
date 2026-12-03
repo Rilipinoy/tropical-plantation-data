@@ -1,0 +1,34 @@
+# Tropical plantation data
+
+Open figures for people who plan and manage tropical plantations, compiled from public sources and refreshed on a schedule.
+Maintained by Kudzu Seeds Trading (Philippines) and its sister company Chemiseed Sdn. Bhd. (Malaysia).
+
+| File | What it holds | Source | Licence |
+| --- | --- | --- | --- |
+| `data/fao_area.csv` | Harvested area of oil palm, coconut, natural rubber, cocoa and banana by country, 1961 to the latest year | FAO. FAOSTAT: Crops and livestock products. https://www.fao.org/faostat/en/#data/QCL | CC BY 4.0 |
+| `data/prices.csv` | Monthly world prices for urea, DAP, TSP, potash, palm oil, coconut oil and rubber since 1990 | World Bank Commodity Price Data (The Pink Sheet). https://www.worldbank.org/en/research/commodity-markets | CC BY 4.0 |
+| `data/rainfall.csv` | Average monthly rainfall and mean temperature for plantation regions | NASA Langley Research Center (LaRC) POWER Project. https://power.larc.nasa.gov/ | CC BY 4.0 |
+| `data/papers.csv` | Recent journal articles on five tropical legume cover crops | OpenAlex. https://openalex.org/ | CC0 |
+
+Each CSV has a JSON twin with the same figures plus the pull date.
+
+## Where it is published
+
+- https://www.kudzuseeds.com/pages/plantation-data
+- https://chemiseed.com/pages/plantation-data
+
+## How it works
+
+`fetch.py` pulls the four sources and writes `data/`. It stops without saving if a figure that should be stable moves more than a set limit, so a broken source cannot overwrite good data.
+`build_pages.py` turns the data into the page bodies in `site/`. A scheduled workflow runs both on the 6th of every month.
+
+## Reuse
+
+You may reuse these tables under the licences above. Credit the original source named for each file. A link back to one of the pages above is appreciated.
+
+## Notes on the figures
+
+- FAOSTAT "area harvested" leaves out young plantings that are not yet bearing, and some country figures are FAO estimates.
+- World Bank prices are world reference prices in nominal US dollars, not farm-gate prices.
+- NASA POWER rainfall is a model grid of about 50 km read at the named town, not a rain gauge record.
+- The research index is a search of titles and abstracts. Inclusion is not an endorsement.
