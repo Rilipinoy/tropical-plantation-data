@@ -359,9 +359,11 @@ def made(B, source, why):
 
 # The search box follows the W3C combobox pattern (list autocomplete, manual selection): arrow keys move, Enter picks, Escape closes.
 # Scripts here use single quotes only and no backslashes, because transit() keeps the page body free of both.
+# ga(): on Chemiseed (form marked data-gt=1) page-level gtag events reach Google Ads but not GA4, so each event is also put on the
+# data layer as pd_event for Tag Manager to forward. On Kudzu the gtag call reaches GA4 directly.
 LIB = """function fold(s){return String(s||'').normalize('NFD').split('').filter(function(c){var k=c.charCodeAt(0);return k<768||k>879}).join('').toLowerCase().replace(/đ/g,'d').replace(/[^a-z0-9]+/g,' ').trim()}
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
-function ga(n,p){var t=0;(function w(){if(window.gtag){window.gtag('event',n,p)}else if(t++<40){setTimeout(w,500)}})()}
+function ga(n,p){var t=0,f=document.getElementById('contact_form');if(f&&f.dataset.gt=='1'&&n!='generate_lead'){(window.dataLayer=window.dataLayer||[]).push({event:'pd_event',pd_name:n,data_page:p.data_page||'',data_action:p.data_action||'',data_label:p.data_label||'',search_term:p.search_term||''})}(function w(){if(window.gtag){window.gtag('event',n,p)}else if(t++<40){setTimeout(w,500)}})()}
 function finder(o){var q=document.getElementById('pd-q'),lb=document.getElementById('pd-q-lb'),st=document.getElementById('pd-q-st'),x=document.getElementById('pd-q-x'),items=[],shown=[],act=-1,miss,ready=0,hint=st.textContent;
 function close(){lb.hidden=true;q.setAttribute('aria-expanded','false');q.removeAttribute('aria-activedescendant');act=-1}
 function mark(i){var k=lb.children,j;for(j=0;j<k.length;j++){k[j].setAttribute('aria-selected',j==i?'true':'false')}act=i;if(k[i]){q.setAttribute('aria-activedescendant',k[i].id);k[i].scrollIntoView({block:'nearest'})}}

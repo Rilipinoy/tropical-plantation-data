@@ -66,6 +66,9 @@ READ = "query($id: ID!) { page(id: $id) { body } }"
 MAKE = "mutation($page: PageCreateInput!) { pageCreate(page: $page) { page { id handle templateSuffix isPublished } userErrors { field message } } }"
 CREATE = {x.strip().lower() for x in os.environ.get("CREATE_MISSING", "").split(",") if x.strip()}
 LINK = {x.strip().lower() for x in os.environ.get("LINK_TOOLS", "").split(",") if x.strip()}
+PUBLIC = {x.strip().lower() for x in os.environ.get("GO_PUBLIC", "").split(",") if x.strip()}
+BLOCK = "query($id: ID!) { page(id: $id) { metafield(namespace: \"seo\", key: \"hidden\") { value } } }"
+UNBLOCK = "mutation($m: [MetafieldIdentifierInput!]!) { metafieldsDelete(metafields: $m) { deletedMetafields { key } userErrors { field message } } }"
 FERT = {"kudzu": "fertilizer", "chemiseed": "fertiliser"}
 BASE = {"kudzu": "https://kudzuseeds.com", "chemiseed": "https://chemiseed.com"}
 
@@ -202,6 +205,15 @@ def run(brand, manifest):
             bad += 0 if same and res["page"]["handle"] == handle else 1
             continue
         page = nodes[0]
+        if brand in PUBLIC and not DRY:
+            # Going public (GO_PUBLIC names the store): take away the search-engine block that first-time set-up puts on the page.
+            if gql(shop, tok, BLOCK, {"id": page["id"]})["page"]["metafield"]:
+                res = gql(shop, tok, UNBLOCK, {"m": [{"ownerId": page["id"], "namespace": "seo", "key": "hidden"}]})["metafieldsDelete"]
+                left = gql(shop, tok, BLOCK, {"id": page["id"]})["page"]["metafield"]
+                print("%s/%s: search block %s" % (brand, handle, "removed" if not left and not res["userErrors"] else "NOT removed: %s" % json.dumps(res["userErrors"])[:200]))
+                bad += 1 if left else 0
+            else:
+                print("%s/%s: no search block on the page" % (brand, handle))
         state = "published" if page["isPublished"] else "hidden"
         target = canon(want)
         if canon(page["body"]) == target:
