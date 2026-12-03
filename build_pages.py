@@ -79,13 +79,13 @@ CSS = """<style>
 .pd tr:nth-child(even) td{background:var(--soft)}
 .pd td:first-child{white-space:nowrap}
 .pd .pd-r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-.pd .pd-bar{display:block;height:10px;border-radius:5px;background:var(--b);min-width:2px}
+.pd .pd-bar{display:block;height:10px;border-radius:2px;background:var(--b);min-width:2px}
 .pd .pd-barcell{width:28%%;min-width:90px}
 .pd svg{display:block;width:100%%;height:auto}
 .pd .pd-chart{border:1px solid var(--line);border-radius:12px;padding:14px;margin:14px 0;background:#fff}
 .pd .pd-axis{display:flex;justify-content:space-between;font-size:14px;color:var(--mut);margin-top:4px}
 .pd .pd-key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;margin:0 0 8px;padding:0;list-style:none}
-.pd .pd-key i{display:inline-block;width:14px;height:4px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.pd .pd-key i{display:inline-block;width:14px;height:4px;border-radius:0;margin-right:6px;vertical-align:middle}
 .pd .pd-pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:12px 0}
 .pd label{display:block;font-weight:600;font-size:16px}
 .pd select{display:block;width:100%%;min-height:48px;margin-top:4px;padding:8px 12px;font-size:16px;border:1px solid #94a3b8;border-radius:8px;background:#fff;color:var(--ink)}
