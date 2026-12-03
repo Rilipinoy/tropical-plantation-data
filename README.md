@@ -20,7 +20,8 @@ Each CSV has a JSON twin with the same figures plus the pull date.
 ## How it works
 
 `fetch.py` pulls the four sources and writes `data/`. It stops without saving if a figure that should be stable moves more than a set limit, so a broken source cannot overwrite good data.
-`build_pages.py` turns the data into the page bodies in `site/`. A scheduled workflow runs both on the 6th of every month.
+`build_pages.py` turns the data into the page bodies in `site/`. A scheduled workflow runs both on the 6th of every month, and again whenever `build_pages.py`, `fetch.py`, `push_shopify.py` or `regions.json` changes on `main`.
+`build_pages.py` also writes `data/country_profiles.json`, the small file behind the country profile block on the hub page.
 
 ## Which places are in the rainfall file
 
