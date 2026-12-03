@@ -452,7 +452,7 @@ def shrink(body):
         return "<style>" + c.replace(";}", "}").strip() + "</style>"
     body = re.sub(r"<style>(.*?)</style>", css, body, flags=re.S)
     for i, nm in enumerate(NAMES):
-        short = "p" + chr(97 + i)
+        short = "q" + chr(97 + i)
         body = re.sub(r"(?<![\w-])%s(?![\w-])" % re.escape(nm), short, body)
     return body
 
