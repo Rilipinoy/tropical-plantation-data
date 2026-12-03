@@ -77,7 +77,7 @@ CSS = """<style>
 .pd th{background:var(--b);color:#fff;text-align:left;padding:11px 12px;font-weight:600;white-space:nowrap}
 .pd td{padding:10px 12px;border-top:1px solid var(--line);vertical-align:middle}
 .pd tr:nth-child(even) td{background:var(--soft)}
-.pd td:first-child{white-space:nowrap}
+.pd .pd-lock td:first-child{white-space:nowrap}
 .pd .pd-r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .pd .pd-bar{display:block;height:10px;border-radius:2px;background:var(--b);min-width:2px}
 .pd .pd-barcell{width:28%%;min-width:90px}
@@ -137,7 +137,7 @@ CSS = """<style>
 .pd details>.pd-scroll{border:0;border-top:1px solid var(--line);border-radius:0 0 12px 12px;margin:0}
 .pd .pd-pt td:nth-child(n+2),.pd .pd-pt th:nth-child(n+2){text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .pd .pd-pt td span{display:block;font-size:14px;color:var(--mut);white-space:normal}
-.pd td .pd-n{display:inline-block;min-width:1.9em;color:var(--mut);font-variant-numeric:tabular-nums}
+.pd td .pd-n{display:inline-block;min-width:2em;color:var(--mut);font-variant-numeric:tabular-nums}
 .pd th button{all:unset;display:inline-flex;align-items:center;gap:6px;min-height:28px;cursor:pointer}
 .pd th button::after{content:'';border:4px solid transparent;border-top-color:currentColor;margin-top:4px;opacity:.55}
 .pd th[aria-sort=descending] button::after{opacity:1}
