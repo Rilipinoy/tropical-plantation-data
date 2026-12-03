@@ -77,7 +77,6 @@ CSS = """<style>
 .pd th{background:var(--b);color:#fff;text-align:left;padding:11px 12px;font-weight:600;white-space:nowrap}
 .pd td{padding:10px 12px;border-top:1px solid var(--line);vertical-align:middle}
 .pd tr:nth-child(even) td{background:var(--soft)}
-.pd .pd-lock td:first-child{white-space:nowrap}
 .pd .pd-r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .pd .pd-bar{display:block;height:10px;border-radius:2px;background:var(--b);min-width:2px}
 .pd .pd-barcell{width:28%%;min-width:90px}
@@ -148,7 +147,7 @@ CSS = """<style>
 .pd.pd .pd-ctry li{margin:0!important;padding:0!important;break-inside:avoid}
 .pd .pd-ctry a{display:flex;align-items:center;min-height:44px}
 @media(max-width:599px){.pd .pd-nav{flex-wrap:nowrap;overflow-x:auto;margin-right:-12px;padding:0 12px 4px 0;scrollbar-width:none}.pd .pd-nav a{white-space:nowrap}.pd .pd-stats{grid-template-columns:1fr 1fr}.pd td:first-child{white-space:normal}
-.pd .pd-lock td:first-child,.pd .pd-lock th:first-child{position:sticky;left:0;z-index:1}.pd.pd.pd .pd-lock td:first-child{background:#fff!important;box-shadow:1px 0 0 var(--line);white-space:nowrap}
+.pd .pd-lock td:first-child,.pd .pd-lock th:first-child{position:sticky;left:0;z-index:1}.pd.pd.pd .pd-lock td:first-child{background:#fff!important;box-shadow:1px 0 0 var(--line)}.pd.pd th,.pd.pd .pd-pt th{white-space:normal}
 .pd .pd-pl td:nth-child(3),.pd .pd-pl th:nth-child(3),.pd .pd-pl td:nth-child(4),.pd .pd-pl th:nth-child(4),.pd .pd-pl td:nth-child(6),.pd .pd-pl th:nth-child(6){display:none}
 .pd p.pd-swipe{display:block}.pd .pd-wide{display:none}.pd .pd-find,.pd .pd-res{padding:14px}.pd.pd .pd-res .pd-chips{flex-wrap:nowrap;overflow-x:auto;margin-right:-14px!important;padding:0 14px 6px 0!important}}
 @media(min-width:600px){.pd .pd-res2{display:grid;grid-template-columns:5fr 6fr;gap:20px;align-items:start}.pd .pd-res2>:first-child{order:2}.pd .pd-res2 .pd-chart{margin:0}}
@@ -470,7 +469,7 @@ def page_prices(brand):
     body.append('<div class="pd-chart"><ul class="pd-key"><li><svg viewBox="0 0 14 4" width="14" height="4" aria-hidden="true"><rect width="14" height="4" fill="%s"/></svg>Palm oil</li><li><svg viewBox="0 0 14 4" width="14" height="4" aria-hidden="true"><rect width="14" height="4" fill="#d97706"/></svg>Coconut oil</li></ul>%s%s</div>' % (B["b"], svg, axis))
     trs = ""
     for r in reversed(rows[-12:]):
-        trs += "<tr><td>%s %s</td>%s</tr>" % (MONTHS[int(r["month"][5:]) - 1], r["month"][:4],
+        trs += "<tr><td>%s&nbsp;%s</td>%s</tr>" % (MONTHS[int(r["month"][5:]) - 1], r["month"][:4],
                                              "".join('<td class="pd-r">%s</td>' % (fmt(k, r[k]) if r[k] is not None else "") for k, _, _ in ser))
     body.append('<h2 id="table">Monthly prices, last 12 months</h2><p>US dollars a tonne, except rubber in US dollars a kilogram. Nominal prices.</p><p class="pd-swipe">Swipe the table sideways to see every column.</p>'
                 '<div class="pd-scroll"><table class="pd-lock"><thead><tr><th>Month</th>%s</tr></thead><tbody>%s</tbody></table></div>'
