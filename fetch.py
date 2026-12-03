@@ -53,7 +53,7 @@ def fao():
     z = zipfile.ZipFile(io.BytesIO(raw))
     name = [n for n in z.namelist() if n.endswith("(Normalized).csv")][0]
     out = {c: {"name": CROP_NAMES[c], "world": {}, "countries": {}} for c in CROPS.values()}
-    flags = {}
+    flags, codes = {}, {}
     with z.open(name) as fh:
         rd = csv.DictReader(io.TextIOWrapper(fh, encoding="utf-8", errors="replace"))
         for r in rd:
@@ -71,6 +71,7 @@ def fao():
             elif code < 5000 and code != 351:  # 351 is the China aggregate
                 c = crop["countries"].setdefault(r["Area"], {})
                 c[year] = round(v)
+                codes[r["Area"]] = (r.get("Area Code (M49)") or "").strip("'").zfill(3)
                 flags[(CROPS[r["Item Code"]], r["Area"], year)] = (r.get("Flag") or "").strip()
     old = read_json("fao_area.json")
     for key, crop in out.items():
@@ -84,7 +85,9 @@ def fao():
     write_json("fao_area.json", {"source": "FAO. FAOSTAT: Crops and livestock products.", "licence": "CC BY 4.0",
         "url": "https://www.fao.org/faostat/en/#data/QCL", "element": "Area harvested (hectares)",
         "flag_key": {"A": "Official figure", "E": "Estimated value", "I": "Value imputed by a receiving agency", "X": "Figure from external organization"},
-        "flags_note": "FAO flags, given for each country's latest_year figure", "pulled": TODAY, "crops": out})
+        "flags_note": "FAO flags, given for each country's latest_year figure",
+        "m49": {k: codes[k] for k in sorted({n for c in out.values() for n in c["countries"]})},
+        "m49_note": "UN M49 area code for each country name, as given by FAO", "pulled": TODAY, "crops": out})
     with open(os.path.join(DATA, "fao_area.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["crop", "country", "year", "area_harvested_ha", "fao_flag"])
@@ -148,30 +151,74 @@ def prices():
 MONTHS = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"]
 DAYS = [31, 28.25, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
 
+def rain_key(rg):
+    return "%.2f,%.2f" % (rg["lat"], rg["lon"])
+
+def rain_point(rg):
+    u = ("https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=PRECTOTCORR,T2M"
+         "&community=AG&longitude=%s&latitude=%s&format=JSON" % (rg["lon"], rg["lat"]))
+    d = json.loads(get(u, timeout=120, tries=4))
+    p = d["properties"]["parameter"]
+    mm = [round(p["PRECTOTCORR"][m] * DAYS[i]) for i, m in enumerate(MONTHS)]
+    if min(mm) < 0 or sum(mm) > 12000:
+        raise ValueError("impossible rainfall value")
+    time.sleep(0.4)
+    return {"rain_mm": mm, "temp_c": round(p["T2M"]["ANN"], 1), "period": d["header"]["range"]}
+
 def rain():
+    """Climatology changes only when NASA re-issues it, so points are fetched once and kept in
+    data/rainfall_cache.json. Delete that file to pull everything again."""
+    from concurrent.futures import ThreadPoolExecutor
     with open(os.path.join(HERE, "regions.json"), encoding="utf-8") as f:
         regions = json.load(f)
-    out, period = [], ""
+    cache = read_json("rainfall_cache.json") or {}
+    todo = [rg for rg in regions if rain_key(rg) not in cache]
+    failed = []
+    def work(rg):
+        try:
+            return rain_key(rg), rain_point(rg)
+        except BaseException as err:
+            return rain_key(rg), None
+    if todo:
+        with ThreadPoolExecutor(4) as ex:
+            for n, (k, v) in enumerate(ex.map(work, todo), 1):
+                if v:
+                    cache[k] = v
+                else:
+                    failed.append(k)
+                if n % 40 == 0:
+                    write_json("rainfall_cache.json", cache)
+                    print("rain", n, "of", len(todo), "failed", len(failed), flush=True)
+        write_json("rainfall_cache.json", cache)
+    if len(failed) > max(5, len(regions) * 0.03):
+        sys.exit("STOP NASA POWER failed for %d of %d points" % (len(failed), len(regions)))
+    out, periods = [], {}
     for rg in regions:
-        u = ("https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=PRECTOTCORR,T2M"
-             "&community=AG&longitude=%s&latitude=%s&format=JSON" % (rg["lon"], rg["lat"]))
-        d = json.loads(get(u))
-        p = d["properties"]["parameter"]
-        period = d["header"]["range"]
-        mm = [round(p["PRECTOTCORR"][m] * DAYS[i]) for i, m in enumerate(MONTHS)]
-        if min(mm) < 0 or sum(mm) > 12000:
-            sys.exit("STOP NASA POWER returned an impossible rainfall value for %s" % rg["region"])
-        out.append(dict(rg, rain_mm=mm, annual_mm=sum(mm), temp_c=round(p["T2M"]["ANN"], 1)))
-        time.sleep(1)
+        c = cache.get(rain_key(rg))
+        if not c:
+            continue
+        periods[c["period"]] = periods.get(c["period"], 0) + 1
+        out.append(dict(rg, rain_mm=c["rain_mm"], annual_mm=sum(c["rain_mm"]), temp_c=c["temp_c"]))
+    period = max(periods, key=periods.get)
     write_json("rainfall.json", {"source": "NASA Langley Research Center POWER Project", "licence": "CC BY 4.0",
         "url": "https://power.larc.nasa.gov/", "period": period, "note": "Model grid of about 50 km; point values, not station records.",
+        "places": "Place names and coordinates: GeoNames (CC BY 4.0), national capitals and first-order administrative seats within the tropics, up to 12 per country, plus selected plantation regions.",
         "pulled": TODAY, "regions": out})
+    # A small file for the search box on the page: countries, then places with their twelve monthly values.
+    names = []
+    for r in out:
+        if not names or names[-1][0] != r["cc"]:
+            names.append([r["cc"], r["country"], r["group"]])
+    idx = {c[0]: i for i, c in enumerate(names)}
+    write_json("rain_lookup.json", {"pulled": TODAY, "period": period, "countries": names,
+        "fields": ["country index", "place", "region", "plain spelling", "mean temp C", "selected plantation region", "12 monthly mm"],
+        "places": [[idx[r["cc"]], r["place"], r["region"], r.get("ascii", ""), r["temp_c"], 1 if r.get("featured") else 0] + r["rain_mm"] for r in out]})
     with open(os.path.join(DATA, "rainfall.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["country", "region", "place", "lat", "lon"] + [m.title() for m in MONTHS] + ["annual_mm", "mean_temp_c"])
+        w.writerow(["country", "country_code", "group", "region", "place", "lat", "lon", "selected_plantation_region"] + [m.title() for m in MONTHS] + ["annual_mm", "mean_temp_c"])
         for r in out:
-            w.writerow([r["country"], r["region"], r["place"], r["lat"], r["lon"]] + r["rain_mm"] + [r["annual_mm"], r["temp_c"]])
-    print("rain ok", len(out), period)
+            w.writerow([r["country"], r["cc"], r["group"], r["region"], r["place"], r["lat"], r["lon"], "yes" if r.get("featured") else ""] + r["rain_mm"] + [r["annual_mm"], r["temp_c"]])
+    print("rain ok", len(out), "of", len(regions), "points;", len({r["cc"] for r in out}), "countries; skipped", len(failed), period)
 
 # ---------------------------------------------------------------- OpenAlex
 SPECIES = [

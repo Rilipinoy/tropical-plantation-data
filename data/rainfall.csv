@@ -1,43 +1,954 @@
-country,region,place,lat,lon,Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec,annual_mm,mean_temp_c
-Malaysia,Johor,Kluang,2.03,103.32,200,102,159,183,186,163,181,193,165,211,266,292,2301,26.6
-Malaysia,Pahang,Jerantut,3.94,102.36,260,140,181,202,193,152,163,181,200,281,338,479,2770,25.7
-Malaysia,Perak,Teluk Intan,4.02,101.02,223,144,197,236,189,137,151,166,202,290,320,309,2564,25.4
-Malaysia,Sabah,Lahad Datu,5.03,118.33,305,199,198,160,175,195,216,223,182,226,237,303,2619,25.6
-Malaysia,Sarawak,Miri,4.4,113.99,347,156,153,187,202,222,216,211,214,294,312,377,2891,27.9
-Indonesia,Riau,Pekanbaru,0.51,101.45,224,162,272,289,213,169,164,184,236,292,351,307,2863,26.0
-Indonesia,North Sumatra,Medan,3.59,98.67,149,90,142,137,200,137,168,199,261,310,232,250,2275,25.8
-Indonesia,Central Kalimantan,Pangkalan Bun,-2.68,111.62,217,230,277,302,219,190,133,103,121,203,308,325,2628,26.8
-Indonesia,West Kalimantan,Pontianak,-0.03,109.34,321,251,235,285,276,228,218,170,204,355,392,376,3311,26.2
-Indonesia,East Kalimantan,Samarinda,-0.5,117.15,224,189,238,247,238,208,177,127,151,171,226,254,2450,25.6
-Brunei,Belait,Kuala Belait,4.58,114.19,334,164,163,210,226,235,225,214,228,299,319,359,2976,26.4
-Philippines,Davao Region,Davao City,7.07,125.61,204,132,122,117,179,218,204,193,188,241,155,172,2125,27.6
-Philippines,Zamboanga Peninsula,Zamboanga City,6.92,122.08,99,74,81,88,135,178,190,159,181,208,135,110,1638,27.5
-Philippines,Northern Mindanao,Cagayan de Oro,8.45,124.63,157,98,76,70,157,258,257,206,232,238,173,173,2095,27.1
-Philippines,Caraga,Butuan,8.95,125.54,572,390,272,195,189,235,201,180,180,226,338,445,3423,25.0
-Philippines,Bicol Region,Legazpi,13.14,123.74,312,199,175,103,182,205,266,207,263,297,344,478,3031,26.6
-Philippines,CALABARZON,Lucena,13.94,121.61,158,148,119,99,162,235,268,218,264,345,370,417,2803,27.1
-Philippines,Eastern Visayas,Tacloban,11.24,125.0,428,286,226,132,158,223,228,169,200,255,314,447,3066,26.7
-Philippines,Palawan,Puerto Princesa,9.74,118.74,67,34,37,56,126,204,216,208,194,209,182,153,1686,27.8
-Thailand,Surat Thani,Surat Thani,9.14,99.33,123,31,110,104,217,221,223,216,264,276,320,224,2329,26.5
-Thailand,Krabi,Krabi,8.09,98.91,93,25,106,130,237,259,243,277,326,317,232,139,2384,27.1
-Vietnam,Binh Phuoc,Dong Xoai,11.53,106.88,9,5,11,39,145,198,195,190,178,186,89,28,1273,27.4
-Cambodia,Kampong Cham,Kampong Cham,12.0,105.46,10,6,18,46,125,184,152,150,161,167,83,23,1125,28.3
-Papua New Guinea,West New Britain,Kimbe,-5.55,150.14,321,272,314,196,151,158,173,140,150,145,171,193,2384,26.7
-India,Kerala,Kottayam,9.59,76.52,16,33,67,146,302,475,410,336,302,377,199,46,2709,27.8
-India,Karnataka,Mangaluru,12.91,74.86,2,3,19,47,182,883,972,764,399,249,82,13,3615,26.7
-India,Andhra Pradesh,Eluru,16.71,81.1,5,10,9,21,52,140,194,182,186,220,77,23,1119,27.9
-Sri Lanka,North Western,Kurunegala,7.49,80.36,116,89,96,154,133,73,62,70,101,228,279,243,1644,25.1
-Nigeria,Edo,Benin City,6.34,5.63,14,35,72,139,168,236,238,225,301,208,73,19,1728,25.4
-Nigeria,Cross River,Calabar,4.98,8.34,35,79,147,198,233,371,425,486,459,319,157,21,2930,25.9
-Ghana,Western,Takoradi,4.9,-1.76,36,60,121,160,237,269,120,54,110,177,98,44,1486,26.2
-Cote d'Ivoire,Sud-Comoe,Aboisso,5.47,-3.21,27,66,139,166,210,278,114,53,116,207,112,48,1536,26.1
-Cameroon,Southwest,Limbe,4.02,9.21,32,76,149,194,208,330,366,393,381,249,147,28,2553,25.8
-Liberia,Grand Bassa,Buchanan,5.88,-10.05,22,47,80,105,161,252,181,255,236,229,120,59,1747,26.2
-Colombia,Meta,Villavicencio,4.14,-73.63,44,66,165,297,344,282,251,201,167,259,231,131,2438,19.0
-Colombia,Cesar,Aguachica,8.31,-73.61,30,35,70,104,122,87,93,98,100,138,128,63,1068,26.8
-Ecuador,Esmeraldas,Quininde,0.33,-79.47,210,214,239,227,158,78,32,20,34,50,52,102,1416,25.1
-Honduras,Atlantida,La Ceiba,15.76,-86.79,207,123,90,52,101,164,152,155,179,305,322,219,2069,26.3
-Guatemala,Peten,Sayaxche,16.53,-90.19,93,58,51,46,145,269,189,242,307,257,153,110,1920,25.2
-Costa Rica,Puntarenas,Quepos,9.43,-84.16,51,29,39,108,277,265,281,268,294,337,235,104,2288,26.2
-Mexico,Chiapas,Palenque,17.51,-91.98,123,77,55,65,146,289,183,273,344,307,180,109,2151,25.3
-Brazil,Para,Tailandia,-2.95,-48.95,296,325,365,337,226,99,63,44,40,51,92,185,2123,26.7
+country,country_code,group,region,place,lat,lon,selected_plantation_region,Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec,annual_mm,mean_temp_c
+Algeria,DZ,Africa,In Guezzam,In Guezzam,19.57,5.77,,0,0,0,0,1,3,8,19,5,1,0,0,37,28.1
+Algeria,DZ,Africa,Tamanrasset,Tamanghasset,22.79,5.52,,2,2,7,1,4,10,22,61,17,11,2,2,141,20.1
+Angola,AO,Africa,Luanda,Luanda,-8.84,13.23,,25,38,68,79,24,1,0,2,5,16,37,29,324,25.6
+Angola,AO,Africa,Benguela,Benguela,-12.58,13.4,,39,43,66,50,2,1,0,3,8,19,49,27,307,24.3
+Angola,AO,Africa,Bíe,Cuíto,-12.38,16.93,,170,166,231,61,9,1,0,2,24,63,167,168,1062,19.7
+Angola,AO,Africa,Cabinda,Cabinda,-5.56,12.19,,131,132,156,140,97,4,0,3,17,101,165,138,1084,25.6
+Angola,AO,Africa,Cubango,Menongue,-14.66,17.69,,165,151,171,38,4,0,0,1,5,41,140,154,870,21.4
+Angola,AO,Africa,Huambo,Huambo,-12.78,15.74,,182,174,287,76,7,0,0,4,21,86,245,192,1274,19.3
+Angola,AO,Africa,Huíla,Lubango,-14.92,13.49,,131,137,207,49,6,0,0,1,4,38,166,120,859,20.9
+Angola,AO,Africa,Lunda Sul,Saurimo,-9.66,20.39,,148,147,154,75,8,2,0,8,41,104,155,171,1013,23.5
+Angola,AO,Africa,Malanje,Malanje,-9.54,16.34,,91,101,137,95,15,2,0,4,31,109,164,123,872,23.1
+Angola,AO,Africa,Moxico,Luena,-11.78,19.92,,167,167,196,45,4,0,1,2,14,58,136,183,973,21.9
+Angola,AO,Africa,Namibe,Mossamedes,-15.2,12.15,,36,32,65,9,1,0,3,8,8,5,12,15,194,21.4
+Angola,AO,Africa,Uíge,Uíge,-7.61,15.06,,121,127,164,157,64,5,1,14,52,131,198,152,1186,23.2
+Benin,BJ,Africa,Ouémé,Porto-Novo,6.5,2.6,,20,32,78,119,174,216,165,93,198,172,55,20,1342,26.4
+Benin,BJ,Africa,Alibori,Kandi,11.13,2.94,,0,1,8,32,89,133,192,273,187,57,2,0,974,27.2
+Benin,BJ,Africa,Atakora,Natitingou,10.3,1.38,,1,5,15,78,133,193,263,304,235,100,8,0,1335,26.0
+Benin,BJ,Africa,Atlantique,Allada,6.67,2.15,,16,32,83,112,159,185,143,84,161,143,39,16,1173,26.6
+Benin,BJ,Africa,Borgou,Parakou,9.34,2.63,,5,9,33,76,116,140,176,210,206,112,11,2,1096,26.3
+Benin,BJ,Africa,Collines,Dassa-Zoumè,7.75,2.18,,16,21,57,112,146,185,236,202,257,153,18,6,1409,26.0
+Benin,BJ,Africa,Donga,Djougou,9.71,1.67,,5,9,35,89,126,147,200,218,210,120,10,2,1171,26.1
+Benin,BJ,Africa,Mono,Lokossa,6.64,1.72,,16,32,83,112,159,185,143,84,161,143,39,16,1173,26.6
+Benin,BJ,Africa,Zou,Abomey,7.18,1.99,,15,29,73,102,141,174,175,124,194,142,32,14,1215,26.3
+Botswana,BW,Africa,Central,Serowe,-22.39,26.71,,96,83,61,30,7,21,2,1,13,41,72,97,524,21.6
+Botswana,BW,Africa,Chobe,Kasane,-17.8,25.16,,160,130,100,38,2,4,0,0,3,11,70,153,671,23.5
+Botswana,BW,Africa,City of Francistown,Francistown,-21.17,27.51,,100,89,61,22,4,4,1,0,8,25,68,102,484,22.0
+Botswana,BW,Africa,Ghanzi,Ghanzi,-21.7,21.65,,106,93,70,31,2,3,0,0,1,13,50,82,451,22.8
+Botswana,BW,Africa,North-West,Maun,-19.98,23.42,,124,106,80,28,3,3,0,1,2,17,48,104,516,24.2
+Burkina Faso,BF,Africa,Centre,Ouagadougou,12.37,-1.53,,1,1,3,26,63,107,178,245,147,45,1,0,817,27.6
+Burkina Faso,BF,Africa,Boucle du Mouhoun,Dédougou,12.46,-3.46,,1,1,4,28,62,114,198,270,154,45,2,0,879,28.2
+Burkina Faso,BF,Africa,Cascades Region,Banfora,10.64,-4.75,,2,8,21,64,111,162,239,291,222,85,8,0,1213,27.1
+Burkina Faso,BF,Africa,Centre-Est,Tenkodogo,11.78,-0.37,,1,2,5,32,66,98,165,234,152,50,1,0,806,27.6
+Burkina Faso,BF,Africa,Centre-Nord,Kaya,13.09,-1.08,,1,1,2,16,47,110,183,250,135,37,0,0,782,27.7
+Burkina Faso,BF,Africa,Centre-Ouest,Koudougou,12.25,-2.37,,1,1,4,34,65,112,201,271,160,48,2,0,899,27.9
+Burkina Faso,BF,Africa,Centre-Sud,Manga,11.66,-1.07,,1,3,6,47,74,102,187,245,171,56,2,0,894,27.7
+Burkina Faso,BF,Africa,Est,Fada N'gourma,12.06,0.36,,0,3,7,30,69,106,161,229,142,58,2,0,807,27.9
+Burkina Faso,BF,Africa,Hauts-Bassins,Bobo-Dioulasso,11.18,-4.29,,1,6,15,55,104,150,229,278,199,72,5,0,1114,27.1
+Burkina Faso,BF,Africa,Nord,Ouahigouya,13.58,-2.42,,1,0,1,10,33,100,184,251,128,30,1,0,739,28.1
+Burkina Faso,BF,Africa,Sahel,Dori,14.03,-0.03,,0,1,1,5,17,73,132,200,82,19,0,0,530,28.6
+Burundi,BI,Africa,Gitega,Gitega,-3.43,29.92,,171,137,182,170,74,16,9,22,40,99,240,178,1338,19.0
+Burundi,BI,Africa,Bujumbura Mairie,Bujumbura,-3.38,29.36,,202,168,219,213,94,29,15,42,94,172,341,219,1808,21.1
+Burundi,BI,Africa,Cankuzo,Cankuzo,-3.22,30.55,,139,117,167,163,75,21,11,27,49,107,217,155,1248,20.5
+Burundi,BI,Africa,Cibitoke,Cibitoke,-2.89,29.12,,158,132,184,175,83,34,19,49,94,157,284,175,1544,20.6
+Burundi,BI,Africa,Kirundo,Kirundo,-2.58,30.1,,119,107,154,170,101,36,20,42,74,124,191,131,1269,20.5
+Burundi,BI,Africa,Makamba,Makamba,-4.13,29.8,,178,137,169,150,59,9,6,13,26,76,209,177,1209,20.8
+Burundi,BI,Africa,Ngozi,Ngozi,-2.91,29.83,,145,120,169,168,78,23,13,30,56,114,230,159,1305,19.6
+Burundi,BI,Africa,Rumonge,Rumonge,-3.97,29.44,,203,168,209,214,92,20,10,28,74,143,288,204,1653,23.4
+Burundi,BI,Africa,Ruyigi,Ruyigi,-3.48,30.25,,171,137,182,170,74,16,9,22,40,99,240,178,1338,19.0
+Cabo Verde,CV,Africa,Praia,Praia,14.93,-23.51,,22,20,8,5,4,4,12,56,82,45,37,30,325,24.4
+Cabo Verde,CV,Africa,Boa Vista,Sal Rei,16.18,-22.92,,21,21,8,4,4,3,8,38,58,33,31,27,256,23.9
+Cabo Verde,CV,Africa,Maio,Vila do Maio,15.14,-23.21,,25,17,11,4,3,4,13,59,85,49,36,29,335,24.3
+Cabo Verde,CV,Africa,Sal,Espargos,16.76,-22.94,,24,23,8,8,5,4,7,30,44,23,27,42,245,23.4
+Cabo Verde,CV,Africa,São Filipe,São Filipe,14.9,-24.5,,23,29,11,8,6,5,13,55,82,46,47,41,366,24.1
+Cabo Verde,CV,Africa,São Vicente,Mindelo,16.89,-24.98,,41,37,19,14,7,7,9,28,46,27,37,50,322,23.3
+Cabo Verde,CV,Africa,Tarrafal,Tarrafal,15.28,-23.75,,20,20,7,4,3,4,10,46,69,43,38,28,292,24.1
+Cabo Verde,CV,Africa,Tarrafal de São Nicolau,Tarrafal de São Nicolau,16.57,-24.36,,34,29,11,8,7,5,8,37,53,32,33,40,297,23.7
+Cameroon,CM,Africa,Southwest,Limbe,4.02,9.21,yes,32,76,149,194,208,330,366,393,381,249,147,28,2553,25.8
+Cameroon,CM,Africa,Centre,Yaoundé,3.87,11.52,,14,40,117,164,149,119,115,169,212,231,126,18,1474,23.7
+Cameroon,CM,Africa,Adamaoua,Ngaoundéré,7.33,13.58,,1,2,16,91,162,191,281,317,272,131,13,1,1478,22.9
+Cameroon,CM,Africa,East,Bertoua,4.58,13.68,,7,31,80,125,139,132,140,171,204,187,76,12,1304,24.2
+Cameroon,CM,Africa,Far North,Maroua,10.59,14.32,,0,0,0,16,56,112,176,218,133,37,2,0,750,28.0
+Cameroon,CM,Africa,Littoral,Douala,4.05,9.7,,30,70,153,193,191,273,327,395,365,268,159,28,2452,25.9
+Cameroon,CM,Africa,North,Garoua,9.3,13.4,,0,0,2,44,104,140,190,245,172,68,3,1,969,28.1
+Cameroon,CM,Africa,North-West,Bamenda,5.96,10.15,,10,36,109,194,240,298,347,371,361,284,69,6,2325,20.6
+Cameroon,CM,Africa,South,Ébolowa,2.9,11.15,,24,52,144,181,162,120,105,156,218,245,153,31,1591,23.2
+Cameroon,CM,Africa,West,Bafoussam,5.48,10.42,,10,27,99,170,181,235,289,341,302,246,68,7,1975,20.9
+Central African Republic,CF,Africa,Bangui,Bangui,4.36,18.55,,8,50,96,106,125,144,187,209,158,193,77,12,1365,26.4
+Central African Republic,CF,Africa,Haute-Kotto,Bria,6.54,21.99,,2,15,74,125,160,165,188,214,210,203,50,3,1409,25.6
+Central African Republic,CF,Africa,Kémo,Sibut,5.72,19.07,,5,32,100,107,122,149,200,190,214,209,57,4,1389,26.4
+Central African Republic,CF,Africa,Lim-Pendé,Paoua,7.24,16.44,,1,6,39,80,126,148,223,274,247,144,18,1,1307,25.8
+Central African Republic,CF,Africa,Mambéré,Carnot,4.94,15.88,,6,36,123,132,162,180,246,218,253,226,61,11,1654,24.5
+Central African Republic,CF,Africa,Mambéré-Kadéï,Berbérati,4.26,15.79,,10,43,114,141,157,164,207,199,235,228,83,17,1598,24.6
+Central African Republic,CF,Africa,Mbomou,Bangassou,4.74,22.82,,14,45,112,158,181,154,153,178,168,211,82,13,1469,25.5
+Central African Republic,CF,Africa,Nana-Grébizi,Kaga-Bandoro,6.99,19.19,,4,14,61,98,148,150,201,239,220,175,40,1,1351,26.8
+Central African Republic,CF,Africa,Nana-Mambéré,Bouar,5.93,15.6,,3,18,99,120,154,196,278,265,284,189,29,3,1638,23.7
+Central African Republic,CF,Africa,Ouaka,Bambari,5.77,20.68,,4,25,91,129,141,150,176,203,204,195,54,3,1375,26.1
+Central African Republic,CF,Africa,Ouham,Bossangoa,6.49,17.46,,2,9,64,81,123,134,223,230,228,162,26,1,1283,26.6
+Central African Republic,CF,Africa,Sangha-Mbaéré,Nola,3.52,16.05,,19,61,127,151,154,161,169,194,244,260,116,31,1687,24.8
+Chad,TD,Africa,N’Djaména,N'Djamena,12.11,15.04,,0,0,0,5,23,60,133,192,92,24,0,0,529,29.1
+Chad,TD,Africa,Guéra,Mongo,12.19,18.69,,0,0,1,7,34,87,181,249,134,42,0,0,735,28.1
+Chad,TD,Africa,Lac,Bol,13.47,14.71,,0,0,0,0,10,32,99,155,56,14,0,0,366,29.2
+Chad,TD,Africa,Logone Occidental,Moundou,8.57,16.08,,0,0,5,40,98,136,223,262,191,82,4,0,1041,27.5
+Chad,TD,Africa,Logone Oriental,Doba,8.66,16.85,,0,0,6,37,94,135,215,249,185,80,4,0,1005,28.0
+Chad,TD,Africa,Mandoul,Koumra,8.92,17.55,,0,0,5,29,91,154,216,257,186,87,3,0,1028,28.1
+Chad,TD,Africa,Mayo-Kebbi Est,Bongor,10.28,15.37,,0,0,1,15,69,106,179,231,162,45,2,0,810,28.8
+Chad,TD,Africa,Mayo-Kebbi Ouest,Pala,9.36,14.91,,0,0,2,38,98,143,208,255,183,69,2,0,998,27.8
+Chad,TD,Africa,Moyen-Chari,Sarh,9.15,18.38,,0,1,7,22,91,164,222,258,197,91,4,0,1057,28.4
+Chad,TD,Africa,Ouadaï,Abéché,13.83,20.83,,0,0,0,1,9,25,106,181,70,9,0,0,401,28.4
+Chad,TD,Africa,Salamat,Am Timan,11.04,20.28,,0,0,1,11,52,108,200,250,146,51,2,0,821,28.4
+Chad,TD,Africa,Sila,Goz Beida,12.23,21.41,,0,0,0,9,28,83,190,272,132,41,1,0,756,28.3
+Comoros,KM,Africa,Grande Comore,Moroni,-11.7,43.26,,202,155,160,151,65,39,33,21,20,39,40,97,1022,26.8
+Comoros,KM,Africa,Anjouan,Moutsamoudou,-12.17,44.4,,222,162,150,119,58,33,27,20,19,36,50,108,1004,26.8
+Comoros,KM,Africa,Mohéli,Fomboni,-12.29,43.74,,221,156,140,99,45,30,25,17,14,24,42,96,909,26.9
+Democratic Republic of the Congo,CD,Africa,Kinshasa,Kinshasa,-4.33,15.31,,166,165,206,207,149,14,3,13,57,175,278,249,1682,25.1
+Democratic Republic of the Congo,CD,Africa,Bas-Congo,Matadi,-5.84,13.46,,109,114,167,164,107,7,0,6,24,99,154,144,1095,25.5
+Democratic Republic of the Congo,CD,Africa,East Kasai,Mbuji-Mayi,-6.14,23.59,,136,144,146,110,34,8,4,45,105,135,162,155,1184,25.8
+Democratic Republic of the Congo,CD,Africa,Haut-Katanga,Lubumbashi,-11.66,27.48,,252,200,176,56,4,1,1,1,3,29,131,268,1122,20.8
+Democratic Republic of the Congo,CD,Africa,Haut-Uele,Isiro,2.77,27.62,,38,65,170,242,223,177,159,201,216,257,160,52,1960,23.3
+Democratic Republic of the Congo,CD,Africa,Ituri,Bunia,1.56,30.25,,37,46,113,109,105,82,81,110,130,133,122,61,1129,22.7
+Democratic Republic of the Congo,CD,Africa,Kasai-Central,Kananga,-5.9,22.42,,134,138,146,112,38,7,6,56,124,150,171,160,1242,25.3
+Democratic Republic of the Congo,CD,Africa,Kwilu,Bandundu Province,-3.32,17.38,,126,141,176,167,121,32,15,52,118,177,191,170,1486,26.7
+Democratic Republic of the Congo,CD,Africa,Maniema,Kindu,-2.94,25.92,,134,136,167,141,65,24,27,84,132,157,179,154,1400,24.6
+Democratic Republic of the Congo,CD,Africa,South Kivu,Bukavu,-2.49,28.84,,159,141,197,181,112,52,31,73,127,188,265,179,1705,18.2
+Democratic Republic of the Congo,CD,Africa,Tshopo,Kisangani,0.52,25.19,,67,107,152,176,132,114,110,134,146,188,151,111,1588,25.1
+Democratic Republic of the Congo,CD,Africa,Équateur,Mbandaka,0.05,18.26,,81,136,173,152,160,140,120,136,194,198,188,120,1798,26.3
+Djibouti,DJ,Africa,Djibouti,Djibouti,11.59,43.15,,6,6,20,51,27,7,17,27,31,21,10,14,237,29.3
+Djibouti,DJ,Africa,Ali Sabieh,Ali Sabih,11.16,42.71,,6,7,26,57,22,8,45,60,39,17,10,14,311,27.4
+Djibouti,DJ,Africa,Dikhil,Dikhil,11.1,42.37,,6,7,26,57,22,8,45,60,39,17,10,14,311,27.4
+Djibouti,DJ,Africa,Obock,Obock,11.97,43.29,,6,6,18,47,29,10,23,34,38,21,9,14,255,28.3
+Equatorial Guinea,GQ,Africa,Djibloho,Ciudad de la Paz,1.59,10.82,,110,122,228,214,183,88,38,61,160,332,299,144,1979,23.1
+Equatorial Guinea,GQ,Africa,Annobon,San Antonio de Palé,-1.41,5.63,,143,133,163,150,67,9,4,4,6,28,79,129,915,25.9
+Equatorial Guinea,GQ,Africa,Bioko Norte,Malabo,3.76,8.78,,30,73,148,190,202,346,424,480,410,257,150,26,2736,27.1
+Equatorial Guinea,GQ,Africa,Kié-Ntem,Ebebiyin,2.15,11.33,,60,89,184,177,154,87,42,72,143,262,214,88,1572,23.5
+Equatorial Guinea,GQ,Africa,Litoral,Bata,1.86,9.77,,152,153,266,265,225,116,62,86,192,369,349,179,2414,24.9
+Equatorial Guinea,GQ,Africa,Wele-Nzas,Mongomo,1.63,11.31,,70,93,188,173,145,75,30,54,130,263,228,103,1552,23.4
+Eritrea,ER,Africa,Maekel,Asmara,15.34,38.93,,4,8,7,26,18,33,125,144,31,8,6,4,414,22.9
+Eritrea,ER,Africa,Anseba,Keren,15.78,38.45,,2,5,4,17,13,20,92,120,27,7,7,3,317,24.8
+Eritrea,ER,Africa,Debub,Mendefera,14.89,38.82,,3,6,9,27,26,40,143,162,42,13,5,4,480,21.4
+Eritrea,ER,Africa,Gash-Barka,Barentu,15.11,37.59,,0,0,2,11,35,50,140,167,64,19,2,1,491,27.3
+Eritrea,ER,Africa,Northern Red Sea,Massawa,15.61,39.47,,7,12,9,29,14,9,40,50,17,9,9,8,213,28.6
+Eritrea,ER,Africa,Southern Red Sea,Assab,13.01,42.74,,3,3,7,33,24,16,67,73,39,17,4,7,293,29.7
+Ethiopia,ET,Africa,Addis Ababa,Addis Ababa,9.02,38.75,,12,27,56,90,89,116,239,246,145,34,16,13,1083,16.1
+Ethiopia,ET,Africa,Amhara,Bahir Dar,11.59,37.39,,4,10,29,59,135,197,394,370,200,72,28,10,1508,19.2
+Ethiopia,ET,Africa,Bīnshangul Gumuz,Āsosa,10.07,34.53,,2,2,11,38,147,177,202,193,183,162,23,7,1147,25.4
+Ethiopia,ET,Africa,Central Ethiopia Regional State,Hosa’ina,7.55,37.85,,16,30,84,156,180,129,178,198,166,99,48,21,1305,18.5
+Ethiopia,ET,Africa,Dire Dawa,Dire Dawa,9.59,41.87,,6,13,46,114,85,51,116,146,113,37,22,11,760,21.0
+Ethiopia,ET,Africa,Gambela,Gambēla,8.25,34.58,,7,7,27,89,215,192,211,198,181,187,60,16,1390,26.8
+Ethiopia,ET,Africa,Sidama Region,Awasa,7.06,38.48,,20,39,96,219,214,114,132,174,167,141,83,33,1432,15.7
+Ethiopia,ET,Africa,Somali,Jijiga,9.35,42.8,,5,10,41,106,72,51,101,123,111,40,20,8,688,19.8
+Ethiopia,ET,Africa,South Ethiopia Regional State,Sodo,6.86,37.76,,25,37,109,238,242,134,128,159,164,160,96,47,1539,20.2
+Ethiopia,ET,Africa,South West Ethiopia Peoples' Region,Bonga,7.29,36.24,,31,50,113,231,303,265,228,246,235,192,107,52,2053,17.5
+Ethiopia,ET,Africa,Tigray,Mek'ele,13.5,39.48,,6,10,16,51,28,41,151,148,40,23,8,10,532,18.8
+Ethiopia,ET,Africa,Āfar,Samara,11.79,41.01,,5,8,26,49,22,8,69,90,51,12,4,7,351,29.9
+Gabon,GA,Africa,Estuaire,Libreville,0.39,9.45,,224,207,294,247,188,36,12,24,112,348,391,234,2317,26.1
+Gabon,GA,Africa,Haut-Ogooué,Franceville,-1.63,13.58,,133,147,204,197,168,39,13,32,126,260,278,189,1786,24.9
+Gabon,GA,Africa,Moyen-Ogooué,Lambaréné,-0.7,10.24,,198,194,279,282,200,40,5,12,85,355,399,229,2278,25.6
+Gabon,GA,Africa,Ngouni,Mouila,-1.87,11.06,,174,166,251,245,165,22,4,10,74,333,403,222,2069,24.7
+Gabon,GA,Africa,Nyanga,Tchibanga,-2.93,10.98,,186,150,179,157,109,7,2,5,40,193,280,207,1515,24.7
+Gabon,GA,Africa,Ogooué-Ivindo,Makokou,0.57,12.86,,81,112,200,174,164,82,43,78,185,265,232,146,1762,24.0
+Gabon,GA,Africa,Ogooué-Lolo,Koulamoutou,-1.14,12.46,,123,134,198,210,154,38,11,23,95,267,290,172,1715,25.0
+Gabon,GA,Africa,Ogooué-Maritime,Port-Gentil,-0.72,8.78,,204,205,281,258,172,20,3,7,54,263,341,210,2018,26.1
+Gabon,GA,Africa,Woleu-Ntem,Oyem,1.6,11.58,,64,92,192,170,150,80,35,62,141,268,226,104,1584,23.6
+Gambia,GM,Africa,Banjul,Banjul,13.45,-16.58,,2,2,16,4,2,45,169,290,224,67,6,2,829,25.3
+Gambia,GM,Africa,Central River,Janjanbureh,13.54,-14.76,,1,0,1,0,7,88,191,298,214,65,4,0,869,28.1
+Gambia,GM,Africa,Lower River,Mansa Konko,13.44,-15.54,,1,0,0,0,6,90,201,310,224,68,4,0,904,27.4
+Gambia,GM,Africa,North Bank,Kerewan,13.49,-16.09,,1,0,5,2,4,74,187,306,231,67,3,0,880,26.8
+Gambia,GM,Africa,Upper River,Basse Santa Su,13.31,-14.21,,1,0,1,0,7,88,177,287,212,63,3,0,839,28.5
+Ghana,GH,Africa,Western,Takoradi,4.9,-1.76,yes,36,60,121,160,237,269,120,54,110,177,98,44,1486,26.2
+Ghana,GH,Africa,Greater Accra,Accra,5.56,-0.2,,22,44,104,134,196,197,91,40,102,148,64,25,1167,26.5
+Ghana,GH,Africa,Ashanti,Kumasi,6.69,-1.62,,18,49,116,124,173,222,140,83,170,232,93,21,1441,25.7
+Ghana,GH,Africa,Bono,Sunyani,7.34,-2.33,,10,39,87,116,152,183,144,111,181,170,53,15,1261,26.1
+Ghana,GH,Africa,Bono East,Techiman,7.59,-1.94,,11,36,82,109,144,169,150,113,193,170,49,12,1238,26.2
+Ghana,GH,Africa,Central,Cape Coast,5.11,-1.25,,33,56,117,155,239,259,106,44,99,166,92,40,1406,26.3
+Ghana,GH,Africa,Eastern,Koforidua,6.09,-0.26,,18,38,93,115,159,182,118,68,141,157,56,18,1163,26.4
+Ghana,GH,Africa,Northern,Tamale,9.4,-0.84,,3,14,41,81,114,134,170,175,200,122,20,2,1076,27.3
+Ghana,GH,Africa,Oti,Dambai,8.07,0.18,,13,27,70,125,154,200,255,211,263,169,26,7,1520,26.9
+Ghana,GH,Africa,Savannah,Damongo,9.08,-1.82,,3,14,40,80,106,131,161,154,191,117,21,2,1020,27.4
+Ghana,GH,Africa,Upper East,Bolgatanga,10.79,-0.85,,2,5,10,57,99,132,216,270,202,71,3,0,1067,27.4
+Ghana,GH,Africa,Upper West,Wa,10.06,-2.5,,2,10,32,65,105,131,188,216,182,90,10,1,1032,27.2
+Ghana,GH,Africa,Volta,Ho,6.6,0.47,,15,31,77,103,140,167,149,99,169,140,36,16,1142,26.7
+Guinea,GN,Africa,Conakry,Conakry,9.54,-13.68,,0,2,1,13,90,352,826,943,441,173,52,2,2895,27.1
+Guinea,GN,Africa,Boké Region,Boké,10.93,-14.29,,0,0,1,3,46,220,477,587,377,178,28,0,1917,27.2
+Guinea,GN,Africa,Faranah,Faranah,10.04,-10.74,,4,11,8,38,104,203,300,403,291,107,22,2,1493,25.5
+Guinea,GN,Africa,Kankan Region,Kankan,10.39,-9.31,,3,12,12,58,116,212,277,342,261,96,11,2,1402,26.7
+Guinea,GN,Africa,Kindia,Kindia,10.06,-12.87,,1,4,3,23,119,348,786,874,462,182,44,2,2848,26.1
+Guinea,GN,Africa,Mamou Region,Mamou,10.38,-12.09,,2,4,4,34,149,289,490,586,371,133,26,1,2089,24.8
+Guinea,GN,Africa,Nzérékoré Region,Nzérékoré,7.76,-8.82,,8,41,108,162,190,264,252,350,316,180,65,17,1953,24.4
+Guinea-Bissau,GW,Africa,Bissau,Bissau,11.86,-15.6,,1,0,0,0,21,132,375,487,355,173,11,0,1555,26.5
+Guinea-Bissau,GW,Africa,Bafatá,Bafatá,12.17,-14.66,,1,0,1,1,30,156,370,468,323,151,14,0,1515,27.6
+Guinea-Bissau,GW,Africa,Cacheu,Cacheu,12.27,-16.17,,1,0,15,2,9,108,312,438,315,133,8,0,1341,26.6
+Guinea-Bissau,GW,Africa,Gabú,Gabú,12.28,-14.22,,1,0,0,1,22,144,306,404,285,113,8,0,1284,27.5
+Guinea-Bissau,GW,Africa,Oio,Farim,12.48,-15.22,,1,0,0,0,21,139,325,420,303,123,8,0,1340,26.8
+Guinea-Bissau,GW,Africa,Quinara,Buba,11.59,-15.0,,0,0,1,1,30,166,422,529,367,182,18,0,1716,27.3
+Guinea-Bissau,GW,Africa,Tombali,Catió,11.28,-15.25,,0,0,1,1,30,166,422,529,367,182,18,0,1716,27.3
+Ivory Coast,CI,Africa,Sud-Comoe,Aboisso,5.47,-3.21,yes,27,66,139,166,210,278,114,53,116,207,112,48,1536,26.1
+Ivory Coast,CI,Africa,Lacs District,Yamoussoukro,6.82,-5.28,,14,53,102,125,149,197,119,91,141,150,73,25,1239,26.6
+Ivory Coast,CI,Africa,Abidjan Autonomous District,Abidjan,5.35,-4.0,,26,63,130,158,201,260,98,46,99,183,110,50,1424,26.3
+Ivory Coast,CI,Africa,Bas-Sassandra District,San-Pédro,4.75,-6.64,,38,76,122,145,225,378,186,135,217,223,113,61,1919,25.4
+Ivory Coast,CI,Africa,Comoé District,Abengourou,6.73,-3.5,,16,52,116,134,171,240,116,63,126,193,96,33,1356,26.2
+Ivory Coast,CI,Africa,Goh-Djiboua,Gagnoa,6.13,-5.95,,22,77,136,159,180,237,118,105,151,169,96,43,1493,25.4
+Ivory Coast,CI,Africa,Lacs District,Dimbokro,6.65,-4.71,,16,58,110,130,156,206,108,75,127,158,85,31,1260,26.5
+Ivory Coast,CI,Africa,Montagnes,Man,7.41,-7.55,,11,45,91,131,171,228,195,259,262,170,75,24,1662,24.7
+Ivory Coast,CI,Africa,Sassandra-Marahoue,Daloa,6.88,-6.45,,14,60,116,143,165,215,132,127,159,149,74,27,1381,25.9
+Ivory Coast,CI,Africa,Savanes District,Korhogo,9.46,-5.63,,3,15,43,76,92,120,161,205,165,95,18,2,995,26.9
+Ivory Coast,CI,Africa,Vallée du Bandama District,Bouaké,7.69,-5.03,,13,48,92,127,149,189,145,133,190,150,56,22,1314,26.4
+Ivory Coast,CI,Africa,Woroba,Séguéla,7.96,-6.67,,9,38,79,118,141,181,190,226,238,128,38,14,1400,26.0
+Ivory Coast,CI,Africa,Zanzan District,Bondoukou,8.04,-2.8,,7,29,65,115,139,158,155,139,202,141,32,9,1191,26.4
+Kenya,KE,Africa,Nairobi County,Nairobi,-1.28,36.82,,39,29,64,114,73,25,16,22,20,53,81,65,601,20.1
+Kenya,KE,Africa,Garissa County,Garissa,-0.45,39.65,,18,7,35,92,73,19,12,10,11,59,114,60,510,27.8
+Kenya,KE,Africa,Kakamega County,Kakamega,0.28,34.75,,52,49,128,275,260,173,159,201,188,200,175,89,1949,18.9
+Kenya,KE,Africa,Kisii County,Kisii,-0.68,34.77,,93,68,176,255,214,100,66,97,116,170,236,155,1746,20.3
+Kenya,KE,Africa,Kisumu County,Kisumu,-0.1,34.76,,77,63,170,299,268,143,112,148,162,211,230,127,2010,20.5
+Kenya,KE,Africa,Mandera County,Mandera,3.94,41.86,,3,3,24,126,37,5,3,4,7,86,86,24,408,29.0
+Kenya,KE,Africa,Mombasa County,Mombasa,-4.05,39.66,,24,15,62,129,217,74,36,29,38,98,104,69,895,26.2
+Kenya,KE,Africa,Nakuru County,Nakuru,-0.31,36.07,,54,39,105,206,149,82,68,89,85,115,146,95,1233,15.6
+Kenya,KE,Africa,Trans Nzoia,Kitale,1.02,35.01,,42,45,108,245,234,163,165,215,187,202,155,84,1845,17.0
+Kenya,KE,Africa,Turkana County,Lodwar,3.12,35.6,,11,6,28,57,52,17,18,27,13,23,34,32,318,29.4
+Kenya,KE,Africa,Uasin Gishu County,Eldoret,0.52,35.27,,52,49,128,275,260,173,159,201,188,200,175,89,1949,18.9
+Kenya,KE,Africa,Wajir County,Wajir,1.75,40.06,,14,8,40,145,51,8,6,7,11,84,120,48,542,28.0
+Liberia,LR,Africa,Grand Bassa,Buchanan,5.88,-10.05,yes,22,47,80,105,161,252,181,255,236,229,120,59,1747,26.2
+Liberia,LR,Africa,Montserrado County,Monrovia,6.3,-10.8,,11,23,44,59,109,226,257,399,265,210,79,37,1719,26.4
+Liberia,LR,Africa,Bomi County,Tubmanburg,6.87,-10.82,,10,23,46,65,114,250,344,510,319,234,76,32,2023,25.9
+Liberia,LR,Africa,Bong County,Gbarnga,7.0,-9.47,,17,52,100,133,188,277,204,273,257,211,110,36,1858,25.1
+Liberia,LR,Africa,Grand Cape Mount County,Robertsport,6.75,-11.37,,6,14,28,40,95,229,317,442,278,203,69,28,1749,26.3
+Liberia,LR,Africa,Grand Gedeh County,Zwedru,6.07,-8.14,,24,62,114,133,184,250,141,173,215,224,121,56,1697,25.2
+Liberia,LR,Africa,Grand Kru County,Barclayville,4.67,-8.23,,67,95,138,152,237,347,145,104,163,169,114,72,1803,26.3
+Liberia,LR,Africa,Lofa County,Voinjama,8.42,-9.75,,4,23,57,110,160,275,361,465,361,183,53,9,2061,24.4
+Liberia,LR,Africa,Margibi County,Kakata,6.53,-10.35,,11,23,44,59,109,226,257,399,265,210,79,37,1719,26.4
+Liberia,LR,Africa,Maryland County,Harper,4.38,-7.71,,59,87,125,139,241,389,173,127,199,201,116,67,1923,26.0
+Liberia,LR,Africa,Nimba,Sanniquellie,7.36,-8.71,,11,46,100,142,187,257,216,299,288,189,85,26,1846,24.6
+Liberia,LR,Africa,River Gee County,Fish Town,5.2,-7.88,,55,86,140,149,234,349,170,149,217,223,130,76,1978,25.4
+Liberia,LR,Africa,Sinoe County,Greenville,5.01,-9.04,,59,87,138,150,237,333,155,139,203,210,137,78,1926,26.1
+Madagascar,MG,Africa,Analamanga,Antananarivo,-18.91,47.54,,475,379,304,159,86,84,85,58,46,96,222,388,2382,16.5
+Madagascar,MG,Africa,Alaotra Mangoro,Ambatondrazaka,-17.83,48.42,,385,329,285,119,90,87,90,64,50,75,137,290,2001,18.7
+Madagascar,MG,Africa,Atsimo-Andrefana,Toliara,-23.35,43.67,,166,115,74,27,16,10,6,7,12,26,41,100,600,25.4
+Madagascar,MG,Africa,Atsinanana,Toamasina,-18.15,49.4,,308,264,306,179,138,125,125,80,60,69,96,201,1951,23.8
+Madagascar,MG,Africa,Boeny,Mahajanga,-15.72,46.32,,470,281,204,70,18,15,18,11,11,27,108,225,1458,26.9
+Madagascar,MG,Africa,Bongolava,Tsiroanomandidy,-18.77,46.05,,390,290,209,92,24,9,13,6,12,56,153,272,1526,21.2
+Madagascar,MG,Africa,Diana,Antsiranana,-12.32,49.29,,267,212,201,87,38,25,20,18,16,22,49,148,1103,25.2
+Madagascar,MG,Africa,Fitovinany Region,Manakara,-22.15,48.01,,255,213,225,102,70,53,46,24,24,48,88,148,1296,24.7
+Madagascar,MG,Africa,Menabe,Morondava,-20.29,44.32,,307,196,125,44,13,8,5,4,14,26,56,143,941,26.2
+Madagascar,MG,Africa,Sava,Sambava,-14.27,50.17,,306,249,341,218,165,156,138,119,99,103,133,223,2250,23.3
+Madagascar,MG,Africa,Upper Matsiatra,Fianarantsoa,-21.45,47.09,,375,290,238,98,69,63,62,32,32,81,169,266,1775,18.1
+Madagascar,MG,Africa,Vakinankaratra,Antsirabe,-19.87,47.03,,458,332,252,106,38,31,35,18,22,77,203,337,1909,16.6
+Malawi,MW,Africa,Central Region,Lilongwe,-13.97,33.79,,307,216,151,40,6,2,3,2,3,12,63,242,1047,20.3
+Malawi,MW,Africa,Northern Region,Mzuzu,-11.47,34.02,,284,228,219,124,24,11,8,4,5,21,88,235,1251,19.5
+Malawi,MW,Africa,Southern Region,Blantyre,-15.78,35.01,,309,223,171,52,20,19,33,8,10,16,84,230,1175,23.7
+Mali,ML,Africa,Bamako,Bamako,12.61,-7.98,,1,1,7,23,61,145,229,296,190,60,3,0,1016,27.7
+Mali,ML,Africa,Gao,Gao,16.27,-0.04,,0,0,0,1,4,21,68,120,39,5,0,0,258,29.6
+Mali,ML,Africa,Kayes,Kayes,14.45,-11.44,,1,0,1,1,13,65,166,250,171,39,2,0,709,29.1
+Mali,ML,Africa,Kidal,Kidal,18.44,1.41,,0,0,0,0,1,6,23,53,14,2,0,0,99,28.9
+Mali,ML,Africa,Koulikoro,Koulikoro,12.86,-7.56,,1,0,7,22,47,119,207,272,157,46,2,0,880,27.7
+Mali,ML,Africa,Mopti,Mopti,14.48,-4.18,,0,0,0,7,21,78,146,221,101,19,1,0,594,28.7
+Mali,ML,Africa,Ménaka,Ménaka,15.92,2.4,,0,0,0,2,6,27,76,124,40,6,0,0,281,29.3
+Mali,ML,Africa,Sikasso,Sikasso,11.32,-5.67,,2,2,8,40,86,142,223,282,193,66,3,0,1047,27.2
+Mali,ML,Africa,Ségou,Ségou,13.44,-6.26,,0,0,2,7,34,94,182,248,123,25,1,0,716,27.9
+Mali,ML,Africa,Taoudénit,Taoudenni,22.68,-3.98,,1,2,2,1,2,2,6,12,7,2,1,1,39,28.4
+Mali,ML,Africa,Tombouctou,Timbuktu,16.77,-3.01,,1,1,0,1,3,15,51,86,34,5,1,0,198,28.7
+Mauritania,MR,Africa,Nouakchott,Nouakchott,18.09,-15.98,,2,2,15,1,0,2,16,45,46,19,2,0,150,23.5
+Mauritania,MR,Africa,Adrar,Atar,20.52,-13.05,,2,1,1,0,1,3,14,24,16,141,1,0,204,27.5
+Mauritania,MR,Africa,Assaba,Kiffa,16.62,-11.4,,1,1,1,0,4,24,90,142,90,17,1,0,371,29.0
+Mauritania,MR,Africa,Brakna,Aleg,17.05,-13.91,,2,1,0,1,0,13,49,92,75,20,2,0,255,29.3
+Mauritania,MR,Africa,Dakhlet Nouadhibou,Nouadhibou,20.94,-17.04,,2,1,1,1,1,0,1,5,8,16,3,2,41,22.4
+Mauritania,MR,Africa,Gorgol,Kaédi,16.15,-13.51,,1,0,0,2,1,21,84,140,112,15,2,0,378,29.4
+Mauritania,MR,Africa,Guidimaka,Sélibaby,15.16,-12.18,,1,0,0,0,8,64,178,234,163,45,3,1,697,29.1
+Mauritania,MR,Africa,Hodh Ech Chargi,Néma,16.62,-7.26,,0,1,0,1,11,22,81,148,63,11,0,0,338,29.2
+Mauritania,MR,Africa,Hodh El Gharbi,Ayoun El Atrous,16.66,-9.61,,0,1,0,0,5,24,84,152,75,17,1,0,359,28.7
+Mauritania,MR,Africa,Inchiri,Akjoujt,19.74,-14.39,,2,1,9,0,0,4,16,28,23,28,2,0,113,28.5
+Mauritania,MR,Africa,Tiris Zemmour,Zouérat,22.74,-12.47,,2,2,1,0,0,3,1,8,12,15,2,2,48,25.5
+Mauritania,MR,Africa,Trarza,Rosso,16.51,-15.81,,2,5,10,0,0,12,63,118,89,15,1,0,315,27.9
+Mauritius,MU,Africa,Port Louis,Port Louis,-20.16,57.5,,128,116,122,67,41,28,26,21,24,29,29,44,675,25.1
+Mauritius,MU,Africa,Agalega Islands,Vingt Cinq,-10.39,56.62,,219,173,156,129,85,56,40,23,30,74,89,120,1194,26.8
+Mauritius,MU,Africa,Cargados Carajos,Cargados Carajos,-16.6,59.66,,128,156,127,72,34,22,21,11,11,18,26,66,692,25.9
+Mauritius,MU,Africa,Rodrigues,Port Mathurin,-19.68,63.42,,90,89,82,76,35,22,16,10,13,18,20,41,512,25.1
+Mauritius,MU,Africa,Savanne,Souillac,-20.52,57.52,,126,113,124,79,46,32,28,26,29,31,34,48,716,24.8
+Mayotte,YT,Africa,Mamoudzou,Mamoudzou,-12.78,45.23,,268,194,166,74,29,18,15,11,12,22,62,131,1002,27.0
+Mozambique,MZ,Africa,Cabo Delgado Province,Pemba,-12.97,40.52,,297,236,192,147,27,32,21,19,13,17,34,139,1174,26.4
+Mozambique,MZ,Africa,Manica,Chimoio,-19.12,33.48,,244,193,191,89,30,25,32,8,20,42,103,241,1218,22.6
+Mozambique,MZ,Africa,Nampula,Nampula,-15.12,39.27,,414,289,193,101,24,29,26,18,8,24,50,207,1383,23.9
+Mozambique,MZ,Africa,Niassa Province,Lichinga,-13.31,35.24,,301,222,149,45,12,3,7,8,3,12,46,216,1024,23.6
+Mozambique,MZ,Africa,Sofala,Beira,-19.84,34.84,,158,149,145,75,27,29,37,8,14,26,57,170,895,25.5
+Mozambique,MZ,Africa,Tete,Tete,-16.16,33.59,,232,173,113,26,9,8,15,3,4,10,71,187,851,25.6
+Mozambique,MZ,Africa,Zambezia Province,Quelimane,-17.88,36.89,,271,175,174,82,37,35,41,10,13,26,65,189,1118,25.9
+Namibia,NA,Africa,Khomas Region,Windhoek,-22.56,17.08,,90,91,84,57,6,2,1,1,4,20,34,53,443,19.4
+Namibia,NA,Africa,Erongo Region,Swakopmund,-22.68,14.53,,18,21,20,21,2,1,1,0,2,5,10,12,113,17.7
+Namibia,NA,Africa,Kavango East,Rundu,-17.92,19.77,,172,112,95,28,2,0,0,0,1,8,55,106,579,23.6
+Namibia,NA,Africa,Kavango West,Nkurenkuru,-17.64,18.62,,162,118,100,27,2,0,0,0,2,10,62,107,590,23.7
+Namibia,NA,Africa,Kunene Region,Opuwo,-18.06,13.84,,125,130,117,29,4,0,0,0,2,16,44,64,531,22.7
+Namibia,NA,Africa,Ohangwena Region,Eenhana,-17.49,16.33,,111,115,106,26,2,0,0,0,2,13,53,66,494,24.1
+Namibia,NA,Africa,Omaheke Region,Gobabis,-22.45,18.97,,72,74,57,38,4,1,0,1,2,16,35,56,356,20.9
+Namibia,NA,Africa,Omusati Region,Outapi,-17.5,14.98,,122,116,124,31,3,0,0,0,2,11,32,69,510,23.9
+Namibia,NA,Africa,Oshana Region,Oshakati,-17.79,15.7,,99,103,87,24,2,0,0,0,1,11,30,60,417,24.0
+Namibia,NA,Africa,Oshikoto Region,Omuthiya,-18.36,16.58,,113,118,76,23,2,0,0,0,2,11,52,69,466,24.2
+Namibia,NA,Africa,Otjozondjupa Region,Otjiwarongo,-20.46,16.65,,105,94,71,37,3,0,0,0,3,21,44,64,442,21.2
+Namibia,NA,Africa,Zambezi Region,Katima Mulilo,-17.5,24.28,,189,141,113,43,2,1,0,0,2,12,76,183,762,23.9
+Niger,NE,Africa,Niamey,Niamey,13.51,2.11,,0,1,1,8,23,81,138,190,84,20,0,0,546,28.7
+Niger,NE,Africa,Agadez,Agadez,16.97,7.99,,0,0,0,0,5,19,51,80,16,2,0,0,173,28.2
+Niger,NE,Africa,Diffa,Diffa,13.32,12.61,,0,0,1,1,10,34,97,155,60,10,0,0,368,28.6
+Niger,NE,Africa,Dosso Region,Dosso,13.05,3.19,,0,0,2,6,31,91,147,210,99,22,1,0,609,28.6
+Niger,NE,Africa,Maradi Region,Maradi,13.5,7.1,,0,0,1,5,24,73,144,199,91,15,1,0,553,27.7
+Niger,NE,Africa,Tahoua Region,Tahoua,14.89,5.27,,0,0,1,3,16,57,128,183,64,11,0,0,463,28.5
+Niger,NE,Africa,Tillabéri Region,Tillabéri,14.21,1.45,,0,1,0,6,15,65,126,172,73,16,0,0,474,29.0
+Niger,NE,Africa,Zinder Region,Zinder,13.81,8.99,,0,0,0,2,14,45,117,173,54,9,2,0,416,27.4
+Nigeria,NG,Africa,Cross River,Calabar,4.98,8.34,yes,35,79,147,198,233,371,425,486,459,319,157,21,2930,25.9
+Nigeria,NG,Africa,Edo,Benin City,6.34,5.63,yes,14,35,72,139,168,236,238,225,301,208,73,19,1728,25.4
+Nigeria,NG,Africa,FCT,Abuja,9.06,7.5,,2,6,15,86,132,147,202,253,214,117,9,1,1184,25.6
+Nigeria,NG,Africa,Borno State,Maiduguri,11.85,13.16,,0,0,1,7,24,66,145,183,96,24,0,0,546,28.4
+Nigeria,NG,Africa,Enugu State,Enugu,6.44,7.5,,9,25,52,121,150,189,215,235,278,184,57,9,1524,25.4
+Nigeria,NG,Africa,Kaduna State,Kaduna,10.53,7.44,,1,4,26,86,134,169,300,326,254,87,11,0,1398,24.3
+Nigeria,NG,Africa,Kano State,Kano,12.0,8.52,,0,0,8,18,48,71,144,204,105,23,8,0,629,26.6
+Nigeria,NG,Africa,Kwara State,Ilorin,8.5,4.54,,9,14,43,90,132,170,173,175,240,152,21,7,1226,25.6
+Nigeria,NG,Africa,Ogun State,Abeokuta,7.16,3.35,,25,30,66,118,174,230,217,153,274,198,61,22,1568,25.7
+Nigeria,NG,Africa,Ondo State,Akure,7.25,5.19,,14,25,52,112,157,212,227,210,293,187,43,16,1548,24.6
+Nigeria,NG,Africa,Oyo State,Ibadan,7.38,3.91,,23,26,66,126,179,242,230,189,310,210,54,19,1674,25.2
+Nigeria,NG,Africa,Plateau State,Jos,9.93,8.89,,0,2,14,127,127,118,200,246,144,50,7,0,1035,23.6
+Nigeria,NG,Africa,Rivers State,Port Harcourt,4.78,7.01,,26,50,103,154,208,315,324,334,397,249,130,29,2319,25.8
+Nigeria,NG,Africa,Sokoto,Sokoto,13.06,5.24,,0,0,1,7,33,94,170,250,121,23,0,0,699,27.8
+Republic of the Congo,CG,Africa,Brazzaville,Brazzaville,-4.27,15.28,,166,165,206,207,149,14,3,13,57,175,278,249,1682,25.1
+Republic of the Congo,CG,Africa,Bouenza,Madingou,-4.15,13.55,,170,162,205,192,137,11,2,6,39,168,280,236,1608,24.9
+Republic of the Congo,CG,Africa,Cuvette,Owando,-0.48,15.9,,99,141,177,163,163,93,45,89,172,232,213,168,1755,25.6
+Republic of the Congo,CG,Africa,Cuvette-Ouest,Ewo,-0.87,14.82,,101,132,168,152,143,60,25,55,130,209,212,154,1541,25.7
+Republic of the Congo,CG,Africa,Likouala,Impfondo,1.62,18.06,,36,88,163,135,148,144,158,148,202,191,162,62,1637,26.1
+Republic of the Congo,CG,Africa,Lékoumou,Sibiti,-3.68,13.35,,188,178,230,204,156,13,2,7,44,193,308,255,1778,24.4
+Republic of the Congo,CG,Africa,Niari,Dolisie,-4.2,12.67,,175,166,195,181,123,7,1,3,28,160,262,218,1519,25.1
+Republic of the Congo,CG,Africa,Plateaux,Djambala,-2.54,14.75,,131,138,193,170,135,33,12,38,99,202,242,186,1579,24.6
+Republic of the Congo,CG,Africa,Pointe-Noire,Pointe-Noire,-4.78,11.86,,136,138,145,121,70,2,0,2,10,86,167,133,1010,25.3
+Republic of the Congo,CG,Africa,Pool,Kinkala,-4.36,14.76,,166,165,206,207,149,14,3,13,57,175,278,249,1682,25.1
+Republic of the Congo,CG,Africa,Sangha,Ouesso,1.61,16.05,,48,85,158,141,150,129,94,144,212,216,167,87,1631,25.6
+Reunion,RE,Africa,Reunion,Saint-Denis,-20.88,55.45,,140,114,143,76,53,37,31,31,33,34,46,55,793,21.7
+Rwanda,RW,Africa,Kigali,Kigali,-1.95,30.06,,96,102,153,178,139,50,31,56,88,129,160,109,1291,19.8
+Rwanda,RW,Africa,Eastern Province,Rwamagana,-1.95,30.43,,93,89,145,167,127,42,26,47,86,125,157,103,1207,20.7
+Rwanda,RW,Africa,Northern Province,Byumba,-1.58,30.07,,100,108,173,193,164,67,46,75,113,160,176,126,1501,17.5
+Rwanda,RW,Africa,Southern Province,Nyanza,-2.35,29.75,,119,107,154,170,101,36,20,42,74,124,191,131,1269,20.5
+Rwanda,RW,Africa,Western Province,Kibuye,-2.06,29.35,,126,132,191,191,141,61,38,80,118,164,196,149,1587,20.0
+Saint Helena,SH,Africa,Saint Helena,Jamestown,-15.92,-5.72,,2,4,6,5,7,8,5,5,4,4,4,3,57,21.8
+Saint Helena,SH,Africa,Ascension,Georgetown,-7.93,-14.41,,4,4,10,12,8,5,7,5,4,6,5,3,73,25.4
+Sao Tome and Principe,ST,Africa,São Tomé Island,São Tomé,0.34,6.73,,130,119,167,176,127,44,22,20,41,114,158,134,1252,26.4
+Sao Tome and Principe,ST,Africa,Príncipe,Santo António,1.64,7.42,,141,136,205,202,175,75,40,37,98,226,232,155,1722,26.7
+Senegal,SN,Africa,Dakar,Dakar,14.69,-17.44,,11,8,3,6,2,14,79,191,170,49,9,13,555,24.3
+Senegal,SN,Africa,Diourbel Region,Diourbel,14.65,-16.24,,2,2,1,3,1,38,121,239,183,46,2,0,638,27.5
+Senegal,SN,Africa,Fatick,Fatick,14.33,-16.41,,2,2,1,3,1,38,121,239,183,46,2,0,638,27.5
+Senegal,SN,Africa,Kaffrine,Kaffrine,14.11,-15.55,,1,0,1,0,2,59,151,265,193,55,3,0,730,27.7
+Senegal,SN,Africa,Kaolack,Kaolack,14.15,-16.07,,1,1,1,2,2,51,142,264,203,56,2,0,725,27.2
+Senegal,SN,Africa,Kedougou,Kédougou,12.56,-12.18,,2,1,2,6,57,160,286,393,270,91,8,0,1276,28.0
+Senegal,SN,Africa,Kolda,Kolda,12.89,-14.94,,1,0,0,0,13,124,256,356,253,85,5,0,1093,27.4
+Senegal,SN,Africa,Louga,Louga,15.62,-16.22,,2,9,25,3,0,16,106,160,129,26,2,0,478,26.9
+Senegal,SN,Africa,Saint-Louis,Saint-Louis,16.02,-16.49,,3,9,38,2,0,10,65,123,109,20,1,0,380,26.4
+Senegal,SN,Africa,Sédhiou,Sédhiou,12.71,-15.56,,1,0,0,0,18,131,328,436,320,133,8,0,1375,26.5
+Senegal,SN,Africa,Tambacounda,Tambacounda,13.77,-13.67,,1,0,1,0,6,63,131,223,177,52,2,0,656,29.2
+Senegal,SN,Africa,Ziguinchor,Ziguinchor,12.57,-16.27,,1,0,15,2,9,108,312,438,315,133,8,0,1341,26.6
+Seychelles,SC,Africa,La Rivière Anglaise,Victoria,-4.62,55.46,,206,108,106,115,94,80,55,62,108,117,124,164,1339,27.3
+Seychelles,SC,Africa,La Digue and Inner Islands,La Passe,-4.35,55.83,,206,108,106,115,94,80,55,62,108,117,124,164,1339,27.3
+Sierra Leone,SL,Africa,Western Area,Freetown,8.49,-13.24,,1,2,2,25,135,399,644,699,400,187,71,4,2569,26.4
+Sierra Leone,SL,Africa,Eastern Province,Kenema,7.88,-11.19,,1,7,16,45,116,298,401,457,355,177,52,7,1932,26.1
+Sierra Leone,SL,Africa,North West,Port Loko,8.77,-12.79,,1,5,6,32,129,350,576,702,388,183,59,4,2435,26.6
+Sierra Leone,SL,Africa,Northern Province,Makeni,8.89,-12.04,,1,4,9,28,108,310,478,570,346,161,47,3,2065,26.3
+Sierra Leone,SL,Africa,Southern Province,Bo,7.96,-11.74,,1,6,15,39,118,320,406,440,348,186,52,8,1939,26.6
+Somalia,SO,Africa,Banaadir,Mogadishu,2.04,45.34,,3,1,9,72,40,23,22,25,12,47,60,14,328,26.9
+Somalia,SO,Africa,Bari,Bosaso,11.28,49.18,,1,1,1,5,5,3,3,6,8,3,7,3,46,27.9
+Somalia,SO,Africa,Bay,Baidoa,3.11,43.65,,4,3,29,170,68,23,16,30,27,138,128,27,663,26.9
+Somalia,SO,Africa,Hiiraan,Beledweyne,4.74,45.2,,2,3,16,100,39,10,6,15,16,117,104,17,445,28.1
+Somalia,SO,Africa,Lower Juba,Kismayo,-0.36,42.55,,7,2,15,89,154,84,44,25,18,47,69,35,589,27.2
+Somalia,SO,Africa,Lower Shabeelle,Marka,1.72,44.77,,3,1,12,88,51,26,17,20,11,51,61,17,358,26.8
+Somalia,SO,Africa,Middle Shabele,Jawhar,2.78,45.5,,2,2,18,118,53,19,15,41,40,107,103,14,532,27.7
+Somalia,SO,Africa,Mudug,Gaalkacyo,6.77,47.43,,1,1,5,59,39,16,4,9,24,58,35,4,255,27.7
+Somalia,SO,Africa,Nugaal,Garoowe,8.4,48.48,,1,1,3,25,23,22,1,6,13,20,14,2,131,26.8
+Somalia,SO,Africa,Sool,Laascaanood,8.48,47.36,,1,1,3,32,37,24,3,8,17,29,14,2,171,26.3
+Somalia,SO,Africa,Togdheer,Burao,9.52,45.53,,5,4,12,68,36,17,8,17,24,32,24,11,258,24.4
+Somalia,SO,Africa,Woqooyi Galbeed,Hargeysa,9.56,44.06,,4,6,24,81,41,28,36,58,56,32,18,14,398,21.6
+South Sudan,SS,Africa,Central Equatoria,Juba,4.85,31.58,,5,9,27,58,131,116,124,144,132,111,51,29,937,28.6
+South Sudan,SS,Africa,Eastern Equatoria,Torit,4.41,32.57,,12,13,40,69,105,87,104,122,114,116,60,35,877,27.5
+South Sudan,SS,Africa,Jonglei,Bor,6.21,31.56,,2,3,17,50,138,117,120,138,115,95,32,17,844,28.9
+South Sudan,SS,Africa,Lakes,Rumbek,6.81,29.68,,2,3,19,73,133,138,154,193,146,120,22,7,1010,28.6
+South Sudan,SS,Africa,Northern Bahr al Ghazal,Aweil,8.76,27.39,,0,1,7,25,117,131,166,205,160,85,5,1,903,28.6
+South Sudan,SS,Africa,Unity,Bentiu,9.26,29.8,,0,0,2,24,104,124,162,187,159,89,4,1,856,29.1
+South Sudan,SS,Africa,Upper Nile,Malakal,9.53,31.66,,0,0,2,23,80,103,140,171,144,94,5,2,764,29.0
+South Sudan,SS,Africa,Warrap,Kuacjok,8.3,27.98,,0,0,6,28,114,127,153,186,145,86,6,1,852,28.9
+South Sudan,SS,Africa,Western Bahr al Ghazal,Wau,7.7,27.99,,1,2,18,59,135,145,162,191,168,125,16,9,1031,28.1
+South Sudan,SS,Africa,Western Equatoria,Yambio,4.57,28.39,,14,31,92,173,166,144,128,175,167,160,84,26,1360,25.2
+Sudan,SD,Africa,Khartoum,Khartoum,15.55,32.53,,0,0,0,1,3,5,44,58,20,9,0,0,140,29.4
+Sudan,SD,Africa,Al Jazirah,Wad Medani,14.4,33.52,,0,0,0,1,13,30,106,134,55,19,1,0,359,29.5
+Sudan,SD,Africa,Al Qaḑārif,Al Qadarif,14.03,35.38,,0,0,1,6,40,49,142,169,84,47,3,1,542,28.0
+Sudan,SD,Africa,Blue Nile,Ad-Damazin,11.79,34.36,,0,0,1,5,49,68,122,162,104,79,4,1,595,28.9
+Sudan,SD,Africa,Eastern Darfur,El Daein,11.46,26.13,,0,0,0,1,18,46,120,162,93,29,0,0,469,28.1
+Sudan,SD,Africa,Kassala,Kassala,15.45,36.4,,0,1,0,3,14,22,78,113,45,10,1,0,287,29.2
+Sudan,SD,Africa,North Kordofan,El Obeid,13.18,30.22,,0,0,0,1,13,35,113,125,56,21,0,0,364,27.2
+Sudan,SD,Africa,Northern Darfur,El Fasher,13.63,25.35,,0,0,0,0,9,13,66,103,34,8,0,0,233,26.6
+Sudan,SD,Africa,Red Sea,Port Sudan,19.62,37.22,,6,1,0,3,2,0,3,3,1,7,12,8,46,29.1
+Sudan,SD,Africa,Sennar,Singa,13.15,33.93,,0,0,0,3,28,48,124,148,75,32,1,0,459,28.9
+Sudan,SD,Africa,Southern Darfur,Nyala,12.05,24.88,,0,0,0,1,13,34,131,148,79,23,0,0,429,27.4
+Sudan,SD,Africa,Western Darfur,Al-Junaynah,13.45,22.45,,0,0,0,1,13,34,136,224,71,15,0,0,494,25.7
+Tanzania,TZ,Africa,Dodoma,Dodoma,-6.17,35.74,,184,107,120,78,16,2,1,0,1,9,47,163,728,22.8
+Tanzania,TZ,Africa,Arusha,Arusha,-3.37,36.68,,88,73,105,147,90,18,9,14,17,66,133,110,870,21.8
+Tanzania,TZ,Africa,Dar es Salaam Region,Dar es Salaam,-6.82,39.27,,90,80,155,258,151,24,12,14,24,68,128,127,1131,26.7
+Tanzania,TZ,Africa,Geita,Geita,-2.87,32.23,,106,90,147,135,55,10,5,15,29,96,195,161,1044,23.0
+Tanzania,TZ,Africa,Mbeya,Mbeya,-8.9,33.45,,314,242,271,147,34,12,13,8,3,30,118,327,1519,16.5
+Tanzania,TZ,Africa,Morogoro,Morogoro,-6.82,37.66,,179,130,189,194,87,16,11,11,16,57,105,164,1159,23.7
+Tanzania,TZ,Africa,Mwanza,Mwanza,-2.52,32.9,,88,77,140,144,72,18,12,32,56,123,191,136,1089,23.9
+Tanzania,TZ,Africa,Rukwa,Sumbawanga,-7.97,31.62,,227,182,196,108,16,2,2,4,5,35,161,264,1202,20.7
+Tanzania,TZ,Africa,Ruvuma,Songea,-10.68,35.65,,303,230,232,127,46,14,5,4,3,17,74,228,1283,21.5
+Tanzania,TZ,Africa,Tabora,Tabora,-5.02,32.83,,175,133,149,112,30,4,1,2,7,43,157,240,1053,22.6
+Tanzania,TZ,Africa,Tanga,Tanga,-5.07,39.1,,45,34,95,210,210,46,22,21,29,85,104,85,986,26.9
+Tanzania,TZ,Africa,Zanzibar Urban/West,Zanzibar,-6.16,39.2,,62,51,119,256,186,29,13,14,22,64,101,92,1009,27.2
+Togo,TG,Africa,Maritime,Lomé,6.13,1.22,,15,33,86,118,171,181,111,57,132,140,40,16,1100,26.9
+Togo,TG,Africa,Centrale,Sokodé,8.98,1.13,,7,12,43,98,133,162,219,217,228,129,13,2,1263,25.9
+Togo,TG,Africa,Kara,Kara,9.55,1.19,,4,10,38,88,125,147,197,208,207,118,11,2,1155,26.0
+Togo,TG,Africa,Plateaux,Atakpamé,7.53,1.13,,16,28,66,110,148,187,229,190,251,157,24,10,1416,26.0
+Togo,TG,Africa,Savanes,Dapaong,10.86,0.21,,1,5,11,57,104,144,217,268,203,82,4,0,1096,27.0
+Uganda,UG,Africa,Central Region,Kampala,0.32,32.58,,65,66,148,194,158,63,57,88,117,158,166,116,1396,22.4
+Uganda,UG,Africa,Eastern Region,Jinja,0.44,33.2,,76,71,162,216,162,67,59,89,119,166,183,131,1501,23.0
+Uganda,UG,Africa,Northern Region,Gulu,2.77,32.3,,13,13,51,120,137,97,102,135,138,152,80,46,1084,25.6
+Uganda,UG,Africa,Western Region,Mbarara,-0.6,30.65,,68,71,125,129,105,42,43,72,96,122,131,87,1091,20.7
+Zambia,ZM,Africa,Lusaka Province,Lusaka,-15.41,28.29,,207,149,94,28,3,1,1,0,1,11,81,205,781,21.9
+Zambia,ZM,Africa,Central Province,Kabwe,-14.45,28.45,,252,186,119,38,2,1,1,1,0,10,96,244,950,21.3
+Zambia,ZM,Africa,Copperbelt,Ndola,-12.96,28.64,,290,198,138,30,3,1,0,1,1,11,95,268,1036,20.9
+Zambia,ZM,Africa,Eastern Province,Chipata,-13.63,32.65,,264,198,146,33,4,2,1,2,2,9,61,218,940,22.3
+Zambia,ZM,Africa,Luapula Province,Mansa,-11.2,28.89,,228,178,155,49,4,1,0,1,1,23,132,260,1032,21.7
+Zambia,ZM,Africa,Muchinga,Chinsali,-10.54,32.08,,248,187,162,45,6,2,1,1,2,15,100,226,995,21.0
+Zambia,ZM,Africa,North-Western,Solwezi,-12.17,26.39,,256,207,191,73,4,0,1,2,6,37,147,277,1201,20.2
+Zambia,ZM,Africa,Northern Province,Kasama,-10.21,31.18,,268,199,185,59,9,4,2,4,3,18,106,245,1102,20.4
+Zambia,ZM,Africa,Southern Province,Choma,-16.81,26.99,,187,157,112,34,3,1,0,0,1,11,96,203,805,20.5
+Zambia,ZM,Africa,Western Province,Mongu,-15.25,23.13,,208,157,142,32,2,0,0,0,3,20,118,208,890,23.4
+Zimbabwe,ZW,Africa,Harare,Harare,-17.83,31.05,,180,133,94,31,7,3,19,2,5,25,94,195,788,19.0
+Zimbabwe,ZW,Africa,Bulawayo,Bulawayo,-20.15,28.58,,126,119,79,31,6,3,2,1,7,27,83,144,628,19.9
+Zimbabwe,ZW,Africa,Manicaland,Mutare,-18.97,32.67,,207,173,145,69,19,16,21,5,16,37,106,248,1062,19.5
+Zimbabwe,ZW,Africa,Mashonaland Central,Bindura,-17.3,31.33,,206,154,94,25,5,2,5,1,4,18,88,202,804,19.9
+Zimbabwe,ZW,Africa,Mashonaland East Province,Marondera,-18.19,31.55,,180,133,94,31,7,3,19,2,5,25,94,195,788,19.0
+Zimbabwe,ZW,Africa,Mashonaland West,Chinhoyi,-17.37,30.2,,219,168,108,30,5,2,1,0,3,20,96,201,853,21.6
+Zimbabwe,ZW,Africa,Masvingo Province,Masvingo,-20.06,30.83,,113,107,93,45,9,6,6,2,12,31,82,149,655,20.8
+Zimbabwe,ZW,Africa,Matabeleland North,Lupane,-18.93,27.81,,143,116,69,27,2,2,0,0,2,16,63,142,582,23.0
+Zimbabwe,ZW,Africa,Matabeleland South Province,Gwanda,-20.94,29.01,,96,96,65,26,6,4,2,1,7,24,70,109,506,22.0
+Zimbabwe,ZW,Africa,Midlands Province,Gweru,-19.45,29.82,,130,118,93,39,6,4,5,1,8,28,87,177,696,19.4
+Anguilla,AI,Americas,The Valley,The Valley,18.22,-63.06,,20,12,16,26,63,42,54,66,90,108,78,40,615,27.2
+Antigua and Barbuda,AG,Americas,Saint John Parish,Saint John’s,17.12,-61.84,,41,29,35,52,91,92,114,135,143,176,132,70,1110,27.2
+Antigua and Barbuda,AG,Americas,Barbuda,Codrington,17.64,-61.82,,29,19,26,41,78,70,85,109,125,146,107,55,890,27.1
+Aruba,AW,Americas,Oranjestad,Oranjestad,12.52,-70.03,,29,15,10,11,21,21,26,27,51,94,90,60,455,27.5
+Bahamas,BS,Americas,Acklins,Masons Bay,22.54,-73.88,,29,21,22,34,69,52,35,48,62,110,76,36,594,26.7
+Bahamas,BS,Americas,Crooked Island and Long Cay,Colonel Hill,22.75,-74.2,,28,19,19,33,63,47,35,44,55,99,67,34,543,26.5
+Bahamas,BS,Americas,Inagua,Matthew Town,20.95,-73.67,,35,22,30,38,92,70,47,66,94,135,78,40,747,27.1
+Bahamas,BS,Americas,Long Island,Clarence Town,23.1,-74.98,,29,20,20,36,74,65,49,57,75,107,64,32,628,26.6
+Bahamas,BS,Americas,Mayaguana,Abraham’s Bay,22.37,-72.97,,30,23,26,32,91,68,45,60,87,123,84,35,704,26.6
+Bahamas,BS,Americas,Ragged Island,Duncan Town,22.19,-75.73,,38,29,35,56,144,146,109,137,156,191,100,45,1186,26.8
+Barbados,BB,Americas,Saint Michael,Bridgetown,13.11,-59.62,,34,19,19,28,51,72,74,95,98,132,107,49,778,27.4
+Belize,BZ,Americas,Cayo District,Belmopan,17.25,-88.76,,101,55,45,34,118,230,149,174,198,243,170,126,1643,25.8
+Belize,BZ,Americas,Belize District,Belize City,17.5,-88.2,,115,58,46,34,127,224,152,167,184,250,184,132,1673,27.0
+Belize,BZ,Americas,Corozal District,Corozal,18.39,-88.39,,68,40,38,39,130,201,120,154,172,221,128,81,1392,26.8
+Belize,BZ,Americas,Orange Walk District,Orange Walk,18.08,-88.56,,82,45,38,35,121,222,137,174,190,230,146,103,1523,25.8
+Belize,BZ,Americas,Stann Creek,Dangriga,16.97,-88.23,,131,74,56,38,123,218,165,173,188,254,207,148,1775,26.9
+Belize,BZ,Americas,Toledo District,Punta Gorda,16.1,-88.81,,134,95,74,55,138,244,209,215,249,250,229,146,2038,26.0
+Bolivia,BO,Americas,Chuquisaca Department,Sucre,-19.03,-65.26,,117,109,70,32,11,17,7,9,15,41,46,99,573,14.2
+Bolivia,BO,Americas,Beni Department,Trinidad,-14.83,-64.9,,306,278,224,134,98,61,42,34,65,137,196,300,1875,26.2
+Bolivia,BO,Americas,Cochabamba,Cochabamba,-17.38,-66.16,,104,97,55,20,6,44,5,8,12,25,36,86,498,13.2
+Bolivia,BO,Americas,Oruro,Oruro,-17.97,-67.09,,100,89,53,19,6,45,7,11,17,25,29,80,481,7.8
+Bolivia,BO,Americas,Pando,Cobija,-11.03,-68.77,,246,257,218,140,68,27,23,37,70,132,176,227,1621,25.6
+Bolivia,BO,Americas,Potosí Department,Potosí,-19.58,-65.75,,107,99,62,22,4,14,4,4,12,36,35,89,488,9.3
+Bolivia,BO,Americas,Santa Cruz Department,Santa Cruz de la Sierra,-17.79,-63.18,,169,150,115,92,85,70,38,40,48,84,112,136,1139,24.5
+Bolivia,BO,Americas,Tarija Department,Tarija,-21.54,-64.73,,126,106,80,23,5,2,3,2,8,38,56,112,561,11.8
+"Bonaire, Saint Eustatius and Saba",BQ,Americas,Bonaire,Kralendijk,12.15,-68.27,,37,18,9,16,24,30,40,45,57,91,115,59,541,27.5
+"Bonaire, Saint Eustatius and Saba",BQ,Americas,Sint Eustatius,Oranjestad,17.48,-62.99,,24,15,20,31,67,49,58,72,92,112,82,40,662,27.3
+Brazil,BR,Americas,Para,Tailandia,-2.95,-48.95,yes,296,325,365,337,226,99,63,44,40,51,92,185,2123,26.7
+Brazil,BR,Americas,Federal District,Brasília,-15.78,-47.93,,209,180,197,107,25,5,2,11,32,113,200,221,1302,22.2
+Brazil,BR,Americas,Alagoas,Maceió,-9.67,-35.74,,72,68,87,123,176,204,164,105,60,45,25,29,1158,26.1
+Brazil,BR,Americas,Amazonas,Manaus,-3.1,-60.02,,224,236,268,262,205,119,76,50,68,103,135,213,1959,27.1
+Brazil,BR,Americas,Bahia,Salvador,-12.98,-38.49,,83,87,100,147,166,138,128,96,71,69,72,57,1214,25.6
+Brazil,BR,Americas,Ceará,Fortaleza,-3.72,-38.54,,128,155,223,249,145,90,44,9,3,5,7,24,1082,27.2
+Brazil,BR,Americas,Goiás,Goiânia,-16.68,-49.25,,239,206,209,109,24,6,3,8,44,122,194,234,1398,23.1
+Brazil,BR,Americas,Maranhão,São Luís,-2.53,-44.3,,191,247,322,357,238,148,88,23,23,15,16,47,1715,27.2
+Brazil,BR,Americas,Mato Grosso do Sul,Campo Grande,-20.44,-54.65,,197,143,129,83,85,46,32,38,75,128,149,175,1280,23.3
+Brazil,BR,Americas,Minas Gerais,Belo Horizonte,-19.92,-43.94,,223,132,153,53,27,11,7,18,42,88,190,266,1210,20.2
+Brazil,BR,Americas,Pará,Belém,-1.46,-48.5,,311,369,411,383,275,171,119,93,75,79,94,188,2568,27.0
+Brazil,BR,Americas,Pernambuco,Recife,-8.05,-34.88,,85,94,124,170,203,261,206,115,58,36,24,38,1414,26.1
+Brazil,BR,Americas,Rio de Janeiro,Rio de Janeiro,-22.91,-43.18,,208,152,173,100,71,49,45,42,69,108,220,232,1469,23.3
+British Virgin Islands,VG,Americas,Road Town,Road Town,18.43,-64.62,,23,14,20,28,63,46,57,72,91,104,87,40,645,27.2
+Cayman Islands,KY,Americas,George Town,George Town,19.29,-81.37,,26,15,13,14,66,94,62,81,105,154,88,39,757,27.6
+Cayman Islands,KY,Americas,Sister Island,Little Cayman,19.66,-80.11,,32,23,27,37,113,130,88,117,138,182,93,43,1023,27.5
+Chile,CL,Americas,Arica y Parinacota Region,Arica,-18.48,-70.3,,5,5,3,1,0,1,4,2,2,1,1,2,27,17.2
+Chile,CL,Americas,Tarapacá,Iquique,-20.21,-70.15,,1,1,1,0,0,1,2,1,2,0,1,0,10,17.9
+Colombia,CO,Americas,Cesar,Aguachica,8.31,-73.61,yes,30,35,70,104,122,87,93,98,100,138,128,63,1068,26.8
+Colombia,CO,Americas,Meta,Villavicencio,4.14,-73.63,yes,44,66,165,297,344,282,251,201,167,259,231,131,2438,19.0
+Colombia,CO,Americas,Bogota D.C.,Bogotá,4.61,-74.08,,44,71,132,209,207,162,134,108,103,186,165,103,1624,18.8
+Colombia,CO,Americas,Antioquia,Medellín,6.25,-75.57,,116,92,138,220,243,172,177,193,193,220,205,152,2121,16.4
+Colombia,CO,Americas,Atlántico,Barranquilla,10.97,-74.78,,2,2,6,38,151,111,120,129,168,220,143,37,1127,27.8
+Colombia,CO,Americas,Bolívar,Cartagena,10.4,-75.49,,2,3,10,60,178,135,160,160,182,242,181,56,1369,28.1
+Colombia,CO,Americas,Cesar Department,Valledupar,10.47,-73.25,,4,4,20,44,112,68,50,70,90,140,83,32,717,22.8
+Colombia,CO,Americas,Córdoba,Montería,8.75,-75.88,,18,10,29,106,168,151,190,160,160,142,130,63,1327,27.9
+Colombia,CO,Americas,Magdalena Department,Santa Marta,11.24,-74.19,,2,2,7,30,114,83,79,96,130,175,104,26,848,27.3
+Colombia,CO,Americas,Norte de Santander Department,Cúcuta,7.91,-72.5,,38,42,65,106,99,72,69,58,79,101,111,72,912,25.6
+Colombia,CO,Americas,Risaralda Department,Pereira,4.81,-75.69,,113,118,161,217,202,146,130,142,150,221,215,173,1988,16.1
+Colombia,CO,Americas,Santander Department,Bucaramanga,7.12,-73.12,,44,54,110,126,145,97,97,105,100,161,136,72,1247,20.1
+Colombia,CO,Americas,Tolima Department,Ibagué,4.44,-75.2,,64,91,137,189,171,116,88,78,94,186,166,122,1502,23.0
+Colombia,CO,Americas,Valle del Cauca Department,Cali,3.43,-76.52,,56,70,96,135,110,55,42,38,52,126,150,93,1023,16.3
+Costa Rica,CR,Americas,Puntarenas,Quepos,9.43,-84.16,yes,51,29,39,108,277,265,281,268,294,337,235,104,2288,26.2
+Costa Rica,CR,Americas,San José,San José,9.93,-84.08,,38,22,29,76,220,209,184,198,256,301,188,70,1791,23.4
+Costa Rica,CR,Americas,Guanacaste Province,Liberia,10.64,-85.44,,4,3,4,29,222,226,165,222,317,359,163,17,1731,27.5
+Costa Rica,CR,Americas,Limón Province,Limón,9.99,-83.04,,170,97,106,143,288,294,311,254,260,348,349,222,2842,24.4
+Costa Rica,CR,Americas,Puntarenas Province,Puntarenas,9.98,-84.84,,14,8,10,48,198,190,150,186,259,288,132,34,1517,27.1
+Cuba,CU,Americas,Havana,Havana,23.13,-82.38,,30,29,23,33,64,108,83,108,102,87,45,30,742,26.3
+Cuba,CU,Americas,Camagüey,Camagüey,21.38,-77.92,,16,21,38,56,153,161,82,132,146,122,40,17,984,26.2
+Cuba,CU,Americas,Ciego de Ávila Province,Ciego de Ávila,21.84,-78.76,,16,21,36,53,142,154,84,128,137,116,40,19,946,26.1
+Cuba,CU,Americas,Cienfuegos Province,Cienfuegos,22.15,-80.45,,13,16,13,22,61,72,62,83,84,75,22,18,541,27.1
+Cuba,CU,Americas,Granma Province,Bayamo,20.37,-76.64,,19,17,24,40,89,84,47,69,78,100,42,21,630,27.1
+Cuba,CU,Americas,Guantánamo Province,Guantánamo,20.14,-75.21,,21,16,19,28,62,61,37,44,65,126,63,28,570,26.9
+Cuba,CU,Americas,Holguín Province,Holguín,20.89,-76.26,,26,22,25,41,100,97,58,77,86,122,62,31,747,26.7
+Cuba,CU,Americas,Las Tunas Province,Las Tunas,20.96,-76.95,,23,21,30,44,112,117,62,91,99,121,55,27,802,26.9
+Cuba,CU,Americas,Matanzas Province,Matanzas,23.04,-81.58,,19,24,17,24,59,86,72,88,85,74,36,23,607,26.4
+Cuba,CU,Americas,Pinar del Río,Pinar del Río,22.42,-83.7,,35,28,25,35,76,124,95,120,119,93,38,24,812,26.1
+Cuba,CU,Americas,Santiago de Cuba Province,Santiago de Cuba,20.02,-75.82,,13,11,13,27,54,53,33,39,53,98,44,19,457,26.8
+Cuba,CU,Americas,Villa Clara Province,Santa Clara,22.41,-79.97,,13,18,16,25,76,67,60,70,79,71,24,17,536,26.1
+Curacao,CW,Americas,Willemstad,Willemstad,12.12,-68.89,,41,22,10,13,18,22,27,26,45,82,117,64,487,27.5
+Dominica,DM,Americas,Saint George Parish,Roseau,15.3,-61.39,,61,45,46,75,106,133,157,173,169,199,161,94,1419,26.9
+Dominican Republic,DO,Americas,Nacional,Santo Domingo,18.47,-69.89,,24,21,22,40,68,48,55,68,60,64,68,42,580,26.4
+Dominican Republic,DO,Americas,Azua Province,Azua,18.45,-70.73,,23,20,22,40,67,47,56,69,60,66,70,43,583,24.3
+Dominican Republic,DO,Americas,Barahona Province,Santa Cruz de Barahona,18.21,-71.1,,24,21,33,44,73,56,57,87,60,101,97,38,691,25.0
+Dominican Republic,DO,Americas,Duarte Province,San Francisco de Macorís,19.29,-70.25,,52,31,39,45,68,40,52,57,61,61,89,59,654,26.4
+Dominican Republic,DO,Americas,La Romana,La Romana,18.42,-68.97,,38,27,25,46,67,46,49,59,65,62,78,47,609,27.3
+Dominican Republic,DO,Americas,Monseñor Nouel,Bonao,18.94,-70.41,,34,24,29,41,62,38,47,55,53,56,69,49,557,21.6
+Dominican Republic,DO,Americas,Peravia,Baní,18.28,-70.33,,23,20,22,40,67,47,56,69,60,66,70,43,583,24.3
+Dominican Republic,DO,Americas,Puerto Plata,Puerto Plata,19.79,-70.69,,50,29,39,46,78,50,57,66,76,80,99,54,724,26.4
+Dominican Republic,DO,Americas,San Juan Province,San Juan de la Maguana,18.81,-71.23,,27,19,28,38,56,35,36,52,44,55,63,37,490,22.7
+Dominican Republic,DO,Americas,San Pedro de Macorís,San Pedro de Macorís,18.45,-69.31,,31,24,22,41,72,48,58,64,67,61,73,43,604,27.1
+Dominican Republic,DO,Americas,Santiago Province,Santiago de los Caballeros,19.45,-70.69,,49,29,38,44,64,39,49,55,58,60,86,56,627,25.3
+Dominican Republic,DO,Americas,Valverde Province,Mao,19.55,-71.08,,41,24,37,38,52,32,35,42,46,51,76,46,520,25.6
+Ecuador,EC,Americas,Esmeraldas,Quininde,0.33,-79.47,yes,210,214,239,227,158,78,32,20,34,50,52,102,1416,25.1
+Ecuador,EC,Americas,Pichincha,Quito,-0.23,-78.52,,139,143,176,177,122,58,34,25,38,76,90,100,1178,17.5
+Ecuador,EC,Americas,Azuay,Cuenca,-2.9,-79.0,,85,97,124,106,89,79,58,51,49,80,86,82,986,13.2
+Ecuador,EC,Americas,Chimborazo Province,Riobamba,-1.67,-78.66,,124,146,162,162,129,111,89,75,67,109,113,113,1400,11.1
+Ecuador,EC,Americas,Cotopaxi,Latacunga,-0.93,-78.62,,124,141,159,160,119,85,65,53,52,92,101,104,1255,11.5
+Ecuador,EC,Americas,El Oro,Machala,-3.26,-79.96,,64,110,130,61,28,15,11,8,8,17,20,29,501,23.9
+Ecuador,EC,Americas,Esmeraldas,Esmeraldas,0.96,-79.65,,164,162,171,179,135,71,34,20,30,46,49,84,1145,25.8
+Ecuador,EC,Americas,Guayas,Guayaquil,-2.2,-79.89,,123,215,212,126,38,10,3,3,2,6,8,24,770,27.3
+Ecuador,EC,Americas,Imbabura,Ibarra,0.35,-78.12,,104,105,132,148,108,59,40,26,40,81,103,98,1044,13.1
+Ecuador,EC,Americas,Loja,Loja,-3.99,-79.2,,65,101,104,68,41,34,28,20,20,43,49,56,629,17.9
+Ecuador,EC,Americas,Manabí,Portoviejo,-1.06,-80.45,,104,159,152,82,31,10,3,2,2,4,4,20,573,24.7
+Ecuador,EC,Americas,Santo Domingo de los Tsáchilas,Santo Domingo de los Colorados,-0.25,-79.18,,235,250,283,252,165,73,31,20,34,53,55,108,1559,24.3
+Ecuador,EC,Americas,Tungurahua Province,Ambato,-1.25,-78.62,,124,141,159,160,119,85,65,53,52,92,101,104,1255,11.5
+El Salvador,SV,Americas,San Salvador Department,San Salvador,13.69,-89.19,,4,5,8,39,193,232,197,246,283,226,48,10,1491,26.9
+El Salvador,SV,Americas,Chalatenango Department,Chalatenango,14.04,-88.94,,9,8,9,32,152,186,151,189,218,174,43,18,1189,24.2
+El Salvador,SV,Americas,La Union,La Unión,13.34,-87.84,,3,3,6,34,190,199,136,186,246,215,41,10,1269,27.1
+El Salvador,SV,Americas,San Miguel Department,San Miguel,13.48,-88.18,,3,3,6,34,190,199,136,186,246,215,41,10,1269,27.1
+El Salvador,SV,Americas,San Vicente Department,San Vicente,13.64,-88.78,,3,4,6,32,169,193,155,198,234,204,40,10,1248,27.3
+El Salvador,SV,Americas,Santa Ana Department,Santa Ana,13.99,-89.56,,10,9,10,35,161,202,175,213,240,179,47,17,1298,24.1
+French Guiana,GF,Americas,Guyane,Cayenne,4.94,-52.33,,300,264,250,369,504,334,217,109,54,58,110,303,2872,26.3
+Grenada,GD,Americas,Saint George Parish,Saint George's,12.05,-61.75,,61,30,36,39,79,146,164,164,139,165,172,108,1303,27.5
+Grenada,GD,Americas,Carriacou and Petite Martinique,Hillsborough,12.48,-61.46,,44,22,28,28,59,99,114,123,114,142,131,72,976,27.5
+Guadeloupe,GP,Americas,Guadeloupe,Basse-Terre,16.0,-61.73,,45,31,34,57,92,106,126,140,148,172,146,73,1170,27.2
+Guatemala,GT,Americas,Peten,Sayaxche,16.53,-90.19,yes,93,58,51,46,145,269,189,242,307,257,153,110,1920,25.2
+Guatemala,GT,Americas,Guatemala,Guatemala City,14.64,-90.51,,5,7,12,41,163,225,172,223,243,191,43,8,1333,21.0
+Guatemala,GT,Americas,Alta Verapaz,Cobán,15.47,-90.37,,32,20,24,41,142,235,166,226,282,197,68,35,1468,20.0
+Guatemala,GT,Americas,Chimaltenango,Chimaltenango,14.66,-90.82,,5,7,12,41,163,225,172,223,243,191,43,8,1333,21.0
+Guatemala,GT,Americas,Chiquimula,Chiquimula,14.8,-89.55,,58,45,38,43,133,200,171,193,223,169,101,63,1437,22.4
+Guatemala,GT,Americas,Escuintla,Escuintla,14.3,-90.79,,5,7,12,41,163,225,172,223,243,191,43,8,1333,21.0
+Guatemala,GT,Americas,Huehuetenango,Huehuetenango,15.32,-91.47,,12,9,20,46,165,279,189,258,321,232,50,15,1596,16.6
+Guatemala,GT,Americas,Izabal Department,Puerto Barrios,15.73,-88.6,,104,78,61,51,127,214,188,195,227,205,174,113,1737,24.3
+Guatemala,GT,Americas,Jalapa,Jalapa,14.64,-89.99,,14,13,14,34,143,195,161,202,214,152,47,19,1208,21.4
+Guatemala,GT,Americas,Jutiapa,Jutiapa,14.28,-89.89,,14,13,14,34,143,195,161,202,214,152,47,19,1208,21.4
+Guatemala,GT,Americas,Quetzaltenango,Quetzaltenango,14.84,-91.52,,6,7,22,63,217,315,226,289,353,291,58,10,1857,15.3
+Guatemala,GT,Americas,Quiché,Santa Cruz del Quiché,15.03,-91.15,,6,7,22,63,217,315,226,289,353,291,58,10,1857,15.3
+Guatemala,GT,Americas,Retalhuleu,Retalhuleu,14.54,-91.68,,7,6,23,75,276,342,264,319,377,329,73,10,2101,25.6
+Guyana,GY,Americas,Demerara-Mahaica,Georgetown,6.8,-58.16,,181,117,94,144,315,314,302,193,102,103,181,257,2303,27.0
+Guyana,GY,Americas,Barima-Waini,Mabaruma,8.2,-59.78,,132,86,63,95,229,253,237,174,102,112,174,207,1864,25.9
+Guyana,GY,Americas,Cuyuni-Mazaruni,Bartica,6.41,-58.62,,166,116,97,141,295,267,262,175,89,88,146,216,2058,25.8
+Guyana,GY,Americas,East Berbice-Corentyne,New Amsterdam,6.25,-57.52,,144,106,93,144,275,268,255,166,82,84,120,204,1941,27.1
+Guyana,GY,Americas,Pomeroon-Supenaam,Anna Regina,7.27,-58.48,,178,117,89,141,313,315,279,177,106,105,197,260,2277,26.7
+Guyana,GY,Americas,Potaro-Siparuni,Mahdia,5.28,-59.15,,124,88,70,131,268,285,245,190,91,76,104,136,1808,25.3
+Guyana,GY,Americas,Upper Demerara-Berbice,Linden,6.01,-58.31,,163,118,102,145,299,261,259,176,87,87,134,206,2037,26.3
+Guyana,GY,Americas,Upper Takutu-Upper Essequibo,Lethem,3.37,-59.8,,25,27,29,105,259,274,247,181,79,62,54,45,1387,28.2
+Haiti,HT,Americas,Ouest,Port-au-Prince,18.54,-72.34,,19,16,24,37,62,41,38,64,49,75,56,28,509,27.5
+Haiti,HT,Americas,Artibonite,Gonaïves,19.45,-72.69,,35,21,29,34,58,39,33,49,55,79,72,38,542,25.6
+Haiti,HT,Americas,Centre,Hinche,19.14,-72.01,,25,18,28,37,57,35,32,54,43,63,63,32,487,25.7
+Haiti,HT,Americas,Grand'Anse,Jérémie,18.65,-74.12,,33,20,22,29,79,69,63,82,89,122,79,36,723,27.3
+Haiti,HT,Americas,Nippes,Miragoâne,18.45,-73.09,,24,18,25,34,61,44,33,55,54,94,67,30,539,27.8
+Haiti,HT,Americas,Nord,Cap-Haïtien,19.76,-72.2,,43,25,33,37,69,49,39,55,74,96,88,46,654,26.7
+Haiti,HT,Americas,Nord-Est,Fort Liberté,19.66,-71.84,,37,21,34,35,50,31,30,41,43,55,71,41,489,26.0
+Haiti,HT,Americas,Nord-Ouest,Port-de-Paix,19.94,-72.83,,39,23,28,34,79,63,47,66,89,113,79,40,700,27.0
+Haiti,HT,Americas,Sud,Les Cayes,18.19,-73.75,,32,23,28,34,82,75,69,88,96,137,88,43,795,27.5
+Haiti,HT,Americas,Sud-Est,Jacmel,18.24,-72.54,,20,18,28,37,62,47,48,73,62,90,64,35,584,27.3
+Honduras,HN,Americas,Atlantida,La Ceiba,15.76,-86.79,yes,207,123,90,52,101,164,152,155,179,305,322,219,2069,26.3
+Honduras,HN,Americas,Francisco Morazán Department,Tegucigalpa,14.08,-87.21,,8,8,10,40,170,201,114,148,213,184,43,28,1167,23.2
+Honduras,HN,Americas,Bay Islands,Coxen Hole,16.32,-86.54,,175,104,74,46,104,186,182,175,192,331,321,200,2090,27.4
+Honduras,HN,Americas,Choluteca Department,Ciudad Choluteca,13.31,-87.18,,5,5,9,39,187,216,104,142,240,226,40,24,1237,24.8
+Honduras,HN,Americas,Colón Department,Trujillo,15.92,-85.95,,199,117,86,50,95,153,147,146,160,301,321,215,1990,26.2
+Honduras,HN,Americas,Comayagua Department,Comayagua,14.46,-87.64,,27,20,20,39,139,183,120,140,188,157,67,46,1146,22.0
+Honduras,HN,Americas,Copán Department,Santa Rosa de Copán,14.77,-88.78,,59,45,38,43,128,197,164,185,217,168,105,68,1417,22.2
+Honduras,HN,Americas,Cortés Department,San Pedro Sula,15.51,-88.03,,111,83,64,44,105,170,158,153,179,187,174,118,1546,24.7
+Honduras,HN,Americas,Ocotepeque Department,Nueva Ocotepeque,14.43,-89.18,,26,21,20,37,142,198,165,198,224,158,62,33,1284,22.2
+Honduras,HN,Americas,Olancho Department,Juticalpa,14.66,-86.22,,36,27,24,35,119,163,119,118,134,146,76,54,1051,23.8
+Honduras,HN,Americas,Santa Bárbara Department,Santa Bárbara,14.92,-88.24,,63,47,39,41,122,184,149,162,200,166,111,70,1354,22.8
+Honduras,HN,Americas,Valle Department,Nacaome,13.54,-87.49,,2,3,7,37,198,214,111,160,250,231,39,17,1269,27.4
+Honduras,HN,Americas,Yoro Department,Yoro,15.14,-87.13,,86,56,48,39,106,151,115,120,147,177,145,103,1293,22.2
+Jamaica,JM,Americas,Kingston,Kingston,18.0,-76.79,,33,19,29,41,111,89,69,104,127,170,87,49,928,27.0
+Jamaica,JM,Americas,Manchester,Mandeville,18.04,-77.51,,43,23,36,51,126,91,69,95,128,162,92,49,965,26.9
+Jamaica,JM,Americas,Portland Parish,Port Antonio,18.18,-76.45,,35,18,27,40,117,101,75,111,131,180,94,51,980,27.2
+Jamaica,JM,Americas,Saint Ann Parish,Saint Ann’s Bay,18.44,-77.2,,48,34,52,58,141,128,92,118,151,183,113,50,1168,26.5
+Jamaica,JM,Americas,Saint James Parish,Montego Bay,18.47,-77.92,,44,34,47,57,150,150,109,146,190,217,131,50,1325,27.7
+Jamaica,JM,Americas,Saint Mary Parish,Port Maria,18.37,-76.89,,46,30,39,51,136,125,94,122,151,193,118,58,1163,26.7
+Jamaica,JM,Americas,Saint Thomas Parish,Morant Bay,17.88,-76.41,,35,18,27,40,117,101,75,111,131,180,94,51,980,27.2
+Jamaica,JM,Americas,St. Elizabeth,Black River,18.03,-77.85,,48,24,37,56,141,102,76,100,141,171,102,50,1048,28.2
+Martinique,MQ,Americas,Martinique,Fort-de-France,14.6,-61.07,,66,46,51,94,111,133,157,184,178,198,167,92,1477,27.4
+Mexico,MX,Americas,Chiapas,Palenque,17.51,-91.98,yes,123,77,55,65,146,289,183,273,344,307,180,109,2151,25.3
+Mexico,MX,Americas,Mexico City,Mexico City,19.43,-99.13,,9,12,15,22,55,135,154,153,148,64,19,6,792,13.8
+Mexico,MX,Americas,Aguascalientes,Aguascalientes,21.88,-102.28,,12,17,10,4,22,92,130,108,99,33,12,8,547,17.0
+Mexico,MX,Americas,Chiapas,Tuxtla,16.75,-93.12,,94,64,53,55,136,258,187,255,330,258,152,95,1937,20.5
+Mexico,MX,Americas,Jalisco,Guadalajara,20.68,-103.35,,10,17,7,2,28,149,205,169,143,51,14,7,802,19.9
+Mexico,MX,Americas,Michoacán,Morelia,19.7,-101.18,,9,16,13,4,34,123,170,167,145,55,16,5,757,18.3
+Mexico,MX,Americas,México,Toluca,19.29,-99.65,,9,12,15,22,55,135,154,153,148,64,19,6,792,13.8
+Mexico,MX,Americas,Puebla,Puebla,19.05,-98.21,,12,11,19,29,67,160,142,159,169,79,22,9,878,16.7
+Mexico,MX,Americas,Querétaro,Santiago de Querétaro,20.59,-100.39,,10,16,15,9,37,117,157,136,124,42,14,5,682,17.4
+Mexico,MX,Americas,San Luis Potosí,San Luis Potosí,22.15,-100.97,,11,17,11,6,28,83,109,89,94,33,13,7,501,15.9
+Mexico,MX,Americas,Tabasco,Villahermosa,17.99,-92.94,,149,86,60,47,113,233,169,253,338,351,232,140,2171,25.7
+Mexico,MX,Americas,Veracruz,Xalapa de Enríquez,19.53,-96.92,,42,31,41,52,83,211,204,227,274,175,81,40,1461,19.3
+Mexico,MX,Americas,Yucatán,Mérida,20.97,-89.62,,33,29,20,26,73,183,128,152,188,127,52,34,1045,26.5
+Montserrat,MS,Americas,Saint Anthony,Plymouth,16.71,-62.21,,45,29,34,54,87,77,98,114,126,158,117,64,1003,27.4
+Nicaragua,NI,Americas,Managua Department,Managua,12.13,-86.25,,1,2,5,27,202,207,115,172,289,312,112,8,1452,27.6
+Nicaragua,NI,Americas,Boaco Department,Boaco,12.47,-85.66,,2,3,6,26,181,196,113,155,271,272,69,10,1304,25.2
+Nicaragua,NI,Americas,Chontales Department,Juigalpa,12.11,-85.37,,1,2,4,24,187,187,117,170,277,303,106,8,1386,27.4
+Nicaragua,NI,Americas,Estelí Department,Estelí,13.09,-86.36,,4,4,10,35,184,211,105,144,259,242,42,17,1257,23.9
+Nicaragua,NI,Americas,León Department,León,12.44,-86.88,,2,2,8,35,216,229,114,173,299,294,68,10,1450,28.4
+Nicaragua,NI,Americas,Matagalpa Department,Matagalpa,12.93,-85.92,,8,7,10,30,166,196,112,139,235,225,49,18,1195,23.9
+Nicaragua,NI,Americas,North Caribbean Coast,Puerto Cabezas,14.04,-83.39,,102,60,44,50,153,239,242,220,193,358,270,147,2078,27.4
+Nicaragua,NI,Americas,Nueva Segovia Department,Ocotal,13.63,-86.47,,8,8,11,37,167,201,106,132,215,204,43,26,1158,23.4
+Nicaragua,NI,Americas,Rivas Department,Rivas,11.44,-85.83,,2,2,3,23,187,182,119,178,276,316,133,9,1430,27.9
+Nicaragua,NI,Americas,Río San Juan Department,San Carlos,11.13,-84.78,,16,9,11,37,185,179,134,179,256,297,137,27,1467,26.4
+Nicaragua,NI,Americas,South Caribbean Coast,Bluefields,12.01,-83.76,,94,48,38,62,272,337,352,315,337,424,328,137,2744,26.4
+Panama,PA,Americas,Panamá,Panama City,8.99,-79.52,,20,9,18,107,245,253,204,220,245,260,248,108,1937,27.2
+Panama,PA,Americas,Bocas del Toro Province,Bocas del Toro,9.34,-82.24,,124,67,82,132,294,278,320,269,245,316,361,197,2685,25.0
+Panama,PA,Americas,Chiriquí Province,David,8.43,-82.43,,50,28,42,101,285,232,272,265,238,292,298,113,2216,24.4
+Panama,PA,Americas,Coclé,Penonomé,8.52,-80.36,,19,9,16,97,244,215,207,221,247,245,246,92,1858,25.0
+Panama,PA,Americas,Colón,Colón,9.36,-79.9,,31,11,21,96,269,285,284,275,269,280,272,120,2213,27.3
+Panama,PA,Americas,Darién,La Palma,8.4,-78.14,,45,18,53,165,267,253,220,221,253,248,240,149,2132,26.5
+Panama,PA,Americas,Embera,Unión Chocó,8.08,-77.54,,81,39,99,223,288,262,270,244,270,251,253,196,2476,25.0
+Panama,PA,Americas,Guna Yala,El Porvenir,9.55,-78.95,,60,25,63,187,342,351,336,313,295,296,299,175,2742,26.9
+Panama,PA,Americas,Herrera Province,Chitré,7.96,-80.43,,16,8,16,99,246,212,202,217,255,246,243,86,1846,26.5
+Panama,PA,Americas,Ngöbe-Buglé Comarca,Llano Tugrí,8.48,-81.71,,34,18,30,99,278,228,258,258,249,284,286,103,2125,23.9
+Panama,PA,Americas,Veraguas Province,Santiago de Veraguas,8.1,-80.98,,18,9,18,100,254,215,223,233,260,261,258,87,1936,26.5
+Paraguay,PY,Americas,Alto Paraguay,Fuerte Olimpo,-21.04,-57.87,,122,134,100,78,80,40,26,16,41,99,141,128,1005,26.7
+Paraguay,PY,Americas,Amambay Department,Pedro Juan Caballero,-22.55,-55.74,,182,185,116,122,120,76,47,46,85,150,170,176,1475,22.0
+Paraguay,PY,Americas,Boquerón Department,Filadelfia,-22.34,-60.03,,104,127,105,80,63,26,18,12,22,75,106,117,855,25.9
+Paraguay,PY,Americas,Concepción,Concepción,-23.4,-57.43,,157,151,120,139,116,71,48,31,73,151,204,167,1428,24.4
+Peru,PE,Americas,Lima Province,Lima,-12.04,-77.03,,3,5,4,1,1,1,1,1,1,1,2,3,24,18.2
+Peru,PE,Americas,Arequipa,Arequipa,-16.4,-71.54,,35,47,25,6,2,0,2,1,3,7,4,16,148,11.0
+Peru,PE,Americas,Cajamarca Department,Cajamarca,-7.16,-78.5,,58,49,78,54,20,6,7,3,11,39,47,43,415,14.4
+Peru,PE,Americas,Cuzco Department,Cusco,-13.53,-71.97,,129,127,96,44,9,4,11,8,18,63,72,137,718,8.3
+Peru,PE,Americas,Ica,Ica,-14.08,-75.73,,13,16,11,3,4,1,2,2,3,5,6,14,80,18.7
+Peru,PE,Americas,Junin,Huancayo,-12.07,-75.21,,64,74,60,17,9,4,7,7,13,27,36,71,389,8.7
+Peru,PE,Americas,La Libertad,Trujillo,-8.12,-79.03,,23,21,35,22,9,2,6,2,5,16,18,18,177,18.0
+Peru,PE,Americas,Lambayeque,Chiclayo,-6.77,-79.85,,8,12,27,8,4,1,1,1,2,6,6,6,82,20.3
+Peru,PE,Americas,Loreto,Iquitos,-3.75,-73.25,,301,251,367,305,278,218,167,157,189,286,291,298,3108,25.6
+Peru,PE,Americas,Piura,Piura,-5.18,-80.66,,12,35,52,13,4,2,2,1,1,4,4,7,137,25.5
+Peru,PE,Americas,Tacna,Tacna,-18.01,-70.25,,11,10,7,2,0,1,3,2,2,2,2,6,48,15.2
+Peru,PE,Americas,Ucayali,Pucallpa,-8.38,-74.55,,170,172,150,137,88,70,54,46,64,132,143,154,1380,27.0
+Puerto Rico,PR,Americas,San Juan,San Juan,18.47,-66.11,,51,45,61,76,129,90,100,130,162,161,137,64,1206,26.8
+Puerto Rico,PR,Americas,Arecibo,Arecibo,18.47,-66.72,,45,37,50,71,119,86,95,122,153,152,128,59,1117,26.7
+Puerto Rico,PR,Americas,Culebra,Culebra,18.3,-65.3,,40,29,38,54,99,73,88,113,146,142,122,59,1003,27.3
+Puerto Rico,PR,Americas,Fajardo,Fajardo,18.33,-65.65,,51,41,54,74,126,92,107,138,176,167,145,71,1242,26.9
+Puerto Rico,PR,Americas,Guayama,Guayama,17.98,-66.11,,64,43,52,89,107,83,103,120,120,118,145,79,1123,25.5
+Puerto Rico,PR,Americas,Mayagüez,Mayagüez,18.2,-67.14,,41,29,40,73,90,66,80,96,109,111,110,54,899,26.4
+Puerto Rico,PR,Americas,Ponce,Ponce,18.01,-66.62,,41,29,40,73,90,66,80,96,109,111,110,54,899,26.4
+Saint Barthelemy,BL,Americas,Gustavia,Gustavia,17.89,-62.85,,20,12,16,26,63,42,54,66,90,108,78,40,615,27.2
+Saint Kitts and Nevis,KN,Americas,Saint George Basseterre,Basseterre,17.3,-62.72,,28,18,24,38,73,58,73,90,105,136,96,51,790,27.1
+Saint Lucia,LC,Americas,Castries,Castries,14.0,-61.01,,68,44,48,97,102,136,154,179,182,189,159,85,1443,27.5
+Saint Martin,MF,Americas,Marigot,Marigot,18.07,-63.08,,20,12,16,26,63,42,54,66,90,108,78,40,615,27.2
+Saint Vincent and the Grenadines,VC,Americas,Saint George Parish,Kingstown,13.16,-61.23,,27,15,20,21,41,68,74,88,88,107,89,43,681,27.4
+Sint Maarten,SX,Americas,Philipsburg,Philipsburg,18.03,-63.05,,20,12,16,26,63,42,54,66,90,108,78,40,615,27.2
+Suriname,SR,Americas,Paramaribo District,Paramaribo,5.87,-55.17,,142,116,111,194,286,250,190,105,53,51,81,165,1744,26.8
+Suriname,SR,Americas,Brokopondo District,Brokopondo,5.06,-54.98,,178,159,148,245,331,274,228,144,76,78,117,196,2174,26.4
+Suriname,SR,Americas,Coronie District,Totness,5.88,-56.33,,137,112,106,172,272,248,219,131,62,59,85,176,1779,26.7
+Suriname,SR,Americas,Marowijne District,Albina,5.5,-54.06,,210,182,166,275,383,292,197,113,57,64,104,216,2259,26.0
+Suriname,SR,Americas,Nickerie District,Nieuw Nickerie,5.93,-56.97,,133,109,103,148,261,234,228,146,65,64,89,179,1759,26.7
+Trinidad and Tobago,TT,Americas,Port of Spain,Port of Spain,10.67,-61.52,,100,61,52,56,117,222,202,202,141,176,213,178,1720,26.8
+Trinidad and Tobago,TT,Americas,San Fernando,San Fernando,10.28,-61.47,,100,61,52,56,117,222,202,202,141,176,213,178,1720,26.8
+Trinidad and Tobago,TT,Americas,Sangre Grande Regional Corporation,Sangre Grande,10.59,-61.13,,100,61,52,56,117,222,202,202,141,176,213,178,1720,26.8
+Trinidad and Tobago,TT,Americas,Tobago,Scarborough,11.18,-60.74,,82,43,37,42,89,161,165,170,138,179,189,148,1443,27.5
+Turks and Caicos Islands,TC,Americas,Cockburn Town,Cockburn Town,21.46,-71.14,,31,22,27,28,65,44,38,52,74,82,65,36,564,26.7
+U.S. Virgin Islands,VI,Americas,Saint Thomas Island,Charlotte Amalie,18.34,-64.93,,40,29,38,54,99,73,88,113,146,142,122,59,1003,27.3
+U.S. Virgin Islands,VI,Americas,Saint Croix Island,Saint Croix,17.73,-64.75,,35,24,32,46,83,65,73,96,115,121,105,51,846,27.4
+United States,US,Americas,Hawaii,Honolulu,21.31,-157.86,,71,82,94,54,46,37,40,44,50,73,86,93,770,24.6
+Venezuela,VE,Americas,Distrito Federal,Caracas,10.49,-66.88,,42,30,14,41,71,87,101,120,89,96,77,74,842,24.0
+Venezuela,VE,Americas,Anzoátegui,Barcelona,10.14,-64.69,,20,13,11,20,53,88,110,114,89,80,63,52,713,27.8
+Venezuela,VE,Americas,Aragua,Maracay,10.25,-67.59,,22,18,8,38,64,74,90,106,80,86,64,41,691,25.3
+Venezuela,VE,Americas,Barinas,Barinas,8.62,-70.23,,16,15,50,133,180,187,163,157,154,148,97,37,1337,27.1
+Venezuela,VE,Americas,Bolívar,Ciudad Bolívar,8.12,-63.55,,36,15,18,39,97,164,158,138,86,86,82,57,976,28.4
+Venezuela,VE,Americas,Carabobo,Valencia,10.16,-68.0,,17,7,11,51,94,92,113,114,91,100,68,35,793,25.3
+Venezuela,VE,Americas,Lara,Barquisimeto,10.06,-69.36,,19,10,24,62,100,99,100,95,83,98,72,41,803,24.4
+Venezuela,VE,Americas,Monagas,Maturín,9.75,-63.18,,56,29,31,36,76,146,150,135,102,102,94,97,1054,26.6
+Venezuela,VE,Americas,Mérida,Mérida,8.58,-71.17,,30,34,72,142,163,136,119,115,135,156,133,68,1303,17.4
+Venezuela,VE,Americas,Sucre,Cumaná,10.46,-64.18,,34,14,24,24,49,94,109,120,124,90,89,67,838,26.9
+Venezuela,VE,Americas,Táchira,San Cristóbal,7.77,-72.24,,38,42,65,106,99,72,69,58,79,101,111,72,912,25.6
+Venezuela,VE,Americas,Zulia,Maracaibo,10.64,-71.61,,7,5,21,44,100,58,43,60,89,134,83,34,678,29.1
+Bangladesh,BD,Asia,Barisal Division,Barishal,22.7,90.37,,10,24,44,118,277,483,692,502,373,256,61,17,2857,25.7
+Bangladesh,BD,Asia,Chittagong,Chattogram,22.34,91.83,,9,19,41,126,305,551,782,531,395,233,56,14,3062,25.5
+Bangladesh,BD,Asia,Khulna Division,Khulna,22.81,89.56,,9,21,36,77,195,283,374,319,245,171,30,15,1775,25.8
+Brunei,BN,Asia,Belait,Kuala Belait,4.58,114.19,yes,334,164,163,210,226,235,225,214,228,299,319,359,2976,26.4
+Brunei,BN,Asia,Brunei-Muara District,Bandar Seri Begawan,4.89,114.94,,285,143,155,212,241,258,249,229,253,312,321,333,2991,27.4
+Cambodia,KH,Asia,Kampong Cham,Kampong Cham,12.0,105.46,yes,10,6,18,46,125,184,152,150,161,167,83,23,1125,28.3
+Cambodia,KH,Asia,Phnom Penh,Phnom Penh,11.56,104.92,,16,11,30,62,129,190,163,167,190,167,89,28,1242,28.3
+Cambodia,KH,Asia,Battambang,Battambang,13.1,103.2,,21,27,67,98,193,273,303,279,309,189,52,10,1821,27.2
+Cambodia,KH,Asia,Kampong Chhnang,Kampong Chhnang,12.25,104.67,,18,22,49,76,148,224,249,234,230,150,52,16,1468,28.3
+Cambodia,KH,Asia,Kampong Speu Province,Kampong Speu,11.45,104.52,,23,24,56,96,188,291,310,281,298,191,85,29,1872,27.0
+Cambodia,KH,Asia,Kep,Kep,10.48,104.32,,23,18,53,104,197,298,323,276,330,218,112,44,1996,27.6
+Cambodia,KH,Asia,Koh Kong,Koh Kong,11.62,102.98,,37,46,101,144,306,488,608,511,525,280,103,36,3185,26.2
+Cambodia,KH,Asia,Preah Sihanouk,Sihanoukville,10.61,103.53,,27,24,72,134,248,380,444,373,426,253,125,48,2554,27.4
+Cambodia,KH,Asia,Prey Veng,Prey Veng,11.49,105.33,,12,7,18,47,129,194,149,146,169,179,93,27,1170,28.3
+Cambodia,KH,Asia,Pursat,Pursat,12.54,103.92,,24,32,70,100,202,314,367,331,330,188,58,16,2032,27.3
+Cambodia,KH,Asia,Siem Reap,Siem Reap,13.36,103.86,,12,16,46,75,140,168,197,195,231,138,37,7,1262,27.9
+Cambodia,KH,Asia,Stung Treng,Stung Treng,13.53,105.97,,2,2,16,36,96,152,202,218,167,83,23,8,1005,28.1
+Cambodia,KH,Asia,Takeo,Takeo,10.99,104.78,,17,11,29,63,130,196,171,170,201,171,95,32,1286,28.0
+China,CN,Asia,Guangdong,Guangzhou,23.12,113.25,,49,41,96,152,298,332,213,244,178,55,41,30,1729,22.6
+China,CN,Asia,Guangxi,Nanning,22.82,108.32,,46,30,63,79,167,248,246,213,136,80,49,33,1390,21.7
+China,CN,Asia,Hainan,Haikou,20.03,110.35,,33,28,47,88,190,205,236,313,293,278,81,49,1841,24.7
+Cocos Islands,CC,Asia,West Island,West Island,-12.16,96.82,,116,144,193,185,109,117,91,41,46,41,65,102,1250,26.9
+Hong Kong,HK,Asia,Hong Kong,Hong Kong,22.28,114.17,,36,29,72,104,210,282,185,218,160,49,30,25,1400,23.4
+India,IN,Asia,Andhra Pradesh,Eluru,16.71,81.1,yes,5,10,9,21,52,140,194,182,186,220,77,23,1119,27.9
+India,IN,Asia,Karnataka,Mangaluru,12.91,74.86,yes,2,3,19,47,182,883,972,764,399,249,82,13,3615,26.7
+India,IN,Asia,Kerala,Kottayam,9.59,76.52,yes,16,33,67,146,302,475,410,336,302,377,199,46,2709,27.8
+India,IN,Asia,Chhattisgarh,Raipur,21.23,81.63,,13,15,16,23,24,213,379,338,242,57,8,10,1338,26.0
+India,IN,Asia,Gujarat,Gandhinagar,23.22,72.68,,1,1,5,3,4,96,267,256,122,10,4,1,770,27.6
+India,IN,Asia,Jharkhand,Ranchi,23.34,85.31,,15,17,22,25,53,208,349,312,226,82,6,8,1323,23.4
+India,IN,Asia,Karnataka,Bengaluru,12.97,77.59,,2,5,17,57,110,76,100,113,152,141,56,15,844,23.7
+India,IN,Asia,Kerala,Thiruvananthapuram,8.49,76.95,,16,21,53,123,202,249,188,162,206,291,222,62,1795,26.9
+India,IN,Asia,Madhya Pradesh,Bhopal,23.25,77.4,,11,11,12,6,13,167,418,381,155,25,11,6,1216,25.3
+India,IN,Asia,Maharashtra,Mumbai,19.07,72.88,,0,2,5,3,22,535,834,606,376,104,17,5,2509,26.8
+India,IN,Asia,Odisha,Bhubaneswar,20.27,85.83,,11,17,23,41,102,211,343,341,288,164,23,10,1574,26.4
+India,IN,Asia,Puducherry,Puducherry,11.93,79.83,,18,8,18,31,69,59,81,109,123,234,273,130,1153,28.1
+India,IN,Asia,Tamil Nadu,Chennai,13.09,80.28,,16,6,15,26,55,68,108,132,145,264,292,126,1253,27.9
+India,IN,Asia,Telangana,Hyderabad,17.38,78.46,,7,5,20,24,30,108,169,190,151,86,14,3,807,26.1
+India,IN,Asia,West Bengal,Kolkata,22.56,88.36,,13,20,31,50,144,231,333,308,259,146,22,9,1566,25.8
+Indonesia,ID,Asia,Central Kalimantan,Pangkalan Bun,-2.68,111.62,yes,217,230,277,302,219,190,133,103,121,203,308,325,2628,26.8
+Indonesia,ID,Asia,East Kalimantan,Samarinda,-0.5,117.15,yes,224,189,238,247,238,208,177,127,151,171,226,254,2450,25.6
+Indonesia,ID,Asia,North Sumatra,Medan,3.59,98.67,yes,149,90,142,137,200,137,168,199,261,310,232,250,2275,25.8
+Indonesia,ID,Asia,Riau,Pekanbaru,0.51,101.45,yes,224,162,272,289,213,169,164,184,236,292,351,307,2863,26.0
+Indonesia,ID,Asia,West Kalimantan,Pontianak,-0.03,109.34,yes,321,251,235,285,276,228,218,170,204,355,392,376,3311,26.2
+Indonesia,ID,Asia,Jakarta,Jakarta,-6.21,106.85,,353,386,248,197,141,95,89,49,66,134,198,244,2200,27.3
+Indonesia,ID,Asia,Bali,Denpasar,-8.65,115.22,,317,252,201,123,82,53,40,24,38,57,134,272,1593,25.1
+Indonesia,ID,Asia,Banten,Serang,-6.12,106.15,,319,361,237,177,133,96,93,54,72,119,175,237,2073,27.2
+Indonesia,ID,Asia,Central Java,Semarang,-6.99,110.42,,354,349,204,187,132,87,50,30,67,118,205,273,2056,26.9
+Indonesia,ID,Asia,East Java,Surabaya,-7.25,112.75,,337,316,272,193,123,74,35,11,18,63,140,300,1882,28.1
+Indonesia,ID,Asia,East Nusa Tenggara,Kupang,-10.17,123.61,,313,282,189,65,35,14,12,4,7,23,83,260,1287,27.0
+Indonesia,ID,Asia,Jambi,Jambi City,-1.6,103.62,,173,169,243,238,191,116,143,138,140,211,258,264,2284,26.0
+Indonesia,ID,Asia,Lampung,Bandar Lampung,-5.43,105.26,,282,273,237,185,113,95,85,51,65,100,154,274,1914,26.3
+Indonesia,ID,Asia,South Sulawesi,Makassar,-5.15,119.43,,344,249,219,156,83,65,27,12,26,64,151,370,1766,27.4
+Indonesia,ID,Asia,South Sumatra,Palembang,-2.92,104.75,,244,228,313,278,178,134,110,79,98,191,291,306,2450,26.2
+Indonesia,ID,Asia,West Java,Bandung,-6.92,107.61,,337,365,338,285,178,103,75,44,89,181,294,317,2606,21.4
+Indonesia,ID,Asia,West Sumatra,Padang,-0.95,100.35,,269,277,317,305,227,239,215,242,298,352,443,348,3532,23.8
+Laos,LA,Asia,Vientiane Prefecture,Vientiane,17.97,102.6,,8,13,35,61,168,170,203,246,204,85,16,6,1215,25.9
+Laos,LA,Asia,Bolikhamsai,Pakxan,18.39,103.66,,10,13,39,64,172,180,271,298,218,97,21,9,1392,24.1
+Laos,LA,Asia,Champasak Province,Pakse,15.12,105.8,,5,4,30,67,151,185,308,312,281,101,21,10,1475,27.0
+Laos,LA,Asia,Houaphan,Xam Nua,20.42,104.05,,16,9,32,62,111,109,172,201,106,69,25,13,925,20.4
+Laos,LA,Asia,Khammouane Province,Thakhèk,17.41,104.83,,9,15,45,66,171,203,334,334,236,119,22,13,1567,24.3
+Laos,LA,Asia,Luang Prabang Province,Luang Prabang,19.89,102.15,,14,6,31,61,121,116,219,234,127,55,23,12,1019,23.4
+Laos,LA,Asia,Oudômxai,Muang Xay,20.69,101.98,,16,6,28,58,108,112,208,212,105,53,26,13,945,22.0
+Laos,LA,Asia,Phôngsali,Phôngsali,21.68,102.1,,27,12,39,75,142,158,257,259,133,78,38,19,1237,21.0
+Laos,LA,Asia,Savannakhet Province,Savannakhet,16.57,104.76,,4,11,37,52,147,162,255,259,201,82,12,6,1228,26.1
+Laos,LA,Asia,Xiagnabouli,Sainyabuli,19.26,101.71,,12,6,33,66,137,124,216,248,146,60,21,11,1080,23.1
+Laos,LA,Asia,Xiangkhoang,Muang Phônsavan,19.45,103.19,,11,7,30,59,129,119,191,221,137,63,22,9,998,21.0
+Laos,LA,Asia,Xékong,Sekong,15.35,106.72,,33,14,31,38,81,83,120,168,231,275,173,112,1359,23.1
+Macao,MO,Asia,Macau,Macau,22.2,113.55,,40,31,85,112,247,294,216,253,195,69,32,26,1600,24.0
+Malaysia,MY,Asia,Johor,Kluang,2.03,103.32,yes,200,102,159,183,186,163,181,193,165,211,266,292,2301,26.6
+Malaysia,MY,Asia,Pahang,Jerantut,3.94,102.36,yes,260,140,181,202,193,152,163,181,200,281,338,479,2770,25.7
+Malaysia,MY,Asia,Perak,Teluk Intan,4.02,101.02,yes,223,144,197,236,189,137,151,166,202,290,320,309,2564,25.4
+Malaysia,MY,Asia,Sabah,Lahad Datu,5.03,118.33,yes,305,199,198,160,175,195,216,223,182,226,237,303,2619,25.6
+Malaysia,MY,Asia,Sarawak,Miri,4.4,113.99,yes,347,156,153,187,202,222,216,211,214,294,312,377,2891,27.9
+Malaysia,MY,Asia,Kuala Lumpur,Kuala Lumpur,3.14,101.69,,206,157,194,250,172,155,169,184,195,263,314,263,2522,25.5
+Malaysia,MY,Asia,Johor,Johor Bahru,1.47,103.76,,235,102,168,193,199,164,174,173,167,210,283,300,2368,27.1
+Malaysia,MY,Asia,Kedah,Alor Setar,6.12,100.36,,113,50,117,158,202,154,171,199,235,298,340,265,2302,26.3
+Malaysia,MY,Asia,Kelantan,Kota Bharu,6.12,102.24,,193,63,116,98,154,152,162,171,179,254,493,503,2538,27.4
+Malaysia,MY,Asia,Melaka,Malacca,2.2,102.24,,154,104,159,202,175,169,187,206,169,221,260,230,2236,27.5
+Malaysia,MY,Asia,Negeri Sembilan,Seremban,2.73,101.94,,177,139,182,237,171,165,178,196,185,245,293,238,2406,27.2
+Malaysia,MY,Asia,Pahang,Kuantan,3.81,103.33,,275,123,149,147,191,158,169,191,193,269,340,611,2816,25.9
+Malaysia,MY,Asia,Penang,George Town,5.41,100.34,,118,67,138,182,216,150,174,200,249,311,316,232,2353,26.2
+Malaysia,MY,Asia,Perak,Ipoh,4.58,101.08,,210,117,175,201,184,134,146,167,198,289,329,320,2470,23.6
+Malaysia,MY,Asia,Sabah,Kota Kinabalu,5.97,116.07,,197,98,123,138,218,263,259,239,272,356,282,270,2715,24.6
+Malaysia,MY,Asia,Sarawak,Kuching,1.55,110.33,,547,403,302,282,239,229,215,220,241,319,345,461,3803,26.7
+Malaysia,MY,Asia,Terengganu,Kuala Terengganu,5.33,103.14,,238,84,128,109,169,166,185,191,198,270,509,609,2856,27.4
+Maldives,MV,Asia,Kaafu Atoll,Male,4.18,73.51,,53,37,50,98,191,148,165,193,185,186,232,184,1722,27.9
+Maldives,MV,Asia,Baa Atholhu,Eydhafushi,5.1,73.07,,47,29,42,84,186,166,168,172,165,173,208,162,1602,27.9
+Maldives,MV,Asia,Faadhippolhu Atoll,Naifaru,5.44,73.37,,45,28,40,77,187,176,167,159,146,165,195,144,1529,27.9
+Maldives,MV,Asia,Gaafu Alif Atoll,Viligili,0.76,73.43,,88,64,59,129,185,127,163,182,172,199,218,182,1768,27.9
+Maldives,MV,Asia,Gaafu Dhaalu Atoll,Thinadhoo,0.53,73.0,,97,67,61,129,179,124,168,181,166,197,214,180,1763,27.9
+Maldives,MV,Asia,Gnyaviyani Atoll,Fuvahmulah,-0.3,73.42,,122,70,71,131,168,133,178,171,159,200,195,162,1760,27.9
+Maldives,MV,Asia,Haa Dhaalu Atholhu,Kulhudhuffushi,6.62,73.07,,31,24,37,69,182,196,177,162,140,152,171,108,1449,27.9
+Maldives,MV,Asia,Laamu,Fonadhoo,1.83,73.5,,83,61,62,126,201,132,165,199,194,217,227,191,1858,27.9
+Maldives,MV,Asia,Noonu Atoll,Manadhoo,5.77,73.41,,38,26,39,72,185,186,170,157,138,157,183,123,1474,27.9
+Maldives,MV,Asia,Seenu,Hithadhoo,-0.6,73.08,,122,70,71,131,168,133,178,171,159,200,195,162,1760,27.9
+Maldives,MV,Asia,Shaviyani Atholhu,Funadhoo,6.15,73.29,,38,26,39,72,185,186,170,157,138,157,183,123,1474,27.9
+Maldives,MV,Asia,Southern Ari Atoll,Mahibadhoo,3.76,72.97,,49,32,48,92,185,147,165,187,182,182,227,179,1675,27.9
+Myanmar,MM,Asia,Nay Pyi Taw,Nay Pyi Taw,19.75,96.13,,10,1,7,20,72,82,112,111,74,79,19,7,594,26.4
+Myanmar,MM,Asia,Ayeyarwady,Pathein,16.78,94.73,,8,1,9,11,39,113,130,91,57,55,15,5,534,28.3
+Myanmar,MM,Asia,Bago Region,Bago,17.34,96.48,,8,1,14,22,109,180,216,192,134,107,20,7,1010,27.9
+Myanmar,MM,Asia,Kayin State,Hpa-An,16.89,97.63,,10,2,26,44,216,320,396,376,276,169,26,8,1869,26.8
+Myanmar,MM,Asia,Magway,Magway,20.15,94.93,,7,1,8,15,48,110,130,99,63,73,11,7,572,27.7
+Myanmar,MM,Asia,Mandalay Region,Mandalay,21.97,96.08,,11,2,7,15,32,44,33,38,30,33,9,7,261,27.7
+Myanmar,MM,Asia,Mon,Mawlamyine,16.49,97.63,,10,3,28,51,242,388,506,456,316,180,27,8,2215,27.7
+Myanmar,MM,Asia,Rakhine,Sittwe,20.15,92.9,,15,3,24,90,325,660,980,649,505,321,46,15,3633,26.7
+Myanmar,MM,Asia,Sagaing Region,Monywa,22.11,95.14,,7,2,10,16,38,40,37,37,37,38,9,6,277,28.9
+Myanmar,MM,Asia,Shan State,Taunggyi,20.79,97.04,,11,2,7,17,55,59,70,78,56,58,15,8,436,21.8
+Myanmar,MM,Asia,Tanintharyi Region,Dawei,14.08,98.19,,12,10,46,73,202,256,326,301,272,206,37,7,1748,26.4
+Myanmar,MM,Asia,Yangon,Yangon,16.81,96.16,,8,1,16,24,127,225,280,246,164,117,20,7,1235,28.1
+Oman,OM,Asia,Ad Dakhiliyah,Nizwá,22.93,57.53,,12,12,23,16,9,12,16,13,7,7,9,8,144,27.4
+Oman,OM,Asia,Al Wusta Governorate,Haymā’,19.96,56.28,,4,9,27,8,6,4,3,3,2,3,4,2,75,28.1
+Oman,OM,Asia,Dhofar,Şalālah,17.02,54.09,,2,7,33,5,55,11,82,58,94,2,11,3,363,25.0
+Oman,OM,Asia,Northeastern Governorate,Ibrā’,22.69,58.53,,11,12,18,14,8,14,13,9,5,6,8,7,125,27.8
+Oman,OM,Asia,Southeastern Governorate,Sur,22.57,59.53,,9,9,14,9,6,14,7,2,2,4,7,7,90,27.2
+Philippines,PH,Asia,Bicol Region,Legazpi,13.14,123.74,yes,312,199,175,103,182,205,266,207,263,297,344,478,3031,26.6
+Philippines,PH,Asia,CALABARZON,Lucena,13.94,121.61,yes,158,148,119,99,162,235,268,218,264,345,370,417,2803,27.1
+Philippines,PH,Asia,Caraga,Butuan,8.95,125.54,yes,572,390,272,195,189,235,201,180,180,226,338,445,3423,25.0
+Philippines,PH,Asia,Davao Region,Davao City,7.07,125.61,yes,204,132,122,117,179,218,204,193,188,241,155,172,2125,27.6
+Philippines,PH,Asia,Eastern Visayas,Tacloban,11.24,125.0,yes,428,286,226,132,158,223,228,169,200,255,314,447,3066,26.7
+Philippines,PH,Asia,Northern Mindanao,Cagayan de Oro,8.45,124.63,yes,157,98,76,70,157,258,257,206,232,238,173,173,2095,27.1
+Philippines,PH,Asia,Palawan,Puerto Princesa,9.74,118.74,yes,67,34,37,56,126,204,216,208,194,209,182,153,1686,27.8
+Philippines,PH,Asia,Zamboanga Peninsula,Zamboanga City,6.92,122.08,yes,99,74,81,88,135,178,190,159,181,208,135,110,1638,27.5
+Philippines,PH,Asia,National Capital Region,Manila,14.6,120.98,,148,148,119,102,171,248,312,289,301,341,345,393,2917,25.8
+Philippines,PH,Asia,Autonomous Region in Muslim Mindanao,Cotabato,7.22,124.25,,126,93,118,134,249,352,288,214,262,296,154,147,2433,25.8
+Philippines,PH,Asia,Cagayan Valley,Tuguegarao,17.62,121.72,,58,52,48,57,190,242,298,334,268,286,293,253,2379,25.2
+Philippines,PH,Asia,Calabarzon,Calamba,14.21,121.17,,144,134,105,91,163,245,283,238,272,335,351,388,2749,25.9
+Philippines,PH,Asia,Central Luzon,San Fernando,15.03,120.68,,28,30,32,48,197,395,522,608,433,236,123,91,2743,26.5
+Philippines,PH,Asia,Central Visayas,Cebu City,10.32,123.89,,160,103,83,66,126,212,238,203,219,238,163,198,2009,27.1
+Philippines,PH,Asia,Cordillera,Baguio,16.42,120.59,,33,30,54,78,273,384,585,718,433,300,123,78,3089,23.0
+Philippines,PH,Asia,Mimaropa,Calapan,13.41,121.18,,123,100,81,80,163,245,271,213,243,308,302,317,2446,27.4
+Philippines,PH,Asia,Soccsksargen,Koronadal,6.5,124.85,,131,89,103,106,194,237,210,170,178,211,138,132,1899,25.1
+Philippines,PH,Asia,Western Visayas,Kalibo,11.71,122.36,,109,75,67,62,214,321,362,285,301,314,212,249,2571,26.6
+Philippines,PH,Asia,Zamboanga Peninsula,Pagadian,7.83,123.44,,161,108,96,101,200,302,284,212,246,304,231,203,2448,25.7
+Saudi Arabia,SA,Asia,'Asir Region,Abha,18.22,42.51,,4,5,4,15,7,1,8,8,1,1,4,4,62,25.2
+Saudi Arabia,SA,Asia,Al Bahah Region,Al Bahah,20.01,41.47,,2,1,3,12,5,2,2,2,1,4,8,7,49,26.8
+Saudi Arabia,SA,Asia,Jazan Region,Jizan,16.89,42.55,,7,4,3,10,6,10,32,42,13,5,11,15,158,30.8
+Saudi Arabia,SA,Asia,Mecca Region,Makkah,21.43,39.83,,6,1,1,7,4,2,1,0,1,3,9,4,39,29.0
+Saudi Arabia,SA,Asia,Najran Region,Najrān,17.49,44.13,,1,1,1,7,3,0,3,3,0,1,1,1,22,24.7
+Singapore,SG,Asia,Singapore,Singapore,1.29,103.85,,235,102,168,193,199,164,174,173,167,210,283,300,2368,27.1
+Sri Lanka,LK,Asia,North Western,Kurunegala,7.49,80.36,yes,116,89,96,154,133,73,62,70,101,228,279,243,1644,25.1
+Sri Lanka,LK,Asia,Western Province,Colombo,6.94,79.85,,76,71,115,226,224,143,99,113,162,292,304,175,2000,26.4
+Sri Lanka,LK,Asia,Eastern Province,Trincomalee,8.58,81.23,,127,93,71,109,105,28,36,57,80,227,327,304,1564,27.8
+Sri Lanka,LK,Asia,North Central Province,Anuradhapura,8.31,80.41,,89,69,68,118,98,24,29,52,74,220,279,244,1364,26.9
+Sri Lanka,LK,Asia,Northern Province,Jaffna,9.67,80.01,,45,33,39,75,78,21,24,50,73,210,293,202,1143,28.1
+Sri Lanka,LK,Asia,Sabaragamuwa Province,Ratnapura,6.69,80.4,,96,81,106,180,178,106,87,106,149,232,273,190,1784,24.9
+Sri Lanka,LK,Asia,Southern Province,Galle,6.05,80.21,,95,85,124,221,243,146,116,139,189,280,334,202,2174,27.4
+Sri Lanka,LK,Asia,Uva Province,Badulla,6.98,81.06,,144,106,102,155,128,62,50,64,112,221,289,262,1695,24.9
+Taiwan,TW,Asia,Takao,Kaohsiung,22.62,120.31,,29,24,36,56,173,298,263,402,212,66,47,33,1639,25.8
+Thailand,TH,Asia,Krabi,Krabi,8.09,98.91,yes,93,25,106,130,237,259,243,277,326,317,232,139,2384,27.1
+Thailand,TH,Asia,Surat Thani,Surat Thani,9.14,99.33,yes,123,31,110,104,217,221,223,216,264,276,320,224,2329,26.5
+Thailand,TH,Asia,Bangkok,Bangkok,13.75,100.5,,16,14,47,75,164,165,169,181,278,203,39,10,1361,27.9
+Thailand,TH,Asia,Chanthaburi,Chanthaburi,12.61,102.1,,41,38,83,116,294,388,441,378,454,277,80,25,2615,27.6
+Thailand,TH,Asia,Chiang Mai,Chiang Mai,18.79,98.98,,15,5,23,63,189,141,178,237,222,123,37,13,1246,23.1
+Thailand,TH,Asia,Chon Buri,Chon Buri,13.36,100.98,,20,20,56,86,170,189,203,210,298,206,40,8,1506,27.3
+Thailand,TH,Asia,Khon Kaen,Khon Kaen,16.45,102.83,,7,16,43,81,178,178,223,264,250,102,17,4,1363,26.6
+Thailand,TH,Asia,Lampang,Lampang,18.29,99.49,,15,5,24,60,184,140,159,219,215,124,32,11,1188,24.9
+Thailand,TH,Asia,Nakhon Pathom,Nakhon Pathom,13.82,100.04,,15,11,45,65,148,134,138,138,235,212,46,9,1196,28.0
+Thailand,TH,Asia,Nakhon Ratchasima,Nakhon Ratchasima,14.97,102.1,,11,10,49,77,153,137,155,190,271,143,20,4,1220,26.3
+Thailand,TH,Asia,Nakhon Si Thammarat,Nakhon Si Thammarat,8.43,99.97,,197,40,122,101,164,154,153,147,187,262,474,359,2360,26.6
+Thailand,TH,Asia,Rayong,Rayong,12.68,101.26,,35,25,64,91,224,290,324,293,360,252,80,27,2065,28.0
+Thailand,TH,Asia,Ubon Ratchathani,Ubon Ratchathani,15.24,104.85,,5,6,33,73,173,202,297,299,301,108,21,7,1525,27.1
+Thailand,TH,Asia,Udon Thani,Udon Thani,17.42,102.79,,8,16,39,73,187,179,203,257,234,102,18,7,1323,26.1
+Timor Leste,TL,Asia,Dili Municipality,Dili,-8.56,125.57,,243,203,120,54,33,21,8,4,4,13,54,166,923,27.0
+Timor Leste,TL,Asia,Baucau,Baukau,-8.48,126.46,,225,188,116,54,35,22,9,4,4,11,51,156,875,26.6
+Timor Leste,TL,Asia,Bobonaro,Maliana,-8.99,125.22,,276,242,147,60,39,24,11,5,6,16,66,203,1095,26.3
+Timor Leste,TL,Asia,Cova Lima,Suai,-9.31,125.26,,272,242,161,67,48,27,16,6,8,17,70,219,1153,26.2
+Timor Leste,TL,Asia,Lautém,Lospalos,-8.52,127.0,,203,162,117,63,51,29,13,5,5,10,46,145,849,27.3
+Timor Leste,TL,Asia,Manatuto,Manatutu,-8.51,126.01,,225,188,116,54,35,22,9,4,4,11,51,156,875,26.6
+Timor Leste,TL,Asia,Manufahi,Same,-9.0,125.65,,242,205,126,55,37,23,10,4,5,13,57,173,950,22.9
+Timor Leste,TL,Asia,Oecusse,Pante Makasar,-9.2,124.38,,305,276,169,63,39,22,11,4,7,20,74,227,1217,27.5
+Timor Leste,TL,Asia,Viqueque,Viqueque,-8.86,126.36,,204,174,117,60,48,29,14,5,6,11,52,153,873,26.8
+Vietnam,VN,Asia,Binh Phuoc,Dong Xoai,11.53,106.88,yes,9,5,11,39,145,198,195,190,178,186,89,28,1273,27.4
+Vietnam,VN,Asia,Hanoi,Hanoi,21.02,105.84,,32,22,49,78,179,201,300,322,223,124,52,25,1607,23.3
+Vietnam,VN,Asia,An Giang,Rạch Giá,10.01,105.08,,20,11,28,59,142,211,214,205,237,192,116,41,1476,27.9
+Vietnam,VN,Asia,Can Tho City,Cần Thơ,10.04,105.79,,19,9,20,44,144,220,201,194,223,206,120,40,1440,27.5
+Vietnam,VN,Asia,Da Nang City,Da Nang,16.07,108.22,,79,27,39,49,81,71,102,167,371,562,412,249,2209,25.4
+Vietnam,VN,Asia,Dong Nai,Biên Hòa,10.94,106.82,,11,6,13,41,155,212,207,191,190,215,100,32,1373,27.5
+Vietnam,VN,Asia,Gia Lai,Qui Nhon,13.78,109.22,,45,15,32,36,102,100,110,143,238,352,335,135,1643,26.8
+Vietnam,VN,Asia,Hai Phong,Haiphong,20.86,106.68,,39,25,50,69,168,213,302,338,240,122,51,28,1645,23.3
+Vietnam,VN,Asia,Khanh Hoa,Nha Trang,12.25,109.19,,46,15,35,43,120,95,106,130,217,278,326,147,1558,26.8
+Vietnam,VN,Asia,Nghệ An Province,Vinh,18.67,105.69,,37,27,45,51,132,99,196,252,383,391,98,64,1775,24.9
+Vietnam,VN,Asia,Ninh Binh,Nam Định,20.43,106.18,,33,21,48,70,174,183,278,325,266,154,57,27,1636,23.9
+Vietnam,VN,Asia,Thanh Hóa Province,Thanh Hóa,19.8,105.77,,29,18,45,64,162,144,243,299,309,203,65,30,1611,23.7
+Vietnam,VN,Asia,Thừa Thiên Huế Province,Huế,16.46,107.6,,74,28,40,54,86,72,106,175,381,560,370,215,2161,25.2
+Yemen,YE,Asia,Amanat Alasimah,Sanaa,15.35,44.21,,1,1,2,8,3,1,6,8,1,2,2,2,37,18.6
+Yemen,YE,Asia,Aden,Aden,12.78,45.04,,3,2,3,12,11,19,15,20,23,11,5,7,131,28.7
+Yemen,YE,Asia,Al Bayda,Al Bayda,13.99,45.57,,1,1,2,4,5,3,6,10,4,3,2,2,43,22.2
+Yemen,YE,Asia,Al Hudaydah,Al Ḩudaydah,14.8,42.95,,2,2,3,10,9,10,29,37,19,20,7,8,156,30.3
+Yemen,YE,Asia,Dhamār,Dhamār,14.54,44.41,,2,2,3,9,10,5,14,19,9,5,3,5,86,18.6
+Yemen,YE,Asia,Ibb Governorate,Ibb,13.97,44.18,,3,3,5,18,19,16,24,34,26,11,4,8,171,20.2
+Yemen,YE,Asia,Muhafazat Hadramaout,Mukalla,14.54,49.12,,0,1,2,2,1,1,2,3,1,1,3,1,18,27.3
+Yemen,YE,Asia,Omran,‘Amrān,15.66,43.94,,2,1,2,8,2,1,8,10,1,2,4,6,47,22.0
+Yemen,YE,Asia,Shabwah,Ataq,14.54,46.83,,1,0,2,3,1,0,2,5,1,1,1,1,18,23.8
+Yemen,YE,Asia,Ta‘izz,Taiz,13.58,44.02,,3,3,8,23,22,29,39,56,45,17,4,9,258,27.0
+Yemen,YE,Asia,Şa‘dah,Sa'dah,16.94,43.76,,2,1,2,7,3,1,6,7,1,1,3,5,39,21.0
+Yemen,YE,Asia,Ḩajjah,Ḩajjah,15.69,43.61,,2,1,2,8,2,1,8,10,1,2,4,6,47,22.0
+American Samoa,AS,Pacific and Australia,Eastern District,Pago Pago,-14.28,-170.7,,267,249,184,190,135,86,75,56,88,143,228,245,1946,27.7
+American Samoa,AS,Pacific and Australia,Manu'a,Ta`ū,-14.23,-169.51,,273,253,168,172,130,80,75,60,86,135,216,246,1894,27.8
+American Samoa,AS,Pacific and Australia,Swains Island,Taulaga,-11.06,-171.09,,322,276,193,153,136,118,119,100,115,169,215,260,2176,28.2
+Australia,AU,Pacific and Australia,Northern Territory,Darwin,-12.46,130.84,,379,355,286,98,24,3,2,2,17,58,140,291,1655,28.1
+Christmas Island,CX,Pacific and Australia,Flying Fish Cove,Flying Fish Cove,-10.42,105.68,,168,169,184,152,101,77,49,16,21,39,74,128,1178,27.1
+Cook Islands,CK,Pacific and Australia,Rarotonga,Avarua,-21.21,-159.78,,195,202,198,166,150,62,77,63,83,95,144,175,1610,25.0
+Fiji,FJ,Pacific and Australia,Central,Suva,-18.14,178.43,,273,299,342,274,184,137,94,95,128,207,228,286,2547,24.4
+Fiji,FJ,Pacific and Australia,Eastern,Levuka,-18.07,179.32,,260,286,311,261,181,137,92,96,124,187,180,258,2373,26.2
+Fiji,FJ,Pacific and Australia,Northern,Labasa,-16.43,179.36,,277,261,239,248,157,101,64,72,106,166,170,219,2080,26.2
+Fiji,FJ,Pacific and Australia,Rotuma,Ahau,-12.5,177.05,,303,282,227,204,174,182,133,126,132,215,249,281,2508,28.0
+Fiji,FJ,Pacific and Australia,Western,Lautoka,-17.62,177.45,,267,248,280,216,110,82,59,66,81,131,147,200,1887,26.2
+French Polynesia,PF,Pacific and Australia,Îles du Vent,Papeete,-17.53,-149.57,,190,175,134,116,90,69,52,47,40,84,113,221,1331,26.3
+French Polynesia,PF,Pacific and Australia,Leeward Islands,Uturoa,-16.73,-151.44,,197,174,142,118,93,60,42,42,34,72,111,216,1301,27.0
+French Polynesia,PF,Pacific and Australia,Marquesas Islands,Taiohae,-8.91,-140.1,,42,29,60,53,40,25,28,16,15,16,28,19,371,27.2
+Guam,GU,Pacific and Australia,Hagatna,Hagåtña,13.48,144.75,,82,51,42,47,62,97,197,315,278,231,136,69,1607,28.1
+Kiribati,KI,Pacific and Australia,Gilbert Islands,Tarawa,1.33,172.98,,212,157,219,171,103,136,119,107,92,95,95,208,1714,28.1
+Marshall Islands,MH,Pacific and Australia,Majuro Atoll,Majuro,7.09,171.38,,161,137,162,227,211,223,252,234,260,276,267,224,2634,28.1
+Marshall Islands,MH,Pacific and Australia,Ailuk Atoll,Ailuk,10.22,169.98,,44,38,66,86,93,109,135,162,152,194,155,73,1307,27.9
+Marshall Islands,MH,Pacific and Australia,Aur Atoll,Aur,8.15,171.17,,125,111,122,164,174,173,203,209,221,228,232,166,2128,28.0
+Marshall Islands,MH,Pacific and Australia,Ebon Atoll,Ebon,4.58,168.7,,286,208,258,311,260,261,265,203,201,177,203,262,2895,28.2
+Marshall Islands,MH,Pacific and Australia,Jaluit Atoll,Jabor,5.92,169.64,,232,175,221,285,266,236,255,216,237,232,248,272,2875,28.2
+Marshall Islands,MH,Pacific and Australia,Kili Island,Kili,5.64,169.12,,265,192,242,298,270,241,255,210,226,213,230,274,2916,28.2
+Marshall Islands,MH,Pacific and Australia,Kwajalein Atoll,Ebaye,8.77,167.74,,65,61,91,125,141,144,186,195,206,247,202,115,1778,28.0
+Marshall Islands,MH,Pacific and Australia,Likiep Atoll,Likiep,9.83,169.31,,42,36,64,87,96,108,134,158,151,190,151,70,1287,27.9
+Marshall Islands,MH,Pacific and Australia,Mili Atoll,Mili,6.08,171.74,,227,164,224,271,260,240,259,224,244,260,255,270,2898,28.2
+Marshall Islands,MH,Pacific and Australia,Namdrik Atoll,Namdrik,5.6,168.1,,261,195,234,299,276,242,262,207,227,206,230,268,2907,28.2
+Marshall Islands,MH,Pacific and Australia,Ujae Atoll,Ujae,8.93,165.76,,68,61,88,129,152,141,191,186,197,236,197,115,1761,28.1
+Marshall Islands,MH,Pacific and Australia,Wotje Atoll,Wotje,9.45,170.24,,56,47,76,100,113,128,154,176,171,212,174,92,1499,27.9
+Micronesia,FM,Pacific and Australia,Pohnpei State,Palikir,6.92,158.16,,205,161,219,250,290,243,268,237,264,264,274,250,2925,28.2
+Micronesia,FM,Pacific and Australia,Chuuk,Weno,7.45,151.84,,210,187,215,239,279,265,282,285,292,234,237,232,2957,28.2
+Micronesia,FM,Pacific and Australia,Kosrae,Tofol,5.32,163.01,,255,223,261,350,292,248,256,224,226,226,253,303,3117,28.2
+Micronesia,FM,Pacific and Australia,Yap State,Colonia,9.52,138.12,,148,123,137,139,200,245,328,344,302,257,211,197,2631,28.2
+Nauru,NR,Pacific and Australia,Yaren District,Yaren,-0.55,166.93,,194,192,193,161,116,107,122,118,108,118,133,202,1764,28.2
+New Caledonia,NC,Pacific and Australia,South Province,Nouméa,-22.27,166.45,,109,99,161,104,94,80,68,58,42,41,65,78,999,23.6
+New Caledonia,NC,Pacific and Australia,Loyalty Islands,Wé,-20.92,167.26,,140,125,203,140,99,88,66,62,49,65,66,88,1191,24.6
+New Caledonia,NC,Pacific and Australia,North Province,Koné,-21.06,164.87,,170,172,230,131,103,87,56,54,47,53,75,120,1298,23.7
+New Caledonia,NC,Pacific and Australia,South Province,La Foa,-21.71,165.83,,162,157,213,120,100,84,60,60,48,53,71,115,1243,23.6
+Niue,NU,Pacific and Australia,Alofi,Alofi,-19.05,-169.92,,206,191,167,155,120,78,65,61,84,106,137,146,1516,26.0
+Northern Mariana Islands,MP,Pacific and Australia,Saipan,Saipan,15.21,145.75,,65,38,32,45,47,74,154,302,262,226,103,59,1407,28.1
+Palau,PW,Pacific and Australia,Melekeok,Ngerulmud,7.5,134.62,,216,197,183,177,279,331,375,303,284,236,239,246,3066,28.1
+Palau,PW,Pacific and Australia,Hatohobei,Tobi Village,3.0,131.12,,171,135,168,122,199,259,249,167,136,122,145,165,2038,28.0
+Palau,PW,Pacific and Australia,Kayangel,Kayangel,8.08,134.72,,188,171,169,148,228,287,335,330,287,224,214,219,2800,28.2
+Palau,PW,Pacific and Australia,Peleliu,Kloulklubed,7.04,134.26,,216,198,184,177,285,338,381,286,274,232,236,257,3064,28.1
+Palau,PW,Pacific and Australia,Sonsorol,Sonsorol Village,5.33,132.22,,213,188,187,134,222,291,301,209,182,161,179,186,2453,28.0
+Papua New Guinea,PG,Pacific and Australia,West New Britain,Kimbe,-5.55,150.14,yes,321,272,314,196,151,158,173,140,150,145,171,193,2384,26.7
+Papua New Guinea,PG,Pacific and Australia,National Capital,Port Moresby,-9.48,147.15,,231,186,294,147,90,69,25,35,35,44,69,112,1337,27.2
+Papua New Guinea,PG,Pacific and Australia,East New Britain Province,Kokopo,-4.34,152.27,,247,223,223,204,181,176,206,187,190,164,170,184,2355,26.2
+Papua New Guinea,PG,Pacific and Australia,East Sepik Province,Wewak,-3.55,143.63,,178,176,223,215,239,207,180,176,195,160,191,188,2328,27.4
+Papua New Guinea,PG,Pacific and Australia,Eastern Highlands Province,Goroka,-6.08,145.39,,189,167,206,157,122,88,68,64,87,95,140,150,1533,20.2
+Papua New Guinea,PG,Pacific and Australia,Madang Province,Madang,-5.22,145.79,,209,169,221,192,175,125,94,76,112,120,168,171,1832,25.4
+Papua New Guinea,PG,Pacific and Australia,Morobe Province,Lae,-6.72,147.0,,181,159,188,136,100,83,78,78,79,78,112,133,1405,20.3
+Papua New Guinea,PG,Pacific and Australia,New Ireland,Kavieng,-2.57,150.8,,269,236,250,229,209,217,277,193,191,166,211,210,2658,28.3
+Papua New Guinea,PG,Pacific and Australia,Oro Province,Popondetta,-8.77,148.23,,233,161,293,144,79,77,34,48,48,55,77,113,1362,22.1
+Papua New Guinea,PG,Pacific and Australia,Sandaun Province,Vanimo,-2.68,141.3,,239,225,256,206,184,206,190,174,181,143,197,209,2410,27.4
+Papua New Guinea,PG,Pacific and Australia,Southern Highlands Province,Mendi,-6.15,143.66,,233,213,264,250,201,159,113,107,144,144,201,217,2246,15.6
+Papua New Guinea,PG,Pacific and Australia,Western Highlands Province,Mount Hagen,-5.86,144.23,,221,196,241,217,171,130,91,88,124,129,182,193,1983,17.8
+Papua New Guinea,PG,Pacific and Australia,Western Province,Daru,-9.08,143.21,,305,246,286,266,107,50,34,17,20,33,54,141,1559,26.9
+Samoa,WS,Pacific and Australia,Tuamasaga,Apia,-13.83,-171.77,,258,241,165,169,128,91,75,56,92,141,213,229,1858,27.4
+Samoa,WS,Pacific and Australia,Palauli,Vailoa,-13.76,-172.31,,266,262,179,168,134,98,79,61,91,146,213,237,1934,27.6
+Samoa,WS,Pacific and Australia,Vaisigano,Asau,-13.52,-172.64,,262,254,166,154,129,101,81,64,89,141,208,220,1869,27.6
+Solomon Islands,SB,Pacific and Australia,Honiara,Honiara,-9.43,159.95,,263,305,277,220,214,143,135,114,107,160,166,221,2325,26.3
+Solomon Islands,SB,Pacific and Australia,Central Province,Tulagi,-9.1,160.15,,284,282,271,215,201,187,195,167,169,193,194,218,2576,28.3
+Solomon Islands,SB,Pacific and Australia,Choiseul Province,Taro,-6.71,156.4,,253,275,266,273,345,397,383,353,276,287,234,219,3561,27.9
+Solomon Islands,SB,Pacific and Australia,Isabel Province,Buala,-8.14,159.59,,279,315,291,222,191,211,227,192,183,207,186,214,2718,27.9
+Solomon Islands,SB,Pacific and Australia,Makira-Ulawa Province,Kirakira,-10.45,161.92,,259,287,263,220,185,176,178,139,145,188,177,218,2435,27.1
+Solomon Islands,SB,Pacific and Australia,Malaita Province,Auki,-8.77,160.7,,281,310,285,217,189,193,203,171,170,209,199,232,2659,27.6
+Solomon Islands,SB,Pacific and Australia,Temotu Province,Lata,-10.72,165.8,,312,266,270,242,209,213,200,180,188,241,247,253,2821,28.0
+Solomon Islands,SB,Pacific and Australia,Western Province,Gizo,-8.1,156.84,,315,353,313,262,308,295,326,273,272,278,224,229,3448,28.0
+Tokelau,TK,Pacific and Australia,Atafu,Atafu Village,-8.54,-172.52,,302,294,203,151,147,133,119,123,110,149,166,245,2142,28.3
+Tokelau,TK,Pacific and Australia,Fakaofo,Fale old settlement,-9.39,-171.25,,315,300,208,151,148,127,134,128,120,177,181,262,2251,28.3
+Tokelau,TK,Pacific and Australia,Nukunonu,Nukunonu,-9.2,-171.85,,308,298,206,152,151,131,126,127,121,164,173,262,2219,28.3
+Tonga,TO,Pacific and Australia,Tongatapu,Nuku‘alofa,-21.14,-175.2,,197,197,197,170,112,100,67,81,83,88,111,115,1518,24.7
+Tonga,TO,Pacific and Australia,Haapai,Pangai,-19.81,-174.35,,213,207,189,176,117,106,56,76,88,100,124,141,1593,25.3
+Tonga,TO,Pacific and Australia,Niuas,Hihifo,-15.95,-173.8,,249,225,178,176,136,105,57,60,84,130,171,224,1795,27.2
+Tonga,TO,Pacific and Australia,Vavau,Neiafu,-18.65,-173.98,,229,192,187,180,118,107,58,64,88,121,136,169,1649,26.1
+Tuvalu,TV,Pacific and Australia,Funafuti,Funafuti,-8.52,179.19,,325,317,237,165,165,165,171,167,136,184,215,284,2531,28.4
+Tuvalu,TV,Pacific and Australia,Nanumanga,Toga Village,-6.29,176.31,,319,294,245,188,148,173,148,165,123,149,173,256,2381,28.4
+Tuvalu,TV,Pacific and Australia,Niutao,Kulia Village,-6.11,177.33,,295,264,236,169,139,153,140,140,110,137,151,239,2173,28.4
+Tuvalu,TV,Pacific and Australia,Nui,Tanrake Village,-7.25,177.15,,335,313,246,181,151,178,157,179,131,156,190,267,2484,28.4
+Tuvalu,TV,Pacific and Australia,Nukufetau,Savave Village,-8.03,178.31,,326,306,243,158,149,160,170,168,147,177,234,264,2502,28.4
+Tuvalu,TV,Pacific and Australia,Vaitupu,Asau Village,-7.49,178.68,,324,308,247,161,149,161,169,167,131,171,208,265,2461,28.4
+Vanuatu,VU,Pacific and Australia,Shefa,Port-Vila,-17.74,168.31,,197,173,232,204,110,98,69,61,58,94,110,139,1545,26.2
+Vanuatu,VU,Pacific and Australia,Malampa,Lakatoro,-16.1,167.42,,237,236,255,257,176,151,110,97,120,149,164,163,2115,26.5
+Vanuatu,VU,Pacific and Australia,Penama,Saratamata,-15.29,167.99,,237,228,246,251,153,143,95,86,92,143,155,175,2004,26.6
+Vanuatu,VU,Pacific and Australia,Sanma,Luganville,-15.52,167.16,,272,274,271,272,183,162,116,104,109,151,175,170,2259,25.9
+Vanuatu,VU,Pacific and Australia,Tafea,Isangel,-19.54,169.28,,175,156,210,185,106,84,67,59,56,86,86,116,1386,25.1
+Vanuatu,VU,Pacific and Australia,Torba,Sola,-13.88,167.55,,338,332,336,397,313,248,194,190,196,308,336,312,3500,27.2
+Wallis and Futuna,WF,Pacific and Australia,Uvea,Mata-Utu,-13.28,-176.17,,305,258,212,189,150,118,91,79,105,166,212,264,2149,27.9
+Wallis and Futuna,WF,Pacific and Australia,Sigave,Leava,-14.29,-178.16,,275,226,211,194,147,112,66,69,88,156,191,271,2006,27.6

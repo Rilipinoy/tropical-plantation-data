@@ -4,7 +4,7 @@
 Each body is plain HTML with its own scoped CSS, so search engines and AI crawlers
 read the figures without running scripts. Scripts only add the pickers.
 """
-import datetime, html, json, os, re
+import datetime, functools, html, json, os, re, unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = "Rilipinoy/tropical-plantation-data"
@@ -17,12 +17,12 @@ BRANDS = {
                   soft="#faf7f2", tint="#eef5f0", fert="fertilizer", Fert="Fertilizer", contact="/pages/contact",
                   seeds="/collections/all", tools="/pages/tools", ncalc="/pages/nitrogen-fixation-calculator",
                   ecalc="/pages/soil-erosion-calculator", climate="/pages/climate-suitability-checker",
-                  pj="/pages/about-pueraria-javanica", cta="Request a quote"),
+                  pj="/pages/about-pueraria-javanica", cta="Request a quote", home="PH", homefao="Philippines"),
     "chemiseed": dict(co="Chemiseed Sdn. Bhd.", base="https://chemiseed.com", b="#0f4c3a", a="#10b981", at="#ffffff",
                       soft="#f7fafc", tint="#f0f7f4", fert="fertiliser", Fert="Fertiliser", contact="/pages/contact-us",
                       seeds="/collections/cover-crop-seeds", tools="/pages/tools", ncalc="/pages/nitrogen-fixation-calculator",
                       ecalc="/pages/soil-erosion-calculator", climate="/pages/climate-suitability-calculator",
-                      pj="", cta="Request a quote"),
+                      pj="", cta="Request a quote", home="MY", homefao="Malaysia"),
 }
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 FULLM = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
@@ -109,13 +109,59 @@ CSS = """<style>
 [data-cp-body]:has(>.pd){max-width:none!important}.pd>p{max-width:72ch}.pd.pd .pd-card.pd-card h3{margin-top:0!important}.pd.pd .pd-cta.pd-cta h2{margin:0 0 8px!important;color:#fff!important}.pd.pd .pd-cta.pd-cta p{color:#fff!important}
 .pd.pd.pd table td,.pd.pd.pd table th{min-width:0}@media(max-width:600px){.pd.pd.pd table td,.pd.pd.pd table th{padding:10px 8px!important}}
 .pd .pd-key svg{display:inline-block;width:14px;height:4px;margin-right:6px;vertical-align:middle}
+.pd [hidden]{display:none!important}
+.pd .pd-find{background:var(--tint);border:1px solid var(--line);border-radius:14px;padding:16px;margin:20px 0}
+.pd .pd-cb{position:relative;margin-top:6px}
+.pd .pd-cb input{display:block;width:100%%;min-height:52px;margin:0;padding:10px 52px 10px 14px;font-size:18px;line-height:1.3;border:2px solid var(--b);border-radius:10px;background:#fff;color:var(--ink);box-shadow:none}
+.pd .pd-cb input:focus{outline:3px solid var(--a);outline-offset:2px}
+.pd .pd-x{position:absolute;right:4px;top:4px;display:flex;align-items:center;justify-content:center;width:44px;height:44px;min-height:0;margin:0;padding:0;border:0;border-radius:8px;background:none;color:var(--mut);cursor:pointer}
+.pd .pd-x svg{width:16px;height:16px}
+.pd .pd-lb{position:absolute;z-index:40;left:0;right:0;top:100%%;margin:4px 0 0;padding:4px;list-style:none;background:#fff;border:1px solid #94a3b8;border-radius:10px;box-shadow:0 8px 24px rgba(15,23,42,.18);max-height:336px;overflow-y:auto}
+.pd .pd-lb li{display:flex;flex-direction:column;justify-content:center;min-height:48px;margin:0;padding:6px 12px;border-radius:8px;cursor:pointer;font-size:17px;font-weight:600;line-height:1.3}
+.pd .pd-lb li span{font-size:14px;font-weight:400;color:var(--mut)}
+.pd .pd-lb li[aria-selected=true],.pd .pd-lb li:hover{background:var(--tint);box-shadow:inset 0 0 0 2px var(--b)}
+.pd p.pd-hint{font-size:15px!important;color:var(--mut);margin:8px 0 0;min-height:24px}
+.pd .pd-res{border:1px solid var(--line);border-radius:14px;padding:18px;margin:20px 0;background:#fff}
+.pd.pd .pd-res.pd-res h3{margin:0 0 8px!important;color:var(--b);font-size:22px}
+.pd .pd-res .pd-chart,.pd .pd-res .pd-scroll{margin:12px 0}
+.pd .pd-chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px;padding:0;list-style:none}
+.pd .pd-chips li{margin:0;padding:0}
+.pd .pd-chip{display:inline-flex;align-items:center;min-height:44px;margin:0;padding:8px 14px;border:1px solid var(--b);border-radius:999px;background:#fff;color:var(--b);font:inherit;font-size:16px;font-weight:600;line-height:1.2;white-space:nowrap;cursor:pointer}
+.pd .pd-chip[aria-pressed=true]{background:var(--b);color:#fff}
+.pd details{border:1px solid var(--line);border-radius:12px;margin:8px 0;background:#fff}
+.pd summary{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:2px 12px;min-height:52px;padding:10px 48px 10px 16px;font-weight:700;cursor:pointer;list-style:none}
+.pd summary::-webkit-details-marker{display:none}
+.pd summary::after{content:'';position:absolute;right:20px;top:50%%;width:10px;height:10px;margin-top:-8px;border-right:2px solid var(--b);border-bottom:2px solid var(--b);transform:rotate(45deg)}
+.pd details[open]>summary::after{transform:rotate(-135deg);margin-top:-2px}
+.pd summary span{font-weight:400;font-size:15px;color:var(--mut)}
+.pd details>.pd-scroll{border:0;border-top:1px solid var(--line);border-radius:0 0 12px 12px;margin:0}
+.pd .pd-pt td:nth-child(n+2),.pd .pd-pt th:nth-child(n+2){text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pd .pd-pt td span{display:block;font-size:14px;color:var(--mut);white-space:normal}
+.pd td .pd-n{display:inline-block;min-width:1.9em;color:var(--mut);font-variant-numeric:tabular-nums}
+.pd th button{all:unset;display:inline-flex;align-items:center;gap:6px;min-height:28px;cursor:pointer}
+.pd th button::after{content:'';border:4px solid transparent;border-top-color:currentColor;margin-top:4px;opacity:.55}
+.pd th[aria-sort=descending] button::after{opacity:1}
+.pd th[aria-sort=ascending] button::after{border-top-color:transparent;border-bottom-color:currentColor;margin-top:-4px;opacity:1}
+.pd th button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.pd p.pd-swipe{display:none;font-size:14px!important;color:var(--mut);margin:0 0 4px}
+.pd .pd-ctry{columns:4 150px;column-gap:20px;margin:0;padding:4px 16px 12px;list-style:none}
+.pd .pd-ctry li{margin:0;padding:0;break-inside:avoid}
+.pd .pd-ctry a{display:flex;align-items:center;min-height:44px}
+@media(max-width:599px){.pd .pd-nav{flex-wrap:nowrap;overflow-x:auto;margin-right:-12px;padding:0 12px 4px 0;scrollbar-width:none}.pd .pd-nav a{white-space:nowrap}.pd .pd-stats{grid-template-columns:1fr 1fr}.pd td:first-child{white-space:normal}
+.pd .pd-lock td:first-child,.pd .pd-lock th:first-child{position:sticky;left:0;z-index:1}.pd .pd-lock td:first-child{background:#fff;box-shadow:1px 0 0 var(--line);white-space:nowrap}.pd .pd-lock tr:nth-child(even) td:first-child{background:var(--soft)}
+.pd .pd-pl td:nth-child(3),.pd .pd-pl th:nth-child(3),.pd .pd-pl td:nth-child(4),.pd .pd-pl th:nth-child(4),.pd .pd-pl td:nth-child(6),.pd .pd-pl th:nth-child(6){display:none}
+.pd p.pd-swipe{display:block}.pd .pd-find,.pd .pd-res{padding:14px}.pd .pd-res .pd-chips{flex-wrap:nowrap;overflow-x:auto;margin-right:-14px;padding:0 14px 6px 0}}
+@media(min-width:600px) and (max-width:989px){.pd .pd-cards{grid-template-columns:1fr 1fr}.pd .pd-pl td:nth-child(6),.pd .pd-pl th:nth-child(6){display:none}}
+@media(min-width:600px){.pd .pd-res2{display:grid;grid-template-columns:5fr 6fr;gap:20px;align-items:start}.pd .pd-res2>:first-child{order:2}.pd .pd-res2 .pd-chart{margin:0}}
+@media(max-width:989px){.pd .pd-wide{display:none}}
+@media(min-width:990px){.pd{max-width:1120px}.pd .pd-band{display:grid;grid-template-columns:340px minmax(0,1fr);gap:24px;align-items:start;margin:20px 0}.pd .pd-band .pd-find,.pd .pd-band .pd-res{margin:0}.pd tbody tr:hover td{background:var(--tint)}}
 </style>"""
 
 def jsonld(obj):
     return '<script type="application/ld+json">%s</script>' % json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
 
-def dataset_ld(B, url, name, desc, src_name, src_url, licence_url, csv, pulled, coverage):
-    return jsonld({"@context": "https://schema.org", "@type": "Dataset", "name": name, "description": desc, "url": url,
+def dataset_ld(B, url, name, desc, src_name, src_url, licence_url, csv, pulled, coverage, based=None):
+    return jsonld({"isBasedOn": based or [src_url], "@context": "https://schema.org", "@type": "Dataset", "name": name, "description": desc, "url": url,
                    "license": licence_url, "isAccessibleForFree": True, "dateModified": pulled, "temporalCoverage": coverage,
                    "creator": {"@type": "Organization", "name": src_name, "url": src_url},
                    "publisher": {"@type": "Organization", "name": B["co"], "url": B["base"]},
@@ -138,9 +184,9 @@ def cta(B, text):
             '<a class="pd-btn" href="%s">%s</a></div>' % (text, B["contact"], B["cta"]))
 
 def more(B, H, skip):
-    items = [("area", "Plantation area by country", "Oil palm, coconut, rubber, cocoa and banana hectares for every producing country."),
+    items = [("area", "Plantation area by country", "Oil palm, coconut, rubber, cocoa and banana hectares for every producing country, with a country search."),
              ("prices", "%s and commodity prices" % B["Fert"], "Monthly urea, DAP, potash, palm oil, coconut oil and rubber benchmarks."),
-             ("rain", "Tropical rainfall by region", "Monthly rainfall for plantation regions across four continents."),
+             ("rain", "Tropical rainfall by region", "Monthly rainfall for %s places in %d tropical countries and territories." % (n(len(load("rainfall.json")["regions"])), len({r["cc"] for r in load("rainfall.json")["regions"]}))),
              ("papers", "Cover crop research index", "Recent journal articles on the five legume cover crops.")]
     out = "<h2>More plantation data</h2><div class=\"pd-cards\">"
     for k, t, d in items:
@@ -167,6 +213,93 @@ def lines(rows, keys, colors, w=640, h=220):
         out += '<polyline points="%s" fill="none" stroke="%s" stroke-width="2.5" vector-effect="non-scaling-stroke"/>' % (" ".join(pts), c)
     return out + "</svg>", top
 
+# ------------------------------------------------------------------ search box, sorting, shared helpers
+GROUPS = ["Asia", "Africa", "Americas", "Pacific and Australia"]
+
+# Other names people type for a country. Keys are ISO codes; values are added to the search box only.
+ALIAS = {"CI": "Côte d'Ivoire, Cote dIvoire, Ivory Coast", "MM": "Burma", "CD": "DRC, DR Congo, Congo Kinshasa, Zaire", "CG": "Congo Brazzaville, Congo",
+         "TL": "East Timor, Timor-Leste", "CV": "Cape Verde", "SZ": "Swaziland", "VN": "Viet Nam, Vietnam", "LA": "Lao PDR, Laos", "BN": "Brunei Darussalam",
+         "TZ": "Tanzania", "BO": "Bolivia", "VE": "Venezuela", "FM": "Federated States of Micronesia, FSM", "PG": "PNG", "PH": "Pilipinas", "ST": "Sao Tome",
+         "US": "USA, Hawaii, United States of America", "LK": "Ceylon", "GM": "The Gambia", "BS": "The Bahamas", "TR": "Turkey, Turkiye", "IR": "Iran",
+         "KR": "South Korea", "RE": "La Reunion", "BQ": "Bonaire, Saba, Sint Eustatius", "VI": "US Virgin Islands, USVI", "VG": "BVI", "TT": "Trinidad, Tobago",
+         "AG": "Antigua, Barbuda", "KN": "St Kitts, Nevis", "LC": "St Lucia", "VC": "St Vincent, Grenadines", "GF": "Guyane", "PF": "Tahiti", "MP": "Saipan",
+         "BR": "Brasil", "CM": "Cameroun", "MO": "Macau", "TW": "Chinese Taipei", "SY": "Syria", "CN": "China", "DO": "Dominicana", "SV": "Salvador"}
+
+def fold(s):
+    """Plain lower-case letters and digits, the same way the search box folds what is typed."""
+    s = unicodedata.normalize("NFD", s or "")
+    s = "".join(c for c in s if not 0x300 <= ord(c) <= 0x36F).lower().replace("đ", "d")
+    return re.sub(r"[^a-z0-9]+", " ", s).strip()
+
+def slug(s):
+    return fold(s).replace(" ", "-")
+
+@functools.lru_cache(None)
+def root(name):
+    with open(os.path.join(HERE, name), encoding="utf-8") as f:
+        return json.load(f)
+
+def keys(cc, *names):
+    """Extra search words for a country: common name, other names and the three-letter code."""
+    C = root("countries.json")
+    words, seen = [], set(fold(names[0]).split()) if names else set()
+    for t in list(names[1:]) + [C.get(cc, {}).get("name", ""), ALIAS.get(cc, ""), C.get(cc, {}).get("iso3", "")]:
+        f = fold(t)
+        if f and f not in words and not set(f.split()) <= seen:
+            words.append(f)
+    return " ".join(words)
+
+CROSS = '<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="2" fill="none"/></svg>'
+
+def finder(label, placeholder, hint=""):
+    return ('<div class="pd-find"><label for="pd-q" id="pd-q-l">%s</label><div class="pd-cb">'
+            '<input id="pd-q" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="pd-q-lb" autocomplete="off" autocapitalize="none" spellcheck="false" enterkeyhint="search" placeholder="%s">'
+            '<button type="button" class="pd-x" id="pd-q-x" aria-label="Clear the search" hidden>%s</button>'
+            '<ul class="pd-lb" id="pd-q-lb" role="listbox" aria-labelledby="pd-q-l" hidden></ul></div>'
+            '<p class="pd-hint" id="pd-q-st" role="status" aria-live="polite">%s</p></div>' % (e(label), e(placeholder), CROSS, e(hint)))
+
+def made(B, source, why):
+    return ('<div class="pd-box"><strong>How this page is made.</strong> %s compiles it %s. A public script pulls the figures straight from %s on a schedule and builds the tables, '
+            'so no number here is typed by hand. The script and the files are on <a href="%s" rel="noopener">GitHub</a>.</div>' % (e(B["co"]), why, source, GH))
+
+# The search box follows the W3C combobox pattern (list autocomplete, manual selection): arrow keys move, Enter picks, Escape closes.
+# Scripts here use single quotes only and no backslashes, because transit() keeps the page body free of both.
+LIB = """function fold(s){return String(s||'').normalize('NFD').split('').filter(function(c){var k=c.charCodeAt(0);return k<768||k>879}).join('').toLowerCase().replace(/đ/g,'d').replace(/[^a-z0-9]+/g,' ').trim()}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function ga(n,p){var t=0;(function w(){if(window.gtag){window.gtag('event',n,p)}else if(t++<40){setTimeout(w,500)}})()}
+function finder(o){var q=document.getElementById('pd-q'),lb=document.getElementById('pd-q-lb'),st=document.getElementById('pd-q-st'),x=document.getElementById('pd-q-x'),items=[],shown=[],act=-1,miss,ready=0,hint=st.textContent;
+function close(){lb.hidden=true;q.setAttribute('aria-expanded','false');q.removeAttribute('aria-activedescendant');act=-1}
+function mark(i){var k=lb.children,j;for(j=0;j<k.length;j++){k[j].setAttribute('aria-selected',j==i?'true':'false')}act=i;if(k[i]){q.setAttribute('aria-activedescendant',k[i].id);k[i].scrollIntoView({block:'nearest'})}}
+function find(){var t=fold(q.value),g=[[],[],[]],i,it,p;x.hidden=!q.value;clearTimeout(miss);if(!t){close();st.textContent=hint;return}
+if(!ready){st.textContent='Loading the list.';return}
+for(i=0;i<items.length;i++){it=items[i];p=(' '+it.k).indexOf(' '+t);if(p>=0){g[p==0?0:1].push(it)}else if(it.k.indexOf(t)>=0){g[2].push(it)}}
+shown=g[0].concat(g[1],g[2]).slice(0,8);q.removeAttribute('aria-activedescendant');act=-1;
+if(!shown.length){lb.hidden=true;q.setAttribute('aria-expanded','false');st.textContent='No match for '+q.value.trim()+'. '+o.none;if(t.length>2){miss=setTimeout(function(){ga('data_lookup_no_match',{search_term:q.value.trim().slice(0,40),data_page:o.page})},1500)}return}
+lb.innerHTML=shown.map(function(it,i){return '<li role=option id=pd-q-o'+i+' aria-selected=false>'+esc(it.t)+'<span>'+esc(it.s)+'</span></li>'}).join('');
+lb.hidden=false;q.setAttribute('aria-expanded','true');st.textContent=shown.length+(shown.length==1?' match.':' matches.')+' Choose one from the list.'}
+function pick(it){q.value=it.t;x.hidden=false;close();st.textContent='Showing '+it.t+'.';o.pick(it);ga('search',{search_term:it.t,data_page:o.page,lookup_kind:it.kind})}
+q.addEventListener('input',find);
+q.addEventListener('focus',function(){if(o.load){o.load()}if(q.value&&lb.hidden){find()}});
+q.addEventListener('keydown',function(ev){var k=ev.key,n;
+if(k=='ArrowDown'||k=='ArrowUp'){ev.preventDefault();if(lb.hidden){find()}n=shown.length;if(!lb.hidden&&n){mark(k=='ArrowDown'?(act+1)%n:(act<=0?n-1:act-1))}}
+else if(k=='Enter'){if(!lb.hidden&&shown.length){ev.preventDefault();pick(shown[act<0?0:act])}}
+else if(k=='Escape'){if(lb.hidden){q.value='';x.hidden=true;st.textContent=hint}else{close()}}});
+q.addEventListener('blur',function(){setTimeout(close,200)});
+lb.addEventListener('mousedown',function(ev){ev.preventDefault()});
+lb.addEventListener('click',function(ev){var li=ev.target.closest('li');if(li){pick(shown[+li.id.split('-o').pop()])}});
+x.addEventListener('click',function(){q.value='';x.hidden=true;close();st.textContent=hint;q.focus()});
+return {set:function(a){items=a;ready=1;if(document.activeElement==q&&q.value){find()}},show:function(t){q.value=t;x.hidden=!t},fail:function(){st.textContent='The list could not be loaded. Use the tables below.'}}}
+function sortable(){var R=document.querySelector('.pd');if(!R){return}
+function heads(t){if(t.dataset.s||!t.tHead){return}t.dataset.s=1;Array.prototype.forEach.call(t.tHead.rows[0].cells,function(th){th.innerHTML='<button type=button>'+th.innerHTML+'</button>'})}
+Array.prototype.forEach.call(R.querySelectorAll('table.pd-sort'),function(t){if(!t.closest('details')){heads(t)}});
+R.addEventListener('toggle',function(ev){var t=ev.target.open&&ev.target.querySelector('table.pd-sort');if(t){heads(t)}},true);
+R.addEventListener('click',function(ev){var b=ev.target.closest('th button');if(!b){return}var th=b.parentNode,tr=th.parentNode,i=Array.prototype.indexOf.call(tr.children,th),tb=tr.parentNode.parentNode.tBodies[0],c=th.getAttribute('aria-sort'),d=c=='descending'?1:c=='ascending'?-1:(i==0?1:-1),rows=Array.prototype.slice.call(tb.rows);
+function key(r){var t=r.cells[i]?r.cells[i].textContent.trim():'';if(i==0){return {t:t.replace(/^[0-9]+/,''),v:NaN}}return {t:t,v:parseFloat(t.replace(/,/g,'').replace(/^[^0-9+-]+/,''))}}
+rows=rows.map(function(r){return {r:r,k:key(r)}});
+rows.sort(function(a,b){var x=a.k,y=b.k;if(!isNaN(x.v)&&!isNaN(y.v)){return (x.v-y.v)*d}if(isNaN(x.v)!=isNaN(y.v)){return isNaN(x.v)?1:-1}return x.t.localeCompare(y.t)*d});
+Array.prototype.forEach.call(tr.children,function(h){h.removeAttribute('aria-sort')});th.setAttribute('aria-sort',d==1?'ascending':'descending');rows.forEach(function(o){tb.appendChild(o.r)})})}
+"""
+
 # ------------------------------------------------------------------ pages
 FLAG = {"A": "Official", "E": "Estimated", "I": "Imputed", "X": "External source"}
 
@@ -184,19 +317,48 @@ def flag_note(c, name):
 def page_area(brand):
     B, H = BRANDS[brand], handles(brand)
     d = load("fao_area.json")
+    C = root("countries.json")
+    cc_of = {v["m49"]: k for k, v in C.items()}
     url = "%s/pages/%s" % (B["base"], H["area"])
     order = ["oil-palm", "coconut", "rubber", "cocoa", "banana"]
     op = d["crops"]["oil-palm"]
     y = op["latest_year"]
-    rank = lambda c: sorted(((v.get(c["latest_year"], 0), k) for k, v in c["countries"].items()), reverse=True)
+    rank = lambda c: sorted(((v[c["latest_year"]], k) for k, v in c["countries"].items() if c["latest_year"] in v), reverse=True)
+    disp = lambda nm: nm.replace(", mainland", " (mainland)")
     t1 = rank(op)[0]
+    every = sorted({k for c in d["crops"].values() for k, v in c["countries"].items() if c["latest_year"] in v})
     body = [CSS % B, '<div class="pd">']
     body.append('<p class="pd-lead">%s harvested %s hectares of oil palm in %s, %d%% of the world total of %s hectares. '
-                'This page gives the harvested area of five tropical plantation crops for every producing country, from 1961 to %s.</p>'
-                % (e(t1[1]), mha(t1[0]), y, round(t1[0] / op["world"][y] * 100), mha(op["world"][y]), y))
+                'This page gives the harvested area of five tropical plantation crops for all %d producing countries, from 1961 to %s. Type a country to see its figures.</p>'
+                % (e(t1[1]), mha(t1[0]), y, round(t1[0] / op["world"][y] * 100), mha(op["world"][y]), len(every), y))
     body.append('<p class="pd-meta">Figures: FAOSTAT, area harvested. Updated %s.</p>' % nice_date(d["pulled"]))
-    body.append('<ul class="pd-nav">' + "".join('<li><a href="#%s">%s</a></li>' % (k, e(d["crops"][k]["name"])) for k in order)
-                + '<li><a href="#explore">Look up a country</a></li></ul>')
+    # the country card, drawn here for the home country so it reads without scripts
+    home = B["homefao"]
+    crow, chips, first = "", "", None
+    for k in order:
+        c = d["crops"][k]
+        ly = c["latest_year"]
+        if ly not in c["countries"].get(home, {}):
+            continue
+        first = first or k
+        r = rank(c)
+        v = c["countries"][home][ly]
+        crow += ('<tr><td>%s</td><td>%s</td><td>%d of %d</td><td>%.1f%%</td><td class="pd-hide">%s</td><td class="pd-hide">%s</td></tr>'
+                 % (e(c["name"]), n(v), [x[1] for x in r].index(home) + 1, len(r), v / c["world"][ly] * 100, pct(v, c["countries"][home].get(str(int(ly) - 10))), FLAG.get(c["flags"].get(home, ""), "")))
+        chips += '<li><button type="button" class="pd-chip" data-k="%s" aria-pressed="%s">%s</button></li>' % (k, "true" if k == first else "false", e(c["name"]))
+    fc = d["crops"][first]
+    ser = fc["countries"][home]
+    ys = sorted(ser)
+    body.append('<h2 id="explore">Look up a country</h2><div class="pd-band">'
+                + finder("Find a country", "Type a country, for example %s" % ("Ghana" if brand == "kudzu" else "Indonesia"), "%d countries. Start typing a name." % len(every))
+                + '<div class="pd-res"><h3 id="pd-cn">%s</h3><div class="pd-scroll"><table class="pd-pt"><thead><tr><th>Crop</th><th>Hectares, %s</th><th>World rank</th><th>World share</th>'
+                  '<th class="pd-hide">Since %s</th><th class="pd-hide">FAO flag</th></tr></thead><tbody id="pd-cr">%s</tbody></table></div>'
+                  '<p class="pd-meta">Area harvested by year. Pick a crop.</p><ul class="pd-chips" id="pd-crops">%s</ul>'
+                  '<div class="pd-chart"><div id="pd-plot">%s</div><div class="pd-axis"><span id="pd-x0">%s: %s ha</span><span id="pd-x1">%s: %s ha</span></div>'
+                  '<p class="pd-out" id="pd-out">%s harvested %s hectares of %s in %s. Peak: %s hectares.</p></div></div></div>'
+                % (e(disp(home)), y, int(y) - 10, crow, chips, spark(ser, 640, 200), ys[0], n(ser[ys[0]]), ys[-1], n(ser[ys[-1]]),
+                   e(disp(home)), n(ser[ys[-1]]), e(fc["name"].lower()), ys[-1], n(max(ser.values()))))
+    body.append('<ul class="pd-nav">' + "".join('<li><a href="#%s">%s</a></li>' % (k, e(d["crops"][k]["name"])) for k in order) + '</ul>')
     qa = []
     for k in order:
         c = d["crops"][k]
@@ -207,27 +369,29 @@ def page_area(brand):
         top = r[0][0]
         nm = c["name"]
         body.append('<h2 id="%s">%s area by country, %s</h2>' % (k, e(nm), y))
-        body.append('<p>The world harvested %s hectares of %s in %s (%s since %s). %s, %s and %s hold the three largest areas.</p>'
-                    % (mha(w), e(nm.lower()), y, pct(w, c["world"].get(y0)), y0, e(r[0][1]), e(r[1][1]), e(r[2][1])))
+        body.append('<p>The world harvested %s hectares of %s in %s (%s since %s) across %d countries. %s, %s and %s hold the three largest areas.</p>'
+                    % (mha(w), e(nm.lower()), y, pct(w, c["world"].get(y0)), y0, len(r), e(r[0][1]), e(r[1][1]), e(r[2][1])))
         body.append('<div class="pd-chart">%s<div class="pd-axis"><span>%s: %s ha</span><span>%s: %s ha</span></div></div>'
                     % (spark(c["world"]), min(c["world"]), mha(c["world"][min(c["world"])]), y, mha(w)))
-        rows = ""
-        for i, (v, name) in enumerate(r[:10]):
-            rows += ('<tr><td>%d</td><td>%s</td><td class="pd-r">%s</td><td class="pd-r">%.1f%%</td><td class="pd-r pd-hide">%s</td><td class="pd-hide">%s</td>'
-                     '<td class="pd-barcell pd-hide"><span class="pd-bar" style="width:%.0f%%"></span></td></tr>'
-                     % (i + 1, e(name), n(v), v / w * 100, pct(v, c["countries"][name].get(y0)), FLAG.get(c.get("flags", {}).get(name, ""), ""), v / top * 100))
-        body.append('<div class="pd-scroll"><table><thead><tr><th>#</th><th>Country</th><th class="pd-r">Hectares</th><th class="pd-r">World share</th>'
-                    '<th class="pd-r pd-hide">Since %s</th><th class="pd-hide">FAO flag</th><th class="pd-hide">Relative size</th></tr></thead><tbody>%s</tbody></table></div>' % (y0, rows))
+        rows, allrows = "", ""
+        for i, (v, name) in enumerate(r):
+            cells = ('<td><span class="pd-n">%d</span>%s</td><td class="pd-r">%s</td><td class="pd-r">%.1f%%</td><td class="pd-r pd-hide">%s</td><td class="pd-hide">%s</td>'
+                     % (i + 1, e(disp(name)), n(v), v / w * 100, pct(v, c["countries"][name].get(y0)), FLAG.get(c.get("flags", {}).get(name, ""), "")))
+            allrows += "<tr>%s</tr>" % cells
+            if i < 10:
+                rows += '<tr>%s<td class="pd-barcell pd-wide"><span class="pd-bar" style="width:%.0f%%"></span></td></tr>' % (cells, v / top * 100)
+        head = ('<th>Country</th><th class="pd-r">Hectares</th><th class="pd-r">World share</th><th class="pd-r pd-hide">Since %s</th><th class="pd-hide">FAO flag</th>' % y0)
+        body.append('<div class="pd-scroll"><table><thead><tr>%s<th class="pd-wide">Relative size</th></tr></thead><tbody>%s</tbody></table></div>' % (head, rows))
         body.append('<p class="pd-meta">FAO flags on the %s figures. %s.</p>' % (y, e(basis(c, [x[1] for x in r[:10]]))))
+        body.append('<details id="all-%s"><summary>All %d countries<span>%s area harvested, %s. Tap a heading to sort.</span></summary>'
+                    '<div class="pd-scroll"><table class="pd-sort"><thead><tr>%s</tr></thead><tbody>%s</tbody></table></div></details>' % (k, len(r), e(nm), y, head, allrows))
         qa.append(("Which country has the largest %s area?" % nm.lower(),
                    "%s, with %s hectares harvested in %s, %.0f%% of the world total (FAOSTAT)." % (r[0][1], n(r[0][0]), y, r[0][0] / w * 100) + flag_note(c, r[0][1])))
-    body.append('<h2 id="explore">Look up a country</h2><p>Pick a crop and a country to see its harvested area for each year since 1961.</p>'
-                '<div class="pd-pick"><label>Crop<select id="pd-crop">%s</select></label><label>Country<select id="pd-ctry"><option>Loading</option></select></label></div>'
-                '<div class="pd-chart"><div id="pd-plot"></div><div class="pd-axis"><span id="pd-x0"></span><span id="pd-x1"></span></div><p class="pd-out" id="pd-out" aria-live="polite">The full table is also in the CSV file linked below.</p></div>'
-                % "".join('<option value="%s">%s</option>' % (k, e(d["crops"][k]["name"])) for k in order))
     body.append(credit('FAO. %s. FAOSTAT: Crops and livestock products. <a href="https://www.fao.org/faostat/en/#data/QCL" rel="noopener">fao.org/faostat</a>. '
                        'Licence: CC BY 4.0. "Area harvested" counts land a crop was gathered from in the year, so young plantings that are not yet bearing are not included, '
                        'and FAO flags each figure as official, estimated, imputed by the receiving agency, or taken from an external source.' % d["pulled"][:4], "fao_area.csv", d["pulled"]))
+    body.append(made(B, 'FAOSTAT', 'for growers, buyers and students who need plantation crop areas in one place'))
+    qa.append(("How many countries grow these crops?", "In %s FAO recorded harvested area for %s." % (y, ", ".join("%s in %d countries" % (d["crops"][k]["name"].lower(), len(rank(d["crops"][k]))) for k in order))))
     qa.append(("What does area harvested mean?", "It is the land a crop was actually gathered from in that year. Immature plantings that have not started bearing are left out, so the planted area of a tree crop is usually larger."))
     qa.append(("Where do these figures come from?", "From FAOSTAT, the statistics database of the Food and Agriculture Organization of the United Nations, under a CC BY 4.0 licence. %s compiles the tables and refreshes them when FAO publishes a new year." % B["co"]))
     body.append(faq_html(qa))
@@ -235,20 +399,41 @@ def page_area(brand):
     body.append(more(B, H, "area"))
     body.append("</div>")
     body.append(dataset_ld(B, url, "Harvested area of tropical plantation crops by country, 1961 to %s" % y,
-                           "Harvested area in hectares of oil palm, coconut, natural rubber, cocoa and banana for every producing country, compiled from FAOSTAT.",
+                           "Harvested area in hectares of oil palm, coconut, natural rubber, cocoa and banana for all %d producing countries, compiled from FAOSTAT." % len(every),
                            "Food and Agriculture Organization of the United Nations", "https://www.fao.org/faostat/", "https://creativecommons.org/licenses/by/4.0/",
-                           "fao_area.csv", d["pulled"], "1961/%s" % y))
-    body.append(faq_ld(qa))
-    body.append("""<script>(function(){var c=document.getElementById('pd-crop'),s=document.getElementById('pd-ctry'),p=document.getElementById('pd-plot'),o=document.getElementById('pd-out'),D;
+                           "fao_area.csv", d["pulled"], "1961/%s" % y, ["https://www.fao.org/faostat/en/#data/QCL"]))
+    al = {}
+    for name in every:
+        cc = cc_of.get(d["m49"].get(name, ""))
+        k = keys(cc, name) if cc else ""
+        if k:
+            al[slug(name)] = k
+    js = """(function(){@@LIB@@
+var U='@@URL@@',AL=@@AL@@,O=['oil-palm','coconut','rubber','cocoa','banana'],FL={A:'Official',E:'Estimated',I:'Imputed',X:'External source'},D,busy,wait=[],names=[],cur='@@HOME@@';
 function f(v){return Math.round(v).toLocaleString('en-US')}
-function draw(){var cr=D.crops[c.value],ser=cr.countries[s.value];if(!ser)return;var ys=Object.keys(ser).sort(),m=0,i;for(i=0;i<ys.length;i++)m=Math.max(m,ser[ys[i]]);
-var pts=ys.map(function(y,i){return (ys.length>1?i*640/(ys.length-1):0).toFixed(1)+','+(194-ser[y]/(m||1)*188).toFixed(1)}).join(' ');
-p.innerHTML=`<svg viewBox='0 0 640 200' role=img aria-label='Harvested area by year'><polygon points='-9,209 -9,${pts.split(' ')[0].split(',')[1]} ${pts} 649,${pts.split(' ').pop().split(',')[1]} 649,209' fill=var(--tint) stroke=var(--b) stroke-width=2.5 vector-effect=non-scaling-stroke /></svg>`;
-var a=ys[0],b=ys[ys.length-1];document.getElementById('pd-x0').textContent=a+': '+f(ser[a])+' ha';document.getElementById('pd-x1').textContent=b+': '+f(ser[b])+' ha';
-o.textContent=s.value+' harvested '+f(ser[b])+' hectares of '+cr.name.toLowerCase()+' in '+b+'. Peak: '+f(m)+' hectares.'+(cr.flags&&cr.flags[s.value]&&b==cr.latest_year?' FAO flag: '+({A:'official',E:'estimated',I:'imputed',X:'external source'}[cr.flags[s.value]]||'none')+'.':'')}
-function fill(){var cr=D.crops[c.value],y=cr.latest_year,ns=Object.keys(cr.countries).sort(function(a,b){return (cr.countries[b][y]||0)-(cr.countries[a][y]||0)});
-s.innerHTML=ns.map(function(n){return '<option>'+n.replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</option>'}).join('');draw()}
-fetch('%s').then(function(r){return r.json()}).then(function(j){D=j;c.onchange=fill;s.onchange=draw;fill()}).catch(function(){s.innerHTML='<option>Not available right now</option>'})})();</script>""" % (CDN + "fao_area.json?v=" + d["pulled"].replace("-", "")))
+function sl(n){return fold(n).replace(/ /g,'-')}
+function disp(n){return n.replace(', mainland',' (mainland)')}
+function pc(a,b){if(!a||!b){return ''}var p=Math.round((a-b)/b*100);return p==0?'unchanged':(p>0?'+':'-')+Math.abs(p)+'%'}
+function has(k,n){var c=D.crops[k];return c.countries[n]&&c.countries[n][c.latest_year]!=null}
+function draw(k){var cr=D.crops[k],ser=cr.countries[cur],ys=Object.keys(ser).sort(),m=0,i;for(i=0;i<ys.length;i++){m=Math.max(m,ser[ys[i]])}
+var pts=ys.map(function(y,i){return (ys.length>1?i*640/(ys.length-1):0).toFixed(1)+','+(194-ser[y]/(m||1)*188).toFixed(1)}),a=ys[0],b=ys[ys.length-1];
+document.getElementById('pd-plot').innerHTML=`<svg viewBox='0 0 640 200' role=img aria-label='Harvested area by year'><polygon points='-9,209 -9,${pts[0].split(',')[1]} ${pts.join(' ')} 649,${pts[pts.length-1].split(',')[1]} 649,209' fill=var(--tint) stroke=var(--b) stroke-width=2.5 vector-effect=non-scaling-stroke /></svg>`;
+document.getElementById('pd-x0').textContent=a+': '+f(ser[a])+' ha';document.getElementById('pd-x1').textContent=b+': '+f(ser[b])+' ha';
+document.getElementById('pd-out').textContent=disp(cur)+' harvested '+f(ser[b])+' hectares of '+cr.name.toLowerCase()+' in '+b+'. Peak: '+f(m)+' hectares.';
+Array.prototype.forEach.call(document.getElementById('pd-crops').querySelectorAll('button'),function(x){x.setAttribute('aria-pressed',x.dataset.k==k?'true':'false')})}
+function show(n){cur=n;var rows='',ch='',first;O.forEach(function(k){if(!has(k,n)){return}var cr=D.crops[k],y=cr.latest_year,v=cr.countries[n][y],r=1,t=0,x;for(x in cr.countries){if(cr.countries[x][y]!=null){t++;if(cr.countries[x][y]>v){r++}}}if(!first){first=k}
+rows+='<tr><td>'+cr.name+'</td><td>'+f(v)+'</td><td>'+r+' of '+t+'</td><td>'+(v/cr.world[y]*100).toFixed(1)+'%</td><td class=pd-hide>'+pc(v,cr.countries[n][String(y-10)])+'</td><td class=pd-hide>'+(FL[cr.flags[n]]||'')+'</td></tr>';
+ch+='<li><button type=button class=pd-chip data-k='+k+'>'+cr.name+'</button></li>'});
+document.getElementById('pd-cn').textContent=disp(n);document.getElementById('pd-cr').innerHTML=rows;document.getElementById('pd-crops').innerHTML=ch;draw(first);history.replaceState(null,'','#country='+sl(n))}
+function load(cb){if(D){if(cb){cb()}return}if(cb){wait.push(cb)}if(busy){return}busy=1;fetch(U).then(function(r){return r.json()}).then(function(j){D=j;var s={},a=[];O.forEach(function(k){var c=j.crops[k],n;for(n in c.countries){if(c.countries[n][c.latest_year]!=null){(s[n]=s[n]||[]).push(c.name.toLowerCase())}}});
+names=Object.keys(s).sort();names.forEach(function(n){a.push({t:disp(n),s:s[n].join(', '),k:fold(n)+' '+(AL[sl(n)]||''),kind:'country',n:n})});F.set(a);wait.forEach(function(g){g()});wait=[]}).catch(function(){busy=0;F.fail()})}
+var F=finder({page:'crop area',none:'Try the English name of the country.',load:load,pick:function(it){show(it.n)}});
+document.getElementById('pd-crops').addEventListener('click',function(ev){var b=ev.target.closest('button');if(b){load(function(){draw(b.dataset.k)})}});
+function hash(){var h=location.hash.slice(1);if(h.indexOf('country=')==0){load(function(){var s=h.slice(8),i;for(i=0;i<names.length;i++){if(sl(names[i])==s){show(names[i]);F.show(disp(names[i]));document.getElementById('explore').scrollIntoView();break}}})}}
+window.addEventListener('hashchange',hash);hash();sortable()})();"""
+    js = js.replace("@@LIB@@", LIB).replace("@@URL@@", CDN + "fao_area.json?v=" + d["pulled"].replace("-", "")).replace("@@AL@@", jsq(al)).replace("@@HOME@@", home)
+    body.append(faq_ld(qa))
+    body.append("<script>%s</script>" % js)
     return H["area"], "".join(body)
 
 def page_prices(brand):
@@ -284,12 +469,13 @@ def page_prices(brand):
     for r in reversed(rows[-12:]):
         trs += "<tr><td>%s %s</td>%s</tr>" % (MONTHS[int(r["month"][5:]) - 1], r["month"][:4],
                                              "".join('<td class="pd-r">%s</td>' % (fmt(k, r[k]) if r[k] is not None else "") for k, _, _ in ser))
-    body.append('<h2 id="table">Monthly prices, last 12 months</h2><p>US dollars a tonne, except rubber in US dollars a kilogram. Nominal prices.</p>'
-                '<div class="pd-scroll"><table><thead><tr><th>Month</th>%s</tr></thead><tbody>%s</tbody></table></div>'
+    body.append('<h2 id="table">Monthly prices, last 12 months</h2><p>US dollars a tonne, except rubber in US dollars a kilogram. Nominal prices.</p><p class="pd-swipe">Swipe the table sideways to see every column.</p>'
+                '<div class="pd-scroll"><table class="pd-lock"><thead><tr><th>Month</th>%s</tr></thead><tbody>%s</tbody></table></div>'
                 % ("".join('<th class="pd-r">%s</th>' % e(lab) for _, lab, _ in ser), trs))
     body.append('<div class="pd-box"><strong>What these prices are.</strong> They are world reference prices at export points, such as urea free on board in the Middle East and palm oil from Malaysia. '
                 'They are not farm-gate prices and they are not %s prices. Our products are quoted on request.</div>' % e(B["co"]))
     body.append(credit('World Bank Commodity Price Data (The Pink Sheet), <a href="https://www.worldbank.org/en/research/commodity-markets" rel="noopener">worldbank.org/commodities</a>. Licence: CC BY 4.0.', "prices.csv", d["pulled"]))
+    body.append(made(B, 'the World Bank', 'for growers who budget inputs against crop prices'))
     qa = [("What is the current world price of urea?", "Urea averaged US$%s a tonne in %s, %s on a year earlier, according to World Bank Commodity Price Data." % (n(last["urea"]), mname(last["month"]), pct(last["urea"], yago["urea"]))),
           ("What is the current world price of palm oil?", "Palm oil averaged US$%s a tonne in %s, %s on a year earlier, according to World Bank Commodity Price Data." % (n(last["palm_oil"]), mname(last["month"]), pct(last["palm_oil"], yago["palm_oil"]))),
           ("How often are these prices updated?", "The World Bank publishes the series early each month. This page is refreshed after each release.")]
@@ -312,46 +498,108 @@ def page_rain(brand):
     per = re.search(r"\((.*?)\)", d["period"]).group(1).replace(" - ", " to ")
     wet = max(R, key=lambda r: r["annual_mm"])
     dry = min(R, key=lambda r: r["annual_mm"])
-    body = [CSS % B, '<div class="pd">']
-    body.append('<p class="pd-lead">Average monthly rainfall for %d plantation regions in %d countries, from NASA\'s POWER climate record (%s). '
-                'The wettest point on the list is %s, %s, at %s mm a year. The driest is %s, %s, at %s mm.</p>'
-                % (len(R), len(set(r["country"] for r in R)), e(per), e(wet["place"]), e(wet["country"]), n(wet["annual_mm"]), e(dry["place"]), e(dry["country"]), n(dry["annual_mm"])))
-    body.append('<p class="pd-meta">Figures: NASA POWER climatology. Updated %s.</p>' % nice_date(d["pulled"]))
-    opts = "".join('<option value="%d">%s: %s (%s)</option>' % (i, e(r["country"]), e(r["region"]), e(r["place"])) for i, r in enumerate(R))
-    r0 = R[0]
-    bars = lambda r: "".join('<rect x="%d" y="%.1f" width="38" height="%.1f" rx="3" fill="var(--b)"/>' % (8 + i * 53, 180 - v / max(max(r["rain_mm"]), 1) * 176, v / max(max(r["rain_mm"]), 1) * 176) for i, v in enumerate(r["rain_mm"]))
-    body.append('<h2 id="explore">Monthly rainfall for a region</h2><div class="pd-pick"><label>Region<select id="pd-reg">%s</select></label></div>'
-                '<div class="pd-chart"><svg id="pd-bars" viewBox="0 0 640 180" role="img" aria-label="Monthly rainfall bars">%s</svg>'
-                '<div class="pd-axis">%s</div><p class="pd-out" id="pd-out" aria-live="polite">%s</p></div>'
-                % (opts, bars(r0), "".join("<span>%s</span>" % m[0] for m in MONTHS), ""))
-    cur, trs = None, ""
+    by = {}
     for r in R:
+        by.setdefault(r["cc"], []).append(r)
+    nc = len(by)
+    ng = {g: len({r["cc"] for r in R if r["group"] == g}) for g in GROUPS}
+    feat = [r for r in R if r.get("featured")]
+    full = lambda r: ", ".join(x for i, x in enumerate([r["place"], r["region"], r["country"]]) if i != 1 or x != r["place"])
+    def says(r):
         mm = r["rain_mm"]
         hi, lo = mm.index(max(mm)), mm.index(min(mm))
-        trs += ('<tr><td>%s</td><td>%s <span class="pd-hide">(%s)</span></td><td class="pd-r">%s</td><td class="pd-r">%s, %s</td><td class="pd-r">%s, %s</td><td class="pd-r pd-hide">%d</td><td class="pd-r pd-hide">%s</td></tr>'
-                % (e(r["country"]) if r["country"] != cur else "", e(r["region"]), e(r["place"]), n(r["annual_mm"]), MONTHS[hi], n(mm[hi]), MONTHS[lo], n(mm[lo]), sum(1 for v in mm if v < 100), r["temp_c"]))
-        cur = r["country"]
-    body.append('<h2 id="table">Rainfall by region</h2><p>Millimetres. "Months under 100 mm" counts the months in an average year with less than 100 mm of rain.</p>'
-                '<div class="pd-scroll"><table><thead><tr><th>Country</th><th>Region</th><th class="pd-r">Year, mm</th><th class="pd-r">Wettest</th><th class="pd-r">Driest</th><th class="pd-r pd-hide">Months under 100 mm</th><th class="pd-r pd-hide">Mean temp, C</th></tr></thead><tbody>%s</tbody></table></div>' % trs)
+        dm = sum(1 for v in mm if v < 100)
+        return ("%s mm in an average year. Wettest month %s (%d mm), driest %s (%d mm). %d %s under 100 mm. Mean temperature %s C.%s"
+                % (n(r["annual_mm"]), FULLM[hi], mm[hi], FULLM[lo], mm[lo], dm, "month" if dm == 1 else "months", "%g" % r["temp_c"], " Selected plantation region." if r.get("featured") else ""))
+    bars = lambda r: "".join('<rect x="%d" y="%.1f" width="38" height="%.1f" rx="3" fill="var(--b)"/>' % (8 + i * 53, 180 - v / max(max(r["rain_mm"]), 1) * 176, v / max(max(r["rain_mm"]), 1) * 176) for i, v in enumerate(r["rain_mm"]))
+    i0 = next(i for i, r in enumerate(R) if r["cc"] == B["home"])
+    r0 = R[i0]
+    body = [CSS % B, '<div class="pd">']
+    body.append('<p class="pd-lead">Average monthly rainfall for %s places in %d tropical countries and territories, from NASA\'s POWER climate record (%s). '
+                'Type a country or a town to see its twelve months. The wettest place on the list is %s, %s, at %s mm a year. The driest is %s, %s, at %s mm.</p>'
+                % (n(len(R)), nc, e(per), e(wet["place"]), e(wet["country"]), n(wet["annual_mm"]), e(dry["place"]), e(dry["country"]), n(dry["annual_mm"])))
+    body.append('<p class="pd-meta">Figures: NASA POWER climatology. Places: GeoNames. Updated %s.</p>' % nice_date(d["pulled"]))
+    chips = "".join('<li><button type="button" class="pd-chip" data-i="%d" aria-pressed="%s">%s</button></li>' % (i, "true" if i == i0 else "false", e(r["place"]))
+                    for i, r in enumerate(R) if r["cc"] == r0["cc"])
+    body.append('<h2 id="explore">Find a country or a town</h2><div class="pd-band">'
+                + finder("Country, region or town", "Type a place, for example %s" % ("Ghana" if brand == "kudzu" else "Sabah"), "%s places in %d countries. Start typing a name." % (n(len(R)), nc))
+                + '<div class="pd-res"><h3 id="pd-rt">%s</h3><div class="pd-res2"><div class="pd-chart"><svg id="pd-bars" viewBox="0 0 640 180" role="img" aria-label="Monthly rainfall bars">%s</svg>'
+                  '<div class="pd-axis">%s</div></div><div><p class="pd-out" id="pd-out">%s</p><p class="pd-meta" id="pd-ct">Places in %s</p><ul class="pd-chips" id="pd-plist">%s</ul>'
+                  '<p><a id="pd-all" href="#c-%s">See the table for %s</a></p></div></div></div></div>'
+                % (e(full(r0)), bars(r0), "".join("<span>%s</span>" % m[0] for m in MONTHS), e(says(r0)), e(r0["country"]), chips, r0["cc"].lower(), e(r0["country"])))
+    body.append('<ul class="pd-nav">' + "".join('<li><a href="#g-%s">%s</a></li>' % (slug(g), e(g)) for g in GROUPS) + '<li><a href="#plantation">Plantation regions</a></li></ul>')
+    body.append('<h2 id="countries">Rainfall by country</h2><p>Open a country to see its places. Millimetres of rain in an average year, the wettest and driest months, and how many months get less than 100 mm. Tap a column heading to sort.</p>')
+    head = '<thead><tr><th>Place</th><th>Year, mm</th><th>Wettest</th><th>Driest</th><th>Under 100 mm</th><th>Temp, C</th></tr></thead>'
+    def prow(r):
+        mm = r["rain_mm"]
+        hi, lo = mm.index(max(mm)), mm.index(min(mm))
+        return ('<tr><td>%s%s</td><td>%s</td><td>%s %s</td><td>%s %s</td><td>%d</td><td>%s</td></tr>'
+                % (e(r["place"]), "<span>%s</span>" % e(r["region"]) if r["region"] != r["place"] else "", n(r["annual_mm"]), MONTHS[hi], n(mm[hi]), MONTHS[lo], n(mm[lo]), sum(1 for v in mm if v < 100), "%g" % r["temp_c"]))
+    for g in GROUPS:
+        ccs = sorted({r["cc"] for r in R if r["group"] == g}, key=lambda c: fold(by[c][0]["country"]))
+        body.append('<h3 id="g-%s">%s: %d countries and territories</h3>' % (slug(g), e(g), len(ccs)))
+        for cc in ccs:
+            rows = by[cc]
+            lo, hi = min(r["annual_mm"] for r in rows), max(r["annual_mm"] for r in rows)
+            rng = ("%s mm a year" % n(lo)) if lo == hi else ("%s to %s mm a year" % (n(lo), n(hi)))
+            body.append('<details id="c-%s"><summary>%s<span>%d %s, %s</span></summary><div class="pd-scroll"><table class="pd-pt pd-pl pd-sort">%s<tbody>%s</tbody></table></div></details>'
+                        % (cc.lower(), e(rows[0]["country"]), len(rows), "place" if len(rows) == 1 else "places", rng, head, "".join(prow(r) for r in rows)))
+    trs = ""
+    for r in feat:
+        mm = r["rain_mm"]
+        hi, lo = mm.index(max(mm)), mm.index(min(mm))
+        trs += ('<tr><td>%s<span>%s, %s</span></td><td>%s</td><td>%s %s</td><td>%s %s</td><td>%d</td><td>%s</td></tr>'
+                % (e(r["place"]), e(r["region"]), e(r["country"]), n(r["annual_mm"]), MONTHS[hi], n(mm[hi]), MONTHS[lo], n(mm[lo]), sum(1 for v in mm if v < 100), "%g" % r["temp_c"]))
+    body.append('<h2 id="plantation">Selected plantation regions</h2><p>%d districts known for oil palm, coconut, rubber, cocoa or banana, picked by hand. Millimetres. "Under 100 mm" counts the months in an average year with less than 100 mm of rain.</p>'
+                '<div class="pd-scroll"><table class="pd-pt pd-pl pd-sort">%s<tbody>%s</tbody></table></div>' % (len(feat), head, trs))
     body.append('<div class="pd-box"><strong>How to read this.</strong> The values come from a climate model grid of about 50 km, read at the named town. They describe the average for the district, not a rain gauge on your estate, and hills or coasts nearby can differ a good deal. '
+                'A country that lies partly outside the tropics is listed for its tropical part only. '
                 'Any legume cover needs enough moisture and time to establish, so check local records before fixing a sowing date. The <a href="%s">climate suitability tool</a> gives a species ranking for your site.</div>' % B["climate"])
-    body.append(credit('NASA Langley Research Center (LaRC) POWER Project, funded through the NASA Earth Science Directorate Applied Science Program, <a href="https://power.larc.nasa.gov/" rel="noopener">power.larc.nasa.gov</a>. Licence: CC BY 4.0. Climatology period: %s.' % e(per), "rainfall.csv", d["pulled"]))
-    qa = [("Which plantation region on this list is the wettest?", "%s in %s, %s, with about %s mm of rain in an average year (NASA POWER, %s)." % (wet["place"], wet["region"], wet["country"], n(wet["annual_mm"]), per)),
+    body.append(credit('NASA Langley Research Center (LaRC) POWER Project, funded through the NASA Earth Science Directorate Applied Science Program, <a href="https://power.larc.nasa.gov/" rel="noopener">power.larc.nasa.gov</a>. Licence: CC BY 4.0. Climatology period: %s. '
+                       'Place names and coordinates: <a href="https://www.geonames.org/" rel="noopener">GeoNames</a>, licence CC BY 4.0.' % e(per), "rainfall.csv", d["pulled"]))
+    body.append(made(B, 'NASA POWER', 'for growers and planners who ask us when the rains come where they plant'))
+    qa = [("Which place on this list is the wettest?", "%s in %s, with about %s mm of rain in an average year (NASA POWER, %s)." % (wet["place"], wet["country"], n(wet["annual_mm"]), per)),
+          ("Which place on this list is the driest?", "%s in %s, with about %s mm of rain in an average year (NASA POWER, %s)." % (dry["place"], dry["country"], n(dry["annual_mm"]), per)),
+          ("Which countries are covered?", "%d countries and territories that have a national or regional capital between the Tropic of Cancer and the Tropic of Capricorn: %s." % (nc, ", ".join("%d in %s" % (ng[g], g if g != "Americas" else "the Americas") for g in GROUPS))),
+          ("How were the places chosen?", "They are national capitals and the seats of first-level regions inside the tropics, taken from the GeoNames gazetteer, up to 12 for each country, plus %d plantation districts selected by hand." % len(feat)),
           ("How accurate is the rainfall data?", "It is a modelled average on a grid of about 50 km, not a station record. It is reliable for comparing regions and seasons, and less so for a single estate."),
-          ("Can you add my region?", "Yes. Send us the nearest town through the contact page and it will be added at the next refresh.")]
+          ("Can you add my town?", "Yes. Send us the name of the town through the contact page and it will be added at the next refresh.")]
     body.append(faq_html(qa))
     body.append(cta(B, "Tell us where the planting is and when the rains start. We will reply with a quotation and the seed quantity for your area."))
     body.append(more(B, H, "rain"))
     body.append("</div>")
-    body.append(dataset_ld(B, url, "Average monthly rainfall for tropical plantation regions",
-                           "Average monthly and annual rainfall and mean temperature for %d plantation regions in %d countries, compiled from the NASA POWER climatology." % (len(R), len(set(r["country"] for r in R))),
-                           "NASA Langley Research Center POWER Project", "https://power.larc.nasa.gov/", "https://creativecommons.org/licenses/by/4.0/", "rainfall.csv", d["pulled"], "2001/2025"))
+    body.append(dataset_ld(B, url, "Average monthly rainfall for %s places in %d tropical countries and territories" % (n(len(R)), nc),
+                           "Average monthly and annual rainfall and mean temperature for %d places in %d tropical countries and territories, compiled from the NASA POWER climatology. Places are national and regional capitals from GeoNames plus selected plantation districts." % (len(R), nc),
+                           "NASA Langley Research Center POWER Project", "https://power.larc.nasa.gov/", "https://creativecommons.org/licenses/by/4.0/", "rainfall.csv", d["pulled"], "2001/2025",
+                           ["https://power.larc.nasa.gov/", "https://www.geonames.org/"]))
     body.append(faq_ld(qa))
-    compact = [[r["place"], r["region"], r["annual_mm"]] + r["rain_mm"] for r in R]
-    body.append("""<script>(function(){var R=%s,M=%s,s=document.getElementById('pd-reg'),g=document.getElementById('pd-bars'),o=document.getElementById('pd-out');
-function d(){var r=R[+s.value],v=r.slice(3),m=Math.max.apply(null,v)||1,h='',i,hi=0,lo=0;for(i=0;i<12;i++){var b=v[i]/m*176;h+=`<rect x=${8+i*53} y=${(180-b).toFixed(1)} width=38 height=${b.toFixed(1)} rx=3 fill=var(--b) />`;if(v[i]>v[hi])hi=i;if(v[i]<v[lo])lo=i}
-g.innerHTML=h;o.textContent=r[0]+', '+r[1]+': '+r[2].toLocaleString('en-US')+' mm in an average year. Wettest month '+M[hi]+' ('+v[hi]+' mm), driest '+M[lo]+' ('+v[lo]+' mm).'}
-s.onchange=d;d()})();</script>""" % (jsq(compact), jsq(FULLM)))
+    C = root("countries.json")
+    al = {cc: fold(" ".join([ALIAS.get(cc, ""), C[cc]["iso3"]])) for cc in by}
+    js = """(function(){@@LIB@@
+var U='@@URL@@',AL=@@AL@@,M=@@M@@,D,busy,wait=[];
+function sl(p,c){return fold(p).replace(/ /g,'-')+'-'+c.toLowerCase()}
+function show(i){var p=D.places[i],c=D.countries[p[0]],v=p.slice(6),m=Math.max.apply(null,v)||1,tot=0,hi=0,lo=0,dry=0,h='',ch='',j,b,a;
+for(j=0;j<12;j++){tot+=v[j];if(v[j]>v[hi]){hi=j}if(v[j]<v[lo]){lo=j}if(v[j]<100){dry++}b=v[j]/m*176;h+=`<rect x=${8+j*53} y=${(180-b).toFixed(1)} width=38 height=${b.toFixed(1)} rx=3 fill=var(--b) />`}
+document.getElementById('pd-bars').innerHTML=h;
+document.getElementById('pd-rt').textContent=p[1]+(p[2]&&p[2]!=p[1]?', '+p[2]:'')+', '+c[1];
+document.getElementById('pd-out').textContent=tot.toLocaleString('en-US')+' mm in an average year. Wettest month '+M[hi]+' ('+v[hi]+' mm), driest '+M[lo]+' ('+v[lo]+' mm). '+dry+(dry==1?' month':' months')+' under 100 mm. Mean temperature '+p[4]+' C.'+(p[5]?' Selected plantation region.':'');
+D.places.forEach(function(x,k){if(x[0]==p[0]){ch+='<li><button type=button class=pd-chip data-i='+k+' aria-pressed='+(k==i?'true':'false')+'>'+esc(x[1])+'</button></li>'}});
+document.getElementById('pd-plist').innerHTML=ch;document.getElementById('pd-ct').textContent='Places in '+c[1];
+a=document.getElementById('pd-all');a.setAttribute('href','#c-'+c[0].toLowerCase());a.textContent='See the table for '+c[1];
+history.replaceState(null,'','#place='+sl(p[1],c[0]))}
+function load(cb){if(D){if(cb){cb()}return}if(cb){wait.push(cb)}if(busy){return}busy=1;fetch(U).then(function(r){return r.json()}).then(function(j){D=j;var a=[],n={},i,p,c;
+for(i=0;i<j.places.length;i++){n[j.places[i][0]]=(n[j.places[i][0]]||0)+1}
+for(i=0;i<j.countries.length;i++){c=j.countries[i];a.push({t:c[1],s:n[i]+(n[i]==1?' place, ':' places, ')+c[2],k:fold(c[1])+' '+(AL[c[0]]||''),kind:'country',c:i})}
+for(i=0;i<j.places.length;i++){p=j.places[i];c=j.countries[p[0]];a.push({t:p[1],s:(p[2]&&p[2]!=p[1]?p[2]+', ':'')+c[1],k:fold(p[1])+' '+fold(p[3])+' '+fold(p[2]),kind:'place',i:i})}
+F.set(a);wait.forEach(function(g){g()});wait=[]}).catch(function(){busy=0;F.fail()})}
+function open(id){var d=document.getElementById(id);if(d&&d.tagName=='DETAILS'){d.open=true}return d}
+var F=finder({page:'rainfall',none:'Try the country name or the nearest large town.',load:load,pick:function(it){var i;if(it.kind=='country'){for(i=0;i<D.places.length;i++){if(D.places[i][0]==it.c){break}}show(i);open('c-'+D.countries[it.c][0].toLowerCase())}else{show(it.i)}}});
+document.getElementById('pd-plist').addEventListener('click',function(ev){var b=ev.target.closest('button');if(b){load(function(){show(+b.dataset.i)})}});
+function hash(){var h=location.hash.slice(1),d;if(h.indexOf('place=')==0){load(function(){var s=h.slice(6),i;for(i=0;i<D.places.length;i++){if(sl(D.places[i][1],D.countries[D.places[i][0]][0])==s){show(i);F.show(D.places[i][1]);document.getElementById('explore').scrollIntoView();break}}})}
+else if(h.indexOf('c-')==0){d=open(h);if(d){d.scrollIntoView()}}}
+window.addEventListener('hashchange',hash);hash();sortable()})();"""
+    js = js.replace("@@LIB@@", LIB).replace("@@URL@@", CDN + "rain_lookup.json?v=" + d["pulled"].replace("-", "")).replace("@@AL@@", jsq(al)).replace("@@M@@", jsq(FULLM))
+    body.append("<script>%s</script>" % js)
     return H["rain"], "".join(body)
 
 def page_papers(brand):
@@ -391,6 +639,7 @@ def page_papers(brand):
     body.append('<div class="pd-box"><strong>How to use this list.</strong> It is a reading list, not an endorsement. The counts cover every indexed article that names the species. The lists keep the articles whose titles concern soils, cover cropping or plantation crops, and leave out animal feed, pharmacology and materials research. A paper is picked by the words in its title, so some entries mention a species only in passing. '
                 'The figures we quote elsewhere on this site are checked against the paper they come from before they are published.</div>')
     body.append(credit('OpenAlex, <a href="https://openalex.org/" rel="noopener">openalex.org</a>, an open index of scholarly works. Licence: CC0. The full file lists up to 60 of the newest selected papers for each species.', "papers.csv", d["pulled"]))
+    body.append(made(B, 'OpenAlex', 'for agronomists and students looking for the published evidence on each species'))
     mx = max(order, key=lambda k: S[k]["total"])
     qa = [("Which legume cover crop has the most published research?", "%s, with %s journal articles and reviews indexed by OpenAlex that name it in the title or abstract." % (S[mx]["name"], n(S[mx]["total"]))),
           ("How many papers are there on Mucuna bracteata?", "OpenAlex indexes %s journal articles and reviews that name Mucuna bracteata in the title or abstract." % n(S["mb"]["total"])),
@@ -408,21 +657,46 @@ def page_papers(brand):
 def page_hub(brand):
     B, H = BRANDS[brand], handles(brand)
     a, p, r, s = load("fao_area.json"), load("prices.json"), load("rainfall.json"), load("papers.json")
+    C = root("countries.json")
     url = "%s/pages/%s" % (B["base"], H["hub"])
     op = a["crops"]["oil-palm"]
     last = p["rows"][-1]
-    cards = [("area", "Plantation area by country", "%s million hectares of oil palm were harvested worldwide in %s. Five crops, every producing country, 1961 to %s." % ("%.1f" % (op["world"][op["latest_year"]] / 1e6), op["latest_year"], op["latest_year"]), "FAOSTAT"),
+    R = r["regions"]
+    by = {}
+    for x in R:
+        by.setdefault(x["cc"], []).append(x)
+    fao_of = {}
+    cc_of = {v["m49"]: k for k, v in C.items()}
+    for c in a["crops"].values():
+        for name, v in c["countries"].items():
+            if c["latest_year"] in v and cc_of.get(a["m49"].get(name, "")):
+                fao_of[cc_of[a["m49"][name]]] = name
+    every = {k for c in a["crops"].values() for k, v in c["countries"].items() if c["latest_year"] in v}
+    cards = [("area", "Plantation area by country", "%s million hectares of oil palm were harvested worldwide in %s. Five crops, %d producing countries, 1961 to %s." % ("%.1f" % (op["world"][op["latest_year"]] / 1e6), op["latest_year"], len(every), op["latest_year"]), "FAOSTAT"),
              ("prices", "%s and commodity prices" % B["Fert"], "Urea averaged US$%s a tonne in %s %s. Monthly urea, DAP, potash, palm oil, coconut oil and rubber." % (n(last["urea"]), FULLM[int(last["month"][5:]) - 1], last["month"][:4]), "World Bank"),
-             ("rain", "Tropical rainfall by region", "Average monthly rainfall for %d plantation regions in %d countries." % (len(r["regions"]), len(set(x["country"] for x in r["regions"]))), "NASA POWER"),
+             ("rain", "Tropical rainfall by region", "Average monthly rainfall for %s places in %d tropical countries and territories." % (n(len(R)), len(by)), "NASA POWER"),
              ("papers", "Cover crop research index", "%s indexed papers on the five legume cover crops, newest first." % n(sum(x["total"] for x in s["species"].values())), "OpenAlex")]
     body = [CSS % B, '<div class="pd">']
     body.append('<p class="pd-lead">Open figures for people who plan and manage tropical plantations: crop area, input and crop prices, rainfall and published research. '
                 'Every number comes from a public source, carries its credit and is refreshed on a schedule.</p>')
+    body.append('<div class="pd-band">' + finder("Find your country", "Type a country, for example %s" % ("Ghana" if brand == "kudzu" else "Indonesia"), "%d tropical countries and territories. Start typing a name." % len(by))
+                + '<div class="pd-res" id="pd-hres"><h3 id="pd-hn">What we hold for each country</h3><p id="pd-ho">Rainfall for %s places in %d tropical countries and territories, and plantation crop area for %d producing countries. Type a country to go straight to its figures.</p></div></div>'
+                % (n(len(R)), len(by), len(every)))
     body.append('<div class="pd-cards">' + "".join('<div class="pd-card"><h3>%s</h3><p>%s</p><p class="pd-meta">Source: %s</p><a class="pd-btn" href="/pages/%s">Open</a></div>' % (e(t), e(dsc), src, H[k]) for k, t, dsc, src in cards) + "</div>")
+    body.append('<h2 id="countries">Browse by country</h2><p>Each name opens the rainfall table for that country. The search box above also shows its crop areas.</p>')
+    for g in GROUPS:
+        ccs = sorted({x["cc"] for x in R if x["group"] == g}, key=lambda c: fold(by[c][0]["country"]))
+        lis = ""
+        for cc in ccs:
+            k = keys(cc, by[cc][0]["country"])
+            lis += ('<li><a href="/pages/%s#c-%s" data-s="%d %s, %s"%s%s>%s</a></li>'
+                    % (H["rain"], cc.lower(), len(by[cc]), "place" if len(by[cc]) == 1 else "places", e(g), ' data-k="%s"' % k if k else "",
+                       ' data-a="%s"' % slug(fao_of[cc]) if cc in fao_of else "", e(by[cc][0]["country"])))
+        body.append('<details><summary>%s<span>%d countries and territories</span></summary><ul class="pd-ctry">%s</ul></details>' % (e(g), len(ccs), lis))
     body.append('<h2>Where the figures come from</h2><div class="pd-scroll"><table><thead><tr><th>Page</th><th>Source</th><th>Licence</th><th class="pd-hide">Refreshed</th></tr></thead><tbody>'
                 '<tr><td>Plantation area</td><td><a href="https://www.fao.org/faostat/en/#data/QCL" rel="noopener">FAOSTAT</a>, Food and Agriculture Organization of the United Nations</td><td>CC BY 4.0</td><td class="pd-hide">Yearly</td></tr>'
                 '<tr><td>Prices</td><td><a href="https://www.worldbank.org/en/research/commodity-markets" rel="noopener">World Bank Commodity Price Data</a></td><td>CC BY 4.0</td><td class="pd-hide">Monthly</td></tr>'
-                '<tr><td>Rainfall</td><td><a href="https://power.larc.nasa.gov/" rel="noopener">NASA POWER</a>, Langley Research Center</td><td>CC BY 4.0</td><td class="pd-hide">Yearly</td></tr>'
+                '<tr><td>Rainfall</td><td><a href="https://power.larc.nasa.gov/" rel="noopener">NASA POWER</a>, Langley Research Center. Place names from <a href="https://www.geonames.org/" rel="noopener">GeoNames</a></td><td>CC BY 4.0</td><td class="pd-hide">Yearly</td></tr>'
                 '<tr><td>Research index</td><td><a href="https://openalex.org/" rel="noopener">OpenAlex</a></td><td>CC0</td><td class="pd-hide">Monthly</td></tr></tbody></table></div>')
     body.append('<p>The cleaned tables and the script that collects them are public at <a href="%s" rel="noopener">github.com/%s</a>. You may reuse them under the same licences, with credit to the original source.</p>' % (GH, REPO))
     body.append('<h2>Planning tools</h2><p>The data pages sit beside our free calculators: the <a href="%s">Nitrogen Fixation Calculator</a>, the <a href="%s">Soil Erosion Calculator</a> and the <a href="%s">climate suitability tool</a>. <a href="%s">See all tools</a>.</p>' % (B["ncalc"], B["ecalc"], B["climate"], B["tools"]))
@@ -432,10 +706,18 @@ def page_hub(brand):
                         "description": "Open data on tropical plantation crops compiled from FAOSTAT, the World Bank, NASA POWER and OpenAlex.",
                         "publisher": {"@type": "Organization", "name": B["co"], "url": B["base"]}, "dateModified": max(a["pulled"], p["pulled"], r["pulled"], s["pulled"]),
                         "dataset": [{"@type": "Dataset", "name": t, "url": "%s/pages/%s" % (B["base"], H[k])} for k, t, _, _ in cards]}))
+    js = """(function(){@@LIB@@
+var a=[];Array.prototype.forEach.call(document.querySelectorAll('.pd-ctry a'),function(l){a.push({t:l.textContent,s:l.dataset.s,k:fold(l.textContent)+' '+(l.dataset.k||''),kind:'country',l:l})});
+var F=finder({page:'data hub',none:'Try the English name of the country.',pick:function(it){var l=it.l,h='<a href='+l.getAttribute('href')+'>Rainfall in '+esc(it.t)+'</a>, '+esc(l.dataset.s.split(',')[0])+'.';
+if(l.dataset.a){h+=' <a href=/pages/@@AREA@@#country='+l.dataset.a+'>Plantation crop area in '+esc(it.t)+'</a>, from FAOSTAT.'}
+document.getElementById('pd-hn').textContent=it.t;document.getElementById('pd-ho').innerHTML=h}});F.set(a)})();"""
+    body.append("<script>%s</script>" % js.replace("@@LIB@@", LIB).replace("@@AREA@@", H["area"]))
     return H["hub"], "".join(body)
 
 NAMES = ["pd-barcell", "pd-scroll", "pd-stats", "pd-cards", "pd-btn2", "pd-chart", "pd-lead", "pd-meta", "pd-stat", "pd-card", "pd-axis",
-         "pd-pick", "pd-list", "pd-hide", "pd-nav", "pd-key", "pd-box", "pd-btn", "pd-cta", "pd-bar", "pd-r"]
+         "pd-pick", "pd-list", "pd-hide", "pd-nav", "pd-key", "pd-box", "pd-btn", "pd-cta", "pd-bar", "pd-r",
+         "pd-find", "pd-cb", "pd-x", "pd-lb", "pd-hint", "pd-res2", "pd-res", "pd-chips", "pd-chip", "pd-pt", "pd-pl", "pd-n", "pd-sort",
+         "pd-swipe", "pd-wide", "pd-band", "pd-lock", "pd-ctry"]
 
 def jsq(obj):
     """JSON as a JavaScript literal with single quotes, so the page body carries no double quotes outside JSON-LD."""
@@ -477,7 +759,7 @@ def shrink(body):
         return "<style>" + c.replace(";}", "}").strip() + "</style>"
     body = re.sub(r"<style>(.*?)</style>", css, body, flags=re.S)
     for i, nm in enumerate(NAMES):
-        short = "q" + chr(97 + i)
+        short = "qz"[i // 26] + chr(97 + i % 26)
         body = re.sub(r"(?<![\w-])%s(?![\w-])" % re.escape(nm), short, body)
     return body
 
@@ -491,9 +773,9 @@ def american(body):
 
 META = {
     "hub": ("Tropical Plantation Data", "Tropical Plantation Data: Area, Prices, Rainfall, Research", "Open data for tropical plantations: crop area by country, {fert} and commodity prices, rainfall by region and a cover crop research index. Sourced and credited."),
-    "area": ("Plantation Area by Country", "Oil Palm, Coconut and Rubber Area by Country (FAOSTAT)", "Harvested area of oil palm, coconut, rubber, cocoa and banana for every producing country, 1961 to the latest year. FAOSTAT figures with a country lookup."),
+    "area": ("Plantation Area by Country", "Oil Palm, Coconut and Rubber Area by Country (FAOSTAT)", "Harvested area of oil palm, coconut, rubber, cocoa and banana for every producing country, 1961 to the latest year. FAOSTAT figures with a country search."),
     "prices": ("{Fert} and Commodity Prices", "Urea, {Fert} and Palm Oil Prices by Month (World Bank)", "Monthly world prices for urea, DAP, potash, palm oil, coconut oil and rubber, with ten-year charts. World Bank Commodity Price Data, refreshed monthly."),
-    "rain": ("Tropical Rainfall by Region", "Monthly Rainfall for Tropical Plantation Regions (NASA POWER)", "Average monthly and annual rainfall for plantation regions in Southeast Asia, South Asia, Africa and Latin America. NASA POWER climatology."),
+    "rain": ("Tropical Rainfall by Region", "Monthly Rainfall by Country: 144 Tropical Countries (NASA POWER)", "Average monthly rainfall for 950 places in 144 tropical countries across Asia, Africa, the Americas and the Pacific. Search by country or town. NASA POWER."),
     "papers": ("Cover Crop Research Index", "Cover Crop Research Index: Mucuna, Pueraria, Calopogonium, Centrosema", "The newest journal articles on Mucuna bracteata, Pueraria javanica, Calopogonium and Centrosema cover crops, with links to each paper. From OpenAlex."),
 }
 
