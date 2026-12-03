@@ -101,9 +101,9 @@ CSS = """<style>
 .pd .pd-cta h2{color:#fff;margin:0 0 8px}
 .pd .pd-cta p{color:#fff}
 .pd .pd-list{padding:0;margin:8px 0;list-style:none}
-.pd .pd-list li{padding:12px 0;border-top:1px solid var(--line)}
+.pd .pd-list li{padding:2px 0 12px;border-top:1px solid var(--line)}
 .pd .pd-list li span{display:block;font-size:15px;color:var(--mut)}
-.pd .pd-list a{font-weight:600}
+.pd .pd-list a{display:block;padding:11px 0 9px;font-weight:600}
 @media(max-width:600px){.pd{font-size:16px}.pd th,.pd td{padding:9px 10px}.pd .pd-hide{display:none}.pd .pd-stat b{font-size:22px}}
 .pd p.pd-lead{font-size:clamp(20px,2.6vw,24px)!important}.pd p.pd-meta{font-size:15px!important}.pd p.pd-out{font-size:17px!important}.pd .pd-card p,.pd .pd-box,.pd .pd-box p{font-size:16px!important}
 [data-cp-body]:has(>.pd){max-width:none!important}.pd>p{max-width:72ch}.pd.pd .pd-card.pd-card h3{margin-top:0!important}.pd.pd .pd-cta.pd-cta h2{margin:0 0 8px!important;color:#fff!important}.pd.pd .pd-cta.pd-cta p{color:#fff!important}
@@ -153,6 +153,7 @@ CSS = """<style>
 .pd p.pd-swipe{display:block}.pd .pd-wide{display:none}.pd .pd-find,.pd .pd-res{padding:14px}.pd.pd .pd-res .pd-chips{flex-wrap:nowrap;overflow-x:auto;margin-right:-14px!important;padding:0 14px 6px 0!important}}
 @media(min-width:600px){.pd .pd-res2{display:grid;grid-template-columns:5fr 6fr;gap:20px;align-items:start}.pd .pd-res2>:first-child{order:2}.pd .pd-res2 .pd-chart{margin:0}}
 @container pd (max-width:699px){.pd .pd-wide{display:none}}
+@container pd (max-width:759px){.pd .pd-pl td:nth-child(6),.pd .pd-pl th:nth-child(6){display:none}}
 @container pd (min-width:900px){.pd .pd-band{display:grid;grid-template-columns:340px minmax(0,1fr);gap:24px;align-items:start;margin:20px 0}.pd .pd-band .pd-find,.pd .pd-band .pd-res{margin:0}}
 @media(hover:hover) and (pointer:fine){.pd tbody tr:hover td{background:var(--tint)}.pd.pd.pd .pd-pt td,.pd.pd.pd .pd-sort td{padding-top:7px!important;padding-bottom:7px!important}}
 </style>"""
