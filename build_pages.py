@@ -290,6 +290,7 @@ lb.addEventListener('click',function(ev){var li=ev.target.closest('li');if(li){p
 x.addEventListener('click',function(){q.value='';x.hidden=true;close();st.textContent=hint;q.focus()});
 return {set:function(a){items=a;ready=1;if(q.value&&st.textContent=='Loading the list.'){find()}},show:function(t){q.value=t;x.hidden=!t},fail:function(){st.textContent='The list could not be loaded. Use the tables below.'}}}
 function sortable(){var R=document.querySelector('.pd');if(!R){return}
+window.addEventListener('load',function(){Array.prototype.forEach.call(R.querySelectorAll('.pd-chip'),function(b){b.removeAttribute('style')})});
 function heads(t){if(t.dataset.s||!t.tHead){return}t.dataset.s=1;Array.prototype.forEach.call(t.tHead.rows[0].cells,function(th){th.innerHTML='<button type=button>'+th.innerHTML+'</button>'})}
 Array.prototype.forEach.call(R.querySelectorAll('table.pd-sort'),function(t){if(!t.closest('details')){heads(t)}});
 R.addEventListener('toggle',function(ev){var t=ev.target.open&&ev.target.querySelector('table.pd-sort');if(t){heads(t)}},true);
@@ -775,10 +776,10 @@ def american(body):
     return body
 
 META = {
-    "hub": ("Tropical Plantation Data", "Tropical Plantation Data: Area, Prices, Rainfall, Research", "Open data for tropical plantations: crop area by country, {fert} and commodity prices, rainfall by region and a cover crop research index. Sourced and credited."),
+    "hub": ("Tropical Plantation Data", "Tropical Plantation Data: Area, Prices, Rainfall, Research", "Open data for tropical plantations: crop area by country, {fert} and commodity prices, rainfall for 144 countries and a cover crop research index. Sourced and credited."),
     "area": ("Plantation Area by Country", "Oil Palm, Coconut and Rubber Area by Country (FAOSTAT)", "Harvested area of oil palm, coconut, rubber, cocoa and banana for every producing country, 1961 to the latest year. FAOSTAT figures with a country search."),
     "prices": ("{Fert} and Commodity Prices", "Urea, {Fert} and Palm Oil Prices by Month (World Bank)", "Monthly world prices for urea, DAP, potash, palm oil, coconut oil and rubber, with ten-year charts. World Bank Commodity Price Data, refreshed monthly."),
-    "rain": ("Tropical Rainfall by Region", "Monthly Rainfall by Country: 144 Tropical Countries (NASA POWER)", "Average monthly rainfall for 950 places in 144 tropical countries across Asia, Africa, the Americas and the Pacific. Search by country or town. NASA POWER."),
+    "rain": ("Tropical Rainfall by Region", "Monthly Rainfall by Country: 144 Tropical Countries (NASA POWER)", "Average monthly rainfall for more than 900 places in 144 tropical countries across Asia, Africa, the Americas and the Pacific. Search by country or town."),
     "papers": ("Cover Crop Research Index", "Cover Crop Research Index: Mucuna, Pueraria, Calopogonium, Centrosema", "The newest journal articles on Mucuna bracteata, Pueraria javanica, Calopogonium and Centrosema cover crops, with links to each paper. From OpenAlex."),
 }
 

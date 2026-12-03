@@ -7,7 +7,7 @@ Maintained by Kudzu Seeds Trading (Philippines) and its sister company Chemiseed
 | --- | --- | --- | --- |
 | `data/fao_area.csv` | Harvested area of oil palm, coconut, natural rubber, cocoa and banana by country, 1961 to the latest year, with FAO's flag for each figure (A official, E estimated, I imputed, X external source) | FAO. FAOSTAT: Crops and livestock products. https://www.fao.org/faostat/en/#data/QCL | CC BY 4.0 |
 | `data/prices.csv` | Monthly world prices for urea, DAP, TSP, potash, palm oil, coconut oil and rubber since 1990 | World Bank Commodity Price Data (The Pink Sheet). https://www.worldbank.org/en/research/commodity-markets | CC BY 4.0 |
-| `data/rainfall.csv` | Average monthly rainfall and mean temperature for plantation regions | NASA Langley Research Center (LaRC) POWER Project. https://power.larc.nasa.gov/ | CC BY 4.0 |
+| `data/rainfall.csv` | Average monthly rainfall and mean temperature for 953 places in 144 tropical countries and territories | NASA Langley Research Center (LaRC) POWER Project. https://power.larc.nasa.gov/ Place names and coordinates: GeoNames. https://www.geonames.org/ | CC BY 4.0 |
 | `data/papers.csv` | Recent journal articles on five tropical legume cover crops | OpenAlex. https://openalex.org/ | CC0 |
 
 Each CSV has a JSON twin with the same figures plus the pull date.
@@ -21,6 +21,18 @@ Each CSV has a JSON twin with the same figures plus the pull date.
 
 `fetch.py` pulls the four sources and writes `data/`. It stops without saving if a figure that should be stable moves more than a set limit, so a broken source cannot overwrite good data.
 `build_pages.py` turns the data into the page bodies in `site/`. A scheduled workflow runs both on the 6th of every month.
+
+## Which places are in the rainfall file
+
+`build_regions.py` writes `regions.json` by a fixed rule, so the list can be reproduced:
+
+- A place qualifies if it lies between the Tropic of Cancer and the Tropic of Capricorn and GeoNames lists it as a national capital or the seat of a first-level region.
+- Up to 12 places per country: the capital first, then the largest by population, skipping any place within 0.3 degrees of one already chosen.
+- The plantation districts in `featured_regions.json` were picked by hand and are always kept.
+
+A country that lies partly outside the tropics is listed for its tropical part only. NASA POWER answers are kept in `data/rainfall_cache.json`, so the monthly job only asks for places that are new. Delete that file to pull everything again.
+
+`data/rain_lookup.json` is a compact copy of the rainfall table for the search box on the page.
 
 ## Reuse
 
