@@ -107,6 +107,7 @@ CSS = """<style>
 @media(max-width:600px){.pd{font-size:16px}.pd th,.pd td{padding:9px 10px}.pd .pd-hide{display:none}.pd .pd-stat b{font-size:22px}}
 .pd p.pd-lead{font-size:clamp(20px,2.6vw,24px)!important}.pd p.pd-meta{font-size:15px!important}.pd p.pd-out{font-size:17px!important}.pd .pd-card p,.pd .pd-box,.pd .pd-box p{font-size:16px!important}
 [data-cp-body]:has(>.pd){max-width:none!important}.pd>p{max-width:72ch}.pd.pd .pd-card.pd-card h3{margin-top:0!important}.pd.pd .pd-cta.pd-cta h2{margin:0 0 8px!important;color:#fff!important}.pd.pd .pd-cta.pd-cta p{color:#fff!important}
+.pd.pd.pd table td,.pd.pd.pd table th{min-width:0}@media(max-width:600px){.pd.pd.pd table td,.pd.pd.pd table th{padding:10px 8px!important}}
 </style>"""
 
 def jsonld(obj):
