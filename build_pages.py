@@ -293,7 +293,7 @@ function track(pg){var R=document.querySelector('.pd');function t(a,l){ga('data_
 R.addEventListener('click',function(ev){var e=ev.target.closest('a,button');if(!e||!R.contains(e)){return}var x=(e.textContent||'').trim(),k=e.classList;
 if(e.closest('th')){t('sort',x)}else if(k.contains('pd-chip')){t('chip',x)}else if(e.closest('.pd-ctry')){t('browse_country',x)}else if(e.tagName=='BUTTON'){return}
 else if(e.closest('.pd-cta')){t('cta',x)}else if(k.contains('pd-btn')||k.contains('pd-btn2')){t('button',x)}else if(e.closest('.pd-nav')){t('jump',x)}else if(e.closest('.pd-list')){t('paper',x)}
-else if(/[.]csv$/.test(e.getAttribute('href')||'')){t('csv',e.getAttribute('href').split('/').pop())}else{t('link',x||e.getAttribute('href'))}});
+else if(/[.]csv([?#]|$)/.test(e.getAttribute('href')||'')){t('csv',e.getAttribute('href').split('/').pop().split('?')[0])}else{t('link',x||e.getAttribute('href'))}});
 R.addEventListener('toggle',function(ev){var d=ev.target,m;if(d.open&&d.tagName=='DETAILS'){m=d.querySelector('summary');t('fold_open',m&&m.firstChild?m.firstChild.nodeValue:'')}},true);return t}
 function sortable(){var R=document.querySelector('.pd');if(!R){return}
 window.addEventListener('load',function(){Array.prototype.forEach.call(R.querySelectorAll('.pd-chip'),function(b){b.removeAttribute('style')})});
