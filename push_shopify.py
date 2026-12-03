@@ -19,7 +19,7 @@ What it does, and what it never does:
 
 App scopes needed: read_online_store_pages, write_online_store_pages.
 """
-import json, os, sys, hashlib, urllib.request, urllib.parse, urllib.error
+import json, os, re, sys, hashlib, urllib.request, urllib.parse, urllib.error
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 API = "2026-10"
@@ -32,21 +32,30 @@ def post(url, data, headers):
             return json.loads(r.read().decode("utf-8"))
     except urllib.error.HTTPError as e:
         # never echo the request; the response body can help and holds no secret
-        raise SystemExit("STOP %s: HTTP %s %s" % (url.split("?")[0], e.code, e.read().decode("utf-8", "replace")[:300]))
+        body = e.read().decode("utf-8", "replace")
+        m = re.search(r"<title>([^<]*)</title>", body)
+        raise RuntimeError("HTTP %s %s" % (e.code, m.group(1) if m else body[:200]))
 
 def token(shop, cid, secret):
     body = urllib.parse.urlencode({"grant_type": "client_credentials", "client_id": cid, "client_secret": secret}).encode()
     j = post("https://%s.myshopify.com/admin/oauth/access_token" % shop, body, {"Content-Type": "application/x-www-form-urlencoded"})
     if "access_token" not in j:
-        raise SystemExit("STOP %s: no access token returned" % shop)
+        raise RuntimeError("no access token returned")
     return j["access_token"], j.get("scope", "")
+
+def shape(cid, secret):
+    """Describe the two values without showing them."""
+    return "client ID is %d characters%s; client secret is %d characters%s%s" % (
+        len(cid), "" if re.fullmatch(r"[0-9a-f]{32}", cid) else " and does not look like a client ID (expected 32 letters and digits)",
+        len(secret), "" if secret.startswith("shpss_") else " and does not start with shpss_ as Shopify secrets do",
+        "; the two values are identical" if cid == secret else "")
 
 def gql(shop, tok, query, variables):
     j = post("https://%s.myshopify.com/admin/api/%s/graphql.json" % (shop, API),
              json.dumps({"query": query, "variables": variables}).encode("utf-8"),
              {"Content-Type": "application/json", "X-Shopify-Access-Token": tok})
     if j.get("errors"):
-        raise SystemExit("STOP %s: %s" % (shop, json.dumps(j["errors"])[:400]))
+        raise RuntimeError(json.dumps(j["errors"])[:400])
     return j["data"]
 
 FIND = "query($q: String!) { pages(first: 5, query: $q) { nodes { id handle isPublished body } } }"
@@ -63,9 +72,26 @@ def run(brand, manifest):
         print("%s: skipped, store credentials are not set" % brand)
         return 0
     shop = shop.replace("https://", "").replace(".myshopify.com", "").strip("/")
-    tok, scope = token(shop, cid, secret)
+    try:
+        tok, scope = token(shop, cid, secret)
+    except RuntimeError as err:
+        print("%s: could not sign in to the store: %s" % (brand, err))
+        print("%s: %s" % (brand, shape(cid, secret)))
+        other = "CHEMISEED" if brand == "kudzu" else "KUDZU"
+        ocid = os.environ.get("SHOPIFY_%s_CLIENT_ID" % other, "").strip()
+        osec = os.environ.get("SHOPIFY_%s_CLIENT_SECRET" % other, "").strip()
+        for label, a, b in (("the %s pair" % other, ocid, osec), ("this store's ID with the %s secret" % other, cid, osec),
+                            ("the %s ID with this store's secret" % other, ocid, secret), ("the two values the other way round", secret, cid)):
+            if a and b:
+                try:
+                    token(shop, a, b)
+                    print("%s: hint: %s does sign in to this store, so the values look swapped" % (brand, label))
+                except RuntimeError:
+                    pass
+        return 1
     if "write_online_store_pages" not in scope and "write_content" not in scope:
-        raise SystemExit("STOP %s: the app has no page write scope (has: %s)" % (brand, scope))
+        print("%s: the app has no page write scope (has: %s)" % (brand, scope))
+        return 1
     bad = 0
     for key, meta in manifest.items():
         handle = meta["handle"]
@@ -97,5 +123,13 @@ def run(brand, manifest):
 
 if __name__ == "__main__":
     manifest = json.load(open(os.path.join(ROOT, "site", "manifest.json"), encoding="utf-8"))
-    failed = sum(run(b, manifest[b]) for b in ("kudzu", "chemiseed") if b in manifest)
+    failed = 0
+    for b in ("kudzu", "chemiseed"):
+        if b not in manifest:
+            continue
+        try:
+            failed += run(b, manifest[b])
+        except RuntimeError as err:
+            print("%s: stopped: %s" % (b, err))
+            failed += 1
     sys.exit(1 if failed else 0)
