@@ -177,27 +177,46 @@ SPECIES = [
     ("cp", "Centrosema pubescens", ['"Centrosema pubescens"', '"Centrosema molle"']),
 ]
 
+KEEP = re.compile(r"cover crop|legume cover|ground cover|kacangan|penutup tanah|\\blcc\\b|oil palm|kelapa sawit|elaeis|rubber|hevea|karet|coconut|cocoa|plantation|perkebunan|"
+                  r"soil|tanah|erosion|runoff|nitrogen|fixation|nodul|rhizob|weed|gulma|biomass|mulch|seed|benih|germinat|scarif|establish|shade|"
+                  r"carbon|green manure|fallow|intercrop|agroforest|replant|reclamation|restoration|degraded", re.I)
+DROP = re.compile(r"disease|pathogen|blast|wilt|\\brot\\b|ganoderma|fusarium|phytophthora|nematod|antimicrob|antifung|antibacter|anti-?inflam|antioxid|"
+                  r"cancer|pharm|phytochem|medicin|toxic|broiler|carcass|haemato|hemato|rumen|digestib|silage|feed|fodder|forage|pakan|ternak|"
+                  r"corrosion|composite|nano|puerarin|dye|adsorb|steel|tissue culture|organogenesis|ecoprint", re.I)
+SKIP_SOURCES = ("zenodo", "plantwise", "figshare", "ssrn", "research square", "preprints")
+
 def papers():
+    """Newest journal articles per species, kept only when the title concerns soils, cover cropping or plantation crops."""
     key = os.environ.get("OPENALEX_KEY", "")
     out = {}
     for code, name, terms in SPECIES:
         flt = "title_and_abstract.search:" + " OR ".join(terms) + ",type:article|review"
-        u = ("https://api.openalex.org/works?filter=" + urllib.parse.quote(flt) +
-             "&sort=publication_year:desc&per_page=100&select=id,doi,title,publication_year,cited_by_count,primary_location,open_access")
-        if key:
-            u += "&api_key=" + key
-        d = json.loads(get(u))
-        works = []
-        for w in d["results"]:
-            if not w.get("title") or not w.get("doi"):
-                continue
-            src = ((w.get("primary_location") or {}).get("source") or {}).get("display_name") or ""
-            works.append({"title": re.sub(r"<[^>]+>", "", w["title"]).strip(), "year": w["publication_year"], "doi": w["doi"],
-                          "journal": src, "cited": w["cited_by_count"], "oa": bool((w.get("open_access") or {}).get("is_oa"))})
-        out[code] = {"name": name, "search": terms, "total": d["meta"]["count"], "works": works}
-        time.sleep(1)
+        works, total = [], 0
+        for page in (1, 2, 3):
+            u = ("https://api.openalex.org/works?filter=" + urllib.parse.quote(flt) + "&sort=publication_year:desc&per_page=100&page=%d"
+                 "&select=id,doi,title,publication_year,cited_by_count,primary_location,open_access" % page)
+            if key:
+                u += "&api_key=" + key
+            d = json.loads(get(u))
+            total = d["meta"]["count"]
+            for w in d["results"]:
+                title = re.sub(r"<[^>]+>", "", w.get("title") or "").strip()
+                src = ((w.get("primary_location") or {}).get("source") or {}).get("display_name") or ""
+                if not title or not w.get("doi") or not src or src.lower().startswith(SKIP_SOURCES):
+                    continue
+                if not KEEP.search(title) or DROP.search(title):
+                    continue
+                works.append({"title": title, "year": w["publication_year"], "doi": w["doi"], "journal": src,
+                              "cited": w["cited_by_count"], "oa": bool((w.get("open_access") or {}).get("is_oa"))})
+            time.sleep(1)
+            if len(d["results"]) < 100:
+                break
+        if total < 5:
+            sys.exit("STOP OpenAlex returned almost nothing for %s" % name)
+        out[code] = {"name": name, "search": terms, "total": total, "works": works[:60]}
     write_json("papers.json", {"source": "OpenAlex", "licence": "CC0", "url": "https://openalex.org/",
-        "note": "Search of titles and abstracts; journal articles and reviews only.", "pulled": TODAY, "species": out})
+        "note": "Search of titles and abstracts; journal articles and reviews only; listed when the title concerns soils, cover cropping or plantation crops.",
+        "pulled": TODAY, "species": out})
     with open(os.path.join(DATA, "papers.csv"), "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["species", "year", "title", "journal", "doi", "cited_by", "open_access"])

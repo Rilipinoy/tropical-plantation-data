@@ -344,7 +344,7 @@ def page_papers(brand):
     total = sum(s["total"] for s in S.values())
     body = [CSS % B, '<div class="pd">']
     body.append('<p class="pd-lead">OpenAlex indexes %s journal articles and reviews that name one of the five legume cover crops used in tropical plantations in their title or abstract. '
-                'This page lists the newest for each species, with a link to every paper.</p>' % n(total))
+                'This page lists the newest ones on soils, cover cropping and plantation crops for each species, with a link to every paper.</p>' % n(total))
     body.append('<p class="pd-meta">Figures: OpenAlex. Updated %s.</p>' % nice_date(d["pulled"]))
     order = ["mb", "pj", "cm", "cc", "cp"]
     body.append('<ul class="pd-nav">' + "".join('<li><a href="#%s"><em>%s</em></a></li>' % (k, e(S[k]["name"])) for k in order) + "</ul>")
@@ -370,9 +370,9 @@ def page_papers(brand):
             t = t if len(t) <= 150 else t[:147].rsplit(" ", 1)[0] + "..."
             lis += '<li><a href="%s" rel="noopener nofollow">%s</a><span>%s</span></li>' % (e(w["doi"]), e(t), ", ".join(bits))
         body.append('<ul class="pd-list">%s</ul>' % lis)
-    body.append('<div class="pd-box"><strong>How to use this list.</strong> It is a reading list, not an endorsement. A paper appears because of the words in its title or abstract, so some entries mention a species only in passing. '
+    body.append('<div class="pd-box"><strong>How to use this list.</strong> It is a reading list, not an endorsement. The counts cover every indexed article that names the species. The lists keep the articles whose titles concern soils, cover cropping or plantation crops, and leave out animal feed, pharmacology and materials research. A paper is picked by the words in its title, so some entries mention a species only in passing. '
                 'The figures we quote elsewhere on this site are checked against the paper they come from before they are published.</div>')
-    body.append(credit('OpenAlex, <a href="https://openalex.org/" rel="noopener">openalex.org</a>, an open index of scholarly works. Licence: CC0. The full file lists up to 100 of the newest papers for each species.', "papers.csv", d["pulled"]))
+    body.append(credit('OpenAlex, <a href="https://openalex.org/" rel="noopener">openalex.org</a>, an open index of scholarly works. Licence: CC0. The full file lists up to 60 of the newest selected papers for each species.', "papers.csv", d["pulled"]))
     mx = max(order, key=lambda k: S[k]["total"])
     qa = [("Which legume cover crop has the most published research?", "%s, with %s journal articles and reviews indexed by OpenAlex that name it in the title or abstract." % (S[mx]["name"], n(S[mx]["total"]))),
           ("How many papers are there on Mucuna bracteata?", "OpenAlex indexes %s journal articles and reviews that name Mucuna bracteata in the title or abstract." % n(S["mb"]["total"])),
