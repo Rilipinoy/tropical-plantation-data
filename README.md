@@ -32,3 +32,7 @@ You may reuse these tables under the licences above. Credit the original source 
 - World Bank prices are world reference prices in nominal US dollars, not farm-gate prices.
 - NASA POWER rainfall is a model grid of about 50 km read at the named town, not a rain gauge record.
 - The research index is a search of titles and abstracts. Inclusion is not an endorsement.
+
+## Loading the pages into the stores
+
+`push_shopify.py` runs last in the monthly job. It updates the body of pages that already exist on each store, found by handle, and reads each one back to confirm the stored text matches the file. It never creates, publishes or unpublishes a page and never touches titles or SEO fields. A store is skipped until its three repository secrets are set: `SHOPIFY_<STORE>_SHOP`, `SHOPIFY_<STORE>_CLIENT_ID` and `SHOPIFY_<STORE>_CLIENT_SECRET` (`<STORE>` is `KUDZU` or `CHEMISEED`). The app behind those credentials needs only `read_online_store_pages` and `write_online_store_pages`.

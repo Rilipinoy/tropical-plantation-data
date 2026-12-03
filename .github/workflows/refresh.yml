@@ -33,3 +33,12 @@ jobs:
           for f in data/*.json; do
             curl -s "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/$f" > /dev/null || true
           done
+      - name: Load the page bodies into the stores
+        env:
+          SHOPIFY_KUDZU_SHOP: ${{ secrets.SHOPIFY_KUDZU_SHOP }}
+          SHOPIFY_KUDZU_CLIENT_ID: ${{ secrets.SHOPIFY_KUDZU_CLIENT_ID }}
+          SHOPIFY_KUDZU_CLIENT_SECRET: ${{ secrets.SHOPIFY_KUDZU_CLIENT_SECRET }}
+          SHOPIFY_CHEMISEED_SHOP: ${{ secrets.SHOPIFY_CHEMISEED_SHOP }}
+          SHOPIFY_CHEMISEED_CLIENT_ID: ${{ secrets.SHOPIFY_CHEMISEED_CLIENT_ID }}
+          SHOPIFY_CHEMISEED_CLIENT_SECRET: ${{ secrets.SHOPIFY_CHEMISEED_CLIENT_SECRET }}
+        run: python push_shopify.py
