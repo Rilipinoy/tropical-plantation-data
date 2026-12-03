@@ -49,3 +49,7 @@ You may reuse these tables under the licences above. Credit the original source 
 ## Loading the pages into the stores
 
 `push_shopify.py` runs last in the monthly job. It updates the body of pages that already exist on each store, found by handle, and reads each one back to confirm the stored text matches the file. It never publishes or unpublishes a page and never touches the title or SEO fields of an existing page. It creates a page only during first-time set-up, when the `CREATE_MISSING` variable names the store; such a page is created live but unlinked and hidden from search engines. When `LINK_TOOLS` names a store, it adds a data hub card to that store's tools page once and leaves the rest of that page as it is. Both variables are set in the workflow only for the run that needs them. A store is skipped until its three repository secrets are set: `SHOPIFY_<STORE>_SHOP`, `SHOPIFY_<STORE>_CLIENT_ID` and `SHOPIFY_<STORE>_CLIENT_SECRET` (`<STORE>` is `KUDZU` or `CHEMISEED`). The app behind those credentials needs only `read_online_store_pages` and `write_online_store_pages`.
+
+`GO_PUBLIC: <store>` in the workflow removes the search-engine block (`seo.hidden`) that first-time set-up puts on that store's pages. Like `CREATE_MISSING` and `LINK_TOOLS`, it is set for one run and then taken out again.
+
+Every page ends with a quote form that posts to the store's own `/contact` endpoint, with the same field names, hidden tracking fields and honeypot field as the stores' other forms. The themes add the supplier note to it.

@@ -44,6 +44,4 @@ jobs:
           SHOPIFY_CHEMISEED_SHOP: ${{ secrets.SHOPIFY_CHEMISEED_SHOP }}
           SHOPIFY_CHEMISEED_CLIENT_ID: ${{ secrets.SHOPIFY_CHEMISEED_CLIENT_ID }}
           SHOPIFY_CHEMISEED_CLIENT_SECRET: ${{ secrets.SHOPIFY_CHEMISEED_CLIENT_SECRET }}
-          GO_PUBLIC: chemiseed
-          LINK_TOOLS: chemiseed
         run: python push_shopify.py
