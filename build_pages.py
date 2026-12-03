@@ -128,7 +128,7 @@ CSS = """<style>
 .pd.pd .pd-chips li{margin:0!important;padding:0!important}
 .pd .pd-chip{display:inline-flex;align-items:center;min-height:48px;margin:0;padding:8px 14px;border:1px solid var(--b);border-radius:999px;background:transparent;color:var(--b);font:inherit;font-size:16px;font-weight:600;line-height:1.2;white-space:nowrap;cursor:pointer}
 .pd .pd-chip[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--b);font-weight:700;color:var(--ink)}
-.pd details{border:1px solid var(--line);border-radius:12px;margin:8px 0;background:#fff}
+.pd details{border:1px solid var(--line);border-radius:12px;margin:8px 0;background:#fff;scroll-margin-top:96px}
 .pd summary{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:2px 12px;min-height:52px;padding:10px 48px 10px 16px;font-weight:700;cursor:pointer;list-style:none}
 .pd summary::-webkit-details-marker{display:none}
 .pd summary::after{content:'';position:absolute;right:20px;top:50%%;width:10px;height:10px;margin-top:-8px;border-right:2px solid var(--b);border-bottom:2px solid var(--b);transform:rotate(45deg)}
