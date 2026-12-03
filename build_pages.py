@@ -56,7 +56,7 @@ def handles(brand):
                 rain="tropical-rainfall-by-region", papers="cover-crop-research-index")
 
 CSS = """<style>
-.pd{--b:%(b)s;--a:%(a)s;--at:%(at)s;--ink:#0f172a;--mut:#475569;--line:#e2e8f0;--soft:%(soft)s;--tint:%(tint)s;color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:17px;line-height:1.6;max-width:1040px;margin:0 auto;text-align:left}
+.pd{--b:%(b)s;--a:%(a)s;--at:%(at)s;--ink:#0f172a;--mut:#475569;--line:#e2e8f0;--soft:%(soft)s;--tint:%(tint)s;color:var(--ink);font-size:17px;line-height:1.6;max-width:1040px;margin:0 auto;text-align:left}
 .pd *{box-sizing:border-box}
 .pd p{margin:0 0 16px}
 .pd h2{font-size:clamp(22px,3.2vw,28px);line-height:1.25;color:var(--b);margin:44px 0 12px;scroll-margin-top:90px}
@@ -146,8 +146,9 @@ def spark(series, w=640, h=120):
     vals = [series[x] for x in xs]
     top = max(vals) or 1
     pts = ["%d,%d" % (round(i * w / (len(xs) - 1)), round(h - 6 - v / top * (h - 12))) for i, v in enumerate(vals)]
-    return ('<svg viewBox="0 0 %d %d" role="img" aria-label="Trend line"><polygon points="-9,%d %s %d,%d" fill="var(--tint)" '
-            'stroke="var(--b)" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>' % (w, h, h + 9, " ".join(pts), w + 9, h + 9))
+    y0, y1 = pts[0].split(",")[1], pts[-1].split(",")[1]
+    return ('<svg viewBox="0 0 %d %d" role="img" aria-label="Trend line"><polygon points="-9,%d -9,%s %s %d,%s %d,%d" fill="var(--tint)" '
+            'stroke="var(--b)" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>' % (w, h, h + 9, y0, " ".join(pts), w + 9, y1, w + 9, h + 9))
 
 def lines(rows, keys, colors, w=640, h=220):
     top = max(r[k] for r in rows for k in keys if r[k] is not None)
