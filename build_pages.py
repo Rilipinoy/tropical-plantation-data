@@ -153,7 +153,7 @@ CSS = """<style>
 @media(min-width:600px){.pd .pd-res2{display:grid;grid-template-columns:5fr 6fr;gap:20px;align-items:start}.pd .pd-res2>:first-child{order:2}.pd .pd-res2 .pd-chart{margin:0}}
 @container pd (max-width:699px){.pd .pd-wide{display:none}}
 @container pd (max-width:759px){.pd .pd-pl td:nth-child(6),.pd .pd-pl th:nth-child(6){display:none}}
-@container pd (min-width:900px){.pd .pd-band{display:grid;grid-template-columns:340px minmax(0,1fr);gap:24px;align-items:start;margin:20px 0}.pd .pd-band .pd-find,.pd .pd-band .pd-res{margin:0}}
+@container pd (min-width:960px){.pd .pd-band{display:grid;grid-template-columns:280px minmax(0,1fr);gap:24px;align-items:start;margin:20px 0}.pd .pd-band .pd-find,.pd .pd-band .pd-res{margin:0}}
 @media(hover:hover) and (pointer:fine){.pd tbody tr:hover td{background:var(--tint)}.pd.pd.pd .pd-pt td,.pd.pd.pd .pd-sort td{padding-top:7px!important;padding-bottom:7px!important}}
 </style>"""
 
