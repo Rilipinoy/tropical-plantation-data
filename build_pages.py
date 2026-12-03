@@ -158,19 +158,19 @@ CSS = """<style>
 .pd .pd-qf{border:1px solid var(--line);border-top:4px solid var(--b);border-radius:14px;padding:22px;margin:40px 0 8px;background:#fff;scroll-margin-top:96px}
 .pd.pd .pd-qf.pd-qf h2{margin:0 0 8px!important}
 .pd .pd-qf form{margin:18px 0 0;padding:0}
-.pd .pd-fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%%,230px),1fr));gap:0 16px}
+.pd .pd-fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%%,230px),1fr));gap:0 16px;align-items:end}
 .pd .pd-fr{margin:0 0 16px;min-width:0}
 .pd .pd-qf label{display:block;margin:0 0 6px;font-weight:600;font-size:16px;line-height:1.4;color:var(--ink)}
 .pd .pd-fh{display:block;font-weight:400;color:var(--mut);font-size:16px}
 .pd .pd-req{color:#b42318;font-weight:700}
 .pd .pd-qf input[type=text],.pd .pd-qf input[type=email],.pd .pd-qf input[type=tel],.pd .pd-qf select,.pd .pd-qf textarea{display:block;width:100%%;max-width:100%%;min-height:48px;margin:0;padding:12px 14px;border:1px solid #94a3b8;border-radius:8px;font:inherit;font-size:16px;line-height:1.4;color:var(--ink);background-color:#fff;box-shadow:none}
-.pd .pd-qf textarea{min-height:120px;resize:vertical}
+.pd .pd-qf textarea{min-height:120px!important;resize:vertical}
 .pd .pd-qf input:focus-visible,.pd .pd-qf select:focus-visible,.pd .pd-qf textarea:focus-visible,.pd .pd-qf button:focus-visible{outline:3px solid var(--b);outline-offset:2px}
 .pd .pd-qf .iti{display:block;width:100%%}
 .pd .pd-opt{display:flex;gap:10px;align-items:flex-start;margin:4px 0 18px}
 .pd .pd-qf .pd-opt input{width:22px;height:22px;min-width:22px;min-height:22px;margin:2px 0 0;padding:0;flex:0 0 auto;accent-color:var(--b)}
 .pd .pd-qf .pd-opt label{font-weight:400;color:var(--mut);margin:0;line-height:1.5}
-.pd .pd-qf button[type=submit]{display:inline-flex;align-items:center;justify-content:center;min-height:52px;margin:0;padding:12px 32px;border:0;border-radius:8px;background:var(--fb);color:var(--ft);font:inherit;font-size:17px;font-weight:700;cursor:pointer}
+.pd .pd-qf button[type=submit]{display:inline-flex;align-items:center;justify-content:center;min-height:52px!important;margin:0;padding:12px 32px;border:0;border-radius:8px;background:var(--fb);color:var(--ft);font:inherit;font-size:17px;font-weight:700;cursor:pointer}
 .pd p.pd-fn{font-size:16px!important;color:var(--mut);margin:14px 0 0}
 .pd .pd-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .pd .pd-ok{border:1px solid var(--b);border-left:6px solid var(--a);border-radius:8px;background:var(--tint);padding:16px 18px;margin:12px 0 0;font-size:17px}
@@ -250,7 +250,7 @@ def cta(B, text, key):
     H = handles(B["name"])
     countries = [F["home"]] + [c for c in COUNTRIES if c != F["home"]]
     star = ' <span class="pd-req" aria-hidden="true">*</span>'
-    hid = [("form_type", "contact"), ("utf8", "✓"), ("return_to", "/pages/" + H[key]), ("contact[form_name]", "Plantation data: " + label),
+    hid = [("form_type", "contact"), ("utf8", "✓"), ("return_to", "/pages/" + H[key] + "?contact_posted=true"), ("contact[form_name]", "Plantation data: " + label),
            ("contact[Lead route]", F["r1"] if F["blank"] else F["r2"]), ("contact[Was viewing]", ""), ("contact[Page locale]", "en")]
     hid += [("contact[%s_%s]" % (a, k), "") for a in ("ft", "lt") for k in "source medium campaign content term id landing date".split()]
     hid += [("contact[%s]" % k, "") for k in ("gclid", "ga_client_id", "referrer", "page_path", "page_title")] + [("contact[form_type_label]", "plantation-data-" + tag)]
@@ -406,7 +406,7 @@ set('Lead route',c==d.home||(!c&&d.blank=='1')?d.r1:d.r2);
 'source medium campaign content term id landing date'.split(' ').forEach(function(k){set('ft_'+k,ck('ft_'+k));set('lt_'+k,ck('lt_'+k))});
 set('gclid',ck('cs_gclid')||ck('gclid'));set('ga_client_id',g.length==4?g[2]+'.'+g[3]:'');set('referrer',document.referrer.slice(0,200));set('page_path',location.pathname);set('page_title',document.title.slice(0,120));
 set('Page locale',String((window.Shopify&&window.Shopify.locale)||document.documentElement.lang||'en').toLowerCase().slice(0,12));
-f.elements.return_to.value=location.pathname;try{sessionStorage.setItem('pdq','1')}catch(e){}
+f.elements.return_to.value=location.pathname+'?contact_posted=true';try{sessionStorage.setItem('pdq','1')}catch(e){}
 ga('data_interaction',{data_page:pg,data_action:'form_submit',data_label:c})});
 return function(t){set('Was viewing',t)}}
 function sortable(){var R=document.querySelector('.pd');if(!R){return}
