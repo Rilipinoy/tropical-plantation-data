@@ -1,0 +1,1299 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "patch": "cs-005-rating-tables",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Mucuna bracteata (MB)</td>\n<td>Moderate to heavy</td>"
+   ],
+   "n": 1,
+   "near": "heavy</td>\n<td>Persists longer than CM as the canopy closes</td>\n</tr>\n<tr>\n<td>Mucuna bracteata (MB)</td>\n<td>Moderate to heavy</td>\n<td>Carries heavy biomass through the maturing canopy; hands over to CC and CP ",
+   "note": false,
+   "rule": "q3-faq-mb-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Partial. Thins as the canopy closes"
+   ],
+   "n": 1,
+   "near": " be shaded out in a mixture</td>\n</tr>\n<tr>\n<td>Pueraria javanica (PJ)</td>\n<td>Partial. Thins as the canopy closes</td>\n<td>Strong all-rounder in open and young blocks</td>\n</tr>\n</tbody>\n</tabl",
+   "note": false,
+   "rule": "e4-faq-pj-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Mucuna bracteata (MB)</td>\n<td>Sederhana hingga tinggi</td>"
+   ],
+   "n": 1,
+   "near": "\n<td>Bertahan lebih lama daripada CM apabila kanopi menutup</td>\n</tr>\n<tr>\n<td>Mucuna bracteata (MB)</td>\n<td>Sederhana hingga tinggi</td>\n<td>Membawa biojisim yang tinggi sepanjang kanopi yang semakin matang; menyerah",
+   "note": false,
+   "rule": "q3-faq-mb-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Separa. Menipis apabila kanopi menutup"
+   ],
+   "n": 1,
+   "near": "oleh teduhan dalam campuran</td>\n</tr>\n<tr>\n<td>Pueraria javanica (PJ)</td>\n<td>Separa. Menipis apabila kanopi menutup</td>\n<td>Spesies serba boleh yang kuat di blok terbuka dan muda</td>\n</tr>\n</tb",
+   "note": false,
+   "rule": "e4-faq-pj-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Mucuna bracteata (MB)</td>\n<td>Sedang hingga tinggi</td>"
+   ],
+   "n": 1,
+   "near": "td>\n<td>Bertahan lebih lama daripada CM saat kanopi menutup</td>\n</tr>\n<tr>\n<td>Mucuna bracteata (MB)</td>\n<td>Sedang hingga tinggi</td>\n<td>Membawa biomassa tinggi selama kanopi mulai dewasa; menyerahkan peran kepad",
+   "note": false,
+   "rule": "q3-faq-mb-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Sebagian. Menipis saat kanopi menutup"
+   ],
+   "n": 1,
+   "near": "oleh naungan dalam campuran</td>\n</tr>\n<tr>\n<td>Pueraria javanica (PJ)</td>\n<td>Sebagian. Menipis saat kanopi menutup</td>\n<td>Spesies serba guna yang kuat di blok terbuka dan muda</td>\n</tr>\n</tbo",
+   "note": false,
+   "rule": "e4-faq-pj-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Mucuna bracteata (MB)</td>\n<td>Moderada a alta</td>"
+   ],
+   "n": 1,
+   "near": "td>\n<td>Persiste más que CM a medida que se cierra el dosel</td>\n</tr>\n<tr>\n<td>Mucuna bracteata (MB)</td>\n<td>Moderada a alta</td>\n<td>Mantiene una biomasa abundante durante la maduración del dosel; cede el lug",
+   "note": false,
+   "rule": "q3-faq-mb-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Parcial. Se aclara a medida que se cierra el dosel"
+   ],
+   "n": 1,
+   "near": "por la sombra en una mezcla</td>\n</tr>\n<tr>\n<td>Pueraria javanica (PJ)</td>\n<td>Parcial. Se aclara a medida que se cierra el dosel</td>\n<td>Muy versátil en bloques abiertos y jóvenes</td>\n</tr>\n</tbody>\n</table",
+   "note": false,
+   "rule": "e4-faq-pj-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-oil-palm-southeast-asia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Moderate while the canopy is open; thins as it closes"
+   ],
+   "n": 1,
+   "near": "n value.</td>\n<td>85-93% (same trial)</td>\n<td>Not reported separately</td>\n<td>Moderate while the canopy is open; thins as it closes</td>\n<td>Drilled or in holes</td>\n</tr>\n    <tr>\n<td><strong>Calopogonium mucun",
+   "note": false,
+   "rule": "e4-sea-pj-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-oil-palm-southeast-asia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "High: this is the shade-tolerant species, used under maturing palm"
+   ],
+   "n": 1,
+   "near": "h &amp; Aminuddin 2010, Oil Palm Bulletin 60)</td>\n<td>Not established</td>\n<td>High: this is the shade-tolerant species, used under maturing palm</td>\n<td>Drilled or planted in holes, or nursery seedlings; not broadcast</td>\n",
+   "note": false,
+   "rule": "q3-sea-mb-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-oil-palm-southeast-asia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Sederhana semasa kanopi masih terbuka; menipis apabila kanopi menutup"
+   ],
+   "n": 1,
+   "near": "-93% (percubaan yang sama)</td>\n<td>Tidak dilaporkan secara berasingan</td>\n<td>Sederhana semasa kanopi masih terbuka; menipis apabila kanopi menutup</td>\n<td>Dalam alur atau lubang</td>\n</tr>\n    <tr>\n<td><strong>Calopogonium mu",
+   "note": false,
+   "rule": "e4-sea-pj-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-oil-palm-southeast-asia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Tinggi: inilah spesies yang tahan teduhan, digunakan di bawah sawit yang semakin matang"
+   ],
+   "n": 1,
+   "near": " &amp; Aminuddin 2010, Oil Palm Bulletin 60)</td>\n<td>Belum ditentukan</td>\n<td>Tinggi: inilah spesies yang tahan teduhan, digunakan di bawah sawit yang semakin matang</td>\n<td>Dalam alur atau lubang, atau anak pokok dari nurseri; tidak ditabur</t",
+   "note": false,
+   "rule": "q3-sea-mb-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-oil-palm-southeast-asia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Sedang selama kanopi masih terbuka; menipis saat kanopi menutup"
+   ],
+   "n": 1,
+   "near": "5-93% (uji lapang yang sama)</td>\n<td>Tidak dilaporkan secara terpisah</td>\n<td>Sedang selama kanopi masih terbuka; menipis saat kanopi menutup</td>\n<td>Dalam alur atau lubang tanam</td>\n</tr>\n    <tr>\n<td><strong>Calopogon",
+   "note": false,
+   "rule": "e4-sea-pj-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-oil-palm-southeast-asia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Tinggi: inilah spesies yang toleran naungan, digunakan di bawah kelapa sawit yang mulai de"
+   ],
+   "n": 1,
+   "near": " &amp; Aminuddin 2010, Oil Palm Bulletin 60)</td>\n<td>Belum ditetapkan</td>\n<td>Tinggi: inilah spesies yang toleran naungan, digunakan di bawah kelapa sawit yang mulai dewasa</td>\n<td>Dalam alur atau lubang tanam, atau bibit dari pembibitan; tidak diseba",
+   "note": false,
+   "rule": "q3-sea-mb-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-oil-palm-southeast-asia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Moderada mientras el dosel está abierto; se ralea a medida que se cierra"
+   ],
+   "n": 1,
+   "near": "ño.</td>\n<td>85-93% (mismo ensayo)</td>\n<td>No se informa por separado</td>\n<td>Moderada mientras el dosel está abierto; se ralea a medida que se cierra</td>\n<td>En surcos o en hoyos</td>\n</tr>\n    <tr>\n<td><strong>Calopogonium mucu",
+   "note": false,
+   "rule": "e4-sea-pj-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-oil-palm-southeast-asia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Alta: es la especie tolerante a la sombra, utilizada bajo palma en maduración"
+   ],
+   "n": 1,
+   "near": "ah &amp; Aminuddin 2010, Oil Palm Bulletin 60)</td>\n<td>No establecida</td>\n<td>Alta: es la especie tolerante a la sombra, utilizada bajo palma en maduración</td>\n<td>En surcos o en hoyos, o plántulas de vivero; no al voleo</td>\n</tr>\n  ",
+   "note": false,
+   "rule": "q3-sea-mb-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Moderate while the canopy is open; PJ thins as the canopy closes"
+   ],
+   "n": 1,
+   "near": "d>Not established</td>\n</tr>\n<tr>\n<td><strong>Shade Tolerance</strong></td>\n<td>Moderate while the canopy is open; PJ thins as the canopy closes</td>\n<td>Moderate</td>\n<td>High: one of the two shade-persistent successors</td",
+   "note": false,
+   "rule": "e4-cmp-pj-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "High through canopy maturation, which is why it is used under maturing oil palm"
+   ],
+   "n": 1,
+   "near": "<td>Moderate</td>\n<td>High: one of the two shade-persistent successors</td>\n<td>High through canopy maturation, which is why it is used under maturing oil palm</td>\n<td>High: the other shade-persistent successor</td>\n</tr>\n<tr>\n<td><strong",
+   "note": false,
+   "rule": "q3-cmp-mb-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<td>Moderate</td>\n<td>Moderate</td>\n<td>Low-Moderate</td>\n<td>Low</td>\n<td>Moderate-High</"
+   ],
+   "n": 1,
+   "near": "ersistent successor</td>\n</tr>\n<tr>\n<td><strong>Drought Tolerance</strong></td>\n<td>Moderate</td>\n<td>Moderate</td>\n<td>Low-Moderate</td>\n<td>Low</td>\n<td>Moderate-High</td>\n</tr>\n<tr>\n<td><strong>Biomass (dry matter)</strong></td>\n<td>5 to 10 t DM/ha i",
+   "note": false,
+   "rule": "e5q2-cmp-drought-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Sederhana semasa kanopi masih terbuka; PJ menipis apabila kanopi menutup"
+   ],
+   "n": 1,
+   "near": "elum ditentukan</td>\n</tr>\n<tr>\n<td><strong>Toleransi Teduhan</strong></td>\n<td>Sederhana semasa kanopi masih terbuka; PJ menipis apabila kanopi menutup</td>\n<td>Sederhana</td>\n<td>Tinggi: salah satu daripada dua spesies penerus yan",
+   "note": false,
+   "rule": "e4-cmp-pj-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Tinggi sepanjang kanopi menjadi matang, sebab itu ia digunakan di bawah kelapa sawit yang "
+   ],
+   "n": 1,
+   "near": "i: salah satu daripada dua spesies penerus yang kekal di bawah teduhan</td>\n<td>Tinggi sepanjang kanopi menjadi matang, sebab itu ia digunakan di bawah kelapa sawit yang semakin matang</td>\n<td>Tinggi: spesies penerus kedua yang kekal di bawah teduhan</td>\n</tr>\n<",
+   "note": false,
+   "rule": "q3-cmp-mb-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<td>Sederhana</td>\n<td>Sederhana</td>\n<td>Rendah-Sederhana</td>\n<td>Rendah</td>\n<td>Sederh"
+   ],
+   "n": 1,
+   "near": "al di bawah teduhan</td>\n</tr>\n<tr>\n<td><strong>Toleransi Kemarau</strong></td>\n<td>Sederhana</td>\n<td>Sederhana</td>\n<td>Rendah-Sederhana</td>\n<td>Rendah</td>\n<td>Sederhana-Tinggi</td>\n</tr>\n<tr>\n<td><strong>Biojisim (bahan kering)</strong></td>\n<td>5 hingga 10 t ",
+   "note": false,
+   "rule": "e5q2-cmp-drought-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Sedang selama kanopi masih terbuka; PJ menipis saat kanopi menutup"
+   ],
+   "n": 1,
+   "near": "elum ditetapkan</td>\n</tr>\n<tr>\n<td><strong>Toleransi Naungan</strong></td>\n<td>Sedang selama kanopi masih terbuka; PJ menipis saat kanopi menutup</td>\n<td>Sedang</td>\n<td>Tinggi: salah satu dari dua spesies penerus yang berta",
+   "note": false,
+   "rule": "e4-cmp-pj-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Tinggi selama kanopi menuju dewasa, itulah sebabnya digunakan di bawah kelapa sawit yang m"
+   ],
+   "n": 1,
+   "near": "gi: salah satu dari dua spesies penerus yang bertahan di bawah naungan</td>\n<td>Tinggi selama kanopi menuju dewasa, itulah sebabnya digunakan di bawah kelapa sawit yang mulai dewasa</td>\n<td>Tinggi: spesies penerus kedua yang bertahan di bawah naungan</td>\n</tr",
+   "note": false,
+   "rule": "q3-cmp-mb-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<td>Sedang</td>\n<td>Sedang</td>\n<td>Rendah-Sedang</td>\n<td>Rendah</td>\n<td>Sedang-Tinggi</"
+   ],
+   "n": 1,
+   "near": "di bawah naungan</td>\n</tr>\n<tr>\n<td><strong>Toleransi Kekeringan</strong></td>\n<td>Sedang</td>\n<td>Sedang</td>\n<td>Rendah-Sedang</td>\n<td>Rendah</td>\n<td>Sedang-Tinggi</td>\n</tr>\n<tr>\n<td><strong>Biomassa (bahan kering)</strong></td>\n<td>5 hingga 10 t ",
+   "note": false,
+   "rule": "e5q2-cmp-drought-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Moderada mientras el dosel está abierto; PJ se ralea a medida que el dosel se cierra"
+   ],
+   "n": 1,
+   "near": "stablecida</td>\n</tr>\n<tr>\n<td><strong>Tolerancia a la sombra</strong></td>\n<td>Moderada mientras el dosel está abierto; PJ se ralea a medida que el dosel se cierra</td>\n<td>Moderada</td>\n<td>Alta: una de las dos sucesoras persistentes a la som",
+   "note": false,
+   "rule": "e4-cmp-pj-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Alta durante la maduración del dosel, por eso se utiliza bajo palma de aceite en maduració"
+   ],
+   "n": 1,
+   "near": "erada</td>\n<td>Alta: una de las dos sucesoras persistentes a la sombra</td>\n<td>Alta durante la maduración del dosel, por eso se utiliza bajo palma de aceite en maduración</td>\n<td>Alta: la otra sucesora persistente a la sombra</td>\n</tr>\n<tr>\n<td><st",
+   "note": false,
+   "rule": "q3-cmp-mb-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<td>Moderada</td>\n<td>Moderada</td>\n<td>Baja a moderada</td>\n<td>Baja</td>\n<td>Moderada a "
+   ],
+   "n": 1,
+   "near": "te a la sombra</td>\n</tr>\n<tr>\n<td><strong>Tolerancia a la sequía</strong></td>\n<td>Moderada</td>\n<td>Moderada</td>\n<td>Baja a moderada</td>\n<td>Baja</td>\n<td>Moderada a alta</td>\n</tr>\n<tr>\n<td><strong>Biomasa (materia seca)</strong></td>\n<td>5 a 10 t DM/ha ",
+   "note": false,
+   "rule": "e5q2-cmp-drought-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Moderate while the canopy is open; thins as it closes"
+   ],
+   "n": 1,
+   "near": ">60 to 70% cover at about 4 months, 90 to 100% at 8 months (PROSEA 11)</td>\n<td>Moderate while the canopy is open; thins as it closes</td>\n</tr>\n<tr>\n<td>Calopogonium mucunoides (CM)</td>\n<td>No verified annual ra",
+   "note": false,
+   "rule": "e4-hub-pj-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "High: the shade-tolerant species, used under maturing oil palm"
+   ],
+   "n": 1,
+   "near": " 6, 12, 18 and 24 months at 320 seedlings/ha on peat (MPOB TT No. 501)</td>\n<td>High: the shade-tolerant species, used under maturing oil palm</td>\n</tr>\n<tr>\n<td>Calopogonium caeruleum (CC)</td>\n<td>No verified annual rat",
+   "note": false,
+   "rule": "q3-hub-mb-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Sederhana semasa kanopi masih terbuka; menipis apabila kanopi menutup"
+   ],
+   "n": 1,
+   "near": "ga 70% pada kira-kira 4 bulan, 90 hingga 100% pada 8 bulan (PROSEA 11)</td>\n<td>Sederhana semasa kanopi masih terbuka; menipis apabila kanopi menutup</td>\n</tr>\n<tr>\n<td>Calopogonium mucunoides (CM)</td>\n<td>Tiada kadar tahunan y",
+   "note": false,
+   "rule": "e4-hub-pj-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Tinggi: spesies yang tahan teduhan, digunakan di bawah kelapa sawit yang semakin matang"
+   ],
+   "n": 1,
+   "near": "an 24 bulan dengan 320 anak pokok/ha di tanah gambut (MPOB TT No. 501)</td>\n<td>Tinggi: spesies yang tahan teduhan, digunakan di bawah kelapa sawit yang semakin matang</td>\n</tr>\n<tr>\n<td>Calopogonium caeruleum (CC)</td>\n<td>Tiada kadar tahunan ya",
+   "note": false,
+   "rule": "q3-hub-mb-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Sedang selama kanopi masih terbuka; menipis saat kanopi menutup"
+   ],
+   "n": 1,
+   "near": "ngga 70% pada sekitar 4 bulan, 90 hingga 100% pada 8 bulan (PROSEA 11)</td>\n<td>Sedang selama kanopi masih terbuka; menipis saat kanopi menutup</td>\n</tr>\n<tr>\n<td>Calopogonium mucunoides (CM)</td>\n<td>Tidak ada laju tahuna",
+   "note": false,
+   "rule": "e4-hub-pj-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Tinggi: spesies yang toleran naungan, digunakan di bawah kelapa sawit yang mulai dewasa"
+   ],
+   "n": 1,
+   "near": "18, dan 24 bulan dengan 320 bibit/ha di lahan gambut (MPOB TT No. 501)</td>\n<td>Tinggi: spesies yang toleran naungan, digunakan di bawah kelapa sawit yang mulai dewasa</td>\n</tr>\n<tr>\n<td>Calopogonium caeruleum (CC)</td>\n<td>Tidak ada laju tahunan",
+   "note": false,
+   "rule": "q3-hub-mb-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Moderada mientras el dosel está abierto; se ralea a medida que se cierra"
+   ],
+   "n": 1,
+   "near": "ura a los 4 meses aproximadamente, 90 a 100% a los 8 meses (PROSEA 11)</td>\n<td>Moderada mientras el dosel está abierto; se ralea a medida que se cierra</td>\n</tr>\n<tr>\n<td>Calopogonium mucunoides (CM)</td>\n<td>Sin tasa anual verifi",
+   "note": false,
+   "rule": "e4-hub-pj-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Alta: la especie tolerante a la sombra, utilizada bajo palma de aceite en maduración"
+   ],
+   "n": 1,
+   "near": "s 6, 12, 18 y 24 meses con 320 plántulas/ha en turba (MPOB TT No. 501)</td>\n<td>Alta: la especie tolerante a la sombra, utilizada bajo palma de aceite en maduración</td>\n</tr>\n<tr>\n<td>Calopogonium caeruleum (CC)</td>\n<td>Sin tasa anual verific",
+   "note": false,
+   "rule": "q3-hub-mb-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Good resilience once established"
+   ],
+   "n": 1,
+   "near": "on et al. 2024)</td>\n</tr>\n<tr>\n<td><strong>Drought tolerance</strong></td>\n<td>Good resilience once established</td>\n<td>Not a drought-specialist species. In the NE Thailand trial the PJ cove",
+   "note": false,
+   "rule": "q2-vs-mbd-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Not a drought-specialist species."
+   ],
+   "n": 1,
+   "near": "tablished; young seedlings need adequate moisture during establishment</td>\n<td>Not a drought-specialist species. In the NE Thailand trial the PJ cover reduced the drought resilience of the you",
+   "note": false,
+   "rule": "e5-vs1-pjd-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Moderate while the canopy is open. PJ thins"
+   ],
+   "n": 1,
+   "near": "used under maturing oil palm. Biomass falls under full canopy closure.</td>\n<td>Moderate while the canopy is open. PJ thins as the canopy closes, so a shade-persistent successor (CP or CC) should be esta",
+   "note": false,
+   "rule": "e4-vs1-pjs-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Daya tahan yang baik setelah bertapak"
+   ],
+   "n": 1,
+   "near": "on et al. 2024)</td>\n</tr>\n<tr>\n<td><strong>Toleransi kemarau</strong></td>\n<td>Daya tahan yang baik setelah bertapak</td>\n<td>Bukan spesies pakar kemarau. Dalam percubaan di timur laut Thailand, p",
+   "note": false,
+   "rule": "q2-vs-mbd-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Bukan spesies pakar kemarau."
+   ],
+   "n": 1,
+   "near": " anak benih muda memerlukan kelembapan yang mencukupi semasa penubuhan</td>\n<td>Bukan spesies pakar kemarau. Dalam percubaan di timur laut Thailand, penutup PJ mengurangkan daya tahan kema",
+   "note": false,
+   "rule": "e5-vs1-pjd-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Sederhana semasa kanopi masih terbuka. PJ menipis"
+   ],
+   "n": 1,
+   "near": "makin matang. Biojisim berkurangan apabila kanopi tertutup sepenuhnya.</td>\n<td>Sederhana semasa kanopi masih terbuka. PJ menipis apabila kanopi tertutup, jadi spesies pengganti yang tahan teduhan (CP atau CC)",
+   "note": false,
+   "rule": "e4-vs1-pjs-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Ketahanan yang baik setelah mapan"
+   ],
+   "n": 1,
+   "near": "et al. 2024)</td>\n</tr>\n<tr>\n<td><strong>Toleransi kekeringan</strong></td>\n<td>Ketahanan yang baik setelah mapan</td>\n<td>Bukan spesies khusus kekeringan. Dalam uji di timur laut Thailand, pen",
+   "note": false,
+   "rule": "q2-vs-mbd-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Bukan spesies khusus kekeringan."
+   ],
+   "n": 1,
+   "near": "pan; bibit muda memerlukan kelembapan yang cukup selama masa pemapanan</td>\n<td>Bukan spesies khusus kekeringan. Dalam uji di timur laut Thailand, penutup PJ menurunkan ketahanan kekeringan po",
+   "note": false,
+   "rule": "e5-vs1-pjd-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Sedang selama kanopi masih terbuka. PJ menipis"
+   ],
+   "n": 1,
+   "near": " sawit yang makin dewasa. Biomassa menurun saat kanopi tertutup penuh.</td>\n<td>Sedang selama kanopi masih terbuka. PJ menipis saat kanopi menutup, sehingga spesies pengganti yang tahan naungan (CP atau CC)",
+   "note": false,
+   "rule": "e4-vs1-pjs-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Buena resiliencia una vez establecida"
+   ],
+   "n": 1,
+   "near": " al. 2024)</td>\n</tr>\n<tr>\n<td><strong>Tolerancia a la sequía</strong></td>\n<td>Buena resiliencia una vez establecida</td>\n<td>No es una especie especializada en sequía. En el ensayo del noreste de",
+   "note": false,
+   "rule": "q2-vs-mbd-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "No es una especie especializada en sequía."
+   ],
+   "n": 1,
+   "near": "lántulas jóvenes necesitan humedad adecuada durante el establecimiento</td>\n<td>No es una especie especializada en sequía. En el ensayo del noreste de Tailandia, la cobertura de PJ redujo la resiliencia",
+   "note": false,
+   "rule": "e5-vs1-pjd-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Moderada mientras el dosel está abierto. PJ se ralea"
+   ],
+   "n": 1,
+   "near": "duración. La biomasa disminuye cuando el dosel se cierra por completo.</td>\n<td>Moderada mientras el dosel está abierto. PJ se ralea a medida que el dosel se cierra, por lo que debe establecerse una especie suces",
+   "note": false,
+   "rule": "e4-vs1-pjs-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Described as very shade tolerant, but in Papua New Guinea"
+   ],
+   "n": 1,
+   "near": "ng=\"lazy\"><br><em>Pueraria javanica</em><br>(<em>P. phaseoloides</em>)</td>\n<td>Described as very shade tolerant, but in Papua New Guinea it was found only in plantations under 5 years old<sup><a href=\"#r-pipai\">4</a>",
+   "note": false,
+   "rule": "e4-obs-pj-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Disifatkan sangat tahan teduhan, tetapi di Papua New Guinea"
+   ],
+   "n": 1,
+   "near": "ng=\"lazy\"><br><em>Pueraria javanica</em><br>(<em>P. phaseoloides</em>)</td>\n<td>Disifatkan sangat tahan teduhan, tetapi di Papua New Guinea ia hanya ditemui di ladang berumur bawah 5 tahun<sup><a href=\"#r-pipai\">4</a></",
+   "note": false,
+   "rule": "e4-obs-pj-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Digambarkan sangat tahan naungan, tetapi di Papua Nugini"
+   ],
+   "n": 1,
+   "near": "ng=\"lazy\"><br><em>Pueraria javanica</em><br>(<em>P. phaseoloides</em>)</td>\n<td>Digambarkan sangat tahan naungan, tetapi di Papua Nugini hanya ditemukan di perkebunan berumur di bawah 5 tahun<sup><a href=\"#r-pipai\">4",
+   "note": false,
+   "rule": "e4-obs-pj-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Descrita como muy tolerante a la sombra, pero en Papúa Nueva Guinea"
+   ],
+   "n": 1,
+   "near": "ng=\"lazy\"><br><em>Pueraria javanica</em><br>(<em>P. phaseoloides</em>)</td>\n<td>Descrita como muy tolerante a la sombra, pero en Papúa Nueva Guinea solo se encontró en plantaciones de menos de 5 años<sup><a href=\"#r-pipai\">4</a",
+   "note": false,
+   "rule": "e4-obs-pj-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Good resilience once established"
+   ],
+   "n": 1,
+   "near": "e is confirmed on the quotation.</td>\n</tr>\n<tr>\n<td>Drought behaviour</td>\n<td>Good resilience once established.</td>\n<td>Reliable under normal lowland rainfall. On drought-prone slopes a vig",
+   "note": false,
+   "rule": "q2-vs-mbd-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Reliable under normal lowland rainfall."
+   ],
+   "n": 1,
+   "near": "ablished; young seedlings need adequate moisture during establishment.</td>\n<td>Reliable under normal lowland rainfall. On drought-prone slopes a vigorous cover can compete with young trees for water",
+   "note": false,
+   "rule": "e5-vs2-pjd-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "The shade-tolerant pick of the covers, carrying cover as the canopy matures."
+   ],
+   "n": 1,
+   "near": "Good once a full cover has formed.</td>\n</tr>\n<tr>\n<td>Shade tolerance</td>\n<td>The shade-tolerant pick of the covers, carrying cover as the canopy matures.</td>\n<td>Moderate; a balanced performer as light declines.</td>\n</tr>\n<tr>\n<td>",
+   "note": false,
+   "rule": "q3-vs2-mbs-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Moderate; a balanced performer as light declines."
+   ],
+   "n": 1,
+   "near": "h canopy maturation; biomass falls under heavy, fully closed canopies.</td>\n<td>Moderate; a balanced performer as light declines.</td>\n</tr>\n<tr>\n<td>Elevation</td>\n<td>Best in warm lowland tropics; not suited",
+   "note": false,
+   "rule": "e4-vs2-pjs-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Daya tahan yang baik setelah mantap"
+   ],
+   "n": 1,
+   "near": "isahkan dalam sebut harga.</td>\n</tr>\n<tr>\n<td>Kelakuan semasa kemarau</td>\n<td>Daya tahan yang baik setelah mantap.</td>\n<td>Boleh diharap di bawah hujan tanah rendah yang biasa. Di cerun yang m",
+   "note": false,
+   "rule": "q2-vs-mbd-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Boleh diharap di bawah hujan tanah rendah yang biasa."
+   ],
+   "n": 1,
+   "near": "anak benih muda memerlukan kelembapan yang mencukupi semasa penubuhan.</td>\n<td>Boleh diharap di bawah hujan tanah rendah yang biasa. Di cerun yang mudah kemarau, litupan yang subur boleh bersaing dengan pokok mud",
+   "note": false,
+   "rule": "e5-vs2-pjd-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Pilihan yang tahan teduhan antara tanaman penutup, mengekalkan litupan apabila kanopi sema"
+   ],
+   "n": 1,
+   "near": "setelah litupan penuh terbentuk.</td>\n</tr>\n<tr>\n<td>Toleransi teduhan</td>\n<td>Pilihan yang tahan teduhan antara tanaman penutup, mengekalkan litupan apabila kanopi semakin matang.</td>\n<td>Sederhana; prestasi seimbang apabila cahaya berkurangan.</td>\n</tr>\n<t",
+   "note": false,
+   "rule": "q3-vs2-mbs-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Sederhana; prestasi seimbang apabila cahaya berkurangan."
+   ],
+   "n": 1,
+   "near": "; biojisim berkurangan di bawah kanopi tebal yang tertutup sepenuhnya.</td>\n<td>Sederhana; prestasi seimbang apabila cahaya berkurangan.</td>\n</tr>\n<tr>\n<td>Ketinggian</td>\n<td>Terbaik di tanah rendah tropika yang pa",
+   "note": false,
+   "rule": "e4-vs2-pjs-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Ketahanan baik setelah mapan"
+   ],
+   "n": 1,
+   "near": "pastikan dalam penawaran.</td>\n</tr>\n<tr>\n<td>Perilaku saat kekeringan</td>\n<td>Ketahanan baik setelah mapan.</td>\n<td>Dapat diandalkan pada curah hujan dataran rendah yang normal. Di lere",
+   "note": false,
+   "rule": "q2-vs-mbd-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Dapat diandalkan pada curah hujan dataran rendah yang normal."
+   ],
+   "n": 1,
+   "near": "an; bibit muda memerlukan kelembapan yang cukup selama masa pemapanan.</td>\n<td>Dapat diandalkan pada curah hujan dataran rendah yang normal. Di lereng rawan kekeringan, penutup yang tumbuh kuat dapat bersaing air dengan ",
+   "note": false,
+   "rule": "e5-vs2-pjd-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Pilihan yang toleran naungan di antara tanaman penutup, tetap menutup tanah saat kanopi me"
+   ],
+   "n": 1,
+   "near": "telah penutupan penuh terbentuk.</td>\n</tr>\n<tr>\n<td>Toleransi naungan</td>\n<td>Pilihan yang toleran naungan di antara tanaman penutup, tetap menutup tanah saat kanopi menua.</td>\n<td>Sedang; berkinerja seimbang saat cahaya berkurang.</td>\n</tr>\n<tr>\n<td",
+   "note": false,
+   "rule": "q3-vs2-mbs-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Sedang; berkinerja seimbang saat cahaya berkurang."
+   ],
+   "n": 1,
+   "near": "ju dewasa; biomassa menurun di bawah kanopi rapat yang tertutup penuh.</td>\n<td>Sedang; berkinerja seimbang saat cahaya berkurang.</td>\n</tr>\n<tr>\n<td>Ketinggian tempat</td>\n<td>Terbaik di dataran rendah tropis",
+   "note": false,
+   "rule": "e4-vs2-pjs-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Buena resiliencia una vez establecida"
+   ],
+   "n": 1,
+   "near": "ma en la cotización.</td>\n</tr>\n<tr>\n<td>Comportamiento ante la sequía</td>\n<td>Buena resiliencia una vez establecida.</td>\n<td>Confiable con la precipitación normal de tierras bajas. En pendientes",
+   "note": false,
+   "rule": "q2-vs-mbd-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Confiable con la precipitación normal de tierras bajas."
+   ],
+   "n": 1,
+   "near": "ántulas jóvenes necesitan humedad adecuada durante el establecimiento.</td>\n<td>Confiable con la precipitación normal de tierras bajas. En pendientes propensas a la sequía, una cobertura vigorosa puede competir por ",
+   "note": false,
+   "rule": "e5-vs2-pjd-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "La opción tolerante a la sombra entre las coberturas, que mantiene la cobertura a medida q"
+   ],
+   "n": 1,
+   "near": "ada una cobertura completa.</td>\n</tr>\n<tr>\n<td>Tolerancia a la sombra</td>\n<td>La opción tolerante a la sombra entre las coberturas, que mantiene la cobertura a medida que madura el dosel.</td>\n<td>Moderada; un desempeño equilibrado a medida que disminuye la luz.</td>",
+   "note": false,
+   "rule": "q3-vs2-mbs-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Moderada; un desempeño equilibrado a medida que disminuye la luz."
+   ],
+   "n": 1,
+   "near": "dosel; la biomasa disminuye bajo doseles densos y totalmente cerrados.</td>\n<td>Moderada; un desempeño equilibrado a medida que disminuye la luz.</td>\n</tr>\n<tr>\n<td>Altitud</td>\n<td>Mejor en trópicos cálidos de tierras bajas",
+   "note": false,
+   "rule": "e4-vs2-pjs-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-which-cover-crop-suits-your-estate",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Thins out as the palm canopy closes</td>\n<td>Thins out as the palm canopy closes"
+   ],
+   "n": 1,
+   "near": ">Tall, climbing, multi-layer</td>\n</tr>\n    <tr>\n<td>Response to shade</td>\n<td>Thins out as the palm canopy closes</td>\n<td>Thins out as the palm canopy closes</td>\n</tr>\n    <tr>\n<td>Nitrogen evidence</td>\n<td>Approximately 250 kg N/ha/yr",
+   "note": false,
+   "rule": "q3-suits-mb-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-which-cover-crop-suits-your-estate",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Menipis apabila kanopi sawit tertutup</td>\n<td>Menipis apabila kanopi sawit tertutup"
+   ],
+   "n": 1,
+   "near": "erbilang lapisan</td>\n</tr>\n    <tr>\n<td>Tindak balas terhadap teduhan</td>\n<td>Menipis apabila kanopi sawit tertutup</td>\n<td>Menipis apabila kanopi sawit tertutup</td>\n</tr>\n    <tr>\n\n<td>Bukti nitrogen</td>\n\n<td>Kira-kira 250 kg N/ha/tahun t",
+   "note": false,
+   "rule": "q3-suits-mb-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-which-cover-crop-suits-your-estate",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Menipis saat kanopi sawit menutup</td>\n<td>Menipis saat kanopi sawit menutup"
+   ],
+   "n": 1,
+   "near": "i, merambat, berlapis</td>\n</tr>\n    <tr>\n<td>Respons terhadap naungan</td>\n<td>Menipis saat kanopi sawit menutup</td>\n<td>Menipis saat kanopi sawit menutup</td>\n</tr>\n    <tr>\n\n<td>Bukti nitrogen</td>\n\n<td>Sekitar 250 kg N/ha/tahun ter",
+   "note": false,
+   "rule": "q3-suits-mb-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-which-cover-crop-suits-your-estate",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Se aclara a medida que se cierra el dosel de las palmas</td>\n<td>Se aclara a medida que se"
+   ],
+   "n": 1,
+   "near": "repador, de varias capas</td>\n</tr>\n    <tr>\n<td>Respuesta a la sombra</td>\n<td>Se aclara a medida que se cierra el dosel de las palmas</td>\n<td>Se aclara a medida que se cierra el dosel de las palmas</td>\n</tr>\n    <tr>\n<td>Evidencia sobre el nitrógeno</td>\n<td>Aproximadamente 2",
+   "note": false,
+   "rule": "q3-suits-mb-es",
+   "type": "article"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "e4-cmp-pj-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-cmp-pj-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-cmp-pj-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-cmp-pj-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-faq-pj-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-faq-pj-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-faq-pj-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-faq-pj-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-hub-pj-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-hub-pj-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-hub-pj-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-hub-pj-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-obs-pj-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-obs-pj-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-obs-pj-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-obs-pj-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-sea-pj-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-sea-pj-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-sea-pj-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-sea-pj-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-vs1-pjs-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-vs1-pjs-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-vs1-pjs-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-vs1-pjs-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-vs2-pjs-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-vs2-pjs-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-vs2-pjs-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-vs2-pjs-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e5-vs1-pjd-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e5-vs1-pjd-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e5-vs1-pjd-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e5-vs1-pjd-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e5-vs2-pjd-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e5-vs2-pjd-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e5-vs2-pjd-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e5-vs2-pjd-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e5q2-cmp-drought-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e5q2-cmp-drought-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e5q2-cmp-drought-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e5q2-cmp-drought-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q2-vs-mbd-en | en | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "q2-vs-mbd-es | es | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "q2-vs-mbd-id | id | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "q2-vs-mbd-ms | ms | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "q3-cmp-mb-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-cmp-mb-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-cmp-mb-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-cmp-mb-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-faq-mb-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-faq-mb-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-faq-mb-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-faq-mb-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-hub-mb-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-hub-mb-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-hub-mb-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-hub-mb-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-sea-mb-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-sea-mb-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-sea-mb-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-sea-mb-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-suits-mb-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-suits-mb-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-suits-mb-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-suits-mb-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-vs2-mbs-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-vs2-mbs-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-vs2-mbs-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-vs2-mbs-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
