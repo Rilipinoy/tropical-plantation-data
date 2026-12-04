@@ -1,0 +1,285 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es"
+ ],
+ "rules": [
+  {
+   "id": "n1-a-en",
+   "locale": "en",
+   "find": "\\bup\\s+to((?:\\s|&nbsp;)+(?:<(?:strong|b|em|span)[^>]*>\\s*)*250\\s?kg)",
+   "put": "approximately\\g<1>",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ]
+  },
+  {
+   "id": "n1-b-en",
+   "locale": "en",
+   "find": "\\bUp\\s+to((?:\\s|&nbsp;)+(?:<(?:strong|b|em|span)[^>]*>\\s*)*250\\s?kg)",
+   "put": "Approximately\\g<1>",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ]
+  },
+  {
+   "id": "n1-c-en",
+   "locale": "en",
+   "find": "\\babout((?:\\s|&nbsp;)+(?:<(?:strong|b|em|span)[^>]*>\\s*)*250\\s?kg)",
+   "put": "approximately\\g<1>",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ]
+  },
+  {
+   "id": "n1-d-en",
+   "locale": "en",
+   "find": "\\bAbout((?:\\s|&nbsp;)+(?:<(?:strong|b|em|span)[^>]*>\\s*)*250\\s?kg)",
+   "put": "Approximately\\g<1>",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ]
+  },
+  {
+   "id": "n1-a-ms",
+   "locale": "ms",
+   "find": "\\bsehingga((?:\\s|&nbsp;)+(?:<(?:strong|b|em|span)[^>]*>\\s*)*250\\s?kg)",
+   "put": "kira-kira\\g<1>",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ]
+  },
+  {
+   "id": "n1-b-ms",
+   "locale": "ms",
+   "find": "\\bSehingga((?:\\s|&nbsp;)+(?:<(?:strong|b|em|span)[^>]*>\\s*)*250\\s?kg)",
+   "put": "Kira-kira\\g<1>",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ]
+  },
+  {
+   "id": "n1-a-id",
+   "locale": "id",
+   "find": "\\bhingga((?:\\s|&nbsp;)+(?:<(?:strong|b|em|span)[^>]*>\\s*)*250\\s?kg)",
+   "put": "sekitar\\g<1>",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ]
+  },
+  {
+   "id": "n1-b-id",
+   "locale": "id",
+   "find": "\\bHingga((?:\\s|&nbsp;)+(?:<(?:strong|b|em|span)[^>]*>\\s*)*250\\s?kg)",
+   "put": "Sekitar\\g<1>",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ]
+  },
+  {
+   "id": "n1-a-es",
+   "locale": "es",
+   "find": "\\bhasta((?:\\s|&nbsp;)+(?:<(?:strong|b|em|span)[^>]*>\\s*)*250\\s?kg)",
+   "put": "aproximadamente\\g<1>",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ]
+  },
+  {
+   "id": "n1-b-es",
+   "locale": "es",
+   "find": "\\bHasta((?:\\s|&nbsp;)+(?:<(?:strong|b|em|span)[^>]*>\\s*)*250\\s?kg)",
+   "put": "Aproximadamente\\g<1>",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ]
+  },
+  {
+   "id": "n1-c-es",
+   "locale": "es",
+   "find": "\\balrededor\\s+de((?:\\s|&nbsp;)+(?:<(?:strong|b|em|span)[^>]*>\\s*)*250\\s?kg)",
+   "put": "aproximadamente\\g<1>",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ]
+  },
+  {
+   "id": "n1-d-es",
+   "locale": "es",
+   "find": "\\bunos((?:\\s|&nbsp;)+(?:<(?:strong|b|em|span)[^>]*>\\s*)*250\\s?kg)",
+   "put": "aproximadamente\\g<1>",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ]
+  },
+  {
+   "id": "n1-e-es",
+   "locale": "es",
+   "find": "\\bAlrededor\\s+de((?:\\s|&nbsp;)+(?:<(?:strong|b|em|span)[^>]*>\\s*)*250\\s?kg)",
+   "put": "Aproximadamente\\g<1>",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ]
+  },
+  {
+   "id": "o1-a-en",
+   "locale": "en",
+   "find": "\\b[Uu]p\\s+to\\s+((?:<(?:strong|b|em|span)[^>]*>\\s*)*(?:88|98)\\s?(?:%|percent))",
+   "put": "\\g<1>",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ]
+  },
+  {
+   "id": "o1-b-en",
+   "locale": "en",
+   "find": "\\bby\\s+about\\s+((?:<(?:strong|b|em|span)[^>]*>\\s*)*(?:88|98)\\s?(?:%|percent))",
+   "put": "by \\g<1>",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ]
+  },
+  {
+   "id": "o1-a-ms",
+   "locale": "ms",
+   "find": "(>\\s*)[Ss]ehingga\\s+((?:<(?:strong|b|em|span)[^>]*>\\s*)*(?:88|98)\\s?(?:%|peratus))",
+   "put": "\\g<1>\\g<2>",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ]
+  },
+  {
+   "id": "o1-a-id",
+   "locale": "id",
+   "find": "(>\\s*)[Hh]ingga\\s+((?:<(?:strong|b|em|span)[^>]*>\\s*)*(?:88|98)\\s?(?:%|persen))",
+   "put": "\\g<1>\\g<2>",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ]
+  },
+  {
+   "id": "o1-a-es",
+   "locale": "es",
+   "find": "(>\\s*)[Hh]asta\\s+(?:un\\s+)?((?:<(?:strong|b|em|span)[^>]*>\\s*)*(?:88|98)\\s?(?:%|por\\s+ciento))",
+   "put": "\\g<1>\\g<2>",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ]
+  },
+  {
+   "id": "o1-b-ms",
+   "locale": "ms",
+   "find": "\\bsehingga\\s+((?:<(?:strong|b|em|span)[^>]*>\\s*)*(?:88|98)\\s?(?:%|peratus))",
+   "put": "sebanyak \\g<1>",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ]
+  },
+  {
+   "id": "o1-b-id",
+   "locale": "id",
+   "find": "\\bhingga\\s+((?:<(?:strong|b|em|span)[^>]*>\\s*)*(?:88|98)\\s?(?:%|persen))",
+   "put": "sebesar \\g<1>",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ]
+  },
+  {
+   "id": "o1-b-es",
+   "locale": "es",
+   "find": "\\bhasta\\s+(?:un\\s+)?((?:<(?:strong|b|em|span)[^>]*>\\s*)*(?:88|98)\\s?(?:%|por\\s+ciento))",
+   "put": "un \\g<1>",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ]
+  }
+ ]
+}
