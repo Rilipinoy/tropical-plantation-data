@@ -1,0 +1,264 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es"
+ ],
+ "rules": [
+  {
+   "id": "s4-a-en",
+   "locale": "en",
+   "find": "For\\s+our\\s+legume\\s+seed,\\s+the\\s+recommended\\s+planting\\s+method\\s+is\\s+drill\\s+or\\s+in\\s+holes:\\s+sow\\s+before\\s+laying\\s+the\\s+net,\\s+or\\s+into\\s+the\\s+mesh\\s+straight\\s+after\\.",
+   "put": "For our legume seed, plant the seed in holes or shallow rows along the contour lines, and secure the net properly over or around the planting points.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "coconut-fibre-net"
+   ]
+  },
+  {
+   "id": "s4-a-ms",
+   "locale": "ms",
+   "find": "Bagi\\s+benih\\s+kekacang\\s+kami,\\s+kaedah\\s+penanaman\\s+yang\\s+disyorkan\\s+ialah\\s+dalam\\s+alur\\s+atau\\s+lubang:\\s+tanam\\s+benih\\s+sebelum\\s+jaring\\s+dibentangkan,\\s+atau\\s+terus\\s+ke\\s+dalam\\s+jaringan\\s+selepas\\s+itu\\.",
+   "put": "Bagi benih kekacang kami, tanam benih dalam lubang atau alur cetek mengikut garisan kontur, dan pasang jaring dengan kemas di atas atau di sekeliling titik penanaman.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "coconut-fibre-net"
+   ]
+  },
+  {
+   "id": "s4-a-id",
+   "locale": "id",
+   "find": "Untuk\\s+benih\\s+kacang\\-kacangan\\s+kami,\\s+cara\\s+tanam\\s+yang\\s+direkomendasikan\\s+adalah\\s+dalam\\s+alur\\s+atau\\s+lubang\\s+tanam:\\s+tanam\\s+benih\\s+sebelum\\s+jaring\\s+dipasang,\\s+atau\\s+langsung\\s+ke\\s+dalam\\s+anyaman\\s+sesudahnya\\.",
+   "put": "Untuk benih kacang-kacangan kami, tanam benih dalam lubang atau alur dangkal mengikuti garis kontur, dan pasang jaring dengan kokoh di atas atau di sekitar titik tanam.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "coconut-fibre-net"
+   ]
+  },
+  {
+   "id": "s4-a-es",
+   "locale": "es",
+   "find": "Para\\s+nuestra\\s+semilla\\s+de\\s+leguminosa,\\s+el\\s+método\\s+de\\s+siembra\\s+recomendado\\s+es\\s+en\\s+surcos\\s+o\\s+en\\s+hoyos:\\s+siembre\\s+antes\\s+de\\s+colocar\\s+la\\s+red,\\s+o\\s+en\\s+la\\s+malla\\s+inmediatamente\\s+después\\.",
+   "put": "Para nuestra semilla de leguminosa, siembre en hoyos o en surcos poco profundos siguiendo las curvas de nivel, y fije bien la red sobre los puntos de siembra o alrededor de ellos.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "coconut-fibre-net"
+   ]
+  },
+  {
+   "id": "s4-b-en",
+   "locale": "en",
+   "find": "so\\s+sow\\s+the\\s+slope,\\s+in\\s+drills\\s+or\\s+in\\s+holes,\\s+when\\s+the\\s+net\\s+goes\\s+in\\.",
+   "put": "so plant the seed in holes or shallow rows along the contour lines when the net goes in.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "coconut-fibre-net"
+   ]
+  },
+  {
+   "id": "s4-b-ms",
+   "locale": "ms",
+   "find": "jadi\\s+semai\\s+benih\\s+di\\s+cerun,\\s+dalam\\s+alur\\s+atau\\s+lubang,\\s+semasa\\s+jaring\\s+dipasang\\.",
+   "put": "jadi tanam benih dalam lubang atau alur cetek mengikut garisan kontur semasa jaring dipasang.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "coconut-fibre-net"
+   ]
+  },
+  {
+   "id": "s4-b-id",
+   "locale": "id",
+   "find": "jadi\\s+tanamlah\\s+benih\\s+di\\s+lereng,\\s+dalam\\s+alur\\s+atau\\s+lubang\\s+tanam,\\s+saat\\s+jaring\\s+dipasang\\.",
+   "put": "jadi tanamlah benih dalam lubang atau alur dangkal mengikuti garis kontur saat jaring dipasang.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "coconut-fibre-net"
+   ]
+  },
+  {
+   "id": "s4-b-es",
+   "locale": "es",
+   "find": "por\\s+lo\\s+que\\s+debe\\s+sembrar\\s+la\\s+pendiente,\\s+en\\s+surcos\\s+o\\s+en\\s+hoyos,\\s+al\\s+instalar\\s+la\\s+red\\.",
+   "put": "por lo que debe sembrar en hoyos o en surcos poco profundos siguiendo las curvas de nivel al instalar la red.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "coconut-fibre-net"
+   ]
+  },
+  {
+   "id": "s4-c-en",
+   "locale": "en",
+   "find": "For\\s+our\\s+legume\\s+cover\\s+crop\\s+seed,\\s+the\\s+recommended\\s+planting\\s+method\\s+is\\s+drill\\s+or\\s+in\\s+holes\\.",
+   "put": "For our legume cover crop seed, plant in holes or shallow rows along the contour lines and secure the net properly over or around the planting points; do not scatter loose seed.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "coconut-fibre-net"
+   ]
+  },
+  {
+   "id": "s4-c-ms",
+   "locale": "ms",
+   "find": "Bagi\\s+benih\\s+kekacang\\s+penutup\\s+bumi\\s+kami,\\s+kaedah\\s+penanaman\\s+yang\\s+disyorkan\\s+ialah\\s+dalam\\s+alur\\s+atau\\s+lubang\\.",
+   "put": "Bagi benih kekacang penutup bumi kami, tanam dalam lubang atau alur cetek mengikut garisan kontur dan pasang jaring dengan kemas di atas atau di sekeliling titik penanaman; jangan tabur benih secara longgar.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "coconut-fibre-net"
+   ]
+  },
+  {
+   "id": "s4-c-id",
+   "locale": "id",
+   "find": "Untuk\\s+benih\\s+kacang\\-kacangan\\s+penutup\\s+tanah\\s+kami,\\s+cara\\s+tanam\\s+yang\\s+direkomendasikan\\s+adalah\\s+dalam\\s+alur\\s+atau\\s+lubang\\s+tanam\\.",
+   "put": "Untuk benih kacang-kacangan penutup tanah kami, tanam dalam lubang atau alur dangkal mengikuti garis kontur dan pasang jaring dengan kokoh di atas atau di sekitar titik tanam; jangan menebar benih lepas.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "coconut-fibre-net"
+   ]
+  },
+  {
+   "id": "s4-c-es",
+   "locale": "es",
+   "find": "Para\\s+nuestra\\s+semilla\\s+de\\s+leguminosa\\s+de\\s+cobertura,\\s+el\\s+método\\s+de\\s+siembra\\s+recomendado\\s+es\\s+en\\s+surcos\\s+o\\s+en\\s+hoyos\\.",
+   "put": "Para nuestra semilla de leguminosa de cobertura, siembre en hoyos o en surcos poco profundos siguiendo las curvas de nivel y fije bien la red sobre los puntos de siembra o alrededor de ellos; no esparza semilla suelta.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "coconut-fibre-net"
+   ]
+  },
+  {
+   "id": "r1-syn-en",
+   "locale": "en",
+   "find": "(in\\s+17\\s+countries \\((?:<a[^>]*>)?Yao et al\\., 2025(?:</a>)?\\)\\.)(?! This is a global)",
+   "put": "\\g<1> This is a global systematic synthesis, not a controlled Malaysia-only field trial.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-green-manure-before-rice-rotation"
+   ]
+  },
+  {
+   "id": "r1-syn-ms",
+   "locale": "ms",
+   "find": "(di\\s+17\\s+negara \\((?:<a[^>]*>)?Yao et al\\., 2025(?:</a>)?\\)\\.)(?! Ini ialah sintesis)",
+   "put": "\\g<1> Ini ialah sintesis sistematik global, bukan ujian lapangan terkawal khusus Malaysia.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-green-manure-before-rice-rotation"
+   ]
+  },
+  {
+   "id": "r1-syn-id",
+   "locale": "id",
+   "find": "(di\\s+17\\s+negara \\((?:<a[^>]*>)?Yao dkk\\., 2025(?:</a>)?\\)\\.)(?! Ini adalah sintesis)",
+   "put": "\\g<1> Ini adalah sintesis sistematis global, bukan uji lapang terkontrol khusus Malaysia.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-green-manure-before-rice-rotation"
+   ]
+  },
+  {
+   "id": "r1-syn-es",
+   "locale": "es",
+   "find": "(de\\s+17\\s+países \\((?:<a[^>]*>)?Yao et al\\., 2025(?:</a>)?\\)\\.)(?! Es una síntesis)",
+   "put": "\\g<1> Es una síntesis sistemática mundial, no un ensayo de campo controlado exclusivo de Malasia.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-green-manure-before-rice-rotation"
+   ]
+  },
+  {
+   "id": "r2r3-en",
+   "locale": "en",
+   "find": "so\\s+the\\s+residue\\s+has\\s+time\\s+to\\s+break\\s+down\\s+before\\s+the\\s+rice\\s+goes\\s+in\\.(?! Read the fallow)",
+   "put": "so the residue has time to break down before the rice goes in. Read the fallow from your local cropping calendar: any legume cover needs enough moisture and time to establish before the next rice crop. Pueraria javanica and Mucuna bracteata are not 1 to 2 month fallow crops, and a shorter-duration green manure outside the five species we supply would need separate assessment.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-green-manure-before-rice-rotation"
+   ]
+  },
+  {
+   "id": "r2r3-ms",
+   "locale": "ms",
+   "find": "supaya\\s+sisanya\\s+sempat\\s+terurai\\s+sebelum\\s+padi\\s+ditanam\\.(?! Tentukan tempoh)",
+   "put": "supaya sisanya sempat terurai sebelum padi ditanam. Tentukan tempoh rang berdasarkan kalendar tanaman tempatan anda: mana-mana kekacang penutup bumi memerlukan kelembapan dan masa yang mencukupi untuk bertapak sebelum tanaman padi seterusnya. Pueraria javanica dan Mucuna bracteata bukan tanaman rang 1 hingga 2 bulan, dan baja hijau berjangka lebih pendek di luar lima spesies yang kami bekalkan memerlukan penilaian berasingan.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-green-manure-before-rice-rotation"
+   ]
+  },
+  {
+   "id": "r2r3-id",
+   "locale": "id",
+   "find": "agar\\s+sisa\\s+tanamannya\\s+sempat\\s+terurai\\s+sebelum\\s+padi\\s+ditanam\\.(?! Tentukan masa)",
+   "put": "agar sisa tanamannya sempat terurai sebelum padi ditanam. Tentukan masa bera dari kalender tanam setempat: setiap legum penutup tanah memerlukan kelembapan dan waktu yang cukup untuk mapan sebelum tanaman padi berikutnya. Pueraria javanica dan Mucuna bracteata bukan tanaman bera 1 sampai 2 bulan, dan pupuk hijau berumur lebih pendek di luar lima spesies yang kami pasok memerlukan penilaian tersendiri.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-green-manure-before-rice-rotation"
+   ]
+  },
+  {
+   "id": "r2r3-es",
+   "locale": "es",
+   "find": "para\\s+que\\s+los\\s+residuos\\s+tengan\\s+tiempo\\s+de\\s+descomponerse\\s+antes\\s+de\\s+que\\s+entre\\s+el\\s+arroz\\.(?! Defina el barbecho)",
+   "put": "para que los residuos tengan tiempo de descomponerse antes de que entre el arroz. Defina el barbecho a partir del calendario de cultivo local: cualquier leguminosa de cobertura necesita suficiente humedad y tiempo para establecerse antes del siguiente cultivo de arroz. Pueraria javanica y Mucuna bracteata no son cultivos de barbecho de 1 a 2 meses, y un abono verde de ciclo más corto fuera de las cinco especies que suministramos requeriría una evaluación aparte.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-green-manure-before-rice-rotation"
+   ]
+  }
+ ]
+}
