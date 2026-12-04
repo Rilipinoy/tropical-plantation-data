@@ -1,0 +1,108 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es"
+ ],
+ "rules": [
+  {
+   "id": "mbsh-cell-en",
+   "locale": "en",
+   "find": "(<td[^>]*>\\s*Moderate\\s+to\\s+high\\s+through\\s+canopy\\s+maturation;\\s+biomass\\s+falls\\s+under\\s+heavy,\\s+fully\\s+closed\\s+canopies)(\\s*</td>)",
+   "put": "\\g<1> (Chiu and Bisad Madsun 2006: full cover persisted under eight- to nine-year-old oil palm, with 40% less biomass than in the open; Mohd Noor et al. 2021: MB cover still standing under 10-year-old palms)\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  },
+  {
+   "id": "mbsh-cell-ms",
+   "locale": "ms",
+   "find": "(<td[^>]*>\\s*Sederhana\\s+hingga\\s+tinggi\\s+sepanjang\\s+kanopi\\s+menjadi\\s+matang;\\s+biojisim\\s+berkurangan\\s+di\\s+bawah\\s+kanopi\\s+tebal\\s+yang\\s+tertutup\\s+sepenuhnya)(\\s*</td>)",
+   "put": "\\g<1> (Chiu dan Bisad Madsun 2006: litupan penuh kekal di bawah kelapa sawit berumur lapan hingga sembilan tahun, dengan biojisim 40% lebih rendah berbanding kawasan terbuka; Mohd Noor et al. 2021: litupan MB masih ada di bawah sawit berumur 10 tahun)\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  },
+  {
+   "id": "mbsh-cell-id",
+   "locale": "id",
+   "find": "(<td[^>]*>\\s*Sedang\\s+hingga\\s+tinggi\\s+selama\\s+kanopi\\s+menuju\\s+dewasa;\\s+biomassa\\s+menurun\\s+di\\s+bawah\\s+kanopi\\s+rapat\\s+yang\\s+tertutup\\s+penuh)(\\s*</td>)",
+   "put": "\\g<1> (Chiu dan Bisad Madsun 2006: penutupan penuh bertahan di bawah kelapa sawit berumur delapan sampai sembilan tahun, dengan biomassa 40% lebih rendah daripada di tempat terbuka; Mohd Noor et al. 2021: penutup MB masih ada di bawah sawit berumur 10 tahun)\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  },
+  {
+   "id": "mbsh-cell-es",
+   "locale": "es",
+   "find": "(<td[^>]*>\\s*Moderada\\s+a\\s+alta\\s+durante\\s+la\\s+maduración\\s+del\\s+dosel;\\s+la\\s+biomasa\\s+disminuye\\s+bajo\\s+doseles\\s+densos\\s+y\\s+totalmente\\s+cerrados)(\\s*</td>)",
+   "put": "\\g<1> (Chiu y Bisad Madsun 2006: la cobertura completa persistió bajo palma de aceite de ocho a nueve años, con un 40% menos de biomasa que a pleno sol; Mohd Noor et al. 2021: cobertura de MB aún presente bajo palmas de 10 años)\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  },
+  {
+   "id": "mbsh-src-en",
+   "locale": "en",
+   "find": "(MacDicken, K\\.G\\. (?:et al\\.|dkk\\.) \\(1996\\), <em>Agroforestry Systems</em> 36:131-149;)(?! Chiu)",
+   "put": "\\g<1> Chiu, S.B. &amp; Bisad Madsun (2006), <em>The Planter</em> 82(961):247-254, <a href=\"https://doi.org/10.56333/tp.2006.004\" style=\"color:#0F4C3A;font-weight:600;\">doi:10.56333/tp.2006.004</a> (the journal of the Incorporated Society of Planters; we have not confirmed that it is peer-reviewed); Mohd Noor, M.A.Z. et al. (2021), <em>Pertanika Journal of Tropical Agricultural Science</em> 44(1):139-155, <a href=\"https://doi.org/10.47836/pjtas.44.1.08\" style=\"color:#0F4C3A;font-weight:600;\">doi:10.47836/pjtas.44.1.08</a>;",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  },
+  {
+   "id": "mbsh-src-ms",
+   "locale": "ms",
+   "find": "(MacDicken, K\\.G\\. (?:et al\\.|dkk\\.) \\(1996\\), <em>Agroforestry Systems</em> 36:131-149;)(?! Chiu)",
+   "put": "\\g<1> Chiu, S.B. &amp; Bisad Madsun (2006), <em>The Planter</em> 82(961):247-254, <a href=\"https://doi.org/10.56333/tp.2006.004\" style=\"color:#0F4C3A;font-weight:600;\">doi:10.56333/tp.2006.004</a> (jurnal Incorporated Society of Planters; kami belum mengesahkan sama ada jurnal ini disemak rakan setara); Mohd Noor, M.A.Z. et al. (2021), <em>Pertanika Journal of Tropical Agricultural Science</em> 44(1):139-155, <a href=\"https://doi.org/10.47836/pjtas.44.1.08\" style=\"color:#0F4C3A;font-weight:600;\">doi:10.47836/pjtas.44.1.08</a>;",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  },
+  {
+   "id": "mbsh-src-id",
+   "locale": "id",
+   "find": "(MacDicken, K\\.G\\. (?:et al\\.|dkk\\.) \\(1996\\), <em>Agroforestry Systems</em> 36:131-149;)(?! Chiu)",
+   "put": "\\g<1> Chiu, S.B. &amp; Bisad Madsun (2006), <em>The Planter</em> 82(961):247-254, <a href=\"https://doi.org/10.56333/tp.2006.004\" style=\"color:#0F4C3A;font-weight:600;\">doi:10.56333/tp.2006.004</a> (jurnal Incorporated Society of Planters; kami belum memastikan apakah jurnal ini ditelaah sejawat); Mohd Noor, M.A.Z. et al. (2021), <em>Pertanika Journal of Tropical Agricultural Science</em> 44(1):139-155, <a href=\"https://doi.org/10.47836/pjtas.44.1.08\" style=\"color:#0F4C3A;font-weight:600;\">doi:10.47836/pjtas.44.1.08</a>;",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  },
+  {
+   "id": "mbsh-src-es",
+   "locale": "es",
+   "find": "(MacDicken, K\\.G\\. (?:et al\\.|dkk\\.) \\(1996\\), <em>Agroforestry Systems</em> 36:131-149;)(?! Chiu)",
+   "put": "\\g<1> Chiu, S.B. &amp; Bisad Madsun (2006), <em>The Planter</em> 82(961):247-254, <a href=\"https://doi.org/10.56333/tp.2006.004\" style=\"color:#0F4C3A;font-weight:600;\">doi:10.56333/tp.2006.004</a> (revista de la Incorporated Society of Planters; no hemos confirmado que tenga revisión por pares); Mohd Noor, M.A.Z. et al. (2021), <em>Pertanika Journal of Tropical Agricultural Science</em> 44(1):139-155, <a href=\"https://doi.org/10.47836/pjtas.44.1.08\" style=\"color:#0F4C3A;font-weight:600;\">doi:10.47836/pjtas.44.1.08</a>;",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  }
+ ]
+}
