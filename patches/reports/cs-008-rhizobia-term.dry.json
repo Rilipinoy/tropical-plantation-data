@@ -1,0 +1,2123 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "patch": "cs-008-rhizobia-term",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-cover-crop-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Rhizobium bacteria"
+   ],
+   "n": 1,
+   "near": "e ability to form a thick living mulch between young trees. In association with Rhizobium bacteria in its roots, it fixes atmospheric nitrogen and returns nutrients to the soil t",
+   "note": false,
+   "rule": "n2-07-p-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-cover-crop-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "bakteria Rhizobium"
+   ],
+   "n": 1,
+   "near": "uk sungkupan hidup yang tebal antara pokok-pokok muda. Dalam hubungannya dengan bakteria Rhizobium dalam akarnya, ia mengikat nitrogen atmosfera dan mengembalikan nutrien ke tana",
+   "note": false,
+   "rule": "n2-07-p-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-cover-crop-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "bakteri Rhizobium"
+   ],
+   "n": 1,
+   "near": "membentuk mulsa hidup yang tebal di antara pohon-pohon muda. Berasosiasi dengan bakteri Rhizobium di akarnya, tanaman ini mengikat nitrogen atmosfer dan mengembalikan nutrisi ke",
+   "note": false,
+   "rule": "n2-07-p-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-cover-crop-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "bacterias Rhizobium"
+   ],
+   "n": 1,
+   "near": " de formar un mantillo vivo grueso entre los árboles jóvenes. En asociación con bacterias Rhizobium en sus raíces, fija nitrógeno atmosférico y devuelve nutrientes al suelo a trav",
+   "note": false,
+   "rule": "n2-07-p-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Rhizobium bacteria"
+   ],
+   "n": 1,
+   "near": "s a legume grown for ground cover rather than grain. Through a partnership with Rhizobium bacteria in their roots, legumes fix nitrogen from the air and make part of it available",
+   "note": false,
+   "rule": "n2-07-p-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "bakteria Rhizobium"
+   ],
+   "n": 1,
+   "near": "am sebagai penutup tanah dan bukannya untuk bijirin. Melalui perkongsian dengan bakteria Rhizobium di akar mereka, kekacang mengikat nitrogen dari udara dan menjadikan sebahagian",
+   "note": false,
+   "rule": "n2-07-p-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "bakteri Rhizobium"
+   ],
+   "n": 1,
+   "near": " ditanam untuk penutup tanah, bukan untuk biji-bijian. Melalui kemitraan dengan bakteri Rhizobium di akarnya, legum mengikat nitrogen dari udara dan membuat sebagian darinya ter",
+   "note": false,
+   "rule": "n2-07-p-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "bacterias Rhizobium"
+   ],
+   "n": 1,
+   "near": "tiva para cubrir el suelo y no para producir grano. Gracias a su asociación con bacterias Rhizobium en las raíces, las leguminosas fijan nitrógeno del aire y ponen parte de él a d",
+   "note": false,
+   "rule": "n2-07-p-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "In association with Rhizobium"
+   ],
+   "n": 1,
+   "near": "ble for keeping soil covered into the later, more shaded years of a plantation. In association with Rhizobium in its roots it fixes nitrogen and returns nutrients through leaf litter.</p>\n<",
+   "note": false,
+   "rule": "n2-08-p-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Bersama Rhizobium"
+   ],
+   "n": 1,
+   "near": "h kekal berlitup hingga ke tahun-tahun ladang yang lebih lewat dan lebih teduh. Bersama Rhizobium pada akarnya, ia mengikat nitrogen dan memulangkan nutrien melalui sarasah daun",
+   "note": false,
+   "rule": "n2-08-p-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Bersama Rhizobium"
+   ],
+   "n": 1,
+   "near": "ap tertutup hingga tahun-tahun perkebunan yang lebih akhir dan lebih ternaungi. Bersama Rhizobium di akarnya, tanaman ini memfiksasi nitrogen dan mengembalikan hara melalui sera",
+   "note": false,
+   "rule": "n2-08-p-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "En asociación con Rhizobium"
+   ],
+   "n": 1,
+   "near": "er el suelo cubierto en los años posteriores y más sombreados de la plantación. En asociación con Rhizobium en sus raíces, fija nitrógeno y devuelve nutrientes a través de la hojarasca.</",
+   "note": false,
+   "rule": "n2-08-p-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cover-crop-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "in association with Rhizobium"
+   ],
+   "n": 1,
+   "near": "anting, which is why it is valued as a pioneer or nurse crop. It fixes nitrogen in association with Rhizobium and adds organic matter as it grows.</p>\n<h2 style=\"color:#0f4c3a;\">Why plantat",
+   "note": false,
+   "rule": "n2-08-p-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cover-crop-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "bersama Rhizobium"
+   ],
+   "n": 1,
+   "near": "itulah ia dihargai sebagai tanaman perintis atau pengasuh. Ia mengikat nitrogen bersama Rhizobium dan menambah bahan organik semasa ia membesar.</p>\n<h2 style=\"color:#0f4c3a;\">M",
+   "note": false,
+   "rule": "n2-08-p-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cover-crop-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "bersama Rhizobium"
+   ],
+   "n": 1,
+   "near": "ihargai sebagai tanaman perintis atau pengasuh. Tanaman ini memfiksasi nitrogen bersama Rhizobium dan menambah bahan organik selama pertumbuhannya.</p>\n<h2 style=\"color:#0f4c3a;",
+   "note": false,
+   "rule": "n2-08-p-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cover-crop-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "en asociación con Rhizobium"
+   ],
+   "n": 1,
+   "near": "la siembra, por lo que se valora como cultivo pionero o nodriza. Fija nitrógeno en asociación con Rhizobium y aporta materia orgánica a medida que crece.</p>\n<h2 style=\"color:#0f4c3a;\">Po",
+   "note": false,
+   "rule": "n2-08-p-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "in association with Rhizobium"
+   ],
+   "n": 1,
+   "near": "rsisting under increasing shade where other species thin out. It fixes nitrogen in association with Rhizobium and contributes organic matter over the long term.</p>\n<h2 style=\"color:#0f4c3a",
+   "note": false,
+   "rule": "n2-08-p-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "bersama Rhizobium"
+   ],
+   "n": 1,
+   "near": "duhan yang semakin bertambah apabila spesies lain menipis. Ia mengikat nitrogen bersama Rhizobium dan menyumbang bahan organik dalam jangka panjang.</p>\n<h2 style=\"color:#0f4c3a",
+   "note": false,
+   "rule": "n2-08-p-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "bersama Rhizobium"
+   ],
+   "n": 1,
+   "near": "n yang makin rapat ketika spesies lain menipis. Tanaman ini memfiksasi nitrogen bersama Rhizobium dan menyumbang bahan organik dalam jangka panjang.</p>\n<h2 style=\"color:#0f4c3a",
+   "note": false,
+   "rule": "n2-08-p-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "en asociación con Rhizobium"
+   ],
+   "n": 1,
+   "near": "rsiste bajo una sombra creciente donde otras especies se ralean. Fija nitrógeno en asociación con Rhizobium y aporta materia orgánica a largo plazo.</p>\n<h2 style=\"color:#0f4c3a;\">Por qué",
+   "note": false,
+   "rule": "n2-08-p-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "humic-acid-vs-biofertiliser",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "with compatible Rhizobium to support"
+   ],
+   "n": 1,
+   "near": "roduce or boost a specific biological function, for example inoculating legumes with compatible Rhizobium to support nitrogen fixation, or applying mycorrhizae to improve phosphorus access. The go",
+   "note": false,
+   "rule": "n2-10-p-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "humic-acid-vs-biofertiliser",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 11,
+   "near": "er (pupuk hayati). A biofertiliser contains living microbial inoculants such as Rhizobium, mycorrhizae, or PGPR that are added to the soil. SoilBoost EA contains no live",
+   "note": false,
+   "rule": "n2-18-p-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "humic-acid-vs-biofertiliser",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "dengan Rhizobium yang serasi untuk"
+   ],
+   "n": 1,
+   "near": "nalkan atau meningkatkan fungsi biologi tertentu, contohnya menginokulasi legum dengan Rhizobium yang serasi untuk menyokong pengikatan nitrogen, atau mengaplikasikan mikoriza untuk meningkatkan",
+   "note": false,
+   "rule": "n2-10-p-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "humic-acid-vs-biofertiliser",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 11,
+   "near": "kan baja bio (pupuk hayati). Baja bio mengandungi inokulan mikrob hidup seperti Rhizobium, mikoriza, atau PGPR yang ditambah ke dalam tanah. SoilBoost EA tidak mengandun",
+   "note": false,
+   "rule": "n2-17-p-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "humic-acid-vs-biofertiliser",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "dengan Rhizobium yang kompatibel untuk"
+   ],
+   "n": 1,
+   "near": "katkan fungsi biologis tertentu, misalnya menginokulasi tanaman polong-polongan dengan Rhizobium yang kompatibel untuk mendukung fiksasi nitrogen, atau menerapkan mikoriza untuk meningkatkan akses f",
+   "note": false,
+   "rule": "n2-10-p-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "humic-acid-vs-biofertiliser",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 11,
+   "near": " hayati (biofertilizer). Pupuk hayati mengandung inokulan mikroba hidup seperti Rhizobium, mikoriza, atau PGPR yang ditambahkan ke tanah. SoilBoost EA tidak mengandung i",
+   "note": false,
+   "rule": "n2-17-p-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "humic-acid-vs-biofertiliser",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "con un Rhizobium compatible para apoyar"
+   ],
+   "n": 1,
+   "near": "ir o reforzar una función biológica concreta, por ejemplo, inocular leguminosas con un Rhizobium compatible para apoyar la fijación de nitrógeno, o aplicar micorrizas para mejorar el acceso al fósfor",
+   "note": false,
+   "rule": "n2-10-p-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "humic-acid-vs-biofertiliser",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 11,
+   "near": "(pupuk hayati). Un biofertilizante contiene inoculantes microbianos vivos, como Rhizobium, micorrizas o PGPR, que se incorporan al suelo. SoilBoost EA no contiene inocul",
+   "note": false,
+   "rule": "n2-17-p-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-indonesian-rubber",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "compatible Rhizobium inoculation supports"
+   ],
+   "n": 1,
+   "near": "he rainy season all support reliable establishment. On previously cropped land, compatible Rhizobium inoculation supports nodulation and nitrogen fixation; PJ is a well-known nitrogen fixer when proper",
+   "note": false,
+   "rule": "n2-09-p-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-indonesian-rubber",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "inokulasi Rhizobium yang serasi menyokong"
+   ],
+   "n": 1,
+   "near": "sim hujan menyokong penubuhan yang boleh diharap. Di tanah yang pernah ditanam, inokulasi Rhizobium yang serasi menyokong pembentukan nodul dan pengikatan nitrogen; PJ dikenali sebagai pengikat nitroge",
+   "note": false,
+   "rule": "n2-09-p-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-indonesian-rubber",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "inokulasi Rhizobium yang sesuai mendukung"
+   ],
+   "n": 1,
+   "near": "rhadap musim hujan mendukung penanaman yang andal. Di lahan bekas tanaman lain, inokulasi Rhizobium yang sesuai mendukung pembentukan bintil akar dan fiksasi nitrogen; PJ dikenal sebagai pemfiksasi nit",
+   "note": false,
+   "rule": "n2-09-p-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-indonesian-rubber",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "la inoculación con un Rhizobium compatible favorece"
+   ],
+   "n": 1,
+   "near": "uviosa favorecen un establecimiento fiable. En terrenos cultivados previamente, la inoculación con un Rhizobium compatible favorece la nodulación y la fijación de nitrógeno; PJ es una fijadora de nitrógeno recon",
+   "note": false,
+   "rule": "n2-09-p-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "the genera <em>Rhizobium</em>, <em>Bradyrhizobium</em>, and related groups"
+   ],
+   "n": 1,
+   "near": "nous plants enter into a symbiotic relationship with soil bacteria belonging to the genera <em>Rhizobium</em>, <em>Bradyrhizobium</em>, and related groups. The bacteria colonise the plant's root system, forming characteristic root nod",
+   "note": false,
+   "rule": "n2-02-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 4,
+   "near": "rs: the legume species selected, the presence of effective native or inoculated Rhizobium strains in the soil, and soil conditions that support nodulation (soil pH that ",
+   "note": false,
+   "rule": "n2-18-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "genus <em>Rhizobium</em>, <em>Bradyrhizobium</em>, dan kumpulan yang berkaitan"
+   ],
+   "n": 1,
+   "near": "an legum menjalin hubungan simbiotik dengan bakteria tanah yang tergolong dalam genus <em>Rhizobium</em>, <em>Bradyrhizobium</em>, dan kumpulan yang berkaitan. Bakteria ini menjajah sistem akar tumbuhan, membentuk nodul akar ciri yang kel",
+   "note": false,
+   "rule": "n2-02-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 4,
+   "near": "BNF bergantung kepada tiga faktor: spesies legum yang dipilih, kehadiran strain Rhizobium asli atau yang diinokulasi yang berkesan dalam tanah, dan keadaan tanah yang me",
+   "note": false,
+   "rule": "n2-17-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "genus <em>Rhizobium</em>, <em>Bradyrhizobium</em>, dan kelompok terkait"
+   ],
+   "n": 1,
+   "near": "</h3>\n\n\n<p>Tumbuhan legum menjalin hubungan simbiotik dengan bakteri tanah dari genus <em>Rhizobium</em>, <em>Bradyrhizobium</em>, dan kelompok terkait. Bakteri mengkoloni sistem akar tanaman, membentuk bintil akar karakteristik ya",
+   "note": false,
+   "rule": "n2-02-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 4,
+   "near": " BNF bergantung pada tiga faktor: spesies legum yang dipilih, keberadaan strain Rhizobium asli atau inokulasi yang efektif di dalam tanah, dan kondisi tanah yang menduku",
+   "note": false,
+   "rule": "n2-17-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "de los géneros <em>Rhizobium</em>, <em>Bradyrhizobium</em> y grupos afines"
+   ],
+   "n": 1,
+   "near": "\n\n<p>Las leguminosas establecen una relación simbiótica con bacterias del suelo de los géneros <em>Rhizobium</em>, <em>Bradyrhizobium</em> y grupos afines. Las bacterias colonizan el sistema radicular de la planta y forman los caracte",
+   "note": false,
+   "rule": "n2-02-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 4,
+   "near": "actores: la especie de leguminosa elegida, la presencia en el suelo de cepas de Rhizobium eficaces, nativas o inoculadas, y unas condiciones del suelo que favorezcan la ",
+   "note": false,
+   "rule": "n2-17-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 2,
+   "near": "strong>Soil pH check:</strong> Test at 0-15 cm depth. Strongly acid soils limit Rhizobium activity and legume establishment. If the test shows strongly acid soil, apply ",
+   "note": false,
+   "rule": "n2-18-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 2,
+   "near": "rong> Uji pada kedalaman 0-15 cm. Tanah yang sangat berasid menghadkan aktiviti Rhizobium dan pertumbuhan kekacang. Jika ujian menunjukkan tanah sangat berasid, gunakan ",
+   "note": false,
+   "rule": "n2-17-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 2,
+   "near": "strong> Uji pada kedalaman 0-15 cm. Tanah yang sangat masam membatasi aktivitas Rhizobium dan pertumbuhan legum. Jika hasil uji menunjukkan tanah sangat masam, aplikasik",
+   "note": false,
+   "rule": "n2-17-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 2,
+   "near": "a profundidad de 0-15 cm. Los suelos fuertemente ácidos limitan la actividad de Rhizobium y el establecimiento de las leguminosas. Si el análisis indica un suelo fuertem",
+   "note": false,
+   "rule": "n2-17-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Within these nodules, Rhizobium bacteria convert"
+   ],
+   "n": 1,
+   "near": "soil bacteria called Rhizobium, which colonise special nodules on legume roots. Within these nodules, Rhizobium bacteria convert atmospheric nitrogen (N₂) into ammonia (NH₃), a form that plants can easily abs",
+   "note": false,
+   "rule": "n2-06-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "soil bacteria called Rhizobium,"
+   ],
+   "n": 1,
+   "near": "ure nitrogen from the atmosphere. They establish a beneficial relationship with soil bacteria called Rhizobium, which colonise special nodules on legume roots. Within these nodules, the rhizo",
+   "note": false,
+   "rule": "n2-14-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "nodul ini, bakteria Rhizobium menukarkan"
+   ],
+   "n": 1,
+   "near": "h yang dipanggil Rhizobium, yang menduduki nodul khas pada akar kekacang. Dalam nodul ini, bakteria Rhizobium menukarkan nitrogen atmosfera (N₂) menjadi ammonia (NH₃), bentuk yang mudah diserap oleh t",
+   "note": false,
+   "rule": "n2-06-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "tanah yang dipanggil Rhizobium,"
+   ],
+   "n": 1,
+   "near": "i atmosfera secara semula jadi. Ia menjalin hubungan bermanfaat dengan bakteria tanah yang dipanggil Rhizobium, yang menduduki nodul khas pada akar kekacang. Dalam nodul ini, rhizobia menukar",
+   "note": false,
+   "rule": "n2-15-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "nodul ini, bakteri Rhizobium mengubah"
+   ],
+   "n": 1,
+   "near": " yang disebut Rhizobium, yang mengkoloni nodul khusus pada akar legum. Di dalam nodul ini, bakteri Rhizobium mengubah nitrogen atmosfer (N₂) menjadi amonia (NH₃), bentuk yang mudah diserap oleh tan",
+   "note": false,
+   "rule": "n2-06-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "tanah yang disebut Rhizobium,"
+   ],
+   "n": 1,
+   "near": "nitrogen dari atmosfer. Mereka menjalin hubungan yang bermanfaat dengan bakteri tanah yang disebut Rhizobium, yang mengkoloni nodul khusus pada akar legum. Di dalam nodul ini, rhizobia meng",
+   "note": false,
+   "rule": "n2-15-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "estos nódulos, las bacterias Rhizobium convierten"
+   ],
+   "n": 1,
+   "near": "m, que colonizan nódulos especiales en las raíces de las leguminosas. Dentro de estos nódulos, las bacterias Rhizobium convierten el nitrógeno atmosférico (N₂) en amoníaco (NH₃), una forma que las plantas pued",
+   "note": false,
+   "rule": "n2-06-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "bacterias del suelo llamadas Rhizobium,"
+   ],
+   "n": 1,
+   "near": "a natural el nitrógeno de la atmósfera. Establecen una relación beneficiosa con bacterias del suelo llamadas Rhizobium, que colonizan nódulos especiales en las raíces de las leguminosas. Dentro de es",
+   "note": false,
+   "rule": "n2-14-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "hy the mechanism works</h3>\n\n  <p>Nitrogen fixation by PJ is direct: the legume-Rhizobium symbiosis fixes atmospheric N₂ into ammonia, which is assimilated into amino ac",
+   "note": false,
+   "rule": "n2-18-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "/h3>\n\n\n  <p>Pengikatan nitrogen oleh PJ adalah secara langsung: simbiosis legum-Rhizobium mengikat N₂ atmosfera menjadi ammonia, yang berasimilasi menjadi asid amino dan",
+   "note": false,
+   "rule": "n2-17-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "erhasil</h3>\n\n\n  <p>Fiksasi nitrogen oleh PJ bersifat langsung: simbiosis legum-Rhizobium mengikat N₂ atmosfer menjadi amonia, yang diasimilasi menjadi asam amino dan di",
+   "note": false,
+   "rule": "n2-17-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "entre la leguminosa y Rhizobium"
+   ],
+   "n": 1,
+   "near": "ecanismo</h3>\n\n  <p>La fijación de nitrógeno por la PJ es directa: la simbiosis entre la leguminosa y Rhizobium fija el N₂ atmosférico en forma de amoníaco, que se asimila en aminoácidos y se",
+   "note": false,
+   "rule": "n2-16-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soil-biology-malaysian-paddy-systems",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "(Rhizobium, Bradyrhizobium)"
+   ],
+   "n": 1,
+   "near": "nd amino acids that feed bacteria and fungi in the rhizosphere, nodule bacteria (Rhizobium, Bradyrhizobium) multiply, and soil fauna recover as fresh organic matter cycles again. When the",
+   "note": false,
+   "rule": "n2-03-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soil-biology-malaysian-paddy-systems",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "(Rhizobium, Bradyrhizobium)"
+   ],
+   "n": 1,
+   "near": "asid amino yang menjadi makanan bakteria dan kulat di rizosfera, bakteria nodul (Rhizobium, Bradyrhizobium) membiak, dan fauna tanah pulih apabila bahan organik segar dikitar semula. Apab",
+   "note": false,
+   "rule": "n2-03-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soil-biology-malaysian-paddy-systems",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "(Rhizobium, Bradyrhizobium)"
+   ],
+   "n": 1,
+   "near": "m amino yang menjadi makanan bakteri dan jamur di rizosfer, bakteri bintil akar (Rhizobium, Bradyrhizobium) berkembang biak, dan fauna tanah pulih karena bahan organik segar kembali terda",
+   "note": false,
+   "rule": "n2-03-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soil-biology-malaysian-paddy-systems",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "(Rhizobium, Bradyrhizobium)"
+   ],
+   "n": 1,
+   "near": "ntan a las bacterias y los hongos de la rizosfera, las bacterias de los nódulos (Rhizobium, Bradyrhizobium) se multiplican y la fauna del suelo se recupera a medida que la materia orgánic",
+   "note": false,
+   "rule": "n2-03-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "y specifically applicable to leguminous cover-crop systems.</li>\n<li>Quantified Rhizobium strain-yield evidence for MB in oil palm.</li>\n</ul>\n<p>If you have access to a",
+   "note": false,
+   "rule": "n2-18-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "oleh digunakan untuk sistem tanaman penutup legum.</li>\n\n<li>Bukti hasil strain Rhizobium yang dikuantifikasi untuk MB dalam kelapa sawit.</li>\n\n\n</ul>\n<p>Jika anda memp",
+   "note": false,
+   "rule": "n2-17-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": " khusus berlaku untuk sistem tanaman penutup legum.</li>\n\n<li>Bukti hasil galur Rhizobium yang terkuantifikasi untuk MB pada kelapa sawit.</li>\n\n\n</ul>\n<p>Jika Anda memi",
+   "note": false,
+   "rule": "n2-17-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "a leguminosos.</li>\n<li>Evidencia cuantificada sobre la relación entre cepas de Rhizobium y rendimiento para la MB en palma de aceite.</li>\n</ul>\n<p>Si tiene acceso a al",
+   "note": false,
+   "rule": "n2-17-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soil-health-foundations-cover-crops-malaysian-plantations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Rhizobium bacteria"
+   ],
+   "n": 1,
+   "near": "rogen fixation</h3><p>Leguminous cover crops form a symbiotic relationship with Rhizobium bacteria that converts atmospheric nitrogen into plant-available forms. How much nitroge",
+   "note": false,
+   "rule": "n2-07-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soil-health-foundations-cover-crops-malaysian-plantations",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "bakteria Rhizobium"
+   ],
+   "n": 1,
+   "near": "</h3><p>Tanaman penutup bumi jenis kekacang membentuk hubungan simbiotik dengan bakteria Rhizobium yang menukarkan nitrogen atmosfera kepada bentuk yang boleh digunakan oleh tumb",
+   "note": false,
+   "rule": "n2-07-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soil-health-foundations-cover-crops-malaysian-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "bakteri Rhizobium"
+   ],
+   "n": 1,
+   "near": "biologis</h3><p>Tanaman penutup tanah legum membentuk hubungan simbiosis dengan bakteri Rhizobium yang mengubah nitrogen atmosfer menjadi bentuk yang tersedia bagi tanaman. Juml",
+   "note": false,
+   "rule": "n2-07-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soil-health-foundations-cover-crops-malaysian-plantations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "bacterias Rhizobium"
+   ],
+   "n": 1,
+   "near": "itrógeno</h3><p>Las leguminosas de cobertura forman una relación simbiótica con bacterias Rhizobium que convierte el nitrógeno atmosférico en formas disponibles para las plantas. ",
+   "note": false,
+   "rule": "n2-07-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Inoculation with compatible Bradyrhizobium strains is recommended"
+   ],
+   "n": 1,
+   "near": "ds unless irrigation support is available while the seedlings establish.</p>\n<p>Inoculation with compatible Bradyrhizobium strains is recommended on soils without prior legume history. Centro tolerates a soil pH of about 4.5 ",
+   "note": false,
+   "rule": "n2-11-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Inokulasi dengan strain Bradyrhizobium yang serasi disyorkan"
+   ],
+   "n": 1,
+   "near": "jangan melainkan sokongan pengairan tersedia semasa anak benih bertapak.</p>\n<p>Inokulasi dengan strain Bradyrhizobium yang serasi disyorkan pada tanah tanpa sejarah kekacang sebelumnya. Centro boleh bertahan pada pH tan",
+   "note": false,
+   "rule": "n2-11-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Inokulasi dengan strain Bradyrhizobium yang kompatibel direkomendasikan"
+   ],
+   "n": 1,
+   "near": "kepanjangan kecuali dukungan irigasi tersedia selama bibit tumbuh mapan.</p>\n<p>Inokulasi dengan strain Bradyrhizobium yang kompatibel direkomendasikan pada tanah tanpa riwayat legum sebelumnya. Centro toleran terhadap pH tanah sek",
+   "note": false,
+   "rule": "n2-11-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "con cepas compatibles de Bradyrhizobium en suelos"
+   ],
+   "n": 1,
+   "near": "riego mientras se establecen las plántulas.</p>\n<p>Se recomienda la inoculación con cepas compatibles de Bradyrhizobium en suelos sin historial previo de leguminosas. El centro tolera un pH del suelo de aproxi",
+   "note": false,
+   "rule": "n2-11-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Bradyrhizobium or Rhizobium bacteria"
+   ],
+   "n": 1,
+   "near": "and bacterium. The legume root exudes flavonoid compounds into the rhizosphere. Bradyrhizobium or Rhizobium bacteria with the correct receptor profile detect these signals and initiate a response,",
+   "note": false,
+   "rule": "n2-01-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "fast-growing Rhizobium species"
+   ],
+   "n": 1,
+   "near": "obium strains. These strains tolerate moderate acid conditions better than many fast-growing Rhizobium species but still show significant activity reduction below pH 5.0.</p>\n<p><a href=\"/pr",
+   "note": false,
+   "rule": "n2-15-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Rhizobium survival in liquid"
+   ],
+   "n": 1,
+   "near": "oncentrations in acid soil solution are directly toxic to Bradyrhizobium cells. Rhizobium survival in liquid culture drops sharply below pH 5.0 in the presence of aluminium. Second, the in",
+   "note": false,
+   "rule": "n2-17-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Bradyrhizobia",
+    "Bradyrhizobium"
+   ],
+   "n": 8,
+   "near": "dition this depends on: the soil must contain viable populations of the correct Bradyrhizobium strains, matched to the specific legume species, at sufficient density to colon",
+   "note": false,
+   "rule": "n2-18-a-en",
+   "type": "article"
+  },
+  {
+   "action": "by hand",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "summary_html",
+   "locale": "en",
+   "matched": [
+    "Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "Biological nitrogen fixation in cover crops requires specific Bradyrhizobium strains matched to the species and soil pH. Without inoculation on acid Malaysi",
+   "note": false,
+   "rule": "n2-18-a-en",
+   "type": "article"
+  },
+  {
+   "action": "by hand",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_title",
+   "locale": "en",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "Rhizobium inoculation for legume cover crops",
+   "note": false,
+   "rule": "n2-18-a-en",
+   "type": "article"
+  },
+  {
+   "action": "by hand",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_description",
+   "locale": "en",
+   "matched": [
+    "Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "67-84% of Mucuna bracteata nitrogen comes from BNF, but only with the right Bradyrhizobium strains. Acid pH is the primary constraint on N fixation.",
+   "note": false,
+   "rule": "n2-18-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Bakteria Bradyrhizobium atau Rhizobium"
+   ],
+   "n": 1,
+   "near": "dan bakteria. Akar kekacang mengeluarkan sebatian flavonoid ke dalam rizosfera. Bakteria Bradyrhizobium atau Rhizobium dengan profil reseptor yang betul mengesan isyarat ini dan memulakan tindak bal",
+   "note": false,
+   "rule": "n2-01-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "banyak spesies Rhizobium yang cepat tumbuh"
+   ],
+   "n": 1,
+   "near": " Strain ini bertoleransi terhadap keadaan berasid sederhana lebih baik daripada banyak spesies Rhizobium yang cepat tumbuh tetapi masih menunjukkan pengurangan aktiviti yang ketara di bawah pH 5.0.</p>\n",
+   "note": false,
+   "rule": "n2-16-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Bradyrhizobia",
+    "Bradyrhizobium",
+    "Rhizobium"
+   ],
+   "n": 9,
+   "near": "promosi ialah keadaan yang bergantung padanya: tanah mesti mengandungi populasi Bradyrhizobium yang betul, sepadan dengan spesies kekacang tertentu, pada ketumpatan yang menc",
+   "note": false,
+   "rule": "n2-17-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "summary_html",
+   "locale": "ms",
+   "matched": [
+    "Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "Pengikatan nitrogen secara biologi dalam tanaman penutup bumi memerlukan strain Bradyrhizobium khusus yang dipadankan dengan spesies dan pH tanah. Tanpa inokulasi pada tanah ",
+   "note": false,
+   "rule": "n2-17-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_title",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "Inokulasi Rhizobium untuk tanaman penutup bumi kekacang",
+   "note": false,
+   "rule": "n2-17-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_description",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "Inokulasi Rhizobium untuk kekacang penutup bumi: Mucuna bracteata mendapat 67 hingga 84% nitrogenny",
+   "note": false,
+   "rule": "n2-17-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Bakteri Bradyrhizobium atau Rhizobium"
+   ],
+   "n": 1,
+   "near": "naman dan bakteri. Akar legum mengeluarkan senyawa flavonoid ke dalam rizosfer. Bakteri Bradyrhizobium atau Rhizobium dengan profil reseptor yang benar mendeteksi sinyal-sinyal ini dan memulai resp",
+   "note": false,
+   "rule": "n2-01-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "banyak spesies Rhizobium yang tumbuh cepat"
+   ],
+   "n": 1,
+   "near": "uh lambat. Strain-strain ini mentolerir kondisi asam sedang lebih baik daripada banyak spesies Rhizobium yang tumbuh cepat, tetapi masih menunjukkan penurunan aktivitas yang signifikan di bawah pH 5,0.<",
+   "note": false,
+   "rule": "n2-16-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Bradyrhizobia",
+    "Bradyrhizobium",
+    "Rhizobium"
+   ],
+   "n": 9,
+   "near": "ateri promosi adalah kondisi yang mendasarinya: tanah harus mengandung populasi Bradyrhizobium strain yang tepat, sesuai dengan spesies legum tertentu, pada kepadatan yang cu",
+   "note": false,
+   "rule": "n2-17-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "summary_html",
+   "locale": "id",
+   "matched": [
+    "Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "Fiksasi nitrogen biologis pada tanaman penutup tanah memerlukan strain Bradyrhizobium spesifik yang cocok dengan spesies dan pH tanah. Tanpa inokulasi pada tanah mas",
+   "note": false,
+   "rule": "n2-17-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_title",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "Inokulasi Rhizobium untuk tanaman penutup tanah legum",
+   "note": false,
+   "rule": "n2-17-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_description",
+   "locale": "id",
+   "matched": [
+    "Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "67-84% nitrogen Mucuna bracteata berasal dari BNF, tetapi hanya dengan strain Bradyrhizobium yang tepat. pH asam adalah kendala utama pada fiksasi N.",
+   "note": false,
+   "rule": "n2-17-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "summary_html",
+   "locale": "es",
+   "matched": [
+    "Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "ológica de nitrógeno en los cultivos de cobertura requiere cepas específicas de Bradyrhizobium compatibles con la especie y el pH del suelo. Sin inoculación en los suelos áci",
+   "note": false,
+   "rule": "n2-17-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_description",
+   "locale": "es",
+   "matched": [
+    "Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "l N de Mucuna bracteata procede de la FBN, pero solo con las cepas correctas de Bradyrhizobium. El pH ácido limita sobre todo la fijación de N.",
+   "note": false,
+   "rule": "n2-17-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Las bacterias Bradyrhizobium o Rhizobium"
+   ],
+   "n": 1,
+   "near": "bacteria. La raíz de la leguminosa exuda compuestos flavonoides a la rizosfera. Las bacterias Bradyrhizobium o Rhizobium con el perfil de receptores adecuado detectan estas señales e inician una respu",
+   "note": false,
+   "rule": "n2-01-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "muchas especies de Rhizobium de crecimiento rápido"
+   ],
+   "n": 1,
+   "near": "ecimiento lento. Estas cepas toleran condiciones moderadamente ácidas mejor que muchas especies de Rhizobium de crecimiento rápido, pero aun así muestran una reducción significativa de actividad por debajo de u",
+   "note": false,
+   "rule": "n2-15-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Bradyrhizobia",
+    "Bradyrhizobium"
+   ],
+   "n": 8,
+   "near": "o depende: el suelo debe contener poblaciones viables de las cepas correctas de Bradyrhizobium, compatibles con la especie de leguminosa concreta, con una densidad suficiente",
+   "note": false,
+   "rule": "n2-17-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "through their Bradyrhizobium symbiosis"
+   ],
+   "n": 1,
+   "near": "\"/products/pueraria-javanica-pj\">Pueraria javanica</a> fix atmospheric nitrogen through their Bradyrhizobium symbiosis and add it to the soil organic nitrogen pool. This nitrogen enters the crop sys",
+   "note": false,
+   "rule": "n2-12-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "melalui simbiosis Bradyrhizobium mereka"
+   ],
+   "n": 1,
+   "near": "roducts/pueraria-javanica-pj\">Pueraria javanica</a> mengikat nitrogen atmosfera melalui simbiosis Bradyrhizobium mereka dan menambahkannya kepada takungan nitrogen organik tanah. Nitrogen ini masuk k",
+   "note": false,
+   "rule": "n2-12-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "melalui simbiosis Bradyrhizobium mereka"
+   ],
+   "n": 1,
+   "near": "products/pueraria-javanica-pj\">Pueraria javanica</a> mengikat nitrogen atmosfer melalui simbiosis Bradyrhizobium mereka dan menambahkannya ke kumpulan nitrogen organik tanah. Nitrogen ini masuk ke si",
+   "note": false,
+   "rule": "n2-12-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "mediante su simbiosis con Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "cts/pueraria-javanica-pj\">Pueraria javanica</a>, fijan el nitrógeno atmosférico mediante su simbiosis con Bradyrhizobium y lo añaden a la reserva de nitrógeno orgánico del suelo. Este nitrógeno entra ",
+   "note": false,
+   "rule": "n2-12-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "nitrogen-fixing Bradyrhizobium bacteria"
+   ],
+   "n": 1,
+   "near": "irely dependent on successful nodulation: the formation of root nodules housing nitrogen-fixing Bradyrhizobium bacteria. Malaysian replanting soils, particularly those recently burned or chemically t",
+   "note": false,
+   "rule": "n2-05-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "larly those recently burned or chemically treated, may have insufficient native Bradyrhizobium populations to reliably nodulate MB and PJ. Without nodulation, these species g",
+   "note": false,
+   "rule": "n2-18-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "bakteria Bradyrhizobium yang mengikat nitrogen"
+   ],
+   "n": 1,
+   "near": "ergantung kepada nodulasi yang berjaya: pembentukan nodul akar yang menempatkan bakteria Bradyrhizobium yang mengikat nitrogen. Tanah penanaman semula Malaysia, terutamanya yang baru dibakar atau dirawat se",
+   "note": false,
+   "rule": "n2-05-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "tamanya yang baru dibakar atau dirawat secara kimia, mungkin mempunyai populasi Bradyrhizobium asli yang tidak mencukupi untuk nodulasi MB dan PJ dengan boleh dipercayai. Tan",
+   "note": false,
+   "rule": "n2-17-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "bakteri Bradyrhizobium pengikat nitrogen"
+   ],
+   "n": 1,
+   "near": " bergantung pada nodulasi yang berhasil: pembentukan bintil akar yang menampung bakteri Bradyrhizobium pengikat nitrogen. Tanah penanaman kembali di Malaysia, terutama yang baru dibakar atau diberi pe",
+   "note": false,
+   "rule": "n2-05-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "rutama yang baru dibakar atau diberi perlakuan kimia, mungkin memiliki populasi Bradyrhizobium asli yang tidak mencukupi untuk nodulasi MB dan PJ secara andal. Tanpa nodulasi",
+   "note": false,
+   "rule": "n2-17-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "bacterias Bradyrhizobium fijadoras de nitrógeno"
+   ],
+   "n": 1,
+   "near": "o de una nodulación exitosa: la formación de nódulos en las raíces que albergan bacterias Bradyrhizobium fijadoras de nitrógeno. Los suelos de renovación de Malasia, en especial los quemados o tratados quími",
+   "note": false,
+   "rule": "n2-05-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "quemados o tratados químicamente hace poco, pueden tener poblaciones nativas de Bradyrhizobium insuficientes para nodular de forma fiable a MB y PJ. Sin nodulación, estas esp",
+   "note": false,
+   "rule": "n2-17-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "through Bradyrhizobium symbiosis"
+   ],
+   "n": 1,
+   "near": "\n\n<h2>Nitrogen fixation capacity</h2>\n\n<p>Both species fix atmospheric nitrogen through Bradyrhizobium symbiosis, but the published figures measure different things and should not be compared ",
+   "note": false,
+   "rule": "n2-12-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "melalui simbiosis Bradyrhizobium,"
+   ],
+   "n": 1,
+   "near": "siti pengikatan nitrogen</h2>\n\n<p>Kedua-dua spesies mengikat nitrogen atmosfera melalui simbiosis Bradyrhizobium, tetapi angka yang diterbitkan mengukur perkara yang berbeza dan tidak patut dib",
+   "note": false,
+   "rule": "n2-13-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "melalui simbiosis Bradyrhizobium,"
+   ],
+   "n": 1,
+   "near": ">Kapasitas fiksasi nitrogen</h2>\n\n<p>Kedua spesies memfiksasi nitrogen atmosfer melalui simbiosis Bradyrhizobium, tetapi angka yang dipublikasikan mengukur hal yang berbeda dan tidak boleh diba",
+   "note": false,
+   "rule": "n2-13-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "mediante la simbiosis con Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "ad de fijación de nitrógeno</h2>\n\n<p>Ambas especies fijan nitrógeno atmosférico mediante la simbiosis con Bradyrhizobium, pero las cifras publicadas miden cosas diferentes y no deben compararse direct",
+   "note": false,
+   "rule": "n2-12-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Bradyrhizobium bacteria (called"
+   ],
+   "n": 1,
+   "near": " structures visible on the roots of actively fixing plants. Inside each nodule, Bradyrhizobium bacteria (called bacteroids in their nodule-resident state) maintain conditions where the nitrog",
+   "note": false,
+   "rule": "n2-04-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "soil bacteria of the Bradyrhizobium genus"
+   ],
+   "n": 1,
+   "near": "gical alternative to part of this nitrogen demand. Through their symbiosis with soil bacteria of the Bradyrhizobium genus, legumes convert atmospheric nitrogen gas (N2) into plant-available ammonium: a",
+   "note": false,
+   "rule": "n2-13-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Bradyrhizobium strains that nodulate Malaysian"
+   ],
+   "n": 1,
+   "near": "obium populations, inadequate inoculation, and soil nitrate inhibition.</p>\n\n<p>Bradyrhizobium strains that nodulate Malaysian cover crop legumes grow and nodulate best in moderately acid to neutral soil. I",
+   "note": false,
+   "rule": "n2-16-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Bradyrhizobium"
+   ],
+   "n": 3,
+   "near": "ly limit BNF in the field relative to theoretical potential: soil pH effects on Bradyrhizobium populations, inadequate inoculation, and soil nitrate inhibition.</p>\n\n<p>Rhizo",
+   "note": false,
+   "rule": "n2-18-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "bakteria Bradyrhizobium (dipanggil"
+   ],
+   "n": 1,
+   "near": "n yang kelihatan pada akar tumbuhan yang aktif mengikat. Di dalam setiap nodul, bakteria Bradyrhizobium (dipanggil bakteroid dalam keadaan residen nodulnya) mengekalkan keadaan di mana enzim nit",
+   "note": false,
+   "rule": "n2-04-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "bakteria tanah genus Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": " kepada sebahagian daripada keperluan nitrogen ini. Melalui simbiosisnya dengan bakteria tanah genus Bradyrhizobium, kekacang menukarkan gas nitrogen atmosfera (N2) menjadi ammonium yang tersedia",
+   "note": false,
+   "rule": "n2-14-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Bradyrhizobium"
+   ],
+   "n": 4,
+   "near": "gehadkan BNF di lapangan berbanding potensi teori: kesan pH tanah pada populasi Bradyrhizobium, inokulasi yang tidak mencukupi, dan perencatan nitrat tanah.</p>\n<p>Strain Bra",
+   "note": false,
+   "rule": "n2-17-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Bradyrhizobium"
+   ],
+   "n": 6,
+   "near": "kebutuhan nitrogen ini. Melalui simbiosisnya dengan bakteri tanah dari genus <i>Bradyrhizobium</i>, legum mengubah gas nitrogen atmosfer (N2) menjadi amonium yang tersedia ba",
+   "note": false,
+   "rule": "n2-17-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "las bacterias Bradyrhizobium (llamadas bacteroides"
+   ],
+   "n": 1,
+   "near": "bles en las raíces de las plantas que fijan activamente. Dentro de cada nódulo, las bacterias Bradyrhizobium (llamadas bacteroides cuando residen en el nódulo) mantienen las condiciones en las que la enzima nit",
+   "note": false,
+   "rule": "n2-04-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "bacterias del suelo del género Bradyrhizobium,"
+   ],
+   "n": 1,
+   "near": "iológica para una parte de esta demanda de nitrógeno. Mediante su simbiosis con bacterias del suelo del género Bradyrhizobium, las leguminosas convierten el nitrógeno gaseoso atmosférico (N2) en amonio disp",
+   "note": false,
+   "rule": "n2-13-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Bradyrhizobium"
+   ],
+   "n": 4,
+   "near": "con el potencial teórico: los efectos del pH del suelo sobre las poblaciones de Bradyrhizobium, una inoculación inadecuada y la inhibición por nitrato del suelo.</p>\n\n<p>Las ",
+   "note": false,
+   "rule": "n2-17-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "t. Liming before planting, at a rate based on a soil test, raises pH to support Bradyrhizobium activity and nodulation. Without these preparatory steps, cover crop establishm",
+   "note": false,
+   "rule": "n2-18-r-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "aman, pada kadar berdasarkan ujian tanah, menaikkan pH untuk menyokong aktiviti Bradyrhizobium dan pembentukan nodul. Tanpa langkah-langkah persediaan ini, penubuhan tanaman ",
+   "note": false,
+   "rule": "n2-17-r-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "nam, dengan dosis berdasarkan uji tanah, menaikkan pH untuk mendukung aktivitas Bradyrhizobium dan pembentukan nodul. Tanpa langkah-langkah persiapan ini, penanaman tanaman p",
+   "note": false,
+   "rule": "n2-17-r-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "a dosis basada en un análisis de suelo, eleva el pH para apoyar la actividad de Bradyrhizobium y la nodulación. Sin estos pasos preparatorios, el establecimiento de cultivos ",
+   "note": false,
+   "rule": "n2-17-r-es",
+   "type": "article"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "n2-01-a-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-01-a-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-01-a-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-01-a-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-02-a-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-02-a-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-02-a-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-02-a-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-03-a-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-03-a-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-03-a-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-03-a-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-04-a-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-04-a-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-04-a-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-05-a-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-05-a-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-05-a-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-05-a-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-06-a-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-06-a-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-06-a-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-06-a-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-07-a-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-07-a-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-07-a-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-07-a-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-07-p-en | en | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "n2-07-p-es | es | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "n2-07-p-id | id | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "n2-07-p-ms | ms | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "n2-08-p-en | en | page | change": {
+   "matches": 3,
+   "records": 3
+  },
+  "n2-08-p-es | es | page | change": {
+   "matches": 3,
+   "records": 3
+  },
+  "n2-08-p-id | id | page | change": {
+   "matches": 3,
+   "records": 3
+  },
+  "n2-08-p-ms | ms | page | change": {
+   "matches": 3,
+   "records": 3
+  },
+  "n2-09-p-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-09-p-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-09-p-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-09-p-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-10-p-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-10-p-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-10-p-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-10-p-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-11-a-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-11-a-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-11-a-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-11-a-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-12-a-en | en | article | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "n2-12-a-es | es | article | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "n2-12-a-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-12-a-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-13-a-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-13-a-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-13-a-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-13-a-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-14-a-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-14-a-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-14-a-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-15-a-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-15-a-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-15-a-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-15-a-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-16-a-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-16-a-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-16-a-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-16-a-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-17-a-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-17-a-es | es | article | change": {
+   "matches": 22,
+   "records": 8
+  },
+  "n2-17-a-id | id | article | change": {
+   "matches": 27,
+   "records": 10
+  },
+  "n2-17-a-ms | ms | article | change": {
+   "matches": 25,
+   "records": 10
+  },
+  "n2-17-p-es | es | page | change": {
+   "matches": 11,
+   "records": 1
+  },
+  "n2-17-p-id | id | page | change": {
+   "matches": 11,
+   "records": 1
+  },
+  "n2-17-p-ms | ms | page | change": {
+   "matches": 11,
+   "records": 1
+  },
+  "n2-17-r-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-17-r-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-17-r-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-18-a-en | en | article | by hand": {
+   "matches": 3,
+   "records": 3
+  },
+  "n2-18-a-en | en | article | change": {
+   "matches": 20,
+   "records": 7
+  },
+  "n2-18-p-en | en | page | change": {
+   "matches": 11,
+   "records": 1
+  },
+  "n2-18-r-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
