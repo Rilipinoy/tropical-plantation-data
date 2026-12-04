@@ -203,8 +203,8 @@
   {
    "id": "q3-estab-en",
    "locale": "en",
-   "find": "Calopogonium\\s+mucunoides\\s+\\(CM\\)\\s+and\\s+Mucuna\\s+bracteata\\s+\\(MB\\)\\s+both\\s+require\\s+significant\\s+light\\s+to\\s+establish\\s+and\\s+will\\s+thin\\s+out\\s+and\\s+die\\s+under\\s+heavy\\s+shade\\.",
-   "put": "Calopogonium mucunoides (CM) requires significant light to establish and will thin out and die under heavy shade. Mucuna bracteata (MB) tolerates shade through canopy maturation, but its biomass falls under heavy, fully closed canopies.",
+   "find": "(<a[^>]*>Calopogonium\\s+mucunoides\\s+\\(CM\\)</a>)\\s+and\\s+(<a[^>]*>Mucuna\\s+bracteata\\s+\\(MB\\)</a>)\\s+both\\s+require\\s+significant\\s+light\\s+to\\s+establish\\s+and\\s+will\\s+thin\\s+out\\s+and\\s+die\\s+under\\s+heavy\\s+shade\\.",
+   "put": "\\g<1> requires significant light to establish and will thin out and die under heavy shade. \\g<2> tolerates shade through canopy maturation, but its biomass falls under heavy, fully closed canopies.",
    "types": [
     "article"
    ],
@@ -215,8 +215,8 @@
   {
    "id": "q3-estab-fil",
    "locale": "fil",
-   "find": "Ang\\s+Calopogonium\\s+mucunoides\\s+\\(CM\\)\\s+at\\s+Mucuna\\s+bracteata\\s+\\(MB\\)\\s+ay\\s+parehong\\s+nangangailangan\\s+ng\\s+sapat\\s+na\\s+liwanag\\s+upang\\s+maitatag\\s+at\\s+manipis\\s+at\\s+mamamatay\\s+sa\\s+ilalim\\s+ng\\s+matinding\\s+lilim\\.",
-   "put": "Ang Calopogonium mucunoides (CM) ay nangangailangan ng sapat na liwanag upang maitatag at numinipis at namamatay sa ilalim ng matinding lilim. Natitiis ng Mucuna bracteata (MB) ang lilim habang nagma-mature ang canopy, ngunit bumababa ang biomass nito sa ilalim ng makapal at ganap na saradong canopy.",
+   "find": "(<a[^>]*>Calopogonium\\s+mucunoides\\s+\\(CM\\)</a>)\\s+at\\s+(<a[^>]*>Mucuna\\s+bracteata\\s+\\(MB\\)</a>)\\s+ay\\s+parehong\\s+nangangailangan\\s+ng\\s+sapat\\s+na\\s+liwanag\\s+upang\\s+maitatag\\s+at\\s+manipis\\s+at\\s+mamamatay\\s+sa\\s+ilalim\\s+ng\\s+matinding\\s+lilim\\.",
+   "put": "\\g<1> ay nangangailangan ng sapat na liwanag upang maitatag at numinipis at namamatay sa ilalim ng matinding lilim. Natitiis ng \\g<2> ang lilim habang nagma-mature ang canopy, ngunit bumababa ang biomass nito sa ilalim ng makapal at ganap na saradong canopy.",
    "types": [
     "article"
    ],
@@ -227,8 +227,8 @@
   {
    "id": "q3-estab-es",
    "locale": "es",
-   "find": "Calopogonium\\s+mucunoides\\s+\\(CM\\)\\s+y\\s+Mucuna\\s+bracteata\\s+\\(MB\\)\\s+requieren\\s+mucha\\s+luz\\s+para\\s+establecerse,\\s+y\\s+se\\s+ralean\\s+y\\s+mueren\\s+bajo\\s+sombra\\s+densa\\.",
-   "put": "Calopogonium mucunoides (CM) requiere mucha luz para establecerse, y se ralea y muere bajo sombra densa. Mucuna bracteata (MB) tolera la sombra durante la maduración del dosel, pero su biomasa disminuye bajo doseles densos y completamente cerrados.",
+   "find": "(<a[^>]*>Calopogonium\\s+mucunoides\\s+\\(CM\\)</a>)\\s+y\\s+(<a[^>]*>Mucuna\\s+bracteata\\s+\\(MB\\)</a>)\\s+requieren\\s+mucha\\s+luz\\s+para\\s+establecerse,\\s+y\\s+se\\s+ralean\\s+y\\s+mueren\\s+bajo\\s+sombra\\s+densa\\.",
+   "put": "\\g<1> requiere mucha luz para establecerse, y se ralea y muere bajo sombra densa. \\g<2> tolera la sombra durante la maduración del dosel, pero su biomasa disminuye bajo doseles densos y completamente cerrados.",
    "types": [
     "article"
    ],
@@ -239,8 +239,8 @@
   {
    "id": "q3-estab-id",
    "locale": "id",
-   "find": "Calopogonium\\s+mucunoides\\s+\\(CM\\)\\s+dan\\s+Mucuna\\s+bracteata\\s+\\(MB\\)\\s+sama\\-sama\\s+memerlukan\\s+banyak\\s+cahaya\\s+untuk\\s+mapan\\s+dan\\s+akan\\s+menipis\\s+lalu\\s+mati\\s+di\\s+bawah\\s+naungan\\s+berat\\.",
-   "put": "Calopogonium mucunoides (CM) memerlukan banyak cahaya untuk mapan dan akan menipis lalu mati di bawah naungan berat. Mucuna bracteata (MB) tahan naungan selama tajuk berkembang, tetapi biomassanya menurun di bawah tajuk yang rapat dan tertutup penuh.",
+   "find": "(<a[^>]*>Calopogonium\\s+mucunoides\\s+\\(CM\\)</a>)\\s+dan\\s+(<a[^>]*>Mucuna\\s+bracteata\\s+\\(MB\\)</a>)\\s+sama\\-sama\\s+memerlukan\\s+banyak\\s+cahaya\\s+untuk\\s+mapan\\s+dan\\s+akan\\s+menipis\\s+lalu\\s+mati\\s+di\\s+bawah\\s+naungan\\s+berat\\.",
+   "put": "\\g<1> memerlukan banyak cahaya untuk mapan dan akan menipis lalu mati di bawah naungan berat. \\g<2> tahan naungan selama tajuk berkembang, tetapi biomassanya menurun di bawah tajuk yang rapat dan tertutup penuh.",
    "types": [
     "article"
    ],
