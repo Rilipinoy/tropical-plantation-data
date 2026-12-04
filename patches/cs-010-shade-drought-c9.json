@@ -443,7 +443,7 @@
   {
    "id": "e8-fg-a-en",
    "locale": "en",
-   "find": "MB biomass production drops, and a more shade-tolerant cover \\((.{0,120}?)\\) becomes the better choice\\.",
+   "find": "MB biomass production drops, and a more shade-tolerant cover \\(([\\s\\S]{0,400}?)\\) becomes the better choice\\.",
    "put": "MB can persist under mature stands with less biomass, and a more shade-tolerant cover (\\g<1>) becomes the first choice under a heavy, fully closed canopy.",
    "types": [
     "article"
@@ -455,7 +455,7 @@
   {
    "id": "e8-fg-a-ms",
    "locale": "ms",
-   "find": "pengeluaran biomassa MB menurun, dan penutup yang lebih tahan teduh \\((.{0,120}?)\\) menjadi pilihan yang lebih baik\\.",
+   "find": "pengeluaran biomassa MB menurun, dan penutup yang lebih tahan teduh \\(([\\s\\S]{0,400}?)\\) menjadi pilihan yang lebih baik\\.",
    "put": "MB boleh kekal di bawah dirian matang dengan biojisim yang lebih rendah, dan penutup yang lebih tahan teduh (\\g<1>) menjadi pilihan pertama di bawah kanopi tebal yang tertutup sepenuhnya.",
    "types": [
     "article"
@@ -467,7 +467,7 @@
   {
    "id": "e8-fg-a-id",
    "locale": "id",
-   "find": "produksi biomassa MB menurun, dan penutup yang lebih toleran naungan \\((.{0,120}?)\\) menjadi pilihan yang lebih baik\\.",
+   "find": "produksi biomassa MB menurun, dan penutup yang lebih toleran naungan \\(([\\s\\S]{0,400}?)\\) menjadi pilihan yang lebih baik\\.",
    "put": "MB dapat bertahan di bawah tegakan dewasa dengan biomassa yang lebih rendah, dan penutup yang lebih toleran naungan (\\g<1>) menjadi pilihan pertama di bawah kanopi rapat yang tertutup penuh.",
    "types": [
     "article"
@@ -479,7 +479,7 @@
   {
    "id": "e8-fg-a-es",
    "locale": "es",
-   "find": "la producción de biomasa de la MB disminuye, y una cobertura más tolerante a la sombra \\((.{0,120}?)\\) pasa a ser la mejor opción\\.",
+   "find": "la producción de biomasa de la MB disminuye, y una cobertura más tolerante a la sombra \\(([\\s\\S]{0,400}?)\\) pasa a ser la mejor opción\\.",
    "put": "la MB puede persistir bajo plantaciones maduras con menos biomasa, y una cobertura más tolerante a la sombra (\\g<1>) pasa a ser la primera opción bajo un dosel denso y totalmente cerrado.",
    "types": [
     "article"
