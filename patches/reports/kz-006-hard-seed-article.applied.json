@@ -1,0 +1,452 @@
+{
+ "check": [],
+ "errors": [],
+ "left_after": [],
+ "mode": "applied",
+ "patch": "kz-006-hard-seed-article",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "hard-seed-germination-ph",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "lets you read your seed lot correctly and decide whether to scarify before sowing."
+   ],
+   "n": 1,
+   "near": "ct, but it means germination can be slow and staggered. Understanding hard seed lets you read your seed lot correctly and decide whether to scarify before sowing.</p>\n<h2>What is hard seed, and why does it exist?</h2>\n<p>Hard seed is seed tha",
+   "note": false,
+   "rule": "hs-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "hard-seed-germination-ph",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "What is scarification, and when should I use it?"
+   ],
+   "n": 1,
+   "near": "s help waking the hard fraction; the second is genuinely lower quality.</p>\n<h2>What is scarification, and when should I use it?</h2>\n<p>Scarification is breaking or weakening the hard seed coat before sowing",
+   "note": false,
+   "rule": "hs-b-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "hard-seed-germination-ph",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Decide whether you need fast, uniform cover (favoring scarified seed) or can accept stagge"
+   ],
+   "n": 1,
+   "near": " as dormant-but-viable, not dead, when reported alongside germination.</li>\n<li>Decide whether you need fast, uniform cover (favoring scarified seed) or can accept staggered emergence.</li>\n<li>Adjust seeding rate and expectations for the early flush, knowing more",
+   "note": false,
+   "rule": "hs-d-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "hard-seed-germination-ph",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    " so you can plan establishment and decide on scarification."
+   ],
+   "n": 1,
+   "near": "TA and AOSA methods, with germination and hard-seed results available on request so you can plan establishment and decide on scarification. To discuss a lot for your block, <a href=\"/pages/contact\">request a quote</a> o",
+   "note": false,
+   "rule": "hs-f-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "hard-seed-germination-ph",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<p>Use scarification when you need fast, even establishment, on a replant block that must "
+   ],
+   "n": 1,
+   "near": " (Mullik et al. 2026) gave the best germination of the treatments compared.</p>\n<p>Use scarification when you need fast, even establishment, on a replant block that must be covered before the rains move soil, for example, or where a slow trickle of seedlings would let weeds win the interrow. For long-term covers where staggered germination is acceptable, you may choose to let nature break the coats over time. Match the decision to how quickly you need full ground cover.</p>\n<h2>Practical takeaways for buyers</h2>\n<ul>\n<li>Ask for both the germination p",
+   "note": false,
+   "rule": "hs-c-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "hard-seed-germination-ph",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<p>Scarify when you need fast, uniform establishment, such as on a replant block that must"
+   ],
+   "n": 1,
+   "near": "nd break down naturally.</p>\n<h3>Should I scarify my seed before planting?</h3>\n<p>Scarify when you need fast, uniform establishment, such as on a replant block that must be covered quickly or where weeds would otherwise take the interrow. If staggered germination is acceptable for a long-term cover, you can let the coats break down naturally instead. Match the choice to how fast you need full cover.</p>\n<h2>Get seed lots you can plan around</h2>\n<p>We supply <a href=\"/collections/c",
+   "note": false,
+   "rule": "hs-e-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "hard-seed-germination-ph",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "basahin nang tama ang iyong buto at magpasya kung kailangan mo itong i-scarify bago itanim"
+   ],
+   "n": 1,
+   "near": "l at paunti-unti. Ang pag-unawa sa matigas na buto ay nagbibigay-daan sa iyo na basahin nang tama ang iyong buto at magpasya kung kailangan mo itong i-scarify bago itanim.</p>\n<h2>Ano ang matigas na buto, at bakit ito umiiral?</h2>\n<p>Ang matigas na b",
+   "note": false,
+   "rule": "hs-a-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "hard-seed-germination-ph",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Ano ang scarification, at kailan ko ito gagamitin?"
+   ],
+   "n": 1,
+   "near": "ng matigas na bahagi; ang pangalawa ay tunay na mas mababa ang kalidad.</p>\n<h2>Ano ang scarification, at kailan ko ito gagamitin?</h2>\n<p>Ang scarification ay ang pagbasag o pagpapahina ng matigas na balat ng ",
+   "note": false,
+   "rule": "hs-b-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "hard-seed-germination-ph",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Magpasya kung kailangan mo ng mabilis, pantay na takip (pabor sa na-scarify na buto) o kun"
+   ],
+   "n": 1,
+   "near": "tulog-ngunit-nabubuhay, hindi patay, kapag naiulat kasama ng pagtubo.</li>\n\n<li>Magpasya kung kailangan mo ng mabilis, pantay na takip (pabor sa na-scarify na buto) o kung maaari kang tumanggap ng paunti-unting paglitaw.</li>\n\n<li>I-adjust ang dami ng pagtatanim at ang mga inaasahan para sa maagang ",
+   "note": false,
+   "rule": "hs-d-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "hard-seed-germination-ph",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    " upang maplano mo ang pagtatatag at makapagpasya sa scarification."
+   ],
+   "n": 1,
+   "near": "OSA, at makukuha kapag hiniling ang mga resulta ng pagtubo at ng matigas na buto upang maplano mo ang pagtatatag at makapagpasya sa scarification. Upang talakayin ang isang lote para sa iyong bloke, <a href=\"/fil/pages/contact",
+   "note": false,
+   "rule": "hs-f-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "hard-seed-germination-ph",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<p>Gumamit ng scarification kapag kailangan mo ng mabilis, pantay na pagtatatag, sa isang "
+   ],
+   "n": 1,
+   "near": ") ang nagbigay ng pinakamahusay na pagtubo sa mga paggamot na pinaghambing.</p>\n<p>Gumamit ng scarification kapag kailangan mo ng mabilis, pantay na pagtatatag, sa isang replant block na kailangang takpan bago ilipat ng ulan ang lupa, halimbawa, o kung saan ang mabagal na pagdami ng mga punla ay hahayaan ang mga damo na manalo sa interrow. Para sa pangmatagalang takip kung saan katanggap-tanggap ang paunti-unting pagtubo, maaari mong piliin na hayaan ang kalikasan na basagin ang mga balat sa paglipas ng panahon. Itugma ang desisyon sa kung gaano kabilis mo kailangan ang kumpletong takip sa lupa.</p>\n<h2>Praktikal na mga kasanayan para sa mga mamimili</h2>\n<ul>\n\n<li>Humingi ng p",
+   "note": false,
+   "rule": "hs-c-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "hard-seed-germination-ph",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<p>I-scarify kapag kailangan mo ng mabilis, pantay na pagtatatag, tulad ng sa isang replan"
+   ],
+   "n": 1,
+   "near": "l na nasisira.</p>\n<h3>Dapat ko bang i-scarify ang aking buto bago itanim?</h3>\n<p>I-scarify kapag kailangan mo ng mabilis, pantay na pagtatatag, tulad ng sa isang replant block na kailangang mabilis na takpan o kung saan ang mga damo ay makakakuha ng interrow. Kung katanggap-tanggap ang paunti-unting pagtubo para sa pangmatagalang takip, maaari mong hayaan ang mga balat na masira nang natural sa halip. Itugma ang pagpipilian sa kung gaano kabilis mo kailangan ang kumpletong takip.</p>\n<h2>Kumuha ng mga buto na maaari mong planuhin</h2>\n<p>Nagsusuplay kami ng <a h",
+   "note": false,
+   "rule": "hs-e-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "hard-seed-germination-ph",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "interpretar correctamente su lote de semilla y decidir si conviene escarificar antes de se"
+   ],
+   "n": 1,
+   "near": "a germinación puede ser lenta y escalonada. Entender la semilla dura le permite interpretar correctamente su lote de semilla y decidir si conviene escarificar antes de sembrar.</p>\n<h2>¿Qué es la semilla dura y por qué existe?</h2>\n<p>La semilla dura es se",
+   "note": false,
+   "rule": "hs-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "hard-seed-germination-ph",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "¿Qué es la escarificación y cuándo debo usarla?"
+   ],
+   "n": 1,
+   "near": "a despertar la fracción dura; el segundo es realmente de menor calidad.</p>\n<h2>¿Qué es la escarificación y cuándo debo usarla?</h2>\n<p>La escarificación consiste en romper o debilitar la cubierta dura de la",
+   "note": false,
+   "rule": "hs-b-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "hard-seed-germination-ph",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Decida si necesita una cobertura rápida y uniforme (lo que favorece la semilla escarificad"
+   ],
+   "n": 1,
+   "near": "ia pero viable, no muerta, cuando se informa junto con la germinación.</li>\n<li>Decida si necesita una cobertura rápida y uniforme (lo que favorece la semilla escarificada) o si puede aceptar una emergencia escalonada.</li>\n<li>Ajuste la dosis de siembra y las expectativas para la primera oleada, ",
+   "note": false,
+   "rule": "hs-d-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "hard-seed-germination-ph",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " para que usted pueda planificar el establecimiento y decidir sobre la escarificación."
+   ],
+   "n": 1,
+   "near": "STA y AOSA, con resultados de germinación y de semilla dura disponibles a pedido para que usted pueda planificar el establecimiento y decidir sobre la escarificación. Para conversar sobre un lote para su terreno, <a href=\"/es/pages/contact\">solic",
+   "note": false,
+   "rule": "hs-f-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "hard-seed-germination-ph",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<p>Use la escarificación cuando necesite un establecimiento rápido y parejo, por ejemplo e"
+   ],
+   "n": 1,
+   "near": "ik et al. 2026) dio la mejor germinación entre los tratamientos comparados.</p>\n<p>Use la escarificación cuando necesite un establecimiento rápido y parejo, por ejemplo en un lote de renovación que debe quedar cubierto antes de que las lluvias muevan el suelo, o donde un goteo lento de plántulas dejaría que las malezas ganen la entrelínea. En coberturas de largo plazo donde la germinación escalonada es aceptable, puede optar por dejar que la naturaleza rompa las cubiertas con el tiempo. Ajuste la decisión a la rapidez con que necesita una cobertura completa del suelo.</p>\n<h2>Conclusiones prácticas para compradores</h2>\n<ul>\n<li>Pida tanto el porcent",
+   "note": false,
+   "rule": "hs-c-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "hard-seed-germination-ph",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<p>Escarifique cuando necesite un establecimiento rápido y uniforme, como en un lote de re"
+   ],
+   "n": 1,
+   "near": "n de forma natural.</p>\n<h3>¿Debo escarificar mi semilla antes de sembrar?</h3>\n<p>Escarifique cuando necesite un establecimiento rápido y uniforme, como en un lote de renovación que debe cubrirse pronto o donde las malezas de otro modo tomarían la entrelínea. Si la germinación escalonada es aceptable para una cobertura de largo plazo, puede dejar que las cubiertas se degraden de forma natural. Ajuste la elección a la rapidez con que necesita una cobertura completa.</p>\n<h2>Obtenga lotes de semilla con los que pueda planificar</h2>\n<p>Suministramos",
+   "note": false,
+   "rule": "hs-e-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "hard-seed-germination-ph",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "membaca lot benih dengan benar dan memutuskan apakah perlu melakukan skarifikasi sebelum t"
+   ],
+   "n": 1,
+   "near": "perkecambahan bisa lambat dan bertahap. Memahami benih keras membuat Anda dapat membaca lot benih dengan benar dan memutuskan apakah perlu melakukan skarifikasi sebelum tanam.</p>\n<h2>Apa itu benih keras, dan mengapa ada?</h2>\n<p>Benih keras adalah benih ",
+   "note": false,
+   "rule": "hs-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "hard-seed-germination-ph",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Apa itu skarifikasi, dan kapan sebaiknya saya menggunakannya?"
+   ],
+   "n": 1,
+   "near": " membangunkan bagian yang keras; lot kedua memang bermutu lebih rendah.</p>\n<h2>Apa itu skarifikasi, dan kapan sebaiknya saya menggunakannya?</h2>\n<p>Skarifikasi adalah memecah atau melemahkan kulit benih yang keras sebel",
+   "note": false,
+   "rule": "hs-b-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "hard-seed-germination-ph",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Putuskan apakah Anda membutuhkan penutup tanah yang cepat dan seragam (yang lebih cocok de"
+   ],
+   "n": 1,
+   "near": "rman tetapi viabel, bukan mati, bila dilaporkan bersama daya kecambah.</li>\n<li>Putuskan apakah Anda membutuhkan penutup tanah yang cepat dan seragam (yang lebih cocok dengan benih yang diskarifikasi) atau dapat menerima kemunculan bertahap.</li>\n<li>Sesuaikan dosis benih dan harapan untuk gelombang awal, dengan mengeta",
+   "note": false,
+   "rule": "hs-d-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "hard-seed-germination-ph",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " agar Anda dapat merencanakan penanaman dan memutuskan soal skarifikasi."
+   ],
+   "n": 1,
+   "near": "an AOSA, dengan hasil uji daya kecambah dan benih keras tersedia atas permintaan agar Anda dapat merencanakan penanaman dan memutuskan soal skarifikasi. Untuk membahas lot bagi blok Anda, <a href=\"/id/pages/contact\">minta penawaran<",
+   "note": false,
+   "rule": "hs-f-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "hard-seed-germination-ph",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<p>Gunakan skarifikasi ketika Anda membutuhkan pertumbuhan awal yang cepat dan merata, mis"
+   ],
+   "n": 1,
+   "near": "26) memberikan perkecambahan terbaik di antara perlakuan yang dibandingkan.</p>\n<p>Gunakan skarifikasi ketika Anda membutuhkan pertumbuhan awal yang cepat dan merata, misalnya di blok tanam ulang yang harus tertutup sebelum hujan menghanyutkan tanah, atau di tempat kemunculan kecambah yang lambat sedikit demi sedikit akan membuat gulma menguasai gawangan. Untuk penutup tanah jangka panjang yang dapat menerima perkecambahan bertahap, Anda dapat memilih membiarkan alam merusak kulit benih seiring waktu. Sesuaikan keputusan dengan seberapa cepat Anda membutuhkan penutupan tanah yang penuh.</p>\n<h2>Hal praktis yang perlu dicatat pembeli</h2>\n<ul>\n<li>Mintalah persentase da",
+   "note": false,
+   "rule": "hs-c-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "hard-seed-germination-ph",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<p>Lakukan skarifikasi ketika Anda membutuhkan pertumbuhan awal yang cepat dan seragam, mi"
+   ],
+   "n": 1,
+   "near": "</p>\n<h3>Apakah saya perlu melakukan skarifikasi pada benih sebelum tanam?</h3>\n<p>Lakukan skarifikasi ketika Anda membutuhkan pertumbuhan awal yang cepat dan seragam, misalnya di blok tanam ulang yang harus segera tertutup atau di tempat gulma jika tidak akan menguasai gawangan. Jika perkecambahan bertahap dapat diterima untuk penutup tanah jangka panjang, Anda dapat membiarkan kulit benih rusak secara alami. Sesuaikan pilihan dengan seberapa cepat Anda membutuhkan penutupan penuh.</p>\n<h2>Dapatkan lot benih yang dapat Anda jadikan dasar perencanaan</h2>\n<p>Kami m",
+   "note": false,
+   "rule": "hs-e-id",
+   "type": "article"
+  }
+ ],
+ "saved": 4,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "kudzu",
+ "tally": {
+  "hs-a-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hs-a-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hs-a-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hs-a-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hs-b-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hs-b-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hs-b-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hs-b-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hs-c-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hs-c-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hs-c-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hs-c-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hs-d-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hs-d-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hs-d-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hs-d-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hs-e-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hs-e-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hs-e-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hs-e-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hs-f-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hs-f-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hs-f-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hs-f-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
