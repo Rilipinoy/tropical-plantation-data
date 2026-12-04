@@ -1,0 +1,151 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "patch": "cs-000-probe",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "legume-green-manure-before-rice-rotation",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "15.7"
+   ],
+   "n": 4,
+   "near": "tions found that placing a legume in the rotation raised the next rice yield by 15.7 percent on average against a non-legume control, with a median gain of 8.8 perc",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "by hand",
+   "handle": "legume-green-manure-before-rice-rotation",
+   "key": "summary_html",
+   "locale": "en",
+   "matched": [
+    "15.7"
+   ],
+   "n": 1,
+   "near": "A legume grown and incorporated before rice raised the following rice yield by 15.7 percent on average (median 8.8 percent) in a global meta-analysis, with the lar",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-green-manure-before-rice-rotation",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "15.7"
+   ],
+   "n": 4,
+   "near": "kkan kekacang dalam giliran tanaman meningkatkan hasil padi seterusnya sebanyak 15.7 peratus secara purata berbanding kawalan tanpa kekacang, dengan nilai median 8.",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-green-manure-before-rice-rotation",
+   "key": "summary_html",
+   "locale": "ms",
+   "matched": [
+    "15.7"
+   ],
+   "n": 1,
+   "near": "ditanam dan dibenamkan sebelum padi meningkatkan hasil padi seterusnya sebanyak 15.7 peratus secara purata (median 8.8 peratus) dalam satu meta-analisis global, den",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-green-manure-before-rice-rotation",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "15,7"
+   ],
+   "n": 4,
+   "near": "ahwa memasukkan legum dalam rotasi meningkatkan hasil padi berikutnya rata-rata 15,7 persen dibandingkan kontrol tanpa legum, dengan nilai median 8,8 persen, dari 1",
+   "note": false,
+   "rule": "probe-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-green-manure-before-rice-rotation",
+   "key": "summary_html",
+   "locale": "id",
+   "matched": [
+    "15,7"
+   ],
+   "n": 1,
+   "near": "itanam dan dibenamkan sebelum padi meningkatkan hasil padi berikutnya rata-rata 15,7 persen (median 8,8 persen) dalam sebuah meta-analisis global, dengan kenaikan t",
+   "note": false,
+   "rule": "probe-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-green-manure-before-rice-rotation",
+   "key": "summary_html",
+   "locale": "es",
+   "matched": [
+    "15.7"
+   ],
+   "n": 1,
+   "near": " e incorporada antes del arroz aumentó el rendimiento del arroz siguiente en un 15.7 por ciento en promedio (mediana del 8.8 por ciento) en un metaanálisis mundial,",
+   "note": false,
+   "rule": "probe-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-green-manure-before-rice-rotation",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "15.7"
+   ],
+   "n": 4,
+   "near": " una leguminosa en la rotación aumentó el rendimiento del arroz siguiente en un 15.7 por ciento en promedio frente a un testigo sin leguminosa, con una ganancia med",
+   "note": false,
+   "rule": "probe-es",
+   "type": "article"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "probe-en | en | article | by hand": {
+   "matches": 1,
+   "records": 1
+  },
+  "probe-en | en | article | change": {
+   "matches": 4,
+   "records": 1
+  },
+  "probe-es | es | article | change": {
+   "matches": 5,
+   "records": 2
+  },
+  "probe-id | id | article | change": {
+   "matches": 5,
+   "records": 2
+  },
+  "probe-ms | ms | article | change": {
+   "matches": 5,
+   "records": 2
+  }
+ }
+}
