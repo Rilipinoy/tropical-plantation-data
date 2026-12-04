@@ -6,14 +6,2411 @@
  "rows": [
   {
    "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "rhizobium"
+   ],
+   "n": 1,
+   "near": "style=\"margin: 0;\"><strong>Seed Activator</strong>: a germination enhancer with rhizobium bacteria for improved crop establishment. <strong>CSB Organico</strong>: a slow",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "rhizobium"
+   ],
+   "n": 1,
+   "near": "in: 0;\"><strong>Seed Activator</strong>: peningkat perkecambahan dengan bakteri rhizobium untuk peningkatan penanaman tanaman. <strong>CSB Organico</strong>: pupuk organ",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "terms-of-service",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "scarif"
+   ],
+   "n": 1,
+   "near": "n the field. Field results depend on storage after delivery, seed treatment and scarification, sowing method and depth, soil moisture, temperature, shade, pests and l",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Rhizobium",
+    "Scarif",
+    "scarif"
+   ],
+   "n": 5,
+   "near": "h mean germination time of 4.25 days.</p>\n<p>Mucuna bracteata seed we supply is scarified before dispatch, and buyers do not need to scarify any cover crop seed suppl",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 2,
+   "near": "ha</span>, yang disebut oleh MPOB sebagai LCC konvensional, dengan 5 g inokulan Rhizobium (strain RRI) bagi setiap kg benih. Itu ialah apa yang digunakan dalam satu perc",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 2,
+   "near": "8 kg/ha</span>, yang disebut MPOB sebagai LCC konvensional, dengan 5 g inokulan Rhizobium (strain RRI) per kg benih. Itu adalah apa yang dipakai dalam satu uji di lahan ",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium",
+    "scarif"
+   ],
+   "n": 8,
+   "near": "al 8 kg/ha</span>, que el MPOB llama LCC convencional, con 5 g de inoculante de Rhizobium (cepa RRI) por kg de semilla. Eso es lo que usó un ensayo en turba, no una reco",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "advanced-cover-crop-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "drought toleran"
+   ],
+   "n": 1,
+   "near": "ed, shade tolerance, nitrogen fixation capacity, erosion control effectiveness, drought tolerance, waterlogging tolerance, and biomass production. When you enter your site con",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "advanced-cover-crop-calculator",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "ual 1 rawatan C2) menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) bagi setiap kg benih; MPOB tidak menyatakan sama ada jumlah itu ba",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "advanced-cover-crop-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "l 1 perlakuan C2) menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) per kg benih; MPOB tidak menyebutkan apakah total tersebut per hek",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "advanced-cover-crop-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": " 1 treatment C2) utilizó PJ 4 + CP 3 + CC 1 = 8 kg/ha, con 5 g de inoculante de Rhizobium (cepa RRI) por kg de semilla; el MPOB no indica si ese total era por hectárea b",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "e-catalogue",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "drought toleran"
+   ],
+   "n": 1,
+   "near": "opogonium caeruleum and Mucuna bracteata. Seeding rate, growth habit, shade and drought tolerance, nitrogen fixation and establishment time, with a side-by-side comparison of ",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-oil-palm-southeast-asia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Up to 250"
+   ],
+   "n": 1,
+   "near": "td>\n<td>10 kg/ha sown alone (Chemiseed recommendation, 2026 catalogue)</td>\n<td>Up to 250, accumulated in above-ground biomass in one trial under young rubber, NE Thaila",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-oil-palm-southeast-asia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 2,
+   "near": "rawatan C2) menggunakan PJ 4 : CP 3 : CC 1, jumlah 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) bagi setiap kg benih; MPOB tidak menyatakan sama ada jumlah itu ba",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-oil-palm-southeast-asia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 2,
+   "near": " 1 perlakuan C2) memakai PJ 4 : CP 3 : CC 1, total 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) per kg benih; MPOB tidak menyatakan apakah total tersebut per hekt",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-oil-palm-southeast-asia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 2,
+   "near": "amiento C2) utilizó PJ 4 : CP 3 : CC 1, total 8 kg/ha, con 5 g de inoculante de Rhizobium (cepa RRI) por kg de semilla; el MPOB no indica si el total es por hectárea bru",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Drought Toleran",
+    "Up to 250",
+    "drought toleran"
+   ],
+   "n": 4,
+   "near": "ne</td>\n</tr>\n<tr>\n<td><strong>Annual N measured (kg N/ha/yr)</strong></td>\n<td>Up to 250, accumulated in above-ground biomass in one trial under young rubber, NE Thaila",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "= 8 kg/ha, yang disebut oleh MPOB sebagai LCC konvensional, dengan 5 g inokulan Rhizobium (strain RRI) bagi setiap kg benih; MPOB tidak menyatakan sama ada 8 kg/ha itu b",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "CC 1 = 8 kg/ha, yang disebut MPOB sebagai LCC konvensional, dengan 5 g inokulan Rhizobium (strain RRI) per kg benih; MPOB tidak menyatakan apakah 8 kg/ha itu per hektar ",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "1 = 8 kg/ha, lo que el MPOB denomina LCC convencional, con 5 g de inoculante de Rhizobium (cepa RRI) por kg de semilla; el MPOB no indica si los 8 kg/ha son por hectárea",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "scarif"
+   ],
+   "n": 1,
+   "near": "where the species is listed as Neustanthus phaseoloides); buyers do not need to scarify seed we supply, and the seed is soaked in warm water before sowing. This rate ",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": " rawatan C2 menggunakan PJ 4 : CP 3 : CC 1, jumlah 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) bagi setiap kg benih; itu ialah rekod percubaan, bukan cadangan. K",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "l 1 perlakuan C2 memakai PJ 4 : CP 3 : CC 1, total 8 kg/ha, dengan 5 g inokulan Rhizobium (galur RRI) per kg benih; itu catatan uji, bukan rekomendasi. Jumlah untuk loka",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium",
+    "scarif"
+   ],
+   "n": 2,
+   "near": "nde la especie figura como Neustanthus phaseoloides); el comprador no necesita escarificar la semilla que suministramos, y la semilla se remoja en agua tibia antes de",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-supplier-southeast-asia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Fast-growing",
+    "rhizobium"
+   ],
+   "n": 2,
+   "near": "d>\n</tr>\n<tr>\n<td><strong>Calopogonium mucunoides</strong></td>\n<td>CM</td>\n<td>Fast-growing pioneer legume, 10 kg/ha sown alone; usually sown in a mixture, with the quanti",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-supplier-southeast-asia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "ual 1 rawatan C2) menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) bagi setiap kg benih.</p>\n<h2 class=\"section-title\">Kawasan bekala",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-supplier-southeast-asia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "l 1 perlakuan C2) menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) per kg benih.</p>\n<h2 class=\"section-title\">Wilayah pasokan</h2>\n<",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-supplier-southeast-asia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": " tratamiento C2) utilizó PJ 4 + CP 3 + CC 1 = 8 kg/ha, con 5 g de inoculante de Rhizobium (cepa RRI) por kg de semilla.</p>\n<h2 class=\"section-title\">Dónde suministramos",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Up to 250"
+   ],
+   "n": 1,
+   "near": "e tolerance</th>\n</tr></thead>\n<tbody>\n<tr>\n<td>Pueraria javanica (PJ)</td>\n<td>Up to 250, accumulated in above-ground biomass over four years in one trial under young r",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "ual 1 rawatan C2, menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) bagi setiap kg benih; itu ialah apa yang digunakan dalam ujian gam",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "Tabel 1 perlakuan C2, memakai PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) per kg benih; itu adalah yang dipakai dalam uji tersebut, bukan ta",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "2 de la Tabla 1, utilizó PJ 4 + CP 3 + CC 1 = 8 kg/ha, con 5 g de inoculante de Rhizobium (cepa RRI) por kg de semilla; eso es lo que se utilizó en ese ensayo en turba, ",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Fast-growing"
+   ],
+   "n": 1,
+   "near": " nitrogen fixation; erosion control; weed suppression\n- Growth characteristics: Fast-growing vigorous climber; thins as the canopy closes\n- Recommended seeding rate (sown a",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "3 + CC 1 = 8 kg/ha, yang disebut oleh MPOB sebagai LCC konvensional, dengan 5 g Rhizobium (strain RRI) bagi setiap kg benih. Sumber itu tidak menyatakan sama ada 8 kg/ha",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "+ CP 3 + CC 1 = 8 kg/ha, yang disebut MPOB sebagai LCC konvensional, dengan 5 g Rhizobium (strain RRI) per kg benih. Sumber tersebut tidak menyatakan apakah 8 kg/ha adal",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "zó PJ 4 + CP 3 + CC 1 = 8 kg/ha, que MPOB denomina LCC convencional, con 5 g de Rhizobium (cepa RRI) por kg de semilla. La fuente no indica si 8 kg/ha es una cifra por h",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Drought toleran",
+    "Rhizobium",
+    "drought toleran"
+   ],
+   "n": 3,
+   "near": "esidues almost eliminated both (Perron et al. 2024)</td>\n</tr>\n<tr>\n<td><strong>Drought tolerance</strong></td>\n<td>Moderate to high once established; young seedlings need ade",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": " yang digunakan dalam ujian gambut itu, PJ 4 + CP 3 + CC 1 = 8 kg/ha dengan 5 g Rhizobium bagi setiap kg benih (rekod ujian, bukan cadangan)</li>\n<li>\n<strong>Samedani, ",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "ng digunakan dalam uji gambut tersebut, PJ 4 + CP 3 + CC 1 = 8 kg/ha dengan 5 g Rhizobium per kg benih (catatan uji, bukan rekomendasi)</li>\n<li>\n<strong>Samedani, B. et",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "de LCC que utilizó ese ensayo en turba, PJ 4 + CP 3 + CC 1 = 8 kg/ha con 5 g de Rhizobium por kg de semilla (un registro de ensayo, no una recomendación)</li>\n<li>\n<stro",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "1, 2012, rawatan C2) menggunakan PJ 4 : CP 3 : CC 1, jumlah 8 kg/ha, dengan 5 g Rhizobium (strain RRI) bagi setiap kg benih.</p>\n</div>\n<div class=\"cs-stage-card\">\n<h4>K",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": ", 2012, perlakuan C2) menggunakan PJ 4 : CP 3 : CC 1, total 8 kg/ha, dengan 5 g Rhizobium (strain RRI) per kg benih.</p>\n</div>\n<div class=\"cs-stage-card\">\n<h4>Kanopi mu",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "01, 2012, tratamiento C2) utilizó PJ 4 : CP 3 : CC 1, total 8 kg/ha, con 5 g de Rhizobium (cepa RRI) por kg de semilla.</p>\n</div>\n<div class=\"cs-stage-card\">\n<h4>Dosel ",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "fast-establishing"
+   ],
+   "n": 1,
+   "near": "m-1387940.jpg?v=1752388976\" alt=\"Calopogonium mucunoides (CM) cover crop seeds, fast-establishing legume for rubber inter-rows\" style=\"width:160px;height:auto;border-radius:8px;",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "scarif"
+   ],
+   "n": 2,
+   "near": "venly unless the seed coat has been treated. Mucuna bracteata seed we supply is scarified before dispatch, and buyers do not need to scarify any seed we supply.</figc",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "scarif"
+   ],
+   "n": 2,
+   "near": "bierta no ha sido tratada. La semilla de Mucuna bracteata que suministramos se escarifica antes del despacho, y el comprador no necesita escarificar ninguna semilla q",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Up to 250"
+   ],
+   "n": 1,
+   "near": " it is not broadcast.</td>\n</tr>\n      <tr>\n<td>Pueraria javanica (PJ)</td>\n<td>Up to 250, accumulated in above-ground biomass in one trial under young rubber in northea",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "drought toleran"
+   ],
+   "n": 1,
+   "near": "il-loss reduction.</li>\n<li>\n<strong>Calopogonium caeruleum (CC):</strong> more drought tolerant and persistent, suited to slopes and longer-term cover under maturing canopies",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-cover-crop-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Rhizobium",
+    "drought toleran",
+    "scarif"
+   ],
+   "n": 4,
+   "near": "C) in plantation systems. It is valued for fast, vigorous growth, deep rooting, drought tolerance, and the ability to form a thick living mulch between young trees. In associa",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-cover-crop-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium",
+    "scarif"
+   ],
+   "n": 3,
+   "near": "li>\n<strong>Prepare la semilla.</strong> La semilla de MB que suministramos se escarifica antes del despacho, por lo que el comprador no necesita escarificarla. Remoj",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "</strong>, yang disebut oleh MPOB sebagai LCC konvensional, dengan 5 g inokulan Rhizobium (strain RRI) bagi setiap kg benih. Itu ialah apa yang digunakan dalam ujian gam",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "kg/ha</strong>, yang disebut MPOB sebagai LCC konvensional, dengan 5 g inokulan Rhizobium (strain RRI) per kg benih. Itu adalah yang dipakai dalam uji gambut tersebut, b",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "ha</strong>, lo que el MPOB denomina LCC convencional, con 5 g de inoculante de Rhizobium (cepa RRI) por kg de semilla. Eso es lo que usó ese ensayo en turba, no una dos",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "scarif"
+   ],
+   "n": 2,
+   "near": "the quotation. Soak the seed in warm water before sowing; buyers do not need to scarify seed we supply.</li>\n<li>\n<strong>Best for:</strong> maturing and mature oil p",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "scarif"
+   ],
+   "n": 2,
+   "near": "ón. Remoje la semilla en agua tibia antes de sembrar; el comprador no necesita escarificar la semilla que suministramos.</li>\n<li>\n<strong>Ideal para:</strong> palma ",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cover-crop-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "fast-establishing",
+    "fast-growing",
+    "scarif"
+   ],
+   "n": 8,
+   "near": "pify.com/s/files/1/0015/5992/0727/files/cm-01.jpg\" alt=\"Calopogonium mucunoides fast-establishing pioneer cover crop\" style=\"width:100%;height:auto;border-radius:8px;\"></figure>",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cover-crop-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium",
+    "fast-establishing"
+   ],
+   "n": 3,
+   "near": " CM: campuran itu ialah PJ 4 : CP 3 : CC 1, jumlah 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) bagi setiap kg benih.</li>\n<li>\n<strong>Semai awal.</strong> Tubuh",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cover-crop-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium",
+    "fast-establishing"
+   ],
+   "n": 3,
+   "near": " CM: campuran itu adalah PJ 4 : CP 3 : CC 1, total 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) per kg benih.</li>\n<li>\n<strong>Tanam lebih awal.</strong> Tanam s",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cover-crop-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium",
+    "scarif"
+   ],
+   "n": 2,
+   "near": "ng> Remoje la semilla en agua tibia antes de sembrar. El comprador no necesita escarificar la semilla que suministramos.</li>\n<li>\n<strong>Siembre en surcos o en hoyo",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "scarif"
+   ],
+   "n": 1,
+   "near": "seed.</strong> Soak the seed in warm water before sowing. Buyers do not need to scarify seed we supply.</li>\n<li>\n<strong>Sow in drills or in holes.</strong> Broadcas",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "= 8 kg/ha, yang disebut oleh MPOB sebagai LCC konvensional, dengan 5 g inokulan Rhizobium (strain RRI) bagi setiap kg benih. Itu ialah apa yang digunakan dalam satu perc",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "um 1 = 8 kg/ha, yang disebut MPOB sebagai LCC konvensional, dengan 5 g inokulan Rhizobium (strain RRI) per kg benih. Itu adalah takaran yang dipakai dalam satu uji di la",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium",
+    "scarif"
+   ],
+   "n": 2,
+   "near": "1 = 8 kg/ha, lo que el MPOB denomina LCC convencional, con 5 g de inoculante de Rhizobium (cepa RRI) por kg de semilla. Eso es lo que usó un ensayo en turba, no una dosi",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-indonesian-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "June 2012, Table 1 treatment C2) used PJ 4 + CP 3 + CC 1 = 8 kg/ha, with 5 g of Rhizobium inoculant (RRI strain) per kg of seed.</p>\n<p><img src=\"https://cdn.shopify.com",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-indonesian-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "ual 1 rawatan C2) menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) bagi setiap kg benih.</p>\n<p><img src=\"https://cdn.shopify.com/s/f",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-indonesian-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "l 1 perlakuan C2) menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) per kg benih.</p>\n<p><img src=\"https://cdn.shopify.com/s/files/1/0",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-indonesian-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": " tratamiento C2) utilizó PJ 4 + CP 3 + CC 1 = 8 kg/ha, con 5 g de inoculante de Rhizobium (cepa RRI) por kg de semilla.</p>\n<p><img src=\"https://cdn.shopify.com/s/files/",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-kalimantan-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "June 2012, Table 1 treatment C2) used PJ 4 + CP 3 + CC 1 = 8 kg/ha, with 5 g of Rhizobium inoculant (RRI strain) per kg of seed.</p>\n<p><img src=\"https://cdn.shopify.com",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-kalimantan-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "ual 1 rawatan C2) menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) bagi setiap kg benih.</p>\n<p><img src=\"https://cdn.shopify.com/s/f",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-kalimantan-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "l 1 perlakuan C2) menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) per kg benih.</p>\n<p><img src=\"https://cdn.shopify.com/s/files/1/0",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-kalimantan-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": " tratamiento C2) utilizó PJ 4 + CP 3 + CC 1 = 8 kg/ha, con 5 g de inoculante de Rhizobium (cepa RRI) por kg de semilla.</p>\n<p><img src=\"https://cdn.shopify.com/s/files/",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-indonesian-rubber",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "ual 1 rawatan C2, menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) bagi setiap kg benih; itu ialah apa yang digunakan dalam ujian gam",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-indonesian-rubber",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "Tabel 1 perlakuan C2, memakai PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) per kg benih; itu adalah yang dipakai dalam uji gambut tersebut, b",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-indonesian-rubber",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": " tratamiento C2, utilizó PJ 4 + CP 3 + CC 1 = 8 kg/ha, con 5 g de inoculante de Rhizobium (cepa RRI) por kg de semilla; es lo que utilizó ese ensayo en turba, no una dos",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sabah-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": " (MPOB TT No. 501, treatment C2) used PJ 4 + CP 3 + CC 1 = 8 kg/ha, with 5 g of Rhizobium inoculant per kg of seed.</p>\n<h2>The Role of SoilBoost EA on Acidic Soils</h2>",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sabah-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": " 501, rawatan C2) menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium bagi setiap kg benih.</p>\n<h2>Peranan SoilBoost EA di Tanah Berasid</h2>\n<p>Soi",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sabah-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "01, perlakuan C2) menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium per kg benih.</p>\n<h2>Peran SoilBoost EA pada Tanah Masam</h2>\n<p>SoilBoost EA ",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sabah-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": " tratamiento C2) utilizó PJ 4 + CP 3 + CC 1 = 8 kg/ha, con 5 g de inoculante de Rhizobium por kg de semilla.</p>\n<h2>El papel de SoilBoost EA en suelos ácidos</h2>\n<p>So",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sarawak-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": " (MPOB TT No. 501, treatment C2) used PJ 4 + CP 3 + CC 1 = 8 kg/ha, with 5 g of Rhizobium inoculant per kg of seed.</p>\n<h2>The Role of SoilBoost EA for Soil Condition a",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sarawak-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": " 501, rawatan C2) menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium bagi setiap kg benih.</p>\n<h2>Peranan SoilBoost EA untuk Keadaan dan Struktur T",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sarawak-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "01, perlakuan C2) menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium per kg benih.</p>\n<h2>Peran SoilBoost EA untuk Kondisi dan Struktur Tanah</h2>\n",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sarawak-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": " tratamiento C2) utilizó PJ 4 + CP 3 + CC 1 = 8 kg/ha, con 5 g de inoculante de Rhizobium por kg de semilla.</p>\n<h2>El papel de SoilBoost EA en la condición y la estruc",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-oil-palm-replanting-malaysia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "ual 1 rawatan C2) menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) bagi setiap kg benih; MPOB tidak menyatakan sama ada jumlah itu ba",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-oil-palm-replanting-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "l 1 perlakuan C2) menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) per kg benih; MPOB tidak menyebutkan apakah total tersebut per hek",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-oil-palm-replanting-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": " tratamiento C2) utilizó PJ 4 + CP 3 + CC 1 = 8 kg/ha, con 5 g de inoculante de Rhizobium (cepa RRI) por kg de semilla; el MPOB no indica si el total es por hectárea bru",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "ual 1 rawatan C2) menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) bagi setiap kg benih; MPOB tidak menyatakan sama ada jumlah itu ba",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "l 1 perlakuan C2) menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) per kg benih; MPOB tidak menyatakan apakah total tersebut per hekt",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": " tratamiento C2) utilizó PJ 4 + CP 3 + CC 1 = 8 kg/ha, con 5 g de inoculante de Rhizobium (cepa RRI) por kg de semilla; el MPOB no indica si el total es por hectárea bru",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-oil-palm-replanting-indonesia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "rawatan C2) menggunakan PJ 4 : CP 3 : CC 1, jumlah 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) bagi setiap kg benih.</p>\n<p><img src=\"https://cdn.shopify.com/s/f",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-oil-palm-replanting-indonesia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "erlakuan C2) menggunakan PJ 4 : CP 3 : CC 1, total 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) per kg benih.</p>\n<p><img src=\"https://cdn.shopify.com/s/files/1/0",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-oil-palm-replanting-indonesia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "ento C2) utilizó PJ 4 : CP 3 : CC 1, en total 8 kg/ha, con 5 g de inoculante de Rhizobium (cepa RRI) por kg de semilla.</p>\n<p><img src=\"https://cdn.shopify.com/s/files/",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-cover-crop-supply-indonesia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "ual 1 rawatan C2) menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) bagi setiap kg benih; MPOB tidak menyatakan sama ada jumlah itu ba",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-cover-crop-supply-indonesia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "l 1 perlakuan C2) menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) per kg benih; MPOB tidak menyatakan apakah total tersebut per hekt",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-cover-crop-supply-indonesia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": " tratamiento C2) utilizó PJ 4 + CP 3 + CC 1 = 8 kg/ha, con 5 g de inoculante de Rhizobium (cepa RRI) por kg de semilla; el MPOB no indica si ese total era por hectárea b",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "e record, MPOB's trial on deep peat used PJ 4 + CP 3 + CC 1 = 8 kg/ha, with 5 g Rhizobium inoculant per kg of seed (MPOB TT No. 501).</td>\n<td>Set on the quotation</td>\n",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "anah gambut dalam menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium bagi setiap kg benih (MPOB TT No. 501).</td><td>Ditetapkan dalam sebut harga</t",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "B di gambut dalam menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium per kg benih (MPOB TT No. 501).</td><td>Ditetapkan dalam penawaran</td></tr></t",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "n turba profunda utilizó PJ 4 + CP 3 + CC 1 = 8 kg/ha, con 5 g de inoculante de Rhizobium por kg de semilla (MPOB TT No. 501).</td>\n<td>Se fija en la cotización</td>\n</t",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-cocoa-west-africa",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "n, J.B. and Pudjiono, J. (2006). Intensity of ground cover crop Arachis pintoi, Rhizobium inoculation and phosphorus application and their effects on field growth and nu",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-cocoa-west-africa",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "n, J.B. and Pudjiono, J. (2006). Intensity of ground cover crop Arachis pintoi, Rhizobium inoculation and phosphorus application and their effects on field growth and nu",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-cocoa-west-africa",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "n, J.B. and Pudjiono, J. (2006). Intensity of ground cover crop Arachis pintoi, Rhizobium inoculation and phosphorus application and their effects on field growth and nu",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-cocoa-west-africa",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "n, J.B. and Pudjiono, J. (2006). Intensity of ground cover crop Arachis pintoi, Rhizobium inoculation and phosphorus application and their effects on field growth and nu",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "B's trial on peat (MPOB TT No. 501) used PJ 4 + CP 3 + CC 1 = 8 kg/ha, with 5 g Rhizobium inoculant per kg of seed.</td>\n<td>Set on the quotation for your site</td>\n</tr",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "(MPOB TT No. 501) menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium bagi setiap kg benih.</td><td>Ditetapkan dalam sebut harga untuk tapak anda</td",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "but (MPOB TT No. 501) memakai PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium per kg benih.</td><td>Ditetapkan dalam penawaran untuk lokasi Anda</td></tr></t",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "ba (MPOB TT No. 501) usó PJ 4 + CP 3 + CC 1 = 8 kg/ha, con 5 g de inoculante de Rhizobium por kg de semilla.</td>\n<td>Se fija en la cotización para su sitio</td>\n</tr>\n<",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "B's trial on peat (MPOB TT No. 501) used PJ 4 + CP 3 + CC 1 = 8 kg/ha, with 5 g Rhizobium inoculant per kg of seed.</td>\n<td>Set on the quotation for your site</td>\n</tr",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "(MPOB TT No. 501) menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium bagi setiap kg benih.</td><td>Ditetapkan dalam sebut harga untuk tapak anda</td",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "but (MPOB TT No. 501) memakai PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium per kg benih.</td><td>Ditetapkan dalam penawaran untuk lokasi Anda</td></tr></t",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "ba (MPOB TT No. 501) usó PJ 4 + CP 3 + CC 1 = 8 kg/ha, con 5 g de inoculante de Rhizobium por kg de semilla.</td>\n<td>Se fija en la cotización para su sitio</td>\n</tr>\n<",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-central-america-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "s trial on deep peat used PJ 4 + CP 3 + CC 1 = 8 kg/ha (treatment C2), with 5 g Rhizobium inoculant per kg of seed (MPOB TT No. 501).</td>\n<td>Set on the quotation</td>\n",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-central-america-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "alam menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha (rawatan C2), dengan 5 g inokulan Rhizobium bagi setiap kg benih (MPOB TT No. 501).</td><td>Ditetapkan dalam sebut harga</t",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-central-america-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": " dalam memakai PJ 4 + CP 3 + CC 1 = 8 kg/ha (perlakuan C2), dengan 5 g inokulan Rhizobium per kg benih (MPOB TT No. 501).</td><td>Ditetapkan dalam penawaran</td></tr></t",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-central-america-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "nda usó PJ 4 + CP 3 + CC 1 = 8 kg/ha (tratamiento C2), con 5 g de inoculante de Rhizobium por kg de semilla (MPOB TT No. 501).</td>\n<td>Se fija en la cotización</td>\n</t",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": ". For the record, MPOB's peat trial used PJ 4 + CP 3 + CC 1 = 8 kg/ha, with 5 g Rhizobium inoculant per kg of seed (MPOB TT No. 501).</td>\n<td>Set on the quotation</td>\n",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "B di tanah gambut menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium bagi setiap kg benih (MPOB TT No. 501).</td><td>Ditetapkan dalam sebut harga</t",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "B di lahan gambut menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium per kg benih (MPOB TT No. 501).</td><td>Ditetapkan dalam penawaran</td></tr></t",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "yo del MPOB en turba usó PJ 4 + CP 3 + CC 1 = 8 kg/ha, con 5 g de inoculante de Rhizobium por kg de semilla (MPOB TT No. 501).</td>\n<td>Se fija en la cotización</td>\n</t",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-thailand",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "ual 1 rawatan C2) menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) bagi setiap kg biji; MPOB tidak menyatakan sama ada 8 kg/ha itu ba",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-thailand",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "l 1 perlakuan C2) menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) per kg benih; MPOB tidak menyebutkan apakah 8 kg/ha itu per hektar",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-thailand",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": " tratamiento C2) utilizó PJ 4 + CP 3 + CC 1 = 8 kg/ha, con 5 g de inoculante de Rhizobium (cepa RRI) por kg de semilla; el MPOB no indica si los 8 kg/ha son por hectárea",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-vietnam",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "rawatan C2, menggunakan PJ 4 : CP 3 : CC 1, jumlah 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) bagi setiap kg biji; itu ialah apa yang digunakan dalam satu percu",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-vietnam",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": " 1 perlakuan C2, memakai PJ 4 : CP 3 : CC 1, total 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) per kg benih; itu adalah apa yang dipakai dalam satu uji di lahan ",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-vietnam",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "o C2, utilizó PJ 4 : CP 3 : CC 1, un total de 8 kg/ha, con 5 g de inoculante de Rhizobium (cepa RRI) por kg de semilla; eso es lo que utilizó un ensayo sobre turba, no u",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-india",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "ual 1 rawatan C2) menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) bagi setiap kg benih.</p>\n<h2>SoilBoost EA untuk tanah berasid dan",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-india",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "l 1 perlakuan C2) menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) per kg benih.</p>\n<h2>SoilBoost EA untuk tanah masam dan rawan pen",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-india",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": " tratamiento C2) utilizó PJ 4 + CP 3 + CC 1 = 8 kg/ha, con 5 g de inoculante de Rhizobium (cepa RRI) por kg de semilla.</p>\n<h2>SoilBoost EA para suelos ácidos y propens",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-png",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "an yang digunakan ialah PJ 4 : CP 3 : CC 1, jumlah 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) bagi setiap kg benih.</p>\n<h2>SoilBoost EA untuk tanah tropika ber",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-png",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "uran yang dipakai adalah PJ 4 : CP 3 : CC 1, total 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) per kg benih.</p>\n<h2>SoilBoost EA untuk tanah tropis masam yang r",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-png",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "utilizada fue PJ 4 : CP 3 : CC 1, un total de 8 kg/ha, con 5 g de inoculante de Rhizobium (cepa RRI) por kg de semilla.</p>\n<h2>SoilBoost EA para suelos tropicales ácido",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-africa",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 2,
+   "near": " 501), the mixture used was PJ 4 + CP 3 + CC 1, a total of 8 kg/ha, with 5 g of Rhizobium inoculant per kg of seed.</p>\n<h3>Recommended seeding rates</h3>\n<div class=\"cs",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-africa",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 2,
+   "near": "yang digunakan ialah PJ 4 + CP 3 + CC 1, berjumlah 8 kg/ha, dengan 5 g inokulan Rhizobium bagi setiap kg benih.</p><h3>Kadar semaian yang disyorkan</h3><div class=\"cs-tw",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-africa",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 2,
+   "near": "uran yang dipakai adalah PJ 4 + CP 3 + CC 1, total 8 kg/ha, dengan 5 g inokulan Rhizobium per kg benih.</p><h3>Dosis benih yang direkomendasikan</h3><div class=\"cs-tw\"><",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-africa",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 2,
+   "near": "utilizada fue PJ 4 + CP 3 + CC 1, un total de 8 kg/ha, con 5 g de inoculante de Rhizobium por kg de semilla.</p>\n<h3>Dosis de siembra recomendadas</h3>\n<div class=\"cs-tw",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-brunei",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "ual 1 rawatan C2, menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) bagi setiap kg benih; itu ialah apa yang digunakan dalam ujian gam",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-brunei",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "Tabel 1 perlakuan C2, memakai PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) per kg benih; itu adalah yang dipakai dalam uji gambut tersebut, b",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-brunei",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": " tratamiento C2, utilizó PJ 4 + CP 3 + CC 1 = 8 kg/ha, con 5 g de inoculante de Rhizobium (cepa RRI) por kg de semilla; eso es lo que utilizó ese ensayo sobre turba, no ",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-cambodia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "rawatan C2) menggunakan PJ 4 : CP 3 : CC 1, jumlah 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) bagi setiap kg benih.</p>\n<h3>Calopogonium mucunoides (CM): perint",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-cambodia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "erlakuan C2) menggunakan PJ 4 : CP 3 : CC 1, total 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) per kg benih.</p>\n<h3>Calopogonium mucunoides (CM): perintis yang ",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-cambodia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "o C2) utilizó PJ 4 : CP 3 : CC 1, un total de 8 kg/ha, con 5 g de inoculante de Rhizobium (cepa RRI) por kg de semilla.</p>\n<h3>Calopogonium mucunoides (CM): pionera de ",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-laos",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "rawatan C2, menggunakan PJ 4 : CP 3 : CC 1, jumlah 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) bagi setiap kg benih; itu ialah apa yang digunakan dalam satu perc",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-laos",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": " 1 perlakuan C2, memakai PJ 4 : CP 3 : CC 1, total 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) per kg benih; itu adalah apa yang dipakai dalam satu uji di lahan ",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-laos",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "o C2, utilizó PJ 4 : CP 3 : CC 1, un total de 8 kg/ha, con 5 g de inoculante de Rhizobium (cepa RRI) por kg de semilla; eso es lo que utilizó un ensayo sobre turba, no u",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-myanmar",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "ual 1 rawatan C2) menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) bagi setiap kg benih.</p>\n<h2>SoilBoost EA di tanah ladang Myanmar",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-myanmar",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "l 1 perlakuan C2) menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) per kg benih.</p>\n<h2>SoilBoost EA di tanah perkebunan Myanmar</h2",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-myanmar",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": " tratamiento C2) utilizó PJ 4 + CP 3 + CC 1 = 8 kg/ha, con 5 g de inoculante de Rhizobium (cepa RRI) por kg de semilla.</p>\n<h2>SoilBoost EA en los suelos de plantación ",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sri-lanka",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "rawatan C2) menggunakan PJ 4 : CP 3 : CC 1, jumlah 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) bagi setiap kg biji.</p>\n<h2>SoilBoost EA pada tanah getah, kelapa",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sri-lanka",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "erlakuan C2) menggunakan PJ 4 : CP 3 : CC 1, total 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) per kg benih.</p>\n<h2>SoilBoost EA pada tanah karet, kelapa, dan t",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sri-lanka",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "o C2) utilizó PJ 4 : CP 3 : CC 1, un total de 8 kg/ha, con 5 g de inoculante de Rhizobium (cepa RRI) por kg de semilla.</p>\n<h2>SoilBoost EA en suelos de caucho, cocoter",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Rhizobium",
+    "fast-establishing",
+    "scarif"
+   ],
+   "n": 5,
+   "near": "m-mucunoides\">Calopogonium mucunoides <span class=\"sci\">(CM)</span>\n</dt>\n<dd>A fast-establishing trailing legume that provides quick early ground cover, often sown in a mixture",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 2,
+   "near": "rawatan C2) menggunakan PJ 4 : CP 3 : CC 1, jumlah 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) bagi setiap kg benih.</dd>\n</dl>\n\n<h2 class=\"csg-sec\" id=\"soil\">In",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 2,
+   "near": " 1 perlakuan C2) memakai PJ 4 : CP 3 : CC 1, total 8 kg/ha, dengan 5 g inokulan Rhizobium (strain RRI) per kg benih.</dd>\n</dl>\n\n<h2 class=\"csg-sec\" id=\"soil\">Input tana",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium",
+    "scarif"
+   ],
+   "n": 4,
+   "near": "o C2) utilizó PJ 4 : CP 3 : CC 1, un total de 8 kg/ha, con 5 g de inoculante de Rhizobium (cepa RRI) por kg de semilla.</dd>\n</dl>\n\n<h2 class=\"csg-sec\" id=\"soil\">Insumos",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Rhizobium",
+    "drought toleran"
+   ],
+   "n": 2,
+   "near": "moisture during establishment.</td>\n<td>Low to moderate (Tropical Forages: poor drought tolerance; survives a 4 to 5 month dry season with appreciable leaf loss). On drought-p",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "(MPOB TT No. 501) menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium bagi setiap kg benih.</p>\n\n<h2>Soalan lazim</h2>\n<div class=\"csvs-faq\">\n<h3>Bol",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "lam (MPOB TT No. 501) memakai PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g inokulan Rhizobium per kg benih.</p>\n\n<h2>Pertanyaan yang sering diajukan</h2>\n<div class=\"csvs-fa",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "MPOB TT No. 501) utilizó PJ 4 + CP 3 + CC 1 = 8 kg/ha, con 5 g de inoculante de Rhizobium por kg de semilla.</p>\n\n<h2>Preguntas frecuentes</h2>\n<div class=\"csvs-faq\">\n<h",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-research-index",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Bradyrhizobium",
+    "Rhizobium",
+    "Scarif"
+   ],
+   "n": 3,
+   "near": ">\n<a href=\"https://doi.org/10.18343/jipi.31.4.777\" rel=\"noopener nofollow\">Seed Scarification Improves Viability and Vigour of Mucuna bracteata Seedlings</a><span>202",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-mb-the-complete-plantation-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "scarif",
+    "steep slope"
+   ],
+   "n": 3,
+   "near": "cultural lime as recommended by your agronomist</li>\n  <li>Slope assessment: on steep slopes, combine MB with grass strips to manage runoff velocity during establishment</",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-mb-the-complete-plantation-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "scarif"
+   ],
+   "n": 2,
+   "near": "tio. La semilla de MB tiene una cubierta dura. La semilla que suministramos se escarifica antes del despacho, por lo que el comprador no necesita escarificarla; remoj",
+   "note": false,
+   "rule": "probe-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-calculate-cover-crop-seed-rates-for-your-plantation",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Rhizobium",
+    "steep slope"
+   ],
+   "n": 2,
+   "near": "the canopy closes faster.</li>\n<li>\n<strong>Slope and soil surface:</strong> on steep slopes, seed can be washed downslope before it germinates; allow extra seed, and sow ",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-calculate-cover-crop-seed-rates-for-your-plantation",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "mbut dalam (MPOB TT 501) menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha, ditambah 5 g Rhizobium bagi setiap kg benih.</p>\n<p><strong>Nota tentang Mucuna bracteata:</strong> Ka",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-calculate-cover-crop-seed-rates-for-your-plantation",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "i gambut dalam (MPOB TT 501) memakai PJ 4 + CP 3 + CC 1 = 8 kg/ha, ditambah 5 g Rhizobium per kg benih.</p>\n<p><strong>Catatan tentang Mucuna bracteata:</strong> Dosis b",
+   "note": false,
+   "rule": "probe-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-calculate-cover-crop-seed-rates-for-your-plantation",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "OB en turba profunda (MPOB TT 501) usó PJ 4 + CP 3 + CC 1 = 8 kg/ha, más 5 g de Rhizobium por kg de semilla.</p>\n<p><strong>Nota sobre Mucuna bracteata:</strong> dosis d",
+   "note": false,
+   "rule": "probe-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cm-erosion-control-for-young-oil-palm-blocks",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Drought toleran",
+    "fast-establishing"
+   ],
+   "n": 2,
+   "near": "products/calopogonium-mucunoides-cm\">Calopogonium mucunoides</a></em> (CM) is a fast-establishing, trailing leguminous cover crop widely used in young <a href=\"/pages/best-cover",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Fast-growing",
+    "drought-toleran"
+   ],
+   "n": 2,
+   "near": "mucunoides (CM) seeds and its leaves</b></i></p>\n</div>\n<p><b>Growth Habit:</b> Fast-growing and spreading legume.</p>\n<p><b>Key Benefits:</b></p>\n<div class=\"key-benefits\"",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crops-for-tropical-climates-in-malaysia-chemiseed",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Scarif"
+   ],
+   "n": 2,
+   "near": "y.com/s/files/1/0015/5992/0727/files/MB_PACK.jpg?v=1751957283\" alt=\"Chemiseed’s Scarified Mucuna Bracteata (MB) seeds\" style=\"max-width: 100%; height: auto;\">\n<p><em>",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crops-for-tropical-climates-in-malaysia-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "scarif"
+   ],
+   "n": 2,
+   "near": "ify.com/s/files/1/0015/5992/0727/files/MB_PACK.jpg?v=1751957283\" alt=\"Semillas escarificadas de Mucuna bracteata (MB) de Chemiseed\" style=\"max-width: 100%; height: au",
+   "note": false,
+   "rule": "probe-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "durian-phosphorus-root-depth-malaysia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "drought toleran"
+   ],
+   "n": 1,
+   "near": "ter feeding and look at root density and depth.</p>\n  <h3>Root architecture and drought tolerance</h3>\n  <p>A durian with roots reaching deeper soil layers can draw on water s",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
    "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
    "key": "body_html",
    "locale": "en",
    "matched": [
-    " floor. As palms mature and canopies close, MB biomass production drops, and a more shade-"
+    "Steep slope",
+    "drought-toleran",
+    "fast-growing",
+    "scarif"
    ],
-   "n": 1,
-   "near": " immature systems where the canopy has not yet closed off light at the inter-row floor. As palms mature and canopies close, MB biomass production drops, and a more shade-tolerant cover (<a href=\"/products/centrosema-pubescens-cp\">Centrosema pubescens</a>, <a href=\"/products/calopogonium-caeruleum-cc\">Calopogonium caeruleum</a>) becomes the better choice.</p>\n<p>This is why our calculator recommendation matrix lists CC and CP-type legumes as the first choice for mature shaded oil palm, not MB.<sup>[10]</sup></p>\n<hr>\n<h2>7) When MB is the right choice and when <em>Pueraria phaseoloides</em> is better</h2>\n<table>\n<thead>\n<tr>\n<t",
+   "n": 6,
+   "near": "le young immature palms.<sup>[3][4]</sup>\n</li>\n<li>\n<strong>MB is described as drought-tolerant once established, and it regrows after cutting.</strong> We do not quote a num",
    "note": false,
    "rule": "probe-en",
    "type": "article"
@@ -24,10 +2421,10 @@
    "key": "body_html",
    "locale": "ms",
    "matched": [
-    "kok sawit matang dan kanopi bertaut, pengeluaran biomassa MB menurun, dan penutup yang leb"
+    "rhizobium"
    ],
-   "n": 1,
-   "near": "g belum matang, sebelum kanopi menutup cahaya di lantai antara baris. Apabila pokok sawit matang dan kanopi bertaut, pengeluaran biomassa MB menurun, dan penutup yang lebih tahan teduh (<a href=\"/products/centrosema-pubescens-cp\">Centrosema pubescens</a>, <a href=\"/products/calopogonium-caeruleum-cc\">Calopogonium caeruleum</a>) menjadi pilihan yang lebih baik.</p>\n<p>Inilah sebabnya mengapa matriks cadangan kalkulator kami menyenaraikan legum jenis CC dan CP sebagai pilihan pertama untuk kelapa sawit matang yang teduh, bukan MB.<sup>[10]</sup></p>\n<hr>\n<h2>7) Bila MB adalah pilihan yang tepat dan bila <em>Pueraria phaseoloides</em> l",
+   "n": 2,
+   "near": "perti legum tropika lain dalam Fabaceae, MB membentuk simbiosis dengan bakteria rhizobium dalam nodul akar. Bakteria mengurangkan N₂ atmosfera kepada ammonia yang tersed",
    "note": false,
    "rule": "probe-ms",
    "type": "article"
@@ -36,29 +2433,1517 @@
    "action": "change",
    "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
    "key": "body_html",
-   "locale": "id",
+   "locale": "es",
    "matched": [
-    "pa sawit dewasa dan kanopi menutup, produksi biomassa MB menurun, dan penutup yang lebih t"
+    "scarif"
+   ],
+   "n": 4,
+   "near": "emilla sin tratar germina mal. En una prueba de germinación de laboratorio, la escarificación de la cubierta seguida de una inmersión en Dithane M-45 a 0.10 g/L dio e",
+   "note": false,
+   "rule": "probe-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "coconut-dry-season-bare-soil-evaporation",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Drought toleran"
    ],
    "n": 1,
-   "near": " belum menghasilkan, sebelum kanopi menutup cahaya di lantai gawangan. Saat kelapa sawit dewasa dan kanopi menutup, produksi biomassa MB menurun, dan penutup yang lebih toleran naungan (<a href=\"/products/centrosema-pubescens-cp\">Centrosema pubescens</a>, <a href=\"/products/calopogonium-caeruleum-cc\">Calopogonium caeruleum</a>) menjadi pilihan yang lebih baik.</p>\n<p>Inilah mengapa matriks rekomendasi kalkulator kami mencantumkan legum jenis CC dan CP sebagai pilihan pertama untuk kelapa sawit dewasa yang teduh, bukan MB.<sup>[10]</sup></p>\n<hr>\n<h2>7) Kapan MB adalah pilihan yang tepat dan kapan <em>Pueraria phaseoloides</em> lebih ",
+   "near": "ut basins</h3><table>\n<thead><tr>\n<th>Species</th>\n<th>Light tolerance</th>\n<th>Drought tolerance</th>\n<th>Key advantage</th>\n</tr></thead>\n<tbody>\n<tr>\n<td><a href=\"/products",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "green-manure-rice-nitrogen-hack-not-fertilizer",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Fast-growing"
+   ],
+   "n": 1,
+   "near": "ns a year)</h3>\n<p>The fallow between crops is short, which limits the options. Fast-growing, flood-tolerant species such as <em>Sesbania rostrata</em> suit this window bes",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Rhizobium",
+    "fast-establishing",
+    "scarif"
+   ],
+   "n": 6,
+   "near": "d as a pioneer species in mixed plantings</li>\n</ul>\n<p>CM is often used as the fast-establishing component in mixed-species plantings (CM + PJ or CM + MB), providing immediate ",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "POB TT No. 501), rawatan C2 menggunakan PJ 4 + CP 3 + CC 1 = 8 kg/ha dengan 5 g Rhizobium bagi setiap kg benih; ini ialah apa yang digunakan dalam ujian itu, bukan kadar",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "(MPOB TT No. 501), perlakuan C2 memakai PJ 4 + CP 3 + CC 1 = 8 kg/ha dengan 5 g Rhizobium per kg benih; ini adalah yang dipakai dalam uji tersebut, bukan dosis yang dire",
    "note": false,
    "rule": "probe-id",
    "type": "article"
   },
   {
    "action": "change",
-   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
    "key": "body_html",
    "locale": "es",
    "matched": [
-    "seles se cierran, la producción de biomasa de la MB disminuye, y una cobertura más toleran"
+    "Rhizobium",
+    "scarif"
    ],
-   "n": 1,
-   "near": "so de la luz al suelo de la entrelínea. A medida que las palmas maduran y los doseles se cierran, la producción de biomasa de la MB disminuye, y una cobertura más tolerante a la sombra (<a href=\"/products/centrosema-pubescens-cp\">Centrosema pubescens</a>, <a href=\"/products/calopogonium-caeruleum-cc\">Calopogonium caeruleum</a>) pasa a ser la mejor opción.</p>\n<p>Por eso la matriz de recomendaciones de nuestra calculadora indica las leguminosas de tipo CC y CP como primera opción para la palma de aceite madura sombreada, y no la MB.<sup>[10]</sup></p>\n<hr>\n<h2>7) Cuándo la MB es la opción correcta y cuándo es mejor <em>Pueraria p",
+   "n": 3,
+   "near": "rta seminal dura. La semilla de Mucuna bracteata suministrada por Chemiseed se escarifica antes del despacho, y el comprador no necesita escarificar ninguna semilla d",
    "note": false,
    "rule": "probe-es",
    "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-choose-cover-crops-malaysian-estate",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "fast-growing",
+    "steep slope"
+   ],
+   "n": 2,
+   "near": "out.</p><p>PJ is moderately slow during initial establishment, but vigorous and fast-growing once established. It draws most of its nitrogen from the air: in one northeast ",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 2,
+   "near": " trial used PJ 4 kg + CP 3 kg + CC 1 kg = 8 kg of seed per hectare, plus 5 g of Rhizobium per kg of seed. It gave 80% cover at 6 months but about 50 to 55% from 12 month",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 2,
+   "near": "an itu menggunakan PJ 4 kg + CP 3 kg + CC 1 kg = 8 kg benih sehektar, serta 5 g Rhizobium bagi setiap kg benih. Campuran ini memberikan litupan 80% pada 6 bulan tetapi k",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 2,
+   "near": "t menggunakan PJ 4 kg + CP 3 kg + CC 1 kg = 8 kg benih per hektar, ditambah 5 g Rhizobium per kg benih. Campuran ini memberikan tutupan 80% pada umur 6 bulan, tetapi sek",
+   "note": false,
+   "rule": "probe-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 2,
+   "near": "sayo usó PJ 4 kg + CP 3 kg + CC 1 kg = 8 kg de semilla por hectárea, más 5 g de Rhizobium por kg de semilla. Logró 80% de cobertura a los 6 meses, pero alrededor de 50 a",
+   "note": false,
+   "rule": "probe-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-slopes-erosion-control-hilly-malaysian-estates",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "safety factor",
+    "steep slope"
+   ],
+   "n": 4,
+   "near": "e initial erosion shield while PJ establishes its deeper root system.</p>\n<p>On steep slopes (above 20 degrees), where fast initial coverage from CM matters most, tell us ",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "why-cover-crop-failed-7-common-mistakes-fix",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "scarif"
+   ],
+   "n": 1,
+   "near": "washes them away before germination.</p><p><strong>The fix:</strong> Light soil scarification before planting. A single pass with a disc harrow or even manual raking ",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "why-cover-crop-failed-7-common-mistakes-fix",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Scarif"
+   ],
+   "n": 1,
+   "near": "ukaan yang menghanyutkannya sebelum berkecambah.</p><p><strong>Solusi:</strong> Scarifikasi tanah ringan sebelum tanam. Satu kali lintasan dengan garu piring atau bah",
+   "note": false,
+   "rule": "probe-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "why-cover-crop-failed-7-common-mistakes-fix",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "scarif"
+   ],
+   "n": 1,
+   "near": "ue las arrastra antes de que germinen.</p><p><strong>La solución:</strong> una escarificación ligera del suelo antes de la siembra. Una sola pasada de rastra de disco",
+   "note": false,
+   "rule": "probe-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "rhizobium",
+    "scarif"
+   ],
+   "n": 4,
+   "near": "ations</strong></h3>\n<p>Seed treatment is the first step. Buyers do not need to scarify seed we supply; soak the seed in warm water before sowing. Apply <a href=\"/pro",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "rhizobium"
+   ],
+   "n": 3,
+   "near": "ggabungkan pindaan asid humik meningkatkan penimbalan pH dan keadaan kolonisasi rhizobium.</p>\n<h3><strong>Ekonomi: penjimatan kos baja</strong></h3>\n<p>Oleh sebab tiada",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "rhizobium"
+   ],
+   "n": 3,
+   "near": "emasukkan amandemen asam humat meningkatkan penyangga pH dan kondisi kolonisasi rhizobium.</p>\n<h3><strong>Ekonomi: penghematan biaya pupuk</strong></h3>\n<p>Karena tidak",
+   "note": false,
+   "rule": "probe-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "scarif"
+   ],
+   "n": 1,
+   "near": "3>\n<p>El tratamiento de la semilla es el primer paso. El comprador no necesita escarificar la semilla que suministramos; remoje la semilla en agua tibia antes de semb",
+   "note": false,
+   "rule": "probe-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "fast-growing",
+    "rhizobium"
+   ],
+   "n": 10,
+   "near": " highly degraded soils, or in fields with a long history of acid pH, the native rhizobium population is often insufficient or entirely absent. Planting a legume cover cr",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "by hand",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "handle",
+   "locale": "en",
+   "matched": [
+    "bradyrhizobium",
+    "rhizobium"
+   ],
+   "n": 2,
+   "near": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "rhizobium"
+   ],
+   "n": 9,
+   "near": "t terdegradasi, atau di ladang dengan sejarah pH berasid yang panjang, populasi rhizobium asli sering tidak mencukupi atau tidak ada sama sekali. Menanam tanaman penutup",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "rhizobium"
+   ],
+   "n": 1,
+   "near": "angat terdegradasi, atau di lahan dengan riwayat pH asam yang panjang, populasi rhizobium asli seringkali tidak mencukupi atau sama sekali tidak ada. Menanam tanaman pen",
+   "note": false,
+   "rule": "probe-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "handle",
+   "locale": "es",
+   "matched": [
+    "bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "inoculacion-bradyrhizobium-leguminosas-cobertura-suelos-acidos-malasia",
+   "note": false,
+   "rule": "probe-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "silicon-nutrition-oil-palm-malaysia-ganoderma-resistance-stem-strength",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Drought toleran",
+    "drought toleran"
+   ],
+   "n": 3,
+   "near": "al stem rot severity, strengthening vascular and epidermal tissue and improving drought tolerance: a set of potential benefits that a conventional NPK programme does not addre",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "by hand",
+   "handle": "silicon-nutrition-oil-palm-malaysia-ganoderma-resistance-stem-strength",
+   "key": "summary_html",
+   "locale": "en",
+   "matched": [
+    "drought toleran"
+   ],
+   "n": 1,
+   "near": " it matters. From lower Ganoderma basal stem rot severity in seedling trials to drought tolerance and frond rigidity, this article explains how silicon works and how Malaysian",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "by hand",
+   "handle": "silicon-nutrition-oil-palm-malaysia-ganoderma-resistance-stem-strength",
+   "key": "meta_description",
+   "locale": "en",
+   "matched": [
+    "drought toleran"
+   ],
+   "n": 1,
+   "near": " in oil palm: research on Ganoderma basal stem rot severity, frond strength and drought tolerance, and how silicon fits a soil health programme.",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-weed-suppression-vs-herbicide-cost-malaysia-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "rhizobium"
+   ],
+   "n": 2,
+   "near": "zona perakaran sebagai bagian dari program tersebut. Pada tanah masam, inokulan rhizobium pada benih saat tanam layak digunakan, karena populasi rhizobium alami mungkin ",
+   "note": false,
+   "rule": "probe-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Rhizobium",
+    "rhizobium"
+   ],
+   "n": 4,
+   "near": "\"/products/seed-activator\">Seed Activator</a> (a seed treatment that combines a rhizobium inoculant with compost-derived nutrients) is particularly valuable for legume c",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "kan nodulasi awal di tempat rizobia asli kurang; MPOB TT No. 501 menetapkan 5 g Rhizobium bagi setiap kg benih untuk campuran kekacang penutup buminya. <a href=\"/product",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium",
+    "rhizobium"
+   ],
+   "n": 4,
+   "near": "seed-activator\">Seed Activator</a> (perlakuan benih yang menggabungkan inokulan rhizobium dengan hara dari kompos) sangat berguna untuk tanaman penutup tanah legum yang ",
+   "note": false,
+   "rule": "probe-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "na donde los rizobios nativos son escasos; el MPOB TT No. 501 especifica 5 g de Rhizobium por kg de semilla para su mezcla de leguminosas de cobertura. <a href=\"/product",
+   "note": false,
+   "rule": "probe-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Drought toleran",
+    "Rhizobium",
+    "drought toleran",
+    "rhizobium"
+   ],
+   "n": 5,
+   "near": "Malaysian Ultisols, nodulation of both species can be poor without an effective rhizobium inoculant. <a href=\"/products/seed-activator\">Seed Activator</a>, which contain",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "by hand",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+   "key": "summary_html",
+   "locale": "en",
+   "matched": [
+    "drought toleran"
+   ],
+   "n": 1,
+   "near": " oil palm. They have different establishment rates, nitrogen fixation capacity, drought tolerance, and shade response. This comparison helps plantation managers choose the rig",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "menggunakan campuran PJ 4 kg + CP 3 kg + CC 1 kg sehektar (8 kg/ha) bersama 5 g Rhizobium bagi setiap kg benih.</p>\n\n<h2>Prestasi tanah berasid</h2>\n\n<p>Kedua-dua spesie",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium",
+    "rhizobium"
+   ],
+   "n": 3,
+   "near": "isol Malaysia, pembentukan bintil akar kedua spesies dapat buruk tanpa inokulan rhizobium yang efektif. <a href=\"/products/seed-activator\">Seed Activator</a>, yang menga",
+   "note": false,
+   "rule": "probe-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "usó una mezcla de PJ 4 kg + CP 3 kg + CC 1 kg por hectárea (8 kg/ha) más 5 g de Rhizobium por kg de semilla.</p>\n\n<h2>Rendimiento en suelos ácidos</h2>\n\n<p>Ambas especie",
+   "note": false,
+   "rule": "probe-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-shade-tolerant-cover-crop-malaysia-oil-palm-canopy",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Bradyrhizobium",
+    "Rhizobium"
+   ],
+   "n": 2,
+   "near": "1) used PJ 4 kg, CP 3 kg and CC 1 kg per hectare (8 kg/ha in total) with 5 g of Rhizobium inoculant per kg of seed. On replant sites, include <a href=\"/products/centrose",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-shade-tolerant-cover-crop-malaysia-oil-palm-canopy",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Bradyrhizobium",
+    "Rhizobium"
+   ],
+   "n": 2,
+   "near": "akan PJ 4 kg, CP 3 kg dan CC 1 kg sehektar (jumlah 8 kg/ha) dengan 5 g inokulan Rhizobium bagi setiap kg biji benih. Di tapak tanam semula, masukkan <a href=\"/products/c",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-shade-tolerant-cover-crop-malaysia-oil-palm-canopy",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Bradyrhizobium",
+    "Rhizobium"
+   ],
+   "n": 2,
+   "near": "ai PJ 4 kg, CP 3 kg, dan CC 1 kg per hektar (total 8 kg/ha) dengan 5 g inokulan Rhizobium per kg benih. Pada lokasi tanam ulang, sertakan <a href=\"/products/centrosema-p",
+   "note": false,
+   "rule": "probe-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-shade-tolerant-cover-crop-malaysia-oil-palm-canopy",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Bradyrhizobium",
+    "Rhizobium"
+   ],
+   "n": 2,
+   "near": " kg, CP 3 kg y CC 1 kg por hectárea (8 kg/ha en total) con 5 g de inoculante de Rhizobium por kg de semilla. En los sitios de renovación, incluya <a href=\"/products/cent",
+   "note": false,
+   "rule": "probe-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "cts/centrosema-pubescens-cp\">Centrosema pubescens</a>, alongside an appropriate Bradyrhizobium inoculant, helps lay the biological foundation for good BNF from the start of c",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "centrosema-pubescens-cp\">Centrosema pubescens</a>, bersama-sama dengan inokulan Bradyrhizobium yang sesuai, membantu membina asas biologi untuk BNF yang baik dari permulaan p",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "s/centrosema-pubescens-cp\">Centrosema pubescens</a>, bersama dengan inokulan <i>Bradyrhizobium</i> yang sesuai, membantu membangun dasar biologis untuk BNF yang baik sejak aw",
+   "note": false,
+   "rule": "probe-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "s/centrosema-pubescens-cp\">Centrosema pubescens</a>, junto con un inoculante de Bradyrhizobium adecuado, ayuda a sentar la base biológica para una buena FBN desde el inicio d",
+   "note": false,
+   "rule": "probe-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-dry-spell-management-malaysia-el-nino-moisture-conservation",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "drought toleran"
+   ],
+   "n": 4,
+   "near": "nse to dry conditions</h2>\n\n<p>Cover crop species differ substantially in their drought tolerance, and the worst outcomes during dry spells occur when the planted species is p",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Bradyrhizobium",
+    "drought toleran"
+   ],
+   "n": 2,
+   "near": "ter planting. It gives smallholders ground cover while the trees are young. Its drought tolerance is low to moderate (Tropical Forages: it survives a 4 to 5 month dry season w",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "ngan rawatan <a href=\"/products/seed-activator\">Seed Activator</a> dan inokulan Bradyrhizobium.</p>\n\n<p><a href=\"/products/calopogonium-caeruleum-cc\">Calopogonium caeruleum</",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "an perlakuan <a href=\"/products/seed-activator\">Seed Activator</a> dan inokulan Bradyrhizobium.</p>\n\n<p><a href=\"/products/calopogonium-caeruleum-cc\">Calopogonium caeruleum</",
+   "note": false,
+   "rule": "probe-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "to con <a href=\"/products/seed-activator\">Seed Activator</a> y un inoculante de Bradyrhizobium.</p>\n\n<p><a href=\"/products/calopogonium-caeruleum-cc\">Calopogonium caeruleum</",
+   "note": false,
+   "rule": "probe-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-design-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "01), a conventional three-species mix of PJ 4 + CP 3 + CC 1 = 8 kg/ha, with 5 g Rhizobium per kg of seed, gave 80% cover at 6 months but about 50 to 55% from 12 months</",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-design-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "1), campuran tiga spesies konvensional PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g Rhizobium bagi setiap kg benih, memberikan litupan 80% pada 6 bulan tetapi kira-kira 50 h",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-design-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "1), campuran tiga spesies konvensional PJ 4 + CP 3 + CC 1 = 8 kg/ha, dengan 5 g Rhizobium per kg benih, memberikan tutupan 80% pada 6 bulan tetapi sekitar 50 hingga 55% ",
+   "note": false,
+   "rule": "probe-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-design-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "ezcla convencional de tres especies de PJ 4 + CP 3 + CC 1 = 8 kg/ha, con 5 g de Rhizobium por kg de semilla, dio un 80% de cobertura a los 6 meses, pero alrededor del 50",
+   "note": false,
+   "rule": "probe-es",
+   "type": "article"
+  },
+  {
+   "action": "by hand",
+   "handle": "stylosanthes-guianensis-manganese-acid-soils",
+   "key": "title",
+   "locale": "en",
+   "matched": [
+    "Stylosanthes"
+   ],
+   "n": 1,
+   "near": "Stylosanthes guianensis for manganese-toxic acid soils",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "stylosanthes-guianensis-manganese-acid-soils",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Stylosanthes"
+   ],
+   "n": 15,
+   "near": "\n<p>Stylosanthes guianensis is a tropical forage legume that tolerates the acid, low-fertility s",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "by hand",
+   "handle": "stylosanthes-guianensis-manganese-acid-soils",
+   "key": "summary_html",
+   "locale": "en",
+   "matched": [
+    "Stylosanthes"
+   ],
+   "n": 1,
+   "near": "Stylosanthes guianensis is a tropical forage legume that tolerates the acid, low-fertility s",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "by hand",
+   "handle": "stylosanthes-guianensis-manganese-acid-soils",
+   "key": "handle",
+   "locale": "en",
+   "matched": [
+    "stylosanthes"
+   ],
+   "n": 1,
+   "near": "stylosanthes-guianensis-manganese-acid-soils",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "by hand",
+   "handle": "stylosanthes-guianensis-manganese-acid-soils",
+   "key": "meta_title",
+   "locale": "en",
+   "matched": [
+    "Stylosanthes"
+   ],
+   "n": 1,
+   "near": "Stylosanthes guianensis for manganese-toxic acid soils",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "by hand",
+   "handle": "stylosanthes-guianensis-manganese-acid-soils",
+   "key": "meta_description",
+   "locale": "en",
+   "matched": [
+    "Stylosanthes"
+   ],
+   "n": 1,
+   "near": "Stylosanthes guianensis tolerates acid, low-fertility soils where other covers fail. Where i",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "stylosanthes-guianensis-manganese-acid-soils",
+   "key": "title",
+   "locale": "ms",
+   "matched": [
+    "Stylosanthes"
+   ],
+   "n": 1,
+   "near": "Stylosanthes guianensis untuk tanah berasid toksik mangan",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "stylosanthes-guianensis-manganese-acid-soils",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Stylosanthes"
+   ],
+   "n": 15,
+   "near": "\n<p>Stylosanthes guianensis ialah kekacang foraj tropika yang tahan terhadap tanah berasid dan k",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "stylosanthes-guianensis-manganese-acid-soils",
+   "key": "summary_html",
+   "locale": "ms",
+   "matched": [
+    "Stylosanthes"
+   ],
+   "n": 1,
+   "near": "Stylosanthes guianensis ialah kekacang foraj tropika yang boleh tumbuh di tanah berasid dan ",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "stylosanthes-guianensis-manganese-acid-soils",
+   "key": "meta_title",
+   "locale": "ms",
+   "matched": [
+    "Stylosanthes"
+   ],
+   "n": 1,
+   "near": "Stylosanthes guianensis untuk tanah berasid toksik mangan",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "stylosanthes-guianensis-manganese-acid-soils",
+   "key": "meta_description",
+   "locale": "ms",
+   "matched": [
+    "Stylosanthes"
+   ],
+   "n": 1,
+   "near": "Stylosanthes guianensis tahan tanah berasid dan kurang subur tempat tanaman penutup lain gag",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "stylosanthes-guianensis-manganese-acid-soils",
+   "key": "title",
+   "locale": "id",
+   "matched": [
+    "Stylosanthes"
+   ],
+   "n": 1,
+   "near": "Stylosanthes guianensis untuk tanah masam yang keracunan mangan",
+   "note": false,
+   "rule": "probe-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "stylosanthes-guianensis-manganese-acid-soils",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Stylosanthes"
+   ],
+   "n": 15,
+   "near": "\n<p>Stylosanthes guianensis adalah legum hijauan tropis yang tahan terhadap tanah asam dan kesub",
+   "note": false,
+   "rule": "probe-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "stylosanthes-guianensis-manganese-acid-soils",
+   "key": "summary_html",
+   "locale": "id",
+   "matched": [
+    "Stylosanthes"
+   ],
+   "n": 1,
+   "near": "Stylosanthes guianensis adalah legum hijauan tropis yang tahan terhadap tanah masam berkesub",
+   "note": false,
+   "rule": "probe-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "stylosanthes-guianensis-manganese-acid-soils",
+   "key": "meta_title",
+   "locale": "id",
+   "matched": [
+    "Stylosanthes"
+   ],
+   "n": 1,
+   "near": "Stylosanthes guianensis untuk tanah masam toksik mangan",
+   "note": false,
+   "rule": "probe-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "stylosanthes-guianensis-manganese-acid-soils",
+   "key": "meta_description",
+   "locale": "id",
+   "matched": [
+    "Stylosanthes"
+   ],
+   "n": 1,
+   "near": "Stylosanthes guianensis toleran tanah masam dan miskin hara tempat penutup tanah lain sulit ",
+   "note": false,
+   "rule": "probe-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "stylosanthes-guianensis-manganese-acid-soils",
+   "key": "title",
+   "locale": "es",
+   "matched": [
+    "Stylosanthes"
+   ],
+   "n": 1,
+   "near": "Stylosanthes guianensis para suelos ácidos con toxicidad por manganeso",
+   "note": false,
+   "rule": "probe-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "stylosanthes-guianensis-manganese-acid-soils",
+   "key": "summary_html",
+   "locale": "es",
+   "matched": [
+    "Stylosanthes"
+   ],
+   "n": 1,
+   "near": "Stylosanthes guianensis es una leguminosa forrajera tropical que tolera los suelos ácidos y ",
+   "note": false,
+   "rule": "probe-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "stylosanthes-guianensis-manganese-acid-soils",
+   "key": "meta_title",
+   "locale": "es",
+   "matched": [
+    "Stylosanthes"
+   ],
+   "n": 1,
+   "near": "Stylosanthes guianensis en suelos ácidos con exceso de Mn",
+   "note": false,
+   "rule": "probe-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "stylosanthes-guianensis-manganese-acid-soils",
+   "key": "meta_description",
+   "locale": "es",
+   "matched": [
+    "Stylosanthes"
+   ],
+   "n": 1,
+   "near": "Stylosanthes guianensis tolera suelos ácidos y pobres donde otras coberturas fallan. Dónde e",
+   "note": false,
+   "rule": "probe-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "stylosanthes-guianensis-manganese-acid-soils",
+   "key": "handle",
+   "locale": "es",
+   "matched": [
+    "stylosanthes"
+   ],
+   "n": 1,
+   "near": "stylosanthes-guianensis-suelos-acidos-manganeso",
+   "note": false,
+   "rule": "probe-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "stylosanthes-guianensis-manganese-acid-soils",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Stylosanthes"
+   ],
+   "n": 15,
+   "near": "\n<p>Stylosanthes guianensis es una leguminosa forrajera tropical que tolera los suelos ácidos y ",
+   "note": false,
+   "rule": "probe-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "vetiver-hedgerows-vs-cover-crops-slopes",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Steep slope",
+    "steep slope"
+   ],
+   "n": 3,
+   "near": "lanket the surface, fix nitrogen, and cut erosion across the whole interrow. On steep slopes, where run-off gathers speed and concentrated flow starts to scour, cover crop",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soil-microbiome-testing-estates",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "fast-growing"
+   ],
+   "n": 1,
+   "near": "rowth, and NPK compound fertiliser shifted the root microbial community towards fast-growing bacterial groups (Ding et al., 2023). That is the lever a test should help you ",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "fast-establishing"
+   ],
+   "n": 1,
+   "near": "-height:1.6;color:#14361f;\">\n<strong>Calopogonium mucunoides (CM)</strong> is a fast-establishing, short-lived legume cover crop for rubber, coconut and oil palm. It covers the ",
+   "note": false,
+   "rule": "probe-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Fast-growing",
+    "Up to 250",
+    "fast-growing"
+   ],
+   "n": 3,
+   "near": "avanica (PJ)</strong>, also called tropical kudzu (Pueraria phaseoloides), is a fast-growing tropical legume cover crop for rubber, coconut and oil palm. In one four-year r",
+   "note": false,
+   "rule": "probe-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "atan C2) menggunakan campuran PJ 4 : CP 3 : CC 1, berjumlah 8 kg/ha, dengan 5 g Rhizobium (strain RRI) bagi setiap kg benih, dengan PJ sebagai komponen utama.</p>\n<p> </",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": " 1 perlakuan C2) memakai campuran PJ 4 : CP 3 : CC 1, total 8 kg/ha, dengan 5 g Rhizobium (strain RRI) per kg benih, dengan PJ sebagai komponen utama.</p>\n<p> </p>\n<p><s",
+   "note": false,
+   "rule": "probe-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "o C2) utilizó una mezcla de PJ 4 : CP 3 : CC 1, un total de 8 kg/ha, con 5 g de Rhizobium (cepa RRI) por kg de semilla, con PJ como componente dominante.</p>\n<p> </p>\n<p",
+   "note": false,
+   "rule": "probe-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "akan CP 3 kg/ha dalam campuran PJ 4 + CP 3 + CC 1 berjumlah 8 kg/ha, dengan 5 g Rhizobium (strain RRI) bagi setiap kg benih. Bezakan antara kadar keseluruhan campuran de",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "n CP 3 kg/ha dalam campuran PJ 4 + CP 3 + CC 1 dengan total 8 kg/ha, dengan 5 g Rhizobium (strain RRI) per kg benih. Bedakan antara dosis total campuran dan dosis kompon",
+   "note": false,
+   "rule": "probe-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rhizobium"
+   ],
+   "n": 1,
+   "near": "/ha dentro de una mezcla PJ 4 + CP 3 + CC 1 con un total de 8 kg/ha, con 5 g de Rhizobium (cepa RRI) por kg de semilla. Tenga en cuenta la diferencia entre la dosis tota",
+   "note": false,
+   "rule": "probe-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cc",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "drought toleran"
+   ],
+   "n": 1,
+   "near": "</strong><br>\nTolerates heavy shade. Grows in soils with pH as low as 4.0. More drought tolerant but slower to establish than CM and PJ. May take 20 months to achieve a comple",
+   "note": false,
+   "rule": "probe-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "seed-activator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Rhizobium",
+    "rhizobium"
+   ],
+   "n": 4,
+   "near": "blish more effectively.</span>\n</li>\n<li role=\"presentation\" dir=\"ltr\">\n<strong>Rhizobium Support:</strong><span> The rhizobium bacteria help fix atmospheric nitrogen, p",
+   "note": false,
+   "rule": "probe-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "seed-activator",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rhizobium",
+    "rhizobium"
+   ],
+   "n": 4,
+   "near": "an lebih baik.</span>\n</li>\n<li role=\"presentation\" dir=\"ltr\">\n<strong>Sokongan Rhizobium:</strong><span> Bakteria rhizobium membantu mengikat nitrogen daripada udara, m",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "seed-activator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rhizobium",
+    "rhizobium"
+   ],
+   "n": 4,
+   "near": "an lebih baik.</span>\n</li>\n<li role=\"presentation\" dir=\"ltr\">\n<strong>Dukungan Rhizobium:</strong><span> Bakteri rhizobium membantu menambat nitrogen dari udara, memaso",
+   "note": false,
+   "rule": "probe-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "coconut-fibre-net",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "steep slope"
+   ],
+   "n": 1,
+   "near": "ds/vetiver-hedgerows-vs-cover-crops-slopes\">Vetiver hedgerows vs cover crops on steep slopes</a></li>\n<li><a href=\"/pages/soil-erosion-calculator\">Soil erosion calculator<",
+   "note": false,
+   "rule": "probe-en",
+   "type": "product"
+  },
+  {
+   "action": "by hand",
+   "handle": "33340642951255",
+   "key": "value",
+   "locale": "en",
+   "matched": [
+    "scarif"
+   ],
+   "n": 1,
+   "near": "Drilled or planted in holes; buyers do not need to scarify seed we supply",
+   "note": false,
+   "rule": "probe-en",
+   "type": "metafield"
+  },
+  {
+   "action": "by hand",
+   "handle": "33340643115095",
+   "key": "value",
+   "locale": "en",
+   "matched": [
+    "scarif"
+   ],
+   "n": 1,
+   "near": "Germination-tested to ISTA and AOSA methods; buyers do not need to scarify seed we supply; soak the seed in warm water before sowing",
+   "note": false,
+   "rule": "probe-en",
+   "type": "metafield"
+  },
+  {
+   "action": "by hand",
+   "handle": "33340643180631",
+   "key": "value",
+   "locale": "en",
+   "matched": [
+    "drought toleran"
+   ],
+   "n": 1,
+   "near": "Low to moderate (Tropical Forages: poor drought tolerance; survives a 4 to 5 month dry season with appreciable leaf loss). Note: one NE",
+   "note": false,
+   "rule": "probe-en",
+   "type": "metafield"
+  },
+  {
+   "action": "by hand",
+   "handle": "33340643311703",
+   "key": "value",
+   "locale": "en",
+   "matched": [
+    "scarif"
+   ],
+   "n": 1,
+   "near": "Germination-tested to ISTA and AOSA methods; buyers do not need to scarify seed we supply; soak the seed in warm water before sowing",
+   "note": false,
+   "rule": "probe-en",
+   "type": "metafield"
+  },
+  {
+   "action": "by hand",
+   "handle": "33340643377239",
+   "key": "value",
+   "locale": "en",
+   "matched": [
+    "drought-toleran"
+   ],
+   "n": 1,
+   "near": "Low to moderate, less drought-tolerant than PJ or CM",
+   "note": false,
+   "rule": "probe-en",
+   "type": "metafield"
+  },
+  {
+   "action": "by hand",
+   "handle": "33340646424663",
+   "key": "value",
+   "locale": "en",
+   "matched": [
+    "scarif"
+   ],
+   "n": 2,
+   "near": "Germination-tested to ISTA and AOSA methods; scarified before dispatch, so buyers do not need to scarify it; soak the seed in warm ",
+   "note": false,
+   "rule": "probe-en",
+   "type": "metafield"
+  },
+  {
+   "action": "by hand",
+   "handle": "33773605945431",
+   "key": "value",
+   "locale": "en",
+   "matched": [
+    "bradyrhizobium",
+    "rhizobium"
+   ],
+   "n": 2,
+   "near": "s-germination-tropical-malaysia\",\"https://chemiseed.com/blogs/cover-crops-seeds/bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia\",\"https://chemisee",
+   "note": false,
+   "rule": "probe-en",
+   "type": "metafield"
+  },
+  {
+   "action": "by hand",
+   "handle": "33773605978199",
+   "key": "value",
+   "locale": "en",
+   "matched": [
+    "bradyrhizobium",
+    "rhizobium"
+   ],
+   "n": 2,
+   "near": "s-germination-tropical-malaysia\",\"https://chemiseed.com/blogs/cover-crops-seeds/bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia\",\"https://chemisee",
+   "note": false,
+   "rule": "probe-en",
+   "type": "metafield"
+  },
+  {
+   "action": "by hand",
+   "handle": "33773606010967",
+   "key": "value",
+   "locale": "en",
+   "matched": [
+    "bradyrhizobium",
+    "rhizobium"
+   ],
+   "n": 2,
+   "near": "s-germination-tropical-malaysia\",\"https://chemiseed.com/blogs/cover-crops-seeds/bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia\",\"https://chemisee",
+   "note": false,
+   "rule": "probe-en",
+   "type": "metafield"
+  },
+  {
+   "action": "by hand",
+   "handle": "33773606109271",
+   "key": "value",
+   "locale": "en",
+   "matched": [
+    "bradyrhizobium",
+    "rhizobium"
+   ],
+   "n": 2,
+   "near": "s-germination-tropical-malaysia\",\"https://chemiseed.com/blogs/cover-crops-seeds/bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia\",\"https://chemisee",
+   "note": false,
+   "rule": "probe-en",
+   "type": "metafield"
+  },
+  {
+   "action": "by hand",
+   "handle": "33773606174807",
+   "key": "value",
+   "locale": "en",
+   "matched": [
+    "bradyrhizobium",
+    "rhizobium"
+   ],
+   "n": 2,
+   "near": "s-germination-tropical-malaysia\",\"https://chemiseed.com/blogs/cover-crops-seeds/bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia\",\"https://chemisee",
+   "note": false,
+   "rule": "probe-en",
+   "type": "metafield"
+  },
+  {
+   "action": "by hand",
+   "handle": "33773606273111",
+   "key": "value",
+   "locale": "en",
+   "matched": [
+    "bradyrhizobium",
+    "rhizobium"
+   ],
+   "n": 2,
+   "near": "apotranspiration-malaysia-water\",\"https://chemiseed.com/blogs/cover-crops-seeds/bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia\",\"https://chemisee",
+   "note": false,
+   "rule": "probe-en",
+   "type": "metafield"
+  },
+  {
+   "action": "by hand",
+   "handle": "34154007199831",
+   "key": "value",
+   "locale": "en",
+   "matched": [
+    "scarif"
+   ],
+   "n": 1,
+   "near": "Germination-tested to ISTA and AOSA methods; buyers do not need to scarify seed we supply; soak the seed in warm water before sowing",
+   "note": false,
+   "rule": "probe-en",
+   "type": "metafield"
+  },
+  {
+   "action": "by hand",
+   "handle": "34154007265367",
+   "key": "value",
+   "locale": "en",
+   "matched": [
+    "drought-toleran"
+   ],
+   "n": 1,
+   "near": "Moderate; somewhat drought-tolerant once established",
+   "note": false,
+   "rule": "probe-en",
+   "type": "metafield"
   }
  ],
  "saved": 0,
@@ -71,21 +3956,61 @@
  "skipped": [],
  "store": "chemiseed",
  "tally": {
+  "probe-en | en | article | by hand": {
+   "matches": 10,
+   "records": 9
+  },
   "probe-en | en | article | change": {
-   "matches": 1,
-   "records": 1
+   "matches": 90,
+   "records": 27
+  },
+  "probe-en | en | metafield | by hand": {
+   "matches": 21,
+   "records": 14
+  },
+  "probe-en | en | page | change": {
+   "matches": 64,
+   "records": 34
+  },
+  "probe-en | en | product | change": {
+   "matches": 10,
+   "records": 5
   },
   "probe-es | es | article | change": {
-   "matches": 1,
-   "records": 1
+   "matches": 44,
+   "records": 21
+  },
+  "probe-es | es | page | change": {
+   "matches": 62,
+   "records": 43
+  },
+  "probe-es | es | product | change": {
+   "matches": 2,
+   "records": 2
   },
   "probe-id | id | article | change": {
-   "matches": 1,
-   "records": 1
+   "matches": 42,
+   "records": 18
+  },
+  "probe-id | id | page | change": {
+   "matches": 47,
+   "records": 41
+  },
+  "probe-id | id | product | change": {
+   "matches": 6,
+   "records": 3
   },
   "probe-ms | ms | article | change": {
-   "matches": 1,
-   "records": 1
+   "matches": 44,
+   "records": 17
+  },
+  "probe-ms | ms | page | change": {
+   "matches": 46,
+   "records": 40
+  },
+  "probe-ms | ms | product | change": {
+   "matches": 6,
+   "records": 3
   }
  }
 }
