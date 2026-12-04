@@ -1,0 +1,1332 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "fil",
+  "es",
+  "id"
+ ],
+ "rules": [
+  {
+   "id": "r2-ctx-en",
+   "locale": "en",
+   "find": "<strong>Rotation\\s+context:</strong>(?!\\s*The\\s+fallow\\s+win)[^<]*(</li>)",
+   "put": "<strong>Rotation context:</strong> The fallow window follows your local cropping calendar (see PhilRice and IRRI guidance for your area). Any legume cover needs enough moisture and time to establish before the next rice crop.\\g<1>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r2-ctx-fil",
+   "locale": "fil",
+   "find": "<strong>Konteksto\\s+ng\\s+rotation:</strong>(?!\\s*Sumusunod\\s+ang\\s+)[^<]*(</li>)",
+   "put": "<strong>Konteksto ng rotation:</strong> Sumusunod ang fallow window sa lokal na kalendaryo ng pagtatanim (tingnan ang gabay ng PhilRice at IRRI para sa iyong lugar). Kailangan ng anumang legume cover ng sapat na halumigmig at panahon upang maitatag bago ang susunod na tanim na palay.\\g<1>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r2-ctx-es",
+   "locale": "es",
+   "find": "<strong>Contexto\\s+de\\s+la\\s+rotación:</strong>(?!\\s*La\\s+ventana\\s+de\\s+)[^<]*(</li>)",
+   "put": "<strong>Contexto de la rotación:</strong> La ventana de barbecho sigue el calendario de cultivo local (consulte las guías de PhilRice e IRRI para su zona). Toda cobertura de leguminosas necesita suficiente humedad y tiempo para establecerse antes del siguiente cultivo de arroz.\\g<1>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r2-ctx-id",
+   "locale": "id",
+   "find": "<strong>Konteks\\s+rotasi:</strong>(?!\\s*Jendela\\s+bera\\s+m)[^<]*(</li>)",
+   "put": "<strong>Konteks rotasi:</strong> Jendela bera mengikuti kalender tanam setempat (lihat panduan PhilRice dan IRRI untuk wilayah Anda). Setiap kacangan penutup tanah memerlukan kelengasan dan waktu yang cukup untuk mapan sebelum tanaman padi berikutnya.\\g<1>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r3-species-en",
+   "locale": "en",
+   "find": "<strong>Primary\\s+species:</strong>(?!\\s*Calopogonium\\s+m)[^<]*(</li>)",
+   "put": "<strong>Primary species:</strong> Calopogonium mucunoides (CM) and Pueraria javanica (PJ) where the fallow or rotation is long enough. PJ and Mucuna bracteata (MB) are not 1 to 2 month fallow crops.\\g<1>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r3-species-fil",
+   "locale": "fil",
+   "find": "<strong>Pangunahing\\s+species:</strong>(?!\\s*Calopogonium\\s+m)[^<]*(</li>)",
+   "put": "<strong>Pangunahing species:</strong> Calopogonium mucunoides (CM) at Pueraria javanica (PJ) kung sapat ang haba ng fallow o rotation. Ang PJ at Mucuna bracteata (MB) ay hindi pananim para sa fallow na 1 hanggang 2 buwan.\\g<1>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r3-species-es",
+   "locale": "es",
+   "find": "<strong>Especies\\s+principales:</strong>(?!\\s*Calopogonium\\s+m)[^<]*(</li>)",
+   "put": "<strong>Especies principales:</strong> Calopogonium mucunoides (CM) y Pueraria javanica (PJ) cuando el barbecho o la rotación es lo bastante largo. PJ y Mucuna bracteata (MB) no son cultivos para barbechos de 1 a 2 meses.\\g<1>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r3-species-id",
+   "locale": "id",
+   "find": "<strong>Spesies\\s+utama:</strong>(?!\\s*Calopogonium\\s+m)[^<]*(</li>)",
+   "put": "<strong>Spesies utama:</strong> Calopogonium mucunoides (CM) dan Pueraria javanica (PJ) bila masa bera atau rotasinya cukup panjang. PJ dan Mucuna bracteata (MB) bukan tanaman untuk masa bera 1 sampai 2 bulan.\\g<1>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r3-mb-en",
+   "locale": "en",
+   "find": "Green\\-manure\\s+option\\s+for\\s+rotations\\s+on\\s+irrigated\\s+or\\s+rainfed\\s+bunds\\.",
+   "put": "A perennial cover for bunds, margins and long rotations, not a 1 to 2 month fallow crop.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r3-mb-fil",
+   "locale": "fil",
+   "find": "Opsyong\\s+green\\s+manure\\s+para\\s+sa\\s+mga\\s+rotation\\s+sa\\s+irigado\\s+o\\s+rainfed\\s+na\\s+pilapil\\.",
+   "put": "Perennial na takip para sa mga pilapil, gilid ng bukid at mahahabang rotation, hindi pananim para sa fallow na 1 hanggang 2 buwan.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r3-mb-es",
+   "locale": "es",
+   "find": "Opción\\s+de\\s+abono\\s+verde\\s+para\\s+rotaciones\\s+en\\s+bordos\\s+de\\s+riego\\s+o\\s+de\\s+secano\\.",
+   "put": "Cobertura perenne para bordos, márgenes y rotaciones largas, no un cultivo para barbechos de 1 a 2 meses.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r3-mb-id",
+   "locale": "id",
+   "find": "Pilihan\\s+pupuk\\s+hijau\\s+untuk\\s+rotasi\\s+di\\s+pematang\\s+beririgasi\\s+atau\\s+tadah\\s+hujan\\.",
+   "put": "Penutup tanah menahun untuk pematang, tepi lahan, dan rotasi panjang, bukan tanaman untuk masa bera 1 sampai 2 bulan.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r3-pj-en",
+   "locale": "en",
+   "find": "Fast\\-establishing\\s+tropical\\s+climber\\s+for\\s+rainfed\\s+rice\\s+fallows[^<]*",
+   "put": "Moderately slow during initial establishment, so it suits long rainfed fallows and rice-upland transitions, not a 1 to 2 month fallow. Good ground cover with moderate biomass return once established.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r3-pj-fil",
+   "locale": "fil",
+   "find": "Mabilis\\s+maitatag\\s+na\\s+tropical\\s+climber\\s+para\\s+sa\\s+mga\\s+rainf[^<]*",
+   "put": "Medyo mabagal sa unang yugto ng pagtatatag, kaya angkop ito sa mahahabang rainfed na fallow at sa paglipat mula palay patungong upland, hindi sa fallow na 1 hanggang 2 buwan. Magandang ground cover na may katamtamang biomass return kapag naitatag na.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r3-pj-es",
+   "locale": "es",
+   "find": "Trepadora\\s+tropical\\s+de\\s+establecimiento\\s+rápido\\s+para\\s+barbechos\\s+de\\s+arroz[^<]*",
+   "put": "Moderadamente lenta durante el establecimiento inicial, por lo que conviene a barbechos largos de secano y a transiciones entre arroz y cultivos de ladera, no a un barbecho de 1 a 2 meses. Buena cobertura del suelo con un retorno moderado de biomasa una vez establecida.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r3-pj-id",
+   "locale": "id",
+   "find": "Tanaman\\s+merambat\\s+tropis\\s+yang\\s+cepat\\s+mapan\\s+untuk\\s+laha[^<]*",
+   "put": "Agak lambat pada tahap awal pemapanan, sehingga cocok untuk masa bera tadah hujan yang panjang dan peralihan padi ke lahan kering, bukan untuk masa bera 1 sampai 2 bulan. Penutupan tanah baik dengan pengembalian biomassa sedang setelah mapan.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r2-irr-en",
+   "locale": "en",
+   "find": "<strong>Irrigated\\s+Central\\s+Luzon\\s+and\\s+Cagayan\\s+Valley:</strong>(?!\\s*the\\s+fallow\\s+bet)[^<]*(</li>)",
+   "put": "<strong>Irrigated double-cropping:</strong> the fallow between the dry-season harvest and wet-season transplanting is short. PJ and MB are not 1 to 2 month fallow crops; a shorter-duration green manure outside the five species we supply would need separate assessment.\\g<1>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r2-irr-fil",
+   "locale": "fil",
+   "find": "<strong>Irigadong\\s+Central\\s+Luzon\\s+at\\s+Cagayan\\s+Valley:</strong>(?!\\s*maikli\\s+ang\\s+fal)[^<]*(</li>)",
+   "put": "<strong>Irigadong dalawang-ani:</strong> maikli ang fallow sa pagitan ng ani sa tag-araw at ng paglilipat-tanim sa tag-ulan. Ang PJ at MB ay hindi pananim para sa fallow na 1 hanggang 2 buwan; ang green manure na mas maikli ang tagal at wala sa limang species na aming isinusupply ay mangangailangan ng hiwalay na pagsusuri.\\g<1>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r2-irr-es",
+   "locale": "es",
+   "find": "<strong>Central\\s+Luzon\\s+y\\s+Cagayan\\s+Valley\\s+de\\s+riego:</strong>(?!\\s*el\\s+barbecho\\s+en)[^<]*(</li>)",
+   "put": "<strong>Doble cultivo con riego:</strong> el barbecho entre la cosecha de la temporada seca y el trasplante de la temporada de lluvias es corto. PJ y MB no son cultivos para barbechos de 1 a 2 meses; un abono verde de ciclo más corto, fuera de las cinco especies que suministramos, requeriría una evaluación aparte.\\g<1>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r2-irr-id",
+   "locale": "id",
+   "find": "<strong>Central\\s+Luzon\\s+dan\\s+Cagayan\\s+Valley\\s+beririgasi:</strong>(?!\\s*masa\\s+bera\\s+anta)[^<]*(</li>)",
+   "put": "<strong>Tanam ganda beririgasi:</strong> masa bera antara panen musim kemarau dan tanam pindah musim hujan pendek. PJ dan MB bukan tanaman untuk masa bera 1 sampai 2 bulan; pupuk hijau berumur lebih pendek di luar lima spesies yang kami pasok memerlukan penilaian tersendiri.\\g<1>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r2-rain-en",
+   "locale": "en",
+   "find": "<strong>Rainfed\\s+Western\\s+Visayas\\s+and\\s+Ilocos:</strong>(?!\\s*the\\s+off\\-season)[^<]*(</li>)",
+   "put": "<strong>Rainfed single-cropping:</strong> the off-season fallow is longer but dry. A legume cover needs enough residual moisture and time to establish before the next rice crop; CP and CC make better bund-edge perennials.\\g<1>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r2-rain-fil",
+   "locale": "fil",
+   "find": "<strong>Rainfed\\s+na\\s+Western\\s+Visayas\\s+at\\s+Ilocos:</strong>(?!\\s*mas\\s+mahaba\\s+ngu)[^<]*(</li>)",
+   "put": "<strong>Rainfed na isang-ani:</strong> mas mahaba ngunit tuyo ang off-season fallow. Kailangan ng legume cover ng sapat na natitirang halumigmig at panahon upang maitatag bago ang susunod na tanim na palay; mas mainam ang CP at CC bilang pangmatagalang tanim sa gilid ng pilapil.\\g<1>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r2-rain-es",
+   "locale": "es",
+   "find": "<strong>Western\\s+Visayas\\s+e\\s+Ilocos\\s+de\\s+secano:</strong>(?!\\s*el\\s+barbecho\\s+fu)[^<]*(</li>)",
+   "put": "<strong>Monocultivo de secano:</strong> el barbecho fuera de temporada es más largo pero seco. Una cobertura de leguminosas necesita suficiente humedad residual y tiempo para establecerse antes del siguiente cultivo de arroz; CP y CC funcionan mejor como perennes en los bordes de los bordos.\\g<1>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r2-rain-id",
+   "locale": "id",
+   "find": "<strong>Western\\s+Visayas\\s+dan\\s+Ilocos\\s+tadah\\s+hujan:</strong>(?!\\s*masa\\s+bera\\s+di\\s+l)[^<]*(</li>)",
+   "put": "<strong>Tanam tunggal tadah hujan:</strong> masa bera di luar musim lebih panjang tetapi kering. Kacangan penutup tanah memerlukan sisa kelengasan dan waktu yang cukup untuk mapan sebelum tanaman padi berikutnya; CP dan CC lebih baik sebagai tanaman tahunan di tepi pematang.\\g<1>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r3-faq-en",
+   "locale": "en",
+   "find": "(<p>\\s*)For\\s+the\\s+April\\s+to\\s+June\\s+fallow\\s+on\\s+irrigated\\s+land[\\s\\S]*?(</p>)",
+   "put": "\\g<1>It depends on the length of your fallow, which follows your local cropping calendar (see PhilRice and IRRI guidance for your area). Pueraria javanica and Mucuna bracteata are not 1 to 2 month fallow crops; a shorter-duration green manure outside the five species we supply would need separate assessment. Where the fallow or rotation is long enough, Calopogonium mucunoides covers the soil 3 to 6 months after sowing (PROSEA 11); its recommended seeding rate is 10 kg/ha sown alone, drilled or planted in holes, and the rate for your block is confirmed on the quotation.\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r3-faq-fil",
+   "locale": "fil",
+   "find": "(<p>\\s*)Para\\s+sa\\s+fallow\\s+mula\\s+Abril\\s+hanggang\\s+Hunyo[\\s\\S]*?(</p>)",
+   "put": "\\g<1>Nakadepende ito sa haba ng iyong fallow, na sumusunod sa lokal na kalendaryo ng pagtatanim (tingnan ang gabay ng PhilRice at IRRI para sa iyong lugar). Ang Pueraria javanica at Mucuna bracteata ay hindi pananim para sa fallow na 1 hanggang 2 buwan; ang green manure na mas maikli ang tagal at wala sa limang species na aming isinusupply ay mangangailangan ng hiwalay na pagsusuri. Kung sapat ang haba ng fallow o rotation, natatakpan ng Calopogonium mucunoides ang lupa 3 hanggang 6 na buwan matapos ihasik (PROSEA 11); ang inirerekomendang seeding rate nito ay 10 kg/ha kapag itinanim nang mag-isa, sa hilera o sa butas, at kinukumpirma sa quotation ang rate para sa iyong block.\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r3-faq-es",
+   "locale": "es",
+   "find": "(<p>\\s*)Para\\s+el\\s+barbecho\\s+de\\s+abril\\s+a\\s+junio[\\s\\S]*?(</p>)",
+   "put": "\\g<1>Depende de la duración de su barbecho, que sigue el calendario de cultivo local (consulte las guías de PhilRice e IRRI para su zona). Pueraria javanica y Mucuna bracteata no son cultivos para barbechos de 1 a 2 meses; un abono verde de ciclo más corto, fuera de las cinco especies que suministramos, requeriría una evaluación aparte. Cuando el barbecho o la rotación es lo bastante largo, Calopogonium mucunoides cubre el suelo de 3 a 6 meses después de la siembra (PROSEA 11); su dosis de siembra recomendada es de 10 kg/ha sembrada sola, en surcos o en hoyos, y la dosis para su lote se confirma en la cotización.\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r3-faq-id",
+   "locale": "id",
+   "find": "(<p>\\s*)Untuk\\s+masa\\s+bera\\s+April\\s+hingga\\s+Juni[\\s\\S]*?(</p>)",
+   "put": "\\g<1>Hal itu bergantung pada lamanya masa bera Anda, yang mengikuti kalender tanam setempat (lihat panduan PhilRice dan IRRI untuk wilayah Anda). Pueraria javanica dan Mucuna bracteata bukan tanaman untuk masa bera 1 sampai 2 bulan; pupuk hijau berumur lebih pendek di luar lima spesies yang kami pasok memerlukan penilaian tersendiri. Bila masa bera atau rotasinya cukup panjang, Calopogonium mucunoides menutup tanah 3 sampai 6 bulan setelah tanam (PROSEA 11); dosis benih yang direkomendasikan adalah 10 kg/ha ditanam tunggal, dalam larikan atau lubang tanam, dan dosis untuk blok Anda dikonfirmasi dalam penawaran.\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r3-faqj-en",
+   "locale": "en",
+   "find": "(\"text\":\\s*\")For\\s+the\\s+April\\s+to\\s+June\\s+fallow\\s+on\\s+irrigated\\s+land[^\"]*(\")",
+   "put": "\\g<1>It depends on the length of your fallow, which follows your local cropping calendar (see PhilRice and IRRI guidance for your area). Pueraria javanica and Mucuna bracteata are not 1 to 2 month fallow crops; a shorter-duration green manure outside the five species we supply would need separate assessment. Where the fallow or rotation is long enough, Calopogonium mucunoides covers the soil 3 to 6 months after sowing (PROSEA 11); its recommended seeding rate is 10 kg/ha sown alone, drilled or planted in holes, and the rate for your block is confirmed on the quotation.\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r3-faqj-fil",
+   "locale": "fil",
+   "find": "(\"text\":\\s*\")Para\\s+sa\\s+fallow\\s+mula\\s+Abril\\s+hanggang\\s+Hunyo[^\"]*(\")",
+   "put": "\\g<1>Nakadepende ito sa haba ng iyong fallow, na sumusunod sa lokal na kalendaryo ng pagtatanim (tingnan ang gabay ng PhilRice at IRRI para sa iyong lugar). Ang Pueraria javanica at Mucuna bracteata ay hindi pananim para sa fallow na 1 hanggang 2 buwan; ang green manure na mas maikli ang tagal at wala sa limang species na aming isinusupply ay mangangailangan ng hiwalay na pagsusuri. Kung sapat ang haba ng fallow o rotation, natatakpan ng Calopogonium mucunoides ang lupa 3 hanggang 6 na buwan matapos ihasik (PROSEA 11); ang inirerekomendang seeding rate nito ay 10 kg/ha kapag itinanim nang mag-isa, sa hilera o sa butas, at kinukumpirma sa quotation ang rate para sa iyong block.\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r3-faqj-es",
+   "locale": "es",
+   "find": "(\"text\":\\s*\")Para\\s+el\\s+barbecho\\s+de\\s+abril\\s+a\\s+junio[^\"]*(\")",
+   "put": "\\g<1>Depende de la duración de su barbecho, que sigue el calendario de cultivo local (consulte las guías de PhilRice e IRRI para su zona). Pueraria javanica y Mucuna bracteata no son cultivos para barbechos de 1 a 2 meses; un abono verde de ciclo más corto, fuera de las cinco especies que suministramos, requeriría una evaluación aparte. Cuando el barbecho o la rotación es lo bastante largo, Calopogonium mucunoides cubre el suelo de 3 a 6 meses después de la siembra (PROSEA 11); su dosis de siembra recomendada es de 10 kg/ha sembrada sola, en surcos o en hoyos, y la dosis para su lote se confirma en la cotización.\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r3-faqj-id",
+   "locale": "id",
+   "find": "(\"text\":\\s*\")Untuk\\s+masa\\s+bera\\s+April\\s+hingga\\s+Juni[^\"]*(\")",
+   "put": "\\g<1>Hal itu bergantung pada lamanya masa bera Anda, yang mengikuti kalender tanam setempat (lihat panduan PhilRice dan IRRI untuk wilayah Anda). Pueraria javanica dan Mucuna bracteata bukan tanaman untuk masa bera 1 sampai 2 bulan; pupuk hijau berumur lebih pendek di luar lima spesies yang kami pasok memerlukan penilaian tersendiri. Bila masa bera atau rotasinya cukup panjang, Calopogonium mucunoides menutup tanah 3 sampai 6 bulan setelah tanam (PROSEA 11); dosis benih yang direkomendasikan adalah 10 kg/ha ditanam tunggal, dalam larikan atau lubang tanam, dan dosis untuk blok Anda dikonfirmasi dalam penawaran.\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r2-faq2-en",
+   "locale": "en",
+   "find": "(<p>\\s*)Yes\\.\\s+Rainfed\\s+systems\\s+in\\s+Western\\s+Visayas[\\s\\S]*?(</p>)",
+   "put": "\\g<1>Yes, where the off-season fallow is long enough and there is enough moisture for the cover to establish before the next crop. Check the window against your local cropping calendar.\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r2-faq2-fil",
+   "locale": "fil",
+   "find": "(<p>\\s*)Oo\\.\\s+Partikular\\s+na\\s+nakikinabang\\s+ang\\s+mga\\s+rainfed\\s+system[\\s\\S]*?(</p>)",
+   "put": "\\g<1>Oo, kung sapat ang haba ng off-season fallow at may sapat na halumigmig upang maitatag ang cover bago ang susunod na pananim. Ihambing ang window sa lokal na kalendaryo ng pagtatanim.\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r2-faq2-es",
+   "locale": "es",
+   "find": "(<p>\\s*)Sí\\.\\s+Los\\s+sistemas\\s+de\\s+secano\\s+de\\s+Western\\s+Visayas[\\s\\S]*?(</p>)",
+   "put": "\\g<1>Sí, cuando el barbecho fuera de temporada es lo bastante largo y hay humedad suficiente para que la cobertura se establezca antes del siguiente cultivo. Compare la ventana con el calendario de cultivo local.\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r2-faq2-id",
+   "locale": "id",
+   "find": "(<p>\\s*)Ya\\.\\s+Sistem\\s+tadah\\s+hujan\\s+di\\s+Western\\s+Visayas[\\s\\S]*?(</p>)",
+   "put": "\\g<1>Ya, bila masa bera di luar musim cukup panjang dan kelengasan cukup agar penutup tanah mapan sebelum tanaman berikutnya. Cocokkan jendelanya dengan kalender tanam setempat.\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r2-faq2j-en",
+   "locale": "en",
+   "find": "(\"text\":\\s*\")Yes\\.\\s+Rainfed\\s+systems\\s+in\\s+Western\\s+Visayas[^\"]*(\")",
+   "put": "\\g<1>Yes, where the off-season fallow is long enough and there is enough moisture for the cover to establish before the next crop. Check the window against your local cropping calendar.\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r2-faq2j-fil",
+   "locale": "fil",
+   "find": "(\"text\":\\s*\")Oo\\.\\s+Partikular\\s+na\\s+nakikinabang\\s+ang\\s+mga\\s+rainfed\\s+system[^\"]*(\")",
+   "put": "\\g<1>Oo, kung sapat ang haba ng off-season fallow at may sapat na halumigmig upang maitatag ang cover bago ang susunod na pananim. Ihambing ang window sa lokal na kalendaryo ng pagtatanim.\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r2-faq2j-es",
+   "locale": "es",
+   "find": "(\"text\":\\s*\")Sí\\.\\s+Los\\s+sistemas\\s+de\\s+secano\\s+de\\s+Western\\s+Visayas[^\"]*(\")",
+   "put": "\\g<1>Sí, cuando el barbecho fuera de temporada es lo bastante largo y hay humedad suficiente para que la cobertura se establezca antes del siguiente cultivo. Compare la ventana con el calendario de cultivo local.\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r2-faq2j-id",
+   "locale": "id",
+   "find": "(\"text\":\\s*\")Ya\\.\\s+Sistem\\s+tadah\\s+hujan\\s+di\\s+Western\\s+Visayas[^\"]*(\")",
+   "put": "\\g<1>Ya, bila masa bera di luar musim cukup panjang dan kelengasan cukup agar penutup tanah mapan sebelum tanaman berikutnya. Cocokkan jendelanya dengan kalender tanam setempat.\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r3-meta-en",
+   "locale": "en",
+   "find": "Mucuna,\\s+Pueraria,\\s+Calopogonium\\s+green\\s+manure\\s+for\\s+Central\\s+Luzon,\\s+Cagayan\\s+Valley,\\s+Visayas\\s+rotations\\.",
+   "put": "where a legume green manure fits the fallow, which species suit long rotations, and what to check first.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r3-meta-fil",
+   "locale": "fil",
+   "find": "Mucuna,\\s+Pueraria,\\s+Calopogonium\\s+bilang\\s+green\\s+manure\\s+para\\s+sa\\s+Central\\s+Luzon,\\s+Cagayan\\s+Valley\\s+at\\s+Visayas\\s+\\(crop\\s+rotation\\)\\.",
+   "put": "kung saan akma ang legume green manure sa fallow, aling species ang angkop sa mahabang rotation, at ano ang dapat suriin.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r3-meta-es",
+   "locale": "es",
+   "find": "abono\\s+verde\\s+de\\s+Mucuna,\\s+Pueraria\\s+y\\s+Calopogonium\\s+para\\s+rotaciones\\s+en\\s+Central\\s+Luzon,\\s+Cagayan\\s+Valley\\s+y\\s+Visayas\\.",
+   "put": "dónde encaja un abono verde de leguminosas en el barbecho, qué especies convienen a rotaciones largas y qué revisar.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r3-meta-id",
+   "locale": "id",
+   "find": "pupuk\\s+hijau\\s+Mucuna,\\s+Pueraria,\\s+Calopogonium\\s+untuk\\s+rotasi\\s+di\\s+Central\\s+Luzon,\\s+Cagayan\\s+Valley,\\s+dan\\s+Visayas\\.",
+   "put": "kapan pupuk hijau kacangan cocok pada masa bera, spesies untuk rotasi panjang, dan hal yang perlu diperiksa.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ]
+  },
+  {
+   "id": "r3-a2-4-en",
+   "locale": "en",
+   "find": ",\\s+such\\s+as\\s+(?:<a[^>]*>)?Pueraria\\s+javanica\\s+\\(PJ\\)(?:</a>)?,\\s+can\\s+supply",
+   "put": " can supply",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r3-a2-4-fil",
+   "locale": "fil",
+   "find": ",\\s+tulad\\s+ng\\s+(?:<a[^>]*>)?Pueraria\\s+javanica\\s+\\(PJ\\)(?:</a>)?,\\s+ay\\s+makapagbibigay",
+   "put": " ay makapagbibigay",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r3-a2-4-es",
+   "locale": "es",
+   "find": ",\\s+como\\s+(?:<a[^>]*>)?Pueraria\\s+javanica\\s+\\(PJ\\)(?:</a>)?,\\s+puede\\s+aportar",
+   "put": " puede aportar",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r3-a2-4-id",
+   "locale": "id",
+   "find": ",\\s+seperti\\s+(?:<a[^>]*>)?Pueraria\\s+javanica\\s+\\(PJ\\)(?:</a>)?,\\s+dapat\\s+memasok",
+   "put": " dapat memasok",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r3-a2-7-en",
+   "locale": "en",
+   "find": "(<p>\\s*)Pueraria\\s+javanica,[\\s\\S]*?(</p>)",
+   "put": "\\g<1>Green-manure legumes fix nitrogen through compatible rhizobia (nitrogen-fixing bacteria) in their root nodules, which convert atmospheric N₂ into ammonia that moves into plant tissue. When the legume is incorporated (usually by in-situ mulching or plowing some weeks before rice transplanting), that plant nitrogen becomes soil organic matter.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r3-a2-7-fil",
+   "locale": "fil",
+   "find": "(<p>\\s*)Ang\\s+Pueraria\\s+javanica,[\\s\\S]*?(</p>)",
+   "put": "\\g<1>Nagfi-fix ng nitrogen ang mga green-manure legume sa pamamagitan ng katugmang rhizobia (nitrogen-fixing bacteria) sa kanilang mga root nodule, na nagko-convert ng atmospheric N₂ tungo sa ammonia na pumapasok sa tisyu ng halaman. Kapag isinama ang legume sa lupa (karaniwan sa pamamagitan ng in-situ mulching o pag-aararo ilang linggo bago ang paglilipat-tanim ng palay), nagiging organikong bagay ng lupa ang nitrogen ng halaman.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r3-a2-7-es",
+   "locale": "es",
+   "find": "(<p>\\s*)Pueraria\\s+javanica,[\\s\\S]*?(</p>)",
+   "put": "\\g<1>Las leguminosas de abono verde fijan nitrógeno mediante rizobios compatibles (bacterias fijadoras de nitrógeno) en sus nódulos radiculares, que convierten el N₂ atmosférico en amoníaco que pasa al tejido de la planta. Cuando la leguminosa se incorpora (por lo general mediante acolchado in situ o arado unas semanas antes del trasplante del arroz), ese nitrógeno de la planta pasa a formar parte de la materia orgánica del suelo.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r3-a2-7-id",
+   "locale": "id",
+   "find": "(<p>\\s*)Pueraria\\s+javanica,[\\s\\S]*?(</p>)",
+   "put": "\\g<1>Kacangan pupuk hijau menambat nitrogen melalui rhizobia yang sesuai (bakteri penambat nitrogen) dalam bintil akarnya, yang mengubah N₂ atmosfer menjadi amonia yang masuk ke jaringan tanaman. Ketika kacangan dibenamkan (biasanya dengan mulsa in situ atau pembajakan beberapa minggu sebelum pindah tanam padi), nitrogen tanaman tersebut menjadi bahan organik tanah.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r1-a2-8-en",
+   "locale": "en",
+   "find": "found\\s+rice\\s+yields\\s+after\\s+a\\s+legume\\s+averaged\\s+15\\.7%\\s+higher\\s+than\\s+in\\s+rotations\\s+without\\s+one\\s+\\(Yao\\s+et\\s+al\\.\\s+2025\\)\\.\\s+That\\s+is\\s+an\\s+average\\s+across\\s+many\\s+sites\\s+and\\s+systems,\\s+not\\s+a\\s+promise\\s+for\\s+any\\s+one\\s+farm\\.",
+   "put": "found that legume inclusion increased subsequent rice yield by an average of 15.7%, with a median effect of 8.8% (Yao et al. 2025). That is a global systematic synthesis, not a controlled Philippine-only field trial, and not a promise for any one farm.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r1-a2-8-fil",
+   "locale": "fil",
+   "find": "kaysa\\s+sa\\s+mga\\s+rotasyong\\s+walang\\s+legume\\s+\\(Yao\\s+et\\s+al\\.\\s+2025\\)\\.\\s+Average\\s+ito\\s+mula\\s+sa\\s+maraming\\s+lugar\\s+at\\s+sistema,\\s+hindi\\s+pangako\\s+para\\s+sa\\s+iisang\\s+sakahan\\.",
+   "put": "kaysa sa mga rotasyong walang legume, na may median na 8.8% (Yao et al. 2025). Isa itong pandaigdigang sistematikong sintesis, hindi kontroladong field trial na sa Pilipinas lamang, at hindi pangako para sa iisang sakahan.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r1-a2-8-es",
+   "locale": "es",
+   "find": "Ese\\s+es\\s+un\\s+promedio\\s+de\\s+muchos\\s+sitios\\s+y\\s+sistemas,\\s+no\\s+una\\s+promesa\\s+para\\s+una\\s+finca\\s+en\\s+particular\\.",
+   "put": "Es una síntesis sistemática global, no un ensayo de campo controlado solo en Filipinas, y no una promesa para una finca en particular.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r1-a2-8-id",
+   "locale": "id",
+   "find": "Itu\\s+adalah\\s+rata\\-rata\\s+dari\\s+banyak\\s+lokasi\\s+dan\\s+sistem,\\s+bukan\\s+janji\\s+untuk\\s+satu\\s+lahan\\s+mana\\s+pun\\.",
+   "put": "Itu adalah sintesis sistematis global, bukan uji lapangan terkendali khusus Filipina, dan bukan janji untuk satu lahan mana pun.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r2-a2-12a-en",
+   "locale": "en",
+   "find": "\\s+\\(January\\s+to\\s+February\\s+in\\s+Central\\s+Luzon\\)",
+   "put": "",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r2-a2-12a-fil",
+   "locale": "fil",
+   "find": "\\s+\\(Enero\\s+hanggang\\s+Pebrero\\s+sa\\s+Central\\s+Luzon\\)",
+   "put": "",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r2-a2-12a-es",
+   "locale": "es",
+   "find": "\\s+\\(de\\s+enero\\s+a\\s+febrero\\s+en\\s+Central\\s+Luzon\\)",
+   "put": "",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r2-a2-12a-id",
+   "locale": "id",
+   "find": "\\s+\\(Januari\\s+hingga\\s+Februari\\s+di\\s+Central\\s+Luzon\\)",
+   "put": "",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r2-a2-12b-en",
+   "locale": "en",
+   "find": "\\s+during\\s+May\\s+to\\s+August",
+   "put": "",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r2-a2-12b-fil",
+   "locale": "fil",
+   "find": "\\s+mula\\s+Mayo\\s+hanggang\\s+Agosto",
+   "put": "",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r2-a2-12b-es",
+   "locale": "es",
+   "find": ",\\s+de\\s+mayo\\s+a\\s+agosto,\\s+la\\s+mineralización",
+   "put": ", la mineralización",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r2-a2-12b-id",
+   "locale": "id",
+   "find": "\\s+selama\\s+Mei\\s+hingga\\s+Agustus",
+   "put": "",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r3-a2-17-en",
+   "locale": "en",
+   "find": "(<p>\\s*)The\\s+legume\\s+species\\s+matters\\.[\\s\\S]*?(</p>)",
+   "put": "\\g<1>The legume species matters, and so does the length of the fallow. Pueraria javanica and Mucuna bracteata are perennial plantation covers, not 1 to 2 month fallow crops. A shorter-duration green manure outside the five species we supply would need separate assessment for your area.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r3-a2-17-fil",
+   "locale": "fil",
+   "find": "(<p>\\s*)Mahalaga\\s+ang\\s+species\\s+ng\\s+legume\\.[\\s\\S]*?(</p>)",
+   "put": "\\g<1>Mahalaga ang species ng legume, at gayundin ang haba ng fallow. Ang Pueraria javanica at Mucuna bracteata ay mga perennial na takip sa plantasyon, hindi pananim para sa fallow na 1 hanggang 2 buwan. Ang green manure na mas maikli ang tagal at wala sa limang species na aming isinusupply ay mangangailangan ng hiwalay na pagsusuri para sa iyong lugar.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r3-a2-17-es",
+   "locale": "es",
+   "find": "(<p>\\s*)La\\s+especie\\s+de\\s+leguminosa\\s+importa\\.[\\s\\S]*?(</p>)",
+   "put": "\\g<1>La especie de leguminosa importa, y también la duración del barbecho. Pueraria javanica y Mucuna bracteata son coberturas perennes de plantación, no cultivos para barbechos de 1 a 2 meses. Un abono verde de ciclo más corto, fuera de las cinco especies que suministramos, requeriría una evaluación aparte para su zona.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r3-a2-17-id",
+   "locale": "id",
+   "find": "(<p>\\s*)Spesies\\s+kacangan\\s+berpengaruh\\.[\\s\\S]*?(</p>)",
+   "put": "\\g<1>Spesies kacangan berpengaruh, begitu pula lamanya masa bera. Pueraria javanica dan Mucuna bracteata adalah penutup tanah menahun untuk perkebunan, bukan tanaman untuk masa bera 1 sampai 2 bulan. Pupuk hijau berumur lebih pendek di luar lima spesies yang kami pasok memerlukan penilaian tersendiri untuk wilayah Anda.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r2-a2-20-en",
+   "locale": "en",
+   "find": "(<p>\\s*)One\\s+example\\s+schedule\\s+in\\s+wet\\-season\\s+rice\\s+areas:[\\s\\S]*?(</p>)",
+   "put": "\\g<1>Work out the fallow from your local cropping calendar (see PhilRice and IRRI guidance for your area). Any legume cover needs enough moisture and time to establish before the next rice crop. Leave a few weeks between legume incorporation and rice transplanting for initial mineralization and soil settling.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r2-a2-20-fil",
+   "locale": "fil",
+   "find": "(<p>\\s*)Isang\\s+halimbawang\\s+iskedyul\\s+sa\\s+mga\\s+lugar\\s+ng\\s+palay\\s+sa\\s+tag\\-ulan:[\\s\\S]*?(</p>)",
+   "put": "\\g<1>Alamin ang fallow mula sa lokal na kalendaryo ng pagtatanim (tingnan ang gabay ng PhilRice at IRRI para sa iyong lugar). Kailangan ng anumang legume cover ng sapat na halumigmig at panahon upang maitatag bago ang susunod na tanim na palay. Maglaan ng ilang linggo sa pagitan ng pagsasama ng legume sa lupa at ng paglilipat-tanim ng palay para sa paunang mineralization at pag-ayos ng lupa.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r2-a2-20-es",
+   "locale": "es",
+   "find": "(<p>\\s*)Un\\s+calendario\\s+de\\s+ejemplo\\s+en\\s+zonas\\s+de\\s+arroz\\s+de\\s+estación\\s+lluviosa:[\\s\\S]*?(</p>)",
+   "put": "\\g<1>Determine el barbecho a partir del calendario de cultivo local (consulte las guías de PhilRice e IRRI para su zona). Toda cobertura de leguminosas necesita suficiente humedad y tiempo para establecerse antes del siguiente cultivo de arroz. Deje unas semanas entre la incorporación de la leguminosa y el trasplante del arroz para la mineralización inicial y el asentamiento del suelo.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r2-a2-20-id",
+   "locale": "id",
+   "find": "(<p>\\s*)Satu\\s+contoh\\s+jadwal\\s+di\\s+daerah\\s+padi\\s+musim\\s+hujan:[\\s\\S]*?(</p>)",
+   "put": "\\g<1>Tentukan masa bera dari kalender tanam setempat (lihat panduan PhilRice dan IRRI untuk wilayah Anda). Setiap kacangan penutup tanah memerlukan kelengasan dan waktu yang cukup untuk mapan sebelum tanaman padi berikutnya. Sisakan beberapa minggu antara pembenaman kacangan dan pindah tanam padi untuk mineralisasi awal dan pemantapan tanah.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r3-a2-23-en",
+   "locale": "en",
+   "find": "Legume\\s+seed\\s+\\(PJ\\),",
+   "put": "Legume seed,",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r3-a2-23-fil",
+   "locale": "fil",
+   "find": "ang\\s+buto\\s+ng\\s+legume\\s+\\(PJ\\),",
+   "put": "ang buto ng legume,",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r3-a2-23-es",
+   "locale": "es",
+   "find": "La\\s+semilla\\s+de\\s+leguminosa\\s+\\(PJ\\),",
+   "put": "La semilla de leguminosa,",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r3-a2-23-id",
+   "locale": "id",
+   "find": "Benih\\s+kacangan\\s+\\(PJ\\),",
+   "put": "Benih kacangan,",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r1-a1-title-en",
+   "locale": "en",
+   "find": "lifting\\s+Philippine\\s+paddy\\s+yield",
+   "put": "what a global study found on paddy yield",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-before-rice-ph-paddy"
+   ]
+  },
+  {
+   "id": "r1-a1-title-fil",
+   "locale": "fil",
+   "find": "pagpapataas\\s+ng\\s+ani\\s+ng\\s+palay\\s+sa\\s+Pilipinas",
+   "put": "ang natuklasan ng isang pandaigdigang pag-aaral sa ani ng palay",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-before-rice-ph-paddy"
+   ]
+  },
+  {
+   "id": "r1-a1-title-es",
+   "locale": "es",
+   "find": "más\\s+rendimiento\\s+en\\s+los\\s+arrozales\\s+filipinos",
+   "put": "lo que halló un estudio global sobre el rendimiento del arroz",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-before-rice-ph-paddy"
+   ]
+  },
+  {
+   "id": "r1-a1-title-id",
+   "locale": "id",
+   "find": "menaikkan\\s+hasil\\s+sawah\\s+Filipina",
+   "put": "temuan studi global tentang hasil padi sawah",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-before-rice-ph-paddy"
+   ]
+  },
+  {
+   "id": "r1-a1-mt-fil",
+   "locale": "fil",
+   "find": "pagtaas\\s+ng\\s+ani\\s+ng\\s+palay\\s+sa\\s+Pilipinas",
+   "put": "natuklasan ng pandaigdigang pag-aaral",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-before-rice-ph-paddy"
+   ]
+  },
+  {
+   "id": "r1-a1-mt-es",
+   "locale": "es",
+   "find": "más\\s+rendimiento\\s+en\\s+Filipinas",
+   "put": "lo que halló un estudio global",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-before-rice-ph-paddy"
+   ]
+  },
+  {
+   "id": "r1-a1-md-en",
+   "locale": "en",
+   "find": "A\\s+legume\\s+before\\s+rice\\s+raised\\s+the\\s+next\\s+rice\\s+yield\\s+by\\s+about\\s+15\\.7\\s+percent\\s+on\\s+average\\s+in\\s+a\\s+global\\s+meta\\-analysis\\.\\s+How\\s+to\\s+fit\\s+one\\s+into\\s+a\\s+Philippine\\s+paddy\\s+rotation\\.",
+   "put": "Legume inclusion raised the next rice yield by 15.7% on average (median 8.8%) in a global synthesis, not a Philippine trial. How to test it on your paddies.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-before-rice-ph-paddy"
+   ]
+  },
+  {
+   "id": "r1-a1-md-fil",
+   "locale": "fil",
+   "find": "Sa\\s+pandaigdigang\\s+meta\\-analysis,\\s+tumaas\\s+nang\\s+mga\\s+15\\.7\\s+porsiyento\\s+sa\\s+karaniwan\\s+ang\\s+ani\\s+ng\\s+palay\\s+na\\s+sumunod\\s+sa\\s+legume\\.\\s+Paano\\s+ito\\s+isasama\\s+sa\\s+palayan\\s+sa\\s+Pilipinas\\.",
+   "put": "Sa isang pandaigdigang sintesis, hindi trial sa Pilipinas, tumaas nang 15.7% sa karaniwan (median 8.8%) ang ani ng palay na sumunod sa legume. Paano ito subukan.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-before-rice-ph-paddy"
+   ]
+  },
+  {
+   "id": "r1-a1-md-es",
+   "locale": "es",
+   "find": "Una\\s+leguminosa\\s+antes\\s+del\\s+arroz\\s+elevó\\s+el\\s+rendimiento\\s+siguiente\\s+cerca\\s+de\\s+15,7\\s+por\\s+ciento\\s+en\\s+promedio\\s+en\\s+un\\s+metaanálisis\\s+global\\.\\s+Cómo\\s+integrarla\\s+en\\s+Filipinas\\.",
+   "put": "En una síntesis global, no un ensayo filipino, la leguminosa elevó el rendimiento del arroz siguiente un 15,7% en promedio (mediana 8,8%). Cómo probarlo.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-before-rice-ph-paddy"
+   ]
+  },
+  {
+   "id": "r1-a1-md-id",
+   "locale": "id",
+   "find": "Kacangan\\s+sebelum\\s+padi\\s+menaikkan\\s+hasil\\s+padi\\s+berikutnya\\s+sekitar\\s+15,7\\s+persen\\s+rata\\-rata\\s+dalam\\s+meta\\-analisis\\s+global\\.\\s+Cara\\s+menerapkannya\\s+di\\s+sawah\\s+Filipina\\.",
+   "put": "Dalam sintesis global, bukan uji di Filipina, kacangan menaikkan hasil padi berikutnya rata-rata 15,7% (median 8,8%). Cara mengujinya di sawah Anda.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-before-rice-ph-paddy"
+   ]
+  },
+  {
+   "id": "r1-a1-4-en",
+   "locale": "en",
+   "find": "(<p>\\s*)Growing\\s+a\\s+legume\\s+before\\s+rice\\s+raises[\\s\\S]*?(</p>)",
+   "put": "\\g<1>Legume inclusion increased subsequent rice yield by an average of 15.7% globally, with a median effect of 8.8% (Yao et al. 2025). That figure comes from a global systematic synthesis of legume-rice rotations (1,483 paired comparisons), not from a controlled Philippine-only field trial. The legume fixes nitrogen and feeds the soil, so the rice starts on richer ground. For Philippine paddy farmers it is a practice to test on your own paddies, not a promised yield. Here is how it works and how to put it into practice.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-before-rice-ph-paddy"
+   ]
+  },
+  {
+   "id": "r1-a1-4-fil",
+   "locale": "fil",
+   "find": "(<p>\\s*)Ang\\s+pagtatanim\\s+ng\\s+legume\\s+bago\\s+ang\\s+palay\\s+ay\\s+nagpapataas[\\s\\S]*?(</p>)",
+   "put": "\\g<1>Sa pandaigdigang antas, ang pagsasama ng legume ay nagpataas ng ani ng kasunod na palay nang 15.7% sa karaniwan, na may median na epekto na 8.8% (Yao et al. 2025). Galing ang bilang na iyon sa isang pandaigdigang sistematikong sintesis ng mga legume-rice rotation (1,483 magkapares na paghahambing), hindi sa kontroladong field trial na sa Pilipinas lamang. Nagfi-fix ng nitrogen ang legume at pinakakain nito ang lupa, kaya nagsisimula ang palay sa mas matabang lupa. Para sa mga magsasaka ng palay sa Pilipinas, isa itong gawaing dapat subukan sa sariling palayan, hindi isang ipinangakong ani. Narito kung paano ito gumagana at kung paano ito isasagawa.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-before-rice-ph-paddy"
+   ]
+  },
+  {
+   "id": "r1-a1-4-es",
+   "locale": "es",
+   "find": "(<p>\\s*)Cultivar\\s+una\\s+leguminosa\\s+antes\\s+del\\s+arroz\\s+eleva[\\s\\S]*?(</p>)",
+   "put": "\\g<1>La inclusión de leguminosas aumentó el rendimiento del arroz siguiente en un promedio de 15,7% a escala global, con una mediana de 8,8% (Yao et al. 2025). Esa cifra proviene de una síntesis sistemática global de rotaciones leguminosa-arroz (1.483 comparaciones pareadas), no de un ensayo de campo controlado solo en Filipinas. La leguminosa fija nitrógeno y alimenta el suelo, de modo que el arroz parte de un terreno más rico. Para los arroceros filipinos es una práctica que conviene probar en sus propias parcelas, no un rendimiento prometido. Así funciona y así se pone en práctica.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-before-rice-ph-paddy"
+   ]
+  },
+  {
+   "id": "r1-a1-4-id",
+   "locale": "id",
+   "find": "(<p>\\s*)Menanam\\s+kacangan\\s+sebelum\\s+padi\\s+menaikkan[\\s\\S]*?(</p>)",
+   "put": "\\g<1>Penyertaan kacangan meningkatkan hasil padi berikutnya rata-rata 15,7% secara global, dengan median 8,8% (Yao et al. 2025). Angka itu berasal dari sintesis sistematis global atas rotasi kacangan-padi (1.483 perbandingan berpasangan), bukan dari uji lapangan terkendali khusus Filipina. Kacangan menambat nitrogen dan memberi makan tanah, sehingga padi mulai tumbuh di tanah yang lebih subur. Bagi petani padi sawah Filipina, ini praktik yang perlu diuji di petak sendiri, bukan hasil yang dijanjikan. Berikut cara kerjanya dan cara menerapkannya.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-before-rice-ph-paddy"
+   ]
+  },
+  {
+   "id": "r1-a1-6-en",
+   "locale": "en",
+   "find": "(<p>\\s*)A\\s+legume\\s+before\\s+rice\\s+raises\\s+the\\s+next\\s+rice[\\s\\S]*?(</p>)",
+   "put": "\\g<1>Legume inclusion increased subsequent rice yield by an average of 15.7% globally, with a median effect of 8.8% (Yao et al. 2025), across 1,483 paired comparisons of legume-rice rotations. That figure is an average across many sites and systems, so your result will vary with soil, the legume used, and how well it is grown and incorporated. It is a global systematic synthesis, not a controlled Philippine-only field trial, so measure the result on your own paddies.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-before-rice-ph-paddy"
+   ]
+  },
+  {
+   "id": "r1-a1-6-fil",
+   "locale": "fil",
+   "find": "(<p>\\s*)Ang\\s+legume\\s+bago\\s+ang\\s+palay\\s+ay\\s+nagpapataas[\\s\\S]*?(</p>)",
+   "put": "\\g<1>Sa pandaigdigang antas, ang pagsasama ng legume ay nagpataas ng ani ng kasunod na palay nang 15.7% sa karaniwan, na may median na epekto na 8.8% (Yao et al. 2025), mula sa 1,483 magkapares na paghahambing ng mga legume-rice rotation. Average ang bilang na iyon mula sa maraming lugar at sistema, kaya mag-iiba ang iyong resulta ayon sa lupa, sa legume na ginamit, at sa husay ng pagpapalago at pagsasama nito sa lupa. Isa itong pandaigdigang sistematikong sintesis, hindi kontroladong field trial na sa Pilipinas lamang, kaya sukatin ang resulta sa sarili mong palayan.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-before-rice-ph-paddy"
+   ]
+  },
+  {
+   "id": "r1-a1-6-es",
+   "locale": "es",
+   "find": "(<p>\\s*)Una\\s+leguminosa\\s+antes\\s+del\\s+arroz\\s+eleva[\\s\\S]*?(</p>)",
+   "put": "\\g<1>La inclusión de leguminosas aumentó el rendimiento del arroz siguiente en un promedio de 15,7% a escala global, con una mediana de 8,8% (Yao et al. 2025), en 1.483 comparaciones pareadas de rotaciones leguminosa-arroz. Esa cifra es un promedio de muchos sitios y sistemas, por lo que su resultado variará según el suelo, la leguminosa utilizada y lo bien que se cultive e incorpore. Es una síntesis sistemática global, no un ensayo de campo controlado solo en Filipinas, así que mida el resultado en sus propias parcelas.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-before-rice-ph-paddy"
+   ]
+  },
+  {
+   "id": "r1-a1-6-id",
+   "locale": "id",
+   "find": "(<p>\\s*)Kacangan\\s+sebelum\\s+padi\\s+menaikkan[\\s\\S]*?(</p>)",
+   "put": "\\g<1>Penyertaan kacangan meningkatkan hasil padi berikutnya rata-rata 15,7% secara global, dengan median 8,8% (Yao et al. 2025), dari 1.483 perbandingan berpasangan atas rotasi kacangan-padi. Angka itu adalah rata-rata dari banyak lokasi dan sistem, sehingga hasil Anda akan berbeda menurut tanah, kacangan yang dipakai, serta seberapa baik kacangan itu ditumbuhkan dan dibenamkan. Ini sintesis sistematis global, bukan uji lapangan terkendali khusus Filipina, jadi ukurlah hasilnya di petak sawah Anda sendiri.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-before-rice-ph-paddy"
+   ]
+  },
+  {
+   "id": "r1-a1-15-en",
+   "locale": "en",
+   "find": "(<p>\\s*)On\\s+average\\s+about\\s+15\\.7\\s+percent\\s+more,[\\s\\S]*?(</p>)",
+   "put": "\\g<1>Legume inclusion increased subsequent rice yield by an average of 15.7% globally, with a median effect of 8.8% (Yao et al. 2025). That is a global systematic synthesis, not a controlled Philippine-only field trial. Your result varies with soil, the legume, and how well it is grown and incorporated.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-before-rice-ph-paddy"
+   ]
+  },
+  {
+   "id": "r1-a1-15-fil",
+   "locale": "fil",
+   "find": "(<p>\\s*)Sa\\s+average,\\s+humigit\\-kumulang\\s+15\\.7\\s+porsiyento\\s+pa,[\\s\\S]*?(</p>)",
+   "put": "\\g<1>Sa pandaigdigang antas, ang pagsasama ng legume ay nagpataas ng ani ng kasunod na palay nang 15.7% sa karaniwan, na may median na epekto na 8.8% (Yao et al. 2025). Isa itong pandaigdigang sistematikong sintesis, hindi kontroladong field trial na sa Pilipinas lamang. Nag-iiba ang iyong resulta ayon sa lupa, sa legume, at sa husay ng pagpapalago at pagsasama nito sa lupa.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-before-rice-ph-paddy"
+   ]
+  },
+  {
+   "id": "r1-a1-15-es",
+   "locale": "es",
+   "find": "(<p>\\s*)En\\s+promedio,\\s+alrededor\\s+de\\s+un\\s+15,7\\s+por\\s+ciento\\s+más,[\\s\\S]*?(</p>)",
+   "put": "\\g<1>La inclusión de leguminosas aumentó el rendimiento del arroz siguiente en un promedio de 15,7% a escala global, con una mediana de 8,8% (Yao et al. 2025). Es una síntesis sistemática global, no un ensayo de campo controlado solo en Filipinas. Su resultado varía según el suelo, la leguminosa y lo bien que se cultive e incorpore.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-before-rice-ph-paddy"
+   ]
+  },
+  {
+   "id": "r1-a1-15-id",
+   "locale": "id",
+   "find": "(<p>\\s*)Secara\\s+rata\\-rata\\s+sekitar\\s+15,7\\s+persen\\s+lebih\\s+banyak,[\\s\\S]*?(</p>)",
+   "put": "\\g<1>Penyertaan kacangan meningkatkan hasil padi berikutnya rata-rata 15,7% secara global, dengan median 8,8% (Yao et al. 2025). Itu sintesis sistematis global, bukan uji lapangan terkendali khusus Filipina. Hasil Anda berbeda menurut tanah, kacangan, serta seberapa baik kacangan itu ditumbuhkan dan dibenamkan.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-before-rice-ph-paddy"
+   ]
+  },
+  {
+   "id": "r2-a1-12-en",
+   "locale": "en",
+   "find": "(then\\s+incorporate\\s+it\\s+as\\s+green\\s+manure\\s+ahead\\s+of\\s+transplanting\\.)(?!\\s+Work out)",
+   "put": "\\g<1> Work out the window from your local cropping calendar (see PhilRice and IRRI guidance for your area); any legume cover needs enough moisture and time to establish before the next rice crop. Pueraria javanica and Mucuna bracteata are not 1 to 2 month fallow crops, and a shorter-duration green manure outside the five species we supply would need separate assessment.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-before-rice-ph-paddy"
+   ]
+  },
+  {
+   "id": "r2-a1-12-fil",
+   "locale": "fil",
+   "find": "(pagkatapos\\s+ay\\s+isama\\s+ito\\s+bilang\\s+green\\s+manure\\s+bago\\s+maglipat\\.)(?!\\s+Alamin)",
+   "put": "\\g<1> Alamin ang window mula sa lokal na kalendaryo ng pagtatanim (tingnan ang gabay ng PhilRice at IRRI para sa iyong lugar); kailangan ng anumang legume cover ng sapat na halumigmig at panahon upang maitatag bago ang susunod na tanim na palay. Ang Pueraria javanica at Mucuna bracteata ay hindi pananim para sa fallow na 1 hanggang 2 buwan, at ang green manure na mas maikli ang tagal at wala sa limang species na aming isinusupply ay mangangailangan ng hiwalay na pagsusuri.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-before-rice-ph-paddy"
+   ]
+  },
+  {
+   "id": "r2-a1-12-es",
+   "locale": "es",
+   "find": "(y\\s+luego\\s+incorpórela\\s+como\\s+abono\\s+verde\\s+antes\\s+del\\s+trasplante\\.)(?!\\s+Determine)",
+   "put": "\\g<1> Determine la ventana a partir del calendario de cultivo local (consulte las guías de PhilRice e IRRI para su zona); toda cobertura de leguminosas necesita suficiente humedad y tiempo para establecerse antes del siguiente cultivo de arroz. Pueraria javanica y Mucuna bracteata no son cultivos para barbechos de 1 a 2 meses, y un abono verde de ciclo más corto, fuera de las cinco especies que suministramos, requeriría una evaluación aparte.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-before-rice-ph-paddy"
+   ]
+  },
+  {
+   "id": "r2-a1-12-id",
+   "locale": "id",
+   "find": "(lalu\\s+benamkan\\s+sebagai\\s+pupuk\\s+hijau\\s+sebelum\\s+pindah\\s+tanam\\.)(?!\\s+Tentukan)",
+   "put": "\\g<1> Tentukan jendelanya dari kalender tanam setempat (lihat panduan PhilRice dan IRRI untuk wilayah Anda); setiap kacangan penutup tanah memerlukan kelengasan dan waktu yang cukup untuk mapan sebelum tanaman padi berikutnya. Pueraria javanica dan Mucuna bracteata bukan tanaman untuk masa bera 1 sampai 2 bulan, dan pupuk hijau berumur lebih pendek di luar lima spesies yang kami pasok memerlukan penilaian tersendiri.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-before-rice-ph-paddy"
+   ]
+  },
+  {
+   "id": "r1-bio-en",
+   "locale": "en",
+   "find": "found\\s+rice\\s+yields\\s+after\\s+a\\s+legume\\s+averaged\\s+15\\.7%\\s+higher\\s+than\\s+without\\s+one\\s+\\(Yao\\s+et\\s+al\\.\\s+2025\\)\\.",
+   "put": "found that legume inclusion increased subsequent rice yield by an average of 15.7%, with a median effect of 8.8% (Yao et al. 2025); that is a global synthesis, not a controlled Philippine-only field trial.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soil-biology-philippine-rice"
+   ]
+  },
+  {
+   "id": "r1-bio-fil",
+   "locale": "fil",
+   "find": "kaysa\\s+kung\\s+wala\\s+nito\\s+\\(Yao\\s+et\\s+al\\.\\s+2025\\)\\.",
+   "put": "kaysa kung wala nito, na may median na 8.8% (Yao et al. 2025); isa itong pandaigdigang sintesis, hindi kontroladong field trial na sa Pilipinas lamang.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soil-biology-philippine-rice"
+   ]
+  },
+  {
+   "id": "r1-bio-es",
+   "locale": "es",
+   "find": "que\\s+sin\\s+ella,\\s+con\\s+una\\s+mediana\\s+de\\s+8,8%\\s+\\(Yao\\s+et\\s+al\\.\\s+2025\\)\\.",
+   "put": "que sin ella, con una mediana de 8,8% (Yao et al. 2025); es una síntesis global, no un ensayo de campo controlado solo en Filipinas.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soil-biology-philippine-rice"
+   ]
+  },
+  {
+   "id": "r1-bio-id",
+   "locale": "id",
+   "find": "daripada\\s+tanpa\\s+kacangan,\\s+dengan\\s+median\\s+8,8%\\s+\\(Yao\\s+et\\s+al\\.\\s+2025\\)\\.",
+   "put": "daripada tanpa kacangan, dengan median 8,8% (Yao et al. 2025); itu sintesis global, bukan uji lapangan terkendali khusus Filipina.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soil-biology-philippine-rice"
+   ]
+  },
+  {
+   "id": "r3-annual-en",
+   "locale": "en",
+   "find": "If\\s+fallow\\s+starts\\s+in\\s+May,\\s+drill\\s+PJ",
+   "put": "If your fallow is long enough for a legume cover to establish (PJ is not a 1 to 2 month fallow crop), drill PJ",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "annual-soil-program-philippine-farms"
+   ]
+  },
+  {
+   "id": "r3-annual-fil",
+   "locale": "fil",
+   "find": "Kung\\s+magsisimula\\s+ang\\s+pagpapahinga\\s+sa\\s+Mayo,\\s+itanim\\s+ang\\s+PJ",
+   "put": "Kung sapat ang haba ng iyong fallow upang maitatag ang legume cover (ang PJ ay hindi pananim para sa fallow na 1 hanggang 2 buwan), itanim ang PJ",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "annual-soil-program-philippine-farms"
+   ]
+  },
+  {
+   "id": "r3-annual-es",
+   "locale": "es",
+   "find": "Si\\s+el\\s+barbecho\\s+empieza\\s+en\\s+mayo,\\s+siembre\\s+PJ",
+   "put": "Si su barbecho es lo bastante largo para que se establezca una cobertura de leguminosas (PJ no es un cultivo para barbechos de 1 a 2 meses), siembre PJ",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "annual-soil-program-philippine-farms"
+   ]
+  },
+  {
+   "id": "r3-annual-id",
+   "locale": "id",
+   "find": "Jika\\s+bera\\s+dimulai\\s+pada\\s+bulan\\s+Mei,\\s+tanam\\s+PJ",
+   "put": "Jika masa bera Anda cukup panjang agar kacangan penutup tanah mapan (PJ bukan tanaman untuk masa bera 1 sampai 2 bulan), tanam PJ",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "annual-soil-program-philippine-farms"
+   ]
+  }
+ ]
+}
