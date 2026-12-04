@@ -1,0 +1,678 @@
+{
+ "check": [
+  {
+   "handle": "cover-crops-soil-glossary",
+   "locale": "fil",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-soil-glossary",
+   "locale": "es",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-soil-glossary",
+   "locale": "id",
+   "type": "page"
+  }
+ ],
+ "errors": [],
+ "left_after": [],
+ "mode": "applied",
+ "patch": "kz-003-articles-rulings",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "have hard seed coats and benefit from scarification."
+   ],
+   "n": 1,
+   "near": "ies between lots. Some species, such as Mucuna bracteata and Pueraria javanica, have hard seed coats and benefit from scarification.\",\"url\":\"https://www.kudzuseeds.com/pages/cover-crops-soil-glossary#germination\"",
+   "note": false,
+   "rule": "s5-en-gl2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "typhoon-ready-soil-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Even scattered legume is better than bare soil."
+   ],
+   "n": 1,
+   "near": " in April, you still have time between crop rows if the spacing is wide enough. Even scattered legume is better than bare soil.</p>\n\n  <h3>References</h3>\n  <p style=\"font-size:14px;color:#555;\">\n    Halim, ",
+   "note": false,
+   "rule": "s3-typhoon-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "typhoon-ready-soil-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Mas mainam pa rin ang kalat-kalat na legume kaysa sa hubad na lupa."
+   ],
+   "n": 1,
+   "near": "oras ka pa sa pagitan ng mga hilera ng pananim kung sapat ang lapad ng espasyo. Mas mainam pa rin ang kalat-kalat na legume kaysa sa hubad na lupa.</p>\n\n\n  <h3>Mga Sanggunian</h3>\n\n  <p style=\"font-size:14px;color:#555;\">\n    H",
+   "note": false,
+   "rule": "s3-typhoon-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "typhoon-ready-soil-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Incluso una leguminosa dispersa es mejor que el suelo desnudo."
+   ],
+   "n": 1,
+   "near": "tiempo entre las hileras del cultivo si el espaciamiento es lo bastante amplio. Incluso una leguminosa dispersa es mejor que el suelo desnudo.</p>\n\n  <h3>Referencias</h3>\n  <p style=\"font-size:14px;color:#555;\">\n    Halim,",
+   "note": false,
+   "rule": "s3-typhoon-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "typhoon-ready-soil-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Bahkan kacangan yang tumbuh jarang-jarang lebih baik daripada tanah terbuka."
+   ],
+   "n": 1,
+   "near": "da masih punya waktu di antara barisan tanaman jika jarak tanamnya cukup lebar. Bahkan kacangan yang tumbuh jarang-jarang lebih baik daripada tanah terbuka.</p>\n\n  <h3>Referensi</h3>\n  <p style=\"font-size:14px;color:#555;\">\n    Halim, R",
+   "note": false,
+   "rule": "s3-typhoon-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-planting-guide-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<li>Steep slopes: use MB for its deeper root anchorage</li>\n  "
+   ],
+   "n": 1,
+   "near": "ider MB instead)</li>\n</ul>\n\n<h3>When to Choose a Different Species</h3>\n<ul>\n  <li>Steep slopes: use MB for its deeper root anchorage</li>\n  <li>Heavy shade under mature closed canopies: use <a href=\"/products/centrosema-",
+   "note": false,
+   "rule": "e7-planting-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-planting-guide-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<li>Matatarik na dalisdis: gamitin ang MB para sa mas malalim na pagkakatatag ng ugat nito"
+   ],
+   "n": 1,
+   "near": "ng MB sa halip)</li>\n\n\n</ul>\n\n\n<h3>Kailan Pumili ng Ibang Species</h3>\n\n<ul>\n\n  <li>Matatarik na dalisdis: gamitin ang MB para sa mas malalim na pagkakatatag ng ugat nito</li>\n\n  <li>Mabigat na lilim sa ilalim ng mga mature na saradong canopy: gamitin ang <a ",
+   "note": false,
+   "rule": "e7-planting-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-planting-guide-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<li>Pendientes pronunciadas: use MB por su anclaje radicular más profundo</li>\n  "
+   ],
+   "n": 1,
+   "near": "onsidere MB en su lugar)</li>\n</ul>\n\n<h3>Cuándo elegir otra especie</h3>\n<ul>\n  <li>Pendientes pronunciadas: use MB por su anclaje radicular más profundo</li>\n  <li>Sombra densa bajo doseles maduros cerrados: use <a href=\"/es/products/centro",
+   "note": false,
+   "rule": "e7-planting-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-planting-guide-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<li>Lereng curam: gunakan MB karena perakarannya menambat lebih dalam</li>\n  "
+   ],
+   "n": 1,
+   "near": "kan MB sebagai gantinya)</li>\n</ul>\n\n<h3>Kapan memilih spesies lain</h3>\n<ul>\n  <li>Lereng curam: gunakan MB karena perakarannya menambat lebih dalam</li>\n  <li>Naungan berat di bawah tajuk dewasa yang tertutup: gunakan <a href=\"/id/prod",
+   "note": false,
+   "rule": "e7-planting-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "PJ on steep slopes, MB under heavy shade, or CC where you need aggressive weed suppression"
+   ],
+   "n": 1,
+   "near": "rmed on the quotation.</li>\n  <li>\n<strong>Wrong species for the site:</strong> PJ on steep slopes, MB under heavy shade, or CC where you need aggressive weed suppression. Matching species to conditions matters more than which species is cheapest.</li",
+   "note": false,
+   "rule": "q3-e7-guide-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "PJ sa matatarik na dalisdis, MB sa ilalim ng matinding lilim, o CC kung saan kailangan mo "
+   ],
+   "n": 1,
+   "near": "ion ang lead time.</li>\n\n  <li>\n\n<strong>Maling species para sa lugar:</strong> PJ sa matatarik na dalisdis, MB sa ilalim ng matinding lilim, o CC kung saan kailangan mo ng agresibong pagpigil sa damo. Mas mahalaga ang pagtutugma ng species sa kondisyon kaysa sa kung aling species",
+   "note": false,
+   "rule": "q3-e7-guide-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "PJ en pendientes pronunciadas, MB bajo sombra densa o CC donde necesita una supresión agre"
+   ],
+   "n": 1,
+   "near": "n la cotización.</li>\n  <li>\n<strong>Especie equivocada para el sitio:</strong> PJ en pendientes pronunciadas, MB bajo sombra densa o CC donde necesita una supresión agresiva de malezas. Ajustar la especie a las condiciones importa más que cuál especie es la más bar",
+   "note": false,
+   "rule": "q3-e7-guide-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "PJ di lereng curam, MB di bawah naungan berat, atau CC di tempat Anda memerlukan penekanan"
+   ],
+   "n": 1,
+   "near": " dalam penawaran.</li>\n  <li>\n<strong>Spesies yang salah untuk lokasi:</strong> PJ di lereng curam, MB di bawah naungan berat, atau CC di tempat Anda memerlukan penekanan gulma yang agresif. Mencocokkan spesies dengan kondisi lebih penting daripada spesies mana yang pal",
+   "note": false,
+   "rule": "q3-e7-guide-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pineapple-nutrition-bukidnon",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    " In a coconut plantation on acid soil, intercropped Stylosanthes green manure improved the"
+   ],
+   "n": 1,
+   "near": "he plateau, an acid-tolerant legume such as Stylosanthes guianensis can be used. In a coconut plantation on acid soil, intercropped Stylosanthes green manure improved the organic nitrogen fractions of the soil (Huang et al. 2023).</p>\n<p>A global analysis of legume-rice rotations found higher yields in the ri",
+   "note": false,
+   "rule": "q8-sentence-cited",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pineapple-nutrition-bukidnon",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    " On the strongly acid soils of the plateau, an acid-tolerant legume such as Stylosanthes g",
+    " Stylosanthes guianensis establishes on acid upland soil and adds organic nitrogen."
+   ],
+   "n": 2,
+   "near": "biological nitrogen, lifts organic matter, suppresses weeds, and holds the soil. On the strongly acid soils of the plateau, an acid-tolerant legume such as Stylosanthes guianensis can be used.</p>\n<p>A global analysis of legume-rice rotations found higher yields in the ri",
+   "note": false,
+   "rule": "q8-sentence",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pineapple-nutrition-bukidnon",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<li>Huang, D., Liu, X., Huan, H., Liu, G. &amp; Hu, A. (2023). Intercropping of Stylosanth"
+   ],
+   "n": 1,
+   "near": "ct?product=pueraria-javanica-pj\">Request a quote</a>.</p>\n<h2>Sources</h2>\n<ul>\n<li>Huang, D., Liu, X., Huan, H., Liu, G. &amp; Hu, A. (2023). Intercropping of Stylosanthes green manure could improve the organic nitrogen fractions in a coconut plantation with acid soil. PLOS ONE 18(3): e0277944. <a href=\"https://doi.org/10.1371/journal.pone.0277944\">https://doi.org/10.1371/journal.pone.0277944</a>\n</li>\n<li>Tropical Forages: an interactive selection tool (2020 edition, CIAT and ILRI",
+   "note": false,
+   "rule": "q8-source",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pineapple-nutrition-bukidnon",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    " Sa isang taniman ng niyog na may maasim na lupa, napabuti ng intercropped na Stylosanthes"
+   ],
+   "n": 1,
+   "near": "ring gamitin ang isang acid-tolerant na legume tulad ng Stylosanthes guianensis. Sa isang taniman ng niyog na may maasim na lupa, napabuti ng intercropped na Stylosanthes green manure ang mga organic nitrogen fraction ng lupa (Huang et al. 2023).</p>\n<p>Sa isang pandaigdigang pagsusuri ng legume-rice rotation, mas mataas ang",
+   "note": false,
+   "rule": "q8-sentence-cited",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pineapple-nutrition-bukidnon",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    " Ang Stylosanthes guianensis ay tumutubo sa maasim na lupain sa kabundukan at nagdaragdag ",
+    " Sa mga matinding maasim na lupa ng talampas, maaaring gamitin ang isang acid-tolerant na "
+   ],
+   "n": 2,
+   "near": "nagpapataas ng organikong materyal, sumusupil sa mga damo, at humahawak sa lupa. Sa mga matinding maasim na lupa ng talampas, maaaring gamitin ang isang acid-tolerant na legume tulad ng Stylosanthes guianensis.</p>\n<p>Sa isang pandaigdigang pagsusuri ng legume-rice rotation, mas mataas ang",
+   "note": false,
+   "rule": "q8-sentence",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pineapple-nutrition-bukidnon",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<li>Huang, D., Liu, X., Huan, H., Liu, G. &amp; Hu, A. (2023). Intercropping of Stylosanth"
+   ],
+   "n": 1,
+   "near": "t=pueraria-javanica-pj\">Humingi ng quote</a>.</p>\n<h2>Mga Pinagmulan</h2>\n<ul>\n\n<li>Huang, D., Liu, X., Huan, H., Liu, G. &amp; Hu, A. (2023). Intercropping of Stylosanthes green manure could improve the organic nitrogen fractions in a coconut plantation with acid soil. PLOS ONE 18(3): e0277944. <a href=\"https://doi.org/10.1371/journal.pone.0277944\">https://doi.org/10.1371/journal.pone.0277944</a></li>\n\n<li>Tropical Forages: an interactive selection tool (2020 edition, CIAT and ILRI",
+   "note": false,
+   "rule": "q8-source",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pineapple-nutrition-bukidnon",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " En una plantación de cocoteros sobre suelo ácido, el abono verde de Stylosanthes en culti"
+   ],
+   "n": 1,
+   "near": " puede usarse una leguminosa tolerante a la acidez como Stylosanthes guianensis. En una plantación de cocoteros sobre suelo ácido, el abono verde de Stylosanthes en cultivo intercalado mejoró las fracciones de nitrógeno orgánico del suelo (Huang et al. 2023).</p>\n<p>Un análisis global de rotaciones leguminosa-arroz encontró mayores rendi",
+   "note": false,
+   "rule": "q8-sentence-cited",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pineapple-nutrition-bukidnon",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " En los suelos fuertemente ácidos de la meseta puede usarse una leguminosa tolerante a la ",
+    " Stylosanthes guianensis se establece en suelo ácido de tierras altas y aporta nitrógeno o"
+   ],
+   "n": 2,
+   "near": "eno biológico, eleva la materia orgánica, suprime las malezas y sujeta el suelo. En los suelos fuertemente ácidos de la meseta puede usarse una leguminosa tolerante a la acidez como Stylosanthes guianensis.</p>\n<p>Un análisis global de rotaciones leguminosa-arroz encontró mayores rendi",
+   "note": false,
+   "rule": "q8-sentence",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pineapple-nutrition-bukidnon",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<li>Huang, D., Liu, X., Huan, H., Liu, G. &amp; Hu, A. (2023). Intercropping of Stylosanth"
+   ],
+   "n": 1,
+   "near": "oduct=pueraria-javanica-pj\">Solicitar cotización</a>.</p>\n<h2>Fuentes</h2>\n<ul>\n<li>Huang, D., Liu, X., Huan, H., Liu, G. &amp; Hu, A. (2023). Intercropping of Stylosanthes green manure could improve the organic nitrogen fractions in a coconut plantation with acid soil. PLOS ONE 18(3): e0277944. <a href=\"https://doi.org/10.1371/journal.pone.0277944\">https://doi.org/10.1371/journal.pone.0277944</a>\n</li>\n<li>Tropical Forages: an interactive selection tool (2020 edition, CIAT and ILRI",
+   "note": false,
+   "rule": "q8-source",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pineapple-nutrition-bukidnon",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " Di sebuah perkebunan kelapa pada tanah masam, pupuk hijau Stylosanthes yang ditumpangsari"
+   ],
+   "n": 1,
+   "near": " tersebut, kacangan tahan masam seperti Stylosanthes guianensis dapat digunakan. Di sebuah perkebunan kelapa pada tanah masam, pupuk hijau Stylosanthes yang ditumpangsarikan memperbaiki fraksi nitrogen organik tanah (Huang et al. 2023).</p>\n<p>Sebuah analisis global terhadap rotasi kacangan-padi menemukan hasil yan",
+   "note": false,
+   "rule": "q8-sentence-cited",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pineapple-nutrition-bukidnon",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " Di tanah yang sangat masam di plato tersebut, kacangan tahan masam seperti Stylosanthes g",
+    " Stylosanthes guianensis dapat tumbuh mapan di tanah dataran tinggi yang masam dan menamba"
+   ],
+   "n": 2,
+   "near": "ogen secara biologis, menaikkan bahan organik, menekan gulma, dan menahan tanah. Di tanah yang sangat masam di plato tersebut, kacangan tahan masam seperti Stylosanthes guianensis dapat digunakan.</p>\n<p>Sebuah analisis global terhadap rotasi kacangan-padi menemukan hasil yan",
+   "note": false,
+   "rule": "q8-sentence",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pineapple-nutrition-bukidnon",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<li>Huang, D., Liu, X., Huan, H., Liu, G. &amp; Hu, A. (2023). Intercropping of Stylosanth"
+   ],
+   "n": 1,
+   "near": "act?product=pueraria-javanica-pj\">Minta penawaran</a>.</p>\n<h2>Sumber</h2>\n<ul>\n<li>Huang, D., Liu, X., Huan, H., Liu, G. &amp; Hu, A. (2023). Intercropping of Stylosanthes green manure could improve the organic nitrogen fractions in a coconut plantation with acid soil. PLOS ONE 18(3): e0277944. <a href=\"https://doi.org/10.1371/journal.pone.0277944\">https://doi.org/10.1371/journal.pone.0277944</a>\n</li>\n<li>Tropical Forages: an interactive selection tool (2020 edition, CIAT and ILRI",
+   "note": false,
+   "rule": "q8-source",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "intercropping-cover-crops-young-coconut",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "with Calopogonium caeruleum, Centrosema pubescens, or Stylosanthes guianensis added for sh"
+   ],
+   "n": 1,
+   "near": "uits young coconut?</strong>\nPueraria javanica for the open, sunny young stage, with Calopogonium caeruleum, Centrosema pubescens, or Stylosanthes guianensis added for shade and tough soils as the canopy grows.</p>\n<p><strong>Will a cover crop compete with my coconut inte",
+   "note": false,
+   "rule": "q8-coconut-faq-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "intercropping-cover-crops-young-coconut",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    " In a three-year trial in newly planted coconut on acid soil in Hainan, China, intercroppi",
+    " On acid coconut soils, Stylosanthes guianensis is a green-manure legume used under young "
+   ],
+   "n": 2,
+   "near": ", builds organic matter, and shades out weeds before they claim the open ground. In a three-year trial in newly planted coconut on acid soil in Hainan, China, intercropping the green-manure legume Stylosanthes guianensis raised soil nitrogen (Huang et al. 2023). Wait until the canopy partly closes and the same cover establishes slower. The ",
+   "note": false,
+   "rule": "q8-sentence-cited",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "intercropping-cover-crops-young-coconut",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<li>Huang, D., Liu, X., Huan, H., Liu, G. and Hu, A. (2023). Intercropping of Stylosanthes"
+   ],
+   "n": 1,
+   "near": "ttps://doi.org/10.1007/BF02140044\">https://doi.org/10.1007/BF02140044</a>\n</li>\n<li>Huang, D., Liu, X., Huan, H., Liu, G. and Hu, A. (2023). Intercropping of Stylosanthes green manure could improve the organic nitrogen fractions in a coconut plantation with acid soil. PLOS ONE 18(3): e0277944. <a href=\"https://doi.org/10.1371/journal.pone.0277944\">https://doi.org/10.1371/journal.pone.0277944</a>\n</li>\n<li>Clermont-Dauphin, C., Suvannang, N., Pongwichian, P., Cheylan, V., Hammecker",
+   "note": false,
+   "rule": "q8-source",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "intercropping-cover-crops-young-coconut",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "kasama ang Calopogonium caeruleum, Centrosema pubescens, o Stylosanthes guianensis na idin"
+   ],
+   "n": 1,
+   "near": "batang niyog?</strong>\nPueraria javanica para sa bukas, maaraw na batang yugto, kasama ang Calopogonium caeruleum, Centrosema pubescens, o Stylosanthes guianensis na idinagdag para sa lilim at matigas na lupa habang lumalaki ang canopy.</p>\n<p><strong>Makikipagkumpitensya ba ang isang cover cro",
+   "note": false,
+   "rule": "q8-coconut-faq-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "intercropping-cover-crops-young-coconut",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    " Sa acidic na lupa ng niyog, ang Stylosanthes guianensis ay isang green-manure legume na g",
+    " Sa isang tatlong-taong trial sa bagong taniman ng niyog sa maasim na lupa sa Hainan, Chin"
+   ],
+   "n": 2,
+   "near": "organic matter, at nililiman ang mga damo bago pa nila makuha ang bukas na lupa. Sa isang tatlong-taong trial sa bagong taniman ng niyog sa maasim na lupa sa Hainan, China, pinataas ng intercropping ng green-manure legume na Stylosanthes guianensis ang nitrogen ng lupa (Huang et al. 2023). Hintayin hanggang bahagyang magsara ang canopy at ang parehong cover ay mas mab",
+   "note": false,
+   "rule": "q8-sentence-cited",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "intercropping-cover-crops-young-coconut",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<li>Huang, D., Liu, X., Huan, H., Liu, G. and Hu, A. (2023). Intercropping of Stylosanthes"
+   ],
+   "n": 1,
+   "near": "tps://doi.org/10.1007/BF02140044\">https://doi.org/10.1007/BF02140044</a>\n</li>\n\n<li>Huang, D., Liu, X., Huan, H., Liu, G. and Hu, A. (2023). Intercropping of Stylosanthes green manure could improve the organic nitrogen fractions in a coconut plantation with acid soil. PLOS ONE 18(3): e0277944. <a href=\"https://doi.org/10.1371/journal.pone.0277944\">https://doi.org/10.1371/journal.pone.0277944</a>\n</li>\n\n<li>Clermont-Dauphin, C., Suvannang, N., Pongwichian, P., Cheylan, V., Hammecker",
+   "note": false,
+   "rule": "q8-source",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "intercropping-cover-crops-young-coconut",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "con Calopogonium caeruleum, Centrosema pubescens o Stylosanthes guianensis añadidas para l"
+   ],
+   "n": 1,
+   "near": "otero joven?</strong>\nPueraria javanica para la etapa joven, abierta y soleada, con Calopogonium caeruleum, Centrosema pubescens o Stylosanthes guianensis añadidas para la sombra y los suelos difíciles a medida que crece el dosel.</p>\n<p><strong>¿Competirá un cultivo de cobertura con mi cu",
+   "note": false,
+   "rule": "q8-coconut-faq-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "intercropping-cover-crops-young-coconut",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " En suelos ácidos de cocotero, Stylosanthes guianensis es una leguminosa de abono verde qu",
+    " En un ensayo de tres años en cocotero recién plantado sobre suelo ácido en Hainan, China,"
+   ],
+   "n": 2,
+   "near": "materia orgánica y sombrea las malezas antes de que ocupen el suelo descubierto. En un ensayo de tres años en cocotero recién plantado sobre suelo ácido en Hainan, China, el intercalado de la leguminosa de abono verde Stylosanthes guianensis elevó el nitrógeno del suelo (Huang et al. 2023). Si espera a que el dosel se cierre parcialmente, la misma cobertura se establec",
+   "note": false,
+   "rule": "q8-sentence-cited",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "intercropping-cover-crops-young-coconut",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<li>Huang, D., Liu, X., Huan, H., Liu, G. and Hu, A. (2023). Intercropping of Stylosanthes"
+   ],
+   "n": 1,
+   "near": "ttps://doi.org/10.1007/BF02140044\">https://doi.org/10.1007/BF02140044</a>\n</li>\n<li>Huang, D., Liu, X., Huan, H., Liu, G. and Hu, A. (2023). Intercropping of Stylosanthes green manure could improve the organic nitrogen fractions in a coconut plantation with acid soil. PLOS ONE 18(3): e0277944. <a href=\"https://doi.org/10.1371/journal.pone.0277944\">https://doi.org/10.1371/journal.pone.0277944</a>\n</li>\n<li>Clermont-Dauphin, C., Suvannang, N., Pongwichian, P., Cheylan, V., Hammecker",
+   "note": false,
+   "rule": "q8-source",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "intercropping-cover-crops-young-coconut",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "dengan Calopogonium caeruleum, Centrosema pubescens, atau Stylosanthes guianensis ditambah"
+   ],
+   "n": 1,
+   "near": "elapa muda?</strong>\nPueraria javanica untuk tahap muda yang terbuka dan cerah, dengan Calopogonium caeruleum, Centrosema pubescens, atau Stylosanthes guianensis ditambahkan untuk naungan dan tanah yang berat seiring tajuk tumbuh.</p>\n<p><strong>Apakah tanaman penutup tanah akan bersaing dengan ",
+   "note": false,
+   "rule": "q8-coconut-faq-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "intercropping-cover-crops-young-coconut",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " Dalam percobaan tiga tahun pada kelapa yang baru ditanam di tanah masam di Hainan, Tiongk",
+    " Pada tanah kelapa yang masam, Stylosanthes guianensis adalah kacangan pupuk hijau yang di"
+   ],
+   "n": 2,
+   "near": "mbangun bahan organik, dan menaungi gulma sebelum gulma menguasai tanah terbuka. Dalam percobaan tiga tahun pada kelapa yang baru ditanam di tanah masam di Hainan, Tiongkok, penanaman sela kacangan pupuk hijau Stylosanthes guianensis meningkatkan nitrogen tanah (Huang et al. 2023). Jika menunggu sampai tajuk menutup sebagian, penutup tanah yang sama akan lebih",
+   "note": false,
+   "rule": "q8-sentence-cited",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "intercropping-cover-crops-young-coconut",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<li>Huang, D., Liu, X., Huan, H., Liu, G. and Hu, A. (2023). Intercropping of Stylosanthes"
+   ],
+   "n": 1,
+   "near": "ttps://doi.org/10.1007/BF02140044\">https://doi.org/10.1007/BF02140044</a>\n</li>\n<li>Huang, D., Liu, X., Huan, H., Liu, G. and Hu, A. (2023). Intercropping of Stylosanthes green manure could improve the organic nitrogen fractions in a coconut plantation with acid soil. PLOS ONE 18(3): e0277944. <a href=\"https://doi.org/10.1371/journal.pone.0277944\">https://doi.org/10.1371/journal.pone.0277944</a>\n</li>\n<li>Clermont-Dauphin, C., Suvannang, N., Pongwichian, P., Cheylan, V., Hammecker",
+   "note": false,
+   "rule": "q8-source",
+   "type": "article"
+  }
+ ],
+ "saved": 21,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "kudzu",
+ "tally": {
+  "e7-planting-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e7-planting-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e7-planting-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e7-planting-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-e7-guide-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-e7-guide-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-e7-guide-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-e7-guide-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q8-coconut-faq-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q8-coconut-faq-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q8-coconut-faq-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q8-coconut-faq-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q8-sentence | en | article | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "q8-sentence | es | article | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "q8-sentence | fil | article | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "q8-sentence | id | article | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "q8-sentence-cited | en | article | change": {
+   "matches": 3,
+   "records": 2
+  },
+  "q8-sentence-cited | es | article | change": {
+   "matches": 3,
+   "records": 2
+  },
+  "q8-sentence-cited | fil | article | change": {
+   "matches": 3,
+   "records": 2
+  },
+  "q8-sentence-cited | id | article | change": {
+   "matches": 3,
+   "records": 2
+  },
+  "q8-source | en | article | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "q8-source | es | article | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "q8-source | fil | article | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "q8-source | id | article | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "s3-typhoon-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s3-typhoon-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s3-typhoon-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s3-typhoon-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-en-gl2 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
