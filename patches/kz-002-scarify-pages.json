@@ -1,6 +1,6 @@
 {
  "store": "kudzu",
- "active": true,
+ "active": false,
  "apply": false,
  "languages": [
   "fil",
@@ -810,5 +810,5 @@
    "note": true
   }
  ],
- "status": "Applied in all four languages on 4 Dec 2026 UTC. Final check dry run."
+ "status": "Applied in all four languages on 4 Dec 2026 UTC; final dry run found nothing left. Switched off."
 }
