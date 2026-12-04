@@ -1,0 +1,348 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es"
+ ],
+ "rules": [
+  {
+   "id": "e1-pj-intro-en",
+   "locale": "en",
+   "find": "is\\s+a\\s+fast\\-growing\\s+tropical\\s+legume\\s+cover\\s+crop\\s+for\\s+rubber,\\s+coconut\\s+and\\s+oil\\s+palm\\.",
+   "put": "is a tropical legume cover crop for rubber, coconut and oil palm, vigorous and fast-growing once established.",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "e1-pj-intro-ms",
+   "locale": "ms",
+   "find": "ialah\\s+tanaman\\s+penutup\\s+bumi\\s+kekacang\\s+tropika\\s+yang\\s+cepat\\s+tumbuh\\s+untuk\\s+getah,\\s+kelapa\\s+dan\\s+kelapa\\s+sawit\\.",
+   "put": "ialah tanaman penutup bumi kekacang tropika untuk getah, kelapa dan kelapa sawit, yang subur dan cepat tumbuh setelah bertapak.",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "e1-pj-intro-id",
+   "locale": "id",
+   "find": "adalah\\s+tanaman\\s+penutup\\s+tanah\\s+kacang\\-kacangan\\s+tropis\\s+yang\\s+cepat\\s+tumbuh\\s+untuk\\s+karet,\\s+kelapa,\\s+dan\\s+kelapa\\s+sawit\\.",
+   "put": "adalah tanaman penutup tanah kacang-kacangan tropis untuk karet, kelapa, dan kelapa sawit, yang tumbuh kuat dan cepat setelah mapan.",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "e1-pj-intro-es",
+   "locale": "es",
+   "find": "es\\s+una\\s+leguminosa\\s+de\\s+cobertura\\s+tropical\\s+de\\s+crecimiento\\s+rápido\\s+para\\s+caucho,\\s+cocotero\\s+y\\s+palma\\s+de\\s+aceite\\.",
+   "put": "es una leguminosa de cobertura tropical para caucho, cocotero y palma de aceite, vigorosa y de crecimiento rápido una vez establecida.",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "e1-pj-rapid-en",
+   "locale": "en",
+   "find": "It\\s+forms\\s+rapid\\s+ground\\s+cover;\\s+in\\s+young\\s+rubber",
+   "put": "In young rubber",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "e1-pj-rapid-ms",
+   "locale": "ms",
+   "find": "Ia\\s+membentuk\\s+litupan\\s+tanah\\s+dengan\\s+cepat;\\s+di\\s+kawasan\\s+getah\\s+muda",
+   "put": "Di kawasan getah muda",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "e1-pj-rapid-id",
+   "locale": "id",
+   "find": "Tanaman\\s+ini\\s+cepat\\s+menutup\\s+tanah;\\s+pada\\s+karet\\s+muda",
+   "put": "Pada karet muda",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "e1-pj-rapid-es",
+   "locale": "es",
+   "find": "Forma\\s+una\\s+cobertura\\s+del\\s+suelo\\s+rápida;\\s+en\\s+caucho\\s+joven",
+   "put": "En caucho joven",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "e2-pj-character-en",
+   "locale": "en",
+   "find": "Fast\\-growing,\\s+trailing\\s+to\\s+twining\\s+annual/short\\-lived\\s+perennial\\s+legume\\.",
+   "put": "A creeping, climbing perennial legume that establishes a temporary pioneer cover and may decline after approximately 3 to 4 years under plantation conditions.",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "e2-pj-character-ms",
+   "locale": "ms",
+   "find": "Kekacang\\s+menjalar\\s+hingga\\s+membelit\\s+yang\\s+cepat\\s+tumbuh,\\s+bersifat\\s+semusim\\s+atau\\s+saka\\s+berumur\\s+pendek\\.",
+   "put": "Kekacang saka yang menjalar dan memanjat, membentuk litupan perintis sementara dan mungkin merosot selepas kira-kira 3 hingga 4 tahun dalam keadaan ladang.",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "e2-pj-character-id",
+   "locale": "id",
+   "find": "Kacang\\-kacangan\\s+merambat\\s+hingga\\s+membelit\\s+yang\\s+cepat\\s+tumbuh,\\s+semusim\\s+atau\\s+tahunan\\s+berumur\\s+pendek\\.",
+   "put": "Kacang-kacangan tahunan yang merambat dan memanjat, membentuk penutup tanah perintis sementara, dan dapat menurun setelah sekitar 3 sampai 4 tahun dalam kondisi perkebunan.",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "e2-pj-character-es",
+   "locale": "es",
+   "find": "Leguminosa\\s+anual\\s+o\\s+perenne\\s+de\\s+vida\\s+corta,\\s+de\\s+crecimiento\\s+rápido,\\s+rastrera\\s+a\\s+trepadora\\.",
+   "put": "Leguminosa perenne, rastrera y trepadora, que establece una cobertura pionera temporal y puede decaer después de aproximadamente 3 a 4 años en condiciones de plantación.",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "e4-pj-canopy-en",
+   "locale": "en",
+   "find": "Forms\\s+a\\s+dense,\\s+self\\-regenerating\\s+ground\\s+cover\\s+under\\s+plantation\\s+canopies\\.",
+   "put": "Forms a dense ground cover while the canopy is open.",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "e4-pj-canopy-ms",
+   "locale": "ms",
+   "find": "Membentuk\\s+litupan\\s+tanah\\s+yang\\s+padat\\s+dan\\s+tumbuh\\s+semula\\s+sendiri\\s+di\\s+bawah\\s+kanopi\\s+ladang\\.",
+   "put": "Membentuk litupan tanah yang padat semasa kanopi masih terbuka.",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "e4-pj-canopy-id",
+   "locale": "id",
+   "find": "Membentuk\\s+penutupan\\s+tanah\\s+yang\\s+rapat\\s+dan\\s+dapat\\s+beregenerasi\\s+sendiri\\s+di\\s+bawah\\s+kanopi\\s+perkebunan\\.",
+   "put": "Membentuk penutupan tanah yang rapat selama kanopi masih terbuka.",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "e4-pj-canopy-es",
+   "locale": "es",
+   "find": "Forma\\s+una\\s+cobertura\\s+del\\s+suelo\\s+densa\\s+y\\s+autorregenerable\\s+bajo\\s+el\\s+dosel\\s+de\\s+las\\s+plantaciones\\.",
+   "put": "Forma una cobertura densa del suelo mientras el dosel está abierto.",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "e1-pj-habit-en",
+   "locale": "en",
+   "find": "Vigorous\\s+establishment\\s+under\\s+full\\s+sun\\s+and\\s+moderate\\s+shade\\.",
+   "put": "Moderately slow during initial establishment, but vigorous and fast-growing once established.",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "e1-pj-habit-ms",
+   "locale": "ms",
+   "find": "Tumbuh\\s+dengan\\s+cergas\\s+di\\s+bawah\\s+cahaya\\s+matahari\\s+penuh\\s+dan\\s+teduhan\\s+sederhana\\.",
+   "put": "Agak perlahan pada peringkat awal penubuhan, tetapi subur dan cepat tumbuh setelah bertapak.",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "e1-pj-habit-id",
+   "locale": "id",
+   "find": "Tumbuh\\s+kuat\\s+di\\s+bawah\\s+sinar\\s+matahari\\s+penuh\\s+dan\\s+naungan\\s+sedang\\.",
+   "put": "Agak lambat pada tahap awal pemapanan, tetapi tumbuh kuat dan cepat setelah mapan.",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "e1-pj-habit-es",
+   "locale": "es",
+   "find": "Establecimiento\\s+vigoroso\\s+a\\s+pleno\\s+sol\\s+y\\s+con\\s+sombra\\s+moderada\\.",
+   "put": "Moderadamente lenta durante el establecimiento inicial, pero vigorosa y de crecimiento rápido una vez establecida.",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "n1-pj-card-en",
+   "locale": "en",
+   "find": "(crs-num[^>]*>\\s*)Up to 250",
+   "put": "\\g<1>Approximately 250",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "n1-pj-card-ms",
+   "locale": "ms",
+   "find": "(crs-num[^>]*>\\s*)Sehingga 250",
+   "put": "\\g<1>Kira-kira 250",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "n1-pj-card-id",
+   "locale": "id",
+   "find": "(crs-num[^>]*>\\s*)Hingga 250",
+   "put": "\\g<1>Sekitar 250",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "n1-pj-card-es",
+   "locale": "es",
+   "find": "(crs-num[^>]*>\\s*)Hasta 250",
+   "put": "\\g<1>Aproximadamente 250",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "q3-mb-habit-en",
+   "locale": "en",
+   "find": "Shade\\s+tolerant\\s+during\\s+establishment\\.",
+   "put": "Shade tolerance is moderate to high through canopy maturation; biomass falls under heavy, fully closed canopies.",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "mucuna-bracteata-mb"
+   ]
+  },
+  {
+   "id": "q3-mb-habit-ms",
+   "locale": "ms",
+   "find": "Tahan\\s+teduhan\\s+semasa\\s+peringkat\\s+awal\\.",
+   "put": "Toleransi teduhan sederhana hingga tinggi sepanjang kanopi menjadi matang; biojisim berkurangan di bawah kanopi tebal yang tertutup sepenuhnya.",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "mucuna-bracteata-mb"
+   ]
+  },
+  {
+   "id": "q3-mb-habit-id",
+   "locale": "id",
+   "find": "Toleran\\s+naungan\\s+pada\\s+fase\\s+awal\\.",
+   "put": "Toleransi naungan sedang hingga tinggi selama kanopi menuju dewasa; biomassa menurun di bawah kanopi rapat yang tertutup penuh.",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "mucuna-bracteata-mb"
+   ]
+  },
+  {
+   "id": "q3-mb-habit-es",
+   "locale": "es",
+   "find": "Tolerante\\s+a\\s+la\\s+sombra\\s+durante\\s+el\\s+establecimiento\\.",
+   "put": "Tolerancia a la sombra de moderada a alta durante la maduración del dosel; la biomasa disminuye bajo doseles densos y totalmente cerrados.",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "mucuna-bracteata-mb"
+   ]
+  }
+ ]
+}
