@@ -566,6 +566,62 @@
   },
   {
    "action": "change",
+   "handle": "cover-crop-establishment-problems-philippines-diagnosis-solutions",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<a href=\"/products/calopogonium-mucunoides-cm\">Calopogonium mucunoides (CM)</a> and <a hre"
+   ],
+   "n": 1,
+   "near": "r mature tree canopy is a common mistake, particularly in agroforestry systems. <a href=\"/products/calopogonium-mucunoides-cm\">Calopogonium mucunoides (CM)</a> and <a href=\"/products/mucuna-bracteata-mb\">Mucuna bracteata (MB)</a> both require significant light to establish and will thin out and die under heavy shade.</p><p><strong>Diagnosis:</strong> Cover crop establishes initially in gaps betw",
+   "note": false,
+   "rule": "q3-estab-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-establishment-problems-philippines-diagnosis-solutions",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<a href=\"/fil/products/calopogonium-mucunoides-cm\">Calopogonium mucunoides (CM)</a> at <a "
+   ],
+   "n": 1,
+   "near": "uno ay isang karaniwang pagkakamali, lalo na sa mga sistemang agroforestry. Ang <a href=\"/fil/products/calopogonium-mucunoides-cm\">Calopogonium mucunoides (CM)</a> at <a href=\"/fil/products/mucuna-bracteata-mb\">Mucuna bracteata (MB)</a> ay parehong nangangailangan ng sapat na liwanag upang maitatag at manipis at mamamatay sa ilalim ng matinding lilim.</p><p><strong>Diagnosis:</strong> Ang cover crop ay unang natatag sa mga puwang",
+   "note": false,
+   "rule": "q3-estab-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-establishment-problems-philippines-diagnosis-solutions",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<a href=\"/es/products/calopogonium-mucunoides-cm\">Calopogonium mucunoides (CM)</a> y <a hr"
+   ],
+   "n": 1,
+   "near": "el de árboles maduros es un error común, sobre todo en sistemas agroforestales. <a href=\"/es/products/calopogonium-mucunoides-cm\">Calopogonium mucunoides (CM)</a> y <a href=\"/es/products/mucuna-bracteata-mb\">Mucuna bracteata (MB)</a> requieren mucha luz para establecerse, y se ralean y mueren bajo sombra densa.</p><p><strong>Diagnóstico:</strong> El cultivo de cobertura se establece al ini",
+   "note": false,
+   "rule": "q3-estab-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-establishment-problems-philippines-diagnosis-solutions",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<a href=\"/id/products/calopogonium-mucunoides-cm\">Calopogonium mucunoides (CM)</a> dan <a "
+   ],
+   "n": 1,
+   "near": "uk pohon dewasa adalah kesalahan yang umum, terutama dalam sistem agroforestri. <a href=\"/id/products/calopogonium-mucunoides-cm\">Calopogonium mucunoides (CM)</a> dan <a href=\"/id/products/mucuna-bracteata-mb\">Mucuna bracteata (MB)</a> sama-sama memerlukan banyak cahaya untuk mapan dan akan menipis lalu mati di bawah naungan berat.</p><p><strong>Diagnosis:</strong> Tanaman penutup tanah awalnya mapan di celah ",
+   "note": false,
+   "rule": "q3-estab-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
    "handle": "pueraria-javanica-pj",
    "key": "body_html",
    "locale": "en",
@@ -876,6 +932,22 @@
    "records": 1
   },
   "q2-five-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-estab-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-estab-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-estab-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-estab-id | id | article | change": {
    "matches": 1,
    "records": 1
   }
