@@ -3,7 +3,64 @@
  "errors": [],
  "mode": "dry",
  "patch": "cs-000-probe",
- "rows": [],
+ "rows": [
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    " floor. As palms mature and canopies close, MB biomass production drops, and a more shade-"
+   ],
+   "n": 1,
+   "near": " immature systems where the canopy has not yet closed off light at the inter-row floor. As palms mature and canopies close, MB biomass production drops, and a more shade-tolerant cover (<a href=\"/products/centrosema-pubescens-cp\">Centrosema pubescens</a>, <a href=\"/products/calopogonium-caeruleum-cc\">Calopogonium caeruleum</a>) becomes the better choice.</p>\n<p>This is why our calculator recommendation matrix lists CC and CP-type legumes as the first choice for mature shaded oil palm, not MB.<sup>[10]</sup></p>\n<hr>\n<h2>7) When MB is the right choice and when <em>Pueraria phaseoloides</em> is better</h2>\n<table>\n<thead>\n<tr>\n<t",
+   "note": false,
+   "rule": "probe-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "kok sawit matang dan kanopi bertaut, pengeluaran biomassa MB menurun, dan penutup yang leb"
+   ],
+   "n": 1,
+   "near": "g belum matang, sebelum kanopi menutup cahaya di lantai antara baris. Apabila pokok sawit matang dan kanopi bertaut, pengeluaran biomassa MB menurun, dan penutup yang lebih tahan teduh (<a href=\"/products/centrosema-pubescens-cp\">Centrosema pubescens</a>, <a href=\"/products/calopogonium-caeruleum-cc\">Calopogonium caeruleum</a>) menjadi pilihan yang lebih baik.</p>\n<p>Inilah sebabnya mengapa matriks cadangan kalkulator kami menyenaraikan legum jenis CC dan CP sebagai pilihan pertama untuk kelapa sawit matang yang teduh, bukan MB.<sup>[10]</sup></p>\n<hr>\n<h2>7) Bila MB adalah pilihan yang tepat dan bila <em>Pueraria phaseoloides</em> l",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "pa sawit dewasa dan kanopi menutup, produksi biomassa MB menurun, dan penutup yang lebih t"
+   ],
+   "n": 1,
+   "near": " belum menghasilkan, sebelum kanopi menutup cahaya di lantai gawangan. Saat kelapa sawit dewasa dan kanopi menutup, produksi biomassa MB menurun, dan penutup yang lebih toleran naungan (<a href=\"/products/centrosema-pubescens-cp\">Centrosema pubescens</a>, <a href=\"/products/calopogonium-caeruleum-cc\">Calopogonium caeruleum</a>) menjadi pilihan yang lebih baik.</p>\n<p>Inilah mengapa matriks rekomendasi kalkulator kami mencantumkan legum jenis CC dan CP sebagai pilihan pertama untuk kelapa sawit dewasa yang teduh, bukan MB.<sup>[10]</sup></p>\n<hr>\n<h2>7) Kapan MB adalah pilihan yang tepat dan kapan <em>Pueraria phaseoloides</em> lebih ",
+   "note": false,
+   "rule": "probe-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "seles se cierran, la producción de biomasa de la MB disminuye, y una cobertura más toleran"
+   ],
+   "n": 1,
+   "near": "so de la luz al suelo de la entrelínea. A medida que las palmas maduran y los doseles se cierran, la producción de biomasa de la MB disminuye, y una cobertura más tolerante a la sombra (<a href=\"/products/centrosema-pubescens-cp\">Centrosema pubescens</a>, <a href=\"/products/calopogonium-caeruleum-cc\">Calopogonium caeruleum</a>) pasa a ser la mejor opción.</p>\n<p>Por eso la matriz de recomendaciones de nuestra calculadora indica las leguminosas de tipo CC y CP como primera opción para la palma de aceite madura sombreada, y no la MB.<sup>[10]</sup></p>\n<hr>\n<h2>7) Cuándo la MB es la opción correcta y cuándo es mejor <em>Pueraria p",
+   "note": false,
+   "rule": "probe-es",
+   "type": "article"
+  }
+ ],
  "saved": 0,
  "scopes": [
   "write_content",
@@ -13,5 +70,22 @@
  ],
  "skipped": [],
  "store": "chemiseed",
- "tally": {}
+ "tally": {
+  "probe-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "probe-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "probe-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "probe-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
 }
