@@ -1,6 +1,6 @@
 {
  "store": "chemiseed",
- "active": false,
+ "active": true,
  "apply": false,
  "languages": [
   "ms",
@@ -11,55 +11,42 @@
   {
    "id": "probe-en",
    "locale": "en",
-   "find": "(?i)fast-growing|fast-establishing|scarif|Bradyrhizobium|\\bRhizobium\\b(?! \\(RRI)|drought[- ]toleran|up to 250|about 250|steep slope|annual legume|safety factor|Stylosanthes",
+   "find": "(?i)[^.<>]{0,120}(?:fast-growing|fast-establishing|quickly|rapid|annual\\b|long-term|persisten|shade|drought|scarif|Rhizobium|88%|250 kg)[^.<>]{0,120}",
    "put": "\\g<0>",
    "types": [
-    "page",
-    "article",
     "product",
-    "collection",
-    "metafield"
+    "collection"
    ]
   },
   {
    "id": "probe-ms",
    "locale": "ms",
-   "find": "(?i)fast-growing|fast-establishing|scarif|Bradyrhizobium|\\bRhizobium\\b(?! \\(RRI)|drought[- ]toleran|up to 250|about 250|steep slope|annual legume|safety factor|Stylosanthes",
+   "find": "(?i)[^.<>]{0,120}(?:fast-growing|fast-establishing|quickly|rapid|annual\\b|long-term|persisten|shade|drought|scarif|Rhizobium|88%|250 kg)[^.<>]{0,120}",
    "put": "\\g<0>",
    "types": [
-    "page",
-    "article",
     "product",
-    "collection",
-    "metafield"
+    "collection"
    ]
   },
   {
    "id": "probe-id",
    "locale": "id",
-   "find": "(?i)fast-growing|fast-establishing|scarif|Bradyrhizobium|\\bRhizobium\\b(?! \\(RRI)|drought[- ]toleran|up to 250|about 250|steep slope|annual legume|safety factor|Stylosanthes",
+   "find": "(?i)[^.<>]{0,120}(?:fast-growing|fast-establishing|quickly|rapid|annual\\b|long-term|persisten|shade|drought|scarif|Rhizobium|88%|250 kg)[^.<>]{0,120}",
    "put": "\\g<0>",
    "types": [
-    "page",
-    "article",
     "product",
-    "collection",
-    "metafield"
+    "collection"
    ]
   },
   {
    "id": "probe-es",
    "locale": "es",
-   "find": "(?i)fast-growing|fast-establishing|scarif|Bradyrhizobium|\\bRhizobium\\b(?! \\(RRI)|drought[- ]toleran|up to 250|about 250|steep slope|annual legume|safety factor|Stylosanthes",
+   "find": "(?i)[^.<>]{0,120}(?:fast-growing|fast-establishing|quickly|rapid|annual\\b|long-term|persisten|shade|drought|scarif|Rhizobium|88%|250 kg)[^.<>]{0,120}",
    "put": "\\g<0>",
    "types": [
-    "page",
-    "article",
     "product",
-    "collection",
-    "metafield"
+    "collection"
    ]
   }
- ],
- "status": "Applied on Chemiseed (en, ms, id, es) on 4 Dec 2026 UTC; switched off."
+ ]
 }
