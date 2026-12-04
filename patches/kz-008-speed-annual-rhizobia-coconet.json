@@ -1,0 +1,2276 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "fil",
+  "es",
+  "id"
+ ],
+ "rules": [
+  {
+   "id": "e2-pj-habit-en",
+   "locale": "en",
+   "find": "Fast\\-growing,\\s+trailing\\s+to\\s+twining\\s+annual/short\\-lived\\s+perennial\\s+legume\\.",
+   "put": "A creeping, climbing perennial legume that establishes a temporary pioneer cover and may decline after approximately 3 to 4 years under plantation conditions.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "e2-pj-habit-fil",
+   "locale": "fil",
+   "find": "Mabilis\\s+lumaking\\s+legume\\s+na\\s+gumagapang\\s+hanggang\\s+pumupulupot,\\s+taunan\\s+o\\s+panandaliang\\s+perennial\\.",
+   "put": "Isang gumagapang at umaakyat na perennial na legume na nagtatatag ng pansamantalang pioneer na takip at maaaring humina pagkalipas ng humigit-kumulang 3 hanggang 4 na taon sa mga kondisyon ng plantasyon.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "e2-pj-habit-es",
+   "locale": "es",
+   "find": "Leguminosa\\s+anual\\s+o\\s+perenne\\s+de\\s+vida\\s+corta,\\s+de\\s+crecimiento\\s+rápido,\\s+rastrera\\s+a\\s+voluble\\.",
+   "put": "Leguminosa perenne, rastrera y trepadora, que establece una cobertura pionera temporal y puede decaer después de aproximadamente 3 a 4 años en condiciones de plantación.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "e2-pj-habit-id",
+   "locale": "id",
+   "find": "Kacangan\\s+semusim\\s+atau\\s+menahun\\s+berumur\\s+pendek\\s+yang\\s+cepat\\s+tumbuh,\\s+menjalar\\s+hingga\\s+membelit\\.",
+   "put": "Kacangan menahun yang menjalar dan memanjat, membentuk penutup tanah perintis sementara, dan dapat menurun setelah sekitar 3 sampai 4 tahun dalam kondisi perkebunan.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "e1-pj-growth-en",
+   "locale": "en",
+   "find": "Vigorous\\s+establishment\\s+under\\s+full\\s+sun\\s+and\\s+moderate\\s+shade\\.",
+   "put": "Moderately slow during initial establishment, but vigorous and fast-growing once established.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "e1-pj-growth-fil",
+   "locale": "fil",
+   "find": "Malakas\\s+ang\\s+pagtatatag\\s+sa\\s+ilalim\\s+ng\\s+buong\\s+sikat\\s+ng\\s+araw\\s+at\\s+katamtamang\\s+lilim\\.",
+   "put": "Medyo mabagal sa unang yugto ng pagtatatag, ngunit masigla at mabilis lumaki kapag naitatag na.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "e1-pj-growth-es",
+   "locale": "es",
+   "find": "Establecimiento\\s+vigoroso\\s+a\\s+pleno\\s+sol\\s+y\\s+con\\s+sombra\\s+moderada\\.",
+   "put": "Moderadamente lenta durante el establecimiento inicial, pero vigorosa y de crecimiento rápido una vez establecida.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "e1-pj-growth-id",
+   "locale": "id",
+   "find": "Tumbuh\\s+kuat\\s+di\\s+bawah\\s+sinar\\s+matahari\\s+penuh\\s+dan\\s+naungan\\s+sedang\\.",
+   "put": "Agak lambat pada tahap awal pemapanan, tetapi tumbuh kuat dan cepat setelah mapan.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "e3-cc-a-en",
+   "locale": "en",
+   "find": "where\\s+faster\\s+annual\\s+covers\\s+fade\\s+after\\s+the\\s+canopy\\s+closes",
+   "put": "where less shade-tolerant covers such as Pueraria javanica and Calopogonium mucunoides decline after the canopy closes",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-shaded-ph-plantations"
+   ]
+  },
+  {
+   "id": "e3-cc-a-fil",
+   "locale": "fil",
+   "find": "kung\\s+saan\\s+ang\\s+mas\\s+mabilis\\s+na\\s+taunang\\s+mga\\s+pantakip\\s+ay\\s+nawawala\\s+matapos\\s+magsara\\s+ang\\s+canopy",
+   "put": "kung saan humihina ang mga pantakip na hindi gaanong matiisin sa lilim, tulad ng Pueraria javanica at Calopogonium mucunoides, matapos magsara ang canopy",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-shaded-ph-plantations"
+   ]
+  },
+  {
+   "id": "e3-cc-a-es",
+   "locale": "es",
+   "find": "donde\\s+las\\s+coberturas\\s+anuales\\s+más\\s+rápidas\\s+decaen\\s+después\\s+de\\s+que\\s+se\\s+cierra\\s+el\\s+dosel",
+   "put": "donde las coberturas menos tolerantes a la sombra, como Pueraria javanica y Calopogonium mucunoides, decaen después de que se cierra el dosel",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-shaded-ph-plantations"
+   ]
+  },
+  {
+   "id": "e3-cc-a-id",
+   "locale": "id",
+   "find": "tempat\\s+penutup\\s+tanah\\s+semusim\\s+yang\\s+lebih\\s+cepat\\s+memudar\\s+setelah\\s+tajuk\\s+menutup",
+   "put": "tempat penutup tanah yang kurang tahan naungan, seperti Pueraria javanica dan Calopogonium mucunoides, menurun setelah tajuk menutup",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-shaded-ph-plantations"
+   ]
+  },
+  {
+   "id": "e3-cc-b-en",
+   "locale": "en",
+   "find": "chosen\\s+over\\s+short\\-lived\\s+annual\\s+covers\\s+for",
+   "put": "chosen over shorter-lived, less shade-tolerant covers for",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-shaded-ph-plantations"
+   ]
+  },
+  {
+   "id": "e3-cc-b-fil",
+   "locale": "fil",
+   "find": "kaysa\\s+sa\\s+mga\\s+maikli\\s+ang\\s+buhay\\s+na\\s+taunang\\s+pantakip\\s+para\\s+sa",
+   "put": "kaysa sa mga pantakip na mas maikli ang buhay at hindi gaanong matiisin sa lilim para sa",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-shaded-ph-plantations"
+   ]
+  },
+  {
+   "id": "e3-cc-b-es",
+   "locale": "es",
+   "find": "en\\s+lugar\\s+de\\s+coberturas\\s+anuales\\s+de\\s+vida\\s+corta\\s+para",
+   "put": "en lugar de coberturas de vida más corta y menos tolerantes a la sombra para",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-shaded-ph-plantations"
+   ]
+  },
+  {
+   "id": "e3-cc-b-id",
+   "locale": "id",
+   "find": "daripada\\s+penutup\\s+tanah\\s+semusim\\s+yang\\s+berumur\\s+pendek\\s+untuk",
+   "put": "daripada penutup tanah yang berumur lebih pendek dan kurang tahan naungan untuk",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-shaded-ph-plantations"
+   ]
+  },
+  {
+   "id": "c4-cp-a-en",
+   "locale": "en",
+   "find": "better\\s+than\\s+the\\s+fast\\s+annual\\s+covers",
+   "put": "better than Pueraria javanica and Calopogonium mucunoides",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-shade-tolerant-ph"
+   ]
+  },
+  {
+   "id": "c4-cp-a-fil",
+   "locale": "fil",
+   "find": "kaysa\\s+sa\\s+mabilis\\s+na\\s+taunang\\s+covers",
+   "put": "kaysa sa Pueraria javanica at Calopogonium mucunoides",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-shade-tolerant-ph"
+   ]
+  },
+  {
+   "id": "c4-cp-a-es",
+   "locale": "es",
+   "find": "mejor\\s+que\\s+las\\s+coberturas\\s+anuales\\s+rápidas",
+   "put": "mejor que Pueraria javanica y Calopogonium mucunoides",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-shade-tolerant-ph"
+   ]
+  },
+  {
+   "id": "c4-cp-a-id",
+   "locale": "id",
+   "find": "dibandingkan\\s+penutup\\s+tanah\\s+semusim\\s+yang\\s+cepat",
+   "put": "dibandingkan Pueraria javanica dan Calopogonium mucunoides",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-shade-tolerant-ph"
+   ]
+  },
+  {
+   "id": "c4-cp-b-en",
+   "locale": "en",
+   "find": "where\\s+fast\\s+annual\\s+covers\\s+fade",
+   "put": "where Pueraria javanica and Calopogonium mucunoides decline",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-shade-tolerant-ph"
+   ]
+  },
+  {
+   "id": "c4-cp-b-fil",
+   "locale": "fil",
+   "find": "kung\\s+saan\\s+kumukupas\\s+ang\\s+mabilis\\s+na\\s+taunang\\s+covers",
+   "put": "kung saan humihina ang Pueraria javanica at Calopogonium mucunoides",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-shade-tolerant-ph"
+   ]
+  },
+  {
+   "id": "c4-cp-b-es",
+   "locale": "es",
+   "find": "donde\\s+las\\s+coberturas\\s+anuales\\s+rápidas\\s+decaen",
+   "put": "donde Pueraria javanica y Calopogonium mucunoides decaen",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-shade-tolerant-ph"
+   ]
+  },
+  {
+   "id": "c4-cp-b-id",
+   "locale": "id",
+   "find": "ketika\\s+penutup\\s+tanah\\s+semusim\\s+yang\\s+cepat\\s+memudar",
+   "put": "ketika Pueraria javanica dan Calopogonium mucunoides menurun",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-shade-tolerant-ph"
+   ]
+  },
+  {
+   "id": "e1-rubber-en",
+   "locale": "en",
+   "find": "PJ's\\s+moderate\\s+growth\\s+and\\s+rapid\\s+establishment\\s+suit\\s+slope\\s+management\\.",
+   "put": "PJ's moderate growth habit suits slope management.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ]
+  },
+  {
+   "id": "e1-rubber-fil",
+   "locale": "fil",
+   "find": "ang\\s+katamtamang\\s+paglago\\s+at\\s+mabilis\\s+na\\s+pagtatatag\\s+ng\\s+PJ\\.",
+   "put": "ang katamtamang paglago ng PJ.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ]
+  },
+  {
+   "id": "e1-rubber-es",
+   "locale": "es",
+   "find": "El\\s+crecimiento\\s+moderado\\s+y\\s+el\\s+establecimiento\\s+rápido\\s+de\\s+PJ\\s+se\\s+adaptan\\s+al\\s+manejo\\s+de\\s+laderas\\.",
+   "put": "El crecimiento moderado de PJ se adapta al manejo de laderas.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ]
+  },
+  {
+   "id": "e1-rubber-id",
+   "locale": "id",
+   "find": "Pertumbuhan\\s+PJ\\s+yang\\s+sedang\\s+dan\\s+pemapanannya\\s+yang\\s+cepat\\s+cocok",
+   "put": "Pertumbuhan PJ yang sedang cocok",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ]
+  },
+  {
+   "id": "e1-erosion-en",
+   "locale": "en",
+   "find": "PJ's\\s+moderate\\s+growth,\\s+rapid\\s+establishment,\\s+and\\s+extensive\\s+root\\s+system\\s+make",
+   "put": "PJ's moderate growth and extensive root system make",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-erosion-control-tropical-plantations"
+   ]
+  },
+  {
+   "id": "e1-erosion-fil",
+   "locale": "fil",
+   "find": "Dahil\\s+sa\\s+katamtamang\\s+paglaki,\\s+mabilis\\s+na\\s+pagtatatag,\\s+at\\s+malawak\\s+na\\s+root\\s+system\\s+ng\\s+PJ",
+   "put": "Dahil sa katamtamang paglaki at malawak na root system ng PJ",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-erosion-control-tropical-plantations"
+   ]
+  },
+  {
+   "id": "e1-erosion-es",
+   "locale": "es",
+   "find": "El\\s+crecimiento\\s+moderado,\\s+el\\s+establecimiento\\s+rápido\\s+y\\s+el\\s+extenso\\s+sistema\\s+radicular\\s+de\\s+PJ",
+   "put": "El crecimiento moderado y el extenso sistema radicular de PJ",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-erosion-control-tropical-plantations"
+   ]
+  },
+  {
+   "id": "e1-erosion-id",
+   "locale": "id",
+   "find": "Pertumbuhan\\s+PJ\\s+yang\\s+sedang,\\s+pemapanannya\\s+yang\\s+cepat,\\s+dan\\s+sistem\\s+perakarannya\\s+yang\\s+luas",
+   "put": "Pertumbuhan PJ yang sedang dan sistem perakarannya yang luas",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-erosion-control-tropical-plantations"
+   ]
+  },
+  {
+   "id": "e1-buy-a-en",
+   "locale": "en",
+   "find": "a\\s+fast\\-establishing,\\s+nitrogen\\-fixing\\s+creeper\\s+used",
+   "put": "a nitrogen-fixing creeper, vigorous once established, used",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "buy-kudzu-seeds"
+   ]
+  },
+  {
+   "id": "e1-buy-a-fil",
+   "locale": "fil",
+   "find": "isang\\s+mabilis\\s+na\\s+tumutubo,\\s+nitrogen\\-fixing\\s+creeper\\s+na\\s+ginagamit",
+   "put": "isang nitrogen-fixing creeper, masigla kapag naitatag na, na ginagamit",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "buy-kudzu-seeds"
+   ]
+  },
+  {
+   "id": "e1-buy-a-es",
+   "locale": "es",
+   "find": "una\\s+rastrera\\s+de\\s+establecimiento\\s+rápido\\s+y\\s+fijadora\\s+de\\s+nitrógeno\\s+que\\s+se\\s+usa",
+   "put": "una rastrera fijadora de nitrógeno, vigorosa una vez establecida, que se usa",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "buy-kudzu-seeds"
+   ]
+  },
+  {
+   "id": "e1-buy-a-id",
+   "locale": "id",
+   "find": "Tanaman\\s+ini\\s+menjalar,\\s+cepat\\s+mapan,\\s+dan\\s+menambat\\s+nitrogen,\\s+serta\\s+digunakan",
+   "put": "Tanaman ini menjalar, menambat nitrogen, tumbuh kuat setelah mapan, serta digunakan",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "buy-kudzu-seeds"
+   ]
+  },
+  {
+   "id": "e1-buy-b-en",
+   "locale": "en",
+   "find": "tropical\\s+kudzu,\\s+fast\\s+cover\\s+and\\s+strong",
+   "put": "tropical kudzu, vigorous cover once established and strong",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "buy-kudzu-seeds"
+   ]
+  },
+  {
+   "id": "e1-buy-b-fil",
+   "locale": "fil",
+   "find": "tropical\\s+kudzu,\\s+mabilis\\s+na\\s+takip\\s+at\\s+malakas",
+   "put": "tropical kudzu, masiglang takip kapag naitatag na at malakas",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "buy-kudzu-seeds"
+   ]
+  },
+  {
+   "id": "e1-buy-b-es",
+   "locale": "es",
+   "find": "kudzu\\s+tropical,\\s+cobertura\\s+rápida\\s+y\\s+fuerte",
+   "put": "kudzu tropical, cobertura vigorosa una vez establecida y fuerte",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "buy-kudzu-seeds"
+   ]
+  },
+  {
+   "id": "e1-buy-b-id",
+   "locale": "id",
+   "find": "kudzu\\s+tropis,\\s+penutupan\\s+cepat\\s+dan\\s+sumbangan",
+   "put": "kudzu tropis, penutupan yang kuat setelah mapan dan sumbangan",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "buy-kudzu-seeds"
+   ]
+  },
+  {
+   "id": "e1-davao-en",
+   "locale": "en",
+   "find": "because\\s+it\\s+establishes\\s+quickly,\\s+suppresses\\s+weeds",
+   "put": "because, once established, it grows vigorously, suppresses weeds",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-davao"
+   ]
+  },
+  {
+   "id": "e1-davao-fil",
+   "locale": "fil",
+   "find": "dahil\\s+mabilis\\s+itong\\s+maitatag,\\s+sinusugpo\\s+nito",
+   "put": "dahil masigla itong lumago kapag naitatag na, sinusugpo nito",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-davao"
+   ]
+  },
+  {
+   "id": "e1-davao-es",
+   "locale": "es",
+   "find": "porque\\s+se\\s+establece\\s+rápido,\\s+suprime",
+   "put": "porque, una vez establecida, crece con vigor, suprime",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-davao"
+   ]
+  },
+  {
+   "id": "e1-davao-id",
+   "locale": "id",
+   "find": "karena\\s+cepat\\s+mapan,\\s+menekan\\s+gulma",
+   "put": "karena tumbuh kuat setelah mapan, menekan gulma",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-davao"
+   ]
+  },
+  {
+   "id": "e1-banana-a-en",
+   "locale": "en",
+   "find": "Establishes\\s+quickly,\\s+holds\\s+topsoil",
+   "put": "Vigorous once established, holds topsoil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-banana"
+   ]
+  },
+  {
+   "id": "e1-banana-a-fil",
+   "locale": "fil",
+   "find": "Mabilis\\s+maitatag,\\s+humahawak",
+   "put": "Masigla kapag naitatag na, humahawak",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-banana"
+   ]
+  },
+  {
+   "id": "e1-banana-a-es",
+   "locale": "es",
+   "find": "Se\\s+establece\\s+con\\s+rapidez,\\s+retiene",
+   "put": "Es vigorosa una vez establecida, retiene",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-banana"
+   ]
+  },
+  {
+   "id": "e1-banana-a-id",
+   "locale": "id",
+   "find": "Cepat\\s+mapan,\\s+menahan",
+   "put": "Tumbuh kuat setelah mapan, menahan",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-banana"
+   ]
+  },
+  {
+   "id": "e1-banana-b-en",
+   "locale": "en",
+   "find": "It\\s+establishes\\s+quickly,\\s+holds\\s+topsoil",
+   "put": "Once established it grows vigorously, holds topsoil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-banana"
+   ]
+  },
+  {
+   "id": "e1-banana-b-fil",
+   "locale": "fil",
+   "find": "Mabilis\\s+itong\\s+maitatag,\\s+humahawak",
+   "put": "Masigla itong lumago kapag naitatag na, humahawak",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-banana"
+   ]
+  },
+  {
+   "id": "e1-banana-b-id",
+   "locale": "id",
+   "find": "Tanaman\\s+ini\\s+cepat\\s+mapan,\\s+menahan",
+   "put": "Tanaman ini tumbuh kuat setelah mapan, menahan",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-banana"
+   ]
+  },
+  {
+   "id": "e1-cacao-en",
+   "locale": "en",
+   "find": "for\\s+fast\\s+establishment;",
+   "put": "as pioneer covers on open ground;",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-cacao"
+   ]
+  },
+  {
+   "id": "e1-cacao-fil",
+   "locale": "fil",
+   "find": "para\\s+sa\\s+mabilis\\s+na\\s+pagtatatag;",
+   "put": "bilang pioneer na takip sa bukas na lupa;",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-cacao"
+   ]
+  },
+  {
+   "id": "e1-cacao-es",
+   "locale": "es",
+   "find": "para\\s+un\\s+establecimiento\\s+rápido;",
+   "put": "como coberturas pioneras en terreno abierto;",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-cacao"
+   ]
+  },
+  {
+   "id": "e1-cacao-id",
+   "locale": "id",
+   "find": "untuk\\s+pemapanan\\s+cepat;",
+   "put": "sebagai penutup tanah perintis di lahan terbuka;",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-cacao"
+   ]
+  },
+  {
+   "id": "e1-oilpalm-en",
+   "locale": "en",
+   "find": "Pueraria\\s+javanica\\s+for\\s+faster\\s+initial\\s+ground\\s+cover;\\s+our",
+   "put": "Pueraria javanica; our",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-oil-palm"
+   ]
+  },
+  {
+   "id": "e1-oilpalm-fil",
+   "locale": "fil",
+   "find": "Pueraria\\s+javanica\\s+para\\s+sa\\s+mas\\s+mabilis\\s+na\\s+paunang\\s+ground\\s+cover;\\s+ang",
+   "put": "Pueraria javanica; ang",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-oil-palm"
+   ]
+  },
+  {
+   "id": "e1-oilpalm-es",
+   "locale": "es",
+   "find": "Pueraria\\s+javanica\\s+para\\s+lograr\\s+una\\s+cobertura\\s+inicial\\s+del\\s+suelo\\s+más\\s+rápida;\\s+nuestra",
+   "put": "Pueraria javanica; nuestra",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-oil-palm"
+   ]
+  },
+  {
+   "id": "e1-oilpalm-id",
+   "locale": "id",
+   "find": "Pueraria\\s+javanica\\s+agar\\s+penutupan\\s+tanah\\s+awal\\s+lebih\\s+cepat;\\s+dosis",
+   "put": "Pueraria javanica; dosis",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-oil-palm"
+   ]
+  },
+  {
+   "id": "e1-coll-en",
+   "locale": "en",
+   "find": "PJ\\s+establishes\\s+faster\\s+\\(PROSEA\\s+11",
+   "put": "PJ is moderately slow at first and vigorous once established (PROSEA 11",
+   "types": [
+    "collection"
+   ],
+   "handles": [
+    "cover-crop-seeds"
+   ]
+  },
+  {
+   "id": "e1-coll-fil",
+   "locale": "fil",
+   "find": "Mas\\s+mabilis\\s+maitatag\\s+ang\\s+PJ\\s+\\(inilalarawan",
+   "put": "Medyo mabagal ang PJ sa simula at masigla kapag naitatag na (inilalarawan",
+   "types": [
+    "collection"
+   ],
+   "handles": [
+    "cover-crop-seeds"
+   ]
+  },
+  {
+   "id": "e1-coll-es",
+   "locale": "es",
+   "find": "PJ\\s+se\\s+establece\\s+más\\s+rápido\\s+\\(PROSEA",
+   "put": "PJ es moderadamente lenta al inicio y vigorosa una vez establecida (PROSEA",
+   "types": [
+    "collection"
+   ],
+   "handles": [
+    "cover-crop-seeds"
+   ]
+  },
+  {
+   "id": "e1-coll-id",
+   "locale": "id",
+   "find": "PJ\\s+lebih\\s+cepat\\s+mapan\\s+\\(PROSEA",
+   "put": "PJ agak lambat pada awalnya dan tumbuh kuat setelah mapan (PROSEA",
+   "types": [
+    "collection"
+   ],
+   "handles": [
+    "cover-crop-seeds"
+   ]
+  },
+  {
+   "id": "e1-three-a-en",
+   "locale": "en",
+   "find": "Fast,\\s+the\\s+quickest\\s+of\\s+the\\s+three",
+   "put": "Fast: covers the soil 3 to 6 months after sowing (PROSEA 11)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ]
+  },
+  {
+   "id": "e1-three-a-fil",
+   "locale": "fil",
+   "find": "Mabilis,\\s+ang\\s+pinakamabilis\\s+sa\\s+tatlo",
+   "put": "Mabilis: natatakpan ang lupa 3 hanggang 6 na buwan matapos ihasik (PROSEA 11)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ]
+  },
+  {
+   "id": "e1-three-a-es",
+   "locale": "es",
+   "find": "Rápida,\\s+la\\s+más\\s+veloz\\s+de\\s+las\\s+tres",
+   "put": "Rápida: cubre el suelo de 3 a 6 meses después de la siembra (PROSEA 11)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ]
+  },
+  {
+   "id": "e1-three-a-id",
+   "locale": "id",
+   "find": "Cepat,\\s+tercepat\\s+di\\s+antara\\s+ketiganya",
+   "put": "Cepat: menutup tanah 3 sampai 6 bulan setelah tanam (PROSEA 11)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ]
+  },
+  {
+   "id": "e1-three-b-en",
+   "locale": "en",
+   "find": "Fastest\\s+establishment\\s+of\\s+the\\s+three\\.",
+   "put": "Usually the first of the three to establish in a mixture (PROSEA 11).",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ]
+  },
+  {
+   "id": "e1-three-b-fil",
+   "locale": "fil",
+   "find": "Pinakamabilis\\s+magtatag\\s+sa\\s+tatlo\\.",
+   "put": "Karaniwang una sa tatlo na naitatatag sa isang halo (PROSEA 11).",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ]
+  },
+  {
+   "id": "e1-three-b-es",
+   "locale": "es",
+   "find": "El\\s+establecimiento\\s+más\\s+rápido\\s+de\\s+las\\s+tres\\.",
+   "put": "Suele ser la primera de las tres en establecerse en una mezcla (PROSEA 11).",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ]
+  },
+  {
+   "id": "e1-three-b-id",
+   "locale": "id",
+   "find": "Pemapanan\\s+tercepat\\s+di\\s+antara\\s+ketiganya\\.",
+   "put": "Biasanya yang pertama mapan di antara ketiganya dalam campuran (PROSEA 11).",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ]
+  },
+  {
+   "id": "e1-five-en",
+   "locale": "en",
+   "find": "CM\\s+provides\\s+the\\s+fastest\\s+initial\\s+ground\\s+cover,\\s+making\\s+it\\s+the\\s+preferred\\s+pioneer\\s+species\\s+in\\s+mixtures\\.",
+   "put": "In mixtures CM is usually the first species to establish (PROSEA 11), which makes it the usual pioneer species.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-mb-pj-cm-cp-cc"
+   ]
+  },
+  {
+   "id": "e1-five-fil",
+   "locale": "fil",
+   "find": "Ang\\s+CM\\s+ang\\s+nagbibigay\\s+ng\\s+pinakamabilis\\s+na\\s+paunang\\s+ground\\s+cover,\\s+kaya\\s+ito\\s+ang\\s+ginugustong\\s+pioneer\\s+species\\s+sa\\s+mga\\s+halo\\.",
+   "put": "Sa mga halo, ang CM ang karaniwang unang naitatatag (PROSEA 11), kaya ito ang karaniwang pioneer species.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-mb-pj-cm-cp-cc"
+   ]
+  },
+  {
+   "id": "e1-five-es",
+   "locale": "es",
+   "find": "CM\\s+proporciona\\s+la\\s+cobertura\\s+inicial\\s+del\\s+suelo\\s+más\\s+rápida,\\s+lo\\s+que\\s+la\\s+convierte\\s+en\\s+la\\s+especie\\s+pionera\\s+preferida\\s+en\\s+las\\s+mezclas\\.",
+   "put": "En las mezclas, CM suele ser la primera especie en establecerse (PROSEA 11), por lo que es la especie pionera habitual.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-mb-pj-cm-cp-cc"
+   ]
+  },
+  {
+   "id": "e1-five-id",
+   "locale": "id",
+   "find": "CM\\s+memberikan\\s+penutupan\\s+tanah\\s+awal\\s+yang\\s+tercepat,\\s+sehingga\\s+menjadi\\s+spesies\\s+pionir\\s+pilihan\\s+dalam\\s+campuran\\.",
+   "put": "Dalam campuran, CM biasanya menjadi spesies pertama yang mapan (PROSEA 11), sehingga lazim dipakai sebagai spesies pionir.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-mb-pj-cm-cp-cc"
+   ]
+  },
+  {
+   "id": "e1-coco-a-en",
+   "locale": "en",
+   "find": ",\\s+though\\s+it\\s+is\\s+slower\\s+to\\s+establish\\.",
+   "put": " once established.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "coconut-cover-crops-philippines"
+   ]
+  },
+  {
+   "id": "e1-coco-a-fil",
+   "locale": "fil",
+   "find": ",\\s+bagaman\\s+mas\\s+mabagal\\s+itong\\s+maitatag\\.",
+   "put": " kapag naitatag na.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "coconut-cover-crops-philippines"
+   ]
+  },
+  {
+   "id": "e1-coco-a-es",
+   "locale": "es",
+   "find": ",\\s+aunque\\s+es\\s+más\\s+lenta\\s+en\\s+establecerse\\.",
+   "put": " una vez establecida.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "coconut-cover-crops-philippines"
+   ]
+  },
+  {
+   "id": "e1-coco-a-id",
+   "locale": "id",
+   "find": ",\\s+walaupun\\s+lebih\\s+lambat\\s+mapan\\.",
+   "put": " setelah mapan.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "coconut-cover-crops-philippines"
+   ]
+  },
+  {
+   "id": "e1-coco-b-en",
+   "locale": "en",
+   "find": "Mucuna\\s+bracteata\\s+establishes\\s+more\\s+slowly\\s+than\\s+PJ\\s+but\\s+forms",
+   "put": "Mucuna bracteata forms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "coconut-cover-crops-philippines"
+   ]
+  },
+  {
+   "id": "e1-coco-b-fil",
+   "locale": "fil",
+   "find": "Mas\\s+mabagal\\s+maitatag\\s+ang\\s+Mucuna\\s+bracteata\\s+kaysa\\s+sa\\s+PJ\\s+ngunit\\s+bumubuo\\s+ito\\s+ng",
+   "put": "Bumubuo ang Mucuna bracteata ng",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "coconut-cover-crops-philippines"
+   ]
+  },
+  {
+   "id": "e1-coco-b-es",
+   "locale": "es",
+   "find": "Mucuna\\s+bracteata\\s+se\\s+establece\\s+más\\s+lentamente\\s+que\\s+PJ,\\s+pero\\s+forma",
+   "put": "Mucuna bracteata forma",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "coconut-cover-crops-philippines"
+   ]
+  },
+  {
+   "id": "e1-coco-b-id",
+   "locale": "id",
+   "find": "Mucuna\\s+bracteata\\s+lebih\\s+lambat\\s+mapan\\s+daripada\\s+PJ\\s+tetapi\\s+membentuk",
+   "put": "Mucuna bracteata membentuk",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "coconut-cover-crops-philippines"
+   ]
+  },
+  {
+   "id": "e1-coco-c-en",
+   "locale": "en",
+   "find": "It\\s+is\\s+slower\\s+to\\s+establish\\s+than\\s+PJ:\\s+ground\\s+cover\\s+reached",
+   "put": "Ground cover reached",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "coconut-cover-crops-philippines"
+   ]
+  },
+  {
+   "id": "e1-coco-c-fil",
+   "locale": "fil",
+   "find": "Mas\\s+mabagal\\s+itong\\s+maitatag\\s+kaysa\\s+sa\\s+PJ:\\s+umabot\\s+ang\\s+ground\\s+cover",
+   "put": "Umabot ang ground cover",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "coconut-cover-crops-philippines"
+   ]
+  },
+  {
+   "id": "e1-coco-c-es",
+   "locale": "es",
+   "find": "Es\\s+más\\s+lenta\\s+en\\s+establecerse\\s+que\\s+PJ:\\s+la\\s+cobertura\\s+del\\s+suelo\\s+alcanzó",
+   "put": "La cobertura del suelo alcanzó",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "coconut-cover-crops-philippines"
+   ]
+  },
+  {
+   "id": "e1-coco-c-id",
+   "locale": "id",
+   "find": "Tanaman\\s+ini\\s+lebih\\s+lambat\\s+mapan\\s+daripada\\s+PJ:\\s+penutupan\\s+tanah\\s+mencapai",
+   "put": "Penutupan tanah mencapai",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "coconut-cover-crops-philippines"
+   ]
+  },
+  {
+   "id": "e1-mix-a-en",
+   "locale": "en",
+   "find": "combines\\s+a\\s+fast\\s+establisher,",
+   "put": "combines a pioneer cover for open ground,",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-mix-ph-estates"
+   ]
+  },
+  {
+   "id": "e1-mix-a-fil",
+   "locale": "fil",
+   "find": "isang\\s+mabilis\\s+na\\s+tagapag\\-ugat,",
+   "put": "isang pioneer na takip para sa bukas na lupa,",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-mix-ph-estates"
+   ]
+  },
+  {
+   "id": "e1-mix-a-es",
+   "locale": "es",
+   "find": "una\\s+especie\\s+de\\s+establecimiento\\s+rápido,",
+   "put": "una cobertura pionera para terreno abierto,",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-mix-ph-estates"
+   ]
+  },
+  {
+   "id": "e1-mix-a-id",
+   "locale": "id",
+   "find": "spesies\\s+yang\\s+cepat\\s+mapan,",
+   "put": "penutup tanah perintis untuk lahan terbuka,",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-mix-ph-estates"
+   ]
+  },
+  {
+   "id": "e1-mix-b-en",
+   "locale": "en",
+   "find": "It\\s+establishes\\s+vigorously,\\s+suppresses\\s+weeds",
+   "put": "Once established it grows vigorously, suppresses weeds",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-mix-ph-estates"
+   ]
+  },
+  {
+   "id": "e1-mix-b-fil",
+   "locale": "fil",
+   "find": "Mabilis\\s+itong\\s+tumutubo,\\s+pumipigil\\s+sa\\s+mga\\s+damo",
+   "put": "Masigla itong lumago kapag naitatag na, pumipigil sa mga damo",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-mix-ph-estates"
+   ]
+  },
+  {
+   "id": "e1-mix-b-es",
+   "locale": "es",
+   "find": "Se\\s+establece\\s+con\\s+vigor,\\s+suprime\\s+las\\s+malezas",
+   "put": "Una vez establecida crece con vigor, suprime las malezas",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-mix-ph-estates"
+   ]
+  },
+  {
+   "id": "e1-mix-b-id",
+   "locale": "id",
+   "find": "Spesies\\s+ini\\s+mapan\\s+dengan\\s+kuat,\\s+menekan\\s+gulma",
+   "put": "Spesies ini tumbuh kuat setelah mapan, menekan gulma",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-mix-ph-estates"
+   ]
+  },
+  {
+   "id": "e1-mix-c-en",
+   "locale": "en",
+   "find": "\\s+where\\s+you\\s+need\\s+quick\\s+cover,\\s+weight\\s+the\\s+mix\\s+toward\\s+the\\s+fast\\-establishing\\s+Pueraria\\.",
+   "put": ", weight the mix toward Pueraria, which is vigorous in full light once established.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-mix-ph-estates"
+   ]
+  },
+  {
+   "id": "e1-mix-c-fil",
+   "locale": "fil",
+   "find": "\\s+kung\\s+saan\\s+kailangan\\s+mo\\s+ng\\s+mabilis\\s+na\\s+takip,\\s+timbangin\\s+ang\\s+mix\\s+patungo\\s+sa\\s+mabilis\\s+na\\s+tumutubong\\s+Pueraria\\.",
+   "put": ", timbangin ang mix patungo sa Pueraria, na masigla sa buong liwanag kapag naitatag na.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-mix-ph-estates"
+   ]
+  },
+  {
+   "id": "e1-mix-c-es",
+   "locale": "es",
+   "find": "\\s+donde\\s+necesita\\s+cobertura\\s+rápida,\\s+incline\\s+la\\s+mezcla\\s+hacia\\s+Pueraria,\\s+de\\s+establecimiento\\s+rápido\\.",
+   "put": ", incline la mezcla hacia Pueraria, vigorosa a plena luz una vez establecida.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-mix-ph-estates"
+   ]
+  },
+  {
+   "id": "e1-mix-c-id",
+   "locale": "id",
+   "find": "\\s+tempat\\s+Anda\\s+memerlukan\\s+penutupan\\s+cepat,\\s+beratkan\\s+campuran\\s+ke\\s+arah\\s+Pueraria\\s+yang\\s+cepat\\s+mapan\\.",
+   "put": ", beratkan campuran ke arah Pueraria, yang tumbuh kuat dalam cahaya penuh setelah mapan.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-mix-ph-estates"
+   ]
+  },
+  {
+   "id": "e1-salt-en",
+   "locale": "en",
+   "find": "covers\\s+open\\s+ground\\s+quickly,\\s+and\\s+in\\s+one\\s+trial",
+   "put": "covers open ground well once established, and in one trial",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "salt-sloping-land-cover-crops-uplands"
+   ]
+  },
+  {
+   "id": "e1-salt-fil",
+   "locale": "fil",
+   "find": "ay\\s+mabilis\\s+na\\s+sumasakop\\s+sa\\s+bukas\\s+na\\s+lupa,\\s+at",
+   "put": "ay mahusay na sumasakop sa bukas na lupa kapag naitatag na, at",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "salt-sloping-land-cover-crops-uplands"
+   ]
+  },
+  {
+   "id": "e1-salt-es",
+   "locale": "es",
+   "find": "cubre\\s+rápido\\s+el\\s+terreno\\s+abierto\\s+y,\\s+en\\s+un\\s+ensayo\\s+bajo\\s+caucho\\s+joven\\s+en\\s+el\\s+noreste\\s+de\\s+Tailandia,\\s+acumuló\\s+cerca\\s+de\\s+250",
+   "put": "cubre bien el terreno abierto una vez establecida y, en un ensayo bajo caucho joven en el noreste de Tailandia, acumuló aproximadamente 250",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "salt-sloping-land-cover-crops-uplands"
+   ]
+  },
+  {
+   "id": "e1-salt-id",
+   "locale": "id",
+   "find": "cepat\\s+menutup\\s+lahan\\s+terbuka,\\s+dan",
+   "put": "menutup lahan terbuka dengan baik setelah mapan, dan",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "salt-sloping-land-cover-crops-uplands"
+   ]
+  },
+  {
+   "id": "s4-a-en",
+   "locale": "en",
+   "find": "Sow\\s+the\\s+seed\\s+before\\s+you\\s+lay\\s+the\\s+net,\\s+or\\s+through\\s+the\\s+mesh\\s+straight\\s+after\\.",
+   "put": "Plant the seed in holes or shallow rows along the contour lines, and secure the net properly over or around the planting points; do not scatter loose seed over the slope.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "coconet"
+   ]
+  },
+  {
+   "id": "s4-a-fil",
+   "locale": "fil",
+   "find": "Ihasik\\s+ang\\s+buto\\s+bago\\s+ilatag\\s+ang\\s+lambat,\\s+o\\s+sa\\s+pagitan\\s+ng\\s+mga\\s+butas\\s+nito\\s+pagkatapos\\s+mismo\\.",
+   "put": "Itanim ang buto sa mga butas o mababaw na hanay na sumusunod sa contour, at ikabit nang maayos ang lambat sa ibabaw o paligid ng mga pinagtamnan; huwag magsabog ng buto sa dalisdis.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "coconet"
+   ]
+  },
+  {
+   "id": "s4-a-es",
+   "locale": "es",
+   "find": "Siembre\\s+la\\s+semilla\\s+antes\\s+de\\s+tender\\s+la\\s+red,\\s+o\\s+a\\s+través\\s+de\\s+la\\s+malla\\s+inmediatamente\\s+después\\.",
+   "put": "Siembre la semilla en hoyos o surcos poco profundos siguiendo las curvas de nivel, y fije bien la red sobre los puntos de siembra o alrededor de ellos; no esparza semilla suelta sobre la pendiente.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "coconet"
+   ]
+  },
+  {
+   "id": "s4-a-id",
+   "locale": "id",
+   "find": "Tanam\\s+benih\\s+sebelum\\s+jaring\\s+dihamparkan,\\s+atau\\s+melalui\\s+lubang\\s+jaring\\s+segera\\s+sesudahnya\\.",
+   "put": "Tanam benih dalam lubang atau larikan dangkal mengikuti garis kontur, dan pasang jaring dengan kuat di atas atau di sekitar titik tanam; jangan menebar benih begitu saja di lereng.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "coconet"
+   ]
+  },
+  {
+   "id": "s4-b-en",
+   "locale": "en",
+   "find": "then\\s+sow\\s+the\\s+seed\\.",
+   "put": "then plant the seed in holes or shallow rows along the contour lines.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "coconet"
+   ]
+  },
+  {
+   "id": "s4-b-fil",
+   "locale": "fil",
+   "find": "saka\\s+ihasik\\s+ang\\s+buto\\.",
+   "put": "saka itanim ang buto sa mga butas o mababaw na hanay na sumusunod sa contour.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "coconet"
+   ]
+  },
+  {
+   "id": "s4-b-es",
+   "locale": "es",
+   "find": "y\\s+luego\\s+siembre\\s+la\\s+semilla\\.",
+   "put": "y luego siembre la semilla en hoyos o surcos poco profundos siguiendo las curvas de nivel.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "coconet"
+   ]
+  },
+  {
+   "id": "s4-b-id",
+   "locale": "id",
+   "find": "lalu\\s+tanam\\s+benihnya\\.",
+   "put": "lalu tanam benih dalam lubang atau larikan dangkal mengikuti garis kontur.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "coconet"
+   ]
+  },
+  {
+   "id": "n2-start-en",
+   "locale": "en",
+   "find": "Nitrogen\\-fixing\\s+bacteria\\s+\\(Rhizobium\\)\\s+that\\s+power",
+   "put": "Compatible rhizobia (nitrogen-fixing bacteria) that power",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "start-cover-crop-program-philippine-estate"
+   ]
+  },
+  {
+   "id": "n2-start-fil",
+   "locale": "fil",
+   "find": "Ang\\s+mga\\s+nitrogen\\-fixing\\s+bacteria\\s+\\(Rhizobium\\)\\s+na\\s+nagbibigay\\-lakas",
+   "put": "Ang mga katugmang rhizobia (nitrogen-fixing bacteria) na nagbibigay-lakas",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "start-cover-crop-program-philippine-estate"
+   ]
+  },
+  {
+   "id": "n2-start-es",
+   "locale": "es",
+   "find": "Las\\s+bacterias\\s+fijadoras\\s+de\\s+nitrógeno\\s+\\(Rhizobium\\)\\s+que\\s+sustentan\\s+los\\s+beneficios\\s+de\\s+los\\s+cultivos\\s+de\\s+cobertura\\s+se\\s+ven\\s+afectadas",
+   "put": "Los rizobios compatibles (bacterias fijadoras de nitrógeno) que sustentan los beneficios de los cultivos de cobertura se ven afectados",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "start-cover-crop-program-philippine-estate"
+   ]
+  },
+  {
+   "id": "n2-start-id",
+   "locale": "id",
+   "find": "Bakteri\\s+penambat\\s+nitrogen\\s+\\(Rhizobium\\)\\s+yang",
+   "put": "Rhizobia yang sesuai (bakteri penambat nitrogen) yang",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "start-cover-crop-program-philippine-estate"
+   ]
+  },
+  {
+   "id": "n2-101-en",
+   "locale": "en",
+   "find": "symbiosis\\s+with\\s+Rhizobium\\s+bacteria,",
+   "put": "symbiosis with compatible rhizobia (nitrogen-fixing bacteria),",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crops-101-tropical-plantations-philippines"
+   ]
+  },
+  {
+   "id": "n2-101-fil",
+   "locale": "fil",
+   "find": "symbiosis\\s+sa\\s+Rhizobium\\s+bacteria,",
+   "put": "symbiosis sa katugmang rhizobia (nitrogen-fixing bacteria),",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crops-101-tropical-plantations-philippines"
+   ]
+  },
+  {
+   "id": "n2-101-es",
+   "locale": "es",
+   "find": "con\\s+bacterias\\s+Rhizobium,",
+   "put": "con rizobios compatibles (bacterias fijadoras de nitrógeno),",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crops-101-tropical-plantations-philippines"
+   ]
+  },
+  {
+   "id": "n2-101-id",
+   "locale": "id",
+   "find": "dengan\\s+bakteri\\s+Rhizobium,",
+   "put": "dengan rhizobia yang sesuai (bakteri penambat nitrogen),",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crops-101-tropical-plantations-philippines"
+   ]
+  },
+  {
+   "id": "n2-supply-en",
+   "locale": "en",
+   "find": "it\\s+does\\s+not\\s+supply\\s+Rhizobium",
+   "put": "it does not supply rhizobia",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crops-101-tropical-plantations-philippines",
+    "soilboost-ea-cover-crop-pairing-guide"
+   ]
+  },
+  {
+   "id": "n2-supply-fil",
+   "locale": "fil",
+   "find": "hindi\\s+ito\\s+nagbibigay\\s+ng\\s+Rhizobium",
+   "put": "hindi ito nagbibigay ng rhizobia",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crops-101-tropical-plantations-philippines",
+    "soilboost-ea-cover-crop-pairing-guide"
+   ]
+  },
+  {
+   "id": "n2-supply-es",
+   "locale": "es",
+   "find": "no\\s+aporta\\s+Rhizobium",
+   "put": "no aporta rizobios",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crops-101-tropical-plantations-philippines",
+    "soilboost-ea-cover-crop-pairing-guide"
+   ]
+  },
+  {
+   "id": "n2-supply-id",
+   "locale": "id",
+   "find": "tidak\\s+memasok\\s+Rhizobium",
+   "put": "tidak memasok rhizobia",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crops-101-tropical-plantations-philippines",
+    "soilboost-ea-cover-crop-pairing-guide"
+   ]
+  },
+  {
+   "id": "n2-pair-en",
+   "locale": "en",
+   "find": "through\\s+Rhizobium\\s+bacteria\\s+that\\s+form",
+   "put": "through compatible rhizobia (nitrogen-fixing bacteria) that form",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-cover-crop-pairing-guide"
+   ]
+  },
+  {
+   "id": "n2-pair-fil",
+   "locale": "fil",
+   "find": "sa\\s+pamamagitan\\s+ng\\s+bakterya\\s+ng\\s+Rhizobium\\s+na\\s+bumubuo",
+   "put": "sa pamamagitan ng katugmang rhizobia (nitrogen-fixing bacteria) na bumubuo",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-cover-crop-pairing-guide"
+   ]
+  },
+  {
+   "id": "n2-pair-es",
+   "locale": "es",
+   "find": "mediante\\s+bacterias\\s+Rhizobium\\s+que\\s+forman",
+   "put": "mediante rizobios compatibles (bacterias fijadoras de nitrógeno) que forman",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-cover-crop-pairing-guide"
+   ]
+  },
+  {
+   "id": "n2-pair-id",
+   "locale": "id",
+   "find": "melalui\\s+bakteri\\s+Rhizobium\\s+yang\\s+membentuk",
+   "put": "melalui rhizobia yang sesuai (bakteri penambat nitrogen) yang membentuk",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-cover-crop-pairing-guide"
+   ]
+  },
+  {
+   "id": "n2-pjg-a-en",
+   "locale": "en",
+   "find": "symbiosis\\s+with\\s+Bradyrhizobium;",
+   "put": "symbiosis with compatible rhizobia (nitrogen-fixing bacteria);",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-planting-guide-philippines"
+   ]
+  },
+  {
+   "id": "n2-pjg-a-fil",
+   "locale": "fil",
+   "find": "symbiosis\\s+kasama\\s+ang\\s+Bradyrhizobium;",
+   "put": "symbiosis kasama ang katugmang rhizobia (nitrogen-fixing bacteria);",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-planting-guide-philippines"
+   ]
+  },
+  {
+   "id": "n2-pjg-a-es",
+   "locale": "es",
+   "find": "con\\s+Bradyrhizobium;",
+   "put": "con rizobios compatibles (bacterias fijadoras de nitrógeno);",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-planting-guide-philippines"
+   ]
+  },
+  {
+   "id": "n2-pjg-a-id",
+   "locale": "id",
+   "find": "dengan\\s+Bradyrhizobium;",
+   "put": "dengan rhizobia yang sesuai (bakteri penambat nitrogen);",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-planting-guide-philippines"
+   ]
+  },
+  {
+   "id": "n2-pjg-b-en",
+   "locale": "en",
+   "find": "inoculation\\s+with\\s+a\\s+suitable\\s+Bradyrhizobium\\s+strain\\s+is\\s+recommended",
+   "put": "inoculation with compatible rhizobia is recommended",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-planting-guide-philippines"
+   ]
+  },
+  {
+   "id": "n2-pjg-b-fil",
+   "locale": "fil",
+   "find": "ang\\s+inoculation\\s+gamit\\s+ang\\s+angkop\\s+na\\s+strain\\s+ng\\s+Bradyrhizobium\\s+para",
+   "put": "ang inoculation gamit ang katugmang rhizobia para",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-planting-guide-philippines"
+   ]
+  },
+  {
+   "id": "n2-pjg-b-es",
+   "locale": "es",
+   "find": "la\\s+inoculación\\s+con\\s+una\\s+cepa\\s+adecuada\\s+de\\s+Bradyrhizobium\\s+en",
+   "put": "la inoculación con rizobios compatibles en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-planting-guide-philippines"
+   ]
+  },
+  {
+   "id": "n2-pjg-b-id",
+   "locale": "id",
+   "find": "inokulasi\\s+dengan\\s+galur\\s+Bradyrhizobium\\s+yang\\s+sesuai\\s+direkomendasikan",
+   "put": "inokulasi dengan rhizobia yang sesuai direkomendasikan",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-planting-guide-philippines"
+   ]
+  },
+  {
+   "id": "n2-nfix-en",
+   "locale": "en",
+   "find": "\\s+\\(for\\s+these\\s+tropical\\s+legumes,\\s+mainly\\s+Bradyrhizobium\\)",
+   "put": "",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-cover-crop-selection-guide"
+   ]
+  },
+  {
+   "id": "n2-nfix-fil",
+   "locale": "fil",
+   "find": "\\s+\\(para\\s+sa\\s+mga\\s+tropical\\s+legume\\s+na\\s+ito,\\s+pangunahin\\s+ang\\s+Bradyrhizobium\\)",
+   "put": "",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-cover-crop-selection-guide"
+   ]
+  },
+  {
+   "id": "n2-nfix-es",
+   "locale": "es",
+   "find": "\\s+\\(en\\s+estas\\s+leguminosas\\s+tropicales,\\s+principalmente\\s+Bradyrhizobium\\)",
+   "put": "",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-cover-crop-selection-guide"
+   ]
+  },
+  {
+   "id": "n2-nfix-id",
+   "locale": "id",
+   "find": "\\s+\\(pada\\s+kacangan\\s+tropis\\s+ini,\\s+terutama\\s+Bradyrhizobium\\)",
+   "put": "",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-cover-crop-selection-guide"
+   ]
+  },
+  {
+   "id": "n2-i4-en",
+   "locale": "en",
+   "find": "with\\s+the\\s+right\\s+Bradyrhizobium\\s+is\\s+what",
+   "put": "with compatible rhizobia (nitrogen-fixing bacteria) is what",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i4-fil",
+   "locale": "fil",
+   "find": "gamit\\s+ang\\s+tamang\\s+Bradyrhizobium\\s+ang\\s+nagpapabago",
+   "put": "gamit ang katugmang rhizobia (nitrogen-fixing bacteria) ang nagpapabago",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i4-es",
+   "locale": "es",
+   "find": "con\\s+el\\s+Bradyrhizobium\\s+correcto\\s+es\\s+lo\\s+que",
+   "put": "con rizobios compatibles (bacterias fijadoras de nitrógeno) es lo que",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i4-id",
+   "locale": "id",
+   "find": "dengan\\s+Bradyrhizobium\\s+yang\\s+tepat\\s+adalah",
+   "put": "dengan rhizobia yang sesuai (bakteri penambat nitrogen) adalah",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i6-en",
+   "locale": "en",
+   "find": "partner\\s+specifically\\s+with\\s+Bradyrhizobium,\\s+a\\s+slow\\-growing\\s+group\\s+of\\s+rhizobia\\.",
+   "put": "need compatible rhizobia to fix nitrogen.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i6-fil",
+   "locale": "fil",
+   "find": "ay\\s+nakikipagtulungan\\s+partikular\\s+sa\\s+Bradyrhizobium,\\s+isang\\s+mabagal\\s+na\\s+lumalagong\\s+grupo\\s+ng\\s+rhizobia\\.",
+   "put": "ay nangangailangan ng katugmang rhizobia upang makapag-fix ng nitrogen.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i6-es",
+   "locale": "es",
+   "find": "se\\s+asocian\\s+específicamente\\s+con\\s+Bradyrhizobium,\\s+un\\s+grupo\\s+de\\s+rizobios\\s+de\\s+crecimiento\\s+lento\\.",
+   "put": "necesitan rizobios compatibles para fijar nitrógeno.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i6-id",
+   "locale": "id",
+   "find": "berpasangan\\s+secara\\s+khusus\\s+dengan\\s+Bradyrhizobium,\\s+kelompok\\s+rhizobia\\s+yang\\s+tumbuh\\s+lambat\\.",
+   "put": "memerlukan rhizobia yang sesuai untuk menambat nitrogen.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i7-en",
+   "locale": "en",
+   "find": "Why\\s+does\\s+the\\s+Bradyrhizobium\\s+strain\\s+matter\\s+so\\s+much\\?",
+   "put": "Why does the rhizobia strain matter so much?",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i7-fil",
+   "locale": "fil",
+   "find": "Bakit\\s+napakahalaga\\s+ng\\s+uri\\s+ng\\s+Bradyrhizobium\\?",
+   "put": "Bakit napakahalaga ng strain ng rhizobia?",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i7-es",
+   "locale": "es",
+   "find": "¿Por\\s+qué\\s+importa\\s+tanto\\s+la\\s+cepa\\s+de\\s+Bradyrhizobium\\?",
+   "put": "¿Por qué importa tanto la cepa de rizobios?",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i7-id",
+   "locale": "id",
+   "find": "Mengapa\\s+galur\\s+Bradyrhizobium\\s+begitu\\s+penting\\?",
+   "put": "Mengapa galur rhizobia begitu penting?",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i8-en",
+   "locale": "en",
+   "find": "not\\s+every\\s+Bradyrhizobium\\s+fixes",
+   "put": "not every rhizobia strain fixes",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i8-fil",
+   "locale": "fil",
+   "find": "hindi\\s+lahat\\s+ng\\s+Bradyrhizobium\\s+ay",
+   "put": "hindi lahat ng strain ng rhizobia ay",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i8-es",
+   "locale": "es",
+   "find": "no\\s+todo\\s+Bradyrhizobium\\s+fija\\s+bien\\s+el\\s+nitrógeno,\\s+y\\s+no\\s+todos\\s+sobreviven",
+   "put": "no toda cepa de rizobios fija bien el nitrógeno, y no todas sobreviven",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i8-id",
+   "locale": "id",
+   "find": "tidak\\s+setiap\\s+Bradyrhizobium\\s+menambat",
+   "put": "tidak setiap galur rhizobia menambat",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i9-en",
+   "locale": "en",
+   "find": "some\\s+native\\s+Bradyrhizobium\\s+exists\\s+in\\s+your\\s+soil,\\s+it\\s+may\\s+be",
+   "put": "some native rhizobia exist in your soil, they may be",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i9-fil",
+   "locale": "fil",
+   "find": "may\\s+ilang\\s+katutubong\\s+Bradyrhizobium\\s+sa",
+   "put": "may ilang katutubong rhizobia sa",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i9-es",
+   "locale": "es",
+   "find": "aunque\\s+exista\\s+algo\\s+de\\s+Bradyrhizobium\\s+nativo\\s+en\\s+su\\s+suelo,\\s+puede\\s+ser\\s+demasiado\\s+escaso\\s+o\\s+demasiado\\s+débil",
+   "put": "aunque existan rizobios nativos en su suelo, pueden ser demasiado escasos o demasiado débiles",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i9-id",
+   "locale": "id",
+   "find": "ada\\s+Bradyrhizobium\\s+asli\\s+di",
+   "put": "ada rhizobia asli di",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i11-en",
+   "locale": "en",
+   "find": "compatible\\s+Bradyrhizobium\\s+may\\s+already",
+   "put": "compatible rhizobia may already",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i11-fil",
+   "locale": "fil",
+   "find": "katugmang\\s+Bradyrhizobium\\s+sa\\s+kapaki\\-pakinabang",
+   "put": "katugmang rhizobia sa kapaki-pakinabang",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i11-es",
+   "locale": "es",
+   "find": "puede\\s+que\\s+ya\\s+haya\\s+Bradyrhizobium\\s+compatible\\s+en",
+   "put": "puede que ya haya rizobios compatibles en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i11-id",
+   "locale": "id",
+   "find": "Bradyrhizobium\\s+yang\\s+kompatibel\\s+mungkin\\s+sudah\\s+ada",
+   "put": "rhizobia yang sesuai mungkin sudah ada",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i15-en",
+   "locale": "en",
+   "find": "What\\s+is\\s+Bradyrhizobium\\?",
+   "put": "What are rhizobia?",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i15-fil",
+   "locale": "fil",
+   "find": "Ano\\s+ang\\s+Bradyrhizobium\\?",
+   "put": "Ano ang rhizobia?",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i15-es",
+   "locale": "es",
+   "find": "¿Qué\\s+es\\s+Bradyrhizobium\\?",
+   "put": "¿Qué son los rizobios?",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i15-id",
+   "locale": "id",
+   "find": "Apa\\s+itu\\s+Bradyrhizobium\\?",
+   "put": "Apa itu rhizobia?",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i16a-en",
+   "locale": "en",
+   "find": "Bradyrhizobium\\s+is\\s+a\\s+group\\s+of\\s+slow\\-growing\\s+soil\\s+bacteria\\s+that\\s+form\\s+a\\s+symbiosis\\s+with\\s+tropical\\s+legumes\\s+such\\s+as",
+   "put": "Rhizobia are nitrogen-fixing soil bacteria that form a symbiosis with legumes such as",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i16a-fil",
+   "locale": "fil",
+   "find": "Ang\\s+Bradyrhizobium\\s+ay\\s+isang\\s+grupo\\s+ng\\s+mabagal\\s+lumalagong\\s+bakterya\\s+sa\\s+lupa\\s+na\\s+bumubuo\\s+ng\\s+symbiosis\\s+sa\\s+mga\\s+tropikal\\s+na\\s+legume\\s+tulad\\s+ng",
+   "put": "Ang rhizobia ay mga nitrogen-fixing na bakterya sa lupa na bumubuo ng symbiosis sa mga legume tulad ng",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i16a-es",
+   "locale": "es",
+   "find": "Bradyrhizobium\\s+es\\s+un\\s+grupo\\s+de\\s+bacterias\\s+del\\s+suelo\\s+de\\s+crecimiento\\s+lento\\s+que\\s+forman\\s+una\\s+simbiosis\\s+con\\s+leguminosas\\s+tropicales\\s+como",
+   "put": "Los rizobios son bacterias del suelo fijadoras de nitrógeno que forman una simbiosis con leguminosas como",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i16a-id",
+   "locale": "id",
+   "find": "Bradyrhizobium\\s+adalah\\s+kelompok\\s+bakteri\\s+tanah\\s+yang\\s+tumbuh\\s+lambat\\s+dan\\s+membentuk\\s+simbiosis\\s+dengan\\s+kacangan\\s+tropis\\s+seperti",
+   "put": "Rhizobia adalah bakteri tanah penambat nitrogen yang membentuk simbiosis dengan kacangan seperti",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i16b-en",
+   "locale": "en",
+   "find": "need\\s+a\\s+compatible\\s+Bradyrhizobium\\s+strain\\s+to\\s+fix",
+   "put": "need compatible rhizobia to fix",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i16b-fil",
+   "locale": "fil",
+   "find": "ng\\s+katugmang\\s+Bradyrhizobium\\s+strain\\s+upang",
+   "put": "ng katugmang rhizobia upang",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i16b-es",
+   "locale": "es",
+   "find": "necesitan\\s+una\\s+cepa\\s+compatible\\s+de\\s+Bradyrhizobium\\s+para",
+   "put": "necesitan rizobios compatibles para",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i16b-id",
+   "locale": "id",
+   "find": "memerlukan\\s+galur\\s+Bradyrhizobium\\s+yang\\s+kompatibel\\s+untuk",
+   "put": "memerlukan rhizobia yang sesuai untuk",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i20-en",
+   "locale": "en",
+   "find": "Only\\s+if\\s+compatible,\\s+effective\\s+Bradyrhizobium\\s+is\\s+already\\s+present",
+   "put": "Only if compatible, effective rhizobia are already present",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i20-fil",
+   "locale": "fil",
+   "find": "epektibong\\s+Bradyrhizobium\\s+na\\s+naroroon",
+   "put": "epektibong rhizobia na naroroon",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i20-es",
+   "locale": "es",
+   "find": "Solo\\s+si\\s+ya\\s+hay\\s+en\\s+el\\s+suelo\\s+Bradyrhizobium\\s+compatible\\s+y\\s+eficaz\\s+en",
+   "put": "Solo si ya hay en el suelo rizobios compatibles y eficaces en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-i20-id",
+   "locale": "id",
+   "find": "Hanya\\s+jika\\s+Bradyrhizobium\\s+yang\\s+kompatibel\\s+dan\\s+efektif\\s+sudah",
+   "put": "Hanya jika rhizobia yang sesuai dan efektif sudah",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-ititle-en",
+   "locale": "en",
+   "find": "why\\s+the\\s+Bradyrhizobium\\s+matters",
+   "put": "why the right rhizobia matter",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-ititle-fil",
+   "locale": "fil",
+   "find": "kahalagahan\\s+ng\\s+Bradyrhizobium",
+   "put": "kahalagahan ng tamang rhizobia",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-ititle-es",
+   "locale": "es",
+   "find": "por\\s+qué\\s+importa\\s+Bradyrhizobium",
+   "put": "por qué importan los rizobios adecuados",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-ititle-id",
+   "locale": "id",
+   "find": "mengapa\\s+Bradyrhizobium\\s+penting",
+   "put": "mengapa rhizobia yang sesuai penting",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-hub-en",
+   "locale": "en",
+   "find": "why\\s+the\\s+Bradyrhizobium\\s+matters",
+   "put": "why the right rhizobia matter",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "knowledge-hub"
+   ]
+  },
+  {
+   "id": "n2-hub-fil",
+   "locale": "fil",
+   "find": "bakit\\s+mahalaga\\s+ang\\s+Bradyrhizobium",
+   "put": "bakit mahalaga ang tamang rhizobia",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "knowledge-hub"
+   ]
+  },
+  {
+   "id": "n2-hub-es",
+   "locale": "es",
+   "find": "por\\s+qué\\s+importa\\s+el\\s+Bradyrhizobium",
+   "put": "por qué importan los rizobios adecuados",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "knowledge-hub"
+   ]
+  },
+  {
+   "id": "n2-hub-id",
+   "locale": "id",
+   "find": "mengapa\\s+Bradyrhizobium\\s+penting",
+   "put": "mengapa rhizobia yang sesuai penting",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "knowledge-hub"
+   ]
+  }
+ ]
+}
