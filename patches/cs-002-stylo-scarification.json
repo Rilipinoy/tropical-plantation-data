@@ -1,7 +1,7 @@
 {
  "store": "chemiseed",
- "active": true,
- "apply": true,
+ "active": false,
+ "apply": false,
  "languages": [
   "ms",
   "id",
@@ -1024,5 +1024,6 @@
     "seed-priming-legume-cover-crops-germination-tropical-malaysia"
    ]
   }
- ]
+ ],
+ "status": "Applied on Chemiseed (en, ms, id, es) on 4 Dec 2026 UTC; switched off."
 }
