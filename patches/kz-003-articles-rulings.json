@@ -1,0 +1,270 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "fil",
+  "es",
+  "id"
+ ],
+ "rules": [
+  {
+   "id": "q3-e7-guide-en",
+   "locale": "en",
+   "find": "PJ\\s+on\\s+steep\\s+slopes,\\s+MB\\s+under\\s+heavy\\s+shade,\\s+or\\s+CC\\s+where\\s+you\\s+need\\s+aggressive\\s+weed\\s+suppression\\.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-philippines"
+   ],
+   "put": "for example, CC where you need aggressive weed suppression."
+  },
+  {
+   "id": "q3-e7-guide-fil",
+   "locale": "fil",
+   "find": "PJ\\s+sa\\s+matatarik\\s+na\\s+dalisdis,\\s+MB\\s+sa\\s+ilalim\\s+ng\\s+matinding\\s+lilim,\\s+o\\s+CC\\s+kung\\s+saan\\s+kailangan\\s+mo\\s+ng\\s+agresibong\\s+pagpigil\\s+sa\\s+damo\\.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-philippines"
+   ],
+   "put": "halimbawa, CC kung saan kailangan mo ng agresibong pagpigil sa damo."
+  },
+  {
+   "id": "q3-e7-guide-es",
+   "locale": "es",
+   "find": "PJ\\s+en\\s+pendientes\\s+pronunciadas,\\s+MB\\s+bajo\\s+sombra\\s+densa\\s+o\\s+CC\\s+donde\\s+necesita\\s+una\\s+supresión\\s+agresiva\\s+de\\s+malezas\\.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-philippines"
+   ],
+   "put": "por ejemplo, CC donde necesita una supresión agresiva de malezas."
+  },
+  {
+   "id": "q3-e7-guide-id",
+   "locale": "id",
+   "find": "PJ\\s+di\\s+lereng\\s+curam,\\s+MB\\s+di\\s+bawah\\s+naungan\\s+berat,\\s+atau\\s+CC\\s+di\\s+tempat\\s+Anda\\s+memerlukan\\s+penekanan\\s+gulma\\s+yang\\s+agresif\\.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-philippines"
+   ],
+   "put": "misalnya, CC di tempat Anda memerlukan penekanan gulma yang agresif."
+  },
+  {
+   "id": "e7-planting-en",
+   "locale": "en",
+   "find": "<li>\\s*Steep\\s+slopes:\\s+use\\s+MB\\s+for\\s+its\\s+deeper\\s+root\\s+anchorage\\s*</li>\\s*",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-planting-guide-philippines"
+   ],
+   "put": ""
+  },
+  {
+   "id": "e7-planting-fil",
+   "locale": "fil",
+   "find": "<li>\\s*Matatarik\\s+na\\s+dalisdis:\\s+gamitin\\s+ang\\s+MB\\s+para\\s+sa\\s+mas\\s+malalim\\s+na\\s+pagkakatatag\\s+ng\\s+ugat\\s+nito\\s*</li>\\s*",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-planting-guide-philippines"
+   ],
+   "put": ""
+  },
+  {
+   "id": "e7-planting-es",
+   "locale": "es",
+   "find": "<li>\\s*Pendientes\\s+pronunciadas:\\s+use\\s+MB\\s+por\\s+su\\s+anclaje\\s+radicular\\s+más\\s+profundo\\s*</li>\\s*",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-planting-guide-philippines"
+   ],
+   "put": ""
+  },
+  {
+   "id": "e7-planting-id",
+   "locale": "id",
+   "find": "<li>\\s*Lereng\\s+curam:\\s+gunakan\\s+MB\\s+karena\\s+perakarannya\\s+menambat\\s+lebih\\s+dalam\\s*</li>\\s*",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-planting-guide-philippines"
+   ],
+   "put": ""
+  },
+  {
+   "id": "s3-typhoon-en",
+   "locale": "en",
+   "find": "Even\\s+scattered\\s+legume\\s+is\\s+better\\s+than\\s+bare\\s+soil\\.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "typhoon-ready-soil-philippines"
+   ],
+   "put": "Establishing uniform legume ground cover helps protect exposed soil, reduce erosion risk and suppress weeds. Aim for consistent establishment rather than scattered plants."
+  },
+  {
+   "id": "s3-typhoon-fil",
+   "locale": "fil",
+   "find": "Mas\\s+mainam\\s+pa\\s+rin\\s+ang\\s+kalat\\-kalat\\s+na\\s+legume\\s+kaysa\\s+sa\\s+hubad\\s+na\\s+lupa\\.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "typhoon-ready-soil-philippines"
+   ],
+   "put": "Ang pagtatatag ng pantay na legume ground cover ay tumutulong na protektahan ang nakalantad na lupa, bawasan ang panganib ng pagguho at sugpuin ang damo. Sikaping maging pantay ang pagtubo sa halip na kalat-kalat na halaman."
+  },
+  {
+   "id": "s3-typhoon-es",
+   "locale": "es",
+   "find": "Incluso\\s+una\\s+leguminosa\\s+dispersa\\s+es\\s+mejor\\s+que\\s+el\\s+suelo\\s+desnudo\\.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "typhoon-ready-soil-philippines"
+   ],
+   "put": "Establecer una cobertura uniforme de leguminosas ayuda a proteger el suelo expuesto, reducir el riesgo de erosión y suprimir las malezas. Busque un establecimiento uniforme en lugar de plantas dispersas."
+  },
+  {
+   "id": "s3-typhoon-id",
+   "locale": "id",
+   "find": "Bahkan\\s+kacangan\\s+yang\\s+tumbuh\\s+jarang\\-jarang\\s+lebih\\s+baik\\s+daripada\\s+tanah\\s+terbuka\\.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "typhoon-ready-soil-philippines"
+   ],
+   "put": "Membangun penutup tanah kacangan yang merata membantu melindungi tanah terbuka, mengurangi risiko erosi, dan menekan gulma. Usahakan pertumbuhan yang merata, bukan tanaman yang tumbuh jarang-jarang."
+  },
+  {
+   "id": "q8-coconut-faq-en",
+   "locale": "en",
+   "find": "with\\s+Calopogonium\\s+caeruleum,\\s+Centrosema\\s+pubescens,\\s+or\\s+Stylosanthes\\s+guianensis\\s+added\\s+for\\s+shade\\s+and\\s+tough\\s+soils\\s+as",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pineapple-nutrition-bukidnon",
+    "intercropping-cover-crops-young-coconut"
+   ],
+   "put": "with Calopogonium caeruleum or Centrosema pubescens added for shade as"
+  },
+  {
+   "id": "q8-coconut-faq-fil",
+   "locale": "fil",
+   "find": "kasama\\s+ang\\s+Calopogonium\\s+caeruleum,\\s+Centrosema\\s+pubescens,\\s+o\\s+Stylosanthes\\s+guianensis\\s+na\\s+idinagdag\\s+para\\s+sa\\s+lilim\\s+at\\s+matigas\\s+na\\s+lupa\\s+habang",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pineapple-nutrition-bukidnon",
+    "intercropping-cover-crops-young-coconut"
+   ],
+   "put": "kasama ang Calopogonium caeruleum o Centrosema pubescens na idinagdag para sa lilim habang"
+  },
+  {
+   "id": "q8-coconut-faq-es",
+   "locale": "es",
+   "find": "con\\s+Calopogonium\\s+caeruleum,\\s+Centrosema\\s+pubescens\\s+o\\s+Stylosanthes\\s+guianensis\\s+añadidas\\s+para\\s+la\\s+sombra\\s+y\\s+los\\s+suelos\\s+difíciles\\s+a\\s+medida",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pineapple-nutrition-bukidnon",
+    "intercropping-cover-crops-young-coconut"
+   ],
+   "put": "con Calopogonium caeruleum o Centrosema pubescens añadidas para la sombra a medida"
+  },
+  {
+   "id": "q8-coconut-faq-id",
+   "locale": "id",
+   "find": "dengan\\s+Calopogonium\\s+caeruleum,\\s+Centrosema\\s+pubescens,\\s+atau\\s+Stylosanthes\\s+guianensis\\s+ditambahkan\\s+untuk\\s+naungan\\s+dan\\s+tanah\\s+yang\\s+berat\\s+seiring",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pineapple-nutrition-bukidnon",
+    "intercropping-cover-crops-young-coconut"
+   ],
+   "put": "dengan Calopogonium caeruleum atau Centrosema pubescens ditambahkan untuk naungan seiring"
+  },
+  {
+   "id": "q8-sentence-cited",
+   "locale": "*",
+   "find": "\\s+[^.<>]*Stylosanthes[^.<>]*\\(Huang et al\\. 2023\\)\\.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pineapple-nutrition-bukidnon",
+    "intercropping-cover-crops-young-coconut"
+   ],
+   "put": ""
+  },
+  {
+   "id": "q8-sentence",
+   "locale": "*",
+   "find": "\\s+[^.<>]*Stylosanthes guianensis[^.<>(]*\\.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pineapple-nutrition-bukidnon",
+    "intercropping-cover-crops-young-coconut"
+   ],
+   "put": ""
+  },
+  {
+   "id": "q8-source",
+   "locale": "*",
+   "find": "<(li|p)\\b[^>]*>(?:(?!</\\1>).)*?Intercropping of Stylosanthes green manure(?:(?!</\\1>).)*?</\\1>\\s*",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pineapple-nutrition-bukidnon",
+    "intercropping-cover-crops-young-coconut"
+   ],
+   "dotall": true,
+   "put": ""
+  },
+  {
+   "id": "note-stylo-left",
+   "locale": "*",
+   "find": "[Ss]tylo",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pineapple-nutrition-bukidnon",
+    "intercropping-cover-crops-young-coconut"
+   ],
+   "note": true
+  },
+  {
+   "id": "s5-en-gl2",
+   "locale": "en",
+   "find": "have\\s+hard\\s+seed\\s+coats\\s+and\\s+benefit\\s+from\\s+scarification\\.",
+   "types": [
+    "page"
+   ],
+   "put": "have hard seed coats, and scarification improves germination. Buyers do not need to scarify any cover crop seed we supply."
+  }
+ ]
+}

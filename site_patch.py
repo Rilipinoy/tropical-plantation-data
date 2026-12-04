@@ -7,7 +7,7 @@ Reads each patches/*.json whose "active" is true:
    "rules": [{"id": "n1-en", "locale": "en", "find": "<regular expression>", "put": "<replacement>"}]}
 
 A rule's "locale" is a language code or "*". "types" (page, article, product, collection,
-metafield) is optional. A rule with "note": true only reports and never changes text.
+metafield) and "handles" (a list of handles the rule is limited to) are optional. A rule with "note": true only reports and never changes text.
 
 Dry run ("apply": false) changes nothing and writes patches/reports/<file>.dry.json.
 Apply ("apply": true) saves the default-language text with the resource's own update,
@@ -61,10 +61,12 @@ def paged(shop, tok, q, root):
             return
         cur = d["pageInfo"]["endCursor"]
 
-def work(text, rules, loc, short):
+def work(text, rules, loc, short, handle=None):
     hits = []
     for r in rules:
         if r.get("locale", "*") not in ("*", loc):
+            continue
+        if r.get("handles") and handle not in r["handles"]:
             continue
         if r.get("types") and short not in r["types"]:
             continue
@@ -101,7 +103,7 @@ def scan(p, name, shop, tok, have, apply):
         for key, val in content.items():
             if not val:
                 continue
-            new, hits = work(val, rules, PRIMARY, short)
+            new, hits = work(val, rules, PRIMARY, short, handle)
             body = key == "body_html" and KINDS[kind][5]
             for h in hits:
                 h.update(type=short, handle=handle, locale=PRIMARY, key=key,
@@ -113,7 +115,7 @@ def scan(p, name, shop, tok, have, apply):
             for key, val in kv.items():
                 if not val:
                     continue
-                new, hits = work(val, rules, loc, short)
+                new, hits = work(val, rules, loc, short, handle)
                 for h in hits:
                     h.update(type=short, handle=handle, locale=loc, key=key,
                              action="note" if h["note"] else ("change" if tr_write else "no scope"))
