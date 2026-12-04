@@ -1,0 +1,813 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "fil",
+  "es",
+  "id"
+ ],
+ "rules": [
+  {
+   "id": "s5-en-t1",
+   "locale": "en",
+   "find": "All\\s+five\\s+are\\s+hard\\-seeded\\s+tropical\\s+legumes\\s+and\\s+need\\s+scarification\\s+before\\s+sowing\\.",
+   "types": [
+    "page"
+   ],
+   "put": "All five are hard-seeded tropical legumes. Mucuna bracteata seed is scarified before dispatch, and buyers do not need to scarify any cover crop seed we supply."
+  },
+  {
+   "id": "s5-en-t2",
+   "locale": "en",
+   "find": "We\\s+supply\\s+scarification\\s+guidance\\s+with\\s+the\\s+seed\\.",
+   "types": [
+    "page"
+   ],
+   "put": "Soak the seed in warm water before sowing."
+  },
+  {
+   "id": "s5-en-k1",
+   "locale": "en",
+   "find": "PJ\\s+is\\s+drilled\\s+or\\s+planted\\s+in\\s+holes\\s+from\\s+scarified\\s+seed\\.",
+   "types": [
+    "page"
+   ],
+   "put": "PJ is drilled or planted in holes."
+  },
+  {
+   "id": "s5-en-k2",
+   "locale": "en",
+   "find": "Drill\\s+scarified\\s+seed\\s+or\\s+plant\\s+it\\s+in\\s+holes\\s+during\\s+the\\s+wet\\s+season",
+   "types": [
+    "page"
+   ],
+   "put": "Drill the seed or plant it in holes during the wet season"
+  },
+  {
+   "id": "s5-en-m1",
+   "locale": "en",
+   "find": "Hard\\s+seed\\s+coat\\s+and\\s+pronounced\\s+dormancy\\.\\s+Scarification\\s+before\\s+sowing\\s+is\\s+essential,\\s+whether\\s+you\\s+sow\\s+it\\s+in\\s+drills\\s+or\\s+holes\\s+or\\s+raise\\s+it\\s+in\\s+polybags\\s+as\\s+nursery\\s+seedlings",
+   "types": [
+    "page"
+   ],
+   "put": "Hard seed coat and pronounced dormancy. MB seed is scarified before dispatch, so buyers do not need to scarify it, whether they sow it in drills or holes or raise it in polybags as nursery seedlings"
+  },
+  {
+   "id": "s5-en-m2",
+   "locale": "en",
+   "find": "Ask\\s+us\\s+about\\s+seed\\s+treatment\\s+for\\s+your\\s+lot\\.\\s+Prepare\\s+the\\s+seedbed",
+   "types": [
+    "page"
+   ],
+   "put": "Sown as supplied; buyers do not need to scarify it. Prepare the seedbed"
+  },
+  {
+   "id": "s5-en-m3",
+   "locale": "en",
+   "find": "It\\s+has\\s+a\\s+hard\\s+seed\\s+coat\\s+and\\s+pronounced\\s+dormancy,\\s+so\\s+it\\s+needs\\s+scarification\\s+before\\s+sowing\\.\\s+Scarified\\s+seed\\s+is\\s+drilled\\s+or\\s+planted\\s+in\\s+holes\\s+at\\s+1\\s+kg/ha\\s+sown\\s+alone",
+   "types": [
+    "page"
+   ],
+   "put": "It has a hard seed coat and pronounced dormancy, so we scarify MB seed before dispatch and buyers do not need to scarify it. The seed is drilled or planted in holes at 1 kg/ha sown alone"
+  },
+  {
+   "id": "s5-en-l1",
+   "locale": "en",
+   "find": "Tropical\\s+Forages\\s+advises\\s+sowing\\s+scarified\\s+seed\\.",
+   "types": [
+    "page"
+   ],
+   "put": "Buyers do not need to scarify seed we supply."
+  },
+  {
+   "id": "s5-en-c1",
+   "locale": "en",
+   "find": "Why\\s+does\\s+seed\\s+scarification\\s+matter\\s+for\\s+PJ,\\s+CP,\\s+and\\s+CC\\?",
+   "types": [
+    "page"
+   ],
+   "put": "Do I need to scarify the seed before sowing?"
+  },
+  {
+   "id": "s5-en-c2",
+   "locale": "en",
+   "find": "PJ,\\s+CP,\\s+and\\s+CC\\s+all\\s+have\\s+hard\\-seed\\s+dormancy\\.\\s+Without\\s+scarification[^<]*?specify\\s+whether\\s+you\\s+need\\s+scarified\\s+or\\s+untreated\\s+seed\\s+and\\s+plan\\s+accordingly\\.",
+   "types": [
+    "page"
+   ],
+   "put": "No. Buyers do not need to scarify any cover crop seed supplied by Kudzu Seeds Trading. Mucuna bracteata seed is scarified before dispatch, and PJ, CM, CP and CC are sown as supplied. Soak the seed in warm water before sowing."
+  },
+  {
+   "id": "s5-en-v1",
+   "locale": "en",
+   "find": ",\\s+scarification\\s+and\\s+germination,\\s+what\\s+each\\s+species\\s+costs",
+   "types": [
+    "page"
+   ],
+   "put": ", germination, what each species costs"
+  },
+  {
+   "id": "s5-en-v2",
+   "locale": "en",
+   "find": "order\\s+quantities,\\s+scarification\\s+or\\s+pricing",
+   "types": [
+    "page"
+   ],
+   "put": "order quantities or pricing"
+  },
+  {
+   "id": "s5-en-g1",
+   "locale": "en",
+   "find": "\\s+Hard\\-seed\\s+dormancy\\s+requires\\s+scarification\\s+for\\s+best\\s+germination\\.",
+   "types": [
+    "page"
+   ],
+   "put": ""
+  },
+  {
+   "id": "s5-en-r1",
+   "locale": "en",
+   "find": "adequate\\s+moisture;\\s+scarify\\s+or\\s+treat\\s+hard\\s+seed\\s+where\\s+germination\\s+testing\\s+indicates\\.",
+   "types": [
+    "page"
+   ],
+   "put": "adequate moisture. Buyers do not need to scarify seed we supply; soak the seed in warm water before sowing."
+  },
+  {
+   "id": "s5-en-r2",
+   "locale": "en",
+   "find": "Treat\\s+hard\\s+seed\\.",
+   "types": [
+    "page"
+   ],
+   "put": "Soak the seed."
+  },
+  {
+   "id": "s5-en-r3",
+   "locale": "en",
+   "find": "Pueraria,\\s+Centrosema,\\s+and\\s+Calopogonium\\s+have\\s+hard\\s+seed\\s+coats;\\s+scarify\\s+or\\s+use\\s+a\\s+brief\\s+hot\\-water\\s+treatment\\s+where\\s+germination\\s+tests\\s+show\\s+low\\s+emergence\\.",
+   "types": [
+    "page"
+   ],
+   "put": "Buyers do not need to scarify any cover crop seed we supply. Mucuna bracteata seed is scarified before dispatch. Soak the seed in warm water before sowing."
+  },
+  {
+   "id": "s5-en-gl",
+   "locale": "en",
+   "find": "have\\s+hard\\s+seed\\s+coats\\s+and\\s+benefit\\s+from\\s+scarification\\s+to\\s+improve\\s+and\\s+synchronize\\s+germination\\.",
+   "types": [
+    "page"
+   ],
+   "put": "have hard seed coats, and scarification improves and synchronizes germination. Mucuna bracteata seed is scarified before dispatch, and buyers do not need to scarify any cover crop seed we supply."
+  },
+  {
+   "id": "s5-en-b1",
+   "locale": "en",
+   "find": "supplies\\s+scarified,\\s+germination\\-tested\\s+tropical\\s+cover\\s+crop\\s+seed",
+   "types": [
+    "page"
+   ],
+   "put": "supplies germination-tested tropical cover crop seed"
+  },
+  {
+   "id": "s5-en-b2",
+   "locale": "en",
+   "find": "cover\\s+crop\\s+seed,\\s+scarified\\s+and\\s+germination\\-tested\\.",
+   "types": [
+    "page"
+   ],
+   "put": "cover crop seed, germination-tested."
+  },
+  {
+   "id": "s5-en-b3",
+   "locale": "en",
+   "find": "Scarified\\s+and\\s+germination\\-tested\\.",
+   "types": [
+    "page"
+   ],
+   "put": "Germination-tested."
+  },
+  {
+   "id": "s5-en-b4",
+   "locale": "en",
+   "find": "Scarified,\\s+germination\\-tested\\s+tropical\\s+cover\\s+crop\\s+seed",
+   "types": [
+    "page"
+   ],
+   "put": "Germination-tested tropical cover crop seed"
+  },
+  {
+   "id": "s5-es-t1",
+   "locale": "es",
+   "find": "Las\\s+cinco\\s+son\\s+leguminosas\\s+tropicales\\s+de\\s+semilla\\s+dura\\s+y\\s+necesitan\\s+escarificación\\s+antes\\s+de\\s+la\\s+siembra\\.",
+   "types": [
+    "page"
+   ],
+   "put": "Las cinco son leguminosas tropicales de semilla dura. La semilla de Mucuna bracteata se escarifica antes del despacho, y el comprador no necesita escarificar ninguna semilla de cobertura que suministramos."
+  },
+  {
+   "id": "s5-es-t2",
+   "locale": "es",
+   "find": "Suministramos\\s+indicaciones\\s+de\\s+escarificación\\s+junto\\s+con\\s+la\\s+semilla\\.",
+   "types": [
+    "page"
+   ],
+   "put": "Remoje la semilla en agua tibia antes de sembrar."
+  },
+  {
+   "id": "s5-es-t2b",
+   "locale": "es",
+   "find": "Entregamos\\s+una\\s+guía\\s+de\\s+escarificación\\s+junto\\s+con\\s+la\\s+semilla\\.",
+   "types": [
+    "page"
+   ],
+   "put": "Remoje la semilla en agua tibia antes de sembrar."
+  },
+  {
+   "id": "s5-es-k1",
+   "locale": "es",
+   "find": "PJ\\s+se\\s+siembra\\s+en\\s+surcos\\s+o\\s+en\\s+hoyos\\s+con\\s+semilla\\s+escarificada\\.",
+   "types": [
+    "page"
+   ],
+   "put": "PJ se siembra en surcos o en hoyos."
+  },
+  {
+   "id": "s5-es-k2",
+   "locale": "es",
+   "find": "Siembre\\s+la\\s+semilla\\s+escarificada\\s+en\\s+surcos\\s+o\\s+en\\s+hoyos\\s+durante\\s+la\\s+temporada\\s+de\\s+lluvias",
+   "types": [
+    "page"
+   ],
+   "put": "Siembre la semilla en surcos o en hoyos durante la temporada de lluvias"
+  },
+  {
+   "id": "s5-es-m1",
+   "locale": "es",
+   "find": "Cubierta\\s+seminal\\s+dura\\s+y\\s+latencia\\s+marcada\\.\\s+La\\s+escarificación\\s+antes\\s+de\\s+la\\s+siembra\\s+es\\s+indispensable,\\s+ya\\s+sea\\s+que\\s+la\\s+siembre\\s+en\\s+surcos\\s+o\\s+en\\s+hoyos\\s+o\\s+que\\s+la\\s+críe\\s+en\\s+bolsas\\s+de\\s+polietileno\\s+como\\s+plántulas\\s+de\\s+vivero",
+   "types": [
+    "page"
+   ],
+   "put": "Cubierta seminal dura y latencia marcada. La semilla de MB se escarifica antes del despacho, por lo que el comprador no necesita escarificarla, ya sea que la siembre en surcos o en hoyos o que la críe en bolsas de polietileno como plántulas de vivero"
+  },
+  {
+   "id": "s5-es-m2",
+   "locale": "es",
+   "find": "Consúltenos\\s+sobre\\s+el\\s+tratamiento\\s+de\\s+semilla\\s+para\\s+su\\s+lote\\s+de\\s+semilla\\.\\s+Prepare\\s+la\\s+cama",
+   "types": [
+    "page"
+   ],
+   "put": "Se siembra tal como se suministra; el comprador no necesita escarificarla. Prepare la cama"
+  },
+  {
+   "id": "s5-es-m3",
+   "locale": "es",
+   "find": "Tiene\\s+una\\s+cubierta\\s+seminal\\s+dura\\s+y\\s+una\\s+latencia\\s+marcada,\\s+por\\s+lo\\s+que\\s+necesita\\s+escarificación\\s+antes\\s+de\\s+la\\s+siembra\\.\\s+La\\s+semilla\\s+escarificada\\s+se\\s+siembra\\s+en\\s+surcos\\s+o\\s+en\\s+hoyos\\s+a\\s+1\\s+kg/ha\\s+sembrada\\s+sola",
+   "types": [
+    "page"
+   ],
+   "put": "Tiene una cubierta seminal dura y una latencia marcada, por lo que escarificamos la semilla de MB antes del despacho y el comprador no necesita escarificarla. La semilla se siembra en surcos o en hoyos a 1 kg/ha sembrada sola"
+  },
+  {
+   "id": "s5-es-l1",
+   "locale": "es",
+   "find": "Tropical\\s+Forages\\s+aconseja\\s+sembrar\\s+semilla\\s+escarificada\\.",
+   "types": [
+    "page"
+   ],
+   "put": "El comprador no necesita escarificar la semilla que suministramos."
+  },
+  {
+   "id": "s5-es-c1",
+   "locale": "es",
+   "find": "¿Por\\s+qué\\s+importa\\s+la\\s+escarificación\\s+de\\s+la\\s+semilla\\s+en\\s+PJ,\\s+CP\\s+y\\s+CC\\?",
+   "types": [
+    "page"
+   ],
+   "put": "¿Necesito escarificar la semilla antes de sembrar?"
+  },
+  {
+   "id": "s5-es-c2",
+   "locale": "es",
+   "find": "PJ,\\s+CP\\s+y\\s+CC\\s+tienen\\s+latencia\\s+por\\s+semilla\\s+dura\\.\\s+Sin\\s+escarificación[^<]*?especifique\\s+si\\s+necesita\\s+semilla\\s+escarificada\\s+o\\s+sin\\s+tratar\\s+y\\s+planifique\\s+en\\s+consecuencia\\.",
+   "types": [
+    "page"
+   ],
+   "put": "No. El comprador no necesita escarificar ninguna semilla de cobertura suministrada por Kudzu Seeds Trading. La semilla de Mucuna bracteata se escarifica antes del despacho, y PJ, CM, CP y CC se siembran tal como se suministran. Remoje la semilla en agua tibia antes de sembrar."
+  },
+  {
+   "id": "s5-es-v1",
+   "locale": "es",
+   "find": ",\\s+la\\s+escarificación\\s+y\\s+la\\s+germinación,\\s+cuánto\\s+cuesta",
+   "types": [
+    "page"
+   ],
+   "put": ", la germinación, cuánto cuesta"
+  },
+  {
+   "id": "s5-es-v2",
+   "locale": "es",
+   "find": "cantidades\\s+de\\s+pedido,\\s+escarificación\\s+ni\\s+precios",
+   "types": [
+    "page"
+   ],
+   "put": "cantidades de pedido ni precios"
+  },
+  {
+   "id": "s5-es-g1",
+   "locale": "es",
+   "find": "\\s+La\\s+latencia\\s+por\\s+semilla\\s+dura\\s+requiere\\s+escarificación\\s+para\\s+una\\s+mejor\\s+germinación\\.",
+   "types": [
+    "page"
+   ],
+   "put": ""
+  },
+  {
+   "id": "s5-es-r1",
+   "locale": "es",
+   "find": "humedad\\s+adecuada;\\s+escarifique\\s+o\\s+trate\\s+la\\s+semilla\\s+dura\\s+cuando\\s+las\\s+pruebas\\s+de\\s+germinación\\s+lo\\s+indiquen\\.",
+   "types": [
+    "page"
+   ],
+   "put": "humedad adecuada. El comprador no necesita escarificar la semilla que suministramos; remoje la semilla en agua tibia antes de sembrar."
+  },
+  {
+   "id": "s5-es-r2",
+   "locale": "es",
+   "find": "Trate\\s+la\\s+semilla\\s+dura\\.",
+   "types": [
+    "page"
+   ],
+   "put": "Remoje la semilla."
+  },
+  {
+   "id": "s5-es-r3",
+   "locale": "es",
+   "find": "Pueraria,\\s+Centrosema\\s+y\\s+Calopogonium\\s+tienen\\s+cubiertas\\s+seminales\\s+duras;\\s+escarifique\\s+o\\s+use\\s+un\\s+breve\\s+tratamiento\\s+con\\s+agua\\s+caliente\\s+cuando\\s+las\\s+pruebas\\s+de\\s+germinación\\s+muestren\\s+baja\\s+emergencia\\.",
+   "types": [
+    "page"
+   ],
+   "put": "El comprador no necesita escarificar ninguna semilla de cobertura que suministramos. La semilla de Mucuna bracteata se escarifica antes del despacho. Remoje la semilla en agua tibia antes de sembrar."
+  },
+  {
+   "id": "s5-es-gl",
+   "locale": "es",
+   "find": "tienen\\s+cubiertas\\s+seminales\\s+duras\\s+y\\s+se\\s+benefician\\s+de\\s+la\\s+escarificación\\s+para\\s+mejorar\\s+y\\s+sincronizar\\s+la\\s+germinación\\.",
+   "types": [
+    "page"
+   ],
+   "put": "tienen cubiertas seminales duras, y la escarificación mejora y sincroniza la germinación. La semilla de Mucuna bracteata se escarifica antes del despacho, y el comprador no necesita escarificar ninguna semilla de cobertura que suministramos."
+  },
+  {
+   "id": "s5-es-b1",
+   "locale": "es",
+   "find": "suministra\\s+semilla\\s+de\\s+cultivos\\s+de\\s+cobertura\\s+tropicales,\\s+escarificada\\s+y\\s+con\\s+germinación\\s+analizada,\\s+para",
+   "types": [
+    "page"
+   ],
+   "put": "suministra semilla de cultivos de cobertura tropicales con germinación analizada para"
+  },
+  {
+   "id": "s5-es-b2",
+   "locale": "es",
+   "find": "Pueraria\\s+javanica\\s+\\(PJ\\),\\s+escarificada\\s+y\\s+con\\s+germinación\\s+analizada\\.",
+   "types": [
+    "page"
+   ],
+   "put": "Pueraria javanica (PJ), con germinación analizada."
+  },
+  {
+   "id": "s5-es-b3",
+   "locale": "es",
+   "find": "Escarificada\\s+y\\s+con\\s+germinación\\s+analizada\\.",
+   "types": [
+    "page"
+   ],
+   "put": "Con germinación analizada."
+  },
+  {
+   "id": "s5-es-b4",
+   "locale": "es",
+   "find": "\\(PJ,\\s+MB,\\s+CM,\\s+CP,\\s+CC\\),\\s+escarificada\\s+y\\s+con\\s+germinación\\s+analizada,\\s+para",
+   "types": [
+    "page"
+   ],
+   "put": "(PJ, MB, CM, CP, CC) con germinación analizada para"
+  },
+  {
+   "id": "s5-id-t1",
+   "locale": "id",
+   "find": "Kelimanya\\s+merupakan\\s+kacangan\\s+tropis\\s+berbiji\\s+keras\\s+dan\\s+memerlukan\\s+skarifikasi\\s+sebelum\\s+ditanam\\.",
+   "types": [
+    "page"
+   ],
+   "put": "Kelimanya merupakan kacangan tropis berbiji keras. Benih Mucuna bracteata diskarifikasi sebelum dikirim, dan pembeli tidak perlu melakukan skarifikasi pada benih penutup tanah yang kami pasok."
+  },
+  {
+   "id": "s5-id-t2",
+   "locale": "id",
+   "find": "Kami\\s+menyertakan\\s+panduan\\s+skarifikasi\\s+bersama\\s+benih\\.",
+   "types": [
+    "page"
+   ],
+   "put": "Rendam benih dalam air hangat sebelum ditabur."
+  },
+  {
+   "id": "s5-id-k1",
+   "locale": "id",
+   "find": "PJ\\s+ditanam\\s+dalam\\s+larikan\\s+atau\\s+lubang\\s+tanam\\s+dari\\s+benih\\s+yang\\s+telah\\s+diskarifikasi\\.",
+   "types": [
+    "page"
+   ],
+   "put": "PJ ditanam dalam larikan atau lubang tanam."
+  },
+  {
+   "id": "s5-id-k2",
+   "locale": "id",
+   "find": "Tanam\\s+benih\\s+yang\\s+telah\\s+diskarifikasi\\s+dalam\\s+larikan\\s+atau\\s+lubang\\s+tanam\\s+pada\\s+musim\\s+hujan",
+   "types": [
+    "page"
+   ],
+   "put": "Tanam benih dalam larikan atau lubang tanam pada musim hujan"
+  },
+  {
+   "id": "s5-id-m1",
+   "locale": "id",
+   "find": "Kulit\\s+benih\\s+keras\\s+dan\\s+dormansi\\s+yang\\s+kuat\\.\\s+Skarifikasi\\s+sebelum\\s+tanam\\s+mutlak\\s+diperlukan,\\s+baik\\s+benih\\s+ditanam\\s+dalam\\s+larikan\\s+atau\\s+lubang\\s+tanam\\s+maupun\\s+dibibitkan\\s+dalam\\s+polibag\\s+sebagai\\s+bibit\\s+dari\\s+pembibitan",
+   "types": [
+    "page"
+   ],
+   "put": "Kulit benih keras dan dormansi yang kuat. Benih MB diskarifikasi sebelum dikirim, sehingga pembeli tidak perlu melakukan skarifikasi, baik benih ditanam dalam larikan atau lubang tanam maupun dibibitkan dalam polibag sebagai bibit dari pembibitan"
+  },
+  {
+   "id": "s5-id-m2",
+   "locale": "id",
+   "find": "Tanyakan\\s+kepada\\s+kami\\s+tentang\\s+perlakuan\\s+benih\\s+untuk\\s+lot\\s+benih\\s+Anda\\.\\s+Siapkan\\s+lahan\\s+tanam",
+   "types": [
+    "page"
+   ],
+   "put": "Ditanam sebagaimana dipasok; pembeli tidak perlu melakukan skarifikasi. Siapkan lahan tanam"
+  },
+  {
+   "id": "s5-id-m3",
+   "locale": "id",
+   "find": "MB\\s+memiliki\\s+kulit\\s+benih\\s+yang\\s+keras\\s+dan\\s+dormansi\\s+yang\\s+kuat,\\s+sehingga\\s+memerlukan\\s+skarifikasi\\s+sebelum\\s+tanam\\.\\s+Benih\\s+yang\\s+telah\\s+diskarifikasi\\s+ditanam\\s+dalam\\s+larikan\\s+atau\\s+lubang\\s+tanam\\s+dengan\\s+dosis\\s+1\\s+kg/ha\\s+ditanam\\s+tunggal",
+   "types": [
+    "page"
+   ],
+   "put": "MB memiliki kulit benih yang keras dan dormansi yang kuat, sehingga kami melakukan skarifikasi pada benih MB sebelum dikirim dan pembeli tidak perlu melakukannya. Benih ditanam dalam larikan atau lubang tanam dengan dosis 1 kg/ha ditanam tunggal"
+  },
+  {
+   "id": "s5-id-l1",
+   "locale": "id",
+   "find": "Tropical\\s+Forages\\s+menyarankan\\s+penggunaan\\s+benih\\s+yang\\s+telah\\s+diskarifikasi\\.",
+   "types": [
+    "page"
+   ],
+   "put": "Pembeli tidak perlu melakukan skarifikasi pada benih yang kami pasok."
+  },
+  {
+   "id": "s5-id-c1",
+   "locale": "id",
+   "find": "Mengapa\\s+skarifikasi\\s+benih\\s+penting\\s+untuk\\s+PJ,\\s+CP,\\s+dan\\s+CC\\?",
+   "types": [
+    "page"
+   ],
+   "put": "Apakah benih perlu diskarifikasi sebelum ditanam?"
+  },
+  {
+   "id": "s5-id-c2",
+   "locale": "id",
+   "find": "PJ,\\s+CP,\\s+dan\\s+CC\\s+semuanya\\s+memiliki\\s+dormansi\\s+benih\\s+keras\\.\\s+Tanpa\\s+skarifikasi[^<]*?sebutkan\\s+apakah\\s+Anda\\s+memerlukan\\s+benih\\s+yang\\s+sudah\\s+diskarifikasi\\s+atau\\s+yang\\s+belum\\s+diberi\\s+perlakuan,\\s+dan\\s+rencanakan\\s+sesuai\\s+dengan\\s+itu\\.",
+   "types": [
+    "page"
+   ],
+   "put": "Tidak. Pembeli tidak perlu melakukan skarifikasi pada benih penutup tanah yang dipasok Kudzu Seeds Trading. Benih Mucuna bracteata diskarifikasi sebelum dikirim, sedangkan PJ, CM, CP, dan CC ditanam sebagaimana dipasok. Rendam benih dalam air hangat sebelum ditabur."
+  },
+  {
+   "id": "s5-id-v1",
+   "locale": "id",
+   "find": ",\\s+skarifikasi\\s+dan\\s+perkecambahan,\\s+biaya\\s+penanaman",
+   "types": [
+    "page"
+   ],
+   "put": ", perkecambahan, biaya penanaman"
+  },
+  {
+   "id": "s5-id-v2",
+   "locale": "id",
+   "find": "jumlah\\s+pesanan,\\s+skarifikasi,\\s+atau\\s+harga",
+   "types": [
+    "page"
+   ],
+   "put": "jumlah pesanan atau harga"
+  },
+  {
+   "id": "s5-id-g1",
+   "locale": "id",
+   "find": "\\s+Dormansi\\s+benih\\s+keras\\s+memerlukan\\s+skarifikasi\\s+agar\\s+perkecambahan\\s+optimal\\.",
+   "types": [
+    "page"
+   ],
+   "put": ""
+  },
+  {
+   "id": "s5-id-r1",
+   "locale": "id",
+   "find": "kelembapan\\s+yang\\s+memadai;\\s+lakukan\\s+skarifikasi\\s+atau\\s+perlakuan\\s+pada\\s+benih\\s+keras\\s+bila\\s+uji\\s+daya\\s+kecambah\\s+menunjukkan\\s+perlunya\\.",
+   "types": [
+    "page"
+   ],
+   "put": "kelembapan yang memadai. Pembeli tidak perlu melakukan skarifikasi pada benih yang kami pasok; rendam benih dalam air hangat sebelum ditabur."
+  },
+  {
+   "id": "s5-id-r2",
+   "locale": "id",
+   "find": "Beri\\s+perlakuan\\s+pada\\s+benih\\s+keras\\.",
+   "types": [
+    "page"
+   ],
+   "put": "Rendam benih."
+  },
+  {
+   "id": "s5-id-r3",
+   "locale": "id",
+   "find": "Pueraria,\\s+Centrosema,\\s+dan\\s+Calopogonium\\s+memiliki\\s+kulit\\s+benih\\s+yang\\s+keras;\\s+lakukan\\s+skarifikasi\\s+atau\\s+perendaman\\s+singkat\\s+dengan\\s+air\\s+panas\\s+bila\\s+uji\\s+daya\\s+kecambah\\s+menunjukkan\\s+kemunculan\\s+kecambah\\s+yang\\s+rendah\\.",
+   "types": [
+    "page"
+   ],
+   "put": "Pembeli tidak perlu melakukan skarifikasi pada benih penutup tanah yang kami pasok. Benih Mucuna bracteata diskarifikasi sebelum dikirim. Rendam benih dalam air hangat sebelum ditabur."
+  },
+  {
+   "id": "s5-id-gl",
+   "locale": "id",
+   "find": "memiliki\\s+kulit\\s+benih\\s+yang\\s+keras\\s+dan\\s+memperoleh\\s+manfaat\\s+dari\\s+skarifikasi\\s+untuk\\s+memperbaiki\\s+dan\\s+menyerempakkan\\s+perkecambahan\\.",
+   "types": [
+    "page"
+   ],
+   "put": "memiliki kulit benih yang keras, dan skarifikasi memperbaiki serta menyerempakkan perkecambahan. Benih Mucuna bracteata diskarifikasi sebelum dikirim, dan pembeli tidak perlu melakukan skarifikasi pada benih penutup tanah yang kami pasok."
+  },
+  {
+   "id": "s5-id-b1",
+   "locale": "id",
+   "find": "benih\\s+tanaman\\s+penutup\\s+tanah\\s+tropis\\s+yang\\s+telah\\s+diskarifikasi\\s+dan\\s+diuji\\s+daya\\s+kecambahnya\\s+untuk",
+   "types": [
+    "page"
+   ],
+   "put": "benih tanaman penutup tanah tropis yang telah diuji daya kecambahnya untuk"
+  },
+  {
+   "id": "s5-id-b2",
+   "locale": "id",
+   "find": "Pueraria\\s+javanica\\s+\\(PJ\\),\\s+telah\\s+diskarifikasi\\s+dan\\s+diuji\\s+daya\\s+kecambahnya\\.",
+   "types": [
+    "page"
+   ],
+   "put": "Pueraria javanica (PJ), telah diuji daya kecambahnya."
+  },
+  {
+   "id": "s5-id-b3",
+   "locale": "id",
+   "find": "Diskarifikasi\\s+dan\\s+diuji\\s+daya\\s+kecambahnya\\.",
+   "types": [
+    "page"
+   ],
+   "put": "Diuji daya kecambahnya."
+  },
+  {
+   "id": "s5-id-b4",
+   "locale": "id",
+   "find": "\\(PJ,\\s+MB,\\s+CM,\\s+CP,\\s+CC\\)\\s+yang\\s+telah\\s+diskarifikasi\\s+dan\\s+diuji\\s+daya\\s+kecambahnya\\s+untuk",
+   "types": [
+    "page"
+   ],
+   "put": "(PJ, MB, CM, CP, CC) yang telah diuji daya kecambahnya untuk"
+  },
+  {
+   "id": "s5-fil-t1",
+   "locale": "fil",
+   "find": "Ang\\s+lahat\\s+ng\\s+lima\\s+ay\\s+hard\\-seeded\\s+na\\s+tropical\\s+legume\\s+at\\s+kailangang\\s+i\\-scarify\\s+bago\\s+ihasik\\.",
+   "types": [
+    "page"
+   ],
+   "put": "Ang lahat ng lima ay hard-seeded na tropical legume. Ang binhi ng Mucuna bracteata ay na-scarify na bago ipadala, at hindi na kailangang i-scarify ng mamimili ang anumang binhi ng cover crop na aming ibinibigay."
+  },
+  {
+   "id": "s5-fil-t2",
+   "locale": "fil",
+   "find": "Nagbibigay\\s+kami\\s+ng\\s+gabay\\s+sa\\s+scarification\\s+kasama\\s+ng\\s+binhi\\.",
+   "types": [
+    "page"
+   ],
+   "put": "Ibabad ang binhi sa maligamgam na tubig bago itanim."
+  },
+  {
+   "id": "s5-fil-k1",
+   "locale": "fil",
+   "find": "Itinatanim\\s+ang\\s+PJ\\s+sa\\s+hilera\\s+\\(drill\\)\\s+o\\s+sa\\s+butas\\s+mula\\s+sa\\s+binhing\\s+na\\-scarify\\.",
+   "types": [
+    "page"
+   ],
+   "put": "Itinatanim ang PJ sa hilera (drill) o sa butas."
+  },
+  {
+   "id": "s5-fil-k2",
+   "locale": "fil",
+   "find": "Itanim\\s+ang\\s+binhing\\s+na\\-scarify\\s+sa\\s+hilera\\s+\\(drill\\)\\s+o\\s+sa\\s+butas\\s+sa\\s+panahon\\s+ng\\s+tag\\-ulan",
+   "types": [
+    "page"
+   ],
+   "put": "Itanim ang binhi sa hilera (drill) o sa butas sa panahon ng tag-ulan"
+  },
+  {
+   "id": "s5-fil-m1",
+   "locale": "fil",
+   "find": "Matigas\\s+ang\\s+balat\\s+ng\\s+binhi\\s+at\\s+malakas\\s+ang\\s+dormancy\\.\\s+Kailangang\\-kailangan\\s+ang\\s+scarification\\s+bago\\s+maghasik,\\s+itanim\\s+man\\s+ito\\s+sa\\s+hilera\\s+o\\s+sa\\s+butas\\s+o\\s+palakihin\\s+sa\\s+polybag\\s+bilang\\s+punla\\s+sa\\s+nursery",
+   "types": [
+    "page"
+   ],
+   "put": "Matigas ang balat ng binhi at malakas ang dormancy. Na-scarify na ang binhi ng MB bago ipadala, kaya hindi na ito kailangang i-scarify ng mamimili, itanim man ito sa hilera o sa butas o palakihin sa polybag bilang punla sa nursery"
+  },
+  {
+   "id": "s5-fil-m2",
+   "locale": "fil",
+   "find": "Magtanong\\s+sa\\s+amin\\s+tungkol\\s+sa\\s+paghahanda\\s+ng\\s+binhi\\s+para\\s+sa\\s+iyong\\s+lot\\.\\s+Ihanda\\s+ang\\s+seedbed",
+   "types": [
+    "page"
+   ],
+   "put": "Itinatanim ayon sa pagkaka-supply; hindi na ito kailangang i-scarify ng mamimili. Ihanda ang seedbed"
+  },
+  {
+   "id": "s5-fil-m3",
+   "locale": "fil",
+   "find": "Matigas\\s+ang\\s+balat\\s+ng\\s+binhi\\s+nito\\s+at\\s+malakas\\s+ang\\s+dormancy,\\s+kaya\\s+kailangan\\s+nito\\s+ng\\s+scarification\\s+bago\\s+ihasik\\.\\s+Itinatanim\\s+ang\\s+binhing\\s+na\\-scarify\\s+sa\\s+hilera\\s+o\\s+sa\\s+butas\\s+sa\\s+1\\s+kg/ha\\s+kapag\\s+itinanim\\s+nang\\s+mag\\-isa",
+   "types": [
+    "page"
+   ],
+   "put": "Matigas ang balat ng binhi nito at malakas ang dormancy, kaya ini-scarify namin ang binhi ng MB bago ipadala at hindi na ito kailangang i-scarify ng mamimili. Itinatanim ang binhi sa hilera o sa butas sa 1 kg/ha kapag itinanim nang mag-isa"
+  },
+  {
+   "id": "s5-fil-l1",
+   "locale": "fil",
+   "find": "Pinapayo\\s+ng\\s+Tropical\\s+Forages\\s+ang\\s+paggamit\\s+ng\\s+binhing\\s+na\\-scarify\\.",
+   "types": [
+    "page"
+   ],
+   "put": "Hindi na kailangang i-scarify ng mamimili ang binhing aming ibinibigay."
+  },
+  {
+   "id": "s5-fil-c1",
+   "locale": "fil",
+   "find": "Bakit\\s+mahalaga\\s+ang\\s+seed\\s+scarification\\s+para\\s+sa\\s+PJ,\\s+CP,\\s+at\\s+CC\\?",
+   "types": [
+    "page"
+   ],
+   "put": "Kailangan ko bang i-scarify ang binhi bago itanim?"
+  },
+  {
+   "id": "s5-fil-c2",
+   "locale": "fil",
+   "find": "Lahat\\s+ng\\s+PJ,\\s+CP,\\s+at\\s+CC\\s+ay\\s+may\\s+hard\\-seed\\s+dormancy\\.\\s+Kung\\s+walang\\s+scarification[^<]*?tukuyin\\s+kung\\s+kailangan\\s+mo\\s+ng\\s+scarified\\s+o\\s+untreated\\s+na\\s+buto\\s+at\\s+magplano\\s+nang\\s+naaayon\\.",
+   "types": [
+    "page"
+   ],
+   "put": "Hindi. Hindi na kailangang i-scarify ng mamimili ang anumang binhi ng cover crop na isinusupply ng Kudzu Seeds Trading. Ang binhi ng Mucuna bracteata ay na-scarify na bago ipadala, at ang PJ, CM, CP at CC ay itinatanim ayon sa pagkaka-supply. Ibabad ang binhi sa maligamgam na tubig bago itanim."
+  },
+  {
+   "id": "s5-fil-v1",
+   "locale": "fil",
+   "find": ",\\s+ang\\s+scarification\\s+at\\s+pagtubo,\\s+ang\\s+gastos",
+   "types": [
+    "page"
+   ],
+   "put": ", ang pagtubo, ang gastos"
+  },
+  {
+   "id": "s5-fil-v2",
+   "locale": "fil",
+   "find": "ang\\s+dami\\s+ng\\s+ioorder,\\s+scarification\\s+o\\s+presyo",
+   "types": [
+    "page"
+   ],
+   "put": "ang dami ng ioorder o presyo"
+  },
+  {
+   "id": "s5-fil-g1",
+   "locale": "fil",
+   "find": "\\s+Dahil\\s+sa\\s+hard\\-seed\\s+dormancy,\\s+kailangan\\s+ang\\s+scarification\\s+para\\s+sa\\s+pinakamahusay\\s+na\\s+pagtubo\\.",
+   "types": [
+    "page"
+   ],
+   "put": ""
+  },
+  {
+   "id": "s5-fil-r1",
+   "locale": "fil",
+   "find": "sapat\\s+na\\s+kahalumigmigan;\\s+i\\-scarify\\s+o\\s+gamutin\\s+ang\\s+matigas\\s+na\\s+buto\\s+kung\\s+ipinahihiwatig\\s+ito\\s+ng\\s+germination\\s+test\\.",
+   "types": [
+    "page"
+   ],
+   "put": "sapat na kahalumigmigan. Hindi na kailangang i-scarify ng mamimili ang binhing aming ibinibigay; ibabad ang binhi sa maligamgam na tubig bago itanim."
+  },
+  {
+   "id": "s5-fil-r2",
+   "locale": "fil",
+   "find": "Gamutin\\s+ang\\s+matigas\\s+na\\s+buto\\.",
+   "types": [
+    "page"
+   ],
+   "put": "Ibabad ang binhi."
+  },
+  {
+   "id": "s5-fil-r3",
+   "locale": "fil",
+   "find": "Matigas\\s+ang\\s+balat\\s+ng\\s+buto\\s+ng\\s+Pueraria,\\s+Centrosema,\\s+at\\s+Calopogonium;\\s+i\\-scarify\\s+o\\s+gumamit\\s+ng\\s+maikling\\s+hot\\-water\\s+treatment\\s+kung\\s+saan\\s+mababa\\s+ang\\s+paglitaw\\s+ng\\s+punla\\s+ayon\\s+sa\\s+germination\\s+test\\.",
+   "types": [
+    "page"
+   ],
+   "put": "Hindi na kailangang i-scarify ng mamimili ang anumang binhi ng cover crop na aming ibinibigay. Ang binhi ng Mucuna bracteata ay na-scarify na bago ipadala. Ibabad ang binhi sa maligamgam na tubig bago itanim."
+  },
+  {
+   "id": "s5-fil-gl",
+   "locale": "fil",
+   "find": "ay\\s+may\\s+matigas\\s+na\\s+balat\\s+ng\\s+buto\\s+at\\s+nakikinabang\\s+sa\\s+scarification\\s+upang\\s+mapabuti\\s+at\\s+mapagsabay\\-sabay\\s+ang\\s+pagtubo\\.",
+   "types": [
+    "page"
+   ],
+   "put": "ay may matigas na balat ng buto, at pinabubuti at pinagsasabay-sabay ng scarification ang pagtubo. Ang binhi ng Mucuna bracteata ay na-scarify na bago ipadala, at hindi na kailangang i-scarify ng mamimili ang anumang binhi ng cover crop na aming ibinibigay."
+  },
+  {
+   "id": "s5-fil-b1",
+   "locale": "fil",
+   "find": "ng\\s+scarified\\s+at\\s+germination\\-tested\\s+na\\s+buto\\s+ng\\s+tropical\\s+cover\\s+crop",
+   "types": [
+    "page"
+   ],
+   "put": "ng germination-tested na buto ng tropical cover crop"
+  },
+  {
+   "id": "s5-fil-b2",
+   "locale": "fil",
+   "find": "na\\s+cover\\s+crop,\\s+scarified\\s+at\\s+germination\\-tested\\.",
+   "types": [
+    "page"
+   ],
+   "put": "na cover crop, germination-tested."
+  },
+  {
+   "id": "s5-fil-b3",
+   "locale": "fil",
+   "find": "Scarified\\s+at\\s+germination\\-tested\\.",
+   "types": [
+    "page"
+   ],
+   "put": "Germination-tested."
+  },
+  {
+   "id": "s5-fil-b4",
+   "locale": "fil",
+   "find": "Scarified\\s+at\\s+germination\\-tested\\s+na\\s+buto\\s+ng\\s+tropical\\s+cover\\s+crop",
+   "types": [
+    "page"
+   ],
+   "put": "Germination-tested na buto ng tropical cover crop"
+  },
+  {
+   "id": "note-left-en",
+   "locale": "en",
+   "find": "[Ss]carif",
+   "types": [
+    "page"
+   ],
+   "note": true
+  },
+  {
+   "id": "note-left-fil",
+   "locale": "fil",
+   "find": "[Ss]carif",
+   "types": [
+    "page"
+   ],
+   "note": true
+  },
+  {
+   "id": "note-left-es",
+   "locale": "es",
+   "find": "[Ee]scarifi",
+   "types": [
+    "page"
+   ],
+   "note": true
+  },
+  {
+   "id": "note-left-id",
+   "locale": "id",
+   "find": "[Ss]karifi",
+   "types": [
+    "page"
+   ],
+   "note": true
+  }
+ ]
+}
