@@ -1,0 +1,1427 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "patch": "cs-006-establishment-speed",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "advanced-cover-crop-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "establishing rapidly in full sun to moderate shade; it thins as the canopy closes"
+   ],
+   "n": 1,
+   "near": "nica (PJ)</a>: the industry standard for open and immature oil palm and rubber, establishing rapidly in full sun to moderate shade; it thins as the canopy closes</li>\n<li>\n<a href=\"/products/calopogonium-mucunoides-cm\" style=\"color:#2e75b6;\"",
+   "note": false,
+   "rule": "e1-advcalc-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "advanced-cover-crop-calculator",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "cepat bertapak dalam cahaya matahari penuh hingga naungan sederhana; ia semakin jarang apa"
+   ],
+   "n": 1,
+   "near": "dard industri untuk kelapa sawit dan getah di kawasan terbuka dan belum matang, cepat bertapak dalam cahaya matahari penuh hingga naungan sederhana; ia semakin jarang apabila kanopi bertaut</li>\n<li>\n<a href=\"/products/calopogonium-mucunoides-cm\" style=\"color:#2e75b6;\"",
+   "note": false,
+   "rule": "e1-advcalc-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "advanced-cover-crop-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "tumbuh cepat di bawah sinar matahari penuh hingga naungan sedang; makin jarang saat kanopi"
+   ],
+   "n": 1,
+   "near": "i untuk kelapa sawit dan karet di lahan terbuka dan tanaman belum menghasilkan, tumbuh cepat di bawah sinar matahari penuh hingga naungan sedang; makin jarang saat kanopi menutup</li>\n<li>\n<a href=\"/products/calopogonium-mucunoides-cm\" style=\"color:#2e75b6;\"",
+   "note": false,
+   "rule": "e1-advcalc-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "advanced-cover-crop-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "se establece rápidamente a pleno sol o con sombra moderada y se ralea a medida que se cier"
+   ],
+   "n": 1,
+   "near": "/a>: el estándar del sector para palma de aceite y caucho abiertos e inmaduros; se establece rápidamente a pleno sol o con sombra moderada y se ralea a medida que se cierra el dosel</li>\n<li>\n<a href=\"/products/calopogonium-mucunoides-cm\" style=\"color:#2e75b6;\"",
+   "note": false,
+   "rule": "e1-advcalc-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "fast-establishing creeper suited to humid lowland conditions"
+   ],
+   "n": 1,
+   "near": "oducts/pueraria-javanica-pj\" style=\"color:#2e75b6;\">Pueraria javanica (PJ)</a>: fast-establishing creeper suited to humid lowland conditions</li>\n<li>\n<a href=\"/products/calopogonium-mucunoides-cm\" style=\"color:#2e75b6;\"",
+   "note": false,
+   "rule": "e1-climcalc-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-calculator",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "tumbuhan menjalar yang cepat tumbuh, sesuai untuk keadaan tanah pamah yang lembap"
+   ],
+   "n": 1,
+   "near": "oducts/pueraria-javanica-pj\" style=\"color:#2e75b6;\">Pueraria javanica (PJ)</a>: tumbuhan menjalar yang cepat tumbuh, sesuai untuk keadaan tanah pamah yang lembap</li>\n<li>\n<a href=\"/products/calopogonium-mucunoides-cm\" style=\"color:#2e75b6;\"",
+   "note": false,
+   "rule": "e1-climcalc-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "tanaman merambat yang cepat tumbuh, cocok untuk kondisi dataran rendah yang lembap"
+   ],
+   "n": 1,
+   "near": "oducts/pueraria-javanica-pj\" style=\"color:#2e75b6;\">Pueraria javanica (PJ)</a>: tanaman merambat yang cepat tumbuh, cocok untuk kondisi dataran rendah yang lembap</li>\n<li>\n<a href=\"/products/calopogonium-mucunoides-cm\" style=\"color:#2e75b6;\"",
+   "note": false,
+   "rule": "e1-climcalc-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "rastrera de establecimiento rápido, adecuada para condiciones húmedas de tierras bajas"
+   ],
+   "n": 1,
+   "near": "oducts/pueraria-javanica-pj\" style=\"color:#2e75b6;\">Pueraria javanica (PJ)</a>: rastrera de establecimiento rápido, adecuada para condiciones húmedas de tierras bajas</li>\n<li>\n<a href=\"/products/calopogonium-mucunoides-cm\" style=\"color:#2e75b6;\"",
+   "note": false,
+   "rule": "e1-climcalc-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "fast establishment with high early biomass."
+   ],
+   "n": 1,
+   "near": " not cover crop rates.</p>\n<p style=\"margin-top:12px\"><strong>PJ + CM:</strong> fast establishment with high early biomass. Suits newly opened and immature blocks.</p>\n<p style=\"margin-top:12px\"><strong>",
+   "note": false,
+   "rule": "e1-cmp-mix-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "penubuhan yang cepat dengan biojisim awal yang tinggi."
+   ],
+   "n": 1,
+   "near": " tanaman penutup bumi.</p>\n<p style=\"margin-top:12px\"><strong>PJ + CM:</strong> penubuhan yang cepat dengan biojisim awal yang tinggi. Sesuai untuk blok yang baru dibuka dan belum matang.</p>\n<p style=\"margin-top:1",
+   "note": false,
+   "rule": "e1-cmp-mix-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "penutupan yang cepat dengan biomassa awal yang tinggi."
+   ],
+   "n": 1,
+   "near": "karan tanaman penutup.</p>\n<p style=\"margin-top:12px\"><strong>PJ + CM:</strong> penutupan yang cepat dengan biomassa awal yang tinggi. Cocok untuk blok yang baru dibuka dan TBM.</p>\n<p style=\"margin-top:12px\"><stro",
+   "note": false,
+   "rule": "e1-cmp-mix-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "establecimiento rápido con alta biomasa temprana."
+   ],
+   "n": 1,
+   "near": "cultivos de cobertura.</p>\n<p style=\"margin-top:12px\"><strong>PJ + CM:</strong> establecimiento rápido con alta biomasa temprana. Adecuada para bloques recién abiertos e inmaduros.</p>\n<p style=\"margin-top:12p",
+   "note": false,
+   "rule": "e1-cmp-mix-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "that establishes quickly, fixes atmospheric nitrogen"
+   ],
+   "n": 1,
+   "near": "ana var. lobata) found in North America. PJ is a controlled, managed cover crop that establishes quickly, fixes atmospheric nitrogen efficiently, and integrates into existing plantation rotations.</p>\n<h2 class=\"",
+   "note": false,
+   "rule": "e1-pjguide-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "yang cepat bertapak, mengikat nitrogen atmosfera"
+   ],
+   "n": 1,
+   "near": "lobata) yang terdapat di Amerika Utara. PJ adalah tanaman penutup bumi terkawal yang cepat bertapak, mengikat nitrogen atmosfera dengan cekap, dan bersepadu ke dalam pusingan ladang sedia ada.</p>\n\n<h2 class=",
+   "note": false,
+   "rule": "e1-pjguide-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "yang tumbuh cepat, mengikat nitrogen atmosfer"
+   ],
+   "n": 1,
+   "near": "n di Amerika Utara. PJ adalah tanaman penutup tanah yang dikontrol dan dikelola yang tumbuh cepat, mengikat nitrogen atmosfer secara efisien, dan terintegrasi ke dalam rotasi perkebunan yang ada.</p>\n\n<h2 ",
+   "note": false,
+   "rule": "e1-pjguide-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "que se establece rápidamente, fija el nitrógeno atmosférico"
+   ],
+   "n": 1,
+   "near": "sente en América del Norte. PJ es un cultivo de cobertura controlado y manejado que se establece rápidamente, fija el nitrógeno atmosférico de forma eficiente y se integra en las rotaciones existentes de la plantación.<",
+   "note": false,
+   "rule": "e1-pjguide-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-b2g-cover-crop-supply",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "for rapid early cover on exposed subsoil"
+   ],
+   "n": 1,
+   "near": "highways, railways, and development corridors. PJ and CM are commonly specified for rapid early cover on exposed subsoil: Calopogonium mucunoides covers the soil 3 to 6 months after sowing, and Puerar",
+   "note": false,
+   "rule": "e1-b2g-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-b2g-cover-crop-supply",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "untuk litupan awal yang cepat di subtanah yang terdedah"
+   ],
+   "n": 1,
+   "near": "ya, landasan kereta api, dan koridor pembangunan. PJ dan CM biasanya ditetapkan untuk litupan awal yang cepat di subtanah yang terdedah: Calopogonium mucunoides menutup tanah 3 hingga 6 bulan selepas disemai, dan Pu",
+   "note": false,
+   "rule": "e1-b2g-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-b2g-cover-crop-supply",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "untuk penutupan awal yang cepat pada subsoil yang terbuka"
+   ],
+   "n": 1,
+   "near": "n raya, jalur kereta api, dan koridor pembangunan. PJ dan CM umumnya ditentukan untuk penutupan awal yang cepat pada subsoil yang terbuka: Calopogonium mucunoides menutup tanah 3 hingga 6 bulan setelah tanam, dan Puer",
+   "note": false,
+   "rule": "e1-b2g-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-b2g-cover-crop-supply",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "para lograr una cobertura temprana y rápida sobre subsuelo expuesto"
+   ],
+   "n": 1,
+   "near": " vías férreas y corredores de desarrollo. PJ y CM se especifican con frecuencia para lograr una cobertura temprana y rápida sobre subsuelo expuesto: Calopogonium mucunoides cubre el suelo de 3 a 6 meses después de la siembra, y",
+   "note": false,
+   "rule": "e1-b2g-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Vigorous, fast-covering legumes such as"
+   ],
+   "n": 1,
+   "near": "ently asked questions</h2>\n  <h3>Which cover crops suit steep ground?</h3>\n  <p>Vigorous, fast-covering legumes such as Mucuna bracteata and Pueraria javanica are commonly used on slopes because they",
+   "note": false,
+   "rule": "e1-eros-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "because they close the canopy quickly and persist"
+   ],
+   "n": 1,
+   "near": "umes such as Mucuna bracteata and Pueraria javanica are commonly used on slopes because they close the canopy quickly and persist. Our team can advise a species mix for your terrain.</p>\n  <h3>How do I get see",
+   "note": false,
+   "rule": "e1-eros-b-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Kekacang yang tumbuh subur dan cepat menutup permukaan seperti"
+   ],
+   "n": 1,
+   "near": "h2>\n  <h3>Tanaman penutup bumi manakah yang sesuai untuk tanah curam?</h3>\n  <p>Kekacang yang tumbuh subur dan cepat menutup permukaan seperti Mucuna bracteata dan Pueraria javanica biasa digunakan di cerun kerana ia cepat",
+   "note": false,
+   "rule": "e1-eros-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "kerana ia cepat menutup kanopi dan tahan lama"
+   ],
+   "n": 1,
+   "near": "h subur seperti Mucuna bracteata dan Pueraria javanica biasa digunakan di cerun kerana ia cepat menutup kanopi dan tahan lama. Pasukan kami boleh menasihati campuran spesies untuk rupa bumi anda.</p>\n  <h3",
+   "note": false,
+   "rule": "e1-eros-b-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Legum yang tumbuh kuat dan cepat menutup seperti"
+   ],
+   "n": 1,
+   "near": "n</h2>\n  <h3>Tanaman penutup tanah mana yang cocok untuk lahan curam?</h3>\n  <p>Legum yang tumbuh kuat dan cepat menutup seperti Mucuna bracteata dan Pueraria javanica umum digunakan di lereng karena cepat me",
+   "note": false,
+   "rule": "e1-eros-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "karena cepat menutup kanopi dan bertahan lama"
+   ],
+   "n": 1,
+   "near": "uh kuat seperti Mucuna bracteata dan Pueraria javanica umum digunakan di lereng karena cepat menutup kanopi dan bertahan lama. Tim kami dapat menyarankan campuran spesies untuk medan Anda.</p>\n  <h3>Bagaim",
+   "note": false,
+   "rule": "e1-eros-b-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "leguminosas vigorosas y de cobertura rápida, como"
+   ],
+   "n": 1,
+   "near": "errenos con mucha pendiente?</h3>\n  <p>En las pendientes se usan con frecuencia leguminosas vigorosas y de cobertura rápida, como Mucuna bracteata y Pueraria javanica, porque cierran el dosel con rapidez y per",
+   "note": false,
+   "rule": "e1-eros-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "porque cierran el dosel con rapidez y persisten"
+   ],
+   "n": 1,
+   "near": "on frecuencia leguminosas vigorosas, como Mucuna bracteata y Pueraria javanica, porque cierran el dosel con rapidez y persisten. Nuestro equipo puede recomendarle una mezcla de especies para su terreno.</p>\n",
+   "note": false,
+   "rule": "e1-eros-b-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "self-regenerating cover under moderate shade; strong"
+   ],
+   "n": 1,
+   "near": " density and soil.</li>\n<li>\n<strong>Pueraria javanica (PJ):</strong> vigorous, self-regenerating cover under moderate shade; strong runoff and soil-loss reduction.</li>\n<li>\n<strong>Calopogonium caeruleum (CC):<",
+   "note": false,
+   "rule": "e4-erosion-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "di bawah teduhan sederhana; pengurangan"
+   ],
+   "n": 1,
+   "near": "ia javanica (PJ):</strong> penutup yang cergas dan boleh menjana semula sendiri di bawah teduhan sederhana; pengurangan aliran air dan kehilangan tanah yang ketara.</li>\n<li>\n<strong>Calopogonium cae",
+   "note": false,
+   "rule": "e4-erosion-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "di bawah naungan sedang; sangat mengurangi"
+   ],
+   "n": 1,
+   "near": "aria javanica (PJ):</strong> tanaman penutup yang kuat dan beregenerasi sendiri di bawah naungan sedang; sangat mengurangi aliran air permukaan dan kehilangan tanah.</li>\n<li>\n<strong>Calopogonium caeru",
+   "note": false,
+   "rule": "e4-erosion-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "bajo sombra moderada; gran reducción"
+   ],
+   "n": 1,
+   "near": "\n<strong>Pueraria javanica (PJ):</strong> cobertura vigorosa y autorregenerante bajo sombra moderada; gran reducción de la escorrentía y de la pérdida de suelo.</li>\n<li>\n<strong>Calopogonium caer",
+   "note": false,
+   "rule": "e4-erosion-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-weed-suppression-tropical-plantations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "with strong, durable weed suppression under moderate shade."
+   ],
+   "n": 1,
+   "near": "<li>\n<strong>Pueraria javanica (PJ):</strong> vigorous, self-regenerating cover with strong, durable weed suppression under moderate shade.</li>\n<li>\n<strong>Calopogonium mucunoides (CM):</strong> rapid pioneer that est",
+   "note": false,
+   "rule": "e4-weed-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-weed-suppression-tropical-plantations",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "dengan penekanan rumpai yang kuat dan tahan lama di bawah naungan sederhana."
+   ],
+   "n": 1,
+   "near": "eraria javanica (PJ):</strong> tanaman penutup yang cergas, bergenerasi sendiri dengan penekanan rumpai yang kuat dan tahan lama di bawah naungan sederhana.</li>\n\n<li>\n\n<strong>Calopogonium mucunoides (CM):</strong> perintis pantas yang",
+   "note": false,
+   "rule": "e4-weed-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-weed-suppression-tropical-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "dengan penekanan gulma yang kuat dan tahan lama di bawah naungan sedang."
+   ],
+   "n": 1,
+   "near": ">Pueraria javanica (PJ):</strong> penutup tanah yang kuat, beregenerasi sendiri dengan penekanan gulma yang kuat dan tahan lama di bawah naungan sedang.</li>\n\n<li>\n\n<strong>Calopogonium mucunoides (CM):</strong> pionir cepat yang me",
+   "note": false,
+   "rule": "e4-weed-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-weed-suppression-tropical-plantations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "con una supresión de malezas fuerte y duradera bajo sombra moderada."
+   ],
+   "n": 1,
+   "near": "<strong>Pueraria javanica (PJ):</strong> cobertura vigorosa y autorregenerante, con una supresión de malezas fuerte y duradera bajo sombra moderada.</li>\n<li>\n<strong>Calopogonium mucunoides (CM):</strong> pionera rápida que est",
+   "note": false,
+   "rule": "e4-weed-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "fast-establishing species for open and immature ground"
+   ],
+   "n": 1,
+   "near": "g><a href=\"/products/pueraria-javanica-pj\">Pueraria javanica (PJ)</a>:</strong> fast-establishing species for open and immature ground, drilled or planted in holes; thins as the canopy closes. See the <a href=\"/pag",
+   "note": false,
+   "rule": "e1-guide-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "drilled or planted in holes, establish fast on open and immature ground;"
+   ],
+   "n": 1,
+   "near": "t for oil palm?</strong><br>It depends on estate age and conditions. PJ and CM, drilled or planted in holes, establish fast on open and immature ground; MB holds under a maturing canopy and grows vigorously through that phase; CP an",
+   "note": false,
+   "rule": "e1-guide-b-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "spesies yang cepat tumbuh untuk tanah terbuka dan belum matang"
+   ],
+   "n": 1,
+   "near": "g><a href=\"/products/pueraria-javanica-pj\">Pueraria javanica (PJ)</a>:</strong> spesies yang cepat tumbuh untuk tanah terbuka dan belum matang, ditanam dalam alur atau lubang; menipis apabila kanopi menutup. Lihat <a href=",
+   "note": false,
+   "rule": "e1-guide-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "yang ditanam dalam alur atau lubang, cepat tumbuh di tanah terbuka dan belum matang;"
+   ],
+   "n": 1,
+   "near": "elapa sawit?</strong><br>Ia bergantung pada umur dan keadaan ladang. PJ dan CM, yang ditanam dalam alur atau lubang, cepat tumbuh di tanah terbuka dan belum matang; MB kekal di bawah kanopi yang semakin matang dan tumbuh subur sepanjang fasa it",
+   "note": false,
+   "rule": "e1-guide-b-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "spesies yang cepat tumbuh untuk lahan terbuka dan tanaman belum menghasilkan"
+   ],
+   "n": 1,
+   "near": "g><a href=\"/products/pueraria-javanica-pj\">Pueraria javanica (PJ)</a>:</strong> spesies yang cepat tumbuh untuk lahan terbuka dan tanaman belum menghasilkan, ditanam dalam alur atau lubang tanam; menipis saat kanopi menutup. Lihat <a hr",
+   "note": false,
+   "rule": "e1-guide-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "yang ditanam dalam alur atau lubang tanam, tumbuh cepat di lahan terbuka dan TBM;"
+   ],
+   "n": 1,
+   "near": "lapa sawit?</strong><br>Tergantung pada usia dan kondisi perkebunan. PJ dan CM, yang ditanam dalam alur atau lubang tanam, tumbuh cepat di lahan terbuka dan TBM; MB bertahan di bawah kanopi yang mulai dewasa dan tumbuh kuat selama fase itu; ",
+   "note": false,
+   "rule": "e1-guide-b-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "especie de establecimiento rápido para terreno abierto e inmaduro"
+   ],
+   "n": 1,
+   "near": "g><a href=\"/products/pueraria-javanica-pj\">Pueraria javanica (PJ)</a>:</strong> especie de establecimiento rápido para terreno abierto e inmaduro, sembrada en surcos o en hoyos; se ralea a medida que se cierra el dosel. Consu",
+   "note": false,
+   "rule": "e1-guide-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "sembradas en surcos o en hoyos, se establecen rápidamente en terreno abierto e inmaduro;"
+   ],
+   "n": 1,
+   "near": "te?</strong><br>Depende de la edad y las condiciones de la plantación. PJ y CM, sembradas en surcos o en hoyos, se establecen rápidamente en terreno abierto e inmaduro; MB se mantiene bajo un dosel en maduración y crece con vigor durante esa fase; ",
+   "note": false,
+   "rule": "e1-guide-b-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "establish faster but thin out as light falls;"
+   ],
+   "n": 1,
+   "near": "specialist of the common species. Calopogonium mucunoides and Pueraria javanica establish faster but thin out as light falls; Mucuna bracteata produces the most biomass, tolerates shade well enough to be u",
+   "note": false,
+   "rule": "e1-cpcc-guides-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "tumbuh lebih cepat tetapi menipis apabila cahaya berkurangan;"
+   ],
+   "n": 1,
+   "near": "han dalam kalangan spesies biasa. Calopogonium mucunoides dan Pueraria javanica tumbuh lebih cepat tetapi menipis apabila cahaya berkurangan; Mucuna bracteata menghasilkan biojisim paling banyak, cukup tahan teduhan untuk",
+   "note": false,
+   "rule": "e1-cpcc-guides-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "tumbuh lebih cepat tetapi menipis saat cahaya berkurang;"
+   ],
+   "n": 1,
+   "near": "ngan di antara spesies yang umum. Calopogonium mucunoides dan Pueraria javanica tumbuh lebih cepat tetapi menipis saat cahaya berkurang; Mucuna bracteata menghasilkan biomassa paling banyak, cukup toleran naungan unt",
+   "note": false,
+   "rule": "e1-cpcc-guides-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "se establecen más rápido, pero se ralean cuando disminuye la luz;"
+   ],
+   "n": 1,
+   "near": "mbra entre las especies habituales. Calopogonium mucunoides y Pueraria javanica se establecen más rápido, pero se ralean cuando disminuye la luz; Mucuna bracteata produce la mayor biomasa, tolera la sombra lo suficiente como ",
+   "note": false,
+   "rule": "e1-cpcc-guides-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "establish faster but thin as light falls;"
+   ],
+   "n": 1,
+   "near": "y specialist for the later years. Calopogonium mucunoides and Pueraria javanica establish faster but thin as light falls; Centrosema pubescens is the other shade-persistent successor; Mucuna bracteata ",
+   "note": false,
+   "rule": "e1-cpcc-guides-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "tumbuh lebih cepat tetapi menipis apabila cahaya berkurangan;"
+   ],
+   "n": 1,
+   "near": "n untuk tahun-tahun lewat ladang. Calopogonium mucunoides dan Pueraria javanica tumbuh lebih cepat tetapi menipis apabila cahaya berkurangan; Centrosema pubescens ialah satu lagi spesies penerus yang kekal di bawah teduha",
+   "note": false,
+   "rule": "e1-cpcc-guides-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "tumbuh lebih cepat tetapi menipis saat cahaya berkurang;"
+   ],
+   "n": 1,
+   "near": "etahanan untuk tahun-tahun akhir. Calopogonium mucunoides dan Pueraria javanica tumbuh lebih cepat tetapi menipis saat cahaya berkurang; Centrosema pubescens adalah spesies penerus lain yang bertahan di bawah naungan",
+   "note": false,
+   "rule": "e1-cpcc-guides-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "se establecen más rápido, pero se ralean cuando disminuye la luz;"
+   ],
+   "n": 1,
+   "near": "abilidad para los años posteriores. Calopogonium mucunoides y Pueraria javanica se establecen más rápido, pero se ralean cuando disminuye la luz; Centrosema pubescens es la otra sucesora persistente a la sombra; Mucuna bracte",
+   "note": false,
+   "rule": "e1-cpcc-guides-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "green-manure-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "fast cover and strong nitrogen contribution on open ground"
+   ],
+   "n": 1,
+   "near": "strong><a href=\"/products/pueraria-javanica-pj\">Pueraria javanica</a>:</strong> fast cover and strong nitrogen contribution on open ground; thins as a canopy closes. Recommended seeding rate: 10 kg/ha sown alone (Chemi",
+   "note": false,
+   "rule": "e1-gm-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "green-manure-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "penutup pantas dan sumbangan nitrogen yang kuat di tanah terbuka"
+   ],
+   "n": 1,
+   "near": "ong><a href=\"/ms/products/pueraria-javanica-pj\">Pueraria javanica</a>:</strong> penutup pantas dan sumbangan nitrogen yang kuat di tanah terbuka; menipis apabila kanopi menutup. Kadar benih yang disyorkan: 10 kg/ha jika dita",
+   "note": false,
+   "rule": "e1-gm-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "green-manure-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "penutup cepat dan kontribusi nitrogen yang kuat di lahan terbuka"
+   ],
+   "n": 1,
+   "near": "ong><a href=\"/id/products/pueraria-javanica-pj\">Pueraria javanica</a>:</strong> penutup cepat dan kontribusi nitrogen yang kuat di lahan terbuka; menipis saat kanopi menutup. Takaran benih yang direkomendasikan: 10 kg/ha bil",
+   "note": false,
+   "rule": "e1-gm-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "green-manure-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "cobertura rápida y un aporte de nitrógeno importante en terreno abierto"
+   ],
+   "n": 1,
+   "near": "strong><a href=\"/products/pueraria-javanica-pj\">Pueraria javanica</a>:</strong> cobertura rápida y un aporte de nitrógeno importante en terreno abierto; se ralea a medida que se cierra el dosel. Dosis de siembra recomendada: 10 kg/",
+   "note": false,
+   "rule": "e1-gm-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "PJ and CM establish roots quickly on exposed subsoil"
+   ],
+   "n": 1,
+   "near": "Slope Stabilisation and Erosion Control</h4>\n<p style=\"margin: 0; color: #333;\">PJ and CM establish roots quickly on exposed subsoil, helping bind soil and reduce surface runoff on cut slopes along roads, develop",
+   "note": false,
+   "rule": "e1-gov-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "PJ dan CM cepat berakar di subtanah yang terdedah"
+   ],
+   "n": 1,
+   "near": "\">Penstabilan Cerun dan Kawalan Hakisan</h4>\n<p style=\"margin: 0; color: #333;\">PJ dan CM cepat berakar di subtanah yang terdedah, membantu mengikat tanah dan mengurangkan larian permukaan pada cerun potong di",
+   "note": false,
+   "rule": "e1-gov-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "PJ dan CM cepat berakar pada subsoil yang terbuka"
+   ],
+   "n": 1,
+   "near": "abilisasi Lereng dan Pengendalian Erosi</h4>\n<p style=\"margin: 0; color: #333;\">PJ dan CM cepat berakar pada subsoil yang terbuka, membantu mengikat tanah dan mengurangi limpasan permukaan pada lereng galian d",
+   "note": false,
+   "rule": "e1-gov-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "La PJ y la CM enraízan con rapidez en el subsuelo expuesto"
+   ],
+   "n": 1,
+   "near": "ción de taludes y control de la erosión</h4>\n<p style=\"margin: 0; color: #333;\">La PJ y la CM enraízan con rapidez en el subsuelo expuesto, lo que ayuda a fijar el suelo y a reducir la escorrentía superficial en los ta",
+   "note": false,
+   "rule": "e1-gov-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-cover-crop-supply-indonesia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "PJ and CM establish roots quickly on exposed subsoil"
+   ],
+   "n": 1,
+   "near": "ion Control on Cleared and Sloping Land</h4>\n<p style=\"margin: 0; color: #333;\">PJ and CM establish roots quickly on exposed subsoil, helping bind soil and reduce surface runoff on cleared replant land, cut slope",
+   "note": false,
+   "rule": "e1-gov-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-cover-crop-supply-indonesia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "PJ dan CM cepat berakar di subtanah yang terdedah"
+   ],
+   "n": 1,
+   "near": " di Tanah yang Dibersihkan dan Bercerun</h4>\n<p style=\"margin: 0; color: #333;\">PJ dan CM cepat berakar di subtanah yang terdedah, membantu mengikat tanah dan mengurangkan larian permukaan di tanah tanam semul",
+   "note": false,
+   "rule": "e1-gov-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-cover-crop-supply-indonesia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "PJ dan CM cepat berakar pada subsoil yang terbuka"
+   ],
+   "n": 1,
+   "near": " Erosi di Lahan Bukaan dan Lahan Miring</h4>\n<p style=\"margin: 0; color: #333;\">PJ dan CM cepat berakar pada subsoil yang terbuka, membantu mengikat tanah dan mengurangi limpasan permukaan di lahan peremajaan ",
+   "note": false,
+   "rule": "e1-gov-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-cover-crop-supply-indonesia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "La PJ y la CM enraízan con rapidez en el subsuelo expuesto"
+   ],
+   "n": 1,
+   "near": "n en terrenos despejados y en pendiente</h4>\n<p style=\"margin: 0; color: #333;\">La PJ y la CM enraízan con rapidez en el subsuelo expuesto, lo que ayuda a fijar el suelo y a reducir la escorrentía superficial en los te",
+   "note": false,
+   "rule": "e1-gov-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "durian-below-ph-5-acidic-soil-stem-canker-fix",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    " for rapid ground cover. Avoid"
+   ],
+   "n": 1,
+   "near": "a> or <a href=\"/products/calopogonium-mucunoides-cm\">Calopogonium mucunoides</a> for rapid ground cover. Avoid <a href=\"/products/mucuna-bracteata-mb\">Mucuna bracteata</a> unless management ",
+   "note": false,
+   "rule": "e1-durian-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "durian-below-ph-5-acidic-soil-stem-canker-fix",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    " untuk penutup tanah yang cepat. Elakkan"
+   ],
+   "n": 1,
+   "near": "href=\"/products/calopogonium-mucunoides-cm\"><em>Calopogonium mucunoides</em></a> untuk penutup tanah yang cepat. Elakkan <a href=\"/products/mucuna-bracteata-mb\"><em>Mucuna bracteata</em></a> melainkan",
+   "note": false,
+   "rule": "e1-durian-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "durian-below-ph-5-acidic-soil-stem-canker-fix",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " untuk penutup tanah yang cepat. Hindari"
+   ],
+   "n": 1,
+   "near": "href=\"/products/calopogonium-mucunoides-cm\"><em>Calopogonium mucunoides</em></a> untuk penutup tanah yang cepat. Hindari <a href=\"/products/mucuna-bracteata-mb\"><em>Mucuna bracteata</em></a> kecuali j",
+   "note": false,
+   "rule": "e1-durian-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "durian-below-ph-5-acidic-soil-stem-canker-fix",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " para una cobertura rápida del suelo. Evite"
+   ],
+   "n": 1,
+   "near": "/a> o <a href=\"/products/calopogonium-mucunoides-cm\">Calopogonium mucunoides</a> para una cobertura rápida del suelo. Evite <a href=\"/products/mucuna-bracteata-mb\">Mucuna bracteata</a> salvo que la capac",
+   "note": false,
+   "rule": "e1-durian-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-choose-cover-crops-malaysian-estate",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "(PJ) are the usual choices."
+   ],
+   "n": 1,
+   "near": "des</a> (CM) and <a href=\"/products/pueraria-javanica-pj\">Pueraria javanica</a> (PJ) are the usual choices.</p><p>CM is a fast starter. PROSEA 11 notes that it covers the soil 3 to 6 mont",
+   "note": false,
+   "rule": "e1-choose-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-choose-cover-crops-malaysian-estate",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "(PJ) ialah pilihan biasa."
+   ],
+   "n": 1,
+   "near": "des</a> (CM) dan <a href=\"/products/pueraria-javanica-pj\">Pueraria javanica</a> (PJ) ialah pilihan biasa.</p><p>CM cepat bertapak. PROSEA 11 menyatakan bahawa ia menutup tanah 3 hingga ",
+   "note": false,
+   "rule": "e1-choose-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-choose-cover-crops-malaysian-estate",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "(PJ) adalah pilihan yang umum."
+   ],
+   "n": 1,
+   "near": "des</a> (CM) dan <a href=\"/products/pueraria-javanica-pj\">Pueraria javanica</a> (PJ) adalah pilihan yang umum.</p><p>CM cepat tumbuh. PROSEA 11 menyebutkan bahwa CM menutupi tanah 3 hingga 6",
+   "note": false,
+   "rule": "e1-choose-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-choose-cover-crops-malaysian-estate",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "(PJ) son las opciones habituales."
+   ],
+   "n": 1,
+   "near": "oides</a> (CM) y <a href=\"/products/pueraria-javanica-pj\">Pueraria javanica</a> (PJ) son las opciones habituales.</p><p>La CM arranca rápido. PROSEA 11 señala que cubre el suelo entre 3 y 6 mes",
+   "note": false,
+   "rule": "e1-choose-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "under open canopy, on flat to gently undulating terrain, where its rapid early establishme"
+   ],
+   "n": 1,
+   "near": " occupies a niche.</p>\n<p>Pueraria javanica performs best in the immature phase under open canopy, on flat to gently undulating terrain, where its rapid early establishment outcompetes weed populations quickly. It is forgiving of management gaps. Its limitation is shade sensitivity and low",
+   "note": false,
+   "rule": "e1-centro-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "in the immature phase for rapid ground cover, then"
+   ],
+   "n": 1,
+   "near": ">\n<p>The practical recommendation is species sequencing: establish PJ or Mucuna in the immature phase for rapid ground cover, then introduce <a href=\"/products/centrosema-pubescens-cp\" style=\"color:#1a5276;\">Ce",
+   "note": false,
+   "rule": "e1-centro-b-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "di bawah kanopi terbuka, di kawasan rata hingga berbukit-bukit landai, di mana penubuhan a"
+   ],
+   "n": 1,
+   "near": "yai niche.</p>\n<p>Pueraria javanica berprestasi terbaik dalam fasa belum matang di bawah kanopi terbuka, di kawasan rata hingga berbukit-bukit landai, di mana penubuhan awal yang cepat mengatasi populasi rumpai dengan pantas. Ia tidak mudah terjejas oleh kekurangan dalam pengurusan. Batasannya adalah kep",
+   "note": false,
+   "rule": "e1-centro-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "dalam fasa belum matang untuk penutup tanah yang cepat, kemudian"
+   ],
+   "n": 1,
+   "near": "gagal.</p>\n<p>Cadangan praktikal adalah urutan spesies: tubuhkan PJ atau Mucuna dalam fasa belum matang untuk penutup tanah yang cepat, kemudian perkenalkan <a href=\"/products/centrosema-pubescens-cp\" style=\"color:#1a5276;\">",
+   "note": false,
+   "rule": "e1-centro-b-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "di bawah kanopi terbuka, di medan datar hingga bergelombang landai, di mana penanaman awal"
+   ],
+   "n": 1,
+   "near": "enempati ceruknya.</p>\n<p>Pueraria javanica berkinerja terbaik pada fase imatur di bawah kanopi terbuka, di medan datar hingga bergelombang landai, di mana penanaman awalnya yang cepat mengungguli populasi gulma dengan cepat. Spesies ini toleran terhadap kekurangan dalam manajemen. Batasannya adalah sens",
+   "note": false,
+   "rule": "e1-centro-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "pada fase imatur untuk penutup tanah yang cepat, kemudian"
+   ],
+   "n": 1,
+   "near": "gal.</p>\n<p>Rekomendasi praktis adalah sekuensing spesies: tanam PJ atau Mucuna pada fase imatur untuk penutup tanah yang cepat, kemudian masukkan <a href=\"/products/centrosema-pubescens-cp\" style=\"color:#1a5276;\">ben",
+   "note": false,
+   "rule": "e1-centro-b-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "con dosel abierto, en terrenos planos a suavemente ondulados, donde su rápido establecimie"
+   ],
+   "n": 1,
+   "near": "specie ocupa un nicho.</p>\n<p>Pueraria javanica rinde mejor en la fase inmadura con dosel abierto, en terrenos planos a suavemente ondulados, donde su rápido establecimiento inicial compite pronto con las poblaciones de malezas. Tolera las fallas de manejo. Su limitación es la sensibilidad a la sombra y una",
+   "note": false,
+   "rule": "e1-centro-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "en la fase inmadura para lograr una cobertura del suelo rápida y, luego,"
+   ],
+   "n": 1,
+   "near": "p>La recomendación práctica es la secuencia de especies: establecer PJ o Mucuna en la fase inmadura para lograr una cobertura del suelo rápida y, luego, introducir <a href=\"/products/centrosema-pubescens-cp\" style=\"color:#1a5276;\">s",
+   "note": false,
+   "rule": "e1-centro-b-es",
+   "type": "article"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "e1-advcalc-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-advcalc-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-advcalc-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-advcalc-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-b2g-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-b2g-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-b2g-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-b2g-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-centro-a-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-centro-a-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-centro-a-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-centro-a-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-centro-b-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-centro-b-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-centro-b-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-centro-b-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-choose-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-choose-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-choose-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-choose-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-climcalc-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-climcalc-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-climcalc-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-climcalc-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-cmp-mix-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-cmp-mix-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-cmp-mix-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-cmp-mix-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-cpcc-guides-en | en | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "e1-cpcc-guides-es | es | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "e1-cpcc-guides-id | id | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "e1-cpcc-guides-ms | ms | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "e1-durian-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-durian-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-durian-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-durian-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-eros-a-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-eros-a-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-eros-a-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-eros-a-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-eros-b-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-eros-b-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-eros-b-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-eros-b-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-gm-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-gm-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-gm-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-gm-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-gov-en | en | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "e1-gov-es | es | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "e1-gov-id | id | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "e1-gov-ms | ms | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "e1-guide-a-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-guide-a-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-guide-a-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-guide-a-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-guide-b-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-guide-b-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-guide-b-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-guide-b-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-pjguide-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-pjguide-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-pjguide-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-pjguide-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-erosion-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-erosion-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-erosion-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-erosion-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-weed-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-weed-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-weed-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-weed-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
