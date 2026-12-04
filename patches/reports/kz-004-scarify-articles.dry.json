@@ -5,7 +5,7 @@
  "patch": "kz-004-scarify-articles",
  "rows": [
   {
-   "action": "no scope",
+   "action": "change",
    "handle": "pueraria-javanica-planting-guide-philippines",
    "key": "body_html",
    "locale": "en",
@@ -19,7 +19,49 @@
    "type": "article"
   },
   {
-   "action": "no scope",
+   "action": "change",
+   "handle": "pueraria-javanica-planting-guide-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "para sa mga bagong lugar (PROSEA 11)"
+   ],
+   "n": 1,
+   "near": " at inirerekomenda ang inoculation gamit ang angkop na strain ng Bradyrhizobium para sa mga bagong lugar (PROSEA 11)</li>\n\n\n</ul>\n\n\n<p>Kalkulahin ang iyong kabuuang pangangailangan sa buto bilang:",
+   "note": false,
+   "rule": "s5a-planting-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-planting-guide-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "en áreas nuevas (PROSEA 11)"
+   ],
+   "n": 1,
+   "near": "inación, y se recomienda la inoculación con una cepa adecuada de Bradyrhizobium en áreas nuevas (PROSEA 11)</li>\n</ul>\n\n<p>Calcule su requerimiento total de semilla como: <strong>Área sem",
+   "note": false,
+   "rule": "s5a-planting-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-planting-guide-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "untuk areal baru (PROSEA 11)"
+   ],
+   "n": 1,
+   "near": "ambahan, dan inokulasi dengan galur Bradyrhizobium yang sesuai direkomendasikan untuk areal baru (PROSEA 11)</li>\n</ul>\n\n<p>Hitung kebutuhan benih total Anda sebagai: <strong>Luas tanam (h",
+   "note": false,
+   "rule": "s5a-planting-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
    "handle": "start-cover-crop-program-philippine-estate",
    "key": "body_html",
    "locale": "en",
@@ -33,7 +75,49 @@
    "type": "article"
   },
   {
-   "action": "no scope",
+   "action": "change",
+   "handle": "start-cover-crop-program-philippine-estate",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "I-scarify ang mga buto (gasgasan ang balat ng buto o ibabad) bago magtanim sa nursery"
+   ],
+   "n": 1,
+   "near": "i>Simulan ang nursery bago ang target na petsa ng paglipat sa bukid</li>\n\n  <li>I-scarify ang mga buto (gasgasan ang balat ng buto o ibabad) bago magtanim sa nursery</li>\n\n  <li>Ilipat ang mga punla ayon sa densidad na itinakda para sa iyong blo",
+   "note": false,
+   "rule": "s5a-program-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "start-cover-crop-program-philippine-estate",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Escarifique las semillas (haga una muesca en la cubierta de la semilla o remójelas) antes "
+   ],
+   "n": 1,
+   "near": "l vivero con anticipación a la fecha prevista de trasplante al campo</li>\n  <li>Escarifique las semillas (haga una muesca en la cubierta de la semilla o remójelas) antes de la siembra en vivero</li>\n  <li>Trasplante las plántulas a la densidad fijada para su lote (ver Paso",
+   "note": false,
+   "rule": "s5a-program-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "start-cover-crop-program-philippine-estate",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Lakukan skarifikasi benih (lukai kulit benih atau rendam) sebelum disemai di pembibitan"
+   ],
+   "n": 1,
+   "near": "pembibitan sebelum tanggal pindah tanam ke lapangan yang ditargetkan</li>\n  <li>Lakukan skarifikasi benih (lukai kulit benih atau rendam) sebelum disemai di pembibitan</li>\n  <li>Pindah tanam bibit pada kerapatan yang ditetapkan untuk blok Anda (l",
+   "note": false,
+   "rule": "s5a-program-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
    "handle": "cover-crop-seed-buyers-guide-philippines",
    "key": "body_html",
    "locale": "en",
@@ -47,7 +131,7 @@
    "type": "article"
   },
   {
-   "action": "no scope",
+   "action": "change",
    "handle": "cover-crop-seed-buyers-guide-philippines",
    "key": "body_html",
    "locale": "en",
@@ -61,7 +145,91 @@
    "type": "article"
   },
   {
-   "action": "no scope",
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Tropical Forages), kaya dapat i-scarify ang buto bago itanim."
+   ],
+   "n": 1,
+   "near": "n ang matigas na buto (hard seed) sa centro (hanggang mahigit 60% ng isang lot, Tropical Forages), kaya dapat i-scarify ang buto bago itanim. Nitrogen fixation: walang beripikadong taunang rate.</p>\n\n\n<h3><a href=\"/fil/pr",
+   "note": false,
+   "rule": "s5a-guide-cp-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<li>Mga detalye ng seed treatment (kung pre-scarified o treated)</li>\n\n  "
+   ],
+   "n": 1,
+   "near": "purity, moisture, lot number)</li>\n\n  <li>Harvest date at petsa ng test</li>\n\n  <li>Mga detalye ng seed treatment (kung pre-scarified o treated)</li>\n\n  <li>Bilang ng binhi bawat kilo (para sa tumpak na pagkalkula ng seeding rate)</l",
+   "note": false,
+   "rule": "s5a-guide-list-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Tropical Forages), por lo que la semilla debe escarificarse antes de la siembra."
+   ],
+   "n": 1,
+   "near": "os o en hoyos. La semilla dura es común en centro (hasta más de 60% de un lote, Tropical Forages), por lo que la semilla debe escarificarse antes de la siembra. Fijación de nitrógeno: sin tasa anual verificada.</p>\n\n<h3><a href=\"/es/product",
+   "note": false,
+   "rule": "s5a-guide-cp-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<li>Detalles del tratamiento de la semilla (si viene preescarificada o tratada)</li>\n  "
+   ],
+   "n": 1,
+   "near": "humedad, número de lote)</li>\n  <li>Fecha de cosecha y fecha de análisis</li>\n  <li>Detalles del tratamiento de la semilla (si viene preescarificada o tratada)</li>\n  <li>Conteo de semillas por kilogramo (para un cálculo preciso de la dosis de sie",
+   "note": false,
+   "rule": "s5a-guide-list-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Tropical Forages), sehingga benih perlu diskarifikasi sebelum tanam."
+   ],
+   "n": 1,
+   "near": "am. Benih keras umum dijumpai pada centro (hingga lebih dari 60% dari satu lot, Tropical Forages), sehingga benih perlu diskarifikasi sebelum tanam. Penambatan nitrogen: tidak ada angka tahunan yang terverifikasi.</p>\n\n<h3><a hr",
+   "note": false,
+   "rule": "s5a-guide-cp-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<li>Rincian perlakuan benih (jika sudah diskarifikasi atau diberi perlakuan)</li>\n  "
+   ],
+   "n": 1,
+   "near": "emurnian, kadar air, nomor lot)</li>\n  <li>Tanggal panen dan tanggal uji</li>\n  <li>Rincian perlakuan benih (jika sudah diskarifikasi atau diberi perlakuan)</li>\n  <li>Jumlah benih per kilogram (untuk perhitungan dosis benih yang akurat)</li>\n<",
+   "note": false,
+   "rule": "s5a-guide-list-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
    "handle": "oil-palm-expansion-mindanao-soil-management-success",
    "key": "body_html",
    "locale": "en",
@@ -75,7 +243,49 @@
    "type": "article"
   },
   {
-   "action": "no scope",
+   "action": "change",
+   "handle": "oil-palm-expansion-mindanao-soil-management-success",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Kapag itinanim mula sa butong na-scarify, mabilis maitatag ang CM"
+   ],
+   "n": 1,
+   "near": "s na pagtakip sa lupa upang maiwasan ang erosyon bago lubos na maitatag ang PJ. Kapag itinanim mula sa butong na-scarify, mabilis maitatag ang CM at tinatakpan nito ang lupa 3 hanggang 6 na buwan matapos maghasik, mas maaga s",
+   "note": false,
+   "rule": "s5a-oilpalm-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "oil-palm-expansion-mindanao-soil-management-success",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Sembrada con semilla escarificada, CM se establece"
+   ],
+   "n": 1,
+   "near": " es esencial para evitar la erosión antes de que PJ se establezca por completo. Sembrada con semilla escarificada, CM se establece con rapidez y cubre el suelo de 3 a 6 meses después de la siembra, antes en tie",
+   "note": false,
+   "rule": "s5a-oilpalm-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "oil-palm-expansion-mindanao-soil-management-success",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Ditanam dari benih yang telah diskarifikasi, CM cepat mapan"
+   ],
+   "n": 1,
+   "near": "nah yang cepat sangat penting untuk mencegah erosi sebelum PJ mapan sepenuhnya. Ditanam dari benih yang telah diskarifikasi, CM cepat mapan dan menutup tanah 3 sampai 6 bulan setelah tanam, lebih cepat di lahan subur ya",
+   "note": false,
+   "rule": "s5a-oilpalm-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
    "handle": "cover-crop-seed-storage-viability-humid",
    "key": "body_html",
    "locale": "en",
@@ -87,41 +297,153 @@
    "note": false,
    "rule": "s5a-storage-en",
    "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-storage-viability-humid",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "at hinahawakan sa pamamagitan ng scarification sa pagtatanim sa halip na sa anumang ginawa"
+   ],
+   "n": 1,
+   "near": " pantay na tumubo, na isang isyu sa pagtatanim, hindi isang depekto sa imbakan, at hinahawakan sa pamamagitan ng scarification sa pagtatanim sa halip na sa anumang ginawa sa imbakan.</p>\n<h2>Paano ko susuriin kung ang binhi ay may bisa pa rin bago itanim?</h2>\n<",
+   "note": false,
+   "rule": "s5a-storage-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-storage-viability-humid",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "y se resuelve con escarificación al momento de la siembra y no con nada que se haga en el "
+   ],
+   "n": 1,
+   "near": "ta y desigual, lo cual es un asunto de siembra, no una falla de almacenamiento, y se resuelve con escarificación al momento de la siembra y no con nada que se haga en el almacén.</p>\n<h2>¿Cómo compruebo que la semilla sigue viable antes de sembrar?</h2>\n<p>H",
+   "note": false,
+   "rule": "s5a-storage-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-storage-viability-humid",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "dan ditangani dengan skarifikasi saat tanam, bukan dengan tindakan apa pun di gudang."
+   ],
+   "n": 1,
+   "near": "tidak seragam, yang merupakan persoalan penanaman, bukan kesalahan penyimpanan, dan ditangani dengan skarifikasi saat tanam, bukan dengan tindakan apa pun di gudang.</p>\n<h2>Bagaimana cara memeriksa apakah benih masih viabel sebelum tanam?</h2>\n",
+   "note": false,
+   "rule": "s5a-storage-id",
+   "type": "article"
   }
  ],
  "saved": 0,
  "scopes": [
-  "write_online_store_pages"
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
  ],
- "skipped": [
-  "other languages: the app has no read_translations scope",
-  "product: [{\"message\": \"Access denied for products field.\", \"locations\": [{\"line\": 1, \"column\": 21}], \"extensions\": {\"code\": \"ACCESS_DENIED\", \"documentation\": \"https://shopify.dev/api/usage/access-scopes\"}, \"path\": [\"products\"]}]",
-  "collection: [{\"message\": \"Access denied for collections field.\", \"locations\": [{\"line\": 1, \"column\": 21}], \"extensions\": {\"code\": \"ACCESS_DENIED\", \"documentation\": \"https://shopify.dev/api/usage/access-scopes\"}, \"path\": [\"collection",
-  "metafield: [{\"message\": \"Access denied for translatableResources field. Required access: `read_translations` access scope.\", \"locations\": [{\"line\": 1, \"column\": 21}], \"extensions\": {\"code\": \"ACCESS_DENIED\", \"documentation\": \"https:"
- ],
+ "skipped": [],
  "store": "kudzu",
  "tally": {
-  "s5a-guide-cp-en | en | article | no scope": {
+  "s5a-guide-cp-en | en | article | change": {
    "matches": 1,
    "records": 1
   },
-  "s5a-guide-list-en | en | article | no scope": {
+  "s5a-guide-cp-es | es | article | change": {
    "matches": 1,
    "records": 1
   },
-  "s5a-oilpalm-en | en | article | no scope": {
+  "s5a-guide-cp-fil | fil | article | change": {
    "matches": 1,
    "records": 1
   },
-  "s5a-planting-en | en | article | no scope": {
+  "s5a-guide-cp-id | id | article | change": {
    "matches": 1,
    "records": 1
   },
-  "s5a-program-en | en | article | no scope": {
+  "s5a-guide-list-en | en | article | change": {
    "matches": 1,
    "records": 1
   },
-  "s5a-storage-en | en | article | no scope": {
+  "s5a-guide-list-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5a-guide-list-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5a-guide-list-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5a-oilpalm-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5a-oilpalm-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5a-oilpalm-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5a-oilpalm-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5a-planting-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5a-planting-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5a-planting-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5a-planting-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5a-program-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5a-program-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5a-program-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5a-program-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5a-storage-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5a-storage-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5a-storage-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5a-storage-id | id | article | change": {
    "matches": 1,
    "records": 1
   }
