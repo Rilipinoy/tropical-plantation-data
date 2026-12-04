@@ -1,6 +1,6 @@
 {
  "store": "chemiseed",
- "active": false,
+ "active": true,
  "apply": false,
  "languages": [
   "ms",
@@ -11,51 +11,50 @@
   {
    "id": "probe-en",
    "locale": "en",
-   "find": "(?i)(?:up to|sehingga|hingga|hasta)[\\s\\S]{0,60}?250[\\s\\S]{0,80}",
+   "find": "(?i)crs-num[^>]*>\\s*(?:Up to|Sehingga|Hingga|Hasta|About|Kira-kira|Sekitar)[^<]{0,40}</div>\\s*<div class=\"crs-tag\">[^<]{0,80}",
    "put": "\\g<0>",
    "types": [
-    "product"
-   ],
-   "handles": [
-    "pueraria-javanica-pj"
+    "page",
+    "article",
+    "product",
+    "collection"
    ]
   },
   {
    "id": "probe-ms",
    "locale": "ms",
-   "find": "(?i)(?:up to|sehingga|hingga|hasta)[\\s\\S]{0,60}?250[\\s\\S]{0,80}",
+   "find": "(?i)crs-num[^>]*>\\s*(?:Up to|Sehingga|Hingga|Hasta|About|Kira-kira|Sekitar)[^<]{0,40}</div>\\s*<div class=\"crs-tag\">[^<]{0,80}",
    "put": "\\g<0>",
    "types": [
-    "product"
-   ],
-   "handles": [
-    "pueraria-javanica-pj"
+    "page",
+    "article",
+    "product",
+    "collection"
    ]
   },
   {
    "id": "probe-id",
    "locale": "id",
-   "find": "(?i)(?:up to|sehingga|hingga|hasta)[\\s\\S]{0,60}?250[\\s\\S]{0,80}",
+   "find": "(?i)crs-num[^>]*>\\s*(?:Up to|Sehingga|Hingga|Hasta|About|Kira-kira|Sekitar)[^<]{0,40}</div>\\s*<div class=\"crs-tag\">[^<]{0,80}",
    "put": "\\g<0>",
    "types": [
-    "product"
-   ],
-   "handles": [
-    "pueraria-javanica-pj"
+    "page",
+    "article",
+    "product",
+    "collection"
    ]
   },
   {
    "id": "probe-es",
    "locale": "es",
-   "find": "(?i)(?:up to|sehingga|hingga|hasta)[\\s\\S]{0,60}?250[\\s\\S]{0,80}",
+   "find": "(?i)crs-num[^>]*>\\s*(?:Up to|Sehingga|Hingga|Hasta|About|Kira-kira|Sekitar)[^<]{0,40}</div>\\s*<div class=\"crs-tag\">[^<]{0,80}",
    "put": "\\g<0>",
    "types": [
-    "product"
-   ],
-   "handles": [
-    "pueraria-javanica-pj"
+    "page",
+    "article",
+    "product",
+    "collection"
    ]
   }
- ],
- "status": "Applied on Chemiseed (en, ms, id, es) on 4 Dec 2026 UTC; switched off."
+ ]
 }
