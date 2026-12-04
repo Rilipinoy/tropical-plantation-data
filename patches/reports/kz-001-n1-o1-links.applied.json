@@ -1,81 +1,5 @@
 {
- "check": [
-  {
-   "handle": "the-science-behind-soil-health-a-beginners-guide",
-   "locale": "id",
-   "type": "article"
-  },
-  {
-   "handle": "from-crop-loss-to-crop-boss-conquering-acidic-soil-challenges",
-   "locale": "id",
-   "type": "article"
-  },
-  {
-   "handle": "how-humic-acid-works-in-agriculture",
-   "locale": "id",
-   "type": "article"
-  },
-  {
-   "handle": "from-bare-to-bountiful-cover-crops-for-healthy-soil",
-   "locale": "id",
-   "type": "article"
-  },
-  {
-   "handle": "the-role-of-leguminous-plants-in-soil-fertility",
-   "locale": "id",
-   "type": "article"
-  },
-  {
-   "handle": "pueraria-javanica-planting-guide-philippines",
-   "locale": "fil",
-   "type": "article"
-  },
-  {
-   "handle": "pueraria-javanica-planting-guide-philippines",
-   "locale": "id",
-   "type": "article"
-  },
-  {
-   "handle": "pueraria-javanica-not-invasive-kudzu",
-   "locale": "fil",
-   "type": "article"
-  },
-  {
-   "handle": "pueraria-javanica-not-invasive-kudzu",
-   "locale": "es",
-   "type": "article"
-  },
-  {
-   "handle": "pueraria-javanica-not-invasive-kudzu",
-   "locale": "id",
-   "type": "article"
-  },
-  {
-   "handle": "salt-sloping-land-cover-crops-uplands",
-   "locale": "fil",
-   "type": "article"
-  },
-  {
-   "handle": "salt-sloping-land-cover-crops-uplands",
-   "locale": "es",
-   "type": "article"
-  },
-  {
-   "handle": "salt-sloping-land-cover-crops-uplands",
-   "locale": "id",
-   "type": "article"
-  },
-  {
-   "handle": "pueraria-philippine-rubber-interrows",
-   "locale": "fil",
-   "type": "article"
-  },
-  {
-   "handle": "pueraria-philippine-rubber-interrows",
-   "locale": "id",
-   "type": "article"
-  }
- ],
+ "check": [],
  "errors": [],
  "left_after": [
   {
@@ -863,20 +787,6 @@
    "type": "page"
   },
   {
-   "action": "change",
-   "handle": "the-science-behind-soil-health-a-beginners-guide",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "up to 250 kg"
-   ],
-   "n": 1,
-   "near": "activity. In one trial under young rubber in northeast Thailand, PJ accumulated up to 250 kg of nitrogen per hectare per year in above-ground biomass, 85 to 93% of it drawn",
-   "note": false,
-   "rule": "n1-en-a",
-   "type": "article"
-  },
-  {
    "action": "note",
    "handle": "the-science-behind-soil-health-a-beginners-guide",
    "key": "body_html",
@@ -888,34 +798,6 @@
    "near": "l microbial activity. In one trial under young rubber in northeast Thailand, PJ accumulated approximately 250 kg of nitrogen per hectare per year in above-ground biomass, 85 to 93% of it drawn",
    "note": true,
    "rule": "note-250",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "the-science-behind-soil-health-a-beginners-guide",
-   "key": "body_html",
-   "locale": "fil",
-   "matched": [
-    "hanggang 250 kg"
-   ],
-   "n": 1,
-   "near": "ial sa ilalim ng batang goma sa hilagang-silangang Thailand, nakaipon ang PJ ng hanggang 250 kg ng nitrogen bawat ektarya bawat taon sa biomass sa ibabaw ng lupa, 85 hanggang ",
-   "note": false,
-   "rule": "n1-fil-a",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "from-crop-loss-to-crop-boss-conquering-acidic-soil-challenges",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "up to 250 kg"
-   ],
-   "n": 1,
-   "near": "tructure. In one trial under young rubber in northeast Thailand, PJ accumulated up to 250 kg of nitrogen per hectare per year in above-ground biomass, 85 to 93% of it drawn",
-   "note": false,
-   "rule": "n1-en-a",
    "type": "article"
   },
   {
@@ -933,34 +815,6 @@
    "type": "article"
   },
   {
-   "action": "change",
-   "handle": "from-crop-loss-to-crop-boss-conquering-acidic-soil-challenges",
-   "key": "body_html",
-   "locale": "fil",
-   "matched": [
-    "hanggang 250 kg"
-   ],
-   "n": 1,
-   "near": "ial sa ilalim ng batang goma sa hilagang-silangang Thailand, nakaipon ang PJ ng hanggang 250 kg ng nitrogen kada ektarya bawat taon sa biomass sa ibabaw ng lupa, 85 hanggang 9",
-   "note": false,
-   "rule": "n1-fil-a",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "how-humic-acid-works-in-agriculture",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "up to 250 kg"
-   ],
-   "n": 1,
-   "near": "endments. In one trial under young rubber in northeast Thailand, PJ accumulated up to 250 kg of nitrogen per hectare per year in above-ground biomass, 85 to 93% of it drawn",
-   "note": false,
-   "rule": "n1-en-a",
-   "type": "article"
-  },
-  {
    "action": "note",
    "handle": "how-humic-acid-works-in-agriculture",
    "key": "body_html",
@@ -972,34 +826,6 @@
    "near": "anic soil amendments. In one trial under young rubber in northeast Thailand, PJ accumulated approximately 250 kg of nitrogen per hectare per year in above-ground biomass, 85 to 93% of it drawn",
    "note": true,
    "rule": "note-250",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "how-humic-acid-works-in-agriculture",
-   "key": "body_html",
-   "locale": "fil",
-   "matched": [
-    "hanggang 250 kg"
-   ],
-   "n": 1,
-   "near": "ial sa ilalim ng batang goma sa hilagang-silangang Thailand, nakaipon ang PJ ng hanggang 250 kg ng nitrogen kada hektarya bawat taon sa biomass sa ibabaw ng lupa, 85 hanggang ",
-   "note": false,
-   "rule": "n1-fil-a",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "from-bare-to-bountiful-cover-crops-for-healthy-soil",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "up to 250 kg"
-   ],
-   "n": 1,
-   "near": " the air. In one trial under young rubber in northeast Thailand, PJ accumulated up to 250 kg of nitrogen per hectare per year in above-ground biomass, 85 to 93% of it drawn",
-   "note": false,
-   "rule": "n1-en-a",
    "type": "article"
   },
   {
@@ -1017,34 +843,6 @@
    "type": "article"
   },
   {
-   "action": "change",
-   "handle": "from-bare-to-bountiful-cover-crops-for-healthy-soil",
-   "key": "body_html",
-   "locale": "fil",
-   "matched": [
-    "hanggang 250 kg"
-   ],
-   "n": 1,
-   "near": "ial sa ilalim ng batang goma sa hilagang-silangang Thailand, nakaipon ang PJ ng hanggang 250 kg ng nitrogen kada ektarya bawat taon sa biomass sa ibabaw ng lupa, 85 hanggang 9",
-   "note": false,
-   "rule": "n1-fil-a",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "the-role-of-leguminous-plants-in-soil-fertility",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "up to 250 kg"
-   ],
-   "n": 2,
-   "near": " biomass: in one trial under young rubber in northeast Thailand, PJ accumulated up to 250 kg of nitrogen per hectare per year in above-ground biomass, 85 to 93% of it drawn",
-   "note": false,
-   "rule": "n1-en-a",
-   "type": "article"
-  },
-  {
    "action": "note",
    "handle": "the-role-of-leguminous-plants-in-soil-fertility",
    "key": "body_html",
@@ -1056,34 +854,6 @@
    "near": "to their own biomass: in one trial under young rubber in northeast Thailand, PJ accumulated approximately 250 kg of nitrogen per hectare per year in above-ground biomass, 85 to 93% of it drawn",
    "note": true,
    "rule": "note-250",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "the-role-of-leguminous-plants-in-soil-fertility",
-   "key": "body_html",
-   "locale": "fil",
-   "matched": [
-    "hanggang 250 kg"
-   ],
-   "n": 2,
-   "near": "ial sa ilalim ng batang goma sa hilagang-silangang Thailand, nakaipon ang PJ ng hanggang 250 kg ng nitrogen kada ektarya bawat taon sa biomass sa ibabaw ng lupa, 85 hanggang 9",
-   "note": false,
-   "rule": "n1-fil-a",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "coconut-cover-crops-philippines",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "up to 250 kg"
-   ],
-   "n": 1,
-   "near": "s from one trial under young rubber in northeast Thailand, where PJ accumulated up to 250 kg of nitrogen per hectare per year in above-ground biomass (Clermont-Dauphin et a",
-   "note": false,
-   "rule": "n1-en-a",
    "type": "article"
   },
   {
@@ -1101,34 +871,6 @@
    "type": "article"
   },
   {
-   "action": "change",
-   "handle": "coconut-cover-crops-philippines",
-   "key": "body_html",
-   "locale": "fil",
-   "matched": [
-    "hanggang 250 kg"
-   ],
-   "n": 1,
-   "near": "lim ng batang goma sa hilagang-silangang Thailand, kung saan nakaipon ang PJ ng hanggang 250 kg ng nitrogen kada ektarya bawat taon sa biomass sa ibabaw ng lupa (Clermont-Daup",
-   "note": false,
-   "rule": "n1-fil-a",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "coconut-cover-crops-philippines",
-   "key": "body_html",
-   "locale": "es",
-   "matched": [
-    "hasta 250 kg"
-   ],
-   "n": 1,
-   "near": "ene de un ensayo bajo caucho joven en el noreste de Tailandia, donde PJ acumuló hasta 250 kg de nitrógeno por hectárea por año en la biomasa aérea (Clermont-Dauphin et al. ",
-   "note": false,
-   "rule": "n1-es-a",
-   "type": "article"
-  },
-  {
    "action": "note",
    "handle": "coconut-cover-crops-philippines",
    "key": "body_html",
@@ -1143,20 +885,6 @@
    "type": "article"
   },
   {
-   "action": "change",
-   "handle": "coconut-cover-crops-philippines",
-   "key": "body_html",
-   "locale": "id",
-   "matched": [
-    "hingga 250 kg"
-   ],
-   "n": 1,
-   "near": "tu uji coba di bawah karet muda di timur laut Thailand, tempat PJ mengakumulasi hingga 250 kg nitrogen per hektare per tahun dalam biomassa di atas tanah (Clermont-Dauphin e",
-   "note": false,
-   "rule": "n1-id-a",
-   "type": "article"
-  },
-  {
    "action": "note",
    "handle": "coconut-cover-crops-philippines",
    "key": "body_html",
@@ -1168,20 +896,6 @@
    "near": "erasal dari satu uji coba di bawah karet muda di timur laut Thailand, tempat PJ mengakumulasi sekitar 250 kg nitrogen per hektare per tahun dalam biomassa di atas tanah (Clermont-Dauphin e",
    "note": true,
    "rule": "note-250",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "pueraria-javanica-planting-guide-philippines",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "about 250 kg"
-   ],
-   "n": 1,
-   "near": "hizobium; in one trial under young rubber in northeast Thailand, PJ accumulated about 250 kg N/ha/year in its above-ground biomass (Clermont-Dauphin et al. 2016), with less",
-   "note": false,
-   "rule": "n1-en-c",
    "type": "article"
   },
   {
@@ -1211,20 +925,6 @@
    "near": "a quotation. Halimbawa, ang 25 ha ng PJ na itinanim nang mag-isa sa 10 kg/ha ay nangangailangan ng 250 kg bago ang allowance na iyon.</p>\n\n\n<h2>Paghahanda ng Site</h2>\n\n\n<p>Ang tagumpay",
    "note": true,
    "rule": "note-250",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "pueraria-javanica-planting-guide-philippines",
-   "key": "body_html",
-   "locale": "es",
-   "matched": [
-    "unos 250 kg"
-   ],
-   "n": 1,
-   "near": "hizobium; en un ensayo bajo caucho joven en el noreste de Tailandia, PJ acumuló unos 250 kg N/ha/año en su biomasa aérea (Clermont-Dauphin et al. 2016), y cabe esperar men",
-   "note": false,
-   "rule": "n1-es-c",
    "type": "article"
   },
   {
@@ -1314,76 +1014,6 @@
    "type": "article"
   },
   {
-   "action": "change",
-   "handle": "cover-crop-seed-buyers-guide-philippines",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "up to 250 kg"
-   ],
-   "n": 1,
-   "near": "anted in holes; the rate for your site is confirmed on the quotation. Nitrogen: up to 250 kg N/ha/year accumulated in above-ground biomass in one trial under young rubber i",
-   "note": false,
-   "rule": "n1-en-a",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "cover-crop-seed-buyers-guide-philippines",
-   "key": "body_html",
-   "locale": "fil",
-   "matched": [
-    "hanggang 250 kg"
-   ],
-   "n": 1,
-   "near": "a o sa butas; kinukumpirma sa quotation ang rate para sa iyong lugar. Nitrogen: hanggang 250 kg N/ha/taon na naipon sa biomass sa ibabaw ng lupa sa isang trial sa ilalim ng ba",
-   "note": false,
-   "rule": "n1-fil-a",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "cover-crop-seed-buyers-guide-philippines",
-   "key": "body_html",
-   "locale": "es",
-   "matched": [
-    "hasta 250 kg"
-   ],
-   "n": 1,
-   "near": "cos o en hoyos; la dosis para su sitio se confirma en la cotización. Nitrógeno: hasta 250 kg N/ha/año acumulados en la biomasa aérea en un ensayo bajo caucho joven en el no",
-   "note": false,
-   "rule": "n1-es-a",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "cover-crop-seed-buyers-guide-philippines",
-   "key": "body_html",
-   "locale": "id",
-   "matched": [
-    "hingga 250 kg"
-   ],
-   "n": 1,
-   "near": "u lubang tanam; dosis untuk lokasi Anda dikonfirmasi dalam penawaran. Nitrogen: hingga 250 kg N/ha/tahun terakumulasi dalam biomassa di atas tanah dalam satu uji di bawah ka",
-   "note": false,
-   "rule": "n1-id-a",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "cover-crops-101-tropical-plantations-philippines",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "up to 250 kg"
-   ],
-   "n": 1,
-   "near": " the air: in one trial under young rubber in northeast Thailand, PJ accumulated up to 250 kg of nitrogen per hectare per year in above-ground biomass (Clermont-Dauphin et a",
-   "note": false,
-   "rule": "n1-en-a",
-   "type": "article"
-  },
-  {
    "action": "note",
    "handle": "cover-crops-101-tropical-plantations-philippines",
    "key": "body_html",
@@ -1395,34 +1025,6 @@
    "near": "itrogen from the air: in one trial under young rubber in northeast Thailand, PJ accumulated approximately 250 kg of nitrogen per hectare per year in above-ground biomass (Clermont-Dauphin et a",
    "note": true,
    "rule": "note-250",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "cover-crops-101-tropical-plantations-philippines",
-   "key": "body_html",
-   "locale": "fil",
-   "matched": [
-    "hanggang 250 kg"
-   ],
-   "n": 1,
-   "near": "ial sa ilalim ng batang goma sa hilagang-silangang Thailand, nakaipon ang PJ ng hanggang 250 kg ng nitrogen kada hektarya bawat taon sa biomass sa ibabaw ng lupa (Clermont-Dau",
-   "note": false,
-   "rule": "n1-fil-a",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "cover-crops-101-tropical-plantations-philippines",
-   "key": "body_html",
-   "locale": "es",
-   "matched": [
-    "hasta 250 kg"
-   ],
-   "n": 1,
-   "near": "del aire: en un ensayo bajo caucho joven en el noreste de Tailandia, PJ acumuló hasta 250 kg de nitrógeno por hectárea por año en la biomasa aérea (Clermont-Dauphin et al. ",
-   "note": false,
-   "rule": "n1-es-a",
    "type": "article"
   },
   {
@@ -1440,20 +1042,6 @@
    "type": "article"
   },
   {
-   "action": "change",
-   "handle": "cover-crops-101-tropical-plantations-philippines",
-   "key": "body_html",
-   "locale": "id",
-   "matched": [
-    "hingga 250 kg"
-   ],
-   "n": 1,
-   "near": "ra: dalam satu uji di bawah karet muda di timur laut Thailand, PJ mengakumulasi hingga 250 kg nitrogen per hektare per tahun dalam biomassa di atas tanah (Clermont-Dauphin e",
-   "note": false,
-   "rule": "n1-id-a",
-   "type": "article"
-  },
-  {
    "action": "note",
    "handle": "cover-crops-101-tropical-plantations-philippines",
    "key": "body_html",
@@ -1465,62 +1053,6 @@
    "near": "rogen dari udara: dalam satu uji di bawah karet muda di timur laut Thailand, PJ mengakumulasi sekitar 250 kg nitrogen per hektare per tahun dalam biomassa di atas tanah (Clermont-Dauphin e",
    "note": true,
    "rule": "note-250",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "nitrogen-fixation-cover-crop-selection-guide",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "up to 250 kg"
-   ],
-   "n": 2,
-   "near": "k.</p><h3>\n<a href=\"/products/pueraria-javanica-pj\">Pueraria javanica (PJ)</a>: up to 250 kg N/ha/year accumulated in one trial in Thailand</h3><p>Pueraria javanica offers ",
-   "note": false,
-   "rule": "n1-en-a",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "nitrogen-fixation-cover-crop-selection-guide",
-   "key": "body_html",
-   "locale": "fil",
-   "matched": [
-    "hanggang 250 kg"
-   ],
-   "n": 2,
-   "near": "><h3>\n\n<a href=\"/fil/products/pueraria-javanica-pj\">Pueraria javanica (PJ)</a>: hanggang 250 kg N/ha/taon na naipon sa isang trial sa Thailand</h3><p>Ang Pueraria javanica ay ",
-   "note": false,
-   "rule": "n1-fil-a",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "nitrogen-fixation-cover-crop-selection-guide",
-   "key": "body_html",
-   "locale": "es",
-   "matched": [
-    "hasta 250 kg"
-   ],
-   "n": 2,
-   "near": "/p><h3>\n<a href=\"/es/products/pueraria-javanica-pj\">Pueraria javanica (PJ)</a>: hasta 250 kg N/ha/año acumulados en un ensayo en Tailandia</h3><p>Pueraria javanica ofrece u",
-   "note": false,
-   "rule": "n1-es-a",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "nitrogen-fixation-cover-crop-selection-guide",
-   "key": "body_html",
-   "locale": "id",
-   "matched": [
-    "hingga 250 kg"
-   ],
-   "n": 2,
-   "near": "/p><h3>\n<a href=\"/id/products/pueraria-javanica-pj\">Pueraria javanica (PJ)</a>: hingga 250 kg N/ha/tahun terakumulasi dalam satu percobaan di Thailand</h3><p>Pueraria javani",
-   "note": false,
-   "rule": "n1-id-a",
    "type": "article"
   },
   {
@@ -1822,20 +1354,6 @@
    "type": "article"
   },
   {
-   "action": "change",
-   "handle": "oil-palm-replanting-soil-palawan-agusan",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "up to 250 kg"
-   ],
-   "n": 1,
-   "near": " months), and in one trial under young rubber in northeast Thailand accumulated up to 250 kg N per hectare per year in above-ground biomass (Clermont-Dauphin et al. 2016); ",
-   "note": false,
-   "rule": "n1-en-a",
-   "type": "article"
-  },
-  {
    "action": "note",
    "handle": "oil-palm-replanting-soil-palawan-agusan",
    "key": "body_html",
@@ -1847,34 +1365,6 @@
    "near": "d cover at 6 months), and in one trial under young rubber in northeast Thailand accumulated approximately 250 kg N per hectare per year in above-ground biomass (Clermont-Dauphin et al. 2016); ",
    "note": true,
    "rule": "note-250",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "oil-palm-replanting-soil-palawan-agusan",
-   "key": "body_html",
-   "locale": "fil",
-   "matched": [
-    "hanggang 250 kg"
-   ],
-   "n": 1,
-   "near": "ng trial sa ilalim ng batang goma sa hilagang-silangang Thailand ay nakaipon ng hanggang 250 kg N bawat ektarya bawat taon sa biomass sa ibabaw ng lupa (Clermont-Dauphin et al",
-   "note": false,
-   "rule": "n1-fil-a",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "oil-palm-replanting-soil-palawan-agusan",
-   "key": "body_html",
-   "locale": "es",
-   "matched": [
-    "hasta 250 kg"
-   ],
-   "n": 1,
-   "near": "s 6 meses), y en un ensayo bajo caucho joven en el noreste de Tailandia acumuló hasta 250 kg de N por hectárea por año en la biomasa aérea (Clermont-Dauphin et al. 2016); e",
-   "note": false,
-   "rule": "n1-es-a",
    "type": "article"
   },
   {
@@ -1892,20 +1382,6 @@
    "type": "article"
   },
   {
-   "action": "change",
-   "handle": "oil-palm-replanting-soil-palawan-agusan",
-   "key": "body_html",
-   "locale": "id",
-   "matched": [
-    "hingga 250 kg"
-   ],
-   "n": 1,
-   "near": "n dalam satu percobaan di bawah karet muda di timur laut Thailand mengakumulasi hingga 250 kg N per hektare per tahun dalam biomassa di atas tanah (Clermont-Dauphin et al. 2",
-   "note": false,
-   "rule": "n1-id-a",
-   "type": "article"
-  },
-  {
    "action": "note",
    "handle": "oil-palm-replanting-soil-palawan-agusan",
    "key": "body_html",
@@ -1917,20 +1393,6 @@
    "near": "r 6 bulan), dan dalam satu percobaan di bawah karet muda di timur laut Thailand mengakumulasi sekitar 250 kg N per hektare per tahun dalam biomassa di atas tanah (Clermont-Dauphin et al. 2",
    "note": true,
    "rule": "note-250",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "after-typhoon-soil-recovery-program",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "up to 250 kg"
-   ],
-   "n": 1,
-   "near": "ashed out; in one trial under young rubber in northeast Thailand it accumulated up to 250 kg N per hectare per year in above-ground biomass (Clermont-Dauphin et al. 2016), ",
-   "note": false,
-   "rule": "n1-en-a",
    "type": "article"
   },
   {
@@ -1948,34 +1410,6 @@
    "type": "article"
   },
   {
-   "action": "change",
-   "handle": "after-typhoon-soil-recovery-program",
-   "key": "body_html",
-   "locale": "fil",
-   "matched": [
-    "hanggang 250 kg"
-   ],
-   "n": 1,
-   "near": " trial sa ilalim ng batang goma sa hilagang-silangang Thailand, nakaipon ito ng hanggang 250 kg N bawat ektarya bawat taon sa biomass sa ibabaw ng lupa (Clermont-Dauphin et al",
-   "note": false,
-   "rule": "n1-fil-a",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "after-typhoon-soil-recovery-program",
-   "key": "body_html",
-   "locale": "es",
-   "matched": [
-    "hasta 250 kg"
-   ],
-   "n": 1,
-   "near": "iva arrastró; en un ensayo bajo caucho joven en el noreste de Tailandia acumuló hasta 250 kg de N por hectárea por año en la biomasa aérea (Clermont-Dauphin et al. 2016), y",
-   "note": false,
-   "rule": "n1-es-a",
-   "type": "article"
-  },
-  {
    "action": "note",
    "handle": "after-typhoon-soil-recovery-program",
    "key": "body_html",
@@ -1990,20 +1424,6 @@
    "type": "article"
   },
   {
-   "action": "change",
-   "handle": "after-typhoon-soil-recovery-program",
-   "key": "body_html",
-   "locale": "id",
-   "matched": [
-    "hingga 250 kg"
-   ],
-   "n": 1,
-   "near": "percobaan di bawah karet muda di timur laut Thailand, tanaman ini mengakumulasi hingga 250 kg N per hektare per tahun dalam biomassa di atas tanah (Clermont-Dauphin et al. 2",
-   "note": false,
-   "rule": "n1-id-a",
-   "type": "article"
-  },
-  {
    "action": "note",
    "handle": "after-typhoon-soil-recovery-program",
    "key": "body_html",
@@ -2015,20 +1435,6 @@
    "near": "s; dalam satu percobaan di bawah karet muda di timur laut Thailand, tanaman ini mengakumulasi sekitar 250 kg N per hektare per tahun dalam biomassa di atas tanah (Clermont-Dauphin et al. 2",
    "note": true,
    "rule": "note-250",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "pueraria-javanica-not-invasive-kudzu",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "about 250 kg"
-   ],
-   "n": 1,
-   "near": "e trial under young rubber in northeast Thailand, Pueraria javanica accumulated about 250 kg of nitrogen per hectare per year in its above-ground biomass (Clermont-Dauphin ",
-   "note": false,
-   "rule": "n1-en-c",
    "type": "article"
   },
   {
@@ -2200,20 +1606,6 @@
    "type": "article"
   },
   {
-   "action": "change",
-   "handle": "cover-crop-seed-mix-ph-estates",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "up to 250 kg"
-   ],
-   "n": 1,
-   "near": "es weeds, and in one trial under young rubber in northeast Thailand accumulated up to 250 kg of nitrogen per hectare per year in above-ground biomass (Clermont-Dauphin et a",
-   "note": false,
-   "rule": "n1-en-a",
-   "type": "article"
-  },
-  {
    "action": "note",
    "handle": "cover-crop-seed-mix-ph-estates",
    "key": "body_html",
@@ -2225,34 +1617,6 @@
    "near": "ly, suppresses weeds, and in one trial under young rubber in northeast Thailand accumulated approximately 250 kg of nitrogen per hectare per year in above-ground biomass (Clermont-Dauphin et a",
    "note": true,
    "rule": "note-250",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "cover-crop-seed-mix-ph-estates",
-   "key": "body_html",
-   "locale": "fil",
-   "matched": [
-    "hanggang 250 kg"
-   ],
-   "n": 1,
-   "near": "ng trial sa ilalim ng batang goma sa hilagang-silangang Thailand ay nakaipon ng hanggang 250 kg ng nitrogen bawat ektarya bawat taon sa biomass sa ibabaw ng lupa (Clermont-Dau",
-   "note": false,
-   "rule": "n1-fil-a",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "cover-crop-seed-mix-ph-estates",
-   "key": "body_html",
-   "locale": "es",
-   "matched": [
-    "hasta 250 kg"
-   ],
-   "n": 1,
-   "near": "s malezas y, en un ensayo bajo caucho joven en el noreste de Tailandia, acumuló hasta 250 kg de nitrógeno por hectárea por año en la biomasa aérea (Clermont-Dauphin et al. ",
-   "note": false,
-   "rule": "n1-es-a",
    "type": "article"
   },
   {
@@ -2270,20 +1634,6 @@
    "type": "article"
   },
   {
-   "action": "change",
-   "handle": "cover-crop-seed-mix-ph-estates",
-   "key": "body_html",
-   "locale": "id",
-   "matched": [
-    "hingga 250 kg"
-   ],
-   "n": 1,
-   "near": "n dalam satu percobaan di bawah karet muda di timur laut Thailand mengakumulasi hingga 250 kg nitrogen per hektare per tahun dalam biomassa di atas tanah (Clermont-Dauphin e",
-   "note": false,
-   "rule": "n1-id-a",
-   "type": "article"
-  },
-  {
    "action": "note",
    "handle": "cover-crop-seed-mix-ph-estates",
    "key": "body_html",
@@ -2295,20 +1645,6 @@
    "near": "ekan gulma, dan dalam satu percobaan di bawah karet muda di timur laut Thailand mengakumulasi sekitar 250 kg nitrogen per hektare per tahun dalam biomassa di atas tanah (Clermont-Dauphin e",
    "note": true,
    "rule": "note-250",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "salt-sloping-land-cover-crops-uplands",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "about 250 kg"
-   ],
-   "n": 1,
-   "near": "ickly, and in one trial under young rubber in northeast Thailand it accumulated about 250 kg N per hectare per year in above-ground biomass (Clermont-Dauphin et al. 2016), ",
-   "note": false,
-   "rule": "n1-en-c",
    "type": "article"
   },
   {
@@ -2354,20 +1690,6 @@
    "type": "article"
   },
   {
-   "action": "change",
-   "handle": "organic-certification-cover-crops-pns-ifoam",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "up to 250 kg"
-   ],
-   "n": 1,
-   "near": "he mechanism these standards favor. Pueraria javanica, for example, accumulated up to 250 kg N per hectare per year in above-ground biomass in one trial under young rubber ",
-   "note": false,
-   "rule": "n1-en-a",
-   "type": "article"
-  },
-  {
    "action": "note",
    "handle": "organic-certification-cover-crops-pns-ifoam",
    "key": "body_html",
@@ -2379,34 +1701,6 @@
    "near": "is exactly the mechanism these standards favor. Pueraria javanica, for example, accumulated approximately 250 kg N per hectare per year in above-ground biomass in one trial under young rubber ",
    "note": true,
    "rule": "note-250",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "organic-certification-cover-crops-pns-ifoam",
-   "key": "body_html",
-   "locale": "fil",
-   "matched": [
-    "hanggang 250 kg"
-   ],
-   "n": 1,
-   "near": "paboran ng mga pamantayang ito. Halimbawa, ang Pueraria javanica ay nakaipon ng hanggang 250 kg N bawat ektarya bawat taon sa biomass sa ibabaw ng lupa sa isang trial sa ilali",
-   "note": false,
-   "rule": "n1-fil-a",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "organic-certification-cover-crops-pns-ifoam",
-   "key": "body_html",
-   "locale": "es",
-   "matched": [
-    "hasta 250 kg"
-   ],
-   "n": 1,
-   "near": "l mecanismo que estas normas favorecen. Pueraria javanica, por ejemplo, acumuló hasta 250 kg N por hectárea por año en la biomasa aérea en un ensayo bajo caucho joven en el",
-   "note": false,
-   "rule": "n1-es-a",
    "type": "article"
   },
   {
@@ -2424,20 +1718,6 @@
    "type": "article"
   },
   {
-   "action": "change",
-   "handle": "organic-certification-cover-crops-pns-ifoam",
-   "key": "body_html",
-   "locale": "id",
-   "matched": [
-    "hingga 250 kg"
-   ],
-   "n": 1,
-   "near": "yang diutamakan standar-standar ini. Pueraria javanica, misalnya, mengakumulasi hingga 250 kg N per hektare per tahun dalam biomassa di atas tanah pada satu percobaan di baw",
-   "note": false,
-   "rule": "n1-id-a",
-   "type": "article"
-  },
-  {
    "action": "note",
    "handle": "organic-certification-cover-crops-pns-ifoam",
    "key": "body_html",
@@ -2449,20 +1729,6 @@
    "near": "lah mekanisme yang diutamakan standar-standar ini. Pueraria javanica, misalnya, mengakumulasi sekitar 250 kg N per hektare per tahun dalam biomassa di atas tanah pada satu percobaan di baw",
    "note": true,
    "rule": "note-250",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "pueraria-philippine-rubber-interrows",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "about 250 kg"
-   ],
-   "n": 2,
-   "near": "ung rubber in northeast Thailand, a well-established Pueraria stand accumulated about 250 kg N/ha/yr in above-ground biomass, 85 to 93% of it from the air, and 39 to 46% of",
-   "note": false,
-   "rule": "n1-en-c",
    "type": "article"
   },
   {
@@ -2478,20 +1744,6 @@
    "near": "ial under young rubber in northeast Thailand, a well-established Pueraria stand accumulated approximately 250 kg N/ha/yr in above-ground biomass, 85 to 93% of it from the air, and 39 to 46% of",
    "note": true,
    "rule": "note-250",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "pueraria-philippine-rubber-interrows",
-   "key": "body_html",
-   "locale": "es",
-   "matched": [
-    "unos 250 kg"
-   ],
-   "n": 2,
-   "near": " en el noreste de Tailandia, una cobertura de Pueraria bien establecida acumuló unos 250 kg N/ha/año en la biomasa aérea, entre el 85 y el 93% de ese nitrógeno procedente ",
-   "note": false,
-   "rule": "n1-es-c",
    "type": "article"
   },
   {
@@ -2525,20 +1777,6 @@
    "type": "article"
   },
   {
-   "action": "change",
-   "handle": "intercropping-cover-crops-young-coconut",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "up to 250 kg"
-   ],
-   "n": 1,
-   "near": "ages), and in one trial under young rubber in northeast Thailand it accumulated up to 250 kg N per hectare per year in above-ground biomass (Clermont-Dauphin et al. 2016), ",
-   "note": false,
-   "rule": "n1-en-a",
-   "type": "article"
-  },
-  {
    "action": "note",
    "handle": "intercropping-cover-crops-young-coconut",
    "key": "body_html",
@@ -2567,20 +1805,6 @@
    "type": "article"
   },
   {
-   "action": "change",
-   "handle": "intercropping-cover-crops-young-coconut",
-   "key": "body_html",
-   "locale": "fil",
-   "matched": [
-    "hanggang 250 kg"
-   ],
-   "n": 1,
-   "near": "rial sa ilalim ng batang goma sa hilagang-silangang Thailand ay nakaipon ito ng hanggang 250 kg N bawat ektarya bawat taon sa biomass sa ibabaw ng lupa (Clermont-Dauphin et al",
-   "note": false,
-   "rule": "n1-fil-a",
-   "type": "article"
-  },
-  {
    "action": "note",
    "handle": "intercropping-cover-crops-young-coconut",
    "key": "body_html",
@@ -2592,20 +1816,6 @@
    "near": "m na lupa sa Hainan, China, pinataas ng intercropping ng green-manure legume na Stylosanthes guianensis ang nitrogen ng lupa (Huang et al. 2023). Hintayin hanggang b",
    "note": true,
    "rule": "note-stylo",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "intercropping-cover-crops-young-coconut",
-   "key": "body_html",
-   "locale": "es",
-   "matched": [
-    "hasta 250 kg"
-   ],
-   "n": 1,
-   "near": "l Forages), y en un ensayo bajo caucho joven en el noreste de Tailandia acumuló hasta 250 kg de N por hectárea por año en la biomasa aérea (Clermont-Dauphin et al. 2016), c",
-   "note": false,
-   "rule": "n1-es-a",
    "type": "article"
   },
   {
@@ -2634,20 +1844,6 @@
    "near": "(Tropical Forages), y en un ensayo bajo caucho joven en el noreste de Tailandia acumuló aproximadamente 250 kg de N por hectárea por año en la biomasa aérea (Clermont-Dauphin et al. 2016), c",
    "note": true,
    "rule": "note-250",
-   "type": "article"
-  },
-  {
-   "action": "change",
-   "handle": "intercropping-cover-crops-young-coconut",
-   "key": "body_html",
-   "locale": "id",
-   "matched": [
-    "hingga 250 kg"
-   ],
-   "n": 1,
-   "near": "percobaan di bawah karet muda di timur laut Thailand, tanaman ini mengakumulasi hingga 250 kg N per hektare per tahun dalam biomassa di atas tanah (Clermont-Dauphin et al. 2",
-   "note": false,
-   "rule": "n1-id-a",
    "type": "article"
   },
   {
@@ -2819,7 +2015,7 @@
    "type": "metafield"
   }
  ],
- "saved": 52,
+ "saved": 0,
  "scopes": [
   "write_content",
   "write_online_store_pages",
@@ -2829,10 +2025,6 @@
  "skipped": [],
  "store": "kudzu",
  "tally": {
-  "n1-en-a | en | article | change": {
-   "matches": 16,
-   "records": 14
-  },
   "n1-en-a | en | metafield | by hand": {
    "matches": 3,
    "records": 3
@@ -2844,26 +2036,6 @@
   "n1-en-b | en | metafield | by hand": {
    "matches": 1,
    "records": 1
-  },
-  "n1-en-c | en | article | change": {
-   "matches": 5,
-   "records": 4
-  },
-  "n1-es-a | es | article | change": {
-   "matches": 10,
-   "records": 9
-  },
-  "n1-es-c | es | article | change": {
-   "matches": 3,
-   "records": 2
-  },
-  "n1-fil-a | fil | article | change": {
-   "matches": 16,
-   "records": 14
-  },
-  "n1-id-a | id | article | change": {
-   "matches": 10,
-   "records": 9
   },
   "note-250 | en | article | note": {
    "matches": 20,

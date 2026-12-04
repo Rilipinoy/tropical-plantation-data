@@ -19,31 +19,45 @@
    "type": "page"
   },
   {
-   "action": "change",
-   "handle": "trust",
+   "action": "note",
+   "handle": "terms-of-service",
    "key": "body_html",
-   "locale": "en",
+   "locale": "fil",
    "matched": [
-    "All five are hard-seeded tropical legumes and need scarification before sowing."
+    "scarif"
    ],
    "n": 1,
-   "near": "class=\"kzq-note\">\n<p><strong>These are tested ranges, not a guarantee.</strong> All five are hard-seeded tropical legumes and need scarification before sowing. Field emergence also depends on storage after delivery, sowing depth, moisture,",
-   "note": false,
-   "rule": "s5-en-t1",
+   "near": " ang resulta sa bukid sa pag-iimbak pagkatapos ng paghahatid, seed treatment at scarification, paraan at lalim ng paghahasik, halumigmig ng lupa, temperatura, lilim, ",
+   "note": true,
+   "rule": "note-left-fil",
    "type": "page"
   },
   {
-   "action": "change",
-   "handle": "trust",
+   "action": "note",
+   "handle": "terms-of-service",
    "key": "body_html",
-   "locale": "en",
+   "locale": "es",
    "matched": [
-    "We supply scarification guidance with the seed."
+    "escarifi"
    ],
    "n": 1,
-   "near": "depth, moisture, temperature and seedbed preparation, none of which we control. We supply scarification guidance with the seed. Anyone offering you a guaranteed field germination percentage is offering somet",
-   "note": false,
-   "rule": "s5-en-t2",
+   "near": "en campo dependen del almacenamiento después de la entrega, el tratamiento y la escarificación de la semilla, el método y la profundidad de siembra, la humedad del suel",
+   "note": true,
+   "rule": "note-left-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "terms-of-service",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "skarifi"
+   ],
+   "n": 1,
+   "near": "Hasil di lapangan bergantung pada penyimpanan setelah penyerahan, perlakuan dan skarifikasi benih, cara dan kedalaman tanam, kelembapan tanah, suhu, naungan, hama, dan",
+   "note": true,
+   "rule": "note-left-id",
    "type": "page"
   },
   {
@@ -62,86 +76,212 @@
   },
   {
    "action": "change",
+   "handle": "trust",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Ang lahat ng lima ay hard-seeded na tropical legume at kailangang i-scarify bago ihasik."
+   ],
+   "n": 1,
+   "near": "=\"kzq-note\">\n<p><strong>Ito ay mga nasubok na saklaw, hindi garantiya.</strong> Ang lahat ng lima ay hard-seeded na tropical legume at kailangang i-scarify bago ihasik. Nakadepende rin ang field emergence sa pag-iimbak pagkatapos ng delivery, lalim",
+   "note": false,
+   "rule": "s5-fil-t1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "trust",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Nagbibigay kami ng gabay sa scarification kasama ng binhi."
+   ],
+   "n": 1,
+   "near": "umigmig, temperatura at paghahanda ng seedbed, na pawang wala sa aming kontrol. Nagbibigay kami ng gabay sa scarification kasama ng binhi. Ang sinumang nag-aalok sa iyo ng garantisadong porsiyento ng pagtubo sa bukid a",
+   "note": false,
+   "rule": "s5-fil-t2",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "trust",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "scarif"
+   ],
+   "n": 2,
+   "near": " ng lima ay hard-seeded na tropical legume. Ang binhi ng Mucuna bracteata ay na-scarify na bago ipadala, at hindi na kailangang i-scarify ng mamimili ang anumang binh",
+   "note": true,
+   "rule": "note-left-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "trust",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Las cinco son leguminosas tropicales de semilla dura y necesitan escarificación antes de l"
+   ],
+   "n": 1,
+   "near": "iv class=\"kzq-note\">\n<p><strong>Son rangos de ensayo, no una garantía.</strong> Las cinco son leguminosas tropicales de semilla dura y necesitan escarificación antes de la siembra. La emergencia en campo depende además del almacenamiento después de la entrega,",
+   "note": false,
+   "rule": "s5-es-t1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "trust",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Suministramos indicaciones de escarificación junto con la semilla."
+   ],
+   "n": 1,
+   "near": "emperatura y la preparación de la cama de siembra, nada de lo cual controlamos. Suministramos indicaciones de escarificación junto con la semilla. Quien le ofrezca un porcentaje garantizado de germinación en campo le está ofre",
+   "note": false,
+   "rule": "s5-es-t2",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "trust",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "escarifi"
+   ],
+   "n": 2,
+   "near": "o son leguminosas tropicales de semilla dura. La semilla de Mucuna bracteata se escarifica antes del despacho, y el comprador no necesita escarificar ninguna semilla de",
+   "note": true,
+   "rule": "note-left-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "trust",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kelimanya merupakan kacangan tropis berbiji keras dan memerlukan skarifikasi sebelum ditan"
+   ],
+   "n": 1,
+   "near": "ss=\"kzq-note\">\n<p><strong>Ini adalah kisaran hasil uji, bukan jaminan.</strong> Kelimanya merupakan kacangan tropis berbiji keras dan memerlukan skarifikasi sebelum ditanam. Kemunculan kecambah di lapangan juga bergantung pada penyimpanan setelah pengir",
+   "note": false,
+   "rule": "s5-id-t1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "trust",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kami menyertakan panduan skarifikasi bersama benih."
+   ],
+   "n": 1,
+   "near": "elembapan, suhu, dan persiapan lahan tanam, yang semuanya di luar kendali kami. Kami menyertakan panduan skarifikasi bersama benih. Siapa pun yang menawarkan persentase perkecambahan lapangan yang dijamin kepada",
+   "note": false,
+   "rule": "s5-id-t2",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "trust",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "skarifi"
+   ],
+   "n": 2,
+   "near": "ng> Kelimanya merupakan kacangan tropis berbiji keras. Benih Mucuna bracteata diskarifikasi sebelum dikirim, dan pembeli tidak perlu melakukan skarifikasi pada benih p",
+   "note": true,
+   "rule": "note-left-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
    "handle": "pueraria-javanica-vs-invasive-kudzu",
    "key": "body_html",
-   "locale": "en",
+   "locale": "fil",
    "matched": [
-    "PJ is drilled or planted in holes from scarified seed."
+    "Itinatanim ang PJ sa hilera (drill) o sa butas mula sa binhing na-scarify."
    ],
    "n": 1,
-   "near": "ntation agronomy guidance as a nitrogen-fixing cover crop for soil improvement. PJ is drilled or planted in holes from scarified seed. Recommended seeding rate (sown alone): 10 kg/ha, our recommendation; PJ is usua",
+   "near": "n bilang isang cover crop na nagfi-fix ng nitrogen para sa pagpapabuti ng lupa. Itinatanim ang PJ sa hilera (drill) o sa butas mula sa binhing na-scarify. Inirerekomendang seeding rate (kapag itinanim nang mag-isa): 10 kg/ha, ang amin",
    "note": false,
-   "rule": "s5-en-k1",
+   "rule": "s5-fil-k1",
    "type": "page"
   },
   {
    "action": "change",
    "handle": "pueraria-javanica-vs-invasive-kudzu",
    "key": "body_html",
-   "locale": "en",
+   "locale": "fil",
    "matched": [
-    "Drill scarified seed or plant it in holes during the wet season"
+    "Itanim ang binhing na-scarify sa hilera (drill) o sa butas sa panahon ng tag-ulan"
    ],
    "n": 2,
-   "near": "ails class=\"faq-item\"><summary>How do I manage PJ on my plantation?</summary><p>Drill scarified seed or plant it in holes during the wet season; broadcasting does not guarantee good germination, especially where the soil dr",
+   "near": "aq-item\"><summary>Paano ko pamamahalaan ang PJ sa aking plantasyon?</summary><p>Itanim ang binhing na-scarify sa hilera (drill) o sa butas sa panahon ng tag-ulan; hindi tinitiyak ng pagsasabog ang maayos na pagtubo, lalo na kung madaling mat",
    "note": false,
-   "rule": "s5-en-k2",
+   "rule": "s5-fil-k2",
    "type": "page"
   },
   {
    "action": "change",
-   "handle": "mucuna-bracteata-vs-pueraria-javanica-comparison",
+   "handle": "pueraria-javanica-vs-invasive-kudzu",
    "key": "body_html",
-   "locale": "en",
+   "locale": "es",
    "matched": [
-    "We supply scarification guidance with the seed."
-   ],
-   "n": 2,
-   "near": "ad raise MB in polybags and transplant the seedlings, which adds nursery labor. We supply scarification guidance with the seed.</p></div></details>\n<details><summary>Will Mucuna bracteata climb and damage my",
-   "note": false,
-   "rule": "s5-en-t2",
-   "type": "page"
-  },
-  {
-   "action": "change",
-   "handle": "mucuna-bracteata-vs-pueraria-javanica-comparison",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "Hard seed coat and pronounced dormancy. Scarification before sowing is essential, whether "
+    "PJ se siembra en surcos o en hoyos con semilla escarificada."
    ],
    "n": 1,
-   "near": " strain) inoculant per kg of seed</td>\n</tr>\n<tr>\n<td>Seed preparation</td>\n<td>Hard seed coat and pronounced dormancy. Scarification before sowing is essential, whether you sow it in drills or holes or raise it in polybags as nursery seedlings</td>\n<td>Ask us about seed treatment for your lot. Prepare the seedbed and dril",
+   "near": "egionales como cultivo de cobertura fijador de nitrógeno para mejorar el suelo. PJ se siembra en surcos o en hoyos con semilla escarificada. Dosis de siembra recomendada (sembrada sola): 10 kg/ha, nuestra recomendación; ",
    "note": false,
-   "rule": "s5-en-m1",
+   "rule": "s5-es-k1",
    "type": "page"
   },
   {
    "action": "change",
-   "handle": "mucuna-bracteata-vs-pueraria-javanica-comparison",
+   "handle": "pueraria-javanica-vs-invasive-kudzu",
    "key": "body_html",
-   "locale": "en",
+   "locale": "es",
    "matched": [
-    "Ask us about seed treatment for your lot. Prepare the seedbed"
-   ],
-   "n": 1,
-   "near": "sow it in drills or holes or raise it in polybags as nursery seedlings</td>\n<td>Ask us about seed treatment for your lot. Prepare the seedbed and drill the seed or plant it in holes</td>\n</tr>\n<tr>\n<td>Cost profile</td>\n<",
-   "note": false,
-   "rule": "s5-en-m2",
-   "type": "page"
-  },
-  {
-   "action": "change",
-   "handle": "mucuna-bracteata-vs-pueraria-javanica-comparison",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "It has a hard seed coat and pronounced dormancy, so it needs scarification before sowing. "
+    "Siembre la semilla escarificada en surcos o en hoyos durante la temporada de lluvias"
    ],
    "n": 2,
-   "near": "ails><summary>Is Mucuna bracteata hard to establish from seed?</summary><div><p>It has a hard seed coat and pronounced dormancy, so it needs scarification before sowing. Scarified seed is drilled or planted in holes at 1 kg/ha sown alone; some growers instead raise MB in polybags and transplant the seedlings, which ",
+   "near": "details class=\"faq-item\"><summary>¿Cómo manejo PJ en mi plantación?</summary><p>Siembre la semilla escarificada en surcos o en hoyos durante la temporada de lluvias; la siembra al voleo no garantiza una buena germinación, sobre todo donde el su",
    "note": false,
-   "rule": "s5-en-m3",
+   "rule": "s5-es-k2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-invasive-kudzu",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "PJ ditanam dalam larikan atau lubang tanam dari benih yang telah diskarifikasi."
+   ],
+   "n": 1,
+   "near": "regional sebagai tanaman penutup tanah penambat nitrogen untuk perbaikan tanah. PJ ditanam dalam larikan atau lubang tanam dari benih yang telah diskarifikasi. Dosis benih yang dianjurkan (ditanam tunggal): 10 kg/ha, anjuran kami; PJ biasa",
+   "note": false,
+   "rule": "s5-id-k1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-invasive-kudzu",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Tanam benih yang telah diskarifikasi dalam larikan atau lubang tanam pada musim hujan"
+   ],
+   "n": 2,
+   "near": "\"faq-item\"><summary>Bagaimana cara mengelola PJ di perkebunan saya?</summary><p>Tanam benih yang telah diskarifikasi dalam larikan atau lubang tanam pada musim hujan; benih yang disebar tidak menjamin perkecambahan yang baik, terutama di tempat ",
+   "note": false,
+   "rule": "s5-id-k2",
    "type": "page"
   },
   {
@@ -160,16 +300,212 @@
   },
   {
    "action": "change",
-   "handle": "llms-txt",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica-comparison",
    "key": "body_html",
-   "locale": "en",
+   "locale": "fil",
    "matched": [
-    "Tropical Forages advises sowing scarified seed."
+    "Nagbibigay kami ng gabay sa scarification kasama ng binhi."
    ],
    "n": 2,
-   "near": " rate (sown alone): 10 kg/ha, drilled or planted in holes (our recommendation). Tropical Forages advises sowing scarified seed. Early growth over the first six months is slower than that of Calopogonium mucu",
+   "near": "bag at saka inililipat-tanim ang mga punla, na nagdaragdag ng labor sa nursery. Nagbibigay kami ng gabay sa scarification kasama ng binhi.</p></div></details>\n<details><summary>Aakyat ba ang Mucuna bracteata at masisir",
    "note": false,
-   "rule": "s5-en-l1",
+   "rule": "s5-fil-t2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica-comparison",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Matigas ang balat ng binhi at malakas ang dormancy. Kailangang-kailangan ang scarification"
+   ],
+   "n": 1,
+   "near": "n) inoculant bawat kg ng binhi</td>\n</tr>\n<tr>\n<td>Paghahanda ng binhi</td>\n<td>Matigas ang balat ng binhi at malakas ang dormancy. Kailangang-kailangan ang scarification bago maghasik, itanim man ito sa hilera o sa butas o palakihin sa polybag bilang punla sa nursery</td>\n<td>Magtanong sa amin tungkol sa paghahanda ng binhi para sa iyong lot. Ih",
+   "note": false,
+   "rule": "s5-fil-m1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica-comparison",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Magtanong sa amin tungkol sa paghahanda ng binhi para sa iyong lot. Ihanda ang seedbed"
+   ],
+   "n": 1,
+   "near": "to sa hilera o sa butas o palakihin sa polybag bilang punla sa nursery</td>\n<td>Magtanong sa amin tungkol sa paghahanda ng binhi para sa iyong lot. Ihanda ang seedbed at itanim ang binhi sa hilera (drill) o sa butas</td>\n</tr>\n<tr>\n<td>Profile ng",
+   "note": false,
+   "rule": "s5-fil-m2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica-comparison",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Matigas ang balat ng binhi nito at malakas ang dormancy, kaya kailangan nito ng scarificat"
+   ],
+   "n": 2,
+   "near": "ummary>Mahirap bang itatag ang Mucuna bracteata mula sa binhi?</summary><div><p>Matigas ang balat ng binhi nito at malakas ang dormancy, kaya kailangan nito ng scarification bago ihasik. Itinatanim ang binhing na-scarify sa hilera o sa butas sa 1 kg/ha kapag itinanim nang mag-isa; may mga grower namang nagpapalaki ng MB sa polybag at saka inililipat-tanim an",
+   "note": false,
+   "rule": "s5-fil-m3",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica-comparison",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "scarif"
+   ],
+   "n": 7,
+   "near": "ahanda ng binhi</td>\n<td>Matigas ang balat ng binhi at malakas ang dormancy. Na-scarify na ang binhi ng MB bago ipadala, kaya hindi na ito kailangang i-scarify ng mam",
+   "note": true,
+   "rule": "note-left-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica-comparison",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Entregamos una guía de escarificación junto con la semilla."
+   ],
+   "n": 2,
+   "near": "e polietileno y trasplantar las plántulas, lo que añade mano de obra de vivero. Entregamos una guía de escarificación junto con la semilla.</p></div></details>\n<details><summary>¿Trepará Mucuna bracteata y dañará mis pa",
+   "note": false,
+   "rule": "s5-es-t2b",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica-comparison",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Cubierta seminal dura y latencia marcada. La escarificación antes de la siembra es indispe"
+   ],
+   "n": 1,
+   "near": "a RRI) por kg de semilla</td>\n</tr>\n<tr>\n<td>Preparación de la semilla</td>\n<td>Cubierta seminal dura y latencia marcada. La escarificación antes de la siembra es indispensable, ya sea que la siembre en surcos o en hoyos o que la críe en bolsas de polietileno como plántulas de vivero</td>\n<td>Consúltenos sobre el tratamiento de semilla para su lote de semilla. P",
+   "note": false,
+   "rule": "s5-es-m1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica-comparison",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Consúltenos sobre el tratamiento de semilla para su lote de semilla. Prepare la cama"
+   ],
+   "n": 1,
+   "near": " hoyos o que la críe en bolsas de polietileno como plántulas de vivero</td>\n<td>Consúltenos sobre el tratamiento de semilla para su lote de semilla. Prepare la cama de siembra y siembre la semilla en surcos o en hoyos</td>\n</tr>\n<tr>\n<td>Perfil",
+   "note": false,
+   "rule": "s5-es-m2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica-comparison",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Tiene una cubierta seminal dura y una latencia marcada, por lo que necesita escarificación"
+   ],
+   "n": 2,
+   "near": "y>¿Es difícil establecer Mucuna bracteata a partir de semilla?</summary><div><p>Tiene una cubierta seminal dura y una latencia marcada, por lo que necesita escarificación antes de la siembra. La semilla escarificada se siembra en surcos o en hoyos a 1 kg/ha sembrada sola; algunos productores prefieren criar MB en bolsas de polietileno y trasplantar ",
+   "note": false,
+   "rule": "s5-es-m3",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica-comparison",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "escarifi"
+   ],
+   "n": 7,
+   "near": " semilla</td>\n<td>Cubierta seminal dura y latencia marcada. La semilla de MB se escarifica antes del despacho, por lo que el comprador no necesita escarificarla, ya sea",
+   "note": true,
+   "rule": "note-left-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica-comparison",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kami menyertakan panduan skarifikasi bersama benih."
+   ],
+   "n": 2,
+   "near": "am polibag lalu memindah tanam bibitnya, yang menambah tenaga kerja pembibitan. Kami menyertakan panduan skarifikasi bersama benih.</p></div></details>\n<details><summary>Apakah Mucuna bracteata akan memanjat dan",
+   "note": false,
+   "rule": "s5-id-t2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica-comparison",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kulit benih keras dan dormansi yang kuat. Skarifikasi sebelum tanam mutlak diperlukan, bai"
+   ],
+   "n": 1,
+   "near": "Rhizobium (galur RRI) per kg benih</td>\n</tr>\n<tr>\n<td>Persiapan benih</td>\n<td>Kulit benih keras dan dormansi yang kuat. Skarifikasi sebelum tanam mutlak diperlukan, baik benih ditanam dalam larikan atau lubang tanam maupun dibibitkan dalam polibag sebagai bibit dari pembibitan</td>\n<td>Tanyakan kepada kami tentang perlakuan benih untuk lot benih Anda. Sia",
+   "note": false,
+   "rule": "s5-id-m1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica-comparison",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Tanyakan kepada kami tentang perlakuan benih untuk lot benih Anda. Siapkan lahan tanam"
+   ],
+   "n": 1,
+   "near": "ng tanam maupun dibibitkan dalam polibag sebagai bibit dari pembibitan</td>\n<td>Tanyakan kepada kami tentang perlakuan benih untuk lot benih Anda. Siapkan lahan tanam dan tanam benih dalam larikan atau lubang tanam</td>\n</tr>\n<tr>\n<td>Profil biay",
+   "note": false,
+   "rule": "s5-id-m2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica-comparison",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "MB memiliki kulit benih yang keras dan dormansi yang kuat, sehingga memerlukan skarifikasi"
+   ],
+   "n": 2,
+   "near": "<summary>Apakah Mucuna bracteata sulit ditumbuhkan dari benih?</summary><div><p>MB memiliki kulit benih yang keras dan dormansi yang kuat, sehingga memerlukan skarifikasi sebelum tanam. Benih yang telah diskarifikasi ditanam dalam larikan atau lubang tanam dengan dosis 1 kg/ha ditanam tunggal; sebagian pekebun memilih membibitkan MB dalam polibag lalu memindah tanam bibi",
+   "note": false,
+   "rule": "s5-id-m3",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica-comparison",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "skarifi"
+   ],
+   "n": 5,
+   "near": "d>Persiapan benih</td>\n<td>Kulit benih keras dan dormansi yang kuat. Benih MB diskarifikasi sebelum dikirim, sehingga pembeli tidak perlu melakukan skarifikasi, baik b",
+   "note": true,
+   "rule": "note-left-id",
    "type": "page"
   },
   {
@@ -188,30 +524,86 @@
   },
   {
    "action": "change",
-   "handle": "cover-crop-comparison-mb-pj-cm-cp-cc",
+   "handle": "llms-txt",
    "key": "body_html",
-   "locale": "en",
+   "locale": "fil",
    "matched": [
-    "Why does seed scarification matter for PJ, CP, and CC?"
+    "Pinapayo ng Tropical Forages ang paggamit ng binhing na-scarify."
    ],
    "n": 2,
-   "near": "e raised in a nursery and transplanted.</p></div>\n</details>\n<details>\n<summary>Why does seed scarification matter for PJ, CP, and CC?</summary>\n<div class=\"ks-cc-answer\"><p>PJ, CP, and CC all have hard-seed dorman",
+   "near": " mag-isa): 10 kg/ha, itinatanim sa hilera o sa butas (ang aming rekomendasyon). Pinapayo ng Tropical Forages ang paggamit ng binhing na-scarify. Mas mabagal ang maagang paglago nito sa unang anim na buwan kaysa sa Calopogoni",
    "note": false,
-   "rule": "s5-en-c1",
+   "rule": "s5-fil-l1",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "scarif"
+   ],
+   "n": 2,
+   "near": "tinatanim sa hilera o sa butas (ang aming rekomendasyon). Hindi na kailangang i-scarify ng mamimili ang binhing aming ibinibigay. Mas mabagal ang maagang paglago nito",
+   "note": true,
+   "rule": "note-left-fil",
    "type": "page"
   },
   {
    "action": "change",
-   "handle": "cover-crop-comparison-mb-pj-cm-cp-cc",
+   "handle": "llms-txt",
    "key": "body_html",
-   "locale": "en",
+   "locale": "es",
    "matched": [
-    "PJ, CP, and CC all have hard-seed dormancy. Without scarification much of the seed stays d"
+    "Tropical Forages aconseja sembrar semilla escarificada."
    ],
    "n": 2,
-   "near": " need to scarify the seed before sowing?</summary>\n<div class=\"ks-cc-answer\"><p>PJ, CP, and CC all have hard-seed dormancy. Without scarification much of the seed stays dormant, and poor germination leads to patchy establishment and weed competition. When ordering seed, specify whether you need scarified or untreated seed and plan accordingly. We do not guarantee a germination percentage; test a sample against your own co",
+   "near": "endada (sembrada sola): 10 kg/ha, en surcos o en hoyos (nuestra recomendación). Tropical Forages aconseja sembrar semilla escarificada. El crecimiento inicial durante los primeros seis meses es más lento que el de C",
    "note": false,
-   "rule": "s5-en-c2",
+   "rule": "s5-es-l1",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "escarifi"
+   ],
+   "n": 2,
+   "near": "0 kg/ha, en surcos o en hoyos (nuestra recomendación). El comprador no necesita escarificar la semilla que suministramos. El crecimiento inicial durante los primeros se",
+   "note": true,
+   "rule": "note-left-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Tropical Forages menyarankan penggunaan benih yang telah diskarifikasi."
+   ],
+   "n": 2,
+   "near": "ditanam tunggal): 10 kg/ha, dalam larikan atau lubang tanam (rekomendasi kami). Tropical Forages menyarankan penggunaan benih yang telah diskarifikasi. Pertumbuhan awal selama enam bulan pertama lebih lambat daripada Calopogonium m",
+   "note": false,
+   "rule": "s5-id-l1",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "skarifi"
+   ],
+   "n": 2,
+   "near": "lam larikan atau lubang tanam (rekomendasi kami). Pembeli tidak perlu melakukan skarifikasi pada benih yang kami pasok. Pertumbuhan awal selama enam bulan pertama lebi",
+   "note": true,
+   "rule": "note-left-id",
    "type": "page"
   },
   {
@@ -230,86 +622,254 @@
   },
   {
    "action": "change",
-   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "handle": "cover-crop-comparison-mb-pj-cm-cp-cc",
    "key": "body_html",
-   "locale": "en",
+   "locale": "fil",
    "matched": [
-    ", scarification and germination, what each species costs"
+    "Bakit mahalaga ang seed scarification para sa PJ, CP, at CC?"
    ],
-   "n": 1,
-   "near": "ing rates, ordering for seed sown in drills or holes or for MB nursery seedlings, scarification and germination, what each species costs to establish, and current seed availability in the Philippines. This page stays",
+   "n": 2,
+   "near": "ihin ang MB sa nursery at ilipat-tanim.</p></div>\n</details>\n<details>\n<summary>Bakit mahalaga ang seed scarification para sa PJ, CP, at CC?</summary>\n<div class=\"ks-cc-answer\"><p>Lahat ng PJ, CP, at CC ay may hard-seed ",
    "note": false,
-   "rule": "s5-en-v1",
+   "rule": "s5-fil-c1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-mb-pj-cm-cp-cc",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Lahat ng PJ, CP, at CC ay may hard-seed dormancy. Kung walang scarification, malaking baha"
+   ],
+   "n": 2,
+   "near": "ko bang i-scarify ang binhi bago itanim?</summary>\n<div class=\"ks-cc-answer\"><p>Lahat ng PJ, CP, at CC ay may hard-seed dormancy. Kung walang scarification, malaking bahagi ng buto ang nananatiling dormant, at ang mahinang pagtubo ay nauuwi sa tagpi-tagping pagtatatag at kompetisyon ng damo. Kapag nag-oorder ng buto, tukuyin kung kailangan mo ng scarified o untreated na buto at magplano nang naaayon. Hindi namin ginagarantiya ang isang germination percentage; subukan ang isang s",
+   "note": false,
+   "rule": "s5-fil-c2",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-comparison-mb-pj-cm-cp-cc",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "scarif"
+   ],
+   "n": 6,
+   "near": "ry at ilipat-tanim.</p></div>\n</details>\n<details>\n<summary>Kailangan ko bang i-scarify ang binhi bago itanim?</summary>\n<div class=\"ks-cc-answer\"><p>Hindi. Hindi na ",
+   "note": true,
+   "rule": "note-left-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-mb-pj-cm-cp-cc",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "¿Por qué importa la escarificación de la semilla en PJ, CP y CC?"
+   ],
+   "n": 2,
+   "near": "uede criarse en vivero y trasplantarse.</p></div>\n</details>\n<details>\n<summary>¿Por qué importa la escarificación de la semilla en PJ, CP y CC?</summary>\n<div class=\"ks-cc-answer\"><p>PJ, CP y CC tienen latencia por semilla ",
+   "note": false,
+   "rule": "s5-es-c1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-mb-pj-cm-cp-cc",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "PJ, CP y CC tienen latencia por semilla dura. Sin escarificación, gran parte de la semilla"
+   ],
+   "n": 2,
+   "near": "escarificar la semilla antes de sembrar?</summary>\n<div class=\"ks-cc-answer\"><p>PJ, CP y CC tienen latencia por semilla dura. Sin escarificación, gran parte de la semilla permanece latente, y la mala germinación lleva a un establecimiento disparejo y a competencia de malezas. Al pedir semilla, especifique si necesita semilla escarificada o sin tratar y planifique en consecuencia. No garantizamos un porcentaje de germinación; pruebe una muestra en sus propias",
+   "note": false,
+   "rule": "s5-es-c2",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-comparison-mb-pj-cm-cp-cc",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "escarifi"
+   ],
+   "n": 6,
+   "near": "se en vivero y trasplantarse.</p></div>\n</details>\n<details>\n<summary>¿Necesito escarificar la semilla antes de sembrar?</summary>\n<div class=\"ks-cc-answer\"><p>No. El c",
+   "note": true,
+   "rule": "note-left-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-mb-pj-cm-cp-cc",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Mengapa skarifikasi benih penting untuk PJ, CP, dan CC?"
+   ],
+   "n": 2,
+   "near": "tkan di pembibitan lalu dipindah tanam.</p></div>\n</details>\n<details>\n<summary>Mengapa skarifikasi benih penting untuk PJ, CP, dan CC?</summary>\n<div class=\"ks-cc-answer\"><p>PJ, CP, dan CC semuanya memiliki dormans",
+   "note": false,
+   "rule": "s5-id-c1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-mb-pj-cm-cp-cc",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "PJ, CP, dan CC semuanya memiliki dormansi benih keras. Tanpa skarifikasi, sebagian besar b"
+   ],
+   "n": 2,
+   "near": "nih perlu diskarifikasi sebelum ditanam?</summary>\n<div class=\"ks-cc-answer\"><p>PJ, CP, dan CC semuanya memiliki dormansi benih keras. Tanpa skarifikasi, sebagian besar benih tetap dorman, dan perkecambahan yang buruk menyebabkan pertumbuhan yang tidak merata dan persaingan gulma. Saat memesan benih, sebutkan apakah Anda memerlukan benih yang sudah diskarifikasi atau yang belum diberi perlakuan, dan rencanakan sesuai dengan itu. Kami tidak menjamin persentase daya kecambah; ujilah sampel pada kondisi Anda s",
+   "note": false,
+   "rule": "s5-id-c2",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-comparison-mb-pj-cm-cp-cc",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "skarifi"
+   ],
+   "n": 6,
+   "near": "lu dipindah tanam.</p></div>\n</details>\n<details>\n<summary>Apakah benih perlu diskarifikasi sebelum ditanam?</summary>\n<div class=\"ks-cc-answer\"><p>Tidak. Pembeli tida",
+   "note": true,
+   "rule": "note-left-id",
    "type": "page"
   },
   {
    "action": "change",
    "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
    "key": "body_html",
-   "locale": "en",
+   "locale": "fil",
    "matched": [
-    "order quantities, scarification or pricing"
+    ", ang scarification at pagtubo, ang gastos"
    ],
    "n": 1,
-   "near": "d weed suppression. It does not make crop-yield promises, and it does not cover order quantities, scarification or pricing; for those, see <a href=\"/pages/mucuna-bracteata-vs-pueraria-javanica-compariso",
+   "near": "a sa binhing itatanim sa hilera o sa butas o para sa punla ng MB mula sa nursery, ang scarification at pagtubo, ang gastos sa pagtatatag ng bawat species, at ang kasalukuyang availability ng binhi sa Pi",
    "note": false,
-   "rule": "s5-en-v2",
+   "rule": "s5-fil-v1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "ang dami ng ioorder, scarification o presyo"
+   ],
+   "n": 1,
+   "near": "ugpo sa damo. Hindi ito nangangako ng ani ng pananim, at hindi nito tinatalakay ang dami ng ioorder, scarification o presyo; para sa mga iyon, tingnan ang <a href=\"/fil/pages/mucuna-bracteata-vs-pueraria",
+   "note": false,
+   "rule": "s5-fil-v2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ", la escarificación y la germinación, cuánto cuesta"
+   ],
+   "n": 1,
+   "near": "dido para semilla sembrada en surcos o en hoyos o para plántulas de vivero de MB, la escarificación y la germinación, cuánto cuesta establecer cada especie y la disponibilidad actual de semilla en Filipinas. Est",
+   "note": false,
+   "rule": "s5-es-v1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "cantidades de pedido, escarificación ni precios"
+   ],
+   "n": 1,
+   "near": "y supresión de malezas. No hace promesas de rendimiento del cultivo, y no cubre cantidades de pedido, escarificación ni precios; para eso, consulte <a href=\"/es/pages/mucuna-bracteata-vs-pueraria-javanica-co",
+   "note": false,
+   "rule": "s5-es-v2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ", skarifikasi dan perkecambahan, biaya penanaman"
+   ],
+   "n": 1,
+   "near": "yang ditanam dalam larikan atau lubang tanam atau untuk bibit MB dari pembibitan, skarifikasi dan perkecambahan, biaya penanaman tiap spesies, serta ketersediaan benih saat ini di Filipina. Halaman ini tetap ",
+   "note": false,
+   "rule": "s5-id-v1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "jumlah pesanan, skarifikasi, atau harga"
+   ],
+   "n": 1,
+   "near": "kanan gulma. Perbandingan ini tidak menjanjikan hasil panen, dan tidak mencakup jumlah pesanan, skarifikasi, atau harga; untuk itu, lihat <a href=\"/id/pages/mucuna-bracteata-vs-pueraria-javanica-comp",
+   "note": false,
+   "rule": "s5-id-v2",
    "type": "page"
   },
   {
    "action": "change",
    "handle": "complete-guide-tropical-cover-crop-seeds",
    "key": "body_html",
-   "locale": "en",
+   "locale": "fil",
    "matched": [
-    " Hard-seed dormancy requires scarification for best germination."
+    " Dahil sa hard-seed dormancy, kailangan ang scarification para sa pinakamahusay na pagtubo"
    ],
    "n": 1,
-   "near": "tion:</strong> Short-lived perennial that thins out over time without reseeding. Hard-seed dormancy requires scarification for best germination. Poorly adapted to shade: top growth, root growth and nodulation all decline as ",
+   "near": "ang perennial na numinipis sa paglipas ng panahon kung walang muling paghahasik. Dahil sa hard-seed dormancy, kailangan ang scarification para sa pinakamahusay na pagtubo. Hindi angkop sa lilim: bumababa ang paglaki sa ibabaw, ang paglaki ng ugat, at ",
    "note": false,
-   "rule": "s5-en-g1",
+   "rule": "s5-fil-g1",
    "type": "page"
   },
   {
    "action": "change",
-   "handle": "cover-crop-seeding-rates-philippines",
+   "handle": "complete-guide-tropical-cover-crop-seeds",
    "key": "body_html",
-   "locale": "en",
+   "locale": "es",
    "matched": [
-    "adequate moisture; scarify or treat hard seed where germination testing indicates."
+    " La latencia por semilla dura requiere escarificación para una mejor germinación."
    ],
    "n": 1,
-   "near": "ction on mixtures below). Sow into a seedbed with good seed-to-soil contact and adequate moisture; scarify or treat hard seed where germination testing indicates.</p>\n\n<div class=\"ks-warn\">\n<strong>Mucuna bracteata: 1 kg/ha, or nursery seedli",
+   "near": "rong> Perenne de vida corta que se va raleando con el tiempo si no se resiembra. La latencia por semilla dura requiere escarificación para una mejor germinación. Mal adaptada a la sombra: el crecimiento aéreo, el crecimiento radicular y la n",
    "note": false,
-   "rule": "s5-en-r1",
+   "rule": "s5-es-g1",
    "type": "page"
   },
   {
    "action": "change",
-   "handle": "cover-crop-seeding-rates-philippines",
+   "handle": "complete-guide-tropical-cover-crop-seeds",
    "key": "body_html",
-   "locale": "en",
+   "locale": "id",
    "matched": [
-    "Treat hard seed."
+    " Dormansi benih keras memerlukan skarifikasi agar perkecambahan optimal."
    ],
    "n": 1,
-   "near": " seedlings get reliable moisture while the cover establishes.</li>\n<li>\n<strong>Treat hard seed.</strong> Pueraria, Centrosema, and Calopogonium have hard seed coats; scarify o",
+   "near": "ur pendek yang makin jarang seiring waktu jika tidak ditanam ulang dengan benih. Dormansi benih keras memerlukan skarifikasi agar perkecambahan optimal. Kurang beradaptasi terhadap naungan: pertumbuhan bagian atas, pertumbuhan akar,",
    "note": false,
-   "rule": "s5-en-r2",
-   "type": "page"
-  },
-  {
-   "action": "change",
-   "handle": "cover-crop-seeding-rates-philippines",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "Pueraria, Centrosema, and Calopogonium have hard seed coats; scarify or use a brief hot-wa"
-   ],
-   "n": 1,
-   "near": "moisture while the cover establishes.</li>\n<li>\n<strong>Soak the seed.</strong> Pueraria, Centrosema, and Calopogonium have hard seed coats; scarify or use a brief hot-water treatment where germination tests show low emergence.</li>\n<li>\n<strong>Sow at the right rate, drilled or in holes.</strong> Broadcas",
-   "note": false,
-   "rule": "s5-en-r3",
+   "rule": "s5-id-g1",
    "type": "page"
   },
   {
@@ -328,16 +888,170 @@
   },
   {
    "action": "change",
-   "handle": "cover-crops-soil-glossary",
+   "handle": "cover-crop-seeding-rates-philippines",
    "key": "body_html",
-   "locale": "en",
+   "locale": "fil",
    "matched": [
-    "have hard seed coats and benefit from scarification to improve and synchronize germination"
+    "sapat na kahalumigmigan; i-scarify o gamutin ang matigas na buto kung ipinahihiwatig ito n"
    ],
    "n": 1,
-   "near": "ies between lots. Some species, such as Mucuna bracteata and Pueraria javanica, have hard seed coats and benefit from scarification to improve and synchronize germination.</dd>\n<dt id=\"phytosanitary\">Phytosanitary certificate</dt>\n<dd>An official docu",
+   "near": "ungkol sa mixture sa ibaba). Tiyakin ang mahusay na pagdikit ng buto sa lupa at sapat na kahalumigmigan; i-scarify o gamutin ang matigas na buto kung ipinahihiwatig ito ng germination test.</p>\n\n<div class=\"ks-warn\">\n<strong>Mucuna bracteata: 1 kg/ha, o mga punla mula ",
    "note": false,
-   "rule": "s5-en-gl",
+   "rule": "s5-fil-r1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeding-rates-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Gamutin ang matigas na buto."
+   ],
+   "n": 1,
+   "near": "nla ng maaasahang kahalumigmigan habang nagtatatag ang cover.</li>\n<li>\n<strong>Gamutin ang matigas na buto.</strong> Matigas ang balat ng buto ng Pueraria, Centrosema, at Calopogonium; i-",
+   "note": false,
+   "rule": "s5-fil-r2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeding-rates-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Matigas ang balat ng buto ng Pueraria, Centrosema, at Calopogonium; i-scarify o gumamit ng"
+   ],
+   "n": 1,
+   "near": "migan habang nagtatatag ang cover.</li>\n<li>\n<strong>Ibabad ang binhi.</strong> Matigas ang balat ng buto ng Pueraria, Centrosema, at Calopogonium; i-scarify o gumamit ng maikling hot-water treatment kung saan mababa ang paglitaw ng punla ayon sa germination test.</li>\n<li>\n<strong>Magtanim sa tamang rate, sa hilera o sa butas.</strong> Hindi",
+   "note": false,
+   "rule": "s5-fil-r3",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-seeding-rates-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "scarif"
+   ],
+   "n": 3,
+   "near": "y na pagdikit ng buto sa lupa at sapat na kahalumigmigan. Hindi na kailangang i-scarify ng mamimili ang binhing aming ibinibigay; ibabad ang binhi sa maligamgam na tu",
+   "note": true,
+   "rule": "note-left-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeding-rates-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "humedad adecuada; escarifique o trate la semilla dura cuando las pruebas de germinación lo"
+   ],
+   "n": 1,
+   "near": " Siembre en una cama de siembra con buen contacto entre la semilla y el suelo y humedad adecuada; escarifique o trate la semilla dura cuando las pruebas de germinación lo indiquen.</p>\n\n<div class=\"ks-warn\">\n<strong>Mucuna bracteata: 1 kg/ha, o plántulas de vi",
+   "note": false,
+   "rule": "s5-es-r1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeding-rates-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Trate la semilla dura."
+   ],
+   "n": 1,
+   "near": " tengan humedad confiable mientras se establece la cobertura.</li>\n<li>\n<strong>Trate la semilla dura.</strong> Pueraria, Centrosema y Calopogonium tienen cubiertas seminales duras; ",
+   "note": false,
+   "rule": "s5-es-r2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeding-rates-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Pueraria, Centrosema y Calopogonium tienen cubiertas seminales duras; escarifique o use un"
+   ],
+   "n": 1,
+   "near": "entras se establece la cobertura.</li>\n<li>\n<strong>Remoje la semilla.</strong> Pueraria, Centrosema y Calopogonium tienen cubiertas seminales duras; escarifique o use un breve tratamiento con agua caliente cuando las pruebas de germinación muestren baja emergencia.</li>\n<li>\n<strong>Siembre con la dosis correcta, en surcos o en hoyos.</strong>",
+   "note": false,
+   "rule": "s5-es-r3",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-seeding-rates-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "escarifi"
+   ],
+   "n": 3,
+   "near": "ntacto entre la semilla y el suelo y humedad adecuada. El comprador no necesita escarificar la semilla que suministramos; remoje la semilla en agua tibia antes de sembr",
+   "note": true,
+   "rule": "note-left-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeding-rates-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "kelembapan yang memadai; lakukan skarifikasi atau perlakuan pada benih keras bila uji daya"
+   ],
+   "n": 1,
+   "near": " lahan tanam yang telah disiapkan dengan kontak benih dan tanah yang baik serta kelembapan yang memadai; lakukan skarifikasi atau perlakuan pada benih keras bila uji daya kecambah menunjukkan perlunya.</p>\n\n<div class=\"ks-warn\">\n<strong>Mucuna bracteata: 1 kg/ha, atau bibit dari p",
+   "note": false,
+   "rule": "s5-id-r1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeding-rates-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Beri perlakuan pada benih keras."
+   ],
+   "n": 1,
+   "near": "apat kelembapan yang andal selama penutup tanah tumbuh mapan.</li>\n<li>\n<strong>Beri perlakuan pada benih keras.</strong> Pueraria, Centrosema, dan Calopogonium memiliki kulit benih yang keras",
+   "note": false,
+   "rule": "s5-id-r2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeding-rates-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Pueraria, Centrosema, dan Calopogonium memiliki kulit benih yang keras; lakukan skarifikas"
+   ],
+   "n": 1,
+   "near": "dal selama penutup tanah tumbuh mapan.</li>\n<li>\n<strong>Rendam benih.</strong> Pueraria, Centrosema, dan Calopogonium memiliki kulit benih yang keras; lakukan skarifikasi atau perendaman singkat dengan air panas bila uji daya kecambah menunjukkan kemunculan kecambah yang rendah.</li>\n<li>\n<strong>Tanam dengan dosis yang tepat, dalam larikan atau lubang tana",
+   "note": false,
+   "rule": "s5-id-r3",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-seeding-rates-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "skarifi"
+   ],
+   "n": 3,
+   "near": "an tanah yang baik serta kelembapan yang memadai. Pembeli tidak perlu melakukan skarifikasi pada benih yang kami pasok; rendam benih dalam air hangat sebelum ditabur.<",
+   "note": true,
+   "rule": "note-left-id",
    "type": "page"
   },
   {
@@ -356,58 +1070,310 @@
   },
   {
    "action": "change",
-   "handle": "buy-cover-crop-seeds-philippines",
+   "handle": "cover-crops-soil-glossary",
    "key": "body_html",
-   "locale": "en",
+   "locale": "fil",
    "matched": [
-    "supplies scarified, germination-tested tropical cover crop seed"
+    "ay may matigas na balat ng buto at nakikinabang sa scarification upang mapabuti at mapagsa"
    ],
    "n": 1,
-   "near": "eeds in the Philippines: Pueraria javanica and More</h1>\n<p>Kudzu Seeds Trading supplies scarified, germination-tested tropical cover crop seed for coconut, oil palm, rubber, and fruit plantations. Request a quote for trial",
+   "near": " bawat lote. Ang ilang species, tulad ng Mucuna bracteata at Pueraria javanica, ay may matigas na balat ng buto at nakikinabang sa scarification upang mapabuti at mapagsabay-sabay ang pagtubo.</dd>\n<dt id=\"phytosanitary\">Phytosanitary certificate</dt>\n<dd>Isang opisyal na",
    "note": false,
-   "rule": "s5-en-b1",
+   "rule": "s5-fil-gl",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "scarif"
+   ],
+   "n": 4,
+   "near": "vanica, ay may matigas na balat ng buto, at pinabubuti at pinagsasabay-sabay ng scarification ang pagtubo. Ang binhi ng Mucuna bracteata ay na-scarify na bago ipadala",
+   "note": true,
+   "rule": "note-left-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "tienen cubiertas seminales duras y se benefician de la escarificación para mejorar y sincr"
+   ],
+   "n": 1,
+   "near": "varía entre lotes. Algunas especies, como Mucuna bracteata y Pueraria javanica, tienen cubiertas seminales duras y se benefician de la escarificación para mejorar y sincronizar la germinación.</dd>\n<dt id=\"phytosanitary\">Certificado fitosanitario</dt>\n<dd>Documento oficia",
+   "note": false,
+   "rule": "s5-es-gl",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "escarifi"
+   ],
+   "n": 4,
+   "near": "mo Mucuna bracteata y Pueraria javanica, tienen cubiertas seminales duras, y la escarificación mejora y sincroniza la germinación. La semilla de Mucuna bracteata se esc",
+   "note": true,
+   "rule": "note-left-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "memiliki kulit benih yang keras dan memperoleh manfaat dari skarifikasi untuk memperbaiki "
+   ],
+   "n": 1,
+   "near": "asi antarlot. Beberapa spesies, seperti Mucuna bracteata dan Pueraria javanica, memiliki kulit benih yang keras dan memperoleh manfaat dari skarifikasi untuk memperbaiki dan menyerempakkan perkecambahan.</dd>\n<dt id=\"phytosanitary\">Sertifikat fitosanitari</dt>\n<dd>Dokumen resmi yang",
+   "note": false,
+   "rule": "s5-id-gl",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "skarifi"
+   ],
+   "n": 4,
+   "near": "ti Mucuna bracteata dan Pueraria javanica, memiliki kulit benih yang keras, dan skarifikasi memperbaiki serta menyerempakkan perkecambahan. Benih Mucuna bracteata disk",
+   "note": true,
+   "rule": "note-left-id",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "buy-cover-crop-seeds-philippines",
+   "key": "meta_description",
+   "locale": "en",
+   "matched": [
+    "scarif"
+   ],
+   "n": 1,
+   "near": "Buy scarified, germination-tested cover crop seed in the Philippines: Pueraria javanica (t",
+   "note": true,
+   "rule": "note-left-en",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "buy-cover-crop-seeds-philippines",
+   "key": "meta_description",
+   "locale": "fil",
+   "matched": [
+    "scarif"
+   ],
+   "n": 1,
+   "near": "Bumili ng scarified at germination-tested na binhi ng cover crop: Pueraria javanica (tropical ku",
+   "note": true,
+   "rule": "note-left-fil",
    "type": "page"
   },
   {
    "action": "change",
    "handle": "buy-cover-crop-seeds-philippines",
    "key": "body_html",
-   "locale": "en",
+   "locale": "fil",
    "matched": [
-    "cover crop seed, scarified and germination-tested."
+    "ng scarified at germination-tested na buto ng tropical cover crop"
    ],
    "n": 1,
-   "near": "s Trading in the Philippines\" loading=\"lazy\"><figcaption>Pueraria javanica (PJ) cover crop seed, scarified and germination-tested.</figcaption></figure>\n\n<h2>Cover crop seeds we supply</h2>\n<div class=\"kzl__gri",
+   "near": "pinas: Pueraria javanica at Iba Pa</h1>\n<p>Nagsu-supply ang Kudzu Seeds Trading ng scarified at germination-tested na buto ng tropical cover crop para sa mga plantasyon ng niyog, oil palm, goma, at prutas. Humiling ng quote p",
    "note": false,
-   "rule": "s5-en-b2",
+   "rule": "s5-fil-b1",
    "type": "page"
   },
   {
    "action": "change",
    "handle": "buy-cover-crop-seeds-philippines",
    "key": "body_html",
-   "locale": "en",
+   "locale": "fil",
    "matched": [
-    "Scarified and germination-tested."
+    "na cover crop, scarified at germination-tested."
    ],
    "n": 1,
-   "near": "e the seed.\n</div>\n\n<h2>Why buy from Kudzu Seeds Trading</h2>\n<ul>\n<li>\n<strong>Scarified and germination-tested.</strong> Seed lots are germination- and purity-tested to ISTA and AOSA methods ",
+   "near": "Trading sa Pilipinas\" loading=\"lazy\"><figcaption>Buto ng Pueraria javanica (PJ) na cover crop, scarified at germination-tested.</figcaption></figure>\n\n<h2>Mga buto ng cover crop na aming isinusupply</h2>\n<di",
    "note": false,
-   "rule": "s5-en-b3",
+   "rule": "s5-fil-b2",
    "type": "page"
   },
   {
    "action": "change",
    "handle": "buy-cover-crop-seeds-philippines",
    "key": "body_html",
-   "locale": "en",
+   "locale": "fil",
    "matched": [
-    "Scarified, germination-tested tropical cover crop seed"
+    "Scarified at germination-tested."
    ],
    "n": 1,
-   "near": " Crop Seeds in the Philippines: Pueraria javanica and More\",\n   \"description\": \"Scarified, germination-tested tropical cover crop seed (PJ, MB, CM, CP, CC) for Philippine coconut, oil palm, rubber and fruit plantat",
+   "near": "ng buto.\n</div>\n\n<h2>Bakit bumili sa Kudzu Seeds Trading</h2>\n<ul>\n<li>\n<strong>Scarified at germination-tested.</strong> Sinusuri ang pagtubo (germination) at kadalisayan (purity) ng mga seed",
    "note": false,
-   "rule": "s5-en-b4",
+   "rule": "s5-fil-b3",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "buy-cover-crop-seeds-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Scarified at germination-tested na buto ng tropical cover crop"
+   ],
+   "n": 1,
+   "near": "to ng Cover Crop sa Pilipinas: Pueraria javanica at Iba Pa\",\n   \"description\": \"Scarified at germination-tested na buto ng tropical cover crop (PJ, MB, CM, CP, CC) para sa mga plantasyon ng niyog, oil palm, goma at prutas ",
+   "note": false,
+   "rule": "s5-fil-b4",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "buy-cover-crop-seeds-philippines",
+   "key": "meta_description",
+   "locale": "es",
+   "matched": [
+    "escarifi"
+   ],
+   "n": 1,
+   "near": "Compre semilla de cultivos de cobertura escarificada y con germinación analizada en Filipinas: Pueraria javanica (kudzu tropical",
+   "note": true,
+   "rule": "note-left-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "buy-cover-crop-seeds-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "suministra semilla de cultivos de cobertura tropicales, escarificada y con germinación ana"
+   ],
+   "n": 1,
+   "near": " de cobertura en Filipinas: Pueraria javanica y más</h1>\n<p>Kudzu Seeds Trading suministra semilla de cultivos de cobertura tropicales, escarificada y con germinación analizada, para plantaciones de cocotero, palma de aceite, caucho y frutales. Solicite una coti",
+   "note": false,
+   "rule": "s5-es-b1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "buy-cover-crop-seeds-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Pueraria javanica (PJ), escarificada y con germinación analizada."
+   ],
+   "n": 1,
+   "near": "rading en Filipinas\" loading=\"lazy\"><figcaption>Semilla de cultivo de cobertura Pueraria javanica (PJ), escarificada y con germinación analizada.</figcaption></figure>\n\n<h2>Semillas de cultivos de cobertura que suministramos<",
+   "note": false,
+   "rule": "s5-es-b2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "buy-cover-crop-seeds-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Escarificada y con germinación analizada."
+   ],
+   "n": 1,
+   "near": "milla.\n</div>\n\n<h2>Por qué comprar a Kudzu Seeds Trading</h2>\n<ul>\n<li>\n<strong>Escarificada y con germinación analizada.</strong> En los lotes de semilla, la germinación y la pureza se analizan según ",
+   "note": false,
+   "rule": "s5-es-b3",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "buy-cover-crop-seeds-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "(PJ, MB, CM, CP, CC), escarificada y con germinación analizada, para"
+   ],
+   "n": 1,
+   "near": "javanica y más\",\n   \"description\": \"Semilla de cultivos de cobertura tropicales (PJ, MB, CM, CP, CC), escarificada y con germinación analizada, para plantaciones filipinas de cocotero, palma de aceite, caucho y frutales. Suminis",
+   "note": false,
+   "rule": "s5-es-b4",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "buy-cover-crop-seeds-philippines",
+   "key": "meta_description",
+   "locale": "id",
+   "matched": [
+    "skarifi"
+   ],
+   "n": 1,
+   "near": "Beli benih tanaman penutup tanah terskarifikasi dan teruji daya kecambahnya di Filipina: Pueraria javanica (kudzu tropis) d",
+   "note": true,
+   "rule": "note-left-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "buy-cover-crop-seeds-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "benih tanaman penutup tanah tropis yang telah diskarifikasi dan diuji daya kecambahnya unt"
+   ],
+   "n": 1,
+   "near": " di Filipina: Pueraria javanica dan lainnya</h1>\n<p>Kudzu Seeds Trading memasok benih tanaman penutup tanah tropis yang telah diskarifikasi dan diuji daya kecambahnya untuk perkebunan kelapa, kelapa sawit, karet, dan buah. Minta penawaran untuk kemasan",
+   "note": false,
+   "rule": "s5-id-b1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "buy-cover-crop-seeds-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Pueraria javanica (PJ), telah diskarifikasi dan diuji daya kecambahnya."
+   ],
+   "n": 1,
+   "near": "eds Trading di Filipina\" loading=\"lazy\"><figcaption>Benih tanaman penutup tanah Pueraria javanica (PJ), telah diskarifikasi dan diuji daya kecambahnya.</figcaption></figure>\n\n<h2>Benih tanaman penutup tanah yang kami pasok</h2>\n<di",
+   "note": false,
+   "rule": "s5-id-b2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "buy-cover-crop-seeds-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Diskarifikasi dan diuji daya kecambahnya."
+   ],
+   "n": 1,
+   "near": "ya.\n</div>\n\n<h2>Mengapa membeli dari Kudzu Seeds Trading</h2>\n<ul>\n<li>\n<strong>Diskarifikasi dan diuji daya kecambahnya.</strong> Lot benih diuji daya kecambah dan kemurniannya menurut metode ISTA dan",
+   "note": false,
+   "rule": "s5-id-b3",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "buy-cover-crop-seeds-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "(PJ, MB, CM, CP, CC) yang telah diskarifikasi dan diuji daya kecambahnya untuk"
+   ],
+   "n": 1,
+   "near": "ia javanica dan lainnya\",\n   \"description\": \"Benih tanaman penutup tanah tropis (PJ, MB, CM, CP, CC) yang telah diskarifikasi dan diuji daya kecambahnya untuk perkebunan kelapa, kelapa sawit, karet, dan buah di Filipina. Dipasok melalui p",
+   "note": false,
+   "rule": "s5-id-b4",
    "type": "page"
   },
   {
@@ -427,101 +1393,283 @@
  ],
  "saved": 0,
  "scopes": [
-  "write_online_store_pages"
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
  ],
- "skipped": [
-  "other languages: the app has no read_translations scope",
-  "product: [{\"message\": \"Access denied for products field.\", \"locations\": [{\"line\": 1, \"column\": 21}], \"extensions\": {\"code\": \"ACCESS_DENIED\", \"documentation\": \"https://shopify.dev/api/usage/access-scopes\"}, \"path\": [\"products\"]}]",
-  "collection: [{\"message\": \"Access denied for collections field.\", \"locations\": [{\"line\": 1, \"column\": 21}], \"extensions\": {\"code\": \"ACCESS_DENIED\", \"documentation\": \"https://shopify.dev/api/usage/access-scopes\"}, \"path\": [\"collection",
-  "metafield: [{\"message\": \"Access denied for translatableResources field. Required access: `read_translations` access scope.\", \"locations\": [{\"line\": 1, \"column\": 21}], \"extensions\": {\"code\": \"ACCESS_DENIED\", \"documentation\": \"https:"
- ],
+ "skipped": [],
  "store": "kudzu",
  "tally": {
   "note-left-en | en | page | note": {
+   "matches": 27,
+   "records": 9
+  },
+  "note-left-es | es | page | note": {
    "matches": 26,
    "records": 8
   },
-  "s5-en-b1 | en | page | change": {
+  "note-left-fil | fil | page | note": {
+   "matches": 26,
+   "records": 8
+  },
+  "note-left-id | id | page | note": {
+   "matches": 24,
+   "records": 8
+  },
+  "s5-es-b1 | es | page | change": {
    "matches": 1,
    "records": 1
   },
-  "s5-en-b2 | en | page | change": {
+  "s5-es-b2 | es | page | change": {
    "matches": 1,
    "records": 1
   },
-  "s5-en-b3 | en | page | change": {
+  "s5-es-b3 | es | page | change": {
    "matches": 1,
    "records": 1
   },
-  "s5-en-b4 | en | page | change": {
+  "s5-es-b4 | es | page | change": {
    "matches": 1,
    "records": 1
   },
-  "s5-en-c1 | en | page | change": {
+  "s5-es-c1 | es | page | change": {
    "matches": 2,
    "records": 1
   },
-  "s5-en-c2 | en | page | change": {
+  "s5-es-c2 | es | page | change": {
    "matches": 2,
    "records": 1
   },
-  "s5-en-g1 | en | page | change": {
+  "s5-es-g1 | es | page | change": {
    "matches": 1,
    "records": 1
   },
-  "s5-en-gl | en | page | change": {
+  "s5-es-gl | es | page | change": {
    "matches": 1,
    "records": 1
   },
-  "s5-en-k1 | en | page | change": {
+  "s5-es-k1 | es | page | change": {
    "matches": 1,
    "records": 1
   },
-  "s5-en-k2 | en | page | change": {
+  "s5-es-k2 | es | page | change": {
    "matches": 2,
    "records": 1
   },
-  "s5-en-l1 | en | page | change": {
+  "s5-es-l1 | es | page | change": {
    "matches": 2,
    "records": 1
   },
-  "s5-en-m1 | en | page | change": {
+  "s5-es-m1 | es | page | change": {
    "matches": 1,
    "records": 1
   },
-  "s5-en-m2 | en | page | change": {
+  "s5-es-m2 | es | page | change": {
    "matches": 1,
    "records": 1
   },
-  "s5-en-m3 | en | page | change": {
+  "s5-es-m3 | es | page | change": {
    "matches": 2,
    "records": 1
   },
-  "s5-en-r1 | en | page | change": {
+  "s5-es-r1 | es | page | change": {
    "matches": 1,
    "records": 1
   },
-  "s5-en-r2 | en | page | change": {
+  "s5-es-r2 | es | page | change": {
    "matches": 1,
    "records": 1
   },
-  "s5-en-r3 | en | page | change": {
+  "s5-es-r3 | es | page | change": {
    "matches": 1,
    "records": 1
   },
-  "s5-en-t1 | en | page | change": {
+  "s5-es-t1 | es | page | change": {
    "matches": 1,
    "records": 1
   },
-  "s5-en-t2 | en | page | change": {
+  "s5-es-t2 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-es-t2b | es | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "s5-es-v1 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-es-v2 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-fil-b1 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-fil-b2 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-fil-b3 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-fil-b4 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-fil-c1 | fil | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "s5-fil-c2 | fil | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "s5-fil-g1 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-fil-gl | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-fil-k1 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-fil-k2 | fil | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "s5-fil-l1 | fil | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "s5-fil-m1 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-fil-m2 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-fil-m3 | fil | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "s5-fil-r1 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-fil-r2 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-fil-r3 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-fil-t1 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-fil-t2 | fil | page | change": {
    "matches": 3,
    "records": 2
   },
-  "s5-en-v1 | en | page | change": {
+  "s5-fil-v1 | fil | page | change": {
    "matches": 1,
    "records": 1
   },
-  "s5-en-v2 | en | page | change": {
+  "s5-fil-v2 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-id-b1 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-id-b2 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-id-b3 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-id-b4 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-id-c1 | id | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "s5-id-c2 | id | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "s5-id-g1 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-id-gl | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-id-k1 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-id-k2 | id | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "s5-id-l1 | id | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "s5-id-m1 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-id-m2 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-id-m3 | id | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "s5-id-r1 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-id-r2 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-id-r3 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-id-t1 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-id-t2 | id | page | change": {
+   "matches": 3,
+   "records": 2
+  },
+  "s5-id-v1 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-id-v2 | id | page | change": {
    "matches": 1,
    "records": 1
   }
