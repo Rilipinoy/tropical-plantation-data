@@ -1,0 +1,4029 @@
+{
+ "check": [],
+ "errors": [],
+ "left_after": [
+  {
+   "action": "by hand",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "title",
+   "locale": "en",
+   "matched": [
+    "why the Bradyrhizobium matters"
+   ],
+   "n": 1,
+   "near": "Inoculation for acid soils: why the Bradyrhizobium matters",
+   "note": false,
+   "rule": "n2-ititle-en",
+   "type": "article"
+  },
+  {
+   "action": "by hand",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "summary_html",
+   "locale": "en",
+   "matched": [
+    "with the right Bradyrhizobium is what"
+   ],
+   "n": 1,
+   "near": "Inoculating cover-crop legume seed with the right Bradyrhizobium is what turns the seed into a nitrogen-fixing plant instead of just another green weed.",
+   "note": false,
+   "rule": "n2-i4-en",
+   "type": "article"
+  },
+  {
+   "action": "by hand",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_title",
+   "locale": "en",
+   "matched": [
+    "why the Bradyrhizobium matters"
+   ],
+   "n": 1,
+   "near": "Inoculation for acid soils: why the Bradyrhizobium matters",
+   "note": false,
+   "rule": "n2-ititle-en",
+   "type": "article"
+  },
+  {
+   "action": "by hand",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_description",
+   "locale": "en",
+   "matched": [
+    "with the right Bradyrhizobium matters on"
+   ],
+   "n": 1,
+   "near": "Why inoculating cover-crop legume seed with the right Bradyrhizobium matters on acidic Philippine soils, and how to do it for reliable nitrogen fixation.",
+   "note": false,
+   "rule": "n2-idesc-en",
+   "type": "article"
+  },
+  {
+   "action": "by hand",
+   "handle": "calopogonium-caeruleum-shaded-ph-plantations",
+   "key": "summary_html",
+   "locale": "en",
+   "matched": [
+    "where faster annual covers fade after the canopy closes"
+   ],
+   "n": 1,
+   "near": "ical legume that keeps producing biomass and fixing nitrogen under heavy shade, where faster annual covers fade after the canopy closes.",
+   "note": false,
+   "rule": "e3-cc-a-en",
+   "type": "article"
+  },
+  {
+   "action": "by hand",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "summary_html",
+   "locale": "en",
+   "matched": [
+    "combines a fast establisher,"
+   ],
+   "n": 1,
+   "near": "A good cover-crop seed mix for a Philippine estate combines a fast establisher, a long-term nitrogen fixer, and a shade-tolerant species so the cover holds up ",
+   "note": false,
+   "rule": "e1-mix-a-en",
+   "type": "article"
+  }
+ ],
+ "mode": "applied",
+ "patch": "kz-008-speed-annual-rhizobia-coconet",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "best-cover-crop-seeds-coconut-oil-palm-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Fast, the quickest of the three"
+   ],
+   "n": 1,
+   "near": "rate to high</td>\n</tr>\n<tr>\n<td>Establishment speed</td>\n<td>Moderate</td>\n<td>Fast, the quickest of the three</td>\n<td>Moderate</td>\n</tr>\n<tr>\n<td>Drought tolerance</td>\n<td>Low to moderat",
+   "note": false,
+   "rule": "e1-three-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-seeds-coconut-oil-palm-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Fastest establishment of the three."
+   ],
+   "n": 1,
+   "near": ">\n</div>\n<div class=\"ks-product-card\">\n<h3>Calopogonium mucunoides (CM)</h3>\n<p>Fastest establishment of the three. Suits newly planted areas needing quick cover before PJ takes over. Short-lived",
+   "note": false,
+   "rule": "e1-three-b-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-seeds-coconut-oil-palm-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Mabilis, ang pinakamabilis sa tatlo"
+   ],
+   "n": 1,
+   "near": "ang mataas</td>\n</tr>\n<tr>\n<td>Bilis ng pagtatatag</td>\n<td>Katamtaman</td>\n<td>Mabilis, ang pinakamabilis sa tatlo</td>\n<td>Katamtaman</td>\n</tr>\n<tr>\n<td>Toleransiya sa tagtuyot</td>\n<td>Mababa",
+   "note": false,
+   "rule": "e1-three-a-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-seeds-coconut-oil-palm-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Pinakamabilis magtatag sa tatlo."
+   ],
+   "n": 1,
+   "near": ">\n</div>\n<div class=\"ks-product-card\">\n<h3>Calopogonium mucunoides (CM)</h3>\n<p>Pinakamabilis magtatag sa tatlo. Angkop sa mga bagong taniman na nangangailangan ng mabilis na cover bago pumali",
+   "note": false,
+   "rule": "e1-three-b-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-seeds-coconut-oil-palm-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Rápida, la más veloz de las tres"
+   ],
+   "n": 1,
+   "near": "lta</td>\n</tr>\n<tr>\n<td>Velocidad de establecimiento</td>\n<td>Moderada</td>\n<td>Rápida, la más veloz de las tres</td>\n<td>Moderada</td>\n</tr>\n<tr>\n<td>Tolerancia a la sequía</td>\n<td>De baja a",
+   "note": false,
+   "rule": "e1-three-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-seeds-coconut-oil-palm-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "El establecimiento más rápido de las tres."
+   ],
+   "n": 1,
+   "near": ">\n</div>\n<div class=\"ks-product-card\">\n<h3>Calopogonium mucunoides (CM)</h3>\n<p>El establecimiento más rápido de las tres. Apta para áreas recién plantadas que necesitan cobertura rápida antes de que PJ",
+   "note": false,
+   "rule": "e1-three-b-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-seeds-coconut-oil-palm-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Cepat, tercepat di antara ketiganya"
+   ],
+   "n": 1,
+   "near": " hingga tinggi</td>\n</tr>\n<tr>\n<td>Kecepatan pemapanan</td>\n<td>Sedang</td>\n<td>Cepat, tercepat di antara ketiganya</td>\n<td>Sedang</td>\n</tr>\n<tr>\n<td>Toleransi kekeringan</td>\n<td>Rendah hingga",
+   "note": false,
+   "rule": "e1-three-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-seeds-coconut-oil-palm-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Pemapanan tercepat di antara ketiganya."
+   ],
+   "n": 1,
+   "near": ">\n</div>\n<div class=\"ks-product-card\">\n<h3>Calopogonium mucunoides (CM)</h3>\n<p>Pemapanan tercepat di antara ketiganya. Cocok untuk areal yang baru ditanam yang membutuhkan penutupan cepat sebelum PJ",
+   "note": false,
+   "rule": "e1-three-b-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-mb-pj-cm-cp-cc",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "CM provides the fastest initial ground cover, making it the preferred pioneer species in m"
+   ],
+   "n": 1,
+   "near": ">\n\n<p><strong>Establishment speed affects your first-year weed window.</strong> CM provides the fastest initial ground cover, making it the preferred pioneer species in mixtures. If your site has heavy weed pressure and you need early cover, include CM in yo",
+   "note": false,
+   "rule": "e1-five-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-mb-pj-cm-cp-cc",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Ang CM ang nagbibigay ng pinakamabilis na paunang ground cover, kaya ito ang ginugustong p"
+   ],
+   "n": 1,
+   "near": "kakaapekto ang bilis ng pagtatatag sa iyong weed window sa unang taon.</strong> Ang CM ang nagbibigay ng pinakamabilis na paunang ground cover, kaya ito ang ginugustong pioneer species sa mga halo. Kung mabigat ang weed pressure sa iyong lugar at kailangan mo ng maagang takip,",
+   "note": false,
+   "rule": "e1-five-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-mb-pj-cm-cp-cc",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "CM proporciona la cobertura inicial del suelo más rápida, lo que la convierte en la especi"
+   ],
+   "n": 1,
+   "near": "ocidad de establecimiento afecta su ventana de malezas del primer año.</strong> CM proporciona la cobertura inicial del suelo más rápida, lo que la convierte en la especie pionera preferida en las mezclas. Si su sitio tiene una fuerte presión de malezas y necesita cobertura temprana, ",
+   "note": false,
+   "rule": "e1-five-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-mb-pj-cm-cp-cc",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "CM memberikan penutupan tanah awal yang tercepat, sehingga menjadi spesies pionir pilihan "
+   ],
+   "n": 1,
+   "near": "g>Kecepatan pemapanan memengaruhi masa rawan gulma pada tahun pertama.</strong> CM memberikan penutupan tanah awal yang tercepat, sehingga menjadi spesies pionir pilihan dalam campuran. Jika lokasi Anda memiliki tekanan gulma yang berat dan Anda membutuhkan penutup",
+   "note": false,
+   "rule": "e1-five-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "PJ's moderate growth and rapid establishment suit slope management."
+   ],
+   "n": 1,
+   "near": ".scitotenv.2023.169335\" target=\"_blank\" rel=\"noopener\">Perron et al. 2024</a>). PJ's moderate growth and rapid establishment suit slope management. A PJ + CM mixture provides fast ground cover while PJ establishes its deeper ro",
+   "note": false,
+   "rule": "e1-rubber-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "ang katamtamang paglago at mabilis na pagtatatag ng PJ."
+   ],
+   "n": 1,
+   "near": "blank\" rel=\"noopener\">Perron et al. 2024</a>). Angkop sa pamamahala ng dalisdis ang katamtamang paglago at mabilis na pagtatatag ng PJ. Nagbibigay ng mabilis na ground cover ang halo ng PJ + CM habang itinatatag ng ",
+   "note": false,
+   "rule": "e1-rubber-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "El crecimiento moderado y el establecimiento rápido de PJ se adaptan al manejo de laderas."
+   ],
+   "n": 1,
+   "near": ".scitotenv.2023.169335\" target=\"_blank\" rel=\"noopener\">Perron et al. 2024</a>). El crecimiento moderado y el establecimiento rápido de PJ se adaptan al manejo de laderas. Una mezcla de PJ + CM proporciona una cobertura rápida del suelo mientras PJ es",
+   "note": false,
+   "rule": "e1-rubber-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Pertumbuhan PJ yang sedang dan pemapanannya yang cepat cocok"
+   ],
+   "n": 1,
+   "near": ".scitotenv.2023.169335\" target=\"_blank\" rel=\"noopener\">Perron et al. 2024</a>). Pertumbuhan PJ yang sedang dan pemapanannya yang cepat cocok untuk pengelolaan lereng. Campuran PJ + CM memberikan penutupan tanah yang cepa",
+   "note": false,
+   "rule": "e1-rubber-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "PJ's moderate growth, rapid establishment, and extensive root system make"
+   ],
+   "n": 1,
+   "near": "8% compared with bare soil on 1 m² plots over three years (Perron et al. 2024). PJ's moderate growth, rapid establishment, and extensive root system make it well suited to slope management. A PJ + CM mix provides both fast initial co",
+   "note": false,
+   "rule": "e1-erosion-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Dahil sa katamtamang paglaki, mabilis na pagtatatag, at malawak na root system ng PJ"
+   ],
+   "n": 1,
+   "near": "ubad na lupa, sa mga plot na 1 m² sa loob ng tatlong taon (Perron et al. 2024). Dahil sa katamtamang paglaki, mabilis na pagtatatag, at malawak na root system ng PJ, angkop ito sa pamamahala ng dalisdis. Ang halo ng PJ + CM ay nagbibigay ng par",
+   "note": false,
+   "rule": "e1-erosion-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "El crecimiento moderado, el establecimiento rápido y el extenso sistema radicular de PJ"
+   ],
+   "n": 1,
+   "near": "on el suelo desnudo en parcelas de 1 m² durante tres años (Perron et al. 2024). El crecimiento moderado, el establecimiento rápido y el extenso sistema radicular de PJ la hacen muy adecuada para el manejo de laderas. Una mezcla PJ + CM ofrece tant",
+   "note": false,
+   "rule": "e1-erosion-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Pertumbuhan PJ yang sedang, pemapanannya yang cepat, dan sistem perakarannya yang luas"
+   ],
+   "n": 1,
+   "near": "andingkan tanah terbuka pada petak 1 m² selama tiga tahun (Perron et al. 2024). Pertumbuhan PJ yang sedang, pemapanannya yang cepat, dan sistem perakarannya yang luas membuatnya sangat sesuai untuk pengelolaan lereng. Campuran PJ + CM memberikan ",
+   "note": false,
+   "rule": "e1-erosion-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "knowledge-hub",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "why the Bradyrhizobium matters"
+   ],
+   "n": 1,
+   "near": "logs/news/inoculation-bradyrhizobium-acid-soils-ph\">Inoculation for acid soils: why the Bradyrhizobium matters</a></li>\n<li><a href=\"/blogs/news/weed-suppression-cover-crops-herbicide-cost-r",
+   "note": false,
+   "rule": "n2-hub-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "knowledge-hub",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "bakit mahalaga ang Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "lation-bradyrhizobium-acid-soils-ph\">Pagbabakuna para sa mga lupaing may asido: bakit mahalaga ang Bradyrhizobium</a></li>\n<li><a href=\"/fil/blogs/news/weed-suppression-cover-crops-herbicide-co",
+   "note": false,
+   "rule": "n2-hub-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "knowledge-hub",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "por qué importa el Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "/news/inoculation-bradyrhizobium-acid-soils-ph\">Inoculación para suelos ácidos: por qué importa el Bradyrhizobium</a></li>\n<li><a href=\"/es/blogs/news/weed-suppression-cover-crops-herbicide-cos",
+   "note": false,
+   "rule": "n2-hub-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "knowledge-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "mengapa Bradyrhizobium penting"
+   ],
+   "n": 1,
+   "near": "ogs/news/inoculation-bradyrhizobium-acid-soils-ph\">Inokulasi untuk tanah masam: mengapa Bradyrhizobium penting</a></li>\n<li><a href=\"/id/blogs/news/weed-suppression-cover-crops-herbicide-cos",
+   "note": false,
+   "rule": "n2-hub-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "buy-kudzu-seeds",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "a fast-establishing, nitrogen-fixing creeper used"
+   ],
+   "n": 1,
+   "near": "</a>: the tropical cover crop legume also called Javanese kudzu or puero. It is a fast-establishing, nitrogen-fixing creeper used between young palms and rubber to cover bare soil, cut weeding, and build soil ",
+   "note": false,
+   "rule": "e1-buy-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "buy-kudzu-seeds",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "tropical kudzu, fast cover and strong"
+   ],
+   "n": 1,
+   "near": "eraria-javanica-pj\" style=\"color:#2E75B6;\">Pueraria javanica (PJ)</a>:</strong> tropical kudzu, fast cover and strong nitrogen contribution</li>\n<li>\n<strong><a href=\"/products/mucuna-bracteata-mb\"",
+   "note": false,
+   "rule": "e1-buy-b-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "buy-kudzu-seeds",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "isang mabilis na tumutubo, nitrogen-fixing creeper na ginagamit"
+   ],
+   "n": 1,
+   "near": "ang tropical cover crop legume na tinatawag ding Javanese kudzu o puero. Ito ay isang mabilis na tumutubo, nitrogen-fixing creeper na ginagamit sa pagitan ng mga batang palma at goma upang takpan ang walang laman na lupa, b",
+   "note": false,
+   "rule": "e1-buy-a-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "buy-kudzu-seeds",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "tropical kudzu, mabilis na takip at malakas"
+   ],
+   "n": 1,
+   "near": "eraria-javanica-pj\" style=\"color:#2E75B6;\">Pueraria javanica (PJ)</a>:</strong> tropical kudzu, mabilis na takip at malakas na kontribusyon ng nitrogen</li>\n\n<li>\n\n<strong><a href=\"/fil/products/mucuna-b",
+   "note": false,
+   "rule": "e1-buy-b-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "buy-kudzu-seeds",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "una rastrera de establecimiento rápido y fijadora de nitrógeno que se usa"
+   ],
+   "n": 1,
+   "near": ": la leguminosa tropical de cobertura también llamada kudzu javanés o puero. Es una rastrera de establecimiento rápido y fijadora de nitrógeno que se usa entre palmas jóvenes y caucho para cubrir el suelo desnudo, reducir el deshierb",
+   "note": false,
+   "rule": "e1-buy-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "buy-kudzu-seeds",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "kudzu tropical, cobertura rápida y fuerte"
+   ],
+   "n": 1,
+   "near": "eraria-javanica-pj\" style=\"color:#2E75B6;\">Pueraria javanica (PJ)</a>:</strong> kudzu tropical, cobertura rápida y fuerte aporte de nitrógeno</li>\n<li>\n<strong><a href=\"/es/products/mucuna-bracteata-mb",
+   "note": false,
+   "rule": "e1-buy-b-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "buy-kudzu-seeds",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Tanaman ini menjalar, cepat mapan, dan menambat nitrogen, serta digunakan"
+   ],
+   "n": 1,
+   "near": "ica</a>: kacangan penutup tanah tropis yang juga disebut kudzu Jawa atau puero. Tanaman ini menjalar, cepat mapan, dan menambat nitrogen, serta digunakan di antara palma muda dan karet untuk menutup tanah terbuka, mengurangi penyiang",
+   "note": false,
+   "rule": "e1-buy-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "buy-kudzu-seeds",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "kudzu tropis, penutupan cepat dan sumbangan"
+   ],
+   "n": 1,
+   "near": "eraria-javanica-pj\" style=\"color:#2E75B6;\">Pueraria javanica (PJ)</a>:</strong> kudzu tropis, penutupan cepat dan sumbangan nitrogen yang kuat</li>\n<li>\n<strong><a href=\"/id/products/mucuna-bracteata-mb\"",
+   "note": false,
+   "rule": "e1-buy-b-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-davao",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "because it establishes quickly, suppresses weeds"
+   ],
+   "n": 2,
+   "near": "na in Davao?</h3>\n<p>Pueraria javanica is a common choice for banana inter-rows because it establishes quickly, suppresses weeds, and protects the soil surface on gentle slopes. Our recommended seeding rate i",
+   "note": false,
+   "rule": "e1-davao-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-davao",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "dahil mabilis itong maitatag, sinusugpo nito"
+   ],
+   "n": 2,
+   "near": "3>\n<p>Karaniwang pinipili ang Pueraria javanica para sa mga inter-row ng saging dahil mabilis itong maitatag, sinusugpo nito ang damo, at pinoprotektahan nito ang ibabaw ng lupa sa mga banayad na dalisdis",
+   "note": false,
+   "rule": "e1-davao-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-davao",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "porque se establece rápido, suprime"
+   ],
+   "n": 2,
+   "near": "h3>\n<p>Pueraria javanica es una opción habitual para las entrelíneas del banano porque se establece rápido, suprime las malezas y protege la superficie del suelo en pendientes suaves. Nuestra dos",
+   "note": false,
+   "rule": "e1-davao-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-davao",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "karena cepat mapan, menekan gulma"
+   ],
+   "n": 2,
+   "near": "Davao?</h3>\n<p>Pueraria javanica adalah pilihan yang umum untuk gawangan pisang karena cepat mapan, menekan gulma, dan melindungi permukaan tanah pada lereng landai. Dosis benih yang kami rekom",
+   "note": false,
+   "rule": "e1-davao-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Pueraria javanica for faster initial ground cover; our"
+   ],
+   "n": 2,
+   "near": "n from the atmosphere (Ndfa) (Cheah et al. 2010). MB is often interplanted with Pueraria javanica for faster initial ground cover; our recommended PJ rate sown alone is 10 kg/ha, and the quantity of each species in",
+   "note": false,
+   "rule": "e1-oilpalm-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-oil-palm",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Pueraria javanica para sa mas mabilis na paunang ground cover; ang"
+   ],
+   "n": 2,
+   "near": "agmula sa atmospera (Ndfa) (Cheah et al. 2010). Madalas na isinasabay sa MB ang Pueraria javanica para sa mas mabilis na paunang ground cover; ang inirerekomenda naming rate ng PJ kapag itinanim nang mag-isa ay 10 kg/ha, at it",
+   "note": false,
+   "rule": "e1-oilpalm-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Pueraria javanica para lograr una cobertura inicial del suelo más rápida; nuestra"
+   ],
+   "n": 2,
+   "near": "nitrógeno de la atmósfera (Ndfa) (Cheah et al. 2010). MB suele intercalarse con Pueraria javanica para lograr una cobertura inicial del suelo más rápida; nuestra dosis recomendada de PJ sembrada sola es de 10 kg/ha, y la cantidad de cada esp",
+   "note": false,
+   "rule": "e1-oilpalm-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Pueraria javanica agar penutupan tanah awal lebih cepat; dosis"
+   ],
+   "n": 2,
+   "near": "nitrogennya dari atmosfer (Ndfa) (Cheah et al. 2010). MB sering ditanam bersama Pueraria javanica agar penutupan tanah awal lebih cepat; dosis PJ yang kami rekomendasikan bila ditanam tunggal adalah 10 kg/ha, dan jumlah ti",
+   "note": false,
+   "rule": "e1-oilpalm-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-banana",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Establishes quickly, holds topsoil"
+   ],
+   "n": 1,
+   "near": "ant in holes between mat rows; recommended seeding rate (sown alone): 10 kg/ha. Establishes quickly, holds topsoil on gentle slopes, and suppresses weeds without herbicide pressure.</p>\n<p class",
+   "note": false,
+   "rule": "e1-banana-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-banana",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "It establishes quickly, holds topsoil"
+   ],
+   "n": 2,
+   "near": "r recommended seeding rate is 10 kg/ha sown alone, drilled or planted in holes. It establishes quickly, holds topsoil on the gentle slopes typical of Mindanao banana land, and suppresses weeds. On ",
+   "note": false,
+   "rule": "e1-banana-b-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-banana",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Mabilis maitatag, humahawak"
+   ],
+   "n": 1,
+   "near": " ng mat; inirerekomendang seeding rate (kapag itinanim nang mag-isa): 10 kg/ha. Mabilis maitatag, humahawak sa topsoil sa mga banayad na dalisdis, at pinipigilan ang mga damo nang walang ",
+   "note": false,
+   "rule": "e1-banana-a-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-banana",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Mabilis itong maitatag, humahawak"
+   ],
+   "n": 2,
+   "near": "ing seeding rate ay 10 kg/ha kapag itinanim nang mag-isa, sa hilera o sa butas. Mabilis itong maitatag, humahawak sa topsoil sa mga banayad na dalisdis na karaniwan sa mga lupang taniman ng sag",
+   "note": false,
+   "rule": "e1-banana-b-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-banana",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Se establece con rapidez, retiene"
+   ],
+   "n": 3,
+   "near": "e las hileras de cepas; dosis de siembra recomendada (sembrada sola): 10 kg/ha. Se establece con rapidez, retiene la capa superficial del suelo en pendientes suaves y suprime malezas sin presió",
+   "note": false,
+   "rule": "e1-banana-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-banana",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Cepat mapan, menahan"
+   ],
+   "n": 1,
+   "near": " barisan rumpun; dosis benih yang direkomendasikan (ditanam tunggal): 10 kg/ha. Cepat mapan, menahan tanah pucuk di lereng landai, dan menekan gulma tanpa tekanan herbisida.</p>\n<p",
+   "note": false,
+   "rule": "e1-banana-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-banana",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Tanaman ini cepat mapan, menahan"
+   ],
+   "n": 2,
+   "near": "ekomendasikan adalah 10 kg/ha ditanam tunggal, dalam larikan atau lubang tanam. Tanaman ini cepat mapan, menahan tanah pucuk di lereng landai yang khas pada lahan pisang Mindanao, dan menekan ",
+   "note": false,
+   "rule": "e1-banana-b-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-cacao",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "for fast establishment;"
+   ],
+   "n": 1,
+   "near": "imary species:</strong> Pueraria javanica (PJ) and Calopogonium mucunoides (CM) for fast establishment; Centrosema pubescens (CP) and Calopogonium caeruleum (CC) for shade persistence",
+   "note": false,
+   "rule": "e1-cacao-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-cacao",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "para sa mabilis na pagtatatag;"
+   ],
+   "n": 1,
+   "near": "nahing species:</strong> Pueraria javanica (PJ) at Calopogonium mucunoides (CM) para sa mabilis na pagtatatag; Centrosema pubescens (CP) at Calopogonium caeruleum (CC) para manatili sa lilim",
+   "note": false,
+   "rule": "e1-cacao-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-cacao",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "para un establecimiento rápido;"
+   ],
+   "n": 1,
+   "near": "ies principales:</strong> Pueraria javanica (PJ) y Calopogonium mucunoides (CM) para un establecimiento rápido; Centrosema pubescens (CP) y Calopogonium caeruleum (CC) para persistir a la som",
+   "note": false,
+   "rule": "e1-cacao-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-cacao",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "untuk pemapanan cepat;"
+   ],
+   "n": 1,
+   "near": "Spesies utama:</strong> Pueraria javanica (PJ) dan Calopogonium mucunoides (CM) untuk pemapanan cepat; Centrosema pubescens (CP) dan Calopogonium caeruleum (CC) untuk bertahan di baw",
+   "note": false,
+   "rule": "e1-cacao-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "coconut-cover-crops-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ", though it is slower to establish."
+   ],
+   "n": 1,
+   "near": "ity, and no annual rate is asserted for it. MB forms a dense, high-biomass cover, though it is slower to establish. CM has no verified annual fixation rate; it establishes quickly but is less sui",
+   "note": false,
+   "rule": "e1-coco-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "coconut-cover-crops-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Mucuna bracteata establishes more slowly than PJ but forms"
+   ],
+   "n": 1,
+   "near": "t blocks have not been measured the same way, so count your own weeding rounds. Mucuna bracteata establishes more slowly than PJ but forms a dense, persistent cover once established. With the cover kept up by light mow",
+   "note": false,
+   "rule": "e1-coco-b-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "coconut-cover-crops-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "It is slower to establish than PJ: ground cover reached"
+   ],
+   "n": 1,
+   "near": " two per palm point, were raised from about 500 seeds (75 g) (MPOB TT No. 501). It is slower to establish than PJ: ground cover reached about 100% at 6 months on mineral soil at 680 seedlings per hectare (Samedani e",
+   "note": false,
+   "rule": "e1-coco-c-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "coconut-cover-crops-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    ", bagaman mas mabagal itong maitatag."
+   ],
+   "n": 1,
+   "near": " na iginigiit para dito. Bumubuo ang MB ng siksik at mataas ang biomass na takip, bagaman mas mabagal itong maitatag. Walang beripikadong taunang rate ng fixation ang CM; mabilis itong maitatag ngu",
+   "note": false,
+   "rule": "e1-coco-a-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "coconut-cover-crops-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Mas mabagal maitatag ang Mucuna bracteata kaysa sa PJ ngunit bumubuo ito ng"
+   ],
+   "n": 1,
+   "near": "paraan sa niyog, kaya bilangin ang sarili mong mga round ng paglilinis ng damo. Mas mabagal maitatag ang Mucuna bracteata kaysa sa PJ ngunit bumubuo ito ng siksik at matagal na takip kapag naitatag na. Kapag pinananatili ang takip sa p",
+   "note": false,
+   "rule": "e1-coco-b-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "coconut-cover-crops-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Mas mabagal itong maitatag kaysa sa PJ: umabot ang ground cover"
+   ],
+   "n": 1,
+   "near": "a bawat palm point, ang pinalaki mula sa mga 500 buto (75 g) (MPOB TT No. 501). Mas mabagal itong maitatag kaysa sa PJ: umabot ang ground cover sa mga 100% sa 6 na buwan sa mineral na lupa sa 680 na punla bawat ektarya (Sam",
+   "note": false,
+   "rule": "e1-coco-c-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "coconut-cover-crops-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ", aunque es más lenta en establecerse."
+   ],
+   "n": 1,
+   "near": "rma ninguna tasa anual para ella. MB forma una cobertura densa y de alta biomasa, aunque es más lenta en establecerse. CM no tiene una tasa de fijación anual verificada; se establece rápido, pero es",
+   "note": false,
+   "rule": "e1-coco-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "coconut-cover-crops-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Mucuna bracteata se establece más lentamente que PJ, pero forma"
+   ],
+   "n": 1,
+   "near": "e han medido de la misma forma, así que cuente sus propias rondas de deshierbe. Mucuna bracteata se establece más lentamente que PJ, pero forma una cobertura densa y persistente una vez establecida. Con la cobertura manteni",
+   "note": false,
+   "rule": "e1-coco-b-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "coconut-cover-crops-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Es más lenta en establecerse que PJ: la cobertura del suelo alcanzó"
+   ],
+   "n": 1,
+   "near": "de palma, se obtuvieron a partir de unas 500 semillas (75 g) (MPOB TT No. 501). Es más lenta en establecerse que PJ: la cobertura del suelo alcanzó cerca del 100% a los 6 meses en suelo mineral con 680 plántulas por hectárea (S",
+   "note": false,
+   "rule": "e1-coco-c-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "coconut-cover-crops-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ", walaupun lebih lambat mapan."
+   ],
+   "n": 1,
+   "near": "yang dinyatakan untuknya. MB membentuk penutup yang rapat dan berbiomassa tinggi, walaupun lebih lambat mapan. CM tidak memiliki laju penambatan tahunan yang terverifikasi; tanaman ini cepat",
+   "note": false,
+   "rule": "e1-coco-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "coconut-cover-crops-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Mucuna bracteata lebih lambat mapan daripada PJ tetapi membentuk"
+   ],
+   "n": 1,
+   "near": "ah diukur dengan cara yang sama, jadi hitunglah rotasi penyiangan Anda sendiri. Mucuna bracteata lebih lambat mapan daripada PJ tetapi membentuk penutup yang rapat dan persisten setelah mapan. Dengan penutup yang dipelihara ",
+   "note": false,
+   "rule": "e1-coco-b-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "coconut-cover-crops-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Tanaman ini lebih lambat mapan daripada PJ: penutupan tanah mencapai"
+   ],
+   "n": 1,
+   "near": " titik tanam sawit, dibesarkan dari sekitar 500 benih (75 g) (MPOB TT No. 501). Tanaman ini lebih lambat mapan daripada PJ: penutupan tanah mencapai sekitar 100% pada 6 bulan di tanah mineral dengan 680 bibit per hektare (Sameda",
+   "note": false,
+   "rule": "e1-coco-c-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-planting-guide-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "symbiosis with Bradyrhizobium;"
+   ],
+   "n": 1,
+   "near": "mm (PROSEA 11).</li>\n  <li>\n<strong>Nitrogen fixation:</strong> via root nodule symbiosis with Bradyrhizobium; in one trial under young rubber in northeast Thailand, PJ accumulated approxima",
+   "note": false,
+   "rule": "n2-pjg-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-planting-guide-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "inoculation with a suitable Bradyrhizobium strain is recommended"
+   ],
+   "n": 1,
+   "near": "rd seed; hot water, acid or mechanical scarification increases germination, and inoculation with a suitable Bradyrhizobium strain is recommended for new areas (PROSEA 11). Buyers do not need to scarify seed we supply; soak t",
+   "note": false,
+   "rule": "n2-pjg-b-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-planting-guide-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "symbiosis kasama ang Bradyrhizobium;"
+   ],
+   "n": 1,
+   "near": "/li>\n\n  <li>\n\n<strong>Nitrogen fixation:</strong> sa pamamagitan ng root nodule symbiosis kasama ang Bradyrhizobium; sa isang trial sa ilalim ng batang goma sa hilagang-silangang Thailand, nakaipo",
+   "note": false,
+   "rule": "n2-pjg-a-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-planting-guide-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "ang inoculation gamit ang angkop na strain ng Bradyrhizobium para"
+   ],
+   "n": 1,
+   "near": "g hot water, acid o mechanical scarification ang germination, at inirerekomenda ang inoculation gamit ang angkop na strain ng Bradyrhizobium para sa mga bagong lugar (PROSEA 11). Hindi na kailangang i-scarify ng mamimili ang ",
+   "note": false,
+   "rule": "n2-pjg-b-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-planting-guide-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "con Bradyrhizobium;"
+   ],
+   "n": 1,
+   "near": "trong>Fijación de nitrógeno:</strong> mediante simbiosis en nódulos radiculares con Bradyrhizobium; en un ensayo bajo caucho joven en el noreste de Tailandia, PJ acumuló aproximad",
+   "note": false,
+   "rule": "n2-pjg-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-planting-guide-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "la inoculación con una cepa adecuada de Bradyrhizobium en"
+   ],
+   "n": 1,
+   "near": "con agua caliente, con ácido o mecánica aumenta la germinación, y se recomienda la inoculación con una cepa adecuada de Bradyrhizobium en áreas nuevas (PROSEA 11). El comprador no necesita escarificar la semilla que s",
+   "note": false,
+   "rule": "n2-pjg-b-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-planting-guide-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "dengan Bradyrhizobium;"
+   ],
+   "n": 1,
+   "near": "/li>\n  <li>\n<strong>Penambatan nitrogen:</strong> melalui simbiosis bintil akar dengan Bradyrhizobium; dalam satu uji di bawah karet muda di timur laut Thailand, PJ mengakumulasi sek",
+   "note": false,
+   "rule": "n2-pjg-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-planting-guide-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "inokulasi dengan galur Bradyrhizobium yang sesuai direkomendasikan"
+   ],
+   "n": 1,
+   "near": "asi dengan air panas, asam, atau secara mekanis meningkatkan perkecambahan, dan inokulasi dengan galur Bradyrhizobium yang sesuai direkomendasikan untuk areal baru (PROSEA 11). Pembeli tidak perlu melakukan skarifikasi pada be",
+   "note": false,
+   "rule": "n2-pjg-b-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "start-cover-crop-program-philippine-estate",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Nitrogen-fixing bacteria (Rhizobium) that power"
+   ],
+   "n": 1,
+   "near": "s strongly acid, apply dolomite lime at the rate your soil analysis recommends. Nitrogen-fixing bacteria (Rhizobium) that power cover crop benefits are impaired in very acid soils.</li>\n  <li>\n<strong>Draina",
+   "note": false,
+   "rule": "n2-start-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "start-cover-crop-program-philippine-estate",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Ang mga nitrogen-fixing bacteria (Rhizobium) na nagbibigay-lakas"
+   ],
+   "n": 1,
+   "near": "mag-apply ng dolomite lime ayon sa rate na inirerekomenda ng pagsusuri ng lupa. Ang mga nitrogen-fixing bacteria (Rhizobium) na nagbibigay-lakas sa mga benepisyo ng cover crop ay naaapektuhan sa mga napaka-asido na lupa.</li",
+   "note": false,
+   "rule": "n2-start-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "start-cover-crop-program-philippine-estate",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Las bacterias fijadoras de nitrógeno (Rhizobium) que sustentan los beneficios de los culti"
+   ],
+   "n": 1,
+   "near": "e ácido, aplique cal dolomítica a la dosis que recomiende su análisis de suelo. Las bacterias fijadoras de nitrógeno (Rhizobium) que sustentan los beneficios de los cultivos de cobertura se ven afectadas en suelos muy ácidos.</li>\n  <li>\n<strong>Evaluación del drenaje:</strong> Abra",
+   "note": false,
+   "rule": "n2-start-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "start-cover-crop-program-philippine-estate",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Bakteri penambat nitrogen (Rhizobium) yang"
+   ],
+   "n": 1,
+   "near": "am, berikan kapur dolomit pada dosis yang direkomendasikan analisis tanah Anda. Bakteri penambat nitrogen (Rhizobium) yang menjadi penggerak manfaat tanaman penutup tanah terganggu pada tanah yang sanga",
+   "note": false,
+   "rule": "n2-start-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-101-tropical-plantations-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "symbiosis with Rhizobium bacteria,"
+   ],
+   "n": 1,
+   "near": "er crops deliver value include biological nitrogen fixation through root nodule symbiosis with Rhizobium bacteria, physical weed suppression through dense canopy coverage, soil erosion preventio",
+   "note": false,
+   "rule": "n2-101-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-101-tropical-plantations-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "it does not supply Rhizobium"
+   ],
+   "n": 1,
+   "near": "ay support soil structure and root-zone conditions while the cover establishes; it does not supply Rhizobium and is not shown to speed establishment or increase nitrogen fixation.</p><p>Wh",
+   "note": false,
+   "rule": "n2-supply-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-101-tropical-plantations-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "symbiosis sa Rhizobium bacteria,"
+   ],
+   "n": 1,
+   "near": "ay kinabibilangan ng biological nitrogen fixation sa pamamagitan ng root nodule symbiosis sa Rhizobium bacteria, pisikal na pagpigil sa damo sa pamamagitan ng siksik na canopy coverage, pagpig",
+   "note": false,
+   "rule": "n2-101-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-101-tropical-plantations-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "hindi ito nagbibigay ng Rhizobium"
+   ],
+   "n": 1,
+   "near": "ta sa istraktura ng lupa at kondisyon ng root-zone habang naitatatag ang cover; hindi ito nagbibigay ng Rhizobium at hindi napatunayang nagpapabilis ng pagkatatag o nagpapataas ng nitrogen fixa",
+   "note": false,
+   "rule": "n2-supply-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-101-tropical-plantations-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "con bacterias Rhizobium,"
+   ],
+   "n": 1,
+   "near": "la fijación biológica de nitrógeno mediante la simbiosis en nódulos radiculares con bacterias Rhizobium, la supresión física de malezas mediante una cobertura densa del dosel, la preve",
+   "note": false,
+   "rule": "n2-101-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-101-tropical-plantations-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "no aporta Rhizobium"
+   ],
+   "n": 1,
+   "near": "uelo y las condiciones de la zona radicular mientras la cobertura se establece; no aporta Rhizobium y no se ha demostrado que acelere el establecimiento ni que aumente la fijación",
+   "note": false,
+   "rule": "n2-supply-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-101-tropical-plantations-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "dengan bakteri Rhizobium,"
+   ],
+   "n": 1,
+   "near": "anfaat meliputi penambatan nitrogen secara hayati melalui simbiosis bintil akar dengan bakteri Rhizobium, penekanan gulma secara fisik melalui penutupan tajuk yang rapat, pencegahan ero",
+   "note": false,
+   "rule": "n2-101-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-101-tropical-plantations-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "tidak memasok Rhizobium"
+   ],
+   "n": 1,
+   "near": "nah dan kondisi zona perakaran sementara penutup tanah tumbuh mapan; produk ini tidak memasok Rhizobium dan tidak terbukti mempercepat pertumbuhan awal atau meningkatkan penambatan ni",
+   "note": false,
+   "rule": "n2-supply-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-cover-crop-selection-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    " (for these tropical legumes, mainly Bradyrhizobium)"
+   ],
+   "n": 1,
+   "near": "ous cover crops form a symbiotic relationship with soil bacteria called rhizobia (for these tropical legumes, mainly Bradyrhizobium). These bacteria colonize the roots of legume plants, forming visible nodules wh",
+   "note": false,
+   "rule": "n2-nfix-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-cover-crop-selection-guide",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    " (para sa mga tropical legume na ito, pangunahin ang Bradyrhizobium)"
+   ],
+   "n": 1,
+   "near": "ay bumubuo ng symbiotic na relasyon sa bacteria ng lupa na tinatawag na rhizobia (para sa mga tropical legume na ito, pangunahin ang Bradyrhizobium). Ang mga bacteria na ito ay sumasakop sa mga ugat ng halaman ng legume, bumubuo",
+   "note": false,
+   "rule": "n2-nfix-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-cover-crop-selection-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " (en estas leguminosas tropicales, principalmente Bradyrhizobium)"
+   ],
+   "n": 1,
+   "near": "bertura forman una relación simbiótica con bacterias del suelo llamadas rizobios (en estas leguminosas tropicales, principalmente Bradyrhizobium). Estas bacterias colonizan las raíces de las leguminosas y forman nódulos visib",
+   "note": false,
+   "rule": "n2-nfix-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-cover-crop-selection-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " (pada kacangan tropis ini, terutama Bradyrhizobium)"
+   ],
+   "n": 1,
+   "near": "up tanah membentuk hubungan simbiosis dengan bakteri tanah yang disebut rhizobia (pada kacangan tropis ini, terutama Bradyrhizobium). Bakteri ini mengolonisasi akar tanaman kacangan dan membentuk bintil akar yang",
+   "note": false,
+   "rule": "n2-nfix-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-cover-crop-pairing-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "it does not supply Rhizobium"
+   ],
+   "n": 1,
+   "near": "may support soil structure and root-zone conditions where those roots grow, but it does not supply Rhizobium and is not shown to increase nodulation or nitrogen fixation.</p><p>Nutrient av",
+   "note": false,
+   "rule": "n2-supply-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-cover-crop-pairing-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "through Rhizobium bacteria that form"
+   ],
+   "n": 1,
+   "near": "dow.</p><p>Nodulation is another consideration. Legume cover crops fix nitrogen through Rhizobium bacteria that form nodules on their roots. SoilBoost EA may support soil structure and root-zone c",
+   "note": false,
+   "rule": "n2-pair-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-cover-crop-pairing-guide",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "hindi ito nagbibigay ng Rhizobium"
+   ],
+   "n": 1,
+   "near": " lupa at kondisyon ng root-zone kung saan tumutubo ang mga ugat na iyon, ngunit hindi ito nagbibigay ng Rhizobium at hindi napatunayang nagpapataas ng nodulation o nitrogen fixation.</p><p>Ang ",
+   "note": false,
+   "rule": "n2-supply-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-cover-crop-pairing-guide",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "sa pamamagitan ng bakterya ng Rhizobium na bumubuo"
+   ],
+   "n": 1,
+   "near": " isa pang dapat isaalang-alang. Nagfi-fix ng nitrogen ang mga legume cover crop sa pamamagitan ng bakterya ng Rhizobium na bumubuo ng mga nodule sa kanilang mga ugat. Maaaring sumuporta ang SoilBoost EA sa istr",
+   "note": false,
+   "rule": "n2-pair-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-cover-crop-pairing-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "no aporta Rhizobium"
+   ],
+   "n": 1,
+   "near": "del suelo y las condiciones de la zona radicular donde crecen esas raíces, pero no aporta Rhizobium y no se ha demostrado que aumente la nodulación ni la fijación de nitrógeno.</p",
+   "note": false,
+   "rule": "n2-supply-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-cover-crop-pairing-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "mediante bacterias Rhizobium que forman"
+   ],
+   "n": 1,
+   "near": " nodulación es otra consideración. Las leguminosas de cobertura fijan nitrógeno mediante bacterias Rhizobium que forman nódulos en sus raíces. SoilBoost EA puede favorecer la estructura del suelo y l",
+   "note": false,
+   "rule": "n2-pair-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-cover-crop-pairing-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "tidak memasok Rhizobium"
+   ],
+   "n": 1,
+   "near": "tanah dan kondisi zona perakaran tempat akar tersebut tumbuh, tetapi produk ini tidak memasok Rhizobium dan tidak terbukti meningkatkan pembentukan bintil akar atau penambatan nitroge",
+   "note": false,
+   "rule": "n2-supply-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-cover-crop-pairing-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "melalui bakteri Rhizobium yang membentuk"
+   ],
+   "n": 1,
+   "near": " bintil akar adalah pertimbangan lain. Kacangan penutup tanah menambat nitrogen melalui bakteri Rhizobium yang membentuk bintil pada akarnya. SoilBoost EA dapat mendukung struktur tanah dan kondisi zo",
+   "note": false,
+   "rule": "n2-pair-id",
+   "type": "article"
+  },
+  {
+   "action": "by hand",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "title",
+   "locale": "en",
+   "matched": [
+    "why the Bradyrhizobium matters"
+   ],
+   "n": 1,
+   "near": "Inoculation for acid soils: why the Bradyrhizobium matters",
+   "note": false,
+   "rule": "n2-ititle-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "with the right Bradyrhizobium is what"
+   ],
+   "n": 1,
+   "near": "oils: why the Bradyrhizobium matters</h1>\n<p>Inoculating cover-crop legume seed with the right Bradyrhizobium is what turns the seed into a nitrogen-fixing plant instead of just another green weed.",
+   "note": false,
+   "rule": "n2-i4-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "partner specifically with Bradyrhizobium, a slow-growing group of rhizobia."
+   ],
+   "n": 1,
+   "near": " atmospheric nitrogen. Tropical cover legumes such as Pueraria and Calopogonium partner specifically with Bradyrhizobium, a slow-growing group of rhizobia. When a compatible strain infects the root, the plant builds nodules where the b",
+   "note": false,
+   "rule": "n2-i6-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Why does the Bradyrhizobium strain matter so much?"
+   ],
+   "n": 1,
+   "near": "and the whole reason you planted it, free biological nitrogen, is lost.</p>\n<h2>Why does the Bradyrhizobium strain matter so much?</h2>\n<p>The strain matters because not every Bradyrhizobium fixes nitrogen well",
+   "note": false,
+   "rule": "n2-i7-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "not every Bradyrhizobium fixes"
+   ],
+   "n": 1,
+   "near": "Why does the rhizobia strain matter so much?</h2>\n<p>The strain matters because not every Bradyrhizobium fixes nitrogen well, and not every one survives acid soil. In a field trial in Camero",
+   "note": false,
+   "rule": "n2-i8-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "some native Bradyrhizobium exists in your soil, it may be"
+   ],
+   "n": 1,
+   "near": "nditions reduce the survival and activity of many rhizobial strains, so even if some native Bradyrhizobium exists in your soil, it may be too sparse or too weak to nodulate a new cover crop well. Supplying a fresh, vi",
+   "note": false,
+   "rule": "n2-i9-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "compatible Bradyrhizobium may already"
+   ],
+   "n": 1,
+   "near": "rance. If a well-nodulated stand of the same legume grew on the block recently, compatible Bradyrhizobium may already be present at a useful population. But after long fallow, after a different cro",
+   "note": false,
+   "rule": "n2-i11-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "What is Bradyrhizobium?"
+   ],
+   "n": 1,
+   "near": "st seed cannot fix nitrogen without its bacterial partner.</p>\n<h2>FAQ</h2>\n<h3>What is Bradyrhizobium?</h3>\n<p>Bradyrhizobium is a group of slow-growing soil bacteria that form a sym",
+   "note": false,
+   "rule": "n2-i15-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Bradyrhizobium is a group of slow-growing soil bacteria that form a symbiosis with tropica"
+   ],
+   "n": 1,
+   "near": " without its bacterial partner.</p>\n<h2>FAQ</h2>\n<h3>What are rhizobia?</h3>\n<p>Bradyrhizobium is a group of slow-growing soil bacteria that form a symbiosis with tropical legumes such as Pueraria and Calopogonium. Inside root nodules they fix nitrogen from the air i",
+   "note": false,
+   "rule": "n2-i16a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "need a compatible Bradyrhizobium strain to fix"
+   ],
+   "n": 1,
+   "near": "hey fix nitrogen from the air into a form the plant can use. Cover-crop legumes need a compatible Bradyrhizobium strain to fix nitrogen effectively.</p>\n<h3>Why does inoculation matter more on acid soils?</",
+   "note": false,
+   "rule": "n2-i16b-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Only if compatible, effective Bradyrhizobium is already present"
+   ],
+   "n": 1,
+   "near": "opulation.</p>\n<h3>Will my cover crop fix nitrogen without inoculation?</h3>\n<p>Only if compatible, effective Bradyrhizobium is already present in the soil at a useful population. That can be the case where the same legume ",
+   "note": false,
+   "rule": "n2-i20-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "why the Bradyrhizobium matters"
+   ],
+   "n": 1,
+   "near": "<h1>Inoculation for acid soils: why the Bradyrhizobium matters</h1>\n<p>Inoculating cover-crop legume seed with compatible rhizobia (nitrogen-f",
+   "note": false,
+   "rule": "n2-ititle-en",
+   "type": "article"
+  },
+  {
+   "action": "by hand",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "summary_html",
+   "locale": "en",
+   "matched": [
+    "with the right Bradyrhizobium is what"
+   ],
+   "n": 1,
+   "near": "Inoculating cover-crop legume seed with the right Bradyrhizobium is what turns the seed into a nitrogen-fixing plant instead of just another green weed.",
+   "note": false,
+   "rule": "n2-i4-en",
+   "type": "article"
+  },
+  {
+   "action": "by hand",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_title",
+   "locale": "en",
+   "matched": [
+    "why the Bradyrhizobium matters"
+   ],
+   "n": 1,
+   "near": "Inoculation for acid soils: why the Bradyrhizobium matters",
+   "note": false,
+   "rule": "n2-ititle-en",
+   "type": "article"
+  },
+  {
+   "action": "by hand",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_description",
+   "locale": "en",
+   "matched": [
+    "with the right Bradyrhizobium matters on"
+   ],
+   "n": 1,
+   "near": "Why inoculating cover-crop legume seed with the right Bradyrhizobium matters on acidic Philippine soils, and how to do it for reliable nitrogen fixation.",
+   "note": false,
+   "rule": "n2-idesc-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "title",
+   "locale": "fil",
+   "matched": [
+    "bakit mahalaga ang Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "Pagbabakuna para sa mga lupaing may asido: bakit mahalaga ang Bradyrhizobium",
+   "note": false,
+   "rule": "n2-ititle2-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "gamit ang tamang Bradyrhizobium ang nagpapabago"
+   ],
+   "n": 1,
+   "near": "alaga ang Bradyrhizobium</h1>\n<p>Ang pag-inoculate ng buto ng cover-crop legume gamit ang tamang Bradyrhizobium ang nagpapabago sa buto upang maging halamang nagfi-fix ng nitrogen sa halip na isa lamang damo",
+   "note": false,
+   "rule": "n2-i4-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "ay nakikipagtulungan partikular sa Bradyrhizobium, isang mabagal na lumalagong grupo ng rh"
+   ],
+   "n": 1,
+   "near": "heric nitrogen. Ang mga tropical cover legume tulad ng Pueraria at Calopogonium ay nakikipagtulungan partikular sa Bradyrhizobium, isang mabagal na lumalagong grupo ng rhizobia. Kapag ang isang katugmang uri ay nagdulot ng impeksiyon sa ugat, ang halaman ay",
+   "note": false,
+   "rule": "n2-i6-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Bakit napakahalaga ng uri ng Bradyrhizobium?"
+   ],
+   "n": 1,
+   "near": "ng bakit mo ito itinanim, ang libreng biological nitrogen, ay nawawala.</p>\n<h2>Bakit napakahalaga ng uri ng Bradyrhizobium?</h2>\n<p>Mahalaga ang uri dahil hindi lahat ng Bradyrhizobium ay nagfi-fix ng ni",
+   "note": false,
+   "rule": "n2-i7-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "hindi lahat ng Bradyrhizobium ay"
+   ],
+   "n": 1,
+   "near": "p>\n<h2>Bakit napakahalaga ng strain ng rhizobia?</h2>\n<p>Mahalaga ang uri dahil hindi lahat ng Bradyrhizobium ay nagfi-fix ng nitrogen nang maayos, at hindi lahat ay nabubuhay sa maasim na lup",
+   "note": false,
+   "rule": "n2-i8-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "may ilang katutubong Bradyrhizobium sa"
+   ],
+   "n": 1,
+   "near": "babawas sa pagkaligtas at aktibidad ng maraming uri ng rhizobial, kaya kahit na may ilang katutubong Bradyrhizobium sa iyong lupa, maaaring ito ay napakaliit o napakahina upang maayos na mag-nodulat",
+   "note": false,
+   "rule": "n2-i9-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "katugmang Bradyrhizobium sa kapaki-pakinabang"
+   ],
+   "n": 1,
+   "near": " tindig ng parehong legume na tumubo sa lugar kamakailan, maaaring mayroon nang katugmang Bradyrhizobium sa kapaki-pakinabang na populasyon. Ngunit pagkatapos ng mahabang pahinga, pagkatapos ng ibang panan",
+   "note": false,
+   "rule": "n2-i11-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Ano ang Bradyrhizobium?"
+   ],
+   "n": 1,
+   "near": "rogen nang walang kasosyo nitong bakterya.</p>\n<h2>Mga Madalas Itanong</h2>\n<h3>Ano ang Bradyrhizobium?</h3>\n<p>Ang Bradyrhizobium ay isang grupo ng mabagal lumalagong bakterya sa lup",
+   "note": false,
+   "rule": "n2-i15-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Ang Bradyrhizobium ay isang grupo ng mabagal lumalagong bakterya sa lupa na bumubuo ng sym"
+   ],
+   "n": 1,
+   "near": "nitong bakterya.</p>\n<h2>Mga Madalas Itanong</h2>\n<h3>Ano ang rhizobia?</h3>\n<p>Ang Bradyrhizobium ay isang grupo ng mabagal lumalagong bakterya sa lupa na bumubuo ng symbiosis sa mga tropikal na legume tulad ng Pueraria at Calopogonium. Sa loob ng root nodules, fini-fix nila ang nitrogen m",
+   "note": false,
+   "rule": "n2-i16a-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "ng katugmang Bradyrhizobium strain upang"
+   ],
+   "n": 1,
+   "near": "n sa isang anyo na maaaring magamit ng halaman. Kailangan ng cover-crop legumes ng katugmang Bradyrhizobium strain upang maayos na mag-fix ng nitrogen.</p>\n<h3>Bakit mas mahalaga ang inoculation sa ma",
+   "note": false,
+   "rule": "n2-i16b-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "epektibong Bradyrhizobium na naroroon"
+   ],
+   "n": 1,
+   "near": "ing cover crop nang walang inoculation?</h3>\n<p>Kung mayroon lamang na katugma, epektibong Bradyrhizobium na naroroon na sa lupa sa isang kapaki-pakinabang na populasyon. Mangyayari iyon kung ang p",
+   "note": false,
+   "rule": "n2-i20-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "bakit mahalaga ang Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "<h1>Inoculation para sa lupaing maasim: bakit mahalaga ang Bradyrhizobium</h1>\n<p>Ang pag-inoculate ng buto ng cover-crop legume gamit ang katugmang rhiz",
+   "note": false,
+   "rule": "n2-ititle2-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "summary_html",
+   "locale": "fil",
+   "matched": [
+    "gamit ang tamang Bradyrhizobium ang nagpapabago"
+   ],
+   "n": 1,
+   "near": "Ang pag-inokula ng buto ng cover-crop legume gamit ang tamang Bradyrhizobium ang nagpapabago sa buto upang maging nitrogen-fixing na halaman sa halip na isa lamang karaniwa",
+   "note": false,
+   "rule": "n2-i4-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_title",
+   "locale": "fil",
+   "matched": [
+    "kahalagahan ng Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "Inokulasyon sa maasidong lupa: kahalagahan ng Bradyrhizobium",
+   "note": false,
+   "rule": "n2-ititle-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_description",
+   "locale": "fil",
+   "matched": [
+    "Bakit mahalaga ang tamang Bradyrhizobium sa"
+   ],
+   "n": 1,
+   "near": "Bakit mahalaga ang tamang Bradyrhizobium sa binhi ng legume cover crop sa maasidong lupa ng Pilipinas, at paano ito gawin p",
+   "note": false,
+   "rule": "n2-idesc-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "title",
+   "locale": "es",
+   "matched": [
+    "por qué importa Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "Inoculación en suelos ácidos: por qué importa Bradyrhizobium",
+   "note": false,
+   "rule": "n2-ititle-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "con el Bradyrhizobium correcto es lo que"
+   ],
+   "n": 1,
+   "near": " importa Bradyrhizobium</h1>\n<p>Inocular la semilla de leguminosas de cobertura con el Bradyrhizobium correcto es lo que convierte la semilla en una planta fijadora de nitrógeno y no en una maleza ver",
+   "note": false,
+   "rule": "n2-i4-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "se asocian específicamente con Bradyrhizobium, un grupo de rizobios de crecimiento lento."
+   ],
+   "n": 1,
+   "near": "mosférico. Las leguminosas tropicales de cobertura como Pueraria y Calopogonium se asocian específicamente con Bradyrhizobium, un grupo de rizobios de crecimiento lento. Cuando una cepa compatible infecta la raíz, la planta forma nódulos donde las b",
+   "note": false,
+   "rule": "n2-i6-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "¿Por qué importa tanto la cepa de Bradyrhizobium?"
+   ],
+   "n": 1,
+   "near": "a razón misma por la que usted la sembró: nitrógeno biológico gratuito.</p>\n<h2>¿Por qué importa tanto la cepa de Bradyrhizobium?</h2>\n<p>La cepa importa porque no todo Bradyrhizobium fija bien el nitrógeno, y",
+   "note": false,
+   "rule": "n2-i7-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "no todo Bradyrhizobium fija bien el nitrógeno, y no todos sobreviven"
+   ],
+   "n": 1,
+   "near": "\n<h2>¿Por qué importa tanto la cepa de rizobios?</h2>\n<p>La cepa importa porque no todo Bradyrhizobium fija bien el nitrógeno, y no todos sobreviven en suelo ácido. En un ensayo de campo en Camerún que usó la técnica del trazado",
+   "note": false,
+   "rule": "n2-i8-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "aunque exista algo de Bradyrhizobium nativo en su suelo, puede ser demasiado escaso o dema"
+   ],
+   "n": 1,
+   "near": "ducen la supervivencia y la actividad de muchas cepas de rizobios, de modo que, aunque exista algo de Bradyrhizobium nativo en su suelo, puede ser demasiado escaso o demasiado débil para nodular bien un cultivo de cobertura nuevo. Aportar en la siembra un inocu",
+   "note": false,
+   "rule": "n2-i9-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "puede que ya haya Bradyrhizobium compatible en"
+   ],
+   "n": 1,
+   "near": "en el lote creció hace poco una cobertura bien nodulada de la misma leguminosa, puede que ya haya Bradyrhizobium compatible en una población útil. Pero después de un barbecho largo, después de un cultivo di",
+   "note": false,
+   "rule": "n2-i11-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "¿Qué es Bradyrhizobium?"
+   ],
+   "n": 1,
+   "near": " fijar nitrógeno sin su socio bacteriano.</p>\n<h2>Preguntas frecuentes</h2>\n<h3>¿Qué es Bradyrhizobium?</h3>\n<p>Bradyrhizobium es un grupo de bacterias del suelo de crecimiento lento ",
+   "note": false,
+   "rule": "n2-i15-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Bradyrhizobium es un grupo de bacterias del suelo de crecimiento lento que forman una simb"
+   ],
+   "n": 1,
+   "near": "acteriano.</p>\n<h2>Preguntas frecuentes</h2>\n<h3>¿Qué son los rizobios?</h3>\n<p>Bradyrhizobium es un grupo de bacterias del suelo de crecimiento lento que forman una simbiosis con leguminosas tropicales como Pueraria y Calopogonium. Dentro de los nódulos radiculares fijan nitrógeno del ",
+   "note": false,
+   "rule": "n2-i16a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "necesitan una cepa compatible de Bradyrhizobium para"
+   ],
+   "n": 1,
+   "near": "no del aire en una forma que la planta puede usar. Las leguminosas de cobertura necesitan una cepa compatible de Bradyrhizobium para fijar nitrógeno con eficacia.</p>\n<h3>¿Por qué la inoculación importa más en su",
+   "note": false,
+   "rule": "n2-i16b-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Solo si ya hay en el suelo Bradyrhizobium compatible y eficaz en"
+   ],
+   "n": 1,
+   "near": "rés.</p>\n<h3>¿Fijará nitrógeno mi cultivo de cobertura sin inoculación?</h3>\n<p>Solo si ya hay en el suelo Bradyrhizobium compatible y eficaz en una población útil. Puede ser el caso donde la misma leguminosa creció bien hac",
+   "note": false,
+   "rule": "n2-i20-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "por qué importa Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "<h1>Inoculación en suelos ácidos: por qué importa Bradyrhizobium</h1>\n<p>Inocular la semilla de leguminosas de cobertura con rizobios compatible",
+   "note": false,
+   "rule": "n2-ititle-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "summary_html",
+   "locale": "es",
+   "matched": [
+    "con el Bradyrhizobium correcto es lo que"
+   ],
+   "n": 1,
+   "near": "Inocular la semilla de leguminosas de cobertura con el Bradyrhizobium correcto es lo que convierte la semilla en una planta fijadora de nitrógeno y no en una maleza ver",
+   "note": false,
+   "rule": "n2-i4-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_title",
+   "locale": "es",
+   "matched": [
+    "por qué importa Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "Inoculación en suelos ácidos: por qué importa Bradyrhizobium",
+   "note": false,
+   "rule": "n2-ititle-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_description",
+   "locale": "es",
+   "matched": [
+    "con el Bradyrhizobium correcto importa"
+   ],
+   "n": 1,
+   "near": "Por qué inocular la semilla de leguminosas de cobertura con el Bradyrhizobium correcto importa en los suelos ácidos de Filipinas, y cómo hacerlo bien.",
+   "note": false,
+   "rule": "n2-idesc-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "title",
+   "locale": "id",
+   "matched": [
+    "mengapa Bradyrhizobium penting"
+   ],
+   "n": 1,
+   "near": "Inokulasi untuk tanah masam: mengapa Bradyrhizobium penting",
+   "note": false,
+   "rule": "n2-ititle-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "dengan Bradyrhizobium yang tepat adalah"
+   ],
+   "n": 1,
+   "near": "ngapa Bradyrhizobium penting</h1>\n<p>Menginokulasi benih kacangan penutup tanah dengan Bradyrhizobium yang tepat adalah hal yang mengubah benih menjadi tanaman penambat nitrogen, bukan sekadar satu l",
+   "note": false,
+   "rule": "n2-i4-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "berpasangan secara khusus dengan Bradyrhizobium, kelompok rhizobia yang tumbuh lambat."
+   ],
+   "n": 1,
+   "near": "gen dari udara. Kacangan penutup tanah tropis seperti Pueraria dan Calopogonium berpasangan secara khusus dengan Bradyrhizobium, kelompok rhizobia yang tumbuh lambat. Ketika galur yang kompatibel menginfeksi akar, tanaman membentuk bintil tempat ",
+   "note": false,
+   "rule": "n2-i6-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Mengapa galur Bradyrhizobium begitu penting?"
+   ],
+   "n": 1,
+   "near": " Anda menanamnya, yaitu nitrogen hayati yang cuma-cuma, menjadi hilang.</p>\n<h2>Mengapa galur Bradyrhizobium begitu penting?</h2>\n<p>Galur penting karena tidak setiap Bradyrhizobium menambat nitrogen deng",
+   "note": false,
+   "rule": "n2-i7-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "tidak setiap Bradyrhizobium menambat"
+   ],
+   "n": 1,
+   "near": "ng.</p>\n<h2>Mengapa galur rhizobia begitu penting?</h2>\n<p>Galur penting karena tidak setiap Bradyrhizobium menambat nitrogen dengan baik, dan tidak semuanya bertahan di tanah masam. Dalam percoba",
+   "note": false,
+   "rule": "n2-i8-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "ada Bradyrhizobium asli di"
+   ],
+   "n": 1,
+   "near": "am menurunkan daya hidup dan aktivitas banyak galur rhizobia, sehingga meskipun ada Bradyrhizobium asli di tanah Anda, jumlahnya mungkin terlalu sedikit atau terlalu lemah untuk membinti",
+   "note": false,
+   "rule": "n2-i9-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Bradyrhizobium yang kompatibel mungkin sudah ada"
+   ],
+   "n": 1,
+   "near": "cangan yang sama dengan bintil yang baik baru-baru ini tumbuh di blok tersebut, Bradyrhizobium yang kompatibel mungkin sudah ada dalam populasi yang berguna. Namun setelah bera panjang, setelah tanaman yang b",
+   "note": false,
+   "rule": "n2-i11-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Apa itu Bradyrhizobium?"
+   ],
+   "n": 1,
+   "near": "trogen tanpa mitra bakterinya.</p>\n<h2>Pertanyaan yang sering diajukan</h2>\n<h3>Apa itu Bradyrhizobium?</h3>\n<p>Bradyrhizobium adalah kelompok bakteri tanah yang tumbuh lambat dan mem",
+   "note": false,
+   "rule": "n2-i15-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Bradyrhizobium adalah kelompok bakteri tanah yang tumbuh lambat dan membentuk simbiosis de"
+   ],
+   "n": 1,
+   "near": "nya.</p>\n<h2>Pertanyaan yang sering diajukan</h2>\n<h3>Apa itu rhizobia?</h3>\n<p>Bradyrhizobium adalah kelompok bakteri tanah yang tumbuh lambat dan membentuk simbiosis dengan kacangan tropis seperti Pueraria dan Calopogonium. Di dalam bintil akar, bakteri ini menambat nitrogen ",
+   "note": false,
+   "rule": "n2-i16a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "memerlukan galur Bradyrhizobium yang kompatibel untuk"
+   ],
+   "n": 1,
+   "near": " dari udara menjadi bentuk yang dapat digunakan tanaman. Kacangan penutup tanah memerlukan galur Bradyrhizobium yang kompatibel untuk menambat nitrogen secara efektif.</p>\n<h3>Mengapa inokulasi lebih penting di ta",
+   "note": false,
+   "rule": "n2-i16b-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Hanya jika Bradyrhizobium yang kompatibel dan efektif sudah"
+   ],
+   "n": 1,
+   "near": "akah tanaman penutup tanah saya akan menambat nitrogen tanpa inokulasi?</h3>\n<p>Hanya jika Bradyrhizobium yang kompatibel dan efektif sudah ada di tanah dalam populasi yang berguna. Hal itu bisa terjadi di tempat kacang",
+   "note": false,
+   "rule": "n2-i20-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "mengapa Bradyrhizobium penting"
+   ],
+   "n": 1,
+   "near": "<h1>Inokulasi untuk tanah masam: mengapa Bradyrhizobium penting</h1>\n<p>Menginokulasi benih kacangan penutup tanah dengan rhizobia yang sesuai ",
+   "note": false,
+   "rule": "n2-ititle-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "summary_html",
+   "locale": "id",
+   "matched": [
+    "dengan Bradyrhizobium yang tepat adalah"
+   ],
+   "n": 1,
+   "near": "Menginokulasi benih kacangan penutup tanah dengan Bradyrhizobium yang tepat adalah hal yang mengubah benih menjadi tanaman penambat nitrogen, bukan sekadar satu l",
+   "note": false,
+   "rule": "n2-i4-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_title",
+   "locale": "id",
+   "matched": [
+    "mengapa Bradyrhizobium penting"
+   ],
+   "n": 1,
+   "near": "Inokulasi untuk tanah masam: mengapa Bradyrhizobium penting",
+   "note": false,
+   "rule": "n2-ititle-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_description",
+   "locale": "id",
+   "matched": [
+    "dengan Bradyrhizobium yang tepat penting"
+   ],
+   "n": 1,
+   "near": "Mengapa inokulasi benih kacangan penutup tanah dengan Bradyrhizobium yang tepat penting di tanah masam Filipina, dan cara melakukannya dengan benar.",
+   "note": false,
+   "rule": "n2-idesc-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-shaded-ph-plantations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "where faster annual covers fade after the canopy closes"
+   ],
+   "n": 1,
+   "near": "ical legume that keeps producing biomass and fixing nitrogen under heavy shade, where faster annual covers fade after the canopy closes. For Philippine estates running mature oil palm, rubber, or coconut, that shade",
+   "note": false,
+   "rule": "e3-cc-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-shaded-ph-plantations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "chosen over short-lived annual covers for"
+   ],
+   "n": 1,
+   "near": "t 1 to 1.5 t/ha of dry matter (Tropical Forages). That persistence is why it is chosen over short-lived annual covers for mature blocks.</p>\n<h3>Should I plant CC alone or in a mix?</h3>\n<p>For most Ph",
+   "note": false,
+   "rule": "e3-cc-b-en",
+   "type": "article"
+  },
+  {
+   "action": "by hand",
+   "handle": "calopogonium-caeruleum-shaded-ph-plantations",
+   "key": "summary_html",
+   "locale": "en",
+   "matched": [
+    "where faster annual covers fade after the canopy closes"
+   ],
+   "n": 1,
+   "near": "ical legume that keeps producing biomass and fixing nitrogen under heavy shade, where faster annual covers fade after the canopy closes.",
+   "note": false,
+   "rule": "e3-cc-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-shaded-ph-plantations",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "kung saan ang mas mabilis na taunang mga pantakip ay nawawala matapos magsara ang canopy"
+   ],
+   "n": 1,
+   "near": "y na gumagawa ng biomass at nagfi-fix ng nitrogen sa ilalim ng matinding lilim, kung saan ang mas mabilis na taunang mga pantakip ay nawawala matapos magsara ang canopy. Para sa mga plantasyon sa Pilipinas na may mature na oil palm, goma, o niyog, ",
+   "note": false,
+   "rule": "e3-cc-a-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-shaded-ph-plantations",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "kaysa sa mga maikli ang buhay na taunang pantakip para sa"
+   ],
+   "n": 1,
+   "near": "ical Forages). Ang pagiging matibay na iyon ang dahilan kung bakit ito pinipili kaysa sa mga maikli ang buhay na taunang pantakip para sa mga mature na bloke.</p>\n<h3>Dapat ko bang itanim ang CC nang mag-isa o sa isan",
+   "note": false,
+   "rule": "e3-cc-b-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-shaded-ph-plantations",
+   "key": "summary_html",
+   "locale": "fil",
+   "matched": [
+    "kung saan ang mas mabilis na taunang mga panakip ay nawawala matapos magsara ang canopy"
+   ],
+   "n": 1,
+   "near": "y na gumagawa ng biomass at nagfi-fix ng nitrogen sa ilalim ng matinding lilim, kung saan ang mas mabilis na taunang mga panakip ay nawawala matapos magsara ang canopy.",
+   "note": false,
+   "rule": "e3-cc-a2-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-shaded-ph-plantations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "donde las coberturas anuales más rápidas decaen después de que se cierra el dosel"
+   ],
+   "n": 1,
+   "near": "al perenne que sigue produciendo biomasa y fijando nitrógeno bajo sombra densa, donde las coberturas anuales más rápidas decaen después de que se cierra el dosel. Para las fincas filipinas con palma de aceite adulta, caucho o cocotero, esa t",
+   "note": false,
+   "rule": "e3-cc-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-shaded-ph-plantations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "en lugar de coberturas anuales de vida corta para"
+   ],
+   "n": 1,
+   "near": "teria seca (Tropical Forages). Esa persistencia es la razón por la que se elige en lugar de coberturas anuales de vida corta para los lotes adultos.</p>\n<h3>¿Debo sembrar CC sola o en mezcla?</h3>\n<p>Para la m",
+   "note": false,
+   "rule": "e3-cc-b-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-shaded-ph-plantations",
+   "key": "summary_html",
+   "locale": "es",
+   "matched": [
+    "donde las coberturas anuales más rápidas decaen después de que se cierra el dosel"
+   ],
+   "n": 1,
+   "near": "al perenne que sigue produciendo biomasa y fijando nitrógeno bajo sombra densa, donde las coberturas anuales más rápidas decaen después de que se cierra el dosel.",
+   "note": false,
+   "rule": "e3-cc-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-shaded-ph-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "tempat penutup tanah semusim yang lebih cepat memudar setelah tajuk menutup"
+   ],
+   "n": 1,
+   "near": " yang terus menghasilkan biomassa dan menambat nitrogen di bawah naungan berat, tempat penutup tanah semusim yang lebih cepat memudar setelah tajuk menutup. Bagi perkebunan Filipina yang mengelola kelapa sawit dewasa, karet, atau kelap",
+   "note": false,
+   "rule": "e3-cc-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-shaded-ph-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "daripada penutup tanah semusim yang berumur pendek untuk"
+   ],
+   "n": 1,
+   "near": "t/ha bahan kering (Tropical Forages). Daya tahan itulah yang membuatnya dipilih daripada penutup tanah semusim yang berumur pendek untuk blok dewasa.</p>\n<h3>Sebaiknya saya menanam CC secara tunggal atau dalam campur",
+   "note": false,
+   "rule": "e3-cc-b-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-shaded-ph-plantations",
+   "key": "summary_html",
+   "locale": "id",
+   "matched": [
+    "tempat penutup tanah semusim yang lebih cepat memudar setelah tajuk menutup"
+   ],
+   "n": 1,
+   "near": " yang terus menghasilkan biomassa dan menambat nitrogen di bawah naungan berat, tempat penutup tanah semusim yang lebih cepat memudar setelah tajuk menutup.",
+   "note": false,
+   "rule": "e3-cc-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "combines a fast establisher,"
+   ],
+   "n": 1,
+   "near": "r Philippine estates</h1>\n<p>A good cover-crop seed mix for a Philippine estate combines a fast establisher, a long-term nitrogen fixer, and a shade-tolerant species so the cover holds up ",
+   "note": false,
+   "rule": "e1-mix-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "It establishes vigorously, suppresses weeds"
+   ],
+   "n": 1,
+   "near": "ueraria javanica is the main nitrogen fixer and ground-cover legume of the mix. It establishes vigorously, suppresses weeds, and in one trial under young rubber in northeast Thailand accumulated approxim",
+   "note": false,
+   "rule": "e1-mix-b-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    " where you need quick cover, weight the mix toward the fast-establishing Pueraria."
+   ],
+   "n": 1,
+   "near": "ach species is then set on the quotation for your site. On a fresh, open replant where you need quick cover, weight the mix toward the fast-establishing Pueraria. Where the canopy will close soon or is already heavy, increase the shade-tolera",
+   "note": false,
+   "rule": "e1-mix-c-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Together they cover fast establishment,"
+   ],
+   "n": 1,
+   "near": "losing canopy, and Centrosema pubescens as an additional shade-tolerant legume. Together they cover fast establishment, long-term nitrogen fixation, and shade tolerance, which no single species does ",
+   "note": false,
+   "rule": "e1-mix-d-en",
+   "type": "article"
+  },
+  {
+   "action": "by hand",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "summary_html",
+   "locale": "en",
+   "matched": [
+    "combines a fast establisher,"
+   ],
+   "n": 1,
+   "near": "A good cover-crop seed mix for a Philippine estate combines a fast establisher, a long-term nitrogen fixer, and a shade-tolerant species so the cover holds up ",
+   "note": false,
+   "rule": "e1-mix-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "meta_description",
+   "locale": "fil",
+   "matched": [
+    "pagsamahin ang mabilis tumubo,"
+   ],
+   "n": 1,
+   "near": "Paano bumuo ng cover-crop seed mix para sa asyenda sa Pilipinas: pagsamahin ang mabilis tumubo, pangmatagalang nitrogen fixer at species na matibay sa lilim.",
+   "note": false,
+   "rule": "e1-mix-a3-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "isang mabilis na tagapag-ugat,"
+   ],
+   "n": 1,
+   "near": "husay na cover-crop seed mix para sa isang asyenda sa Pilipinas ay nagsasama ng isang mabilis na tagapag-ugat, isang pangmatagalang nitrogen fixer, at isang species na may kakayahang umangko",
+   "note": false,
+   "rule": "e1-mix-a-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Mabilis itong tumutubo, pumipigil sa mga damo"
+   ],
+   "n": 1,
+   "near": "a javanica ang pangunahing nitrogen fixer at legume na pantakip sa lupa ng mix. Mabilis itong tumutubo, pumipigil sa mga damo, at sa isang trial sa ilalim ng batang goma sa hilagang-silangang Thailand ay n",
+   "note": false,
+   "rule": "e1-mix-b-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    " kung saan kailangan mo ng mabilis na takip, timbangin ang mix patungo sa mabilis na tumut"
+   ],
+   "n": 1,
+   "near": "ng site ang dami ng bawat species. Sa isang sariwa at bukas na muling pagtatanim kung saan kailangan mo ng mabilis na takip, timbangin ang mix patungo sa mabilis na tumutubong Pueraria. Kung malapit nang magsara ang canopy o mabigat na ito, dagdagan ang bahagi ng C",
+   "note": false,
+   "rule": "e1-mix-c-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Sama-sama silang sumasakop sa mabilis na pagtatanim,"
+   ],
+   "n": 1,
+   "near": "arang canopy, at Centrosema pubescens bilang karagdagang shade-tolerant legume. Sama-sama silang sumasakop sa mabilis na pagtatanim, pangmatagalang pag-fix ng nitrogen, at pagiging tolerante sa lilim, na walang i",
+   "note": false,
+   "rule": "e1-mix-d-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "summary_html",
+   "locale": "fil",
+   "matched": [
+    "pinagsasama ang mabilis na tumutubo,"
+   ],
+   "n": 1,
+   "near": "Ang magandang halo ng buto ng cover-crop para sa isang asyenda sa Pilipinas ay pinagsasama ang mabilis na tumutubo, isang pangmatagalang nagfi-fix ng nitrogen, at isang species na matibay sa lili",
+   "note": false,
+   "rule": "e1-mix-a2-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "meta_description",
+   "locale": "es",
+   "matched": [
+    "una especie de establecimiento rápido,"
+   ],
+   "n": 1,
+   "near": "Cómo armar una mezcla de semillas de cobertura para una finca filipina: una especie de establecimiento rápido, una fijadora de nitrógeno y una de sombra.",
+   "note": false,
+   "rule": "e1-mix-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "summary_html",
+   "locale": "es",
+   "matched": [
+    "una especie de establecimiento rápido,"
+   ],
+   "n": 1,
+   "near": "ena mezcla de semillas de cultivos de cobertura para una finca filipina combina una especie de establecimiento rápido, una fijadora de nitrógeno de largo plazo y una especie tolerante a la sombra, p",
+   "note": false,
+   "rule": "e1-mix-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "una especie de establecimiento rápido,"
+   ],
+   "n": 1,
+   "near": "ena mezcla de semillas de cultivos de cobertura para una finca filipina combina una especie de establecimiento rápido, una fijadora de nitrógeno de largo plazo y una especie tolerante a la sombra, p",
+   "note": false,
+   "rule": "e1-mix-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Se establece con vigor, suprime las malezas"
+   ],
+   "n": 1,
+   "near": "incipal leguminosa fijadora de nitrógeno y de cobertura del suelo de la mezcla. Se establece con vigor, suprime las malezas y, en un ensayo bajo caucho joven en el noreste de Tailandia, acumuló aproximad",
+   "note": false,
+   "rule": "e1-mix-b-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " donde necesita cobertura rápida, incline la mezcla hacia Pueraria, de establecimiento ráp"
+   ],
+   "n": 1,
+   "near": " fija luego en la cotización para su sitio. En una renovación reciente y abierta donde necesita cobertura rápida, incline la mezcla hacia Pueraria, de establecimiento rápido. Donde el dosel cerrará pronto o ya es denso, aumente la proporción de Calopogon",
+   "note": false,
+   "rule": "e1-mix-c-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Juntas cubren el establecimiento rápido,"
+   ],
+   "n": 1,
+   "near": " cierra y Centrosema pubescens como leguminosa adicional tolerante a la sombra. Juntas cubren el establecimiento rápido, la fijación de nitrógeno de largo plazo y la tolerancia a la sombra, algo que n",
+   "note": false,
+   "rule": "e1-mix-d-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "meta_description",
+   "locale": "id",
+   "matched": [
+    "spesies cepat mapan, penambat"
+   ],
+   "n": 1,
+   "near": "ara menyusun campuran benih tanaman penutup tanah untuk perkebunan di Filipina: spesies cepat mapan, penambat nitrogen jangka panjang, dan tahan naungan.",
+   "note": false,
+   "rule": "e1-mix-a2-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "spesies yang cepat mapan,"
+   ],
+   "n": 1,
+   "near": "enih tanaman penutup tanah yang baik untuk perkebunan di Filipina menggabungkan spesies yang cepat mapan, penambat nitrogen jangka panjang, dan spesies tahan naungan agar penutup tanah ",
+   "note": false,
+   "rule": "e1-mix-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Spesies ini mapan dengan kuat, menekan gulma"
+   ],
+   "n": 1,
+   "near": "anica adalah kacangan penambat nitrogen dan penutup tanah utama dalam campuran. Spesies ini mapan dengan kuat, menekan gulma, dan dalam satu percobaan di bawah karet muda di timur laut Thailand mengakumul",
+   "note": false,
+   "rule": "e1-mix-b-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " tempat Anda memerlukan penutupan cepat, beratkan campuran ke arah Pueraria yang cepat map"
+   ],
+   "n": 1,
+   "near": " dalam penawaran untuk lokasi Anda. Pada lahan tanam ulang yang baru dan terbuka tempat Anda memerlukan penutupan cepat, beratkan campuran ke arah Pueraria yang cepat mapan. Di tempat tajuk akan segera menutup atau sudah rapat, tingkatkan porsi Calopogo",
+   "note": false,
+   "rule": "e1-mix-c-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Bersama-sama ketiganya mencakup pemapanan yang cepat,"
+   ],
+   "n": 1,
+   "near": "dang menutup, dan Centrosema pubescens sebagai kacangan tahan naungan tambahan. Bersama-sama ketiganya mencakup pemapanan yang cepat, penambatan nitrogen jangka panjang, dan ketahanan terhadap naungan, yang tidak ",
+   "note": false,
+   "rule": "e1-mix-d-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "summary_html",
+   "locale": "id",
+   "matched": [
+    "spesies yang cepat mapan,"
+   ],
+   "n": 1,
+   "near": "enih tanaman penutup tanah yang baik untuk perkebunan di Filipina menggabungkan spesies yang cepat mapan, penambat nitrogen jangka panjang, dan spesies tahan naungan agar penutup tanah ",
+   "note": false,
+   "rule": "e1-mix-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-shade-tolerant-ph",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "better than the fast annual covers"
+   ],
+   "n": 1,
+   "near": "ng after one season, and it tolerates the lower light under a developing canopy better than the fast annual covers. As a legume in symbiosis with rhizobia, it fixes atmospheric nitrogen and feed",
+   "note": false,
+   "rule": "c4-cp-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-shade-tolerant-ph",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "where fast annual covers fade"
+   ],
+   "n": 1,
+   "near": "</h3>\n<p>Centro has good shade tolerance and persists under a developing canopy where fast annual covers fade, which is why it is used as a long-term understorey legume. PROSEA rates its pe",
+   "note": false,
+   "rule": "c4-cp-b-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-shade-tolerant-ph",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "kaysa sa mabilis na taunang covers"
+   ],
+   "n": 1,
+   "near": "mas tinatanggap nito ang mababang liwanag sa ilalim ng isang umuunlad na canopy kaysa sa mabilis na taunang covers. Bilang isang legume na may symbiosis sa rhizobia, fini-fix nito ang atmospheri",
+   "note": false,
+   "rule": "c4-cp-a-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-shade-tolerant-ph",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "kung saan kumukupas ang mabilis na taunang covers"
+   ],
+   "n": 1,
+   "near": "ay na pagpapaubaya sa lilim at nananatili sa ilalim ng isang umuunlad na canopy kung saan kumukupas ang mabilis na taunang covers, kaya't ginagamit ito bilang isang pangmatagalang understorey legume. Ayon sa P",
+   "note": false,
+   "rule": "c4-cp-b-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-shade-tolerant-ph",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "mejor que las coberturas anuales rápidas"
+   ],
+   "n": 1,
+   "near": "cer después de una temporada, y tolera la menor luz bajo un dosel en desarrollo mejor que las coberturas anuales rápidas. Como leguminosa en simbiosis con rizobios, fija nitrógeno atmosférico y lo va ",
+   "note": false,
+   "rule": "c4-cp-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-shade-tolerant-ph",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "donde las coberturas anuales rápidas decaen"
+   ],
+   "n": 1,
+   "near": "entro tiene buena tolerancia a la sombra y persiste bajo un dosel en desarrollo donde las coberturas anuales rápidas decaen, razón por la cual se usa como leguminosa de sotobosque de largo plazo. PROSEA ",
+   "note": false,
+   "rule": "c4-cp-b-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-shade-tolerant-ph",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "dibandingkan penutup tanah semusim yang cepat"
+   ],
+   "n": 1,
+   "near": "m, dan lebih tahan terhadap cahaya rendah di bawah tajuk yang sedang berkembang dibandingkan penutup tanah semusim yang cepat. Sebagai kacangan yang bersimbiosis dengan rhizobia, sentro menambat nitrogen a",
+   "note": false,
+   "rule": "c4-cp-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-shade-tolerant-ph",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "ketika penutup tanah semusim yang cepat memudar"
+   ],
+   "n": 1,
+   "near": " ketahanan naungan yang baik dan bertahan di bawah tajuk yang sedang berkembang ketika penutup tanah semusim yang cepat memudar, dan itulah sebabnya sentro digunakan sebagai kacangan tumbuhan bawah jangka pa",
+   "note": false,
+   "rule": "c4-cp-b-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "salt-sloping-land-cover-crops-uplands",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "covers open ground quickly, and in one trial"
+   ],
+   "n": 1,
+   "near": " nitrogen the upland crop can use. Pueraria javanica (Neustanthus phaseoloides) covers open ground quickly, and in one trial under young rubber in northeast Thailand it accumulated approximately 250 kg N ",
+   "note": false,
+   "rule": "e1-salt-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "salt-sloping-land-cover-crops-uplands",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "ay mabilis na sumasakop sa bukas na lupa, at"
+   ],
+   "n": 1,
+   "near": "itin ng pananim sa kabundukan. Ang Pueraria javanica (Neustanthus phaseoloides) ay mabilis na sumasakop sa bukas na lupa, at sa isang trial sa ilalim ng batang goma sa hilagang-silangang Thailand ay nakai",
+   "note": false,
+   "rule": "e1-salt-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "salt-sloping-land-cover-crops-uplands",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "cubre rápido el terreno abierto y, en un ensayo bajo caucho joven en el noreste de Tailand"
+   ],
+   "n": 1,
+   "near": "de tierras altas puede aprovechar. Pueraria javanica (Neustanthus phaseoloides) cubre rápido el terreno abierto y, en un ensayo bajo caucho joven en el noreste de Tailandia, acumuló cerca de 250 kg N por hectárea por año en la biomasa aérea (Clermont-Dauphin et al. 2016), y",
+   "note": false,
+   "rule": "e1-salt-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "salt-sloping-land-cover-crops-uplands",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "cepat menutup lahan terbuka, dan"
+   ],
+   "n": 1,
+   "near": "manfaatkan tanaman dataran tinggi. Pueraria javanica (Neustanthus phaseoloides) cepat menutup lahan terbuka, dan dalam satu percobaan di bawah karet muda di timur laut Thailand mengakumulasi s",
+   "note": false,
+   "rule": "e1-salt-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Fast-growing, trailing to twining annual/short-lived perennial legume."
+   ],
+   "n": 1,
+   "near": "eau of Plant Industry (BPI).\n</div>\n\n<p><strong>PLANT CHARACTER</strong></p>\n<p>Fast-growing, trailing to twining annual/short-lived perennial legume. Forms a dense ground cover in the inter-rows of young rubber, coconut, and bana",
+   "note": false,
+   "rule": "e2-pj-habit-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Vigorous establishment under full sun and moderate shade."
+   ],
+   "n": 1,
+   "near": "es cover crop comparison</a>.</p>\n<p> </p>\n<p><strong>GROWTH HABIT</strong><br>\nVigorous establishment under full sun and moderate shade. PROSEA 11 (1997) describes <em>Pueraria phaseoloides</em> reaching <strong>60 t",
+   "note": false,
+   "rule": "e1-pj-growth-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Mabilis lumaking legume na gumagapang hanggang pumupulupot, taunan o panandaliang perennia"
+   ],
+   "n": 1,
+   "near": "mga export consignment.\n</div>\n\n<p><strong>KATANGIAN NG HALAMAN</strong></p>\n<p>Mabilis lumaking legume na gumagapang hanggang pumupulupot, taunan o panandaliang perennial. Bumubuo ng siksik na ground cover sa pagitan ng mga hanay ng batang goma, niyog",
+   "note": false,
+   "rule": "e2-pj-habit-fil",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Malakas ang pagtatatag sa ilalim ng buong sikat ng araw at katamtamang lilim."
+   ],
+   "n": 1,
+   "near": "ecies ng cover crop</a>.</p>\n<p> </p>\n<p><strong>PARAAN NG PAGLAKI</strong><br>\nMalakas ang pagtatatag sa ilalim ng buong sikat ng araw at katamtamang lilim. Inilalarawan ng PROSEA 11 (1997) na umaabot ang <em>Pueraria phaseoloides</em> ",
+   "note": false,
+   "rule": "e1-pj-growth-fil",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Leguminosa anual o perenne de vida corta, de crecimiento rápido, rastrera a voluble."
+   ],
+   "n": 1,
+   "near": "Industry, BPI).\n</div>\n\n<p><strong>CARACTERÍSTICAS DE LA PLANTA</strong></p>\n<p>Leguminosa anual o perenne de vida corta, de crecimiento rápido, rastrera a voluble. Forma una cobertura densa del suelo en las entrelíneas de plantaciones jóvenes ",
+   "note": false,
+   "rule": "e2-pj-habit-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Establecimiento vigoroso a pleno sol y con sombra moderada."
+   ],
+   "n": 1,
+   "near": "os de cobertura</a>.</p>\n<p> </p>\n<p><strong>HÁBITO DE CRECIMIENTO</strong><br>\nEstablecimiento vigoroso a pleno sol y con sombra moderada. PROSEA 11 (1997) describe que <em>Pueraria phaseoloides</em> alcanza <strong>de",
+   "note": false,
+   "rule": "e1-pj-growth-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kacangan semusim atau menahun berumur pendek yang cepat tumbuh, menjalar hingga membelit."
+   ],
+   "n": 1,
+   "near": "au of Plant Industry (BPI).\n</div>\n\n<p><strong>KARAKTER TANAMAN</strong></p>\n<p>Kacangan semusim atau menahun berumur pendek yang cepat tumbuh, menjalar hingga membelit. Membentuk penutupan tanah yang rapat di gawangan tanaman karet, kelapa dan pisa",
+   "note": false,
+   "rule": "e2-pj-habit-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Tumbuh kuat di bawah sinar matahari penuh dan naungan sedang."
+   ],
+   "n": 1,
+   "near": "n penutup tanah</a> kami.</p>\n<p> </p>\n<p><strong>KEBIASAAN TUMBUH</strong><br>\nTumbuh kuat di bawah sinar matahari penuh dan naungan sedang. PROSEA 11 (1997) menyebutkan <em>Pueraria phaseoloides</em> mencapai <strong>60",
+   "note": false,
+   "rule": "e1-pj-growth-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "coconet",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Sow the seed before you lay the net, or through the mesh straight after."
+   ],
+   "n": 1,
+   "near": " soil on their own, so the vegetation has to go in at the same time as the net. Sow the seed before you lay the net, or through the mesh straight after.</p>\n<p>Our five legume cover crops, <a href=\"/products/pueraria-javanica-pj\">Pu",
+   "note": false,
+   "rule": "s4-a-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "coconet",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "then sow the seed."
+   ],
+   "n": 1,
+   "near": " loosen the surface.</li>\n<li>Spread topsoil or compost where the soil is poor, then sow the seed.</li>\n<li>Anchor the top edge of the roll in a trench along the crest and backfi",
+   "note": false,
+   "rule": "s4-b-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "coconet",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Ihasik ang buto bago ilatag ang lambat, o sa pagitan ng mga butas nito pagkatapos mismo."
+   ],
+   "n": 1,
+   "near": "n ang lupa, kaya kailangang itanim ang halaman kasabay ng paglalatag ng lambat. Ihasik ang buto bago ilatag ang lambat, o sa pagitan ng mga butas nito pagkatapos mismo.</p>\n<p>Ang aming limang legume cover crop, <a href=\"/fil/products/pueraria-java",
+   "note": false,
+   "rule": "s4-a-fil",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "coconet",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "saka ihasik ang buto."
+   ],
+   "n": 1,
+   "near": "uwagin ang ibabaw.</li>\n<li>Maglagay ng topsoil o compost kung mahina ang lupa, saka ihasik ang buto.</li>\n<li>Ibaon ang itaas na gilid ng rolyo sa isang kanal sa tuktok ng dalisdis",
+   "note": false,
+   "rule": "s4-b-fil",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "coconet",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Siembre la semilla antes de tender la red, o a través de la malla inmediatamente después."
+   ],
+   "n": 1,
+   "near": " sí solas, por lo que la vegetación debe instalarse al mismo tiempo que la red. Siembre la semilla antes de tender la red, o a través de la malla inmediatamente después.</p>\n<p>Nuestras cinco leguminosas de cobertura, <a href=\"/es/products/pueraria-",
+   "note": false,
+   "rule": "s4-a-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "coconet",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "y luego siembre la semilla."
+   ],
+   "n": 1,
+   "near": "superficie.</li>\n<li>Extienda tierra vegetal o compost donde el suelo sea pobre y luego siembre la semilla.</li>\n<li>Ancle el borde superior del rollo en una zanja a lo largo de la corona",
+   "note": false,
+   "rule": "s4-b-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "coconet",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Tanam benih sebelum jaring dihamparkan, atau melalui lubang jaring segera sesudahnya."
+   ],
+   "n": 1,
+   "near": "ah sendiri, sehingga vegetasi harus ditanam bersamaan dengan pemasangan jaring. Tanam benih sebelum jaring dihamparkan, atau melalui lubang jaring segera sesudahnya.</p>\n<p>Lima kacangan penutup tanah kami, <a href=\"/id/products/pueraria-javanic",
+   "note": false,
+   "rule": "s4-a-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "coconet",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "lalu tanam benihnya."
+   ],
+   "n": 1,
+   "near": "nya.</li>\n<li>Hamparkan tanah pucuk atau kompos di tempat yang tanahnya miskin, lalu tanam benihnya.</li>\n<li>Angkurkan tepi atas gulungan di dalam parit sepanjang puncak lereng, l",
+   "note": false,
+   "rule": "s4-b-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "PJ establishes faster (PROSEA 11"
+   ],
+   "n": 2,
+   "near": " Pueraria javanica and Mucuna bracteata?</p>\n<p style=\"margin: 0; color: #333;\">PJ establishes faster (PROSEA 11 describes 60 to 70% cover about 4 months after sowing and 90 to 100% at about 8",
+   "note": false,
+   "rule": "e1-coll-en",
+   "type": "collection"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Mas mabilis maitatag ang PJ (inilalarawan"
+   ],
+   "n": 2,
+   "near": " Pueraria javanica at Mucuna bracteata?</p>\n\n<p style=\"margin: 0; color: #333;\">Mas mabilis maitatag ang PJ (inilalarawan ng PROSEA 11 ang 60 hanggang 70% na cover mga 4 na buwan matapos ihasik at 90 h",
+   "note": false,
+   "rule": "e1-coll-fil",
+   "type": "collection"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "PJ se establece más rápido (PROSEA"
+   ],
+   "n": 2,
+   "near": "re Pueraria javanica y Mucuna bracteata?</p>\n<p style=\"margin: 0; color: #333;\">PJ se establece más rápido (PROSEA 11 describe una cobertura del 60 al 70% unos 4 meses después de la siembra y de",
+   "note": false,
+   "rule": "e1-coll-es",
+   "type": "collection"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "PJ lebih cepat mapan (PROSEA"
+   ],
+   "n": 2,
+   "near": " Pueraria javanica dan Mucuna bracteata?</p>\n<p style=\"margin: 0; color: #333;\">PJ lebih cepat mapan (PROSEA 11 menyebutkan penutupan 60 sampai 70% sekitar 4 bulan setelah tanam dan 90 sam",
+   "note": false,
+   "rule": "e1-coll-id",
+   "type": "collection"
+  }
+ ],
+ "saved": 117,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "kudzu",
+ "tally": {
+  "c4-cp-a-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c4-cp-a-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c4-cp-a-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c4-cp-a-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c4-cp-b-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c4-cp-b-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c4-cp-b-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c4-cp-b-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-banana-a-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-banana-a-es | es | page | change": {
+   "matches": 3,
+   "records": 1
+  },
+  "e1-banana-a-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-banana-a-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-banana-b-en | en | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "e1-banana-b-fil | fil | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "e1-banana-b-id | id | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "e1-buy-a-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-buy-a-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-buy-a-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-buy-a-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-buy-b-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-buy-b-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-buy-b-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-buy-b-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-cacao-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-cacao-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-cacao-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-cacao-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-coco-a-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-coco-a-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-coco-a-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-coco-a-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-coco-b-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-coco-b-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-coco-b-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-coco-b-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-coco-c-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-coco-c-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-coco-c-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-coco-c-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-coll-en | en | collection | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "e1-coll-es | es | collection | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "e1-coll-fil | fil | collection | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "e1-coll-id | id | collection | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "e1-davao-en | en | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "e1-davao-es | es | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "e1-davao-fil | fil | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "e1-davao-id | id | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "e1-erosion-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-erosion-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-erosion-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-erosion-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-five-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-five-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-five-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-five-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-mix-a-en | en | article | by hand": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-mix-a-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-mix-a-es | es | article | change": {
+   "matches": 3,
+   "records": 3
+  },
+  "e1-mix-a-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-mix-a-id | id | article | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "e1-mix-a2-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-mix-a2-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-mix-a3-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-mix-b-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-mix-b-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-mix-b-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-mix-b-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-mix-c-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-mix-c-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-mix-c-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-mix-c-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-mix-d-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-mix-d-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-mix-d-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-mix-d-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-oilpalm-en | en | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "e1-oilpalm-es | es | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "e1-oilpalm-fil | fil | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "e1-oilpalm-id | id | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "e1-pj-growth-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-pj-growth-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-pj-growth-fil | fil | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-pj-growth-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-rubber-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-rubber-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-rubber-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-rubber-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-salt-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-salt-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-salt-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-salt-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-three-a-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-three-a-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-three-a-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-three-a-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-three-b-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-three-b-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-three-b-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-three-b-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e2-pj-habit-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e2-pj-habit-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e2-pj-habit-fil | fil | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e2-pj-habit-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e3-cc-a-en | en | article | by hand": {
+   "matches": 1,
+   "records": 1
+  },
+  "e3-cc-a-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e3-cc-a-es | es | article | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "e3-cc-a-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e3-cc-a-id | id | article | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "e3-cc-a2-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e3-cc-b-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e3-cc-b-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e3-cc-b-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e3-cc-b-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-101-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-101-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-101-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-101-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-hub-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-hub-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-hub-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-hub-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i11-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i11-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i11-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i11-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i15-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i15-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i15-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i15-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i16a-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i16a-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i16a-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i16a-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i16b-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i16b-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i16b-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i16b-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i20-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i20-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i20-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i20-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i4-en | en | article | by hand": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i4-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i4-es | es | article | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "n2-i4-fil | fil | article | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "n2-i4-id | id | article | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "n2-i6-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i6-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i6-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i6-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i7-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i7-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i7-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i7-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i8-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i8-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i8-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i8-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i9-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i9-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i9-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-i9-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-idesc-en | en | article | by hand": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-idesc-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-idesc-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-idesc-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-ititle-en | en | article | by hand": {
+   "matches": 2,
+   "records": 2
+  },
+  "n2-ititle-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-ititle-es | es | article | change": {
+   "matches": 3,
+   "records": 3
+  },
+  "n2-ititle-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-ititle-id | id | article | change": {
+   "matches": 3,
+   "records": 3
+  },
+  "n2-ititle2-fil | fil | article | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "n2-nfix-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-nfix-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-nfix-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-nfix-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-pair-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-pair-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-pair-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-pair-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-pjg-a-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-pjg-a-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-pjg-a-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-pjg-a-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-pjg-b-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-pjg-b-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-pjg-b-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-pjg-b-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-start-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-start-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-start-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-start-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-supply-en | en | article | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "n2-supply-es | es | article | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "n2-supply-fil | fil | article | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "n2-supply-id | id | article | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "s4-a-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s4-a-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s4-a-fil | fil | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s4-a-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s4-b-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s4-b-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s4-b-fil | fil | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s4-b-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
