@@ -1,7 +1,7 @@
 {
  "store": "kudzu",
- "active": true,
- "apply": true,
+ "active": false,
+ "apply": false,
  "languages": [
   "fil",
   "es",
@@ -297,5 +297,5 @@
    ]
   }
  ],
- "status": "Dry run only. Waits for the article and translation scopes; switch active on to run."
+ "status": "Applied in all four languages on 4 Dec 2026 UTC; switched off."
 }
