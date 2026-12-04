@@ -3,7 +3,64 @@
  "errors": [],
  "mode": "dry",
  "patch": "cs-000-probe",
- "rows": [],
+ "rows": [
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Up to 250</div>\n    <div class=\"crs-tag\">kg N/ha/yr accumulated in aboveground biomass</d"
+   ],
+   "n": 1,
+   "near": "2.03 2.04 7.36.02 11.9-4.5z\"></path></svg>\n    <div class=\"crs-num crs-num--xs\">Up to 250</div>\n    <div class=\"crs-tag\">kg N/ha/yr accumulated in aboveground biomass</div>\n    <div class=\"crs-ctx\">Measured in one four-year rubber-intercrop trial in",
+   "note": false,
+   "rule": "probe-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Sehingga 250</div>\n    <div class=\"crs-tag\">kg N/ha/tahun terkumpul dalam biojisim atas ta"
+   ],
+   "n": 1,
+   "near": "2.03 2.04 7.36.02 11.9-4.5z\"></path></svg>\n    <div class=\"crs-num crs-num--xs\">Sehingga 250</div>\n    <div class=\"crs-tag\">kg N/ha/tahun terkumpul dalam biojisim atas tanah</div>\n    <div class=\"crs-ctx\">Diukur dalam satu percubaan tanaman selingan ge",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Hingga 250</div>\n    <div class=\"crs-tag\">kg N/ha/tahun terakumulasi dalam biomassa di ata"
+   ],
+   "n": 1,
+   "near": "2.03 2.04 7.36.02 11.9-4.5z\"></path></svg>\n    <div class=\"crs-num crs-num--xs\">Hingga 250</div>\n    <div class=\"crs-tag\">kg N/ha/tahun terakumulasi dalam biomassa di atas tanah</div>\n    <div class=\"crs-ctx\">Diukur dalam satu uji tumpang sari karet ",
+   "note": false,
+   "rule": "probe-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Hasta 250</div>\n    <div class=\"crs-tag\">kg N/ha/año acumulados en la biomasa aérea</div>"
+   ],
+   "n": 1,
+   "near": "2.03 2.04 7.36.02 11.9-4.5z\"></path></svg>\n    <div class=\"crs-num crs-num--xs\">Hasta 250</div>\n    <div class=\"crs-tag\">kg N/ha/año acumulados en la biomasa aérea</div>\n    <div class=\"crs-ctx\">Medido en un ensayo de cuatro años con caucho intercal",
+   "note": false,
+   "rule": "probe-es",
+   "type": "product"
+  }
+ ],
  "saved": 0,
  "scopes": [
   "write_content",
@@ -13,5 +70,22 @@
  ],
  "skipped": [],
  "store": "chemiseed",
- "tally": {}
+ "tally": {
+  "probe-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "probe-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "probe-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "probe-ms | ms | product | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
 }
