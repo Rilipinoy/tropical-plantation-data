@@ -1,6 +1,6 @@
 {
  "store": "chemiseed",
- "active": false,
+ "active": true,
  "apply": false,
  "languages": [
   "ms",
@@ -11,7 +11,7 @@
   {
    "id": "probe-en",
    "locale": "en",
-   "find": "15[.,]7",
+   "find": ".{200}15[.,]7 (?:percent|peratus|persen|por ciento).{260}",
    "put": "\\g<0>",
    "types": [
     "article"
@@ -23,7 +23,7 @@
   {
    "id": "probe-ms",
    "locale": "ms",
-   "find": "15[.,]7",
+   "find": ".{200}15[.,]7 (?:percent|peratus|persen|por ciento).{260}",
    "put": "\\g<0>",
    "types": [
     "article"
@@ -35,7 +35,7 @@
   {
    "id": "probe-id",
    "locale": "id",
-   "find": "15[.,]7",
+   "find": ".{200}15[.,]7 (?:percent|peratus|persen|por ciento).{260}",
    "put": "\\g<0>",
    "types": [
     "article"
@@ -47,7 +47,7 @@
   {
    "id": "probe-es",
    "locale": "es",
-   "find": "15[.,]7",
+   "find": ".{200}15[.,]7 (?:percent|peratus|persen|por ciento).{260}",
    "put": "\\g<0>",
    "types": [
     "article"
@@ -56,6 +56,5 @@
     "legume-green-manure-before-rice-rotation"
    ]
   }
- ],
- "status": "Applied on Chemiseed (en, ms, id, es) on 4 Dec 2026 UTC; switched off."
+ ]
 }
