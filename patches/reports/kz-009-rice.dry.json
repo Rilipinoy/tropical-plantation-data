@@ -568,6 +568,34 @@
    "action": "change",
    "handle": "soil-biology-philippine-rice",
    "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "found rice yields after a legume averaged 15.7% higher than without one, with a median of "
+   ],
+   "n": 1,
+   "near": "an paddy rice. For rice itself, a global meta-analysis of legume-rice rotations found rice yields after a legume averaged 15.7% higher than without one, with a median of 8.8% (Yao et al. 2025). Neither result is a promise for a particular paddy, which is why the trial belo",
+   "note": false,
+   "rule": "r1-biot-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soil-biology-philippine-rice",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "kaysa kung wala nito, at 8.8% ang median (Yao et al. 2025)."
+   ],
+   "n": 1,
+   "near": "on na sa karaniwan ay 15.7% na mas mataas ang ani ng palay pagkatapos ng legume kaysa kung wala nito, at 8.8% ang median (Yao et al. 2025). Hindi pangako ang alinman sa mga resultang ito para sa iisang palayan, kaya mah",
+   "note": false,
+   "rule": "r1-biot-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soil-biology-philippine-rice",
+   "key": "body_html",
    "locale": "es",
    "matched": [
     "que sin ella, con una mediana de 8,8% (Yao et al. 2025)."
@@ -750,6 +778,20 @@
    "action": "change",
    "handle": "rice-after-legume-rotation-philippines",
    "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "found rice yields after a legume averaged 15.7% higher than in rotations without one, with"
+   ],
+   "n": 1,
+   "near": "-rice rotations (1,483 paired comparisons from 96 publications in 17 countries) found rice yields after a legume averaged 15.7% higher than in rotations without one, with a median of 8.8% (Yao et al. 2025). That is an average across many sites and systems, not a promise for any one farm.</p>\n\n  <p>Not all of the nitrogen in a legume <a href=\"/collections/cover-crop-",
+   "note": false,
+   "rule": "r1-a2-8t-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
    "locale": "fil",
    "matched": [
     ", tulad ng <a href=\"/fil/products/pueraria-javanica-pj\">Pueraria javanica (PJ)</a>, ay mak"
@@ -842,6 +884,20 @@
    "near": "maihambing ka.</p>\n\n  <h3>Ekonomiya at Panganib</h3>\n\n  <p>May kaukulang gastos ang buto ng legume (PJ), ang SoilBoost EA, at ang paggawa para sa pagsasama ng mulch sa lupa; <a href=\"/",
    "note": false,
    "rule": "r3-a2-23-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "kaysa sa mga rotasyong walang legume, at 8.8% ang median (Yao et al. 2025). Average ito mu"
+   ],
+   "n": 1,
+   "near": "a) na sa karaniwan ay 15.7% na mas mataas ang ani ng palay pagkatapos ng legume kaysa sa mga rotasyong walang legume, at 8.8% ang median (Yao et al. 2025). Average ito mula sa maraming lugar at sistema, hindi pangako para sa iisang sakahan.</p>\n\n  <p>Hindi lahat ng nitrogen sa isang legume <a href=\"/fil/collections/cov",
+   "note": false,
+   "rule": "r1-a2-8t-fil",
    "type": "article"
   },
   {
@@ -1407,6 +1463,20 @@
   {
    "action": "change",
    "handle": "legume-before-rice-ph-paddy",
+   "key": "summary_html",
+   "locale": "es",
+   "matched": [
+    "Una leguminosa antes del arroz elevó el rendimiento del arroz siguiente en alrededor de un"
+   ],
+   "n": 1,
+   "near": "Una leguminosa antes del arroz elevó el rendimiento del arroz siguiente en alrededor de un 15,7 por ciento en promedio en un metaanálisis global. Cómo integrarla en una rotación de arrozal en Filipinas.",
+   "note": false,
+   "rule": "r1-a1-sum-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
    "key": "meta_title",
    "locale": "es",
    "matched": [
@@ -1514,6 +1584,20 @@
    "near": "sa bera atau di luar musim sebelum padi, tumbuhkan untuk menghasilkan biomassa, lalu benamkan sebagai pupuk hijau sebelum pindah tanam. Urutan praktisnya adalah: tanam kacangan pupuk hijau yang sesuai pada jeda sebe",
    "note": false,
    "rule": "r2-a1-12-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "summary_html",
+   "locale": "id",
+   "matched": [
+    "Kacangan sebelum padi menaikkan hasil padi berikutnya sekitar 15,7 persen secara rata-rata"
+   ],
+   "n": 1,
+   "near": "Kacangan sebelum padi menaikkan hasil padi berikutnya sekitar 15,7 persen secara rata-rata dalam sebuah meta-analisis global. Cara memasukkannya ke dalam rotasi sawah di Filipina.",
+   "note": false,
+   "rule": "r1-a1-sum-id",
    "type": "article"
   },
   {
@@ -1627,6 +1711,14 @@
    "matches": 1,
    "records": 1
   },
+  "r1-a1-sum-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r1-a1-sum-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
   "r1-a1-title-en | en | article | by hand": {
    "matches": 2,
    "records": 2
@@ -1655,11 +1747,27 @@
    "matches": 1,
    "records": 1
   },
+  "r1-a2-8t-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r1-a2-8t-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
   "r1-bio-es | es | article | change": {
    "matches": 1,
    "records": 1
   },
   "r1-bio-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r1-biot-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r1-biot-fil | fil | article | change": {
    "matches": 1,
    "records": 1
   },
