@@ -1,0 +1,1508 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es"
+ ],
+ "rules": [
+  {
+   "id": "q8-a-en",
+   "locale": "en",
+   "find": "(?:<em>)?Stylosanthes\\s+guianensis(?:</em>)?\\s+obtained\\s+the\\s+most\\s+nitrogen\\s+from\\s+fixation,\\s+while\\s+(kudzu\\s+\\((?:<em>)?Pueraria\\s+phaseoloides(?:</em>)?\\))\\s+had\\s+a\\s+more\\s+limited\\s+capacity",
+   "put": "\\g<1> had a more limited capacity to obtain nitrogen from fixation than the best of them",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-latin-america-oil-palm",
+    "cover-crops-green-manure-brazil"
+   ]
+  },
+  {
+   "id": "q8-a-ms",
+   "locale": "ms",
+   "find": "(?:<em>)?Stylosanthes\\s+guianensis(?:</em>)?\\s+memperoleh\\s+nitrogen\\s+paling\\s+banyak\\s+daripada\\s+pengikatan,\\s+manakala\\s+(kudzu\\s+\\((?:<em>)?Pueraria\\s+phaseoloides(?:</em>)?\\))\\s+mempunyai\\s+keupayaan\\s+yang\\s+lebih\\s+terhad",
+   "put": "\\g<1> mempunyai keupayaan yang lebih terhad untuk memperoleh nitrogen daripada pengikatan berbanding spesies yang terbaik",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-latin-america-oil-palm",
+    "cover-crops-green-manure-brazil"
+   ]
+  },
+  {
+   "id": "q8-a-id",
+   "locale": "id",
+   "find": "(?:<em>)?Stylosanthes\\s+guianensis(?:</em>)?\\s+memperoleh\\s+nitrogen\\s+terbanyak\\s+dari\\s+penambatan,\\s+sedangkan\\s+(kudzu\\s+\\((?:<em>)?Pueraria\\s+phaseoloides(?:</em>)?\\))\\s+kemampuannya\\s+lebih\\s+terbatas",
+   "put": "\\g<1> kemampuannya lebih terbatas dalam memperoleh nitrogen dari penambatan dibandingkan spesies terbaik",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-latin-america-oil-palm",
+    "cover-crops-green-manure-brazil"
+   ]
+  },
+  {
+   "id": "q8-a-es",
+   "locale": "es",
+   "find": "(?:<em>)?Stylosanthes\\s+guianensis(?:</em>)?\\s+obtuvo\\s+la\\s+mayor\\s+cantidad\\s+de\\s+nitrógeno\\s+de\\s+la\\s+fijación,\\s+mientras\\s+que\\s+el\\s+(kudzu\\s+\\((?:<em>)?Pueraria\\s+phaseoloides(?:</em>)?\\))\\s+tuvo\\s+una\\s+capacidad\\s+más\\s+limitada",
+   "put": "el \\g<1> tuvo una capacidad más limitada para obtener nitrógeno de la fijación que la mejor de ellas",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-latin-america-oil-palm",
+    "cover-crops-green-manure-brazil"
+   ]
+  },
+  {
+   "id": "q8-b-en",
+   "locale": "en",
+   "find": "\\s+\\((?:<em>)?Stylosanthes\\s+capitata(?:</em>)?,\\s+(?:<em>)?Centrosema\\s+acutifolium(?:</em>)?,?\\s+(?:and|dan|y)\\s+(?:<em>)?Arachis\\s+pintoi(?:</em>)?\\)",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-colombia-oil-palm"
+   ]
+  },
+  {
+   "id": "q8-b-ms",
+   "locale": "ms",
+   "find": "\\s+\\((?:<em>)?Stylosanthes\\s+capitata(?:</em>)?,\\s+(?:<em>)?Centrosema\\s+acutifolium(?:</em>)?,?\\s+(?:and|dan|y)\\s+(?:<em>)?Arachis\\s+pintoi(?:</em>)?\\)",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-colombia-oil-palm"
+   ]
+  },
+  {
+   "id": "q8-b-id",
+   "locale": "id",
+   "find": "\\s+\\((?:<em>)?Stylosanthes\\s+capitata(?:</em>)?,\\s+(?:<em>)?Centrosema\\s+acutifolium(?:</em>)?,?\\s+(?:and|dan|y)\\s+(?:<em>)?Arachis\\s+pintoi(?:</em>)?\\)",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-colombia-oil-palm"
+   ]
+  },
+  {
+   "id": "q8-b-es",
+   "locale": "es",
+   "find": "\\s+\\((?:<em>)?Stylosanthes\\s+capitata(?:</em>)?,\\s+(?:<em>)?Centrosema\\s+acutifolium(?:</em>)?,?\\s+(?:and|dan|y)\\s+(?:<em>)?Arachis\\s+pintoi(?:</em>)?\\)",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-colombia-oil-palm"
+   ]
+  },
+  {
+   "id": "s5-cm-a-en",
+   "locale": "en",
+   "find": "Scarification\\s+may\\s+improve\\s+germination\\s+uniformity\\.",
+   "put": "Buyers do not need to scarify seed we supply; soak the seed in warm water before sowing.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cm"
+   ]
+  },
+  {
+   "id": "s5-cm-a-ms",
+   "locale": "ms",
+   "find": "Skarifikasi\\s+boleh\\s+meningkatkan\\s+keseragaman\\s+percambahan\\.",
+   "put": "Pembeli tidak perlu menskarifikasi biji benih yang kami bekalkan; rendam biji benih dalam air suam sebelum menyemai.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cm"
+   ]
+  },
+  {
+   "id": "s5-cm-a-id",
+   "locale": "id",
+   "find": "Skarifikasi\\s+dapat\\s+meningkatkan\\s+keseragaman\\s+perkecambahan\\.",
+   "put": "Pembeli tidak perlu melakukan skarifikasi pada benih yang kami pasok; rendam benih dalam air hangat sebelum ditanam.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cm"
+   ]
+  },
+  {
+   "id": "s5-cm-b-en",
+   "locale": "en",
+   "find": "Mechanical\\s+or\\s+acid\\s+scarification\\s+helps\\s+overcome\\s+hard\\-seed\\s+dormancy;\\s+ask\\s+us\\s+whether\\s+your\\s+seed\\s+lot\\s+needs\\s+it\\s+when\\s+you\\s+request\\s+a\\s+quotation\\.",
+   "put": "Buyers do not need to scarify any cover crop seed supplied by Chemiseed. Soak the seed in warm water before sowing.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cm"
+   ]
+  },
+  {
+   "id": "s5-cm-b-ms",
+   "locale": "ms",
+   "find": "Skarifikasi\\s+mekanikal\\s+atau\\s+asid\\s+membantu\\s+mengatasi\\s+dormansi\\s+biji\\s+keras;\\s+tanya\\s+kami\\s+sama\\s+ada\\s+lot\\s+biji\\s+benih\\s+anda\\s+memerlukannya\\s+semasa\\s+meminta\\s+sebut\\s+harga\\.",
+   "put": "Pembeli tidak perlu menskarifikasi mana-mana biji benih tanaman penutup bumi yang dibekalkan oleh Chemiseed. Rendam biji benih dalam air suam sebelum menyemai.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cm"
+   ]
+  },
+  {
+   "id": "s5-cm-b-id",
+   "locale": "id",
+   "find": "Skarifikasi\\s+mekanis\\s+atau\\s+dengan\\s+asam\\s+membantu\\s+mengatasi\\s+dormansi\\s+benih\\s+keras;\\s+tanyakan\\s+kepada\\s+kami\\s+apakah\\s+lot\\s+benih\\s+Anda\\s+memerlukannya\\s+saat\\s+meminta\\s+penawaran\\.",
+   "put": "Pembeli tidak perlu melakukan skarifikasi pada benih tanaman penutup tanah apa pun yang dipasok Chemiseed. Rendam benih dalam air hangat sebelum ditanam.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cm"
+   ]
+  },
+  {
+   "id": "s5-pj-a-en",
+   "locale": "en",
+   "find": ";\\s+hard\\s+seed\\s+needs\\s+scarification",
+   "put": "; buyers do not need to scarify seed we supply",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "s5-pj-a-ms",
+   "locale": "ms",
+   "find": ";\\s+biji\\s+keras\\s+perlu\\s+diskarifikasi",
+   "put": "; pembeli tidak perlu menskarifikasi biji benih yang kami bekalkan",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "s5-pj-a-id",
+   "locale": "id",
+   "find": ";\\s+benih\\s+keras\\s+perlu\\s+diskarifikasi",
+   "put": "; pembeli tidak perlu melakukan skarifikasi pada benih yang kami pasok",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "s5-pj-b-en",
+   "locale": "en",
+   "find": "Hard\\-seed\\s+dormancy\\s+means\\s+untreated\\s+seed\\s+germinates\\s+poorly,\\s+so\\s+scarify\\s+before\\s+sowing\\.",
+   "put": "PJ has hard seed, so germination can be staggered. Buyers do not need to scarify seed we supply; soak the seed in warm water before sowing.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "s5-pj-b-ms",
+   "locale": "ms",
+   "find": "Dormansi\\s+biji\\s+keras\\s+menyebabkan\\s+biji\\s+yang\\s+tidak\\s+dirawat\\s+bercambah\\s+dengan\\s+lemah,\\s+jadi\\s+skarifikasikan\\s+biji\\s+sebelum\\s+menyemai\\.",
+   "put": "PJ mempunyai biji keras, jadi percambahan boleh berperingkat. Pembeli tidak perlu menskarifikasi biji benih yang kami bekalkan; rendam biji benih dalam air suam sebelum menyemai.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "s5-pj-b-id",
+   "locale": "id",
+   "find": "Dormansi\\s+benih\\s+keras\\s+membuat\\s+benih\\s+yang\\s+tidak\\s+diberi\\s+perlakuan\\s+berkecambah\\s+dengan\\s+buruk,\\s+sehingga\\s+lakukan\\s+skarifikasi\\s+sebelum\\s+tanam\\.",
+   "put": "PJ memiliki benih keras, sehingga perkecambahan dapat bertahap. Pembeli tidak perlu melakukan skarifikasi pada benih yang kami pasok; rendam benih dalam air hangat sebelum ditanam.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "s5-pj-c-en",
+   "locale": "en",
+   "find": "Scarify\\s+the\\s+seed\\s+before\\s+sowing\\s+because\\s+of\\s+hard\\-seed\\s+dormancy\\.",
+   "put": "Soak the seed in warm water before sowing; buyers do not need to scarify seed we supply.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "s5-pj-c-ms",
+   "locale": "ms",
+   "find": "Skarifikasikan\\s+biji\\s+benih\\s+sebelum\\s+menyemai\\s+kerana\\s+dormansi\\s+biji\\s+keras\\.",
+   "put": "Rendam biji benih dalam air suam sebelum menyemai; pembeli tidak perlu menskarifikasi biji benih yang kami bekalkan.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "s5-pj-c-id",
+   "locale": "id",
+   "find": "Lakukan\\s+skarifikasi\\s+benih\\s+sebelum\\s+tanam\\s+karena\\s+adanya\\s+dormansi\\s+benih\\s+keras\\.",
+   "put": "Rendam benih dalam air hangat sebelum ditanam; pembeli tidak perlu melakukan skarifikasi pada benih yang kami pasok.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "s5-pj-d-en",
+   "locale": "en",
+   "find": "Whether\\s+you\\s+need\\s+scarified\\s+or\\s+untreated\\s+seed",
+   "put": "Your planned sowing date",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "s5-pj-d-ms",
+   "locale": "ms",
+   "find": "Sama\\s+ada\\s+anda\\s+memerlukan\\s+biji\\s+benih\\s+yang\\s+telah\\s+diskarifikasi\\s+atau\\s+tidak\\s+dirawat",
+   "put": "Tarikh penyemaian yang anda rancang",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "s5-pj-d-id",
+   "locale": "id",
+   "find": "Apakah\\s+Anda\\s+membutuhkan\\s+benih\\s+yang\\s+sudah\\s+diskarifikasi\\s+atau\\s+tanpa\\s+perlakuan",
+   "put": "Rencana tanggal tanam Anda",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "s5-pj-e-en",
+   "locale": "en",
+   "find": "Scarified\\s+seed\\s+is\\s+strongly\\s+recommended\\.",
+   "put": "Buyers do not need to scarify seed we supply.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "s5-pj-e-ms",
+   "locale": "ms",
+   "find": "Biji\\s+benih\\s+yang\\s+telah\\s+diskarifikasi\\s+amat\\s+disyorkan\\.",
+   "put": "Pembeli tidak perlu menskarifikasi biji benih yang kami bekalkan.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "s5-pj-e-id",
+   "locale": "id",
+   "find": "Benih\\s+yang\\s+sudah\\s+diskarifikasi\\s+sangat\\s+dianjurkan\\.",
+   "put": "Pembeli tidak perlu melakukan skarifikasi pada benih yang kami pasok.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "s5-pj-f-en",
+   "locale": "en",
+   "find": "Why\\s+is\\s+seed\\s+scarification\\s+important\\s+for\\s+PJ\\?",
+   "put": "Do I need to scarify PJ seed?",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "s5-pj-f-ms",
+   "locale": "ms",
+   "find": "Mengapakah\\s+skarifikasi\\s+biji\\s+benih\\s+penting\\s+untuk\\s+PJ\\?",
+   "put": "Adakah saya perlu menskarifikasi biji benih PJ?",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "s5-pj-f-id",
+   "locale": "id",
+   "find": "Mengapa\\s+skarifikasi\\s+benih\\s+penting\\s+untuk\\s+PJ\\?",
+   "put": "Apakah saya perlu melakukan skarifikasi pada benih PJ?",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "s5-pj-g-en",
+   "locale": "en",
+   "find": "PJ\\s+seed\\s+has\\s+hard\\-seed\\s+dormancy:\\s+water\\s+cannot\\s+enter\\s+the\\s+seed\\s+until\\s+the\\s+coat\\s+is\\s+broken,\\s+so\\s+untreated\\s+seed\\s+germinates\\s+poorly\\s+and\\s+unevenly\\.\\s+Mechanical\\s+or\\s+acid\\s+scarification\\s+before\\s+sowing\\s+gives\\s+more\\s+uniform\\s+establishment\\.",
+   "put": "No. Buyers do not need to scarify any cover crop seed supplied by Chemiseed. PJ seed has hard-seed dormancy, so germination can be staggered; soak the seed in warm water before sowing.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "s5-pj-g-ms",
+   "locale": "ms",
+   "find": "Biji\\s+benih\\s+PJ\\s+mempunyai\\s+dormansi\\s+biji\\s+keras:\\s+air\\s+tidak\\s+dapat\\s+masuk\\s+ke\\s+dalam\\s+biji\\s+sehingga\\s+kulitnya\\s+dipecahkan,\\s+jadi\\s+biji\\s+yang\\s+tidak\\s+dirawat\\s+bercambah\\s+dengan\\s+lemah\\s+dan\\s+tidak\\s+sekata\\.\\s+Skarifikasi\\s+mekanikal\\s+atau\\s+asid\\s+sebelum\\s+menyemai\\s+menghasilkan\\s+pertumbuhan\\s+yang\\s+lebih\\s+seragam\\.",
+   "put": "Tidak. Pembeli tidak perlu menskarifikasi mana-mana biji benih tanaman penutup bumi yang dibekalkan oleh Chemiseed. Biji benih PJ mempunyai dormansi biji keras, jadi percambahan boleh berperingkat; rendam biji benih dalam air suam sebelum menyemai.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "s5-pj-g-id",
+   "locale": "id",
+   "find": "Benih\\s+PJ\\s+memiliki\\s+dormansi\\s+benih\\s+keras:\\s+air\\s+tidak\\s+dapat\\s+masuk\\s+ke\\s+dalam\\s+benih\\s+sampai\\s+kulitnya\\s+dipecah,\\s+sehingga\\s+benih\\s+yang\\s+tidak\\s+diberi\\s+perlakuan\\s+berkecambah\\s+dengan\\s+buruk\\s+dan\\s+tidak\\s+serempak\\.\\s+Skarifikasi\\s+mekanis\\s+atau\\s+dengan\\s+asam\\s+sebelum\\s+tanam\\s+menghasilkan\\s+pertumbuhan\\s+yang\\s+lebih\\s+seragam\\.",
+   "put": "Tidak. Pembeli tidak perlu melakukan skarifikasi pada benih tanaman penutup tanah apa pun yang dipasok Chemiseed. Benih PJ memiliki dormansi benih keras, sehingga perkecambahan dapat bertahap; rendam benih dalam air hangat sebelum ditanam.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "s5-cp-a-en",
+   "locale": "en",
+   "find": "CP\\s+has\\s+hard\\-seed\\s+dormancy\\s+that\\s+requires\\s+scarification\\s+for\\s+reliable\\s+germination\\.",
+   "put": "CP has hard seed, so germination can be staggered. Buyers do not need to scarify seed we supply; soak the seed in warm water before sowing.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ]
+  },
+  {
+   "id": "s5-cp-a-ms",
+   "locale": "ms",
+   "find": "CP\\s+mempunyai\\s+dormansi\\s+biji\\s+keras\\s+yang\\s+memerlukan\\s+skarifikasi\\s+untuk\\s+percambahan\\s+yang\\s+boleh\\s+diharap\\.",
+   "put": "CP mempunyai biji keras, jadi percambahan boleh berperingkat. Pembeli tidak perlu menskarifikasi biji benih yang kami bekalkan; rendam biji benih dalam air suam sebelum menyemai.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ]
+  },
+  {
+   "id": "s5-cp-a-id",
+   "locale": "id",
+   "find": "CP\\s+memiliki\\s+dormansi\\s+benih\\s+keras\\s+yang\\s+memerlukan\\s+skarifikasi\\s+agar\\s+perkecambahan\\s+dapat\\s+diandalkan\\.",
+   "put": "CP memiliki benih keras, sehingga perkecambahan dapat bertahap. Pembeli tidak perlu melakukan skarifikasi pada benih yang kami pasok; rendam benih dalam air hangat sebelum ditanam.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ]
+  },
+  {
+   "id": "s5-cp-b-en",
+   "locale": "en",
+   "find": "Seed\\s+scarification\\s+is\\s+recommended\\s+to\\s+overcome\\s+hard\\-seed\\s+dormancy\\s+and\\s+achieve\\s+uniform\\s+germination\\.",
+   "put": "Buyers do not need to scarify seed we supply; soak the seed in warm water before sowing.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ]
+  },
+  {
+   "id": "s5-cp-b-ms",
+   "locale": "ms",
+   "find": "Skarifikasi\\s+biji\\s+benih\\s+disyorkan\\s+untuk\\s+mengatasi\\s+dormansi\\s+biji\\s+keras\\s+dan\\s+mendapatkan\\s+percambahan\\s+yang\\s+seragam\\.",
+   "put": "Pembeli tidak perlu menskarifikasi biji benih yang kami bekalkan; rendam biji benih dalam air suam sebelum menyemai.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ]
+  },
+  {
+   "id": "s5-cp-b-id",
+   "locale": "id",
+   "find": "Skarifikasi\\s+benih\\s+dianjurkan\\s+untuk\\s+mengatasi\\s+dormansi\\s+benih\\s+keras\\s+dan\\s+memperoleh\\s+perkecambahan\\s+yang\\s+seragam\\.",
+   "put": "Pembeli tidak perlu melakukan skarifikasi pada benih yang kami pasok; rendam benih dalam air hangat sebelum ditanam.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ]
+  },
+  {
+   "id": "s5-cp-c-en",
+   "locale": "en",
+   "find": "Yes\\.\\s+CP\\s+has\\s+hard\\-seed\\s+dormancy,\\s+and\\s+scarification\\s+\\(mechanical\\s+or\\s+chemical\\)\\s+is\\s+recommended\\s+for\\s+reliable\\s+and\\s+uniform\\s+germination\\.\\s+Without\\s+scarification,\\s+establishment\\s+may\\s+be\\s+patchy\\s+and\\s+slow\\.",
+   "put": "No. Buyers do not need to scarify any cover crop seed supplied by Chemiseed. CP has hard seed, so germination can be staggered; soak the seed in warm water before sowing.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ]
+  },
+  {
+   "id": "s5-cp-c-ms",
+   "locale": "ms",
+   "find": "Ya\\.\\s+CP\\s+mempunyai\\s+dormansi\\s+biji\\s+keras,\\s+dan\\s+skarifikasi\\s+\\(mekanikal\\s+atau\\s+kimia\\)\\s+disyorkan\\s+untuk\\s+percambahan\\s+yang\\s+boleh\\s+diharap\\s+dan\\s+seragam\\.\\s+Tanpa\\s+skarifikasi,\\s+pertumbuhan\\s+mungkin\\s+bertompok\\-tompok\\s+dan\\s+perlahan\\.",
+   "put": "Tidak. Pembeli tidak perlu menskarifikasi mana-mana biji benih tanaman penutup bumi yang dibekalkan oleh Chemiseed. CP mempunyai biji keras, jadi percambahan boleh berperingkat; rendam biji benih dalam air suam sebelum menyemai.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ]
+  },
+  {
+   "id": "s5-cp-c-id",
+   "locale": "id",
+   "find": "Ya\\.\\s+CP\\s+memiliki\\s+dormansi\\s+benih\\s+keras,\\s+dan\\s+skarifikasi\\s+\\(mekanis\\s+atau\\s+kimia\\)\\s+dianjurkan\\s+agar\\s+perkecambahan\\s+andal\\s+dan\\s+seragam\\.\\s+Tanpa\\s+skarifikasi,\\s+pertumbuhan\\s+bisa\\s+tidak\\s+merata\\s+dan\\s+lambat\\.",
+   "put": "Tidak. Pembeli tidak perlu melakukan skarifikasi pada benih tanaman penutup tanah apa pun yang dipasok Chemiseed. CP memiliki benih keras, sehingga perkecambahan dapat bertahap; rendam benih dalam air hangat sebelum ditanam.",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ]
+  },
+  {
+   "id": "s5-pjg-en",
+   "locale": "en",
+   "find": ";\\s+scarify\\s+the\\s+seed\\s+before\\s+sowing\\.",
+   "put": "; buyers do not need to scarify seed we supply, and the seed is soaked in warm water before sowing.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-tropical-plantations-guide"
+   ]
+  },
+  {
+   "id": "s5-pjg-ms",
+   "locale": "ms",
+   "find": ";\\s+lakukan\\s+skarifikasi\\s+biji\\s+benih\\s+sebelum\\s+ditanam\\.",
+   "put": "; pembeli tidak perlu menskarifikasi biji benih yang kami bekalkan, dan biji benih direndam dalam air suam sebelum menyemai.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-tropical-plantations-guide"
+   ]
+  },
+  {
+   "id": "s5-pjg-id",
+   "locale": "id",
+   "find": ";\\s+lakukan\\s+skarifikasi\\s+benih\\s+sebelum\\s+ditanam\\.",
+   "put": "; pembeli tidak perlu melakukan skarifikasi pada benih yang kami pasok, dan benih direndam dalam air hangat sebelum ditanam.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-tropical-plantations-guide"
+   ]
+  },
+  {
+   "id": "s5-pjg-es",
+   "locale": "es",
+   "find": ";\\s+escarifique\\s+la\\s+semilla\\s+antes\\s+de\\s+sembrar\\.",
+   "put": "; el comprador no necesita escarificar la semilla que suministramos, y la semilla se remoja en agua tibia antes de sembrar.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-tropical-plantations-guide"
+   ]
+  },
+  {
+   "id": "s5-mbg-en",
+   "locale": "en",
+   "find": "Hard\\s+MB\\s+seed\\s+benefits\\s+from\\s+scarification,\\s+commonly\\s+a\\s+hot\\-water\\s+soak,\\s+to\\s+improve\\s+and\\s+synchronise\\s+germination\\.",
+   "put": "MB seed we supply is scarified before dispatch, so buyers do not need to scarify it. Soak the seed in warm water before sowing.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-mbg-ms",
+   "locale": "ms",
+   "find": "Biji\\s+benih\\s+MB\\s+yang\\s+keras\\s+mendapat\\s+manfaat\\s+daripada\\s+skarifikasi,\\s+biasanya\\s+rendaman\\s+air\\s+panas,\\s+untuk\\s+meningkatkan\\s+dan\\s+menyegerakkan\\s+percambahan\\.",
+   "put": "Biji benih MB yang kami bekalkan diskarifikasi sebelum penghantaran, jadi pembeli tidak perlu menskarifikasinya. Rendam biji benih dalam air suam sebelum menyemai.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-mbg-id",
+   "locale": "id",
+   "find": "Benih\\s+MB\\s+yang\\s+keras\\s+membutuhkan\\s+skarifikasi,\\s+biasanya\\s+perendaman\\s+air\\s+panas,\\s+untuk\\s+meningkatkan\\s+dan\\s+menyinkronkan\\s+perkecambahan\\.",
+   "put": "Benih MB yang kami pasok diskarifikasi sebelum dikirim, sehingga pembeli tidak perlu melakukan skarifikasi. Rendam benih dalam air hangat sebelum ditanam.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-mbg-es",
+   "locale": "es",
+   "find": "La\\s+semilla\\s+dura\\s+de\\s+MB\\s+se\\s+beneficia\\s+de\\s+la\\s+escarificación,\\s+por\\s+lo\\s+general\\s+un\\s+remojo\\s+en\\s+agua\\s+caliente,\\s+para\\s+mejorar\\s+y\\s+sincronizar\\s+la\\s+germinación\\.",
+   "put": "La semilla de MB que suministramos se escarifica antes del despacho, por lo que el comprador no necesita escarificarla. Remoje la semilla en agua tibia antes de sembrar.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-cpg-a-en",
+   "locale": "en",
+   "find": "Sow\\s+after\\s+scarifying\\.",
+   "put": "Soak the seed in warm water before sowing; buyers do not need to scarify seed we supply.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-cpg-a-ms",
+   "locale": "ms",
+   "find": "Semai\\s+selepas\\s+kulit\\s+biji\\s+digores\\.",
+   "put": "Rendam biji benih dalam air suam sebelum menyemai; pembeli tidak perlu menskarifikasi biji benih yang kami bekalkan.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-cpg-a-id",
+   "locale": "id",
+   "find": "Tanam\\s+setelah\\s+skarifikasi\\.",
+   "put": "Rendam benih dalam air hangat sebelum ditanam; pembeli tidak perlu melakukan skarifikasi pada benih yang kami pasok.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-cpg-a-es",
+   "locale": "es",
+   "find": "Siembre\\s+después\\s+de\\s+escarificar\\.",
+   "put": "Remoje la semilla en agua tibia antes de sembrar; el comprador no necesita escarificar la semilla que suministramos.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-cpg-b-en",
+   "locale": "en",
+   "find": "Hard\\s+CP\\s+seed\\s+germinates\\s+more\\s+evenly\\s+after\\s+scarification,\\s+commonly\\s+a\\s+hot\\-water\\s+soak\\.",
+   "put": "Soak the seed in warm water before sowing. Buyers do not need to scarify seed we supply.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-cpg-b-ms",
+   "locale": "ms",
+   "find": "Biji\\s+CP\\s+yang\\s+keras\\s+bercambah\\s+dengan\\s+lebih\\s+sekata\\s+selepas\\s+kulitnya\\s+digores,\\s+lazimnya\\s+melalui\\s+rendaman\\s+air\\s+panas\\.",
+   "put": "Rendam biji benih dalam air suam sebelum menyemai. Pembeli tidak perlu menskarifikasi biji benih yang kami bekalkan.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-cpg-b-id",
+   "locale": "id",
+   "find": "Benih\\s+CP\\s+yang\\s+keras\\s+berkecambah\\s+lebih\\s+merata\\s+setelah\\s+skarifikasi,\\s+umumnya\\s+dengan\\s+perendaman\\s+dalam\\s+air\\s+panas\\.",
+   "put": "Rendam benih dalam air hangat sebelum ditanam. Pembeli tidak perlu melakukan skarifikasi pada benih yang kami pasok.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-cpg-b-es",
+   "locale": "es",
+   "find": "La\\s+semilla\\s+dura\\s+de\\s+CP\\s+germina\\s+de\\s+forma\\s+más\\s+uniforme\\s+después\\s+de\\s+la\\s+escarificación,\\s+por\\s+lo\\s+general\\s+un\\s+remojo\\s+en\\s+agua\\s+caliente\\.",
+   "put": "Remoje la semilla en agua tibia antes de sembrar. El comprador no necesita escarificar la semilla que suministramos.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-cpg-c-en",
+   "locale": "en",
+   "find": "Scarify\\s+the\\s+seed(?=[.<\"])",
+   "put": "Soak the seed",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-cpg-c-ms",
+   "locale": "ms",
+   "find": "Gores\\s+kulit\\s+biji(?=[.<\"])",
+   "put": "Rendam biji benih",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-cpg-c-id",
+   "locale": "id",
+   "find": "Lakukan\\s+skarifikasi\\s+benih(?=[.<\"])",
+   "put": "Rendam benih",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-cpg-c-es",
+   "locale": "es",
+   "find": "Escarifique\\s+la\\s+semilla(?=[.<\"])",
+   "put": "Remoje la semilla",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-after-en",
+   "locale": "en",
+   "find": "\\s+after\\s+scarifying",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-after-ms",
+   "locale": "ms",
+   "find": "\\s+selepas\\s+kulit\\s+biji\\s+digores",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-after-id",
+   "locale": "id",
+   "find": "\\s+setelah\\s+skarifikasi",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-after-es",
+   "locale": "es",
+   "find": "\\s+después\\s+de\\s+escarificar",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-ccg-a-en",
+   "locale": "en",
+   "find": ";\\s+scarify\\s+the\\s+seed\\s+before\\s+sowing\\.",
+   "put": "; soak the seed in warm water before sowing.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-ccg-a-ms",
+   "locale": "ms",
+   "find": ";\\s+gores\\s+kulit\\s+biji\\s+sebelum\\s+menyemai\\.",
+   "put": "; rendam biji benih dalam air suam sebelum menyemai.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-ccg-a-id",
+   "locale": "id",
+   "find": ";\\s+lakukan\\s+skarifikasi\\s+sebelum\\s+tanam\\.",
+   "put": "; rendam benih dalam air hangat sebelum ditanam.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-ccg-a-es",
+   "locale": "es",
+   "find": ";\\s+escarifique\\s+la\\s+semilla\\s+antes\\s+de\\s+sembrar\\.",
+   "put": "; remoje la semilla en agua tibia antes de sembrar.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-ccg-b-en",
+   "locale": "en",
+   "find": ";\\s+scarifying\\s+it\\s+before\\s+sowing\\s+improves\\s+germination\\.",
+   "put": ", so germination can be staggered. Buyers do not need to scarify seed we supply; soak the seed in warm water before sowing.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-ccg-b-ms",
+   "locale": "ms",
+   "find": ";\\s+menskarifikasinya\\s+sebelum\\s+menyemai\\s+meningkatkan\\s+percambahan\\.",
+   "put": ", jadi percambahan boleh berperingkat. Pembeli tidak perlu menskarifikasi biji benih yang kami bekalkan; rendam biji benih dalam air suam sebelum menyemai.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-ccg-b-id",
+   "locale": "id",
+   "find": ";\\s+skarifikasi\\s+sebelum\\s+tanam\\s+meningkatkan\\s+daya\\s+kecambah\\.",
+   "put": ", sehingga perkecambahan dapat bertahap. Pembeli tidak perlu melakukan skarifikasi pada benih yang kami pasok; rendam benih dalam air hangat sebelum ditanam.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-ccg-b-es",
+   "locale": "es",
+   "find": ";\\s+escarificarla\\s+antes\\s+de\\s+la\\s+siembra\\s+mejora\\s+la\\s+germinación\\.",
+   "put": ", por lo que la germinación puede ser escalonada. El comprador no necesita escarificar la semilla que suministramos; remoje la semilla en agua tibia antes de sembrar.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-ccg-c-en",
+   "locale": "en",
+   "find": "Scarify\\s+the\\s+seed\\s+before\\s+sowing\\.",
+   "put": "Soak the seed in warm water before sowing.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-ccg-c-ms",
+   "locale": "ms",
+   "find": "Gores\\s+kulit\\s+biji\\s+sebelum\\s+menyemai\\.",
+   "put": "Rendam biji benih dalam air suam sebelum menyemai.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-ccg-c-id",
+   "locale": "id",
+   "find": "Lakukan\\s+skarifikasi\\s+sebelum\\s+tanam\\.",
+   "put": "Rendam benih dalam air hangat sebelum ditanam.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-ccg-c-es",
+   "locale": "es",
+   "find": "Escarifique\\s+la\\s+semilla\\s+antes\\s+de\\s+sembrar\\.",
+   "put": "Remoje la semilla en agua tibia antes de sembrar.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-gloss-en",
+   "locale": "en",
+   "find": "have\\s+hard\\s+seed\\s+coats\\s+and\\s+benefit\\s+from\\s+scarification\\s+to\\s+improve\\s+and\\s+synchronise\\s+germination\\.",
+   "put": "have hard seed coats. Mucuna bracteata seed we supply is scarified before dispatch, and buyers do not need to scarify any seed we supply.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-soil-glossary"
+   ]
+  },
+  {
+   "id": "s5-gloss-ms",
+   "locale": "ms",
+   "find": "mempunyai\\s+kulit\\s+biji\\s+yang\\s+keras\\s+dan\\s+mendapat\\s+manfaat\\s+daripada\\s+skarifikasi\\s+untuk\\s+memperbaiki\\s+dan\\s+menyeragamkan\\s+percambahan\\.",
+   "put": "mempunyai kulit biji yang keras. Biji benih Mucuna bracteata yang kami bekalkan diskarifikasi sebelum penghantaran, dan pembeli tidak perlu menskarifikasi mana-mana biji benih yang kami bekalkan.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-soil-glossary"
+   ]
+  },
+  {
+   "id": "s5-gloss-id",
+   "locale": "id",
+   "find": "memiliki\\s+kulit\\s+biji\\s+yang\\s+keras\\s+dan\\s+terbantu\\s+oleh\\s+skarifikasi\\s+untuk\\s+meningkatkan\\s+dan\\s+menyeragamkan\\s+perkecambahan\\.",
+   "put": "memiliki kulit biji yang keras. Benih Mucuna bracteata yang kami pasok diskarifikasi sebelum dikirim, dan pembeli tidak perlu melakukan skarifikasi pada benih apa pun yang kami pasok.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-soil-glossary"
+   ]
+  },
+  {
+   "id": "s5-gloss-es",
+   "locale": "es",
+   "find": "tienen\\s+cubiertas\\s+seminales\\s+duras\\s+y\\s+se\\s+benefician\\s+de\\s+la\\s+escarificación\\s+para\\s+mejorar\\s+y\\s+sincronizar\\s+la\\s+germinación\\.",
+   "put": "tienen cubiertas seminales duras. La semilla de Mucuna bracteata que suministramos se escarifica antes del despacho, y el comprador no necesita escarificar ninguna semilla que suministramos.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-soil-glossary"
+   ]
+  },
+  {
+   "id": "s5-obs-a-en",
+   "locale": "en",
+   "find": "Hard\\-seeded\\s+tropical\\s+legumes\\s+need\\s+scarification\\s+before\\s+the\\s+numbers\\s+mean\\s+anything\\s+in\\s+the\\s+field\\.",
+   "put": "Hard-seeded tropical legumes germinate unevenly unless the seed coat has been treated. Mucuna bracteata seed we supply is scarified before dispatch, and buyers do not need to scarify any seed we supply.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ]
+  },
+  {
+   "id": "s5-obs-a-ms",
+   "locale": "ms",
+   "find": "Benih\\s+kekacang\\s+tropika\\s+yang\\s+berkulit\\s+keras\\s+perlu\\s+dikikis\\s+sebelum\\s+angkanya\\s+bermakna\\s+di\\s+lapangan\\.",
+   "put": "Benih kekacang tropika yang berkulit keras bercambah tidak sekata melainkan kulit bijinya telah dirawat. Biji benih Mucuna bracteata yang kami bekalkan diskarifikasi sebelum penghantaran, dan pembeli tidak perlu menskarifikasi mana-mana biji benih yang kami bekalkan.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ]
+  },
+  {
+   "id": "s5-obs-a-id",
+   "locale": "id",
+   "find": "Benih\\s+legum\\s+tropis\\s+berkulit\\s+keras\\s+perlu\\s+diskarifikasi\\s+sebelum\\s+angkanya\\s+bermakna\\s+di\\s+lapangan\\.",
+   "put": "Benih legum tropis berkulit keras berkecambah tidak merata kecuali kulit benihnya telah diberi perlakuan. Benih Mucuna bracteata yang kami pasok diskarifikasi sebelum dikirim, dan pembeli tidak perlu melakukan skarifikasi pada benih apa pun yang kami pasok.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ]
+  },
+  {
+   "id": "s5-obs-a-es",
+   "locale": "es",
+   "find": "Las\\s+leguminosas\\s+tropicales\\s+de\\s+semilla\\s+dura\\s+necesitan\\s+escarificación\\s+antes\\s+de\\s+que\\s+las\\s+cifras\\s+signifiquen\\s+algo\\s+en\\s+el\\s+campo\\.",
+   "put": "Las leguminosas tropicales de semilla dura germinan de forma irregular si la cubierta no ha sido tratada. La semilla de Mucuna bracteata que suministramos se escarifica antes del despacho, y el comprador no necesita escarificar ninguna semilla que suministramos.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ]
+  },
+  {
+   "id": "s5-obs-b-en",
+   "locale": "en",
+   "find": "\\s*Untreated\\s+seed\\s+will\\s+disappoint\\s+you\\s+regardless\\s+of\\s+its\\s+quality\\.",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ]
+  },
+  {
+   "id": "s5-obs-b-ms",
+   "locale": "ms",
+   "find": "\\s*Benih\\s+yang\\s+tidak\\s+dirawat\\s+akan\\s+mengecewakan\\s+anda\\s+tanpa\\s+mengira\\s+kualitinya\\.",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ]
+  },
+  {
+   "id": "s5-obs-b-id",
+   "locale": "id",
+   "find": "\\s*Benih\\s+tanpa\\s+perlakuan\\s+akan\\s+mengecewakan\\s+Anda,\\s+berapa\\s+pun\\s+mutunya\\.",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ]
+  },
+  {
+   "id": "s5-obs-b-es",
+   "locale": "es",
+   "find": "\\s*La\\s+semilla\\s+sin\\s+tratar\\s+le\\s+decepcionará,\\s+sea\\s+cual\\s+sea\\s+su\\s+calidad\\.",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ]
+  },
+  {
+   "id": "s5-faq-en",
+   "locale": "en",
+   "find": "We\\s+supply\\s+scarification\\s+guidance\\s+with\\s+the\\s+seed\\s+and\\s+will\\s+walk\\s+your\\s+team\\s+through\\s+it\\.",
+   "put": "Mucuna bracteata seed we supply is scarified before dispatch, and buyers do not need to scarify any cover crop seed supplied by Chemiseed.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ]
+  },
+  {
+   "id": "s5-faq-ms",
+   "locale": "ms",
+   "find": "Kami\\s+membekalkan\\s+panduan\\s+menggores\\s+kulit\\s+biji\\s+bersama\\s+benih\\s+dan\\s+akan\\s+membimbing\\s+pasukan\\s+anda\\.",
+   "put": "Biji benih Mucuna bracteata yang kami bekalkan diskarifikasi sebelum penghantaran, dan pembeli tidak perlu menskarifikasi mana-mana biji benih tanaman penutup bumi yang dibekalkan oleh Chemiseed.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ]
+  },
+  {
+   "id": "s5-faq-id",
+   "locale": "id",
+   "find": "Kami\\s+menyertakan\\s+panduan\\s+skarifikasi\\s+bersama\\s+benih\\s+dan\\s+akan\\s+memandu\\s+tim\\s+Anda\\.",
+   "put": "Benih Mucuna bracteata yang kami pasok diskarifikasi sebelum dikirim, dan pembeli tidak perlu melakukan skarifikasi pada benih tanaman penutup tanah apa pun yang dipasok Chemiseed.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ]
+  },
+  {
+   "id": "s5-faq-es",
+   "locale": "es",
+   "find": "Entregamos\\s+instrucciones\\s+de\\s+escarificación\\s+con\\s+la\\s+semilla\\s+y\\s+guiaremos\\s+a\\s+su\\s+equipo\\s+en\\s+el\\s+proceso\\.",
+   "put": "La semilla de Mucuna bracteata que suministramos se escarifica antes del despacho, y el comprador no necesita escarificar ninguna semilla de cobertura suministrada por Chemiseed.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ]
+  },
+  {
+   "id": "s5-mbart-en",
+   "locale": "en",
+   "find": "MB\\s+seed\\s+has\\s+a\\s+hard\\s+coat,\\s+and\\s+scarifying\\s+it\\s+\\(for\\s+example\\s+by\\s+nicking\\s+the\\s+seed\\s+coat\\)\\s+before\\s+sowing\\s+improves\\s+germination\\.",
+   "put": "MB seed has a hard coat. The seed we supply is scarified before dispatch, so buyers do not need to scarify it; soak the seed in warm water before sowing.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-mb-the-complete-plantation-guide"
+   ]
+  },
+  {
+   "id": "s5-mbart-ms",
+   "locale": "ms",
+   "find": "Benih\\s+MB\\s+berkulit\\s+keras,\\s+dan\\s+skarifikasi\\s+\\(contohnya\\s+menggores\\s+kulit\\s+benih\\)\\s+sebelum\\s+menyemai\\s+meningkatkan\\s+percambahan\\.",
+   "put": "Benih MB berkulit keras. Benih yang kami bekalkan diskarifikasi sebelum penghantaran, jadi pembeli tidak perlu menskarifikasinya; rendam biji benih dalam air suam sebelum menyemai.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-mb-the-complete-plantation-guide"
+   ]
+  },
+  {
+   "id": "s5-mbart-id",
+   "locale": "id",
+   "find": "Benih\\s+MB\\s+berkulit\\s+keras,\\s+dan\\s+skarifikasi\\s+\\(misalnya\\s+menggores\\s+kulit\\s+benih\\)\\s+sebelum\\s+semai\\s+meningkatkan\\s+perkecambahan\\.",
+   "put": "Benih MB berkulit keras. Benih yang kami pasok diskarifikasi sebelum dikirim, sehingga pembeli tidak perlu melakukan skarifikasi; rendam benih dalam air hangat sebelum ditanam.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-mb-the-complete-plantation-guide"
+   ]
+  },
+  {
+   "id": "s5-mbart-es",
+   "locale": "es",
+   "find": "La\\s+semilla\\s+de\\s+MB\\s+tiene\\s+una\\s+cubierta\\s+dura,\\s+y\\s+escarificarla\\s+\\(por\\s+ejemplo,\\s+haciendo\\s+una\\s+pequeña\\s+muesca\\s+en\\s+la\\s+cubierta\\)\\s+antes\\s+de\\s+sembrar\\s+mejora\\s+la\\s+germinación\\.",
+   "put": "La semilla de MB tiene una cubierta dura. La semilla que suministramos se escarifica antes del despacho, por lo que el comprador no necesita escarificarla; remoje la semilla en agua tibia antes de sembrar.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-mb-the-complete-plantation-guide"
+   ]
+  },
+  {
+   "id": "s5-field-en",
+   "locale": "en",
+   "find": "For\\s+operators\\s+who\\s+do\\s+not\\s+run\\s+an\\s+in\\-house\\s+scarification\\s+line,\\s+nursery\\s+seedlings\\s+are\\s+the\\s+other\\s+option:",
+   "put": "MB seed we supply is scarified before dispatch, so buyers do not need to scarify it. Nursery seedlings are the other option:",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ]
+  },
+  {
+   "id": "s5-field-ms",
+   "locale": "ms",
+   "find": "Bagi\\s+pengusaha\\s+ladang\\s+yang\\s+tidak\\s+mempunyai\\s+barisan\\s+skarifikasi\\s+sendiri,\\s+anak\\s+benih\\s+dari\\s+tapak\\s+semaian\\s+ialah\\s+pilihan\\s+lain:",
+   "put": "Benih MB yang kami bekalkan diskarifikasi sebelum penghantaran, jadi pembeli tidak perlu menskarifikasinya. Anak benih dari tapak semaian ialah pilihan lain:",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ]
+  },
+  {
+   "id": "s5-field-id",
+   "locale": "id",
+   "find": "Bagi\\s+pengelola\\s+perkebunan\\s+yang\\s+tidak\\s+memiliki\\s+lini\\s+skarifikasi\\s+sendiri,\\s+bibit\\s+dari\\s+pembibitan\\s+adalah\\s+pilihan\\s+lain:",
+   "put": "Benih MB yang kami pasok diskarifikasi sebelum dikirim, sehingga pembeli tidak perlu melakukan skarifikasi. Bibit dari pembibitan adalah pilihan lain:",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ]
+  },
+  {
+   "id": "s5-field-es",
+   "locale": "es",
+   "find": "Para\\s+los\\s+operadores\\s+que\\s+no\\s+cuentan\\s+con\\s+una\\s+línea\\s+propia\\s+de\\s+escarificación,\\s+las\\s+plántulas\\s+de\\s+vivero\\s+son\\s+la\\s+otra\\s+opción:",
+   "put": "La semilla de MB que suministramos se escarifica antes del despacho, por lo que el comprador no necesita escarificarla. Las plántulas de vivero son la otra opción:",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ]
+  },
+  {
+   "id": "s5-buy-a-en",
+   "locale": "en",
+   "find": "(<p>\\s*)MB\\s+has\\s+a\\s+hard\\s+seed\\s+coat\\s+that\\s+needs\\s+scarification[\\s\\S]*?(</p>)",
+   "put": "\\g<1>MB has a hard seed coat. Mucuna bracteata seed supplied by Chemiseed is scarified before dispatch, and buyers do not need to scarify any cover crop seed we supply. PJ, CM, CP and CC seed can also contain a proportion of hard seed, so germination can be staggered. Soak the seed in warm water before sowing.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ]
+  },
+  {
+   "id": "s5-buy-a-ms",
+   "locale": "ms",
+   "find": "(<p>\\s*)MB\\s+mempunyai\\s+kulit\\s+benih\\s+yang\\s+keras\\s+yang\\s+memerlukan\\s+skarifikasi[\\s\\S]*?(</p>)",
+   "put": "\\g<1>MB mempunyai kulit benih yang keras. Biji benih Mucuna bracteata yang dibekalkan oleh Chemiseed diskarifikasi sebelum penghantaran, dan pembeli tidak perlu menskarifikasi mana-mana biji benih tanaman penutup bumi yang kami bekalkan. Benih PJ, CM, CP dan CC juga boleh mengandungi sebahagian benih keras, jadi percambahan boleh berperingkat. Rendam biji benih dalam air suam sebelum menyemai.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ]
+  },
+  {
+   "id": "s5-buy-a-id",
+   "locale": "id",
+   "find": "(<p>\\s*)MB\\s+memiliki\\s+kulit\\s+biji\\s+yang\\s+keras\\s+sehingga\\s+memerlukan\\s+skarifikasi[\\s\\S]*?(</p>)",
+   "put": "\\g<1>MB memiliki kulit biji yang keras. Benih Mucuna bracteata yang dipasok Chemiseed diskarifikasi sebelum dikirim, dan pembeli tidak perlu melakukan skarifikasi pada benih tanaman penutup tanah apa pun yang kami pasok. Benih PJ, CM, CP, dan CC juga dapat mengandung sebagian biji keras, sehingga perkecambahan dapat bertahap. Rendam benih dalam air hangat sebelum ditanam.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ]
+  },
+  {
+   "id": "s5-buy-a-es",
+   "locale": "es",
+   "find": "(<p>\\s*)La\\s+MB\\s+tiene\\s+una\\s+cubierta\\s+seminal\\s+dura\\s+que\\s+necesita\\s+escarificación[\\s\\S]*?(</p>)",
+   "put": "\\g<1>La MB tiene una cubierta seminal dura. La semilla de Mucuna bracteata suministrada por Chemiseed se escarifica antes del despacho, y el comprador no necesita escarificar ninguna semilla de cobertura que suministramos. La semilla de PJ, CM, CP y CC también puede contener una proporción de semilla dura, por lo que la germinación puede ser escalonada. Remoje la semilla en agua tibia antes de sembrar.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ]
+  },
+  {
+   "id": "s5-buy-b-en",
+   "locale": "en",
+   "find": "Seed\\s+treatment\\s+and\\s+scarification",
+   "put": "Seed preparation",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ]
+  },
+  {
+   "id": "s5-buy-b-ms",
+   "locale": "ms",
+   "find": "Rawatan\\s+benih\\s+dan\\s+skarifikasi",
+   "put": "Penyediaan benih",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ]
+  },
+  {
+   "id": "s5-buy-b-id",
+   "locale": "id",
+   "find": "Perlakuan\\s+benih\\s+dan\\s+skarifikasi",
+   "put": "Persiapan benih",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ]
+  },
+  {
+   "id": "s5-buy-b-es",
+   "locale": "es",
+   "find": "Tratamiento\\s+y\\s+escarificación\\s+de\\s+la\\s+semilla",
+   "put": "Preparación de la semilla",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ]
+  },
+  {
+   "id": "s5-cpart-a-en",
+   "locale": "en",
+   "find": "Hard\\-coated\\s+legume\\s+seeds\\s+benefit\\s+from\\s+scarification\\s+or\\s+priming\\s+before\\s+field\\s+sowing\\.",
+   "put": "Buyers do not need to scarify seed we supply; soak the seed in warm water before sowing.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ]
+  },
+  {
+   "id": "s5-cpart-a-ms",
+   "locale": "ms",
+   "find": "Biji\\s+kekacang\\s+berkulit\\s+keras\\s+mendapat\\s+manfaat\\s+daripada\\s+skarifikasi\\s+atau\\s+rawatan\\s+awal\\s+\\(priming\\)\\s+sebelum\\s+menyemai\\s+di\\s+ladang\\.",
+   "put": "Pembeli tidak perlu menskarifikasi biji benih yang kami bekalkan; rendam biji benih dalam air suam sebelum menyemai.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ]
+  },
+  {
+   "id": "s5-cpart-a-id",
+   "locale": "id",
+   "find": "Benih\\s+legum\\s+berkulit\\s+keras\\s+mendapat\\s+manfaat\\s+dari\\s+skarifikasi\\s+atau\\s+priming\\s+sebelum\\s+penanaman\\s+di\\s+lapangan\\.",
+   "put": "Pembeli tidak perlu melakukan skarifikasi pada benih yang kami pasok; rendam benih dalam air hangat sebelum ditanam.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ]
+  },
+  {
+   "id": "s5-cpart-a-es",
+   "locale": "es",
+   "find": "Las\\s+semillas\\s+de\\s+leguminosas\\s+de\\s+cubierta\\s+dura\\s+se\\s+benefician\\s+de\\s+la\\s+escarificación\\s+o\\s+el\\s+acondicionamiento\\s+antes\\s+de\\s+la\\s+siembra\\s+en\\s+campo\\.",
+   "put": "El comprador no necesita escarificar la semilla que suministramos; remoje la semilla en agua tibia antes de sembrar.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ]
+  },
+  {
+   "id": "s5-cpart-b-en",
+   "locale": "en",
+   "find": "10\\s+kg/ha\\s+of\\s+scarified\\s+seed\\s+for\\s+centro",
+   "put": "10 kg/ha for centro",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ]
+  },
+  {
+   "id": "s5-cpart-b-ms",
+   "locale": "ms",
+   "find": "10\\s+kg/ha\\s+biji\\s+yang\\s+telah\\s+diskarifikasi\\s+untuk\\s+centro",
+   "put": "10 kg/ha untuk centro",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ]
+  },
+  {
+   "id": "s5-cpart-b-id",
+   "locale": "id",
+   "find": "10\\s+kg/ha\\s+benih\\s+yang\\s+telah\\s+diskarifikasi\\s+untuk\\s+centro",
+   "put": "10 kg/ha untuk centro",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ]
+  },
+  {
+   "id": "s5-cpart-b-es",
+   "locale": "es",
+   "find": "10\\s+kg/ha\\s+de\\s+semilla\\s+escarificada\\s+para\\s+el\\s+centro",
+   "put": "10 kg/ha para el centro",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ]
+  },
+  {
+   "id": "s5-prime-en",
+   "locale": "en",
+   "find": ":\\s+hard\\s+seed\\s+not\\s+scarified,\\s+or\\s+seed\\s+sown\\s+dry\\s+into\\s+dry\\s+soil\\.",
+   "put": ": seed sown dry into dry soil.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "seed-priming-legume-cover-crops-germination-tropical-malaysia"
+   ]
+  }
+ ]
+}
