@@ -1,0 +1,523 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "patch": "cs-004-slope-rule-safety-factor",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    " x Safety factor"
+   ],
+   "n": 1,
+   "near": "s:</p>\n\n<p><strong>Seed required (kg) = Planted area (ha) x Seeding rate (kg/ha) x Safety factor</strong></p>\n\n<p>Add a safety factor that suits your site (for example 1.1 to 1",
+   "note": false,
+   "rule": "c10-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Add a safety factor that suits your site (for example 1.1 to 1.2, meaning 10 to 20% extra)"
+   ],
+   "n": 1,
+   "near": ">Seed required (kg) = Planted area (ha) x Seeding rate (kg/ha)</strong></p>\n\n<p>Add a safety factor that suits your site (for example 1.1 to 1.2, meaning 10 to 20% extra) to account for nursery losses, field mortality during establishment, and spot gap-filling in the first weeks. For MB nursery-raised seedlings, calculate nursery seed requirement separately ",
+   "note": false,
+   "rule": "c10-b-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    " x Faktor keselamatan"
+   ],
+   "n": 1,
+   "near": "\n<p><strong>Benih diperlukan (kg) = Kawasan ditanam (ha) x Kadar semaian (kg/ha) x Faktor keselamatan</strong></p>\n<p>Tambah faktor keselamatan yang sesuai dengan tapak anda (contoh",
+   "note": false,
+   "rule": "c10-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Tambah faktor keselamatan yang sesuai dengan tapak anda (contohnya 1.1 hingga 1.2, iaitu t"
+   ],
+   "n": 1,
+   "near": " diperlukan (kg) = Kawasan ditanam (ha) x Kadar semaian (kg/ha)</strong></p>\n<p>Tambah faktor keselamatan yang sesuai dengan tapak anda (contohnya 1.1 hingga 1.2, iaitu tambahan 10 hingga 20%) untuk mengambil kira kehilangan di tapak semaian, kematian di lapangan semasa penanaman, dan keperluan mengisi jurang dalam minggu-minggu pertama. Untuk anak benih MB yang dibesarkan di tapak semaian, kira keperluan benih tapa",
+   "note": false,
+   "rule": "c10-b-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " x Faktor keamanan"
+   ],
+   "n": 1,
+   "near": "p>\n<p><strong>Benih yang dibutuhkan (kg) = Luas tanam (ha) x Dosis benih (kg/ha) x Faktor keamanan</strong></p>\n<p>Tambahkan faktor keamanan yang sesuai dengan lokasi Anda (misal",
+   "note": false,
+   "rule": "c10-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Tambahkan faktor keamanan yang sesuai dengan lokasi Anda (misalnya 1,1 hingga 1,2, atau ta"
+   ],
+   "n": 1,
+   "near": "ih yang dibutuhkan (kg) = Luas tanam (ha) x Dosis benih (kg/ha)</strong></p>\n<p>Tambahkan faktor keamanan yang sesuai dengan lokasi Anda (misalnya 1,1 hingga 1,2, atau tambahan 10 hingga 20%) untuk memperhitungkan kehilangan di pembibitan, kematian di lapangan selama penanaman, dan penyulaman pada minggu-minggu pertama. Untuk bibit MB dari pembibitan, hitung kebutuhan benih pembibitan secara terpis",
+   "note": false,
+   "rule": "c10-b-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " x Factor de seguridad"
+   ],
+   "n": 1,
+   "near": "ong>Semilla necesaria (kg) = Superficie sembrada (ha) x Dosis de siembra (kg/ha) x Factor de seguridad</strong></p>\n\n<p>Añada un factor de seguridad adecuado para su sitio (por ejemp",
+   "note": false,
+   "rule": "c10-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Añada un factor de seguridad adecuado para su sitio (por ejemplo, de 1.1 a 1.2, es decir, "
+   ],
+   "n": 1,
+   "near": "ria (kg) = Superficie sembrada (ha) x Dosis de siembra (kg/ha)</strong></p>\n\n<p>Añada un factor de seguridad adecuado para su sitio (por ejemplo, de 1.1 a 1.2, es decir, de 10 a 20% adicional) para cubrir las pérdidas en vivero, la mortalidad en campo durante el establecimiento y la resiembra puntual de huecos en las primeras semanas. Para las plántulas de MB criadas en vivero, calcule la semilla necesaria para e",
+   "note": false,
+   "rule": "c10-b-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-choose-cover-crops-malaysian-estate",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "For new oil palm planting on flat to moderate slopes, a PJ and MB combination gives early "
+   ],
+   "n": 1,
+   "near": "eded while the cover establishes.</p><h2>Recommended species by scenario</h2><p>For new oil palm planting on flat to moderate slopes, a PJ and MB combination gives early cover with strong long-term performance. For replanting with high existing weed pressure, use CM for quick establishment",
+   "note": false,
+   "rule": "e7-choose-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-choose-cover-crops-malaysian-estate",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "use CP as the main species, possibly with PJ in lighter areas"
+   ],
+   "n": 1,
+   "near": "t, moving to MB or PJ in the second year. For mature oil palm with heavy shade, use CP as the main species, possibly with PJ in lighter areas. For rubber plantations, use PJ as the main species with CP in heavily shaded a",
+   "note": false,
+   "rule": "q1-choose-b-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-choose-cover-crops-malaysian-estate",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "For steep terrain needing erosion control, use MB as the main species with PJ for early co"
+   ],
+   "n": 1,
+   "near": "rubber plantations, use PJ as the main species with CP in heavily shaded areas. For steep terrain needing erosion control, use MB as the main species with PJ for early cover while MB establishes.</p><h2>The mixed-species approach</h2><p>Many experienced estate managers do no",
+   "note": false,
+   "rule": "e7-choose-c-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-choose-cover-crops-malaysian-estate",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "PJ’s trailing habit and relatively quick establishment give good early erosion protection."
+   ],
+   "n": 1,
+   "near": " ground cover for erosion control.</p><p>PJ and MB both perform well on slopes. PJ’s trailing habit and relatively quick establishment give good early erosion protection. MB’s dense canopy and thick litter layer give strong long-term protection, whic",
+   "note": false,
+   "rule": "e1-choose-d-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-choose-cover-crops-malaysian-estate",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Untuk penanaman kelapa sawit baharu di kawasan rata hingga cerun sederhana, gabungan PJ da"
+   ],
+   "n": 1,
+   "near": "mentara litupan bertapak.</p><h2>Spesies yang disyorkan mengikut senario</h2><p>Untuk penanaman kelapa sawit baharu di kawasan rata hingga cerun sederhana, gabungan PJ dan MB memberikan litupan awal dengan prestasi jangka panjang yang kukuh. Untuk penanaman semula dengan tekanan rumpai yang tinggi, gunakan CM untuk penu",
+   "note": false,
+   "rule": "e7-choose-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-choose-cover-crops-malaysian-estate",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "gunakan CP sebagai spesies utama, mungkin dengan PJ"
+   ],
+   "n": 1,
+   "near": "da MB atau PJ pada tahun kedua. Untuk kelapa sawit matang dengan teduhan tebal, gunakan CP sebagai spesies utama, mungkin dengan PJ di kawasan yang lebih terang. Untuk ladang getah, gunakan PJ sebagai spesies ut",
+   "note": false,
+   "rule": "q1-choose-b-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-choose-cover-crops-malaysian-estate",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Untuk rupa bumi curam yang memerlukan kawalan hakisan, gunakan MB sebagai spesies utama de"
+   ],
+   "n": 1,
+   "near": "getah, gunakan PJ sebagai spesies utama dengan CP di kawasan yang sangat teduh. Untuk rupa bumi curam yang memerlukan kawalan hakisan, gunakan MB sebagai spesies utama dengan PJ untuk litupan awal sementara MB bertapak.</p><h2>Pendekatan spesies campuran</h2><p>Ramai pengurus estet yang berpengalam",
+   "note": false,
+   "rule": "e7-choose-c-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-choose-cover-crops-malaysian-estate",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Tabiat PJ yang menjalar dan penubuhannya yang agak cepat memberikan perlindungan awal yang"
+   ],
+   "n": 1,
+   "near": " untuk kawalan hakisan.</p><p>PJ dan MB kedua-duanya berprestasi baik di cerun. Tabiat PJ yang menjalar dan penubuhannya yang agak cepat memberikan perlindungan awal yang baik terhadap hakisan. Kanopi MB yang padat dan lapisan serasah yang tebal memberikan perlindungan jan",
+   "note": false,
+   "rule": "e1-choose-d-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-choose-cover-crops-malaysian-estate",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Untuk penanaman kelapa sawit baru di lahan datar hingga lereng sedang, kombinasi PJ dan MB"
+   ],
+   "n": 1,
+   "near": "an penutup tumbuh.</p><h2>Spesies yang direkomendasikan menurut skenario</h2><p>Untuk penanaman kelapa sawit baru di lahan datar hingga lereng sedang, kombinasi PJ dan MB memberikan tutupan awal dengan kinerja jangka panjang yang kuat. Untuk peremajaan dengan tekanan gulma yang tinggi, gunakan CM untuk pertumbuhan",
+   "note": false,
+   "rule": "e7-choose-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-choose-cover-crops-malaysian-estate",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "gunakan CP sebagai spesies utama, mungkin dengan PJ"
+   ],
+   "n": 1,
+   "near": "ke MB atau PJ pada tahun kedua. Untuk kelapa sawit dewasa dengan naungan berat, gunakan CP sebagai spesies utama, mungkin dengan PJ di area yang lebih terang. Untuk perkebunan karet, gunakan PJ sebagai spesies u",
+   "note": false,
+   "rule": "q1-choose-b-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-choose-cover-crops-malaysian-estate",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Untuk medan curam yang memerlukan pengendalian erosi, gunakan MB sebagai spesies utama den"
+   ],
+   "n": 1,
+   "near": "aret, gunakan PJ sebagai spesies utama dengan CP di area yang sangat ternaungi. Untuk medan curam yang memerlukan pengendalian erosi, gunakan MB sebagai spesies utama dengan PJ untuk tutupan awal selama MB tumbuh.</p><h2>Pendekatan spesies campuran</h2><p>Banyak manajer kebun berpengalaman ti",
+   "note": false,
+   "rule": "e7-choose-c-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-choose-cover-crops-malaysian-estate",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Sifat PJ yang merambat dan pertumbuhannya yang relatif cepat memberikan perlindungan awal "
+   ],
+   "n": 1,
+   "near": " untuk pengendalian erosi.</p><p>PJ dan MB sama-sama berkinerja baik di lereng. Sifat PJ yang merambat dan pertumbuhannya yang relatif cepat memberikan perlindungan awal yang baik terhadap erosi. Kanopi MB yang rapat dan lapisan serasah yang tebal memberikan perlindungan jan",
+   "note": false,
+   "rule": "e1-choose-d-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-choose-cover-crops-malaysian-estate",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Para una nueva siembra de palma de aceite en terreno plano o de pendiente moderada, una co"
+   ],
+   "n": 1,
+   "near": " establece la cobertura.</p><h2>Especies recomendadas según el escenario</h2><p>Para una nueva siembra de palma de aceite en terreno plano o de pendiente moderada, una combinación de PJ y MB brinda cobertura temprana con un desempeño sólido a largo plazo. Para la renovación con alta presión de malezas existente, use CM para un establ",
+   "note": false,
+   "rule": "e7-choose-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-choose-cover-crops-malaysian-estate",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "use CP como especie principal, posiblemente con PJ"
+   ],
+   "n": 1,
+   "near": "se a MB o PJ en el segundo año. Para palma de aceite madura con sombra intensa, use CP como especie principal, posiblemente con PJ en las áreas con más luz. Para plantaciones de caucho, use PJ como especie prin",
+   "note": false,
+   "rule": "q1-choose-b-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-choose-cover-crops-malaysian-estate",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Para terrenos escarpados que necesitan control de la erosión, use MB como especie principa"
+   ],
+   "n": 1,
+   "near": "es de caucho, use PJ como especie principal con CP en las áreas muy sombreadas. Para terrenos escarpados que necesitan control de la erosión, use MB como especie principal con PJ para la cobertura temprana mientras se establece la MB.</p><h2>El enfoque de varias especies</h2><p>Muchos administradores de plantacio",
+   "note": false,
+   "rule": "e7-choose-c-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-choose-cover-crops-malaysian-estate",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "El hábito rastrero de la PJ y su establecimiento relativamente rápido brindan una buena pr"
+   ],
+   "n": 1,
+   "near": "ol de la erosión.</p><p>Tanto la PJ como la MB se comportan bien en pendientes. El hábito rastrero de la PJ y su establecimiento relativamente rápido brindan una buena protección temprana contra la erosión. El dosel denso de la MB y su gruesa capa de hojarasca brindan una protección só",
+   "note": false,
+   "rule": "e1-choose-d-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-mulch-soil-moisture-evapotranspiration-malaysia-water",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Where Mucuna bracteata has limitations, such as steep terrain or partial shade zones,"
+   ],
+   "n": 1,
+   "near": "eached about 100% cover 6 months after planting (Samedani et al., 2015).</p>\n<p>Where Mucuna bracteata has limitations, such as steep terrain or partial shade zones, <a href=\"/products/pueraria-javanica-pj\" style=\"color:#1a5276;\">Pueraria javani",
+   "note": false,
+   "rule": "e7-moist-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-mulch-soil-moisture-evapotranspiration-malaysia-water",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Di mana Mucuna bracteata mempunyai batasan, seperti kawasan curam atau zon teduhan separa,"
+   ],
+   "n": 1,
+   "near": " kira-kira 100% litupan 6 bulan selepas ditanam (Samedani et al., 2015).</p>\n<p>Di mana Mucuna bracteata mempunyai batasan, seperti kawasan curam atau zon teduhan separa, <a href=\"/products/pueraria-javanica-pj\" style=\"color:#1a5276;\">benih Pueraria ",
+   "note": false,
+   "rule": "e7-moist-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-mulch-soil-moisture-evapotranspiration-malaysia-water",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Di mana Mucuna bracteata memiliki keterbatasan, seperti medan curam atau zona naungan pars"
+   ],
+   "n": 1,
+   "near": "apai sekitar 100% tutupan 6 bulan setelah tanam (Samedani et al., 2015).</p>\n<p>Di mana Mucuna bracteata memiliki keterbatasan, seperti medan curam atau zona naungan parsial, <a href=\"/products/pueraria-javanica-pj\" style=\"color:#1a5276;\">biji Pueraria j",
+   "note": false,
+   "rule": "e7-moist-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-mulch-soil-moisture-evapotranspiration-malaysia-water",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Donde Mucuna bracteata tiene limitaciones, como en terrenos de fuerte pendiente o zonas de"
+   ],
+   "n": 1,
+   "near": "100% de cobertura 6 meses después de la siembra (Samedani et al., 2015).</p>\n<p>Donde Mucuna bracteata tiene limitaciones, como en terrenos de fuerte pendiente o zonas de sombra parcial, las <a href=\"/products/pueraria-javanica-pj\" style=\"color:#1a5276;\">semillas de",
+   "note": false,
+   "rule": "e7-moist-es",
+   "type": "article"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "c10-a-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c10-a-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c10-a-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c10-a-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c10-b-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c10-b-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c10-b-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c10-b-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-choose-d-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-choose-d-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-choose-d-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-choose-d-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e7-choose-a-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e7-choose-a-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e7-choose-a-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e7-choose-a-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e7-choose-c-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e7-choose-c-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e7-choose-c-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e7-choose-c-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e7-moist-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e7-moist-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e7-moist-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e7-moist-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q1-choose-b-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q1-choose-b-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q1-choose-b-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q1-choose-b-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
