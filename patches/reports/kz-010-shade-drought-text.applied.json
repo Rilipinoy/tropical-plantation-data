@@ -1,0 +1,956 @@
+{
+ "check": [],
+ "errors": [],
+ "left_after": [],
+ "mode": "applied",
+ "patch": "kz-010-shade-drought-text",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "best-cover-crop-seeds-coconut-oil-palm-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ", and PJ performs adequately under moderate shade."
+   ],
+   "n": 1,
+   "near": "is the most suited of the three to mature coconut because of its shade tolerance, and PJ performs adequately under moderate shade. Nitrogen fixed by the legume becomes available to the palms as the cover cycles",
+   "note": false,
+   "rule": "e4-three-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-seeds-coconut-oil-palm-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    ", at sapat ang pagganap ng PJ sa ilalim ng katamtamang lilim."
+   ],
+   "n": 1,
+   "near": "pubescens ang pinakaangkop sa mature na niyog dahil sa toleransiya nito sa lilim, at sapat ang pagganap ng PJ sa ilalim ng katamtamang lilim. Ang na-fix na nitrogen ng legume ay nagiging available sa mga palma habang duma",
+   "note": false,
+   "rule": "e4-three-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-seeds-coconut-oil-palm-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ", y PJ se desempeña de forma aceptable bajo sombra moderada."
+   ],
+   "n": 1,
+   "near": "s la más adecuada de las tres para cocotero maduro por su tolerancia a la sombra, y PJ se desempeña de forma aceptable bajo sombra moderada. El nitrógeno fijado por la leguminosa queda disponible para las palmas a medida",
+   "note": false,
+   "rule": "e4-three-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-seeds-coconut-oil-palm-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ", dan PJ tumbuh cukup baik di bawah naungan sedang."
+   ],
+   "n": 1,
+   "near": "aling sesuai di antara ketiganya untuk kelapa dewasa karena toleransi naungannya, dan PJ tumbuh cukup baik di bawah naungan sedang. Nitrogen yang ditambat kacangan menjadi tersedia bagi tanaman kelapa seiring pe",
+   "note": false,
+   "rule": "e4-three-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "control-cogon-grass-imperata-cover-crops",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "PJ fills the gaps and carries longer-term cover as the crop canopy closes and MB naturally"
+   ],
+   "n": 1,
+   "near": "rate 10 kg/ha sown alone; the quantity for your block is set on the quotation). PJ fills the gaps and carries longer-term cover as the crop canopy closes and MB naturally thins.</p>\n<p>Where establishment goes well, the combined MB and PJ cover can reduce c",
+   "note": false,
+   "rule": "c3-cogon-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "control-cogon-grass-imperata-cover-crops",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Pinupunan ng PJ ang mga puwang at nagdadala ng mas pangmatagalang takip habang nagsasara a"
+   ],
+   "n": 1,
+   "near": "g itinanim nang mag-isa; itinatakda sa quotation ang dami para sa iyong block). Pinupunan ng PJ ang mga puwang at nagdadala ng mas pangmatagalang takip habang nagsasara ang canopy ng pananim at natural na numinipis ang MB.</p>\n<p>Kapag maayos ang pagtatatag, kayang pababain ng pinagsamang takip ng MB ",
+   "note": false,
+   "rule": "c3-cogon-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "control-cogon-grass-imperata-cover-crops",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "PJ llena los vacíos y sostiene la cobertura a más largo plazo a medida que el dosel del cu"
+   ],
+   "n": 1,
+   "near": " de 10 kg/ha sembrada sola; la cantidad para su lote se fija en la cotización). PJ llena los vacíos y sostiene la cobertura a más largo plazo a medida que el dosel del cultivo se cierra y MB ralea de forma natural.</p>\n<p>Donde el establecimiento sale bien, la cobertura combinada de MB y PJ pu",
+   "note": false,
+   "rule": "c3-cogon-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "control-cogon-grass-imperata-cover-crops",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "PJ mengisi celah dan menjaga penutupan jangka lebih panjang ketika tajuk tanaman menutup d"
+   ],
+   "n": 1,
+   "near": "n 10 kg/ha ditanam tunggal; jumlah untuk blok Anda ditetapkan dalam penawaran). PJ mengisi celah dan menjaga penutupan jangka lebih panjang ketika tajuk tanaman menutup dan MB menipis secara alami.</p>\n<p>Jika pemapanan berjalan baik, penutup gabungan MB dan PJ dapat menurunka",
+   "note": false,
+   "rule": "c3-cogon-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-mb-pj-cm-cp-cc",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "drought tolerance once established (Afandi et al. 2017)."
+   ],
+   "n": 1,
+   "near": "matters for seasonal rainfall.</strong> Of the five, MB has the best-documented drought tolerance once established (Afandi et al. 2017). PJ and CM are poor choices for drought-prone sites, and Clermont-Dauphin et al.",
+   "note": false,
+   "rule": "q2-five-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-mb-pj-cm-cp-cc",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "sa tagtuyot kapag naitatag na (Afandi et al. 2017)."
+   ],
+   "n": 1,
+   "near": "anahon ang ulan.</strong> Sa lima, ang MB ang may pinakadokumentadong tolerance sa tagtuyot kapag naitatag na (Afandi et al. 2017). Hindi magandang pagpipilian ang PJ at CM para sa mga lugar na madaling matuyot,",
+   "note": false,
+   "rule": "q2-five-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-mb-pj-cm-cp-cc",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "mejor documentada una vez establecida (Afandi et al. 2017)."
+   ],
+   "n": 1,
+   "near": "lluvia es estacional.</strong> De las cinco, MB tiene la tolerancia a la sequía mejor documentada una vez establecida (Afandi et al. 2017). PJ y CM son malas opciones para sitios propensos a la sequía, y Clermont-Dauphi",
+   "note": false,
+   "rule": "q2-five-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-mb-pj-cm-cp-cc",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "terdokumentasi setelah mapan (Afandi et al. 2017)."
+   ],
+   "n": 1,
+   "near": "/strong> Di antara kelimanya, MB memiliki toleransi kekeringan yang paling baik terdokumentasi setelah mapan (Afandi et al. 2017). PJ dan CM adalah pilihan yang buruk untuk lokasi rawan kekeringan, dan Clermont",
+   "note": false,
+   "rule": "q2-five-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "and CM or CP for wetter or shadier patches."
+   ],
+   "n": 1,
+   "near": "ee species together: MB for fast ground cover in open areas, PJ for inter-rows, and CM or CP for wetter or shadier patches. Species selection should match microsite conditions rather than using a single ",
+   "note": false,
+   "rule": "q1-op27-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-oil-palm",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "at CM o CP para sa mas basa o mas malilim na bahagi."
+   ],
+   "n": 1,
+   "near": "MB para sa mabilis na ground cover sa mga bukas na lugar, PJ para sa inter-row, at CM o CP para sa mas basa o mas malilim na bahagi. Dapat tumugma ang pagpili ng species sa kondisyon ng bawat microsite sa halip n",
+   "note": false,
+   "rule": "q1-op27-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "y CM o CP para los sectores más húmedos o más sombreados."
+   ],
+   "n": 1,
+   "near": "para una cobertura rápida del suelo en áreas abiertas, PJ para las entrelíneas, y CM o CP para los sectores más húmedos o más sombreados. La selección de especies debe corresponder a las condiciones de cada micrositio",
+   "note": false,
+   "rule": "q1-op27-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "dan CM atau CP untuk bagian yang lebih basah atau lebih ternaungi."
+   ],
+   "n": 1,
+   "near": "ligus: MB untuk penutupan tanah yang cepat di areal terbuka, PJ untuk gawangan, dan CM atau CP untuk bagian yang lebih basah atau lebih ternaungi. Pemilihan spesies sebaiknya disesuaikan dengan kondisi mikrolokasi, bukan mengg",
+   "note": false,
+   "rule": "q1-op27-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "buy-kudzu-seeds",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "deep-rooting, drought-tolerant"
+   ],
+   "n": 1,
+   "near": "lor:#2E75B6;\">Mucuna bracteata (MB)</a>:</strong> vigorous, high-biomass cover, deep-rooting, drought-tolerant</li>\n<li>\n<strong><a href=\"/products/calopogonium-mucunoides-cm\" style=\"color:#",
+   "note": false,
+   "rule": "q2-buy-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "buy-kudzu-seeds",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "malalim ang ugat, drought-tolerant"
+   ],
+   "n": 1,
+   "near": "B6;\">Mucuna bracteata (MB)</a>:</strong> masiglang cover na mataas ang biomass, malalim ang ugat, drought-tolerant</li>\n\n<li>\n\n<strong><a href=\"/fil/products/calopogonium-mucunoides-cm\" style=\"c",
+   "note": false,
+   "rule": "q2-buy-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "buy-kudzu-seeds",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "de enraizamiento profundo, tolerante a la sequía"
+   ],
+   "n": 1,
+   "near": "5B6;\">Mucuna bracteata (MB)</a>:</strong> cobertura vigorosa y de alta biomasa, de enraizamiento profundo, tolerante a la sequía</li>\n<li>\n<strong><a href=\"/es/products/calopogonium-mucunoides-cm\" style=\"colo",
+   "note": false,
+   "rule": "q2-buy-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "buy-kudzu-seeds",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "berakar dalam, tahan kekeringan"
+   ],
+   "n": 1,
+   "near": "\">Mucuna bracteata (MB)</a>:</strong> penutup yang kuat dan berbiomassa tinggi, berakar dalam, tahan kekeringan</li>\n<li>\n<strong><a href=\"/id/products/calopogonium-mucunoides-cm\" style=\"colo",
+   "note": false,
+   "rule": "q2-buy-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "From around year 4 onward, MB and PJ thin out under shade."
+   ],
+   "n": 2,
+   "near": "q-item\">\n<h3>What cover crops should I use once oil palm canopy closes?</h3>\n<p>From around year 4 onward, MB and PJ thin out under shade. Centrosema pubescens (CP) and Calopogonium caeruleum (CC) persist far better un",
+   "note": false,
+   "rule": "e8-op-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Fast-establishing companion to MB during the immature phase; provides rapid weed suppressi"
+   ],
+   "n": 1,
+   "near": " mixture, with the quantity of each species set on the quotation for your site. Fast-establishing companion to MB during the immature phase; provides rapid weed suppression while the MB cover extends.</p>\n<p class=\"ks-species\">Immature phase / drilled or in holes</p>\n</div>\n<div ",
+   "note": false,
+   "rule": "e1-op-b-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-oil-palm",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Mula mga taon 4 pataas, numinipis ang MB at PJ sa ilalim ng lilim."
+   ],
+   "n": 2,
+   "near": "er crop ang dapat kong gamitin kapag nagsara na ang canopy ng oil palm?</h3>\n<p>Mula mga taon 4 pataas, numinipis ang MB at PJ sa ilalim ng lilim. Ang Centrosema pubescens (CP) at Calopogonium caeruleum (CC) ay lubhang mas tum",
+   "note": false,
+   "rule": "e8-op-a-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-oil-palm",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Mabilis maitatag na kasama ng MB sa immature phase; mabilis nitong pinipigilan ang mga dam"
+   ],
+   "n": 1,
+   "near": "xture, at itinatakda sa quotation para sa iyong site ang dami ng bawat species. Mabilis maitatag na kasama ng MB sa immature phase; mabilis nitong pinipigilan ang mga damo habang lumalawak ang MB.</p>\n<p class=\"ks-species\">Immature phase / sa hilera o sa butas</p>\n</div>\n<div",
+   "note": false,
+   "rule": "e1-op-b-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "A partir del año 4 aproximadamente, MB y PJ pierden densidad bajo sombra."
+   ],
+   "n": 2,
+   "near": "bertura debo usar una vez que se cierra el dosel de la palma de aceite?</h3>\n<p>A partir del año 4 aproximadamente, MB y PJ pierden densidad bajo sombra. Centrosema pubescens (CP) y Calopogonium caeruleum (CC) persisten mucho mejor b",
+   "note": false,
+   "rule": "e8-op-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Compañera de establecimiento rápido de MB durante la fase inmadura; ofrece una supresión r"
+   ],
+   "n": 1,
+   "near": "n mezcla, y la cantidad de cada especie se fija en la cotización para su sitio. Compañera de establecimiento rápido de MB durante la fase inmadura; ofrece una supresión rápida de malezas mientras la cobertura de MB se extiende.</p>\n<p class=\"ks-species\">Fase inmadura / en surcos o en hoyos</p>\n</div>\n<div ",
+   "note": false,
+   "rule": "e1-op-b-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Mulai sekitar tahun 4, MB dan PJ menipis di bawah naungan."
+   ],
+   "n": 2,
+   "near": "nah apa yang sebaiknya saya gunakan setelah tajuk kelapa sawit menutup?</h3>\n<p>Mulai sekitar tahun 4, MB dan PJ menipis di bawah naungan. Centrosema pubescens (CP) dan Calopogonium caeruleum (CC) bertahan jauh lebih b",
+   "note": false,
+   "rule": "e8-op-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Pendamping MB yang cepat mapan selama fase belum menghasilkan; memberikan penekanan gulma "
+   ],
+   "n": 1,
+   "near": "puran, dengan jumlah tiap spesies ditetapkan dalam penawaran untuk lokasi Anda. Pendamping MB yang cepat mapan selama fase belum menghasilkan; memberikan penekanan gulma yang cepat sementara penutup MB meluas.</p>\n<p class=\"ks-species\">Fase belum menghasilkan / dalam larikan atau lubang t",
+   "note": false,
+   "rule": "e1-op-b-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-planting-guide-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "PJ ranks highly for shade tolerance, but under heavier shade it gives way"
+   ],
+   "n": 1,
+   "near": "s are not washed out or drowned</li>\n  <li>Open to moderately shaded interrows: PJ ranks highly for shade tolerance, but under heavier shade it gives way to Centrosema in mixtures (PROSEA 11)</li>\n  <li>Weed pressure is low to modera",
+   "note": false,
+   "rule": "e4-pjg-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-planting-guide-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "mataas ang ranggo ng PJ sa pagtitiis sa lilim, ngunit sa mas mabigat na lilim ay napapalit"
+   ],
+   "n": 1,
+   "near": "g buto at mga punla</li>\n\n  <li>Bukas hanggang katamtamang malilim na interrow: mataas ang ranggo ng PJ sa pagtitiis sa lilim, ngunit sa mas mabigat na lilim ay napapalitan ito ng Centrosema sa mga halo (PROSEA 11)</li>\n\n  <li>Mababa hanggang katamtama",
+   "note": false,
+   "rule": "e4-pjg-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-planting-guide-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "PJ ocupa un lugar alto en tolerancia a la sombra, pero bajo sombra más densa cede"
+   ],
+   "n": 1,
+   "near": "radas ni se ahoguen</li>\n  <li>Entrelíneas abiertas a moderadamente sombreadas: PJ ocupa un lugar alto en tolerancia a la sombra, pero bajo sombra más densa cede ante Centrosema en las mezclas (PROSEA 11)</li>\n  <li>La presión de malezas es ",
+   "note": false,
+   "rule": "e4-pjg-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-planting-guide-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "PJ berperingkat tinggi dalam ketahanan naungan, tetapi di bawah naungan yang lebih berat P"
+   ],
+   "n": 1,
+   "near": "tidak hanyut atau terendam</li>\n  <li>Gawangan terbuka hingga ternaungi sedang: PJ berperingkat tinggi dalam ketahanan naungan, tetapi di bawah naungan yang lebih berat PJ tergeser oleh Centrosema dalam campuran (PROSEA 11)</li>\n  <li>Tekanan gulma rendah hing",
+   "note": false,
+   "rule": "e4-pjg-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-101-tropical-plantations-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "PJ thrives in the Philippine climate and tolerates moderate shade, making it well-suited f"
+   ],
+   "n": 1,
+   "near": " and less should be expected under a closing canopy or on water-limited ground. PJ thrives in the Philippine climate and tolerates moderate shade, making it well-suited for interrow planting in mature plantations.</p><p>PJ is particularly effective for weed suppression due to its vigorous tra",
+   "note": false,
+   "rule": "c3-101-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-101-tropical-plantations-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Umuunlad ang PJ sa klima ng Pilipinas at nakatatagal sa katamtamang lilim, na angkop para "
+   ],
+   "n": 1,
+   "near": "ahan ang mas mababa sa ilalim ng sumasarang canopy o sa lupang kulang sa tubig. Umuunlad ang PJ sa klima ng Pilipinas at nakatatagal sa katamtamang lilim, na angkop para sa pagtatanim sa pagitan ng mga hilera sa mga lumang plantasyon.</p><p>Ang PJ ay partikular na epektibo sa pagpigil sa damo dahil sa masigla nit",
+   "note": false,
+   "rule": "c3-101-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-101-tropical-plantations-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "PJ prospera en el clima filipino y tolera una sombra moderada, lo que la hace adecuada par"
+   ],
+   "n": 1,
+   "near": "esperar menos bajo un dosel que se cierra o en terrenos con limitación de agua. PJ prospera en el clima filipino y tolera una sombra moderada, lo que la hace adecuada para la siembra en las entrelíneas de plantaciones maduras.</p><p>PJ es particularmente eficaz para la supresión de malezas por su vigoroso",
+   "note": false,
+   "rule": "c3-101-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-101-tropical-plantations-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "PJ tumbuh subur di iklim Filipina dan tahan naungan sedang, sehingga sesuai untuk ditanam "
+   ],
+   "n": 1,
+   "near": "ih sedikit di bawah tajuk yang mulai menutup atau pada lahan yang terbatas air. PJ tumbuh subur di iklim Filipina dan tahan naungan sedang, sehingga sesuai untuk ditanam di gawangan perkebunan dewasa.</p><p>PJ sangat efektif untuk penekanan gulma karena tipe tumbuhnya yang menjal",
+   "note": false,
+   "rule": "c3-101-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "oil-palm-expansion-mindanao-soil-management-success",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "PJ delivers long-term nitrogen fixation and slope stabilization,"
+   ],
+   "n": 1,
+   "near": " (it covers the soil 3 to 6 months after sowing, PROSEA 11) to prevent erosion, PJ delivers long-term nitrogen fixation and slope stabilization, and CP maintains coverage under heavy shade as palms mature.</p></div>\n</div>\n<",
+   "note": false,
+   "rule": "e2-exp-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "oil-palm-expansion-mindanao-soil-management-success",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "naghahatid ang PJ ng pangmatagalang pag-fix ng nitrogen at pagpapatatag ng dalisdis,"
+   ],
+   "n": 1,
+   "near": " 3 hanggang 6 na buwan matapos maghasik, PROSEA 11) upang maiwasan ang erosyon, naghahatid ang PJ ng pangmatagalang pag-fix ng nitrogen at pagpapatatag ng dalisdis, at napapanatili ng CP ang pagtakip sa ilalim ng mabigat na lilim habang nagma-m",
+   "note": false,
+   "rule": "e2-exp-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "oil-palm-expansion-mindanao-soil-management-success",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "PJ aporta fijación de nitrógeno a largo plazo y estabilización de pendientes,"
+   ],
+   "n": 1,
+   "near": " suelo de 3 a 6 meses después de la siembra, PROSEA 11) para evitar la erosión, PJ aporta fijación de nitrógeno a largo plazo y estabilización de pendientes, y CP mantiene la cobertura bajo sombra densa a medida que las palmas maduran.</",
+   "note": false,
+   "rule": "e2-exp-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "oil-palm-expansion-mindanao-soil-management-success",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "PJ memberikan penambatan nitrogen jangka panjang dan stabilisasi lereng,"
+   ],
+   "n": 1,
+   "near": "(menutup tanah 3 sampai 6 bulan setelah tanam, PROSEA 11) untuk mencegah erosi, PJ memberikan penambatan nitrogen jangka panjang dan stabilisasi lereng, dan CP mempertahankan penutupan di bawah naungan berat seiring kelapa sawit men",
+   "note": false,
+   "rule": "e2-exp-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-establishment-problems-philippines-diagnosis-solutions",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<a href=\"/products/calopogonium-mucunoides-cm\">Calopogonium mucunoides (CM)</a> and <a hre"
+   ],
+   "n": 1,
+   "near": "r mature tree canopy is a common mistake, particularly in agroforestry systems. <a href=\"/products/calopogonium-mucunoides-cm\">Calopogonium mucunoides (CM)</a> and <a href=\"/products/mucuna-bracteata-mb\">Mucuna bracteata (MB)</a> both require significant light to establish and will thin out and die under heavy shade.</p><p><strong>Diagnosis:</strong> Cover crop establishes initially in gaps betw",
+   "note": false,
+   "rule": "q3-estab-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-establishment-problems-philippines-diagnosis-solutions",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<a href=\"/fil/products/calopogonium-mucunoides-cm\">Calopogonium mucunoides (CM)</a> at <a "
+   ],
+   "n": 1,
+   "near": "uno ay isang karaniwang pagkakamali, lalo na sa mga sistemang agroforestry. Ang <a href=\"/fil/products/calopogonium-mucunoides-cm\">Calopogonium mucunoides (CM)</a> at <a href=\"/fil/products/mucuna-bracteata-mb\">Mucuna bracteata (MB)</a> ay parehong nangangailangan ng sapat na liwanag upang maitatag at manipis at mamamatay sa ilalim ng matinding lilim.</p><p><strong>Diagnosis:</strong> Ang cover crop ay unang natatag sa mga puwang",
+   "note": false,
+   "rule": "q3-estab-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-establishment-problems-philippines-diagnosis-solutions",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<a href=\"/es/products/calopogonium-mucunoides-cm\">Calopogonium mucunoides (CM)</a> y <a hr"
+   ],
+   "n": 1,
+   "near": "el de árboles maduros es un error común, sobre todo en sistemas agroforestales. <a href=\"/es/products/calopogonium-mucunoides-cm\">Calopogonium mucunoides (CM)</a> y <a href=\"/es/products/mucuna-bracteata-mb\">Mucuna bracteata (MB)</a> requieren mucha luz para establecerse, y se ralean y mueren bajo sombra densa.</p><p><strong>Diagnóstico:</strong> El cultivo de cobertura se establece al ini",
+   "note": false,
+   "rule": "q3-estab-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-establishment-problems-philippines-diagnosis-solutions",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<a href=\"/id/products/calopogonium-mucunoides-cm\">Calopogonium mucunoides (CM)</a> dan <a "
+   ],
+   "n": 1,
+   "near": "uk pohon dewasa adalah kesalahan yang umum, terutama dalam sistem agroforestri. <a href=\"/id/products/calopogonium-mucunoides-cm\">Calopogonium mucunoides (CM)</a> dan <a href=\"/id/products/mucuna-bracteata-mb\">Mucuna bracteata (MB)</a> sama-sama memerlukan banyak cahaya untuk mapan dan akan menipis lalu mati di bawah naungan berat.</p><p><strong>Diagnosis:</strong> Tanaman penutup tanah awalnya mapan di celah ",
+   "note": false,
+   "rule": "q3-estab-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "is a fast-growing tropical legume cover crop"
+   ],
+   "n": 1,
+   "near": "trong>Pueraria javanica (PJ)</strong>, also called tropical kudzu or mani-mani, is a fast-growing tropical legume cover crop for rubber, coconut, oil palm and banana. It can accumulate approximately 250 k",
+   "note": false,
+   "rule": "e1-pj-intro-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to <strong>250"
+   ],
+   "n": 1,
+   "near": "nder young rubber in northeast Thailand, <em>Pueraria javanica</em> accumulated up to <strong>250 kg of nitrogen per hectare per year</strong> in above-ground biomass, with 85 t",
+   "note": false,
+   "rule": "n1-bold-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "ay isang mabilis lumaking tropikal na legume cover crop"
+   ],
+   "n": 1,
+   "near": ">Pueraria javanica (PJ)</strong>, na tinatawag ding tropical kudzu o mani-mani, ay isang mabilis lumaking tropikal na legume cover crop para sa goma, niyog, oil palm at saging. Maaari itong makaipon ng humigit-kumul",
+   "note": false,
+   "rule": "e1-pj-intro-fil",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "hanggang <strong>250"
+   ],
+   "n": 1,
+   "near": "goma sa hilagang-silangang Thailand, nakaipon ang <em>Pueraria javanica</em> ng hanggang <strong>250 kg ng nitrogen kada ektarya kada taon</strong> sa above-ground biomass, at 85 h",
+   "note": false,
+   "rule": "n1-bold-fil",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "es una leguminosa de cobertura tropical de crecimiento rápido para"
+   ],
+   "n": 1,
+   "near": "ng>Pueraria javanica (PJ)</strong>, también llamada kudzu tropical o mani-mani, es una leguminosa de cobertura tropical de crecimiento rápido para caucho, cocotero, palma de aceite y banano. Puede acumular aproximadamente 250 ",
+   "note": false,
+   "rule": "e1-pj-intro-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta <strong>250"
+   ],
+   "n": 1,
+   "near": "ajo caucho joven en el noreste de Tailandia, <em>Pueraria javanica</em> acumuló hasta <strong>250 kg de nitrógeno por hectárea por año</strong> en la biomasa aérea, y del 85 al ",
+   "note": false,
+   "rule": "n1-bold-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "adalah kacangan penutup tanah tropis yang cepat tumbuh untuk"
+   ],
+   "n": 1,
+   "near": "rong>Pueraria javanica (PJ)</strong>, juga disebut kudzu tropis atau mani-mani, adalah kacangan penutup tanah tropis yang cepat tumbuh untuk karet, kelapa, kelapa sawit dan pisang. Tanaman ini dapat mengakumulasi sekitar",
+   "note": false,
+   "rule": "e1-pj-intro-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga <strong>250"
+   ],
+   "n": 1,
+   "near": "wah karet muda di Thailand timur laut, <em>Pueraria javanica</em> mengakumulasi hingga <strong>250 kg nitrogen per hektare per tahun</strong> dalam biomassa di atas tanah, dengan",
+   "note": false,
+   "rule": "n1-bold-id",
+   "type": "product"
+  }
+ ],
+ "saved": 44,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "kudzu",
+ "tally": {
+  "c3-101-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c3-101-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c3-101-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c3-101-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c3-cogon-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c3-cogon-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c3-cogon-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c3-cogon-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-op-b-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-op-b-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-op-b-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-op-b-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-pj-intro-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-pj-intro-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-pj-intro-fil | fil | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-pj-intro-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e2-exp-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e2-exp-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e2-exp-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e2-exp-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-pjg-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-pjg-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-pjg-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-pjg-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-three-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-three-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-three-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-three-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e8-op-a-en | en | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "e8-op-a-es | es | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "e8-op-a-fil | fil | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "e8-op-a-id | id | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "n1-bold-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n1-bold-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n1-bold-fil | fil | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n1-bold-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q1-op27-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q1-op27-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q1-op27-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q1-op27-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q2-buy-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q2-buy-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q2-buy-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q2-buy-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q2-five-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q2-five-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q2-five-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q2-five-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-estab-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-estab-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-estab-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-estab-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
