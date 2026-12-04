@@ -1,0 +1,48 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es"
+ ],
+ "rules": [
+  {
+   "id": "n1-cell-en",
+   "locale": "en",
+   "find": "(<td[^>]*>\\s*)Up to 250,",
+   "put": "\\g<1>Approximately 250,",
+   "types": [
+    "page"
+   ]
+  },
+  {
+   "id": "n1-cell-ms",
+   "locale": "ms",
+   "find": "(<td[^>]*>\\s*)Sehingga 250,",
+   "put": "\\g<1>Kira-kira 250,",
+   "types": [
+    "page"
+   ]
+  },
+  {
+   "id": "n1-cell-id",
+   "locale": "id",
+   "find": "(<td[^>]*>\\s*)Hingga 250,",
+   "put": "\\g<1>Sekitar 250,",
+   "types": [
+    "page"
+   ]
+  },
+  {
+   "id": "n1-cell-es",
+   "locale": "es",
+   "find": "(<td[^>]*>\\s*)Hasta 250,",
+   "put": "\\g<1>Aproximadamente 250,",
+   "types": [
+    "page"
+   ]
+  }
+ ]
+}
