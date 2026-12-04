@@ -1,0 +1,444 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es"
+ ],
+ "rules": [
+  {
+   "id": "e1-choose-bal-en",
+   "locale": "en",
+   "find": "PJ\\s+offers\\s+a\\s+balance\\s+of\\s+establishment\\s+speed\\s+and\\s+long\\-term\\s+performance\\.",
+   "put": "PJ is moderately slow during initial establishment, but vigorous and fast-growing once established.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-choose-cover-crops-malaysian-estate"
+   ]
+  },
+  {
+   "id": "e1-choose-bal-ms",
+   "locale": "ms",
+   "find": "PJ\\s+menawarkan\\s+keseimbangan\\s+antara\\s+kelajuan\\s+penubuhan\\s+dan\\s+prestasi\\s+jangka\\s+panjang\\.",
+   "put": "PJ agak perlahan pada peringkat awal penubuhan, tetapi subur dan cepat tumbuh setelah bertapak.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-choose-cover-crops-malaysian-estate"
+   ]
+  },
+  {
+   "id": "e1-choose-bal-id",
+   "locale": "id",
+   "find": "PJ\\s+menawarkan\\s+keseimbangan\\s+antara\\s+kecepatan\\s+pertumbuhan\\s+dan\\s+kinerja\\s+jangka\\s+panjang\\.",
+   "put": "PJ agak lambat pada tahap awal pemapanan, tetapi tumbuh kuat dan cepat setelah mapan.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-choose-cover-crops-malaysian-estate"
+   ]
+  },
+  {
+   "id": "e1-choose-bal-es",
+   "locale": "es",
+   "find": "La\\s+PJ\\s+ofrece\\s+un\\s+equilibrio\\s+entre\\s+velocidad\\s+de\\s+establecimiento\\s+y\\s+desempeño\\s+a\\s+largo\\s+plazo\\.",
+   "put": "La PJ es moderadamente lenta durante el establecimiento inicial, pero vigorosa y de crecimiento rápido una vez establecida.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-choose-cover-crops-malaysian-estate"
+   ]
+  },
+  {
+   "id": "e2-mix-a-en",
+   "locale": "en",
+   "find": "PJ\\s+provides\\s+excellent\\s+long\\-term\\s+ground\\s+cover\\s+but",
+   "put": "PJ provides dense ground cover through the immature years but",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages"
+   ]
+  },
+  {
+   "id": "e2-mix-a-ms",
+   "locale": "ms",
+   "find": "PJ\\s+menyediakan\\s+penutup\\s+bumi\\s+jangka\\s+panjang\\s+yang\\s+sangat\\s+baik\\s+tetapi",
+   "put": "PJ menyediakan penutup bumi yang padat sepanjang tahun-tahun belum matang tetapi",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages"
+   ]
+  },
+  {
+   "id": "e2-mix-a-id",
+   "locale": "id",
+   "find": "PJ\\s+menyediakan\\s+penutup\\s+tanah\\s+jangka\\s+panjang\\s+yang\\s+sangat\\s+baik\\s+tetapi",
+   "put": "PJ menyediakan penutup tanah yang rapat selama masa tanaman belum menghasilkan tetapi",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages"
+   ]
+  },
+  {
+   "id": "e2-mix-a-es",
+   "locale": "es",
+   "find": "La\\s+PJ\\s+proporciona\\s+una\\s+excelente\\s+cobertura\\s+del\\s+suelo\\s+a\\s+largo\\s+plazo,\\s+pero",
+   "put": "La PJ proporciona una cobertura densa del suelo durante los años inmaduros, pero",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages"
+   ]
+  },
+  {
+   "id": "e2-mix-b-en",
+   "locale": "en",
+   "find": "does\\s+not\\s+persist\\s+as\\s+long\\s+as\\s+PJ\\s+in\\s+mature\\s+plantations\\.",
+   "put": "does not persist as long as PJ.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages"
+   ]
+  },
+  {
+   "id": "e2-mix-b-ms",
+   "locale": "ms",
+   "find": "tidak\\s+bertahan\\s+lama\\s+seperti\\s+PJ\\s+di\\s+ladang\\s+matang\\.",
+   "put": "tidak bertahan selama PJ.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages"
+   ]
+  },
+  {
+   "id": "e2-mix-b-id",
+   "locale": "id",
+   "find": "tidak\\s+bertahan\\s+selama\\s+PJ\\s+di\\s+perkebunan\\s+dewasa\\.",
+   "put": "tidak bertahan selama PJ.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages"
+   ]
+  },
+  {
+   "id": "e2-mix-b-es",
+   "locale": "es",
+   "find": "no\\s+persiste\\s+tanto\\s+como\\s+la\\s+PJ\\s+en\\s+las\\s+plantaciones\\s+maduras\\.",
+   "put": "no persiste tanto como la PJ.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages"
+   ]
+  },
+  {
+   "id": "e2-mix-c-en",
+   "locale": "en",
+   "find": "providing\\s+the\\s+long\\-term\\s+erosion\\s+control\\s+and\\s+weed\\s+suppression\\s+that\\s+estates\\s+depend\\s+on\\.",
+   "put": "providing erosion control and weed suppression while the canopy is open.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages"
+   ]
+  },
+  {
+   "id": "e2-mix-c-ms",
+   "locale": "ms",
+   "find": "menyediakan\\s+kawalan\\s+hakisan\\s+dan\\s+penekanan\\s+rumpai\\s+jangka\\s+panjang\\s+yang\\s+diperlukan\\s+oleh\\s+estet\\.",
+   "put": "menyediakan kawalan hakisan dan penekanan rumpai semasa kanopi masih terbuka.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages"
+   ]
+  },
+  {
+   "id": "e2-mix-c-id",
+   "locale": "id",
+   "find": "menyediakan\\s+pengendalian\\s+erosi\\s+jangka\\s+panjang\\s+dan\\s+penekanan\\s+gulma\\s+yang\\s+diandalkan\\s+oleh\\s+perkebunan\\.",
+   "put": "menyediakan pengendalian erosi dan penekanan gulma selama kanopi masih terbuka.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages"
+   ]
+  },
+  {
+   "id": "e2-mix-c-es",
+   "locale": "es",
+   "find": "y\\s+aporta\\s+el\\s+control\\s+de\\s+la\\s+erosión\\s+y\\s+la\\s+supresión\\s+de\\s+malezas\\s+a\\s+largo\\s+plazo\\s+de\\s+los\\s+que\\s+dependen\\s+las\\s+plantaciones\\.",
+   "put": "y aporta el control de la erosión y la supresión de malezas mientras el dosel está abierto.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages"
+   ]
+  },
+  {
+   "id": "e2-mix-d-en",
+   "locale": "en",
+   "find": "PJ\\s+builds\\s+the\\s+long\\-term\\s+dense\\s+ground\\s+cover,\\s+and\\s+CC",
+   "put": "PJ builds the dense ground cover of the immature years, and CC",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages"
+   ]
+  },
+  {
+   "id": "e2-mix-d-ms",
+   "locale": "ms",
+   "find": "PJ\\s+membina\\s+penutup\\s+tanah\\s+padat\\s+jangka\\s+panjang,\\s+dan\\s+CC",
+   "put": "PJ membina penutup tanah padat bagi tahun-tahun belum matang, dan CC",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages"
+   ]
+  },
+  {
+   "id": "e2-mix-d-id",
+   "locale": "id",
+   "find": "PJ\\s+membangun\\s+penutup\\s+tanah\\s+padat\\s+jangka\\s+panjang,\\s+dan\\s+CC",
+   "put": "PJ membangun penutup tanah padat selama masa tanaman belum menghasilkan, dan CC",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages"
+   ]
+  },
+  {
+   "id": "e2-mix-d-es",
+   "locale": "es",
+   "find": "la\\s+PJ\\s+forma\\s+la\\s+cobertura\\s+del\\s+suelo\\s+densa\\s+a\\s+largo\\s+plazo\\s+y\\s+la\\s+CC",
+   "put": "la PJ forma la cobertura densa del suelo de los años inmaduros y la CC",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages"
+   ]
+  },
+  {
+   "id": "e2-mix-e-en",
+   "locale": "en",
+   "find": "and\\s+persists\\s+long\\-term\\s+as\\s+the\\s+primary\\s+ground\\s+cover\\s+species\\.",
+   "put": "and is the primary ground cover species while the canopy is open; it may decline after approximately 3 to 4 years (PROSEA 11).",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages"
+   ]
+  },
+  {
+   "id": "e2-mix-e-ms",
+   "locale": "ms",
+   "find": "dan\\s+kekal\\s+jangka\\s+panjang\\s+sebagai\\s+spesies\\s+penutup\\s+tanah\\s+utama\\.",
+   "put": "dan menjadi spesies penutup tanah utama semasa kanopi masih terbuka; ia mungkin merosot selepas kira-kira 3 hingga 4 tahun (PROSEA 11).",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages"
+   ]
+  },
+  {
+   "id": "e2-mix-e-id",
+   "locale": "id",
+   "find": "dan\\s+bertahan\\s+jangka\\s+panjang\\s+sebagai\\s+spesies\\s+penutup\\s+tanah\\s+utama\\.",
+   "put": "dan menjadi spesies penutup tanah utama selama kanopi masih terbuka; PJ dapat menurun setelah sekitar 3 sampai 4 tahun (PROSEA 11).",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages"
+   ]
+  },
+  {
+   "id": "e2-mix-e-es",
+   "locale": "es",
+   "find": "y\\s+persiste\\s+a\\s+largo\\s+plazo\\s+como\\s+la\\s+principal\\s+especie\\s+de\\s+cobertura\\s+del\\s+suelo\\.",
+   "put": "y es la principal especie de cobertura del suelo mientras el dosel está abierto; puede decaer después de aproximadamente 3 a 4 años (PROSEA 11).",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages"
+   ]
+  },
+  {
+   "id": "e2-india-en",
+   "locale": "en",
+   "find": "as\\s+the\\s+long\\-lived\\s+legume",
+   "put": "as the longer-lived legume",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-india"
+   ]
+  },
+  {
+   "id": "e2-india-ms",
+   "locale": "ms",
+   "find": "sebagai\\s+kekacang\\s+yang\\s+tahan\\s+lama",
+   "put": "sebagai kekacang yang lebih panjang hayatnya",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-india"
+   ]
+  },
+  {
+   "id": "e2-india-id",
+   "locale": "id",
+   "find": "sebagai\\s+legum\\s+berumur\\s+panjang",
+   "put": "sebagai legum yang berumur lebih panjang",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-india"
+   ]
+  },
+  {
+   "id": "e2-india-es",
+   "locale": "es",
+   "find": "como\\s+leguminosa\\s+de\\s+larga\\s+duración",
+   "put": "como leguminosa de mayor duración",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-india"
+   ]
+  },
+  {
+   "id": "e3-cm-art-en",
+   "locale": "en",
+   "find": "CM\\s+is\\s+a\\s+twining\\s+annual\\s+or\\s+short\\-lived\\s+perennial\\s+legume\\s+with\\s+light\\s+requirements",
+   "put": "CM is a twining, short-lived perennial legume that may behave as an annual under seasonally dry conditions (Tropical Forages), with light requirements",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cm-erosion-control-for-young-oil-palm-blocks"
+   ]
+  },
+  {
+   "id": "e3-cm-art-ms",
+   "locale": "ms",
+   "find": "CM\\s+ialah\\s+legum\\s+tahunan\\s+atau\\s+saka\\s+berumur\\s+pendek\\s+yang\\s+memanjat\\s+dengan\\s+keperluan\\s+cahaya",
+   "put": "CM ialah legum saka berumur pendek yang memanjat dan mungkin berkelakuan seperti tanaman semusim dalam keadaan kering bermusim (Tropical Forages), dengan keperluan cahaya",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cm-erosion-control-for-young-oil-palm-blocks"
+   ]
+  },
+  {
+   "id": "e3-cm-art-id",
+   "locale": "id",
+   "find": "CM\\s+adalah\\s+legum\\s+semusim\\s+membelit\\s+atau\\s+perenial\\s+berumur\\s+pendek\\s+dengan\\s+kebutuhan\\s+cahaya",
+   "put": "CM adalah legum membelit, perenial berumur pendek yang dapat berperilaku seperti tanaman semusim dalam kondisi kering musiman (Tropical Forages), dengan kebutuhan cahaya",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cm-erosion-control-for-young-oil-palm-blocks"
+   ]
+  },
+  {
+   "id": "e3-cm-art-es",
+   "locale": "es",
+   "find": "CM\\s+es\\s+una\\s+leguminosa\\s+voluble\\s+anual\\s+o\\s+perenne\\s+de\\s+vida\\s+corta,\\s+con\\s+requerimientos\\s+de\\s+luz",
+   "put": "CM es una leguminosa voluble, perenne de vida corta, que puede comportarse como anual en condiciones estacionalmente secas (Tropical Forages), con requerimientos de luz",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cm-erosion-control-for-young-oil-palm-blocks"
+   ]
+  },
+  {
+   "id": "e3-ccvscm-en",
+   "locale": "en",
+   "find": "is\\s+a\\s+vigorous,\\s+fast\\-spreading\\s+annual\\s+to\\s+short\\-lived\\s+perennial\\s+legume\\.",
+   "put": "is a vigorous, fast-spreading, short-lived perennial legume that may behave as an annual under seasonally dry conditions (Tropical Forages).",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-vs-mucunoides"
+   ]
+  },
+  {
+   "id": "e3-ccvscm-ms",
+   "locale": "ms",
+   "find": "adalah\\s+kekacang\\s+tahunan\\s+hingga\\s+saka\\s+jangka\\s+pendek\\s+yang\\s+cergas\\s+dan\\s+cepat\\s+merebak\\.",
+   "put": "adalah kekacang saka jangka pendek yang cergas dan cepat merebak, dan mungkin berkelakuan seperti tanaman semusim dalam keadaan kering bermusim (Tropical Forages).",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-vs-mucunoides"
+   ]
+  },
+  {
+   "id": "e3-ccvscm-id",
+   "locale": "id",
+   "find": "adalah\\s+legum\\s+semusim\\s+hingga\\s+tahunan\\s+berumur\\s+pendek\\s+yang\\s+tumbuh\\s+kuat\\s+dan\\s+cepat\\s+menyebar\\.",
+   "put": "adalah legum tahunan berumur pendek yang tumbuh kuat dan cepat menyebar, dan dapat berperilaku seperti tanaman semusim dalam kondisi kering musiman (Tropical Forages).",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-vs-mucunoides"
+   ]
+  },
+  {
+   "id": "e3-ccvscm-es",
+   "locale": "es",
+   "find": "es\\s+una\\s+leguminosa\\s+vigorosa,\\s+de\\s+expansión\\s+rápida,\\s+anual\\s+o\\s+perenne\\s+de\\s+vida\\s+corta\\.",
+   "put": "es una leguminosa vigorosa, de expansión rápida y perenne de vida corta, que puede comportarse como anual en condiciones estacionalmente secas (Tropical Forages).",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-vs-mucunoides"
+   ]
+  }
+ ]
+}
