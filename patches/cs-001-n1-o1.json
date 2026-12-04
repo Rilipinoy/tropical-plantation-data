@@ -1,7 +1,7 @@
 {
  "store": "chemiseed",
  "active": true,
- "apply": false,
+ "apply": true,
  "languages": [
   "ms",
   "id",
@@ -246,7 +246,7 @@
    "id": "o1-b-ms",
    "locale": "ms",
    "find": "\\bsehingga\\s+((?:<(?:strong|b|em|span)[^>]*>\\s*)*(?:88|98)\\s?(?:%|peratus))",
-   "put": "sebanyak \\g<1>",
+   "put": "\\g<1>",
    "types": [
     "page",
     "article",
@@ -259,7 +259,7 @@
    "id": "o1-b-id",
    "locale": "id",
    "find": "\\bhingga\\s+((?:<(?:strong|b|em|span)[^>]*>\\s*)*(?:88|98)\\s?(?:%|persen))",
-   "put": "sebesar \\g<1>",
+   "put": "\\g<1>",
    "types": [
     "page",
     "article",
