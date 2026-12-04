@@ -591,8 +591,8 @@
   {
    "id": "q3-vs1-mbs-en",
    "locale": "en",
-   "find": "The\\s+shade\\-tolerant\\s+one\\.\\s+This\\s+is\\s+why\\s+MB\\s+is\\s+used\\s+under\\s+maturing\\s+oil\\s+palm\\.\\s+Biomass\\s+falls\\s+under\\s+full\\s+canopy\\s+closure\\.",
-   "put": "Moderate to high through canopy maturation; biomass falls under heavy, fully closed canopies. This is why MB is used under maturing oil palm.",
+   "find": "(<strong>)?The\\s+shade\\-tolerant\\s+one\\.(</strong>)?\\s+This\\s+is\\s+why\\s+MB\\s+is\\s+used\\s+under\\s+maturing\\s+oil\\s+palm\\.\\s+Biomass\\s+falls\\s+under\\s+full\\s+canopy\\s+closure\\.",
+   "put": "\\g<1>Moderate to high through canopy maturation; biomass falls under heavy, fully closed canopies.\\g<2> This is why MB is used under maturing oil palm.",
    "types": [
     "page"
    ],
@@ -603,8 +603,8 @@
   {
    "id": "q3-vs1-mbs-ms",
    "locale": "ms",
-   "find": "Spesies\\s+yang\\s+tahan\\s+teduhan\\.\\s+Sebab\\s+itulah\\s+MB\\s+digunakan\\s+di\\s+bawah\\s+kelapa\\s+sawit\\s+yang\\s+semakin\\s+matang\\.\\s+Biojisim\\s+berkurangan\\s+apabila\\s+kanopi\\s+tertutup\\s+sepenuhnya\\.",
-   "put": "Sederhana hingga tinggi sepanjang kanopi menjadi matang; biojisim berkurangan di bawah kanopi tebal yang tertutup sepenuhnya. Sebab itulah MB digunakan di bawah kelapa sawit yang semakin matang.",
+   "find": "(<strong>)?Spesies\\s+yang\\s+tahan\\s+teduhan\\.(</strong>)?\\s+Sebab\\s+itulah\\s+MB\\s+digunakan\\s+di\\s+bawah\\s+kelapa\\s+sawit\\s+yang\\s+semakin\\s+matang\\.\\s+Biojisim\\s+berkurangan\\s+apabila\\s+kanopi\\s+tertutup\\s+sepenuhnya\\.",
+   "put": "\\g<1>Sederhana hingga tinggi sepanjang kanopi menjadi matang; biojisim berkurangan di bawah kanopi tebal yang tertutup sepenuhnya.\\g<2> Sebab itulah MB digunakan di bawah kelapa sawit yang semakin matang.",
    "types": [
     "page"
    ],
@@ -615,8 +615,8 @@
   {
    "id": "q3-vs1-mbs-id",
    "locale": "id",
-   "find": "Spesies\\s+yang\\s+toleran\\s+naungan\\.\\s+Inilah\\s+sebabnya\\s+MB\\s+digunakan\\s+di\\s+bawah\\s+kelapa\\s+sawit\\s+yang\\s+makin\\s+dewasa\\.\\s+Biomassa\\s+menurun\\s+saat\\s+kanopi\\s+tertutup\\s+penuh\\.",
-   "put": "Sedang hingga tinggi selama kanopi menuju dewasa; biomassa menurun di bawah kanopi rapat yang tertutup penuh. Inilah sebabnya MB digunakan di bawah kelapa sawit yang makin dewasa.",
+   "find": "(<strong>)?Spesies\\s+yang\\s+toleran\\s+naungan\\.(</strong>)?\\s+Inilah\\s+sebabnya\\s+MB\\s+digunakan\\s+di\\s+bawah\\s+kelapa\\s+sawit\\s+yang\\s+makin\\s+dewasa\\.\\s+Biomassa\\s+menurun\\s+saat\\s+kanopi\\s+tertutup\\s+penuh\\.",
+   "put": "\\g<1>Sedang hingga tinggi selama kanopi menuju dewasa; biomassa menurun di bawah kanopi rapat yang tertutup penuh.\\g<2> Inilah sebabnya MB digunakan di bawah kelapa sawit yang makin dewasa.",
    "types": [
     "page"
    ],
@@ -627,8 +627,8 @@
   {
    "id": "q3-vs1-mbs-es",
    "locale": "es",
-   "find": "La\\s+especie\\s+tolerante\\s+a\\s+la\\s+sombra\\.\\s+Por\\s+eso\\s+MB\\s+se\\s+utiliza\\s+bajo\\s+palma\\s+de\\s+aceite\\s+en\\s+maduración\\.\\s+La\\s+biomasa\\s+disminuye\\s+cuando\\s+el\\s+dosel\\s+se\\s+cierra\\s+por\\s+completo\\.",
-   "put": "Moderada a alta durante la maduración del dosel; la biomasa disminuye bajo doseles densos y totalmente cerrados. Por eso MB se utiliza bajo palma de aceite en maduración.",
+   "find": "(<strong>)?La\\s+especie\\s+tolerante\\s+a\\s+la\\s+sombra\\.(</strong>)?\\s+Por\\s+eso\\s+MB\\s+se\\s+utiliza\\s+bajo\\s+palma\\s+de\\s+aceite\\s+en\\s+maduración\\.\\s+La\\s+biomasa\\s+disminuye\\s+cuando\\s+el\\s+dosel\\s+se\\s+cierra\\s+por\\s+completo\\.",
+   "put": "\\g<1>Moderada a alta durante la maduración del dosel; la biomasa disminuye bajo doseles densos y totalmente cerrados.\\g<2> Por eso MB se utiliza bajo palma de aceite en maduración.",
    "types": [
     "page"
    ],
