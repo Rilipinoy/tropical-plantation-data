@@ -1,6 +1,6 @@
 {
  "store": "kudzu",
- "active": true,
+ "active": false,
  "apply": false,
  "languages": [
   "fil",
@@ -296,5 +296,6 @@
     "cover-crop-seed-storage-viability-humid"
    ]
   }
- ]
+ ],
+ "status": "Dry run only. Waits for the article and translation scopes; switch active on to run."
 }
