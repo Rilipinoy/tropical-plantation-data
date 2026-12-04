@@ -1,0 +1,116 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es"
+ ],
+ "rules": [
+  {
+   "id": "s5-g-a-en",
+   "locale": "en",
+   "find": "Scarify\\s+the\\s+seed(?=[.<\"])",
+   "put": "Soak the seed",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-g-a-ms",
+   "locale": "ms",
+   "find": "Gores\\s+kulit\\s+biji(?=[.<\"])",
+   "put": "Rendam biji benih",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-g-a-id",
+   "locale": "id",
+   "find": "Lakukan\\s+skarifikasi\\s+benih(?=[.<\"])",
+   "put": "Rendam benih",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-g-a-es",
+   "locale": "es",
+   "find": "Escarifique\\s+la\\s+semilla(?=[.<\"])",
+   "put": "Remoje la semilla",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-g-b-en",
+   "locale": "en",
+   "find": "A hot-water soak improves (?:and evens out )?germination of hard seed\\.",
+   "put": "Soak the seed in warm water before sowing. Buyers do not need to scarify seed we supply.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-g-b-ms",
+   "locale": "ms",
+   "find": "Rendaman air panas meningkatkan (?:dan menyeragamkan )?percambahan biji benih yang keras\\.",
+   "put": "Rendam biji benih dalam air suam sebelum menyemai. Pembeli tidak perlu menskarifikasi biji benih yang kami bekalkan.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-g-b-id",
+   "locale": "id",
+   "find": "Perendaman dalam air panas meningkatkan (?:dan menyeragamkan )?perkecambahan benih yang keras\\.",
+   "put": "Rendam benih dalam air hangat sebelum ditanam. Pembeli tidak perlu melakukan skarifikasi pada benih yang kami pasok.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "s5-g-b-es",
+   "locale": "es",
+   "find": "Un remojo en agua caliente mejora (?:y uniformiza )?la germinación de la semilla dura\\.",
+   "put": "Remoje la semilla en agua tibia antes de sembrar. El comprador no necesita escarificar la semilla que suministramos.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide"
+   ]
+  }
+ ]
+}
