@@ -1,7 +1,7 @@
 {
  "store": "kudzu",
- "active": true,
- "apply": true,
+ "active": false,
+ "apply": false,
  "languages": [
   "fil",
   "es",
@@ -148,5 +148,5 @@
    "note": true
   }
  ],
- "status": "Dry run after the Kudzu store approved the wider access."
+ "status": "Applied in all four languages on 4 Dec 2026 UTC; switched off."
 }
