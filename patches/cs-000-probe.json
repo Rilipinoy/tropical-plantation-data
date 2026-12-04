@@ -1,6 +1,6 @@
 {
  "store": "chemiseed",
- "active": false,
+ "active": true,
  "apply": false,
  "languages": [
   "ms",
@@ -11,51 +11,54 @@
   {
    "id": "probe-en",
    "locale": "en",
-   "find": "(?:design value|nilai reka bentuk|nilai desain|valor de diseño)[^<]{0,200}",
+   "find": "(?i)[^<>]{0,60}(?:up to|about|sehingga|hingga|hasta|unos|alrededor de|cerca de)(?:\\s|&nbsp;|<[^>]+>)+250(?:\\s|&nbsp;)?kg[^<>]{0,60}",
    "put": "\\g<0>",
    "types": [
-    "product"
-   ],
-   "handles": [
-    "pueraria-javanica-pj"
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
    ]
   },
   {
    "id": "probe-ms",
    "locale": "ms",
-   "find": "(?:design value|nilai reka bentuk|nilai desain|valor de diseño)[^<]{0,200}",
+   "find": "(?i)[^<>]{0,60}(?:up to|about|sehingga|hingga|hasta|unos|alrededor de|cerca de)(?:\\s|&nbsp;|<[^>]+>)+250(?:\\s|&nbsp;)?kg[^<>]{0,60}",
    "put": "\\g<0>",
    "types": [
-    "product"
-   ],
-   "handles": [
-    "pueraria-javanica-pj"
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
    ]
   },
   {
    "id": "probe-id",
    "locale": "id",
-   "find": "(?:design value|nilai reka bentuk|nilai desain|valor de diseño)[^<]{0,200}",
+   "find": "(?i)[^<>]{0,60}(?:up to|about|sehingga|hingga|hasta|unos|alrededor de|cerca de)(?:\\s|&nbsp;|<[^>]+>)+250(?:\\s|&nbsp;)?kg[^<>]{0,60}",
    "put": "\\g<0>",
    "types": [
-    "product"
-   ],
-   "handles": [
-    "pueraria-javanica-pj"
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
    ]
   },
   {
    "id": "probe-es",
    "locale": "es",
-   "find": "(?:design value|nilai reka bentuk|nilai desain|valor de diseño)[^<]{0,200}",
+   "find": "(?i)[^<>]{0,60}(?:up to|about|sehingga|hingga|hasta|unos|alrededor de|cerca de)(?:\\s|&nbsp;|<[^>]+>)+250(?:\\s|&nbsp;)?kg[^<>]{0,60}",
    "put": "\\g<0>",
    "types": [
-    "product"
-   ],
-   "handles": [
-    "pueraria-javanica-pj"
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
    ]
   }
- ],
- "status": "Applied on Chemiseed (en, ms, id, es) on 4 Dec 2026 UTC; switched off."
+ ]
 }
