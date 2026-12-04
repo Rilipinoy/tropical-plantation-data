@@ -1,0 +1,884 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es"
+ ],
+ "rules": [
+  {
+   "id": "e1-advcalc-en",
+   "locale": "en",
+   "find": "establishing\\s+rapidly\\s+in\\s+full\\s+sun\\s+to\\s+moderate\\s+shade;\\s+it\\s+thins\\s+as\\s+the\\s+canopy\\s+closes",
+   "put": "vigorous once established where light is good; it thins as the canopy closes",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "advanced-cover-crop-calculator"
+   ]
+  },
+  {
+   "id": "e1-advcalc-ms",
+   "locale": "ms",
+   "find": "cepat\\s+bertapak\\s+dalam\\s+cahaya\\s+matahari\\s+penuh\\s+hingga\\s+naungan\\s+sederhana;\\s+ia\\s+semakin\\s+jarang\\s+apabila\\s+kanopi\\s+bertaut",
+   "put": "tumbuh subur setelah bertapak di tempat yang cukup cahaya; ia semakin jarang apabila kanopi bertaut",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "advanced-cover-crop-calculator"
+   ]
+  },
+  {
+   "id": "e1-advcalc-id",
+   "locale": "id",
+   "find": "tumbuh\\s+cepat\\s+di\\s+bawah\\s+sinar\\s+matahari\\s+penuh\\s+hingga\\s+naungan\\s+sedang;\\s+makin\\s+jarang\\s+saat\\s+kanopi\\s+menutup",
+   "put": "tumbuh kuat setelah mapan di tempat yang cukup cahaya; makin jarang saat kanopi menutup",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "advanced-cover-crop-calculator"
+   ]
+  },
+  {
+   "id": "e1-advcalc-es",
+   "locale": "es",
+   "find": "se\\s+establece\\s+rápidamente\\s+a\\s+pleno\\s+sol\\s+o\\s+con\\s+sombra\\s+moderada\\s+y\\s+se\\s+ralea\\s+a\\s+medida\\s+que\\s+se\\s+cierra\\s+el\\s+dosel",
+   "put": "es vigorosa una vez establecida donde hay buena luz y se ralea a medida que se cierra el dosel",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "advanced-cover-crop-calculator"
+   ]
+  },
+  {
+   "id": "e1-climcalc-en",
+   "locale": "en",
+   "find": "fast\\-establishing\\s+creeper\\s+suited\\s+to\\s+humid\\s+lowland\\s+conditions",
+   "put": "creeper, vigorous once established, suited to humid lowland conditions",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-calculator"
+   ]
+  },
+  {
+   "id": "e1-climcalc-ms",
+   "locale": "ms",
+   "find": "tumbuhan\\s+menjalar\\s+yang\\s+cepat\\s+tumbuh,\\s+sesuai\\s+untuk\\s+keadaan\\s+tanah\\s+pamah\\s+yang\\s+lembap",
+   "put": "tumbuhan menjalar yang subur setelah bertapak, sesuai untuk keadaan tanah pamah yang lembap",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-calculator"
+   ]
+  },
+  {
+   "id": "e1-climcalc-id",
+   "locale": "id",
+   "find": "tanaman\\s+merambat\\s+yang\\s+cepat\\s+tumbuh,\\s+cocok\\s+untuk\\s+kondisi\\s+dataran\\s+rendah\\s+yang\\s+lembap",
+   "put": "tanaman merambat yang tumbuh kuat setelah mapan, cocok untuk kondisi dataran rendah yang lembap",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-calculator"
+   ]
+  },
+  {
+   "id": "e1-climcalc-es",
+   "locale": "es",
+   "find": "rastrera\\s+de\\s+establecimiento\\s+rápido,\\s+adecuada\\s+para\\s+condiciones\\s+húmedas\\s+de\\s+tierras\\s+bajas",
+   "put": "rastrera vigorosa una vez establecida, adecuada para condiciones húmedas de tierras bajas",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-calculator"
+   ]
+  },
+  {
+   "id": "e1-pjguide-en",
+   "locale": "en",
+   "find": "that\\s+establishes\\s+quickly,\\s+fixes\\s+atmospheric\\s+nitrogen",
+   "put": "that is vigorous once established, fixes atmospheric nitrogen",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-tropical-plantations-guide"
+   ]
+  },
+  {
+   "id": "e1-pjguide-ms",
+   "locale": "ms",
+   "find": "yang\\s+cepat\\s+bertapak,\\s+mengikat\\s+nitrogen\\s+atmosfera",
+   "put": "yang subur setelah bertapak, mengikat nitrogen atmosfera",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-tropical-plantations-guide"
+   ]
+  },
+  {
+   "id": "e1-pjguide-id",
+   "locale": "id",
+   "find": "yang\\s+tumbuh\\s+cepat,\\s+mengikat\\s+nitrogen\\s+atmosfer",
+   "put": "yang tumbuh kuat setelah mapan, mengikat nitrogen atmosfer",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-tropical-plantations-guide"
+   ]
+  },
+  {
+   "id": "e1-pjguide-es",
+   "locale": "es",
+   "find": "que\\s+se\\s+establece\\s+rápidamente,\\s+fija\\s+el\\s+nitrógeno\\s+atmosférico",
+   "put": "que es vigoroso una vez establecido, fija el nitrógeno atmosférico",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-tropical-plantations-guide"
+   ]
+  },
+  {
+   "id": "e1-b2g-en",
+   "locale": "en",
+   "find": "for\\s+rapid\\s+early\\s+cover\\s+on\\s+exposed\\s+subsoil",
+   "put": "for cover on exposed subsoil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "government-b2g-cover-crop-supply"
+   ]
+  },
+  {
+   "id": "e1-b2g-ms",
+   "locale": "ms",
+   "find": "untuk\\s+litupan\\s+awal\\s+yang\\s+cepat\\s+di\\s+subtanah\\s+yang\\s+terdedah",
+   "put": "untuk litupan di subtanah yang terdedah",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "government-b2g-cover-crop-supply"
+   ]
+  },
+  {
+   "id": "e1-b2g-id",
+   "locale": "id",
+   "find": "untuk\\s+penutupan\\s+awal\\s+yang\\s+cepat\\s+pada\\s+subsoil\\s+yang\\s+terbuka",
+   "put": "untuk penutupan pada subsoil yang terbuka",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "government-b2g-cover-crop-supply"
+   ]
+  },
+  {
+   "id": "e1-b2g-es",
+   "locale": "es",
+   "find": "para\\s+lograr\\s+una\\s+cobertura\\s+temprana\\s+y\\s+rápida\\s+sobre\\s+subsuelo\\s+expuesto",
+   "put": "para lograr cobertura sobre subsuelo expuesto",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "government-b2g-cover-crop-supply"
+   ]
+  },
+  {
+   "id": "e1-eros-a-en",
+   "locale": "en",
+   "find": "Vigorous,\\s+fast\\-covering\\s+legumes\\s+such\\s+as",
+   "put": "Vigorous legumes such as",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-erosion-calculator"
+   ]
+  },
+  {
+   "id": "e1-eros-a-ms",
+   "locale": "ms",
+   "find": "Kekacang\\s+yang\\s+tumbuh\\s+subur\\s+dan\\s+cepat\\s+menutup\\s+permukaan\\s+seperti",
+   "put": "Kekacang yang tumbuh subur seperti",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-erosion-calculator"
+   ]
+  },
+  {
+   "id": "e1-eros-a-id",
+   "locale": "id",
+   "find": "Legum\\s+yang\\s+tumbuh\\s+kuat\\s+dan\\s+cepat\\s+menutup\\s+seperti",
+   "put": "Legum yang tumbuh kuat seperti",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-erosion-calculator"
+   ]
+  },
+  {
+   "id": "e1-eros-a-es",
+   "locale": "es",
+   "find": "leguminosas\\s+vigorosas\\s+y\\s+de\\s+cobertura\\s+rápida,\\s+como",
+   "put": "leguminosas vigorosas, como",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-erosion-calculator"
+   ]
+  },
+  {
+   "id": "e1-eros-b-en",
+   "locale": "en",
+   "find": "because\\s+they\\s+close\\s+the\\s+canopy\\s+quickly\\s+and\\s+persist",
+   "put": "because they form a dense ground cover once established",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-erosion-calculator"
+   ]
+  },
+  {
+   "id": "e1-eros-b-ms",
+   "locale": "ms",
+   "find": "kerana\\s+ia\\s+cepat\\s+menutup\\s+kanopi\\s+dan\\s+tahan\\s+lama",
+   "put": "kerana ia membentuk litupan bumi yang padat setelah bertapak",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-erosion-calculator"
+   ]
+  },
+  {
+   "id": "e1-eros-b-id",
+   "locale": "id",
+   "find": "karena\\s+cepat\\s+menutup\\s+kanopi\\s+dan\\s+bertahan\\s+lama",
+   "put": "karena membentuk penutup tanah yang rapat setelah mapan",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-erosion-calculator"
+   ]
+  },
+  {
+   "id": "e1-eros-b-es",
+   "locale": "es",
+   "find": "porque\\s+cierran\\s+el\\s+dosel\\s+con\\s+rapidez\\s+y\\s+persisten",
+   "put": "porque forman una cobertura densa del suelo una vez establecidas",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-erosion-calculator"
+   ]
+  },
+  {
+   "id": "e1-guide-a-en",
+   "locale": "en",
+   "find": "fast\\-establishing\\s+species\\s+for\\s+open\\s+and\\s+immature\\s+ground",
+   "put": "pioneer species for open and immature ground, vigorous once established",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-guide"
+   ]
+  },
+  {
+   "id": "e1-guide-a-ms",
+   "locale": "ms",
+   "find": "spesies\\s+yang\\s+cepat\\s+tumbuh\\s+untuk\\s+tanah\\s+terbuka\\s+dan\\s+belum\\s+matang",
+   "put": "spesies perintis untuk tanah terbuka dan belum matang, subur setelah bertapak",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-guide"
+   ]
+  },
+  {
+   "id": "e1-guide-a-id",
+   "locale": "id",
+   "find": "spesies\\s+yang\\s+cepat\\s+tumbuh\\s+untuk\\s+lahan\\s+terbuka\\s+dan\\s+tanaman\\s+belum\\s+menghasilkan",
+   "put": "spesies perintis untuk lahan terbuka dan tanaman belum menghasilkan, tumbuh kuat setelah mapan",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-guide"
+   ]
+  },
+  {
+   "id": "e1-guide-a-es",
+   "locale": "es",
+   "find": "especie\\s+de\\s+establecimiento\\s+rápido\\s+para\\s+terreno\\s+abierto\\s+e\\s+inmaduro",
+   "put": "especie pionera para terreno abierto e inmaduro, vigorosa una vez establecida",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-guide"
+   ]
+  },
+  {
+   "id": "e1-guide-b-en",
+   "locale": "en",
+   "find": "drilled\\s+or\\s+planted\\s+in\\s+holes,\\s+establish\\s+fast\\s+on\\s+open\\s+and\\s+immature\\s+ground;",
+   "put": "drilled or planted in holes, suit open and immature ground;",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-guide"
+   ]
+  },
+  {
+   "id": "e1-guide-b-ms",
+   "locale": "ms",
+   "find": "yang\\s+ditanam\\s+dalam\\s+alur\\s+atau\\s+lubang,\\s+cepat\\s+tumbuh\\s+di\\s+tanah\\s+terbuka\\s+dan\\s+belum\\s+matang;",
+   "put": "yang ditanam dalam alur atau lubang, sesuai untuk tanah terbuka dan belum matang;",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-guide"
+   ]
+  },
+  {
+   "id": "e1-guide-b-id",
+   "locale": "id",
+   "find": "yang\\s+ditanam\\s+dalam\\s+alur\\s+atau\\s+lubang\\s+tanam,\\s+tumbuh\\s+cepat\\s+di\\s+lahan\\s+terbuka\\s+dan\\s+TBM;",
+   "put": "yang ditanam dalam alur atau lubang tanam, cocok untuk lahan terbuka dan TBM;",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-guide"
+   ]
+  },
+  {
+   "id": "e1-guide-b-es",
+   "locale": "es",
+   "find": "sembradas\\s+en\\s+surcos\\s+o\\s+en\\s+hoyos,\\s+se\\s+establecen\\s+rápidamente\\s+en\\s+terreno\\s+abierto\\s+e\\s+inmaduro;",
+   "put": "sembradas en surcos o en hoyos, son adecuadas para terreno abierto e inmaduro;",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-guide"
+   ]
+  },
+  {
+   "id": "e1-gm-en",
+   "locale": "en",
+   "find": "fast\\s+cover\\s+and\\s+strong\\s+nitrogen\\s+contribution\\s+on\\s+open\\s+ground",
+   "put": "vigorous cover once established and strong nitrogen contribution on open ground",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "green-manure-guide"
+   ]
+  },
+  {
+   "id": "e1-gm-ms",
+   "locale": "ms",
+   "find": "penutup\\s+pantas\\s+dan\\s+sumbangan\\s+nitrogen\\s+yang\\s+kuat\\s+di\\s+tanah\\s+terbuka",
+   "put": "penutup yang subur setelah bertapak dan sumbangan nitrogen yang kuat di tanah terbuka",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "green-manure-guide"
+   ]
+  },
+  {
+   "id": "e1-gm-id",
+   "locale": "id",
+   "find": "penutup\\s+cepat\\s+dan\\s+kontribusi\\s+nitrogen\\s+yang\\s+kuat\\s+di\\s+lahan\\s+terbuka",
+   "put": "penutup yang tumbuh kuat setelah mapan dan kontribusi nitrogen yang kuat di lahan terbuka",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "green-manure-guide"
+   ]
+  },
+  {
+   "id": "e1-gm-es",
+   "locale": "es",
+   "find": "cobertura\\s+rápida\\s+y\\s+un\\s+aporte\\s+de\\s+nitrógeno\\s+importante\\s+en\\s+terreno\\s+abierto",
+   "put": "cobertura vigorosa una vez establecida y un aporte de nitrógeno importante en terreno abierto",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "green-manure-guide"
+   ]
+  },
+  {
+   "id": "e1-cmp-mix-en",
+   "locale": "en",
+   "find": "fast\\s+establishment\\s+with\\s+high\\s+early\\s+biomass\\.",
+   "put": "a common starting mixture, with CM usually the first to establish (PROSEA 11).",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ]
+  },
+  {
+   "id": "e1-cmp-mix-ms",
+   "locale": "ms",
+   "find": "penubuhan\\s+yang\\s+cepat\\s+dengan\\s+biojisim\\s+awal\\s+yang\\s+tinggi\\.",
+   "put": "campuran permulaan yang biasa, dengan CM lazimnya yang pertama bertapak (PROSEA 11).",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ]
+  },
+  {
+   "id": "e1-cmp-mix-id",
+   "locale": "id",
+   "find": "penutupan\\s+yang\\s+cepat\\s+dengan\\s+biomassa\\s+awal\\s+yang\\s+tinggi\\.",
+   "put": "campuran awal yang umum, dengan CM biasanya yang pertama mapan (PROSEA 11).",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ]
+  },
+  {
+   "id": "e1-cmp-mix-es",
+   "locale": "es",
+   "find": "establecimiento\\s+rápido\\s+con\\s+alta\\s+biomasa\\s+temprana\\.",
+   "put": "una mezcla inicial habitual, en la que CM suele ser la primera en establecerse (PROSEA 11).",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ]
+  },
+  {
+   "id": "e4-erosion-en",
+   "locale": "en",
+   "find": "self\\-regenerating\\s+cover\\s+under\\s+moderate\\s+shade;\\s+strong",
+   "put": "self-regenerating cover while the canopy is open; strong",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-erosion-control-tropical-plantations"
+   ]
+  },
+  {
+   "id": "e4-erosion-ms",
+   "locale": "ms",
+   "find": "di\\s+bawah\\s+teduhan\\s+sederhana;\\s+pengurangan",
+   "put": "semasa kanopi masih terbuka; pengurangan",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-erosion-control-tropical-plantations"
+   ]
+  },
+  {
+   "id": "e4-erosion-id",
+   "locale": "id",
+   "find": "di\\s+bawah\\s+naungan\\s+sedang;\\s+sangat\\s+mengurangi",
+   "put": "selama kanopi masih terbuka; sangat mengurangi",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-erosion-control-tropical-plantations"
+   ]
+  },
+  {
+   "id": "e4-erosion-es",
+   "locale": "es",
+   "find": "bajo\\s+sombra\\s+moderada;\\s+gran\\s+reducción",
+   "put": "mientras el dosel está abierto; gran reducción",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-erosion-control-tropical-plantations"
+   ]
+  },
+  {
+   "id": "e4-weed-en",
+   "locale": "en",
+   "find": "with\\s+strong,\\s+durable\\s+weed\\s+suppression\\s+under\\s+moderate\\s+shade\\.",
+   "put": "with strong weed suppression while the canopy is open.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-weed-suppression-tropical-plantations"
+   ]
+  },
+  {
+   "id": "e4-weed-ms",
+   "locale": "ms",
+   "find": "dengan\\s+penekanan\\s+rumpai\\s+yang\\s+kuat\\s+dan\\s+tahan\\s+lama\\s+di\\s+bawah\\s+naungan\\s+sederhana\\.",
+   "put": "dengan penekanan rumpai yang kuat semasa kanopi masih terbuka.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-weed-suppression-tropical-plantations"
+   ]
+  },
+  {
+   "id": "e4-weed-id",
+   "locale": "id",
+   "find": "dengan\\s+penekanan\\s+gulma\\s+yang\\s+kuat\\s+dan\\s+tahan\\s+lama\\s+di\\s+bawah\\s+naungan\\s+sedang\\.",
+   "put": "dengan penekanan gulma yang kuat selama kanopi masih terbuka.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-weed-suppression-tropical-plantations"
+   ]
+  },
+  {
+   "id": "e4-weed-es",
+   "locale": "es",
+   "find": "con\\s+una\\s+supresión\\s+de\\s+malezas\\s+fuerte\\s+y\\s+duradera\\s+bajo\\s+sombra\\s+moderada\\.",
+   "put": "con una fuerte supresión de malezas mientras el dosel está abierto.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-weed-suppression-tropical-plantations"
+   ]
+  },
+  {
+   "id": "e1-cpcc-guides-en",
+   "locale": "en",
+   "find": "establish faster but (thin(?: out)? as light falls;)",
+   "put": "\\g<1>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "e1-cpcc-guides-ms",
+   "locale": "ms",
+   "find": "tumbuh\\s+lebih\\s+cepat\\s+tetapi\\s+menipis\\s+apabila\\s+cahaya\\s+berkurangan;",
+   "put": "menipis apabila cahaya berkurangan;",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "e1-cpcc-guides-id",
+   "locale": "id",
+   "find": "tumbuh\\s+lebih\\s+cepat\\s+tetapi\\s+menipis\\s+saat\\s+cahaya\\s+berkurang;",
+   "put": "menipis saat cahaya berkurang;",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "e1-cpcc-guides-es",
+   "locale": "es",
+   "find": "se\\s+establecen\\s+más\\s+rápido,\\s+pero\\s+se\\s+ralean\\s+cuando\\s+disminuye\\s+la\\s+luz;",
+   "put": "se ralean cuando disminuye la luz;",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide"
+   ]
+  },
+  {
+   "id": "e1-gov-en",
+   "locale": "en",
+   "find": "PJ\\s+and\\s+CM\\s+establish\\s+roots\\s+quickly\\s+on\\s+exposed\\s+subsoil",
+   "put": "PJ and CM root into exposed subsoil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "government-cover-crop-supply-malaysia",
+    "government-cover-crop-supply-indonesia"
+   ]
+  },
+  {
+   "id": "e1-gov-ms",
+   "locale": "ms",
+   "find": "PJ\\s+dan\\s+CM\\s+cepat\\s+berakar\\s+di\\s+subtanah\\s+yang\\s+terdedah",
+   "put": "PJ dan CM berakar di subtanah yang terdedah",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "government-cover-crop-supply-malaysia",
+    "government-cover-crop-supply-indonesia"
+   ]
+  },
+  {
+   "id": "e1-gov-id",
+   "locale": "id",
+   "find": "PJ\\s+dan\\s+CM\\s+cepat\\s+berakar\\s+pada\\s+subsoil\\s+yang\\s+terbuka",
+   "put": "PJ dan CM berakar pada subsoil yang terbuka",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "government-cover-crop-supply-malaysia",
+    "government-cover-crop-supply-indonesia"
+   ]
+  },
+  {
+   "id": "e1-gov-es",
+   "locale": "es",
+   "find": "La\\s+PJ\\s+y\\s+la\\s+CM\\s+enraízan\\s+con\\s+rapidez\\s+en\\s+el\\s+subsuelo\\s+expuesto",
+   "put": "La PJ y la CM enraízan en el subsuelo expuesto",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "government-cover-crop-supply-malaysia",
+    "government-cover-crop-supply-indonesia"
+   ]
+  },
+  {
+   "id": "e1-choose-en",
+   "locale": "en",
+   "find": "\\(PJ\\)\\s+are\\s+the\\s+usual\\s+choices\\.",
+   "put": "(PJ) are the usual choices: CM is usually the first to establish (PROSEA 11), while PJ is moderately slow at first and vigorous once established.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-choose-cover-crops-malaysian-estate"
+   ]
+  },
+  {
+   "id": "e1-choose-ms",
+   "locale": "ms",
+   "find": "\\(PJ\\)\\s+ialah\\s+pilihan\\s+biasa\\.",
+   "put": "(PJ) ialah pilihan biasa: CM lazimnya yang pertama bertapak (PROSEA 11), manakala PJ agak perlahan pada awalnya dan subur setelah bertapak.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-choose-cover-crops-malaysian-estate"
+   ]
+  },
+  {
+   "id": "e1-choose-id",
+   "locale": "id",
+   "find": "\\(PJ\\)\\s+adalah\\s+pilihan\\s+yang\\s+umum\\.",
+   "put": "(PJ) adalah pilihan yang umum: CM biasanya yang pertama mapan (PROSEA 11), sedangkan PJ agak lambat pada awalnya dan tumbuh kuat setelah mapan.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-choose-cover-crops-malaysian-estate"
+   ]
+  },
+  {
+   "id": "e1-choose-es",
+   "locale": "es",
+   "find": "\\(PJ\\)\\s+son\\s+las\\s+opciones\\s+habituales\\.",
+   "put": "(PJ) son las opciones habituales: CM suele ser la primera en establecerse (PROSEA 11), mientras que PJ es moderadamente lenta al principio y vigorosa una vez establecida.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-choose-cover-crops-malaysian-estate"
+   ]
+  },
+  {
+   "id": "e1-centro-a-en",
+   "locale": "en",
+   "find": "under\\s+open\\s+canopy,\\s+on\\s+flat\\s+to\\s+gently\\s+undulating\\s+terrain,\\s+where\\s+its\\s+rapid\\s+early\\s+establishment\\s+outcompetes\\s+weed\\s+populations\\s+quickly\\.",
+   "put": "under open canopy, where, once established, its vigorous growth competes strongly with weeds.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ]
+  },
+  {
+   "id": "e1-centro-a-ms",
+   "locale": "ms",
+   "find": "di\\s+bawah\\s+kanopi\\s+terbuka,\\s+di\\s+kawasan\\s+rata\\s+hingga\\s+berbukit\\-bukit\\s+landai,\\s+di\\s+mana\\s+penubuhan\\s+awal\\s+yang\\s+cepat\\s+mengatasi\\s+populasi\\s+rumpai\\s+dengan\\s+pantas\\.",
+   "put": "di bawah kanopi terbuka, di mana pertumbuhannya yang subur setelah bertapak bersaing kuat dengan rumpai.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ]
+  },
+  {
+   "id": "e1-centro-a-id",
+   "locale": "id",
+   "find": "di\\s+bawah\\s+kanopi\\s+terbuka,\\s+di\\s+medan\\s+datar\\s+hingga\\s+bergelombang\\s+landai,\\s+di\\s+mana\\s+penanaman\\s+awalnya\\s+yang\\s+cepat\\s+mengungguli\\s+populasi\\s+gulma\\s+dengan\\s+cepat\\.",
+   "put": "di bawah kanopi terbuka, di mana pertumbuhannya yang kuat setelah mapan bersaing kuat dengan gulma.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ]
+  },
+  {
+   "id": "e1-centro-a-es",
+   "locale": "es",
+   "find": "con\\s+dosel\\s+abierto,\\s+en\\s+terrenos\\s+planos\\s+a\\s+suavemente\\s+ondulados,\\s+donde\\s+su\\s+rápido\\s+establecimiento\\s+inicial\\s+compite\\s+pronto\\s+con\\s+las\\s+poblaciones\\s+de\\s+malezas\\.",
+   "put": "con dosel abierto, donde, una vez establecida, su crecimiento vigoroso compite con fuerza con las malezas.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ]
+  },
+  {
+   "id": "e1-centro-b-en",
+   "locale": "en",
+   "find": "in\\s+the\\s+immature\\s+phase\\s+for\\s+rapid\\s+ground\\s+cover,\\s+then",
+   "put": "in the immature phase for ground cover, then",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ]
+  },
+  {
+   "id": "e1-centro-b-ms",
+   "locale": "ms",
+   "find": "dalam\\s+fasa\\s+belum\\s+matang\\s+untuk\\s+penutup\\s+tanah\\s+yang\\s+cepat,\\s+kemudian",
+   "put": "dalam fasa belum matang untuk penutup tanah, kemudian",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ]
+  },
+  {
+   "id": "e1-centro-b-id",
+   "locale": "id",
+   "find": "pada\\s+fase\\s+imatur\\s+untuk\\s+penutup\\s+tanah\\s+yang\\s+cepat,\\s+kemudian",
+   "put": "pada fase imatur untuk penutup tanah, kemudian",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ]
+  },
+  {
+   "id": "e1-centro-b-es",
+   "locale": "es",
+   "find": "en\\s+la\\s+fase\\s+inmadura\\s+para\\s+lograr\\s+una\\s+cobertura\\s+del\\s+suelo\\s+rápida\\s+y,\\s+luego,",
+   "put": "en la fase inmadura para lograr cobertura del suelo y, luego,",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ]
+  },
+  {
+   "id": "e1-durian-en",
+   "locale": "en",
+   "find": "\\s+for\\s+rapid\\s+ground\\s+cover\\.\\s+Avoid",
+   "put": " for ground cover. Avoid",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "durian-below-ph-5-acidic-soil-stem-canker-fix"
+   ]
+  },
+  {
+   "id": "e1-durian-ms",
+   "locale": "ms",
+   "find": "\\s+untuk\\s+penutup\\s+tanah\\s+yang\\s+cepat\\.\\s+Elakkan",
+   "put": " untuk penutup tanah. Elakkan",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "durian-below-ph-5-acidic-soil-stem-canker-fix"
+   ]
+  },
+  {
+   "id": "e1-durian-id",
+   "locale": "id",
+   "find": "\\s+untuk\\s+penutup\\s+tanah\\s+yang\\s+cepat\\.\\s+Hindari",
+   "put": " untuk penutup tanah. Hindari",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "durian-below-ph-5-acidic-soil-stem-canker-fix"
+   ]
+  },
+  {
+   "id": "e1-durian-es",
+   "locale": "es",
+   "find": "\\s+para\\s+una\\s+cobertura\\s+rápida\\s+del\\s+suelo\\.\\s+Evite",
+   "put": " para la cobertura del suelo. Evite",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "durian-below-ph-5-acidic-soil-stem-canker-fix"
+   ]
+  }
+ ]
+}
