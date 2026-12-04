@@ -1,0 +1,195 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "patch": "kz-003-articles-rulings",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "have hard seed coats and benefit from scarification."
+   ],
+   "n": 1,
+   "near": "ies between lots. Some species, such as Mucuna bracteata and Pueraria javanica, have hard seed coats and benefit from scarification.\",\"url\":\"https://www.kudzuseeds.com/pages/cover-crops-soil-glossary#germination\"",
+   "note": false,
+   "rule": "s5-en-gl2",
+   "type": "page"
+  },
+  {
+   "action": "no scope",
+   "handle": "typhoon-ready-soil-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Even scattered legume is better than bare soil."
+   ],
+   "n": 1,
+   "near": " in April, you still have time between crop rows if the spacing is wide enough. Even scattered legume is better than bare soil.</p>\n\n  <h3>References</h3>\n  <p style=\"font-size:14px;color:#555;\">\n    Halim, ",
+   "note": false,
+   "rule": "s3-typhoon-en",
+   "type": "article"
+  },
+  {
+   "action": "no scope",
+   "handle": "pueraria-javanica-planting-guide-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<li>Steep slopes: use MB for its deeper root anchorage</li>\n  "
+   ],
+   "n": 1,
+   "near": "ider MB instead)</li>\n</ul>\n\n<h3>When to Choose a Different Species</h3>\n<ul>\n  <li>Steep slopes: use MB for its deeper root anchorage</li>\n  <li>Heavy shade under mature closed canopies: use <a href=\"/products/centrosema-",
+   "note": false,
+   "rule": "e7-planting-en",
+   "type": "article"
+  },
+  {
+   "action": "no scope",
+   "handle": "cover-crop-seed-buyers-guide-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "PJ on steep slopes, MB under heavy shade, or CC where you need aggressive weed suppression"
+   ],
+   "n": 1,
+   "near": "rmed on the quotation.</li>\n  <li>\n<strong>Wrong species for the site:</strong> PJ on steep slopes, MB under heavy shade, or CC where you need aggressive weed suppression. Matching species to conditions matters more than which species is cheapest.</li",
+   "note": false,
+   "rule": "q3-e7-guide-en",
+   "type": "article"
+  },
+  {
+   "action": "no scope",
+   "handle": "pineapple-nutrition-bukidnon",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    " In a coconut plantation on acid soil, intercropped Stylosanthes green manure improved the"
+   ],
+   "n": 1,
+   "near": "he plateau, an acid-tolerant legume such as Stylosanthes guianensis can be used. In a coconut plantation on acid soil, intercropped Stylosanthes green manure improved the organic nitrogen fractions of the soil (Huang et al. 2023).</p>\n<p>A global analysis of legume-rice rotations found higher yields in the ri",
+   "note": false,
+   "rule": "q8-sentence-cited",
+   "type": "article"
+  },
+  {
+   "action": "no scope",
+   "handle": "pineapple-nutrition-bukidnon",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    " On the strongly acid soils of the plateau, an acid-tolerant legume such as Stylosanthes g",
+    " Stylosanthes guianensis establishes on acid upland soil and adds organic nitrogen."
+   ],
+   "n": 2,
+   "near": "biological nitrogen, lifts organic matter, suppresses weeds, and holds the soil. On the strongly acid soils of the plateau, an acid-tolerant legume such as Stylosanthes guianensis can be used.</p>\n<p>A global analysis of legume-rice rotations found higher yields in the ri",
+   "note": false,
+   "rule": "q8-sentence",
+   "type": "article"
+  },
+  {
+   "action": "no scope",
+   "handle": "pineapple-nutrition-bukidnon",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<li>Huang, D., Liu, X., Huan, H., Liu, G. &amp; Hu, A. (2023). Intercropping of Stylosanth"
+   ],
+   "n": 1,
+   "near": "ct?product=pueraria-javanica-pj\">Request a quote</a>.</p>\n<h2>Sources</h2>\n<ul>\n<li>Huang, D., Liu, X., Huan, H., Liu, G. &amp; Hu, A. (2023). Intercropping of Stylosanthes green manure could improve the organic nitrogen fractions in a coconut plantation with acid soil. PLOS ONE 18(3): e0277944. <a href=\"https://doi.org/10.1371/journal.pone.0277944\">https://doi.org/10.1371/journal.pone.0277944</a>\n</li>\n<li>Tropical Forages: an interactive selection tool (2020 edition, CIAT and ILRI",
+   "note": false,
+   "rule": "q8-source",
+   "type": "article"
+  },
+  {
+   "action": "no scope",
+   "handle": "intercropping-cover-crops-young-coconut",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "with Calopogonium caeruleum, Centrosema pubescens, or Stylosanthes guianensis added for sh"
+   ],
+   "n": 1,
+   "near": "uits young coconut?</strong>\nPueraria javanica for the open, sunny young stage, with Calopogonium caeruleum, Centrosema pubescens, or Stylosanthes guianensis added for shade and tough soils as the canopy grows.</p>\n<p><strong>Will a cover crop compete with my coconut inte",
+   "note": false,
+   "rule": "q8-coconut-faq-en",
+   "type": "article"
+  },
+  {
+   "action": "no scope",
+   "handle": "intercropping-cover-crops-young-coconut",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    " In a three-year trial in newly planted coconut on acid soil in Hainan, China, intercroppi",
+    " On acid coconut soils, Stylosanthes guianensis is a green-manure legume used under young "
+   ],
+   "n": 2,
+   "near": ", builds organic matter, and shades out weeds before they claim the open ground. In a three-year trial in newly planted coconut on acid soil in Hainan, China, intercropping the green-manure legume Stylosanthes guianensis raised soil nitrogen (Huang et al. 2023). Wait until the canopy partly closes and the same cover establishes slower. The ",
+   "note": false,
+   "rule": "q8-sentence-cited",
+   "type": "article"
+  },
+  {
+   "action": "no scope",
+   "handle": "intercropping-cover-crops-young-coconut",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<li>Huang, D., Liu, X., Huan, H., Liu, G. and Hu, A. (2023). Intercropping of Stylosanthes"
+   ],
+   "n": 1,
+   "near": "ttps://doi.org/10.1007/BF02140044\">https://doi.org/10.1007/BF02140044</a>\n</li>\n<li>Huang, D., Liu, X., Huan, H., Liu, G. and Hu, A. (2023). Intercropping of Stylosanthes green manure could improve the organic nitrogen fractions in a coconut plantation with acid soil. PLOS ONE 18(3): e0277944. <a href=\"https://doi.org/10.1371/journal.pone.0277944\">https://doi.org/10.1371/journal.pone.0277944</a>\n</li>\n<li>Clermont-Dauphin, C., Suvannang, N., Pongwichian, P., Cheylan, V., Hammecker",
+   "note": false,
+   "rule": "q8-source",
+   "type": "article"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_online_store_pages"
+ ],
+ "skipped": [
+  "other languages: the app has no read_translations scope",
+  "product: [{\"message\": \"Access denied for products field.\", \"locations\": [{\"line\": 1, \"column\": 21}], \"extensions\": {\"code\": \"ACCESS_DENIED\", \"documentation\": \"https://shopify.dev/api/usage/access-scopes\"}, \"path\": [\"products\"]}]",
+  "collection: [{\"message\": \"Access denied for collections field.\", \"locations\": [{\"line\": 1, \"column\": 21}], \"extensions\": {\"code\": \"ACCESS_DENIED\", \"documentation\": \"https://shopify.dev/api/usage/access-scopes\"}, \"path\": [\"collection",
+  "metafield: [{\"message\": \"Access denied for translatableResources field. Required access: `read_translations` access scope.\", \"locations\": [{\"line\": 1, \"column\": 21}], \"extensions\": {\"code\": \"ACCESS_DENIED\", \"documentation\": \"https:"
+ ],
+ "store": "kudzu",
+ "tally": {
+  "e7-planting-en | en | article | no scope": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-e7-guide-en | en | article | no scope": {
+   "matches": 1,
+   "records": 1
+  },
+  "q8-coconut-faq-en | en | article | no scope": {
+   "matches": 1,
+   "records": 1
+  },
+  "q8-sentence | en | article | no scope": {
+   "matches": 2,
+   "records": 1
+  },
+  "q8-sentence-cited | en | article | no scope": {
+   "matches": 3,
+   "records": 2
+  },
+  "q8-source | en | article | no scope": {
+   "matches": 2,
+   "records": 2
+  },
+  "s3-typhoon-en | en | article | no scope": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-en-gl2 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
