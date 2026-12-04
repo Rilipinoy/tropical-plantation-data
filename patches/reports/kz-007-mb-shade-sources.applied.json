@@ -1,0 +1,164 @@
+{
+ "check": [],
+ "errors": [],
+ "left_after": [],
+ "mode": "applied",
+ "patch": "kz-007-mb-shade-sources",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<td>Moderate to high through canopy maturation; biomass falls under heavy, fully closed ca"
+   ],
+   "n": 1,
+   "near": "75% at 18 and 78% at 24 on deep peat at 320 seedlings/ha (MPOB TT No. 501)</td>\n<td>Moderate to high through canopy maturation; biomass falls under heavy, fully closed canopies</td>\n</tr>\n<tr>\n<td>\n<em>Calopogonium caeruleum</em> (CC)</td>\n<td>5 kg/ha sown alon",
+   "note": false,
+   "rule": "mbsh-cell-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "012021</a>; 2 x 3 m plots, two replicates, Riau, Indonesia, February to April.</li>\n</ul>"
+   ],
+   "n": 1,
+   "near": ".org/10.1088/1755-1315/250/1/012021\" rel=\"nofollow\">doi:10.1088/1755-1315/250/1/012021</a>; 2 x 3 m plots, two replicates, Riau, Indonesia, February to April.</li>\n</ul>\n<p><strong>Peer-reviewed evidence synthesis</strong>: reviews and meta-analyses",
+   "note": false,
+   "rule": "mbsh-src-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<td>Katamtaman hanggang mataas habang nagma-mature ang canopy; bumababa ang biomass sa ila"
+   ],
+   "n": 1,
+   "near": "at 78% sa 24 sa malalim na peat sa 320 seedling bawat ha (MPOB TT No. 501)</td>\n<td>Katamtaman hanggang mataas habang nagma-mature ang canopy; bumababa ang biomass sa ilalim ng makapal at ganap na saradong canopy</td>\n</tr>\n<tr>\n<td>\n<em>Calopogonium caeruleum</em> (CC)</td>\n<td>5 kg/ha kapag iti",
+   "note": false,
+   "rule": "mbsh-cell-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "012021</a>; mga plot na 2 x 3 m, dalawang replicate, Riau, Indonesia, Pebrero hanggang Abr"
+   ],
+   "n": 1,
+   "near": ".org/10.1088/1755-1315/250/1/012021\" rel=\"nofollow\">doi:10.1088/1755-1315/250/1/012021</a>; mga plot na 2 x 3 m, dalawang replicate, Riau, Indonesia, Pebrero hanggang Abril.</li>\n</ul>\n<p><strong>Peer-reviewed na evidence synthesis</strong>: mga review at meta-ana",
+   "note": false,
+   "rule": "mbsh-src-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<td>De moderada a alta durante la maduración del dosel; la biomasa disminuye bajo doseles "
+   ],
+   "n": 1,
+   "near": "18 y 78% a los 24 en turba profunda con 320 plántulas/ha (MPOB TT No. 501)</td>\n<td>De moderada a alta durante la maduración del dosel; la biomasa disminuye bajo doseles densos y completamente cerrados</td>\n</tr>\n<tr>\n<td>\n<em>Calopogonium caeruleum</em> (CC)</td>\n<td>5 kg/ha sembrada ",
+   "note": false,
+   "rule": "mbsh-cell-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "012021</a>; parcelas de 2 x 3 m, dos repeticiones, Riau, Indonesia, de febrero a abril.</l"
+   ],
+   "n": 1,
+   "near": ".org/10.1088/1755-1315/250/1/012021\" rel=\"nofollow\">doi:10.1088/1755-1315/250/1/012021</a>; parcelas de 2 x 3 m, dos repeticiones, Riau, Indonesia, de febrero a abril.</li>\n</ul>\n<p><strong>Síntesis de evidencia revisada por pares</strong>: revisiones y meta",
+   "note": false,
+   "rule": "mbsh-src-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<td>Sedang hingga tinggi selama tajuk berkembang; biomassa menurun di bawah tajuk yang rap"
+   ],
+   "n": 1,
+   "near": " 18, dan 78% pada 24 di gambut dalam dengan 320 bibit/ha (MPOB TT No. 501)</td>\n<td>Sedang hingga tinggi selama tajuk berkembang; biomassa menurun di bawah tajuk yang rapat dan tertutup penuh</td>\n</tr>\n<tr>\n<td>\n<em>Calopogonium caeruleum</em> (CC)</td>\n<td>5 kg/ha ditanam t",
+   "note": false,
+   "rule": "mbsh-cell-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "012021</a>; petak 2 x 3 m, dua ulangan, Riau, Indonesia, Februari sampai April.</li>\n</ul>"
+   ],
+   "n": 1,
+   "near": ".org/10.1088/1755-1315/250/1/012021\" rel=\"nofollow\">doi:10.1088/1755-1315/250/1/012021</a>; petak 2 x 3 m, dua ulangan, Riau, Indonesia, Februari sampai April.</li>\n</ul>\n<p><strong>Sintesis bukti yang ditelaah sejawat</strong>: tinjauan dan meta-ana",
+   "note": false,
+   "rule": "mbsh-src-id",
+   "type": "page"
+  }
+ ],
+ "saved": 4,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "kudzu",
+ "tally": {
+  "mbsh-cell-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "mbsh-cell-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "mbsh-cell-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "mbsh-cell-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "mbsh-src-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "mbsh-src-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "mbsh-src-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "mbsh-src-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
