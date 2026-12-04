@@ -1,0 +1,38 @@
+{
+ "check": [],
+ "errors": [],
+ "left_after": [],
+ "mode": "applied",
+ "patch": "kz-011-n1-leftover-es",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-not-invasive-kudzu",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "cerca de 250 kg"
+   ],
+   "n": 1,
+   "near": " ensayo bajo caucho joven en el noreste de Tailandia, Pueraria javanica acumuló cerca de 250 kg de nitrógeno por hectárea por año en su biomasa aérea (Clermont-Dauphin et al. ",
+   "note": false,
+   "rule": "n1-cerca-es",
+   "type": "article"
+  }
+ ],
+ "saved": 1,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "kudzu",
+ "tally": {
+  "n1-cerca-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
