@@ -1,7 +1,7 @@
 {
  "store": "chemiseed",
- "active": true,
- "apply": true,
+ "active": false,
+ "apply": false,
  "languages": [
   "ms",
   "id",
@@ -3734,5 +3734,6 @@
     "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
    ]
   }
- ]
+ ],
+ "status": "Applied on Chemiseed (en, ms, id, es) on 4 Dec 2026 UTC; switched off."
 }
