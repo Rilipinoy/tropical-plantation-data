@@ -1,0 +1,880 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es"
+ ],
+ "rules": [
+  {
+   "id": "e4-cmp-pj-en",
+   "locale": "en",
+   "find": "Moderate\\s+while\\s+the\\s+canopy\\s+is\\s+open;\\s+PJ\\s+thins\\s+as\\s+the\\s+canopy\\s+closes",
+   "put": "Low to moderate; PJ thins as the canopy closes",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ]
+  },
+  {
+   "id": "e4-cmp-pj-ms",
+   "locale": "ms",
+   "find": "Sederhana\\s+semasa\\s+kanopi\\s+masih\\s+terbuka;\\s+PJ\\s+menipis\\s+apabila\\s+kanopi\\s+menutup",
+   "put": "Rendah hingga sederhana; PJ menipis apabila kanopi menutup",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ]
+  },
+  {
+   "id": "e4-cmp-pj-id",
+   "locale": "id",
+   "find": "Sedang\\s+selama\\s+kanopi\\s+masih\\s+terbuka;\\s+PJ\\s+menipis\\s+saat\\s+kanopi\\s+menutup",
+   "put": "Rendah hingga sedang; PJ menipis saat kanopi menutup",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ]
+  },
+  {
+   "id": "e4-cmp-pj-es",
+   "locale": "es",
+   "find": "Moderada\\s+mientras\\s+el\\s+dosel\\s+está\\s+abierto;\\s+PJ\\s+se\\s+ralea\\s+a\\s+medida\\s+que\\s+el\\s+dosel\\s+se\\s+cierra",
+   "put": "Baja a moderada; PJ se ralea a medida que el dosel se cierra",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ]
+  },
+  {
+   "id": "q3-cmp-mb-en",
+   "locale": "en",
+   "find": "High\\s+through\\s+canopy\\s+maturation,\\s+which\\s+is\\s+why\\s+it\\s+is\\s+used\\s+under\\s+maturing\\s+oil\\s+palm",
+   "put": "Moderate to high through canopy maturation; biomass falls under heavy, fully closed canopies",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ]
+  },
+  {
+   "id": "q3-cmp-mb-ms",
+   "locale": "ms",
+   "find": "Tinggi\\s+sepanjang\\s+kanopi\\s+menjadi\\s+matang,\\s+sebab\\s+itu\\s+ia\\s+digunakan\\s+di\\s+bawah\\s+kelapa\\s+sawit\\s+yang\\s+semakin\\s+matang",
+   "put": "Sederhana hingga tinggi sepanjang kanopi menjadi matang; biojisim berkurangan di bawah kanopi tebal yang tertutup sepenuhnya",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ]
+  },
+  {
+   "id": "q3-cmp-mb-id",
+   "locale": "id",
+   "find": "Tinggi\\s+selama\\s+kanopi\\s+menuju\\s+dewasa,\\s+itulah\\s+sebabnya\\s+digunakan\\s+di\\s+bawah\\s+kelapa\\s+sawit\\s+yang\\s+mulai\\s+dewasa",
+   "put": "Sedang hingga tinggi selama kanopi menuju dewasa; biomassa menurun di bawah kanopi rapat yang tertutup penuh",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ]
+  },
+  {
+   "id": "q3-cmp-mb-es",
+   "locale": "es",
+   "find": "Alta\\s+durante\\s+la\\s+maduración\\s+del\\s+dosel,\\s+por\\s+eso\\s+se\\s+utiliza\\s+bajo\\s+palma\\s+de\\s+aceite\\s+en\\s+maduración",
+   "put": "Moderada a alta durante la maduración del dosel; la biomasa disminuye bajo doseles densos y totalmente cerrados",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ]
+  },
+  {
+   "id": "e5q2-cmp-drought-en",
+   "locale": "en",
+   "find": "(<td[^>]*>\\s*)Moderate(\\s*</td>\\s*<td[^>]*>\\s*Moderate\\s*</td>\\s*<td[^>]*>\\s*Low\\-Moderate\\s*</td>\\s*<td[^>]*>\\s*)Low(\\s*</td>\\s*<td[^>]*>\\s*Moderate\\-High\\s*</td>)",
+   "put": "\\g<1>Low to moderate\\g<2>Moderate to high once established; young seedlings need adequate moisture during establishment\\g<3>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ]
+  },
+  {
+   "id": "e5q2-cmp-drought-ms",
+   "locale": "ms",
+   "find": "(<td[^>]*>\\s*)Sederhana(\\s*</td>\\s*<td[^>]*>\\s*Sederhana\\s*</td>\\s*<td[^>]*>\\s*Rendah\\-Sederhana\\s*</td>\\s*<td[^>]*>\\s*)Rendah(\\s*</td>\\s*<td[^>]*>\\s*Sederhana\\-Tinggi\\s*</td>)",
+   "put": "\\g<1>Rendah hingga sederhana\\g<2>Sederhana hingga tinggi setelah bertapak; anak benih muda memerlukan kelembapan yang mencukupi semasa penubuhan\\g<3>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ]
+  },
+  {
+   "id": "e5q2-cmp-drought-id",
+   "locale": "id",
+   "find": "(<td[^>]*>\\s*)Sedang(\\s*</td>\\s*<td[^>]*>\\s*Sedang\\s*</td>\\s*<td[^>]*>\\s*Rendah\\-Sedang\\s*</td>\\s*<td[^>]*>\\s*)Rendah(\\s*</td>\\s*<td[^>]*>\\s*Sedang\\-Tinggi\\s*</td>)",
+   "put": "\\g<1>Rendah hingga sedang\\g<2>Sedang hingga tinggi setelah mapan; bibit muda memerlukan kelembapan yang cukup selama masa pemapanan\\g<3>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ]
+  },
+  {
+   "id": "e5q2-cmp-drought-es",
+   "locale": "es",
+   "find": "(<td[^>]*>\\s*)Moderada(\\s*</td>\\s*<td[^>]*>\\s*Moderada\\s*</td>\\s*<td[^>]*>\\s*Baja\\s+a\\s+moderada\\s*</td>\\s*<td[^>]*>\\s*)Baja(\\s*</td>\\s*<td[^>]*>\\s*Moderada\\s+a\\s+alta\\s*</td>)",
+   "put": "\\g<1>Baja a moderada\\g<2>Moderada a alta una vez establecida; las plántulas jóvenes necesitan humedad adecuada durante el establecimiento\\g<3>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ]
+  },
+  {
+   "id": "e4-sea-pj-en",
+   "locale": "en",
+   "find": "Moderate\\s+while\\s+the\\s+canopy\\s+is\\s+open;\\s+thins\\s+as\\s+it\\s+closes",
+   "put": "Low to moderate; thins as the canopy closes",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-oil-palm-southeast-asia"
+   ]
+  },
+  {
+   "id": "e4-sea-pj-ms",
+   "locale": "ms",
+   "find": "Sederhana\\s+semasa\\s+kanopi\\s+masih\\s+terbuka;\\s+menipis\\s+apabila\\s+kanopi\\s+menutup",
+   "put": "Rendah hingga sederhana; menipis apabila kanopi menutup",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-oil-palm-southeast-asia"
+   ]
+  },
+  {
+   "id": "e4-sea-pj-id",
+   "locale": "id",
+   "find": "Sedang\\s+selama\\s+kanopi\\s+masih\\s+terbuka;\\s+menipis\\s+saat\\s+kanopi\\s+menutup",
+   "put": "Rendah hingga sedang; menipis saat kanopi menutup",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-oil-palm-southeast-asia"
+   ]
+  },
+  {
+   "id": "e4-sea-pj-es",
+   "locale": "es",
+   "find": "Moderada\\s+mientras\\s+el\\s+dosel\\s+está\\s+abierto;\\s+se\\s+ralea\\s+a\\s+medida\\s+que\\s+se\\s+cierra",
+   "put": "Baja a moderada; se ralea a medida que el dosel se cierra",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-oil-palm-southeast-asia"
+   ]
+  },
+  {
+   "id": "e4-hub-pj-en",
+   "locale": "en",
+   "find": "Moderate\\s+while\\s+the\\s+canopy\\s+is\\s+open;\\s+thins\\s+as\\s+it\\s+closes",
+   "put": "Low to moderate. May thin or decline as the canopy closes (PROSEA: dies off approximately 3 to 4 years after planting under the documented plantation conditions)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  },
+  {
+   "id": "e4-hub-pj-ms",
+   "locale": "ms",
+   "find": "Sederhana\\s+semasa\\s+kanopi\\s+masih\\s+terbuka;\\s+menipis\\s+apabila\\s+kanopi\\s+menutup",
+   "put": "Rendah hingga sederhana. Mungkin menipis atau merosot apabila kanopi menutup (PROSEA: mati kira-kira 3 hingga 4 tahun selepas ditanam dalam keadaan ladang yang didokumenkan)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  },
+  {
+   "id": "e4-hub-pj-id",
+   "locale": "id",
+   "find": "Sedang\\s+selama\\s+kanopi\\s+masih\\s+terbuka;\\s+menipis\\s+saat\\s+kanopi\\s+menutup",
+   "put": "Rendah hingga sedang. Dapat menipis atau menurun saat kanopi menutup (PROSEA: mati sekitar 3 sampai 4 tahun setelah tanam dalam kondisi perkebunan yang didokumentasikan)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  },
+  {
+   "id": "e4-hub-pj-es",
+   "locale": "es",
+   "find": "Moderada\\s+mientras\\s+el\\s+dosel\\s+está\\s+abierto;\\s+se\\s+ralea\\s+a\\s+medida\\s+que\\s+se\\s+cierra",
+   "put": "Baja a moderada. Puede ralearse o decaer a medida que el dosel se cierra (PROSEA: muere aproximadamente 3 a 4 años después de la siembra en las condiciones de plantación documentadas)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  },
+  {
+   "id": "q3-sea-mb-en",
+   "locale": "en",
+   "find": "High:\\s+this\\s+is\\s+the\\s+shade\\-tolerant\\s+species,\\s+used\\s+under\\s+maturing\\s+palm",
+   "put": "Moderate to high through canopy maturation; biomass falls under heavy, fully closed canopies",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-oil-palm-southeast-asia"
+   ]
+  },
+  {
+   "id": "q3-sea-mb-ms",
+   "locale": "ms",
+   "find": "Tinggi:\\s+inilah\\s+spesies\\s+yang\\s+tahan\\s+teduhan,\\s+digunakan\\s+di\\s+bawah\\s+sawit\\s+yang\\s+semakin\\s+matang",
+   "put": "Sederhana hingga tinggi sepanjang kanopi menjadi matang; biojisim berkurangan di bawah kanopi tebal yang tertutup sepenuhnya",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-oil-palm-southeast-asia"
+   ]
+  },
+  {
+   "id": "q3-sea-mb-id",
+   "locale": "id",
+   "find": "Tinggi:\\s+inilah\\s+spesies\\s+yang\\s+toleran\\s+naungan,\\s+digunakan\\s+di\\s+bawah\\s+kelapa\\s+sawit\\s+yang\\s+mulai\\s+dewasa",
+   "put": "Sedang hingga tinggi selama kanopi menuju dewasa; biomassa menurun di bawah kanopi rapat yang tertutup penuh",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-oil-palm-southeast-asia"
+   ]
+  },
+  {
+   "id": "q3-sea-mb-es",
+   "locale": "es",
+   "find": "Alta:\\s+es\\s+la\\s+especie\\s+tolerante\\s+a\\s+la\\s+sombra,\\s+utilizada\\s+bajo\\s+palma\\s+en\\s+maduración",
+   "put": "Moderada a alta durante la maduración del dosel; la biomasa disminuye bajo doseles densos y totalmente cerrados",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-oil-palm-southeast-asia"
+   ]
+  },
+  {
+   "id": "q3-hub-mb-en",
+   "locale": "en",
+   "find": "High:\\s+the\\s+shade\\-tolerant\\s+species,\\s+used\\s+under\\s+maturing\\s+oil\\s+palm",
+   "put": "Moderate to high through canopy maturation; biomass falls under heavy, fully closed canopies",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  },
+  {
+   "id": "q3-hub-mb-ms",
+   "locale": "ms",
+   "find": "Tinggi:\\s+spesies\\s+yang\\s+tahan\\s+teduhan,\\s+digunakan\\s+di\\s+bawah\\s+kelapa\\s+sawit\\s+yang\\s+semakin\\s+matang",
+   "put": "Sederhana hingga tinggi sepanjang kanopi menjadi matang; biojisim berkurangan di bawah kanopi tebal yang tertutup sepenuhnya",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  },
+  {
+   "id": "q3-hub-mb-id",
+   "locale": "id",
+   "find": "Tinggi:\\s+spesies\\s+yang\\s+toleran\\s+naungan,\\s+digunakan\\s+di\\s+bawah\\s+kelapa\\s+sawit\\s+yang\\s+mulai\\s+dewasa",
+   "put": "Sedang hingga tinggi selama kanopi menuju dewasa; biomassa menurun di bawah kanopi rapat yang tertutup penuh",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  },
+  {
+   "id": "q3-hub-mb-es",
+   "locale": "es",
+   "find": "Alta:\\s+la\\s+especie\\s+tolerante\\s+a\\s+la\\s+sombra,\\s+utilizada\\s+bajo\\s+palma\\s+de\\s+aceite\\s+en\\s+maduración",
+   "put": "Moderada a alta durante la maduración del dosel; la biomasa disminuye bajo doseles densos y totalmente cerrados",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  },
+  {
+   "id": "q3-faq-mb-en",
+   "locale": "en",
+   "find": "(Mucuna bracteata(?:(?!</tr>)[\\s\\S])*?<td[^>]*>\\s*)Moderate\\s+to\\s+heavy(\\s*</td>)",
+   "put": "\\g<1>Moderate to high through canopy maturation; biomass falls under heavy, fully closed canopies\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ]
+  },
+  {
+   "id": "q3-faq-mb-ms",
+   "locale": "ms",
+   "find": "(Mucuna bracteata(?:(?!</tr>)[\\s\\S])*?<td[^>]*>\\s*)Sederhana\\s+hingga\\s+tinggi(\\s*</td>)",
+   "put": "\\g<1>Sederhana hingga tinggi sepanjang kanopi menjadi matang; biojisim berkurangan di bawah kanopi tebal yang tertutup sepenuhnya\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ]
+  },
+  {
+   "id": "q3-faq-mb-id",
+   "locale": "id",
+   "find": "(Mucuna bracteata(?:(?!</tr>)[\\s\\S])*?<td[^>]*>\\s*)Sedang\\s+hingga\\s+tinggi(\\s*</td>)",
+   "put": "\\g<1>Sedang hingga tinggi selama kanopi menuju dewasa; biomassa menurun di bawah kanopi rapat yang tertutup penuh\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ]
+  },
+  {
+   "id": "q3-faq-mb-es",
+   "locale": "es",
+   "find": "(Mucuna bracteata(?:(?!</tr>)[\\s\\S])*?<td[^>]*>\\s*)Moderada\\s+a\\s+alta(\\s*</td>)",
+   "put": "\\g<1>Moderada a alta durante la maduración del dosel; la biomasa disminuye bajo doseles densos y totalmente cerrados\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ]
+  },
+  {
+   "id": "e4-faq-pj-en",
+   "locale": "en",
+   "find": "Partial\\.\\s+Thins\\s+as\\s+the\\s+canopy\\s+closes",
+   "put": "Low to moderate. Thins as the canopy closes",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ]
+  },
+  {
+   "id": "e4-faq-pj-ms",
+   "locale": "ms",
+   "find": "Separa\\.\\s+Menipis\\s+apabila\\s+kanopi\\s+menutup",
+   "put": "Rendah hingga sederhana. Menipis apabila kanopi menutup",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ]
+  },
+  {
+   "id": "e4-faq-pj-id",
+   "locale": "id",
+   "find": "Sebagian\\.\\s+Menipis\\s+saat\\s+kanopi\\s+menutup",
+   "put": "Rendah hingga sedang. Menipis saat kanopi menutup",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ]
+  },
+  {
+   "id": "e4-faq-pj-es",
+   "locale": "es",
+   "find": "Parcial\\.\\s+Se\\s+aclara\\s+a\\s+medida\\s+que\\s+se\\s+cierra\\s+el\\s+dosel",
+   "put": "Baja a moderada. Se aclara a medida que se cierra el dosel",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ]
+  },
+  {
+   "id": "q2-vs-mbd-en",
+   "locale": "en",
+   "find": "Good\\s+resilience\\s+once\\s+established",
+   "put": "Moderate to high once established; young seedlings need adequate moisture during establishment",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison",
+    "mucuna-bracteata-vs-pueraria-javanica"
+   ]
+  },
+  {
+   "id": "q2-vs-mbd-ms",
+   "locale": "ms",
+   "find": "Daya tahan yang baik setelah (?:bertapak|mantap)",
+   "put": "Sederhana hingga tinggi setelah bertapak; anak benih muda memerlukan kelembapan yang mencukupi semasa penubuhan",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison",
+    "mucuna-bracteata-vs-pueraria-javanica"
+   ]
+  },
+  {
+   "id": "q2-vs-mbd-id",
+   "locale": "id",
+   "find": "Ketahanan (?:yang )?baik setelah mapan",
+   "put": "Sedang hingga tinggi setelah mapan; bibit muda memerlukan kelembapan yang cukup selama masa pemapanan",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison",
+    "mucuna-bracteata-vs-pueraria-javanica"
+   ]
+  },
+  {
+   "id": "q2-vs-mbd-es",
+   "locale": "es",
+   "find": "Buena\\s+resiliencia\\s+una\\s+vez\\s+establecida",
+   "put": "Moderada a alta una vez establecida; las plántulas jóvenes necesitan humedad adecuada durante el establecimiento",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison",
+    "mucuna-bracteata-vs-pueraria-javanica"
+   ]
+  },
+  {
+   "id": "e5-vs1-pjd-en",
+   "locale": "en",
+   "find": "Not\\s+a\\s+drought\\-specialist\\s+species\\.",
+   "put": "Low to moderate (Tropical Forages: poor drought tolerance; survives a 4 to 5 month dry season with appreciable leaf loss).",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ]
+  },
+  {
+   "id": "e5-vs1-pjd-ms",
+   "locale": "ms",
+   "find": "Bukan\\s+spesies\\s+pakar\\s+kemarau\\.",
+   "put": "Rendah hingga sederhana (Tropical Forages: toleransi kemarau yang lemah; bertahan dalam musim kering 4 hingga 5 bulan dengan keguguran daun yang ketara).",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ]
+  },
+  {
+   "id": "e5-vs1-pjd-id",
+   "locale": "id",
+   "find": "Bukan\\s+spesies\\s+khusus\\s+kekeringan\\.",
+   "put": "Rendah hingga sedang (Tropical Forages: toleransi kekeringan yang rendah; bertahan pada musim kemarau 4 sampai 5 bulan dengan kerontokan daun yang nyata).",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ]
+  },
+  {
+   "id": "e5-vs1-pjd-es",
+   "locale": "es",
+   "find": "No\\s+es\\s+una\\s+especie\\s+especializada\\s+en\\s+sequía\\.",
+   "put": "Baja a moderada (Tropical Forages: escasa tolerancia a la sequía; sobrevive a una estación seca de 4 a 5 meses con una pérdida apreciable de hojas).",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ]
+  },
+  {
+   "id": "e5-vs2-pjd-en",
+   "locale": "en",
+   "find": "Reliable\\s+under\\s+normal\\s+lowland\\s+rainfall\\.",
+   "put": "Low to moderate (Tropical Forages: poor drought tolerance; survives a 4 to 5 month dry season with appreciable leaf loss).",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica"
+   ]
+  },
+  {
+   "id": "e5-vs2-pjd-ms",
+   "locale": "ms",
+   "find": "Boleh\\s+diharap\\s+di\\s+bawah\\s+hujan\\s+tanah\\s+rendah\\s+yang\\s+biasa\\.",
+   "put": "Rendah hingga sederhana (Tropical Forages: toleransi kemarau yang lemah; bertahan dalam musim kering 4 hingga 5 bulan dengan keguguran daun yang ketara).",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica"
+   ]
+  },
+  {
+   "id": "e5-vs2-pjd-id",
+   "locale": "id",
+   "find": "Dapat\\s+diandalkan\\s+pada\\s+curah\\s+hujan\\s+dataran\\s+rendah\\s+yang\\s+normal\\.",
+   "put": "Rendah hingga sedang (Tropical Forages: toleransi kekeringan yang rendah; bertahan pada musim kemarau 4 sampai 5 bulan dengan kerontokan daun yang nyata).",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica"
+   ]
+  },
+  {
+   "id": "e5-vs2-pjd-es",
+   "locale": "es",
+   "find": "Confiable\\s+con\\s+la\\s+precipitación\\s+normal\\s+de\\s+tierras\\s+bajas\\.",
+   "put": "Baja a moderada (Tropical Forages: escasa tolerancia a la sequía; sobrevive a una estación seca de 4 a 5 meses con una pérdida apreciable de hojas).",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica"
+   ]
+  },
+  {
+   "id": "q3-vs1-mbs-en",
+   "locale": "en",
+   "find": "The\\s+shade\\-tolerant\\s+one\\.\\s+This\\s+is\\s+why\\s+MB\\s+is\\s+used\\s+under\\s+maturing\\s+oil\\s+palm\\.\\s+Biomass\\s+falls\\s+under\\s+full\\s+canopy\\s+closure\\.",
+   "put": "Moderate to high through canopy maturation; biomass falls under heavy, fully closed canopies. This is why MB is used under maturing oil palm.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ]
+  },
+  {
+   "id": "q3-vs1-mbs-ms",
+   "locale": "ms",
+   "find": "Spesies\\s+yang\\s+tahan\\s+teduhan\\.\\s+Sebab\\s+itulah\\s+MB\\s+digunakan\\s+di\\s+bawah\\s+kelapa\\s+sawit\\s+yang\\s+semakin\\s+matang\\.\\s+Biojisim\\s+berkurangan\\s+apabila\\s+kanopi\\s+tertutup\\s+sepenuhnya\\.",
+   "put": "Sederhana hingga tinggi sepanjang kanopi menjadi matang; biojisim berkurangan di bawah kanopi tebal yang tertutup sepenuhnya. Sebab itulah MB digunakan di bawah kelapa sawit yang semakin matang.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ]
+  },
+  {
+   "id": "q3-vs1-mbs-id",
+   "locale": "id",
+   "find": "Spesies\\s+yang\\s+toleran\\s+naungan\\.\\s+Inilah\\s+sebabnya\\s+MB\\s+digunakan\\s+di\\s+bawah\\s+kelapa\\s+sawit\\s+yang\\s+makin\\s+dewasa\\.\\s+Biomassa\\s+menurun\\s+saat\\s+kanopi\\s+tertutup\\s+penuh\\.",
+   "put": "Sedang hingga tinggi selama kanopi menuju dewasa; biomassa menurun di bawah kanopi rapat yang tertutup penuh. Inilah sebabnya MB digunakan di bawah kelapa sawit yang makin dewasa.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ]
+  },
+  {
+   "id": "q3-vs1-mbs-es",
+   "locale": "es",
+   "find": "La\\s+especie\\s+tolerante\\s+a\\s+la\\s+sombra\\.\\s+Por\\s+eso\\s+MB\\s+se\\s+utiliza\\s+bajo\\s+palma\\s+de\\s+aceite\\s+en\\s+maduración\\.\\s+La\\s+biomasa\\s+disminuye\\s+cuando\\s+el\\s+dosel\\s+se\\s+cierra\\s+por\\s+completo\\.",
+   "put": "Moderada a alta durante la maduración del dosel; la biomasa disminuye bajo doseles densos y totalmente cerrados. Por eso MB se utiliza bajo palma de aceite en maduración.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ]
+  },
+  {
+   "id": "e4-vs1-pjs-en",
+   "locale": "en",
+   "find": "Moderate\\s+while\\s+the\\s+canopy\\s+is\\s+open\\.\\s+PJ\\s+thins",
+   "put": "Low to moderate. PJ thins",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ]
+  },
+  {
+   "id": "e4-vs1-pjs-ms",
+   "locale": "ms",
+   "find": "Sederhana\\s+semasa\\s+kanopi\\s+masih\\s+terbuka\\.\\s+PJ\\s+menipis",
+   "put": "Rendah hingga sederhana. PJ menipis",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ]
+  },
+  {
+   "id": "e4-vs1-pjs-id",
+   "locale": "id",
+   "find": "Sedang\\s+selama\\s+kanopi\\s+masih\\s+terbuka\\.\\s+PJ\\s+menipis",
+   "put": "Rendah hingga sedang. PJ menipis",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ]
+  },
+  {
+   "id": "e4-vs1-pjs-es",
+   "locale": "es",
+   "find": "Moderada\\s+mientras\\s+el\\s+dosel\\s+está\\s+abierto\\.\\s+PJ\\s+se\\s+ralea",
+   "put": "Baja a moderada. PJ se ralea",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ]
+  },
+  {
+   "id": "q3-vs2-mbs-en",
+   "locale": "en",
+   "find": "The\\s+shade\\-tolerant\\s+pick\\s+of\\s+the\\s+covers,\\s+carrying\\s+cover\\s+as\\s+the\\s+canopy\\s+matures\\.",
+   "put": "Moderate to high through canopy maturation; biomass falls under heavy, fully closed canopies.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica"
+   ]
+  },
+  {
+   "id": "q3-vs2-mbs-ms",
+   "locale": "ms",
+   "find": "Pilihan\\s+yang\\s+tahan\\s+teduhan\\s+antara\\s+tanaman\\s+penutup,\\s+mengekalkan\\s+litupan\\s+apabila\\s+kanopi\\s+semakin\\s+matang\\.",
+   "put": "Sederhana hingga tinggi sepanjang kanopi menjadi matang; biojisim berkurangan di bawah kanopi tebal yang tertutup sepenuhnya.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica"
+   ]
+  },
+  {
+   "id": "q3-vs2-mbs-id",
+   "locale": "id",
+   "find": "Pilihan\\s+yang\\s+toleran\\s+naungan\\s+di\\s+antara\\s+tanaman\\s+penutup,\\s+tetap\\s+menutup\\s+tanah\\s+saat\\s+kanopi\\s+menua\\.",
+   "put": "Sedang hingga tinggi selama kanopi menuju dewasa; biomassa menurun di bawah kanopi rapat yang tertutup penuh.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica"
+   ]
+  },
+  {
+   "id": "q3-vs2-mbs-es",
+   "locale": "es",
+   "find": "La\\s+opción\\s+tolerante\\s+a\\s+la\\s+sombra\\s+entre\\s+las\\s+coberturas,\\s+que\\s+mantiene\\s+la\\s+cobertura\\s+a\\s+medida\\s+que\\s+madura\\s+el\\s+dosel\\.",
+   "put": "Moderada a alta durante la maduración del dosel; la biomasa disminuye bajo doseles densos y totalmente cerrados.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica"
+   ]
+  },
+  {
+   "id": "e4-vs2-pjs-en",
+   "locale": "en",
+   "find": "Moderate;\\s+a\\s+balanced\\s+performer\\s+as\\s+light\\s+declines\\.",
+   "put": "Low to moderate; may thin or decline as the canopy closes.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica"
+   ]
+  },
+  {
+   "id": "e4-vs2-pjs-ms",
+   "locale": "ms",
+   "find": "Sederhana;\\s+prestasi\\s+seimbang\\s+apabila\\s+cahaya\\s+berkurangan\\.",
+   "put": "Rendah hingga sederhana; mungkin menipis atau merosot apabila kanopi menutup.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica"
+   ]
+  },
+  {
+   "id": "e4-vs2-pjs-id",
+   "locale": "id",
+   "find": "Sedang;\\s+berkinerja\\s+seimbang\\s+saat\\s+cahaya\\s+berkurang\\.",
+   "put": "Rendah hingga sedang; dapat menipis atau menurun saat kanopi menutup.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica"
+   ]
+  },
+  {
+   "id": "e4-vs2-pjs-es",
+   "locale": "es",
+   "find": "Moderada;\\s+un\\s+desempeño\\s+equilibrado\\s+a\\s+medida\\s+que\\s+disminuye\\s+la\\s+luz\\.",
+   "put": "Baja a moderada; puede ralearse o decaer a medida que el dosel se cierra.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica"
+   ]
+  },
+  {
+   "id": "e4-obs-pj-en",
+   "locale": "en",
+   "find": "Described\\s+as\\s+very\\s+shade\\s+tolerant,\\s+but\\s+in\\s+Papua\\s+New\\s+Guinea",
+   "put": "Shade tolerance is low to moderate; in Papua New Guinea",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ]
+  },
+  {
+   "id": "e4-obs-pj-ms",
+   "locale": "ms",
+   "find": "Disifatkan\\s+sangat\\s+tahan\\s+teduhan,\\s+tetapi\\s+di\\s+Papua\\s+New\\s+Guinea",
+   "put": "Toleransi teduhannya rendah hingga sederhana; di Papua New Guinea",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ]
+  },
+  {
+   "id": "e4-obs-pj-id",
+   "locale": "id",
+   "find": "Digambarkan\\s+sangat\\s+tahan\\s+naungan,\\s+tetapi\\s+di\\s+Papua\\s+Nugini",
+   "put": "Toleransi naungannya rendah hingga sedang; di Papua Nugini",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ]
+  },
+  {
+   "id": "e4-obs-pj-es",
+   "locale": "es",
+   "find": "Descrita\\s+como\\s+muy\\s+tolerante\\s+a\\s+la\\s+sombra,\\s+pero\\s+en\\s+Papúa\\s+Nueva\\s+Guinea",
+   "put": "Su tolerancia a la sombra es de baja a moderada; en Papúa Nueva Guinea",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ]
+  },
+  {
+   "id": "q3-suits-mb-en",
+   "locale": "en",
+   "find": "(Thins\\s+out\\s+as\\s+the\\s+palm\\s+canopy\\s+closes\\s*</td>\\s*<td[^>]*>\\s*)Thins\\s+out\\s+as\\s+the\\s+palm\\s+canopy\\s+closes",
+   "put": "\\g<1>Tolerates shade through canopy maturation; biomass falls under heavy, fully closed canopies",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-which-cover-crop-suits-your-estate"
+   ]
+  },
+  {
+   "id": "q3-suits-mb-ms",
+   "locale": "ms",
+   "find": "(Menipis\\s+apabila\\s+kanopi\\s+sawit\\s+tertutup\\s*</td>\\s*<td[^>]*>\\s*)Menipis\\s+apabila\\s+kanopi\\s+sawit\\s+tertutup",
+   "put": "\\g<1>Tahan teduhan sepanjang kanopi menjadi matang; biojisim berkurangan di bawah kanopi tebal yang tertutup sepenuhnya",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-which-cover-crop-suits-your-estate"
+   ]
+  },
+  {
+   "id": "q3-suits-mb-id",
+   "locale": "id",
+   "find": "(Menipis\\s+saat\\s+kanopi\\s+sawit\\s+menutup\\s*</td>\\s*<td[^>]*>\\s*)Menipis\\s+saat\\s+kanopi\\s+sawit\\s+menutup",
+   "put": "\\g<1>Toleran naungan selama kanopi menuju dewasa; biomassa menurun di bawah kanopi rapat yang tertutup penuh",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-which-cover-crop-suits-your-estate"
+   ]
+  },
+  {
+   "id": "q3-suits-mb-es",
+   "locale": "es",
+   "find": "(Se\\s+aclara\\s+a\\s+medida\\s+que\\s+se\\s+cierra\\s+el\\s+dosel\\s+de\\s+las\\s+palmas\\s*</td>\\s*<td[^>]*>\\s*)Se\\s+aclara\\s+a\\s+medida\\s+que\\s+se\\s+cierra\\s+el\\s+dosel\\s+de\\s+las\\s+palmas",
+   "put": "\\g<1>Tolera la sombra durante la maduración del dosel; la biomasa disminuye bajo doseles densos y totalmente cerrados",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-which-cover-crop-suits-your-estate"
+   ]
+  }
+ ]
+}
