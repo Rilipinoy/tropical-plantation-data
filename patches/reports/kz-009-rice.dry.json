@@ -1,0 +1,1971 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "patch": "kz-009-rice",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<strong>Rotation context:</strong> Green-manure cover fits between the dry-season harvest "
+   ],
+   "n": 1,
+   "near": "rop; the amount depends on species, biomass and incorporation method.</li>\n<li>\n<strong>Rotation context:</strong> Green-manure cover fits between the dry-season harvest and the wet-season transplant window (April to June) on irrigated land, or in the post-wet-season fallow on rainfed land.</li>\n<li>\n<strong>Primary species:</strong> Mucuna bracteata (MB), Pueraria javanica",
+   "note": false,
+   "rule": "r2-ctx-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<strong>Primary species:</strong> Mucuna bracteata (MB), Pueraria javanica (PJ), Calopogon"
+   ],
+   "n": 1,
+   "near": "eeds enough moisture and time to establish before the next rice crop.</li>\n<li>\n<strong>Primary species:</strong> Mucuna bracteata (MB), Pueraria javanica (PJ), Calopogonium mucunoides (CM).</li>\n</ul>\n</div>\n<div class=\"ks-section\">\n<h2>Why green-manure cover crops matter f",
+   "note": false,
+   "rule": "r3-species-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Green-manure option for rotations on irrigated or rainfed bunds."
+   ],
+   "n": 1,
+   "near": ">\n<div class=\"ks-grid\">\n<div class=\"ks-card\">\n<h3>Mucuna bracteata (MB)</h3>\n<p>Green-manure option for rotations on irrigated or rainfed bunds. Recommended seeding rate: 1 kg/ha sown alone, drilled or planted in holes (our ",
+   "note": false,
+   "rule": "r3-mb-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Fast-establishing tropical climber for rainfed rice fallows and rice-upland transitions. G"
+   ],
+   "n": 1,
+   "near": "p>Recommended seeding rate (sown alone): 10 kg/ha, drilled or planted in holes. Fast-establishing tropical climber for rainfed rice fallows and rice-upland transitions. Good ground cover with moderate biomass return.</p>\n<p class=\"ks-species\">Rotation crop / drilled or in holes</p>\n</div>\n<div c",
+   "note": false,
+   "rule": "r3-pj-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<strong>Irrigated Central Luzon and Cagayan Valley:</strong> after the dry-season harvest "
+   ],
+   "n": 1,
+   "near": "on only. Green-manure timing follows the available fallow window.</p>\n<ul>\n<li>\n<strong>Irrigated Central Luzon and Cagayan Valley:</strong> after the dry-season harvest in April to May, sow PJ, CM or MB into the fallow, drilled or in holes, or transplant MB nursery seedlings. Incorporate at land preparation in late June or early July before wet-season transplanting.</li>\n<li>\n<strong>Rainfed Western Visayas and Ilocos:</strong> after the wet-season ",
+   "note": false,
+   "rule": "r2-irr-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<strong>Rainfed Western Visayas and Ilocos:</strong> after the wet-season harvest in Novem"
+   ],
+   "n": 1,
+   "near": "re outside the five species we supply would need separate assessment.</li>\n<li>\n<strong>Rainfed Western Visayas and Ilocos:</strong> after the wet-season harvest in November to December the fallow window is short and dry. PJ and CM established on residual moisture can carry through to the next wet-season transplant; CP and CC make better bund-edge perennials.</li>\n<li>\n<strong>Upland rice (Cordillera, parts of Bicol, Mindanao):</strong> estab",
+   "note": false,
+   "rule": "r2-rain-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<p>For the April to June fallow on irrigated land in Central Luzon and Cagayan Valley, Pue"
+   ],
+   "n": 1,
+   "near": "-item\">\n<h3>Which species fit best between dry-season and wet-season rice?</h3>\n<p>For the April to June fallow on irrigated land in Central Luzon and Cagayan Valley, Pueraria javanica establishes quickly (recommended seeding rate sown alone: 10 kg/ha, drilled or planted in holes). Calopogonium mucunoides works on more acidic blocks, with the same recommended rate of 10 kg/ha sown alone; the rate for your block is confirmed on the quotation. On longer fallows, Mucuna bracteata can be drilled or planted in holes (recommended seeding rate: 1 kg/ha sown alone), or transplanted as nursery seedlings.</p>\n</div>\n<div class=\"ks-faq-item\">\n<h3>How much Mucuna bracteata seed do I need?<",
+   "note": false,
+   "rule": "r3-faq-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<p>Yes. Rainfed systems in Western Visayas, Ilocos and parts of Mindanao benefit particula"
+   ],
+   "n": 1,
+   "near": "div class=\"ks-faq-item\">\n<h3>Can I use legume cover crops on rainfed rice?</h3>\n<p>Yes. Rainfed systems in Western Visayas, Ilocos and parts of Mindanao benefit particularly, because the off-season fallow is long enough to produce real biomass before the next crop. CM and PJ established on residual moisture in the closing rains carry through to the next planting cycle.</p>\n</div>\n<div class=\"ks-faq-item\">\n<h3>How do I incorporate the green manure befo",
+   "note": false,
+   "rule": "r2-faq2-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "\"text\":\"Yes. Rainfed systems in Western Visayas, Ilocos and parts of Mindanao benefit part"
+   ],
+   "n": 1,
+   "near": "r crops on rainfed rice in the Philippines?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Rainfed systems in Western Visayas, Ilocos and parts of Mindanao benefit particularly because the off-season fallow is long enough to produce real biomass. Calopogonium mucunoides and Pueraria javanica established on residual moisture carry through to the next planting cycle.\"}},{\"@type\":\"Question\",\"name\":\"How do I incorporate green manure before transpla",
+   "note": false,
+   "rule": "r2-faq2j-en",
+   "type": "page"
+  },
+  {
+   "action": "by hand",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "meta_description",
+   "locale": "en",
+   "matched": [
+    "Mucuna, Pueraria, Calopogonium green manure for Central Luzon, Cagayan Valley, Visayas rot"
+   ],
+   "n": 1,
+   "near": "Rice in the Philippines: Mucuna, Pueraria, Calopogonium green manure for Central Luzon, Cagayan Valley, Visayas rotations. Kudzu Seeds Trading.",
+   "note": false,
+   "rule": "r3-meta-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "meta_description",
+   "locale": "fil",
+   "matched": [
+    "Mucuna, Pueraria, Calopogonium bilang green manure para sa Central Luzon, Cagayan Valley a"
+   ],
+   "n": 1,
+   "near": "Palay sa Pilipinas: Mucuna, Pueraria, Calopogonium bilang green manure para sa Central Luzon, Cagayan Valley at Visayas (crop rotation). Kudzu Seeds Trading.",
+   "note": false,
+   "rule": "r3-meta-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<strong>Konteksto ng rotation:</strong> Akma ang green-manure cover sa pagitan ng ani sa t"
+   ],
+   "n": 1,
+   "near": "adepende ang dami sa species, biomass at paraan ng pagsasama sa lupa.</li>\n<li>\n<strong>Konteksto ng rotation:</strong> Akma ang green-manure cover sa pagitan ng ani sa tag-araw at ng transplant window sa tag-ulan (Abril hanggang Hunyo) sa irigadong lupa, o sa fallow pagkatapos ng tag-ulan sa rainfed na lupa.</li>\n<li>\n<strong>Pangunahing species:</strong> Mucuna bracteata (MB), Pueraria java",
+   "note": false,
+   "rule": "r2-ctx-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<strong>Pangunahing species:</strong> Mucuna bracteata (MB), Pueraria javanica (PJ), Calop"
+   ],
+   "n": 1,
+   "near": "umigmig at panahon upang maitatag bago ang susunod na tanim na palay.</li>\n<li>\n<strong>Pangunahing species:</strong> Mucuna bracteata (MB), Pueraria javanica (PJ), Calopogonium mucunoides (CM).</li>\n</ul>\n</div>\n<div class=\"ks-section\">\n<h2>Bakit mahalaga ang green-manure cover",
+   "note": false,
+   "rule": "r3-species-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Opsyong green manure para sa mga rotation sa irigado o rainfed na pilapil."
+   ],
+   "n": 1,
+   "near": ">\n<div class=\"ks-grid\">\n<div class=\"ks-card\">\n<h3>Mucuna bracteata (MB)</h3>\n<p>Opsyong green manure para sa mga rotation sa irigado o rainfed na pilapil. Inirerekomendang seeding rate: 1 kg/ha kapag itinanim nang mag-isa, sa hilera o",
+   "note": false,
+   "rule": "r3-mb-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Mabilis maitatag na tropical climber para sa mga rainfed rice fallow at sa mga transisyon "
+   ],
+   "n": 1,
+   "near": "ang seeding rate (kapag itinanim nang mag-isa): 10 kg/ha, sa hilera o sa butas. Mabilis maitatag na tropical climber para sa mga rainfed rice fallow at sa mga transisyon mula palayan patungong upland. Magandang ground cover na may katamtamang biomass return.</p>\n<p class=\"ks-species\">Rotation crop / sa hilera o sa butas</p>\n</div>\n<div ",
+   "note": false,
+   "rule": "r3-pj-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<strong>Irigadong Central Luzon at Cagayan Valley:</strong> pagkatapos ng ani sa tag-araw "
+   ],
+   "n": 1,
+   "near": "musunod ang timing ng green manure sa available na fallow window.</p>\n<ul>\n<li>\n<strong>Irigadong Central Luzon at Cagayan Valley:</strong> pagkatapos ng ani sa tag-araw sa Abril hanggang Mayo, itanim ang PJ, CM o MB sa fallow, sa hilera o sa butas, o ilipat-tanim ang mga punla ng MB mula sa nursery. Isama ito sa lupa sa paghahanda ng lupa sa huling bahagi ng Hunyo o unang bahagi ng Hulyo, bago ang paglilipat-tanim sa tag-ulan.</li>\n<li>\n<strong>Rainfed na Western Visayas at Ilocos:</strong> pagkatapos ng ani s",
+   "note": false,
+   "rule": "r2-irr-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<strong>Rainfed na Western Visayas at Ilocos:</strong> pagkatapos ng ani sa tag-ulan sa No"
+   ],
+   "n": 1,
+   "near": "cies na aming isinusupply ay mangangailangan ng hiwalay na pagsusuri.</li>\n<li>\n<strong>Rainfed na Western Visayas at Ilocos:</strong> pagkatapos ng ani sa tag-ulan sa Nobyembre hanggang Disyembre, maikli at tuyo ang fallow window. Ang PJ at CM na naitatag gamit ang natitirang moisture ng lupa ay maaaring tumagal hanggang sa susunod na paglilipat-tanim sa tag-ulan; mas mainam ang CP at CC bilang pangmatagalang tanim sa gilid ng pilapil.</li>\n<li>\n<strong>Upland rice (Cordillera, ilang bahagi ng Bicol, Mindanao):</strong",
+   "note": false,
+   "rule": "r2-rain-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<p>Para sa fallow mula Abril hanggang Hunyo sa irigadong lupa sa Central Luzon at Cagayan "
+   ],
+   "n": 1,
+   "near": "ies ang pinakaangkop sa pagitan ng palay sa tag-araw at palay sa tag-ulan?</h3>\n<p>Para sa fallow mula Abril hanggang Hunyo sa irigadong lupa sa Central Luzon at Cagayan Valley, mabilis maitatag ang Pueraria javanica (inirerekomendang seeding rate kapag itinanim nang mag-isa: 10 kg/ha, sa hilera o sa butas). Angkop ang Calopogonium mucunoides sa mas acidic na mga bloke, at 10 kg/ha rin ang inirerekomendang seeding rate nito kapag itinanim nang mag-isa; kinukumpirma sa quotation ang rate para sa iyong block. Sa mas mahahabang fallow, maaaring itanim ang Mucuna bracteata sa hilera o sa butas (inirerekomendang seeding rate: 1 kg/ha kapag itinanim nang mag-isa), o ilipat-tanim bilang mga punla mula sa nursery.</p>\n</div>\n<div class=\"ks-faq-item\">\n<h3>Gaano karaming buto ng Mucuna bracteata an",
+   "note": false,
+   "rule": "r3-faq-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<p>Oo. Partikular na nakikinabang ang mga rainfed system sa Western Visayas, Ilocos at ila"
+   ],
+   "n": 1,
+   "near": "em\">\n<h3>Puwede ba akong gumamit ng legume cover crop sa rainfed na palay?</h3>\n<p>Oo. Partikular na nakikinabang ang mga rainfed system sa Western Visayas, Ilocos at ilang bahagi ng Mindanao, dahil sapat ang haba ng off-season fallow para makabuo ng tunay na biomass bago ang susunod na pananim. Ang CM at PJ na naitatag gamit ang natitirang moisture sa huling mga ulan ay tumatagal hanggang sa susunod na siklo ng pagtatanim.</p>\n</div>\n<div class=\"ks-faq-item\">\n<h3>Paano ko isasama sa lupa ang green manure ",
+   "note": false,
+   "rule": "r2-faq2-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"text\":\"Oo. Partikular na nakikinabang ang mga rainfed system sa Western Visayas, Ilocos a"
+   ],
+   "n": 1,
+   "near": "over crop sa rainfed na palay sa Pilipinas?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Oo. Partikular na nakikinabang ang mga rainfed system sa Western Visayas, Ilocos at ilang bahagi ng Mindanao dahil sapat ang haba ng off-season fallow para makabuo ng tunay na biomass. Ang Calopogonium mucunoides at Pueraria javanica na naitatag gamit ang natitirang moisture ay tumatagal hanggang sa susunod na siklo ng pagtatanim.\"}},{\"@type\":\"Question\",\"name\":\"Paano ko isasama sa lupa ang green manure bago il",
+   "note": false,
+   "rule": "r2-faq2j-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "meta_description",
+   "locale": "es",
+   "matched": [
+    "abono verde de Mucuna, Pueraria y Calopogonium para rotaciones en Central Luzon, Cagayan V"
+   ],
+   "n": 1,
+   "near": "Arroz en Filipinas: abono verde de Mucuna, Pueraria y Calopogonium para rotaciones en Central Luzon, Cagayan Valley y Visayas. Kudzu Seeds Trading.",
+   "note": false,
+   "rule": "r3-meta-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<strong>Contexto de la rotación:</strong> La cobertura de abono verde encaja entre la cose"
+   ],
+   "n": 1,
+   "near": "tidad depende de la especie, la biomasa y el método de incorporación.</li>\n<li>\n<strong>Contexto de la rotación:</strong> La cobertura de abono verde encaja entre la cosecha de la temporada seca y la ventana de trasplante de la temporada de lluvias (de abril a junio) en tierras de riego, o en el barbecho posterior a la temporada de lluvias en tierras de secano.</li>\n<li>\n<strong>Especies principales:</strong> Mucuna bracteata (MB), Pueraria jav",
+   "note": false,
+   "rule": "r2-ctx-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<strong>Especies principales:</strong> Mucuna bracteata (MB), Pueraria javanica (PJ), Calo"
+   ],
+   "n": 1,
+   "near": "edad y tiempo para establecerse antes del siguiente cultivo de arroz.</li>\n<li>\n<strong>Especies principales:</strong> Mucuna bracteata (MB), Pueraria javanica (PJ), Calopogonium mucunoides (CM).</li>\n</ul>\n</div>\n<div class=\"ks-section\">\n<h2>Por qué importan los cultivos de cobe",
+   "note": false,
+   "rule": "r3-species-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Opción de abono verde para rotaciones en bordos de riego o de secano."
+   ],
+   "n": 1,
+   "near": ">\n<div class=\"ks-grid\">\n<div class=\"ks-card\">\n<h3>Mucuna bracteata (MB)</h3>\n<p>Opción de abono verde para rotaciones en bordos de riego o de secano. Dosis de siembra recomendada: 1 kg/ha sembrada sola, en surcos o en hoyos (nues",
+   "note": false,
+   "rule": "r3-mb-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Trepadora tropical de establecimiento rápido para barbechos de arroz de secano y transicio"
+   ],
+   "n": 1,
+   "near": "p>Dosis de siembra recomendada (sembrada sola): 10 kg/ha, en surcos o en hoyos. Trepadora tropical de establecimiento rápido para barbechos de arroz de secano y transiciones entre arroz y tierras altas. Buena cobertura del suelo con un retorno moderado de biomasa.</p>\n<p class=\"ks-species\">Cultivo de rotación / en surcos o en hoyos</p>\n</div>",
+   "note": false,
+   "rule": "r3-pj-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<strong>Central Luzon y Cagayan Valley de riego:</strong> después de la cosecha de la temp"
+   ],
+   "n": 1,
+   "near": "nto del abono verde depende de la ventana de barbecho disponible.</p>\n<ul>\n<li>\n<strong>Central Luzon y Cagayan Valley de riego:</strong> después de la cosecha de la temporada seca, de abril a mayo, siembre PJ, CM o MB en el barbecho, en surcos o en hoyos, o trasplante plántulas de vivero de MB. Incorpore en la preparación del terreno a fines de junio o principios de julio, antes del trasplante de la temporada de lluvias.</li>\n<li>\n<strong>Western Visayas e Ilocos de secano:</strong> después de la cosecha",
+   "note": false,
+   "rule": "r2-irr-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<strong>Western Visayas e Ilocos de secano:</strong> después de la cosecha de la temporada"
+   ],
+   "n": 1,
+   "near": "s cinco especies que suministramos, requeriría una evaluación aparte.</li>\n<li>\n<strong>Western Visayas e Ilocos de secano:</strong> después de la cosecha de la temporada de lluvias, de noviembre a diciembre, la ventana de barbecho es corta y seca. PJ y CM establecidas con la humedad residual pueden mantenerse hasta el siguiente trasplante de la temporada de lluvias; CP y CC funcionan mejor como perennes en los bordes de los bordos.</li>\n<li>\n<strong>Arroz de tierras altas (Cordillera, partes de Bicol, Mindanao):</s",
+   "note": false,
+   "rule": "r2-rain-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<p>Para el barbecho de abril a junio en tierras de riego de Central Luzon y Cagayan Valley"
+   ],
+   "n": 1,
+   "near": "mejor entre el arroz de la temporada seca y el de la temporada de lluvias?</h3>\n<p>Para el barbecho de abril a junio en tierras de riego de Central Luzon y Cagayan Valley, Pueraria javanica se establece con rapidez (dosis de siembra recomendada sembrada sola: 10 kg/ha, en surcos o en hoyos). Calopogonium mucunoides funciona en lotes más ácidos, con la misma dosis recomendada de 10 kg/ha sembrada sola; la dosis para su lote se confirma en la cotización. En barbechos más largos, Mucuna bracteata puede sembrarse en surcos o en hoyos (dosis de siembra recomendada: 1 kg/ha sembrada sola), o trasplantarse como plántulas de vivero.</p>\n</div>\n<div class=\"ks-faq-item\">\n<h3>¿Cuánta semilla de Mucuna bracteata necesi",
+   "note": false,
+   "rule": "r3-faq-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<p>Sí. Los sistemas de secano de Western Visayas, Ilocos y partes de Mindanao se beneficia"
+   ],
+   "n": 1,
+   "near": "ks-faq-item\">\n<h3>¿Puedo usar leguminosas de cobertura en arroz de secano?</h3>\n<p>Sí. Los sistemas de secano de Western Visayas, Ilocos y partes de Mindanao se benefician en particular, porque el barbecho fuera de temporada es lo bastante largo para producir biomasa real antes del siguiente cultivo. CM y PJ establecidas con la humedad residual de las últimas lluvias se mantienen hasta el siguiente ciclo de siembra.</p>\n</div>\n<div class=\"ks-faq-item\">\n<h3>¿Cómo incorporo el abono verde antes de tr",
+   "note": false,
+   "rule": "r2-faq2-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"text\":\"Sí. Los sistemas de secano de Western Visayas, Ilocos y partes de Mindanao se bene"
+   ],
+   "n": 1,
+   "near": " cobertura en arroz de secano en Filipinas?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Los sistemas de secano de Western Visayas, Ilocos y partes de Mindanao se benefician en particular porque el barbecho fuera de temporada es lo bastante largo para producir biomasa real. Calopogonium mucunoides y Pueraria javanica establecidas con la humedad residual se mantienen hasta el siguiente ciclo de siembra.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo incorporo el abono verde antes de trasplant",
+   "note": false,
+   "rule": "r2-faq2j-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<strong>Konteks rotasi:</strong> Penutup tanah pupuk hijau cocok ditanam antara panen musi"
+   ],
+   "n": 1,
+   "near": "; jumlahnya bergantung pada spesies, biomassa, dan metode pembenaman.</li>\n<li>\n<strong>Konteks rotasi:</strong> Penutup tanah pupuk hijau cocok ditanam antara panen musim kemarau dan jendela tanam pindah musim hujan (April hingga Juni) di lahan beririgasi, atau pada masa bera setelah musim hujan di lahan tadah hujan.</li>\n<li>\n<strong>Spesies utama:</strong> Mucuna bracteata (MB), Pueraria javanica (",
+   "note": false,
+   "rule": "r2-ctx-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<strong>Spesies utama:</strong> Mucuna bracteata (MB), Pueraria javanica (PJ), Calopogoniu"
+   ],
+   "n": 1,
+   "near": "san dan waktu yang cukup untuk mapan sebelum tanaman padi berikutnya.</li>\n<li>\n<strong>Spesies utama:</strong> Mucuna bracteata (MB), Pueraria javanica (PJ), Calopogonium mucunoides (CM).</li>\n</ul>\n</div>\n<div class=\"ks-section\">\n<h2>Mengapa tanaman penutup tanah pupuk h",
+   "note": false,
+   "rule": "r3-species-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Pilihan pupuk hijau untuk rotasi di pematang beririgasi atau tadah hujan."
+   ],
+   "n": 1,
+   "near": ">\n<div class=\"ks-grid\">\n<div class=\"ks-card\">\n<h3>Mucuna bracteata (MB)</h3>\n<p>Pilihan pupuk hijau untuk rotasi di pematang beririgasi atau tadah hujan. Dosis benih yang direkomendasikan: 1 kg/ha ditanam tunggal, dalam larikan atau ",
+   "note": false,
+   "rule": "r3-mb-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Tanaman merambat tropis yang cepat mapan untuk lahan bera padi tadah hujan dan peralihan a"
+   ],
+   "n": 1,
+   "near": " direkomendasikan (ditanam tunggal): 10 kg/ha, dalam larikan atau lubang tanam. Tanaman merambat tropis yang cepat mapan untuk lahan bera padi tadah hujan dan peralihan antara padi dan lahan kering. Penutupan tanah baik dengan pengembalian biomassa sedang.</p>\n<p class=\"ks-species\">Tanaman rotasi / dalam larikan atau lubang tanam</p>\n",
+   "note": false,
+   "rule": "r3-pj-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<strong>Central Luzon dan Cagayan Valley beririgasi:</strong> setelah panen musim kemarau "
+   ],
+   "n": 1,
+   "near": "im hujan. Waktu pupuk hijau mengikuti jendela bera yang tersedia.</p>\n<ul>\n<li>\n<strong>Central Luzon dan Cagayan Valley beririgasi:</strong> setelah panen musim kemarau pada April hingga Mei, tanam PJ, CM, atau MB di lahan bera, dalam larikan atau lubang tanam, atau pindahtanamkan bibit MB dari pembibitan. Benamkan saat pengolahan tanah pada akhir Juni atau awal Juli sebelum tanam pindah musim hujan.</li>\n<li>\n<strong>Western Visayas dan Ilocos tadah hujan:</strong> setelah panen mus",
+   "note": false,
+   "rule": "r2-irr-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<strong>Western Visayas dan Ilocos tadah hujan:</strong> setelah panen musim hujan pada No"
+   ],
+   "n": 1,
+   "near": "di luar lima spesies yang kami pasok memerlukan penilaian tersendiri.</li>\n<li>\n<strong>Western Visayas dan Ilocos tadah hujan:</strong> setelah panen musim hujan pada November hingga Desember, jendela bera pendek dan kering. PJ dan CM yang mapan dengan sisa kelembapan tanah dapat bertahan hingga tanam pindah musim hujan berikutnya; CP dan CC lebih baik sebagai tanaman tahunan di tepi pematang.</li>\n<li>\n<strong>Padi gogo (Cordillera, sebagian Bicol, Mindanao):</strong> mapanka",
+   "note": false,
+   "rule": "r2-rain-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<p>Untuk masa bera April hingga Juni di lahan beririgasi di Central Luzon dan Cagayan Vall"
+   ],
+   "n": 1,
+   "near": " mana yang paling cocok di antara padi musim kemarau dan padi musim hujan?</h3>\n<p>Untuk masa bera April hingga Juni di lahan beririgasi di Central Luzon dan Cagayan Valley, Pueraria javanica cepat mapan (dosis benih yang direkomendasikan ditanam tunggal: 10 kg/ha, dalam larikan atau lubang tanam). Calopogonium mucunoides cocok di blok yang lebih masam, dengan dosis rekomendasi yang sama yaitu 10 kg/ha ditanam tunggal; dosis untuk blok Anda dikonfirmasi dalam penawaran. Pada masa bera yang lebih panjang, Mucuna bracteata dapat ditanam dalam larikan atau lubang tanam (dosis benih yang direkomendasikan: 1 kg/ha ditanam tunggal), atau dipindahtanamkan sebagai bibit dari pembibitan.</p>\n</div>\n<div class=\"ks-faq-item\">\n<h3>Berapa banyak benih Mucuna bracteata yang ",
+   "note": false,
+   "rule": "r3-faq-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<p>Ya. Sistem tadah hujan di Western Visayas, Ilocos, dan sebagian Mindanao sangat diuntun"
+   ],
+   "n": 1,
+   "near": "<h3>Bisakah saya menggunakan kacangan penutup tanah pada padi tadah hujan?</h3>\n<p>Ya. Sistem tadah hujan di Western Visayas, Ilocos, dan sebagian Mindanao sangat diuntungkan, karena masa bera di luar musim cukup panjang untuk menghasilkan biomassa yang berarti sebelum tanaman berikutnya. CM dan PJ yang mapan dengan sisa kelembapan tanah pada akhir musim hujan bertahan hingga siklus tanam berikutnya.</p>\n</div>\n<div class=\"ks-faq-item\">\n<h3>Bagaimana cara membenamkan pupuk hijau seb",
+   "note": false,
+   "rule": "r2-faq2-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"text\":\"Ya. Sistem tadah hujan di Western Visayas, Ilocos, dan sebagian Mindanao sangat di"
+   ],
+   "n": 1,
+   "near": "up tanah pada padi tadah hujan di Filipina?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ya. Sistem tadah hujan di Western Visayas, Ilocos, dan sebagian Mindanao sangat diuntungkan karena masa bera di luar musim cukup panjang untuk menghasilkan biomassa yang berarti. Calopogonium mucunoides dan Pueraria javanica yang mapan dengan sisa kelembapan tanah bertahan hingga siklus tanam berikutnya.\"}},{\"@type\":\"Question\",\"name\":\"Bagaimana cara membenamkan pupuk hijau sebelum ta",
+   "note": false,
+   "rule": "r2-faq2j-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "meta_description",
+   "locale": "id",
+   "matched": [
+    "pupuk hijau Mucuna, Pueraria, Calopogonium untuk rotasi di Central Luzon, Cagayan Valley, "
+   ],
+   "n": 1,
+   "near": "Padi di Filipina: pupuk hijau Mucuna, Pueraria, Calopogonium untuk rotasi di Central Luzon, Cagayan Valley, dan Visayas. Kudzu Seeds Trading.",
+   "note": false,
+   "rule": "r3-meta-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-biology-philippine-rice",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "que sin ella, con una mediana de 8,8% (Yao et al. 2025)."
+   ],
+   "n": 1,
+   "near": "ientos de arroz después de una leguminosa fueron en promedio un 15,7% más altos que sin ella, con una mediana de 8,8% (Yao et al. 2025). Ninguno de los dos resultados es una promesa para un arrozal en particular, y p",
+   "note": false,
+   "rule": "r1-bio-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soil-biology-philippine-rice",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "daripada tanpa kacangan, dengan median 8,8% (Yao et al. 2025)."
+   ],
+   "n": 1,
+   "near": "acangan-padi menemukan hasil padi setelah kacangan rata-rata 15,7% lebih tinggi daripada tanpa kacangan, dengan median 8,8% (Yao et al. 2025). Tidak satu pun dari kedua hasil itu merupakan janji untuk petak sawah tertentu,",
+   "note": false,
+   "rule": "r1-bio-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "annual-soil-program-philippine-farms",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "If fallow starts in May, drill PJ"
+   ],
+   "n": 1,
+   "near": "e farmer trial:</strong> Pick a 1-hectare paddy with pH &lt;5.5 or OM &lt;1.8%. If fallow starts in May, drill PJ or plant it in holes at the rate set on the quotation (recommended seeding rate",
+   "note": false,
+   "rule": "r3-annual-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "annual-soil-program-philippine-farms",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Kung magsisimula ang pagpapahinga sa Mayo, itanim ang PJ"
+   ],
+   "n": 1,
+   "near": "palay:</strong> Pumili ng 1-ektarya na palayan na may pH &lt;5.5 o OM &lt;1.8%. Kung magsisimula ang pagpapahinga sa Mayo, itanim ang PJ sa hilera o sa butas sa rate na nakatakda sa quotation (inirerekomendang seedin",
+   "note": false,
+   "rule": "r3-annual-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "annual-soil-program-philippine-farms",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Si el barbecho empieza en mayo, siembre PJ"
+   ],
+   "n": 1,
+   "near": "de arroz:</strong> Elija un arrozal de 1 hectárea con pH &lt;5,5 o MO &lt;1,8%. Si el barbecho empieza en mayo, siembre PJ en surcos o en hoyos a la dosis fijada en la cotización (dosis de siembra recom",
+   "note": false,
+   "rule": "r3-annual-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "annual-soil-program-philippine-farms",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Jika bera dimulai pada bulan Mei, tanam PJ"
+   ],
+   "n": 1,
+   "near": " padi:</strong> Pilih petak sawah 1 hektare dengan pH &lt;5,5 atau BO &lt;1,8%. Jika bera dimulai pada bulan Mei, tanam PJ dalam larikan atau lubang tanam dengan dosis yang ditetapkan dalam penawaran (d",
+   "note": false,
+   "rule": "r3-annual-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ", such as <a href=\"/products/pueraria-javanica-pj\">Pueraria javanica (PJ)</a>, can supply"
+   ],
+   "n": 1,
+   "near": "ers in the Philippines often ask whether a legume grown in the dry-season fallow, such as <a href=\"/products/pueraria-javanica-pj\">Pueraria javanica (PJ)</a>, can supply part of the nitrogen the next rice crop needs. This article sets out what the r",
+   "note": false,
+   "rule": "r3-a2-4-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<p>Pueraria javanica, <a href=\"/products/mucuna-bracteata-mb\">Mucuna bracteata</a>, Clitor"
+   ],
+   "n": 1,
+   "near": "ke depends on soil biology.</p>\n\n  <h3>Legume Nitrogen in the Soil Bank</h3>\n\n  <p>Pueraria javanica, <a href=\"/products/mucuna-bracteata-mb\">Mucuna bracteata</a>, Clitoria ternatea, and <a href=\"/products/calopogonium-mucunoides-cm\">Calopogonium mucunoides</a> are nitrogen-fixing legumes (Calopogonium mucunoides is short-lived and behaves as an annual where the dry season is marked). Rhizobia bacteria in their root nodules convert atmospheric N₂ into ammonia, which moves into plant tissue. When the legume is incorporated (usually by in-situ mulching or plowing some weeks before rice transplanting), that plant nitrogen becomes soil organic matter.</p>\n\n  <p>How much nitrogen a dry-season legume leaves for the next rice crop depen",
+   "note": false,
+   "rule": "r3-a2-7-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    " (January to February in Central Luzon)"
+   ],
+   "n": 1,
+   "near": "e. This process is called mineralization.</p>\n\n  <p>In cooler, waterlogged soils (January to February in Central Luzon), mineralization slows, because microbial activity falls as soil temperature dro",
+   "note": false,
+   "rule": "r2-a2-12a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    " during May to August"
+   ],
+   "n": 1,
+   "near": "lls as soil temperature drops and oxygen runs short. In well-drained, warm soils during May to August, mineralization runs faster. But the timing must align with rice demand. Rice n",
+   "note": false,
+   "rule": "r2-a2-12b-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<p>The legume species matters. In regions with a strong amihan (November to March), PJ sur"
+   ],
+   "n": 1,
+   "near": "arately and repeat over at least two seasons before drawing conclusions.</p>\n\n  <p>The legume species matters. In regions with a strong amihan (November to March), PJ survives better. In upland farms with erratic irrigation, MB is more drought-tolerant. Clitoria ternatea is short-season and suits farms that want faster turnover to rice.</p>\n\n  <h3>Integration with Existing Schedules</h3>\n\n  <p>One example schedule in w",
+   "note": false,
+   "rule": "r3-a2-17-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<p>One example schedule in wet-season rice areas: harvest October, fallow November to Janu"
+   ],
+   "n": 1,
+   "near": "ssessment for your area.</p>\n\n  <h3>Integration with Existing Schedules</h3>\n\n  <p>One example schedule in wet-season rice areas: harvest October, fallow November to January, plant legume January (or delay to February if dry spell is severe), incorporate April, plant rice May. This leaves a few weeks between legume incorporation and rice transplanting for initial mineralization and soil settling.</p>\n\n  <p>If you include SoilBoost EA as a separate treatment, apply it at the rate",
+   "note": false,
+   "rule": "r2-a2-20-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Legume seed (PJ),"
+   ],
+   "n": 1,
+   "near": "a paddy without it so you can compare.</p>\n\n  <h3>Economics and Risk</h3>\n\n  <p>Legume seed (PJ), SoilBoost EA, and labor for mulching incorporation all carry a cost; <a href=\"/",
+   "note": false,
+   "rule": "r3-a2-23-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    ", tulad ng <a href=\"/fil/products/pueraria-javanica-pj\">Pueraria javanica (PJ)</a>, ay mak"
+   ],
+   "n": 1,
+   "near": "gtatanim ng palay sa Pilipinas kung ang legume na itinanim sa fallow ng tag-araw, tulad ng <a href=\"/fil/products/pueraria-javanica-pj\">Pueraria javanica (PJ)</a>, ay makapagbibigay ng bahagi ng nitrogen na kailangan ng susunod na pananim na palay. Inilalahad n",
+   "note": false,
+   "rule": "r3-a2-4-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<p>Ang Pueraria javanica, <a href=\"/fil/products/mucuna-bracteata-mb\">Mucuna bracteata</a>"
+   ],
+   "n": 1,
+   "near": " nitrogen para makuha ng palay.</p>\n\n  <h3>Legume Nitrogen sa Soil Bank</h3>\n\n  <p>Ang Pueraria javanica, <a href=\"/fil/products/mucuna-bracteata-mb\">Mucuna bracteata</a>, Clitoria ternatea, at <a href=\"/fil/products/calopogonium-mucunoides-cm\">Calopogonium mucunoides</a> ay mga legume na nagfi-fix ng nitrogen (maikli ang buhay ng Calopogonium mucunoides at kumikilos ito bilang annual sa mga lugar na may malinaw na tag-araw). Kino-convert ng Rhizobia bacteria sa kanilang root nodules ang atmospheric N₂ tungo sa ammonia, na pumapasok sa tissue ng halaman. Kapag isinama ang legume sa lupa (karaniwan sa pamamagitan ng in-situ mulching o pag-aararo ilang linggo bago ang paglilipat-tanim ng palay), nagiging organic matter ng lupa ang nitrogen ng halamang iyon.</p>\n\n  <p>Kung gaano karaming nitrogen ang naiiwan ng isang legume na itinanim sa t",
+   "note": false,
+   "rule": "r3-a2-7-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    " (Enero hanggang Pebrero sa Central Luzon)"
+   ],
+   "n": 1,
+   "near": "ralization ang prosesong ito.</p>\n\n  <p>Sa mas malamig at babad sa tubig na lupa (Enero hanggang Pebrero sa Central Luzon), bumabagal ang mineralization, dahil humihina ang microbial activity habang bum",
+   "note": false,
+   "rule": "r2-a2-12a-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    " mula Mayo hanggang Agosto"
+   ],
+   "n": 1,
+   "near": "ratura ng lupa at kumakaunti ang oxygen. Sa mainit na lupang maayos ang drainage mula Mayo hanggang Agosto, mas mabilis ang mineralization. Pero kailangang tumugma ang timing sa panganga",
+   "note": false,
+   "rule": "r2-a2-12b-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<p>Mahalaga ang species ng legume. Sa mga rehiyong malakas ang amihan (Nobyembre hanggang "
+   ],
+   "n": 1,
+   "near": "itin ito nang hindi bababa sa dalawang season bago gumawa ng konklusyon.</p>\n\n  <p>Mahalaga ang species ng legume. Sa mga rehiyong malakas ang amihan (Nobyembre hanggang Marso), mas nakakatagal ang PJ. Sa mga upland na sakahan na hindi regular ang irigasyon, mas matibay sa tagtuyot ang MB. Short-season ang Clitoria ternatea at angkop sa mga sakahang gusto ng mas mabilis na pagbalik sa palay.</p>\n\n  <h3>Pagsasama sa Kasalukuyang Iskedyul</h3>\n\n  <p>Isang halimbawang iskedyul",
+   "note": false,
+   "rule": "r3-a2-17-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<p>Isang halimbawang iskedyul sa mga lugar ng palay sa tag-ulan: ani sa Oktubre, fallow mu"
+   ],
+   "n": 1,
+   "near": "suri para sa iyong lugar.</p>\n\n  <h3>Pagsasama sa Kasalukuyang Iskedyul</h3>\n\n  <p>Isang halimbawang iskedyul sa mga lugar ng palay sa tag-ulan: ani sa Oktubre, fallow mula Nobyembre hanggang Enero, tanim ng legume sa Enero (o ipagpaliban hanggang Pebrero kung matindi ang tagtuyot), pagsasama sa lupa sa Abril, tanim ng palay sa Mayo. Nag-iiwan ito ng ilang linggo sa pagitan ng pagsasama ng legume sa lupa at ng paglilipat-tanim ng palay para sa paunang mineralization at sa pag-settle ng lupa.</p>\n\n  <p>Kung isasama mo ang SoilBoost EA bilang hiwalay na treatment, ilapat ito ",
+   "note": false,
+   "rule": "r2-a2-20-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "ang buto ng legume (PJ),"
+   ],
+   "n": 1,
+   "near": "maihambing ka.</p>\n\n  <h3>Ekonomiya at Panganib</h3>\n\n  <p>May kaukulang gastos ang buto ng legume (PJ), ang SoilBoost EA, at ang paggawa para sa pagsasama ng mulch sa lupa; <a href=\"/",
+   "note": false,
+   "rule": "r3-a2-23-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ", como <a href=\"/es/products/pueraria-javanica-pj\">Pueraria javanica (PJ)</a>, puede aport"
+   ],
+   "n": 1,
+   "near": "reguntan a menudo si una leguminosa cultivada en el barbecho de la estación seca, como <a href=\"/es/products/pueraria-javanica-pj\">Pueraria javanica (PJ)</a>, puede aportar parte del nitrógeno que necesita el siguiente cultivo de arroz. Este artículo e",
+   "note": false,
+   "rule": "r3-a2-4-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<p>Pueraria javanica, <a href=\"/es/products/mucuna-bracteata-mb\">Mucuna bracteata</a>, Cli"
+   ],
+   "n": 1,
+   "near": "l suelo.</p>\n\n  <h3>El nitrógeno de la leguminosa en el banco del suelo</h3>\n\n  <p>Pueraria javanica, <a href=\"/es/products/mucuna-bracteata-mb\">Mucuna bracteata</a>, Clitoria ternatea y <a href=\"/es/products/calopogonium-mucunoides-cm\">Calopogonium mucunoides</a> son leguminosas fijadoras de nitrógeno (Calopogonium mucunoides es de vida corta y se comporta como anual donde la estación seca es marcada). Las bacterias rizobios de sus nódulos radiculares convierten el N₂ atmosférico en amoníaco, que pasa al tejido de la planta. Cuando la leguminosa se incorpora (por lo general dejándola como mantillo in situ o con una arada algunas semanas antes del trasplante del arroz), ese nitrógeno de la planta pasa a ser materia orgánica del suelo.</p>\n\n  <p>Cuánto nitrógeno deja una leguminosa de estación seca para el siguiente c",
+   "note": false,
+   "rule": "r3-a2-7-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Ese es un promedio de muchos sitios y sistemas, no una promesa para una finca en particula"
+   ],
+   "n": 1,
+   "near": "ltos que en las rotaciones sin ella, con una mediana de 8,8% (Yao et al. 2025). Ese es un promedio de muchos sitios y sistemas, no una promesa para una finca en particular.</p>\n\n  <p>No todo el nitrógeno de un <a href=\"/es/collections/cover-crop-seeds\"",
+   "note": false,
+   "rule": "r1-a2-8-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " (de enero a febrero en Central Luzon)"
+   ],
+   "n": 1,
+   "near": "Este proceso se llama mineralización.</p>\n\n  <p>En suelos más frescos y anegados (de enero a febrero en Central Luzon), la mineralización se hace más lenta, porque la actividad microbiana disminuye ",
+   "note": false,
+   "rule": "r2-a2-12a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ", de mayo a agosto, la mineralización"
+   ],
+   "n": 1,
+   "near": "la temperatura del suelo y escasea el oxígeno. En suelos cálidos y bien drenados, de mayo a agosto, la mineralización va más rápido. Pero el momento debe coincidir con la demanda del arroz. La dema",
+   "note": false,
+   "rule": "r2-a2-12b-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<p>La especie de leguminosa importa. En regiones con un amihan fuerte (el monzón del nores"
+   ],
+   "n": 1,
+   "near": "do y repita durante al menos dos temporadas antes de sacar conclusiones.</p>\n\n  <p>La especie de leguminosa importa. En regiones con un amihan fuerte (el monzón del noreste, de noviembre a marzo), PJ sobrevive mejor. En fincas de tierras altas con riego irregular, MB es más tolerante a la sequía. Clitoria ternatea es de ciclo corto y conviene a las fincas que quieren un paso más rápido al arroz.</p>\n\n  <h3>Integración con los calendarios existentes</h3>\n\n  <p>Un calendario de e",
+   "note": false,
+   "rule": "r3-a2-17-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<p>Un calendario de ejemplo en zonas de arroz de estación lluviosa: cosecha en octubre, ba"
+   ],
+   "n": 1,
+   "near": "rte para su zona.</p>\n\n  <h3>Integración con los calendarios existentes</h3>\n\n  <p>Un calendario de ejemplo en zonas de arroz de estación lluviosa: cosecha en octubre, barbecho de noviembre a enero, siembra de la leguminosa en enero (o retrásela a febrero si el período seco es severo), incorporación en abril, siembra del arroz en mayo. Esto deja unas semanas entre la incorporación de la leguminosa y el trasplante del arroz para la mineralización inicial y el asentamiento del suelo.</p>\n\n  <p>Si incluye SoilBoost EA como un tratamiento separado, aplíquelo a la dosi",
+   "note": false,
+   "rule": "r2-a2-20-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "La semilla de leguminosa (PJ),"
+   ],
+   "n": 1,
+   "near": " un arrozal sin él para poder comparar.</p>\n\n  <h3>Economía y riesgo</h3>\n\n  <p>La semilla de leguminosa (PJ), SoilBoost EA y la mano de obra para la incorporación del mantillo tienen un cos",
+   "note": false,
+   "rule": "r3-a2-23-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ", seperti <a href=\"/id/products/pueraria-javanica-pj\">Pueraria javanica (PJ)</a>, dapat me"
+   ],
+   "n": 1,
+   "near": "lipina sering bertanya apakah kacangan yang ditanam pada masa bera musim kemarau, seperti <a href=\"/id/products/pueraria-javanica-pj\">Pueraria javanica (PJ)</a>, dapat memasok sebagian nitrogen yang dibutuhkan tanaman padi berikutnya. Artikel ini memapark",
+   "note": false,
+   "rule": "r3-a2-4-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<p>Pueraria javanica, <a href=\"/id/products/mucuna-bracteata-mb\">Mucuna bracteata</a>, Cli"
+   ],
+   "n": 1,
+   "near": "ntung pada biologi tanah.</p>\n\n  <h3>Nitrogen kacangan dalam bank tanah</h3>\n\n  <p>Pueraria javanica, <a href=\"/id/products/mucuna-bracteata-mb\">Mucuna bracteata</a>, Clitoria ternatea, dan <a href=\"/id/products/calopogonium-mucunoides-cm\">Calopogonium mucunoides</a> adalah kacangan penambat nitrogen (Calopogonium mucunoides berumur pendek dan berperilaku sebagai tanaman semusim di tempat yang musim kemaraunya tegas). Bakteri rhizobia dalam bintil akarnya mengubah N₂ atmosfer menjadi amonia, yang berpindah ke jaringan tanaman. Ketika kacangan dibenamkan (biasanya dengan dijadikan mulsa di tempat atau dibajak beberapa minggu sebelum pindah tanam padi), nitrogen tanaman itu menjadi bahan organik tanah.</p>\n\n  <p>Seberapa banyak nitrogen yang ditinggalkan kacangan musim kemarau untuk t",
+   "note": false,
+   "rule": "r3-a2-7-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Itu adalah rata-rata dari banyak lokasi dan sistem, bukan janji untuk satu lahan mana pun."
+   ],
+   "n": 1,
+   "near": "ih tinggi daripada rotasi tanpa kacangan, dengan median 8,8% (Yao et al. 2025). Itu adalah rata-rata dari banyak lokasi dan sistem, bukan janji untuk satu lahan mana pun.</p>\n\n  <p>Tidak semua nitrogen dalam kacangan <a href=\"/id/collections/cover-cr",
+   "note": false,
+   "rule": "r1-a2-8-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " (Januari hingga Februari di Central Luzon)"
+   ],
+   "n": 1,
+   "near": "oses ini disebut mineralisasi.</p>\n\n  <p>Di tanah yang lebih sejuk dan tergenang (Januari hingga Februari di Central Luzon), mineralisasi melambat, karena aktivitas mikroba menurun ketika suhu tanah turu",
+   "note": false,
+   "rule": "r2-a2-12a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " selama Mei hingga Agustus"
+   ],
+   "n": 1,
+   "near": "uhu tanah turun dan oksigen berkurang. Di tanah yang hangat dan berdrainase baik selama Mei hingga Agustus, mineralisasi berjalan lebih cepat. Namun waktunya harus selaras dengan kebutuh",
+   "note": false,
+   "rule": "r2-a2-12b-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<p>Spesies kacangan berpengaruh. Di wilayah dengan amihan (monsun timur laut, November hin"
+   ],
+   "n": 1,
+   "near": "pisah dan ulangi selama setidaknya dua musim sebelum menarik kesimpulan.</p>\n\n  <p>Spesies kacangan berpengaruh. Di wilayah dengan amihan (monsun timur laut, November hingga Maret) yang kuat, PJ bertahan lebih baik. Di lahan dataran tinggi dengan irigasi yang tidak menentu, MB lebih toleran kekeringan. Clitoria ternatea bermusim pendek dan cocok untuk lahan yang menginginkan pergiliran lebih cepat ke padi.</p>\n\n  <h3>Penyesuaian dengan jadwal yang ada</h3>\n\n  <p>Satu contoh jadwal di daer",
+   "note": false,
+   "rule": "r3-a2-17-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<p>Satu contoh jadwal di daerah padi musim hujan: panen Oktober, bera November hingga Janu"
+   ],
+   "n": 1,
+   "near": "ndiri untuk wilayah Anda.</p>\n\n  <h3>Penyesuaian dengan jadwal yang ada</h3>\n\n  <p>Satu contoh jadwal di daerah padi musim hujan: panen Oktober, bera November hingga Januari, tanam kacangan Januari (atau tunda ke Februari jika masa kering parah), benamkan April, tanam padi Mei. Ini menyisakan beberapa minggu antara pembenaman kacangan dan pindah tanam padi untuk mineralisasi awal dan pemantapan tanah.</p>\n\n  <p>Jika Anda menyertakan SoilBoost EA sebagai perlakuan terpisah, aplikasika",
+   "note": false,
+   "rule": "r2-a2-20-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Benih kacangan (PJ),"
+   ],
+   "n": 1,
+   "near": "duk ini agar Anda dapat membandingkan.</p>\n\n  <h3>Ekonomi dan risiko</h3>\n\n  <p>Benih kacangan (PJ), SoilBoost EA, dan tenaga kerja untuk pembenaman mulsa semuanya memerlukan biaya",
+   "note": false,
+   "rule": "r3-a2-23-id",
+   "type": "article"
+  },
+  {
+   "action": "by hand",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "title",
+   "locale": "en",
+   "matched": [
+    "lifting Philippine paddy yield"
+   ],
+   "n": 1,
+   "near": "Legume before rice: lifting Philippine paddy yield",
+   "note": false,
+   "rule": "r1-a1-title-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "lifting Philippine paddy yield"
+   ],
+   "n": 1,
+   "near": "<h1>Legume before rice: lifting Philippine paddy yield</h1>\n<p>Growing a legume before rice raises the following rice crop's yield by ",
+   "note": false,
+   "rule": "r1-a1-title-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<p>Growing a legume before rice raises the following rice crop's yield by about 15.7 perce"
+   ],
+   "n": 1,
+   "near": "<h1>Legume before rice: what a global study found on paddy yield</h1>\n<p>Growing a legume before rice raises the following rice crop's yield by about 15.7 percent on average. A global meta-analysis of legume-rice rotations across 1,483 data pairs (Yao et al. 2025, One Earth) found a 15.7 percent yield advantage in the rice that follows a legume, compared with rice without that rotation. The legume fixes nitrogen and feeds the soil, so the rice starts on richer ground. For Philippine paddy farmers, this is a way to lift yield and build soil fertility at the same time. Here is how it works and how to put it into practice.</p>\n<h2>How much does a legume before rice raise yield?</h2>\n<p>A legume before ric",
+   "note": false,
+   "rule": "r1-a1-4-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<p>A legume before rice raises the next rice crop's yield by about 15.7 percent on average"
+   ],
+   "n": 1,
+   "near": " it into practice.</p>\n<h2>How much does a legume before rice raise yield?</h2>\n<p>A legume before rice raises the next rice crop's yield by about 15.7 percent on average, based on a global meta-analysis of 1,483 paired comparisons of legume-rice rotations. That figure is an average across many sites and systems, so your result will vary with soil, the legume used, and how well it is grown and incorporated. But the direction and size of the effect are well supported across a large dataset: on average, rice following a legume outyields rice that does not.</p>\n<h2>How does a legume before rice affect my nitrogen fertilizer?</h2>\n<p>A legu",
+   "note": false,
+   "rule": "r1-a1-6-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<p>On average about 15.7 percent more, based on a global meta-analysis of 1,483 paired com"
+   ],
+   "n": 1,
+   "near": "season.</p>\n<h2>FAQ</h2>\n<h3>How much more rice will I get after a legume?</h3>\n<p>On average about 15.7 percent more, based on a global meta-analysis of 1,483 paired comparisons of legume-rice rotations. Your result varies with soil, the legume, and how well it is grown and incorporated, but on average rice following a legume outyields rice that does not.</p>\n<h3>Does a legume green manure change how much nitrogen fertilizer I need?</h3>",
+   "note": false,
+   "rule": "r1-a1-15-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "then incorporate it as green manure ahead of transplanting."
+   ],
+   "n": 1,
+   "near": "a legume into the fallow or off-season window before rice, grow it for biomass, then incorporate it as green manure ahead of transplanting. The practical sequence is: sow a suitable green-manure legume in the gap before",
+   "note": false,
+   "rule": "r2-a1-12-en",
+   "type": "article"
+  },
+  {
+   "action": "by hand",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "summary_html",
+   "locale": "en",
+   "matched": [
+    "A legume before rice raised the next rice yield by about 15.7 percent on average in a glob"
+   ],
+   "n": 1,
+   "near": "A legume before rice raised the next rice yield by about 15.7 percent on average in a global meta-analysis. How to fit one into a Philippine paddy rotation.",
+   "note": false,
+   "rule": "r1-a1-md-en",
+   "type": "article"
+  },
+  {
+   "action": "by hand",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_title",
+   "locale": "en",
+   "matched": [
+    "lifting Philippine paddy yield"
+   ],
+   "n": 1,
+   "near": "Legume before rice: lifting Philippine paddy yield",
+   "note": false,
+   "rule": "r1-a1-title-en",
+   "type": "article"
+  },
+  {
+   "action": "by hand",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_description",
+   "locale": "en",
+   "matched": [
+    "A legume before rice raised the next rice yield by about 15.7 percent on average in a glob"
+   ],
+   "n": 1,
+   "near": "A legume before rice raised the next rice yield by about 15.7 percent on average in a global meta-analysis. How to fit one into a Philippine paddy rotation.",
+   "note": false,
+   "rule": "r1-a1-md-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "title",
+   "locale": "fil",
+   "matched": [
+    "pagpapataas ng ani ng palay sa Pilipinas"
+   ],
+   "n": 1,
+   "near": "Legume bago ang palay: pagpapataas ng ani ng palay sa Pilipinas",
+   "note": false,
+   "rule": "r1-a1-title-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "pagpapataas ng ani ng palay sa Pilipinas"
+   ],
+   "n": 1,
+   "near": "<h1>Legume bago ang palay: pagpapataas ng ani ng palay sa Pilipinas</h1>\n<p>Ang pagtatanim ng legume bago ang palay ay nagpapataas ng ani ng susuno",
+   "note": false,
+   "rule": "r1-a1-title-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<p>Ang pagtatanim ng legume bago ang palay ay nagpapataas ng ani ng susunod na tanim ng pa"
+   ],
+   "n": 1,
+   "near": "ang palay: ang natuklasan ng isang pandaigdigang pag-aaral sa ani ng palay</h1>\n<p>Ang pagtatanim ng legume bago ang palay ay nagpapataas ng ani ng susunod na tanim ng palay ng humigit-kumulang 15.7 porsiyento sa karaniwan. Isang pandaigdigang meta-analysis ng salitang pagtatanim ng legume at palay sa 1,483 pares ng datos (Yao et al. 2025, One Earth) ang nakahanap ng 15.7 porsiyentong kalamangan sa ani sa palay na sumusunod sa isang legume, kumpara sa palay na walang ganoong salitan. Ang legume ay nagfi-fix ng nitroheno at nagpapalusog sa lupa, kaya ang palay ay nagsisimula sa mas mayamang lupa. Para sa mga magsasaka ng palay sa Pilipinas, ito ay isang paraan upang mapataas ang ani at mapabuti ang pagkamayabong ng lupa nang sabay. Narito kung paano ito gumagana at kung paano ito ilalagay sa praktika.</p>\n<h2>Gaano kalaki ang pagtaas ng ani ng legume bago ang palay?</h2>\n<p>Ang legum",
+   "note": false,
+   "rule": "r1-a1-4-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<p>Ang legume bago ang palay ay nagpapataas ng ani ng susunod na tanim ng palay ng humigit"
+   ],
+   "n": 1,
+   "near": "asagawa.</p>\n<h2>Gaano kalaki ang pagtaas ng ani ng legume bago ang palay?</h2>\n<p>Ang legume bago ang palay ay nagpapataas ng ani ng susunod na tanim ng palay ng humigit-kumulang 15.7 porsiyento sa karaniwan, batay sa isang pandaigdigang meta-analysis ng 1,483 magkapares na paghahambing ng salitang pagtatanim ng legume at palay. Ang figure na iyon ay isang average sa maraming lugar at sistema, kaya ang iyong resulta ay mag-iiba depende sa lupa, sa legume na ginamit, at kung gaano kahusay ito naitanim at naisama. Ngunit ang direksyon at laki ng epekto ay mahusay na sinusuportahan sa isang malaking dataset: sa karaniwan, ang palay na sumusunod sa isang legume ay mas mataas ang ani kaysa sa palay na hindi.</p>\n<h2>Paano naaapektuhan ng legume bago ang palay ang aking pataba ng nitroheno?<",
+   "note": false,
+   "rule": "r1-a1-6-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<p>Sa average, humigit-kumulang 15.7 porsiyento pa, batay sa isang pandaigdigang meta-anal"
+   ],
+   "n": 1,
+   "near": " (FAQ)</h2>\n<h3>Gaano karaming palay ang makukuha ko pagkatapos ng legume?</h3>\n<p>Sa average, humigit-kumulang 15.7 porsiyento pa, batay sa isang pandaigdigang meta-analysis ng 1,483 magkapares na paghahambing ng salitang pagtatanim ng legume at palay. Ang iyong resulta ay nag-iiba depende sa lupa, sa legume, at kung gaano kahusay ito naitanim at naisama, ngunit sa karaniwan, ang palay na sumusunod sa isang legume ay mas mataas ang ani kaysa sa palay na hindi.</p>\n<h3>Binabago ba ng legume green manure kung gaano karaming pataba ng nitroheno ",
+   "note": false,
+   "rule": "r1-a1-15-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "pagkatapos ay isama ito bilang green manure bago maglipat."
+   ],
+   "n": 1,
+   "near": "bakanteng o off-season na panahon bago ang palay, palaguin ito para sa biomass, pagkatapos ay isama ito bilang green manure bago maglipat. Ang praktikal na pagkakasunod-sunod ay: magtanim ng angkop na green-manure legu",
+   "note": false,
+   "rule": "r2-a1-12-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "summary_html",
+   "locale": "fil",
+   "matched": [
+    "Sa pandaigdigang meta-analysis, tumaas nang mga 15.7 porsiyento sa karaniwan ang ani ng pa"
+   ],
+   "n": 1,
+   "near": "Sa pandaigdigang meta-analysis, tumaas nang mga 15.7 porsiyento sa karaniwan ang ani ng palay na sumunod sa legume. Paano ito isasama sa palayan sa Pilipinas.",
+   "note": false,
+   "rule": "r1-a1-md-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_title",
+   "locale": "fil",
+   "matched": [
+    "pagtaas ng ani ng palay sa Pilipinas"
+   ],
+   "n": 1,
+   "near": "Legume bago ang palay: pagtaas ng ani ng palay sa Pilipinas",
+   "note": false,
+   "rule": "r1-a1-mt-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_description",
+   "locale": "fil",
+   "matched": [
+    "Sa pandaigdigang meta-analysis, tumaas nang mga 15.7 porsiyento sa karaniwan ang ani ng pa"
+   ],
+   "n": 1,
+   "near": "Sa pandaigdigang meta-analysis, tumaas nang mga 15.7 porsiyento sa karaniwan ang ani ng palay na sumunod sa legume. Paano ito isasama sa palayan sa Pilipinas.",
+   "note": false,
+   "rule": "r1-a1-md-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "title",
+   "locale": "es",
+   "matched": [
+    "más rendimiento en los arrozales filipinos"
+   ],
+   "n": 1,
+   "near": "Leguminosa antes del arroz: más rendimiento en los arrozales filipinos",
+   "note": false,
+   "rule": "r1-a1-title-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "más rendimiento en los arrozales filipinos"
+   ],
+   "n": 1,
+   "near": "<h1>Leguminosa antes del arroz: más rendimiento en los arrozales filipinos</h1>\n<p>Cultivar una leguminosa antes del arroz eleva el rendimiento del cultiv",
+   "note": false,
+   "rule": "r1-a1-title-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<p>Cultivar una leguminosa antes del arroz eleva el rendimiento del cultivo de arroz sigui"
+   ],
+   "n": 1,
+   "near": "s del arroz: lo que halló un estudio global sobre el rendimiento del arroz</h1>\n<p>Cultivar una leguminosa antes del arroz eleva el rendimiento del cultivo de arroz siguiente en alrededor de un 15,7 por ciento en promedio. Un metaanálisis global de rotaciones leguminosa-arroz con 1.483 pares de datos (Yao et al. 2025, One Earth) encontró una ventaja de rendimiento del 15,7 por ciento en el arroz que sigue a una leguminosa, en comparación con el arroz sin esa rotación. La leguminosa fija nitrógeno y nutre el suelo, de modo que el arroz arranca en un terreno más rico. Para los productores de arroz de Filipinas, es una forma de elevar el rendimiento y mejorar la fertilidad del suelo al mismo tiempo. Así es como funciona y cómo ponerlo en práctica.</p>\n<h2>¿Cuánto eleva el rendimiento una leguminosa antes del arroz?</h2>\n<p>Una le",
+   "note": false,
+   "rule": "r1-a1-4-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<p>Una leguminosa antes del arroz eleva el rendimiento del siguiente cultivo de arroz en a"
+   ],
+   "n": 1,
+   "near": "tica.</p>\n<h2>¿Cuánto eleva el rendimiento una leguminosa antes del arroz?</h2>\n<p>Una leguminosa antes del arroz eleva el rendimiento del siguiente cultivo de arroz en alrededor de un 15,7 por ciento en promedio, según un metaanálisis global de 1.483 comparaciones pareadas de rotaciones leguminosa-arroz. Esa cifra es un promedio de muchos sitios y sistemas, por lo que su resultado variará según el suelo, la leguminosa utilizada y lo bien que se cultive e incorpore. Pero la dirección y la magnitud del efecto están bien respaldadas por un conjunto de datos amplio: en promedio, el arroz que sigue a una leguminosa rinde más que el que no.</p>\n<h2>¿Cómo afecta una leguminosa antes del arroz a mi fertilizante nitrogenado?<",
+   "note": false,
+   "rule": "r1-a1-6-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<p>En promedio, alrededor de un 15,7 por ciento más, según un metaanálisis global de 1.483"
+   ],
+   "n": 1,
+   "near": " frecuentes</h2>\n<h3>¿Cuánto más arroz obtendré después de una leguminosa?</h3>\n<p>En promedio, alrededor de un 15,7 por ciento más, según un metaanálisis global de 1.483 comparaciones pareadas de rotaciones leguminosa-arroz. Su resultado varía según el suelo, la leguminosa y lo bien que se cultive e incorpore, pero en promedio el arroz que sigue a una leguminosa rinde más que el que no.</p>\n<h3>¿Un abono verde de leguminosa cambia la cantidad de fertilizante nitrogenad",
+   "note": false,
+   "rule": "r1-a1-15-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "y luego incorpórela como abono verde antes del trasplante."
+   ],
+   "n": 1,
+   "near": "rbecho o de fuera de temporada antes del arroz, cultívela para producir biomasa y luego incorpórela como abono verde antes del trasplante. La secuencia práctica es: siembre una leguminosa de abono verde adecuada en el ",
+   "note": false,
+   "rule": "r2-a1-12-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_title",
+   "locale": "es",
+   "matched": [
+    "más rendimiento en Filipinas"
+   ],
+   "n": 1,
+   "near": "Leguminosa antes del arroz: más rendimiento en Filipinas",
+   "note": false,
+   "rule": "r1-a1-mt-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_description",
+   "locale": "es",
+   "matched": [
+    "Una leguminosa antes del arroz elevó el rendimiento siguiente cerca de 15,7 por ciento en "
+   ],
+   "n": 1,
+   "near": "Una leguminosa antes del arroz elevó el rendimiento siguiente cerca de 15,7 por ciento en promedio en un metaanálisis global. Cómo integrarla en Filipinas.",
+   "note": false,
+   "rule": "r1-a1-md-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "title",
+   "locale": "id",
+   "matched": [
+    "menaikkan hasil sawah Filipina"
+   ],
+   "n": 1,
+   "near": "Kacangan sebelum padi: menaikkan hasil sawah Filipina",
+   "note": false,
+   "rule": "r1-a1-title-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "menaikkan hasil sawah Filipina"
+   ],
+   "n": 1,
+   "near": "<h1>Kacangan sebelum padi: menaikkan hasil sawah Filipina</h1>\n<p>Menanam kacangan sebelum padi menaikkan hasil tanaman padi berikutnya s",
+   "note": false,
+   "rule": "r1-a1-title-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<p>Menanam kacangan sebelum padi menaikkan hasil tanaman padi berikutnya sekitar 15,7 pers"
+   ],
+   "n": 1,
+   "near": "<h1>Kacangan sebelum padi: temuan studi global tentang hasil padi sawah</h1>\n<p>Menanam kacangan sebelum padi menaikkan hasil tanaman padi berikutnya sekitar 15,7 persen secara rata-rata. Sebuah meta-analisis global tentang rotasi kacangan-padi yang mencakup 1.483 pasang data (Yao et al. 2025, One Earth) menemukan keunggulan hasil 15,7 persen pada padi yang ditanam setelah kacangan, dibandingkan dengan padi tanpa rotasi tersebut. Kacangan menambat nitrogen dan memberi makan tanah, sehingga padi memulai pertumbuhan di lahan yang lebih subur. Bagi petani padi sawah di Filipina, ini adalah cara untuk menaikkan hasil dan membangun kesuburan tanah pada waktu yang sama. Berikut cara kerjanya dan cara menerapkannya.</p>\n<h2>Seberapa besar kacangan sebelum padi menaikkan hasil?</h2>\n<p>Kacangan sebe",
+   "note": false,
+   "rule": "r1-a1-4-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<p>Kacangan sebelum padi menaikkan hasil tanaman padi berikutnya sekitar 15,7 persen secar"
+   ],
+   "n": 1,
+   "near": "nerapkannya.</p>\n<h2>Seberapa besar kacangan sebelum padi menaikkan hasil?</h2>\n<p>Kacangan sebelum padi menaikkan hasil tanaman padi berikutnya sekitar 15,7 persen secara rata-rata, berdasarkan meta-analisis global atas 1.483 perbandingan berpasangan rotasi kacangan-padi. Angka itu adalah rata-rata dari banyak lokasi dan sistem, sehingga hasil Anda akan bervariasi menurut tanah, kacangan yang digunakan, dan seberapa baik kacangan itu ditumbuhkan dan dibenamkan. Namun arah dan besarnya pengaruh tersebut didukung dengan baik oleh kumpulan data yang besar: secara rata-rata, padi yang ditanam setelah kacangan menghasilkan lebih banyak daripada padi yang tidak.</p>\n<h2>Bagaimana kacangan sebelum padi memengaruhi pupuk nitrogen saya?</h2>\n<p>Pu",
+   "note": false,
+   "rule": "r1-a1-6-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<p>Secara rata-rata sekitar 15,7 persen lebih banyak, berdasarkan meta-analisis global ata"
+   ],
+   "n": 1,
+   "near": ">\n<h3>Berapa banyak tambahan padi yang akan saya peroleh setelah kacangan?</h3>\n<p>Secara rata-rata sekitar 15,7 persen lebih banyak, berdasarkan meta-analisis global atas 1.483 perbandingan berpasangan rotasi kacangan-padi. Hasil Anda bervariasi menurut tanah, kacangan, dan seberapa baik kacangan itu ditumbuhkan dan dibenamkan, tetapi secara rata-rata padi yang ditanam setelah kacangan menghasilkan lebih banyak daripada padi yang tidak.</p>\n<h3>Apakah pupuk hijau kacangan mengubah jumlah pupuk nitrogen yang saya perluk",
+   "note": false,
+   "rule": "r1-a1-15-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "lalu benamkan sebagai pupuk hijau sebelum pindah tanam."
+   ],
+   "n": 1,
+   "near": "sa bera atau di luar musim sebelum padi, tumbuhkan untuk menghasilkan biomassa, lalu benamkan sebagai pupuk hijau sebelum pindah tanam. Urutan praktisnya adalah: tanam kacangan pupuk hijau yang sesuai pada jeda sebe",
+   "note": false,
+   "rule": "r2-a1-12-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_title",
+   "locale": "id",
+   "matched": [
+    "menaikkan hasil sawah Filipina"
+   ],
+   "n": 1,
+   "near": "Kacangan sebelum padi: menaikkan hasil sawah Filipina",
+   "note": false,
+   "rule": "r1-a1-title-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_description",
+   "locale": "id",
+   "matched": [
+    "Kacangan sebelum padi menaikkan hasil padi berikutnya sekitar 15,7 persen rata-rata dalam "
+   ],
+   "n": 1,
+   "near": "Kacangan sebelum padi menaikkan hasil padi berikutnya sekitar 15,7 persen rata-rata dalam meta-analisis global. Cara menerapkannya di sawah Filipina.",
+   "note": false,
+   "rule": "r1-a1-md-id",
+   "type": "article"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "kudzu",
+ "tally": {
+  "r1-a1-15-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r1-a1-15-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r1-a1-15-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r1-a1-15-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r1-a1-4-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r1-a1-4-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r1-a1-4-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r1-a1-4-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r1-a1-6-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r1-a1-6-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r1-a1-6-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r1-a1-6-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r1-a1-md-en | en | article | by hand": {
+   "matches": 2,
+   "records": 2
+  },
+  "r1-a1-md-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r1-a1-md-fil | fil | article | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "r1-a1-md-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r1-a1-mt-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r1-a1-mt-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r1-a1-title-en | en | article | by hand": {
+   "matches": 2,
+   "records": 2
+  },
+  "r1-a1-title-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r1-a1-title-es | es | article | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "r1-a1-title-fil | fil | article | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "r1-a1-title-id | id | article | change": {
+   "matches": 3,
+   "records": 3
+  },
+  "r1-a2-8-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r1-a2-8-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r1-bio-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r1-bio-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-a1-12-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-a1-12-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-a1-12-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-a1-12-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-a2-12a-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-a2-12a-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-a2-12a-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-a2-12a-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-a2-12b-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-a2-12b-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-a2-12b-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-a2-12b-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-a2-20-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-a2-20-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-a2-20-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-a2-20-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-ctx-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-ctx-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-ctx-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-ctx-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-faq2-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-faq2-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-faq2-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-faq2-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-faq2j-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-faq2j-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-faq2j-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-faq2j-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-irr-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-irr-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-irr-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-irr-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-rain-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-rain-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-rain-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2-rain-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-a2-17-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-a2-17-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-a2-17-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-a2-17-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-a2-23-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-a2-23-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-a2-23-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-a2-23-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-a2-4-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-a2-4-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-a2-4-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-a2-4-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-a2-7-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-a2-7-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-a2-7-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-a2-7-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-annual-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-annual-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-annual-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-annual-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-faq-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-faq-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-faq-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-faq-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-mb-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-mb-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-mb-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-mb-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-meta-en | en | page | by hand": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-meta-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-meta-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-meta-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-pj-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-pj-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-pj-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-pj-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-species-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-species-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-species-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r3-species-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
