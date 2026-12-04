@@ -1,0 +1,300 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "fil",
+  "es",
+  "id"
+ ],
+ "rules": [
+  {
+   "id": "hs-a-en",
+   "locale": "en",
+   "find": "lets\\s+you\\s+read\\s+your\\s+seed\\s+lot\\s+correctly\\s+and\\s+decide\\s+whether\\s+to\\s+scarify\\s+before\\s+sowing\\.",
+   "put": "lets you read your seed lot correctly. You do not need to scarify seed we supply: Mucuna bracteata seed is scarified before dispatch, and the other species are sown as supplied after a soak in warm water.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "hard-seed-germination-ph"
+   ]
+  },
+  {
+   "id": "hs-b-en",
+   "locale": "en",
+   "find": "What\\s+is\\s+scarification,\\s+and\\s+when\\s+should\\s+I\\s+use\\s+it\\?",
+   "put": "What is scarification, and do I need to do it?",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "hard-seed-germination-ph"
+   ]
+  },
+  {
+   "id": "hs-d-en",
+   "locale": "en",
+   "find": "Decide\\s+whether\\s+you\\s+need\\s+fast,\\s+uniform\\s+cover\\s+\\(favoring\\s+scarified\\s+seed\\)\\s+or\\s+can\\s+accept\\s+staggered\\s+emergence\\.",
+   "put": "Soak the seed in warm water before sowing; you do not need to scarify seed we supply.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "hard-seed-germination-ph"
+   ]
+  },
+  {
+   "id": "hs-f-en",
+   "locale": "en",
+   "find": "\\s+so\\s+you\\s+can\\s+plan\\s+establishment\\s+and\\s+decide\\s+on\\s+scarification\\.",
+   "put": " so you can plan establishment.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "hard-seed-germination-ph"
+   ]
+  },
+  {
+   "id": "hs-c-en",
+   "locale": "en",
+   "find": "(<p>\\s*)Use\\s+scarification\\s+when[^<]*(</p>)",
+   "put": "\\g<1>You do not need to scarify any cover crop seed supplied by Kudzu Seeds Trading. Mucuna bracteata seed is scarified before dispatch, and Pueraria javanica, Calopogonium mucunoides, Centrosema pubescens and Calopogonium caeruleum are sown as supplied. Soak the seed in warm water before sowing. Seedlings from any remaining hard seed can still appear over the following weeks.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "hard-seed-germination-ph"
+   ]
+  },
+  {
+   "id": "hs-e-en",
+   "locale": "en",
+   "find": "(<p>\\s*)Scarify\\s+when\\s+you\\s+need[^<]*(</p>)",
+   "put": "\\g<1>Not for seed we supply. Mucuna bracteata seed is scarified before dispatch, and the other species are sown as supplied. Soak the seed in warm water before sowing.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "hard-seed-germination-ph"
+   ]
+  },
+  {
+   "id": "hs-a-fil",
+   "locale": "fil",
+   "find": "basahin\\s+nang\\s+tama\\s+ang\\s+iyong\\s+buto\\s+at\\s+magpasya\\s+kung\\s+kailangan\\s+mo\\s+itong\\s+i\\-scarify\\s+bago\\s+itanim\\.",
+   "put": "basahin nang tama ang iyong buto. Hindi mo na kailangang i-scarify ang butong aming ibinibigay: na-scarify na ang buto ng Mucuna bracteata bago ipadala, at ang ibang species ay itinatanim ayon sa pagkaka-supply matapos ibabad sa maligamgam na tubig.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "hard-seed-germination-ph"
+   ]
+  },
+  {
+   "id": "hs-b-fil",
+   "locale": "fil",
+   "find": "Ano\\s+ang\\s+scarification,\\s+at\\s+kailan\\s+ko\\s+ito\\s+gagamitin\\?",
+   "put": "Ano ang scarification, at kailangan ko ba itong gawin?",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "hard-seed-germination-ph"
+   ]
+  },
+  {
+   "id": "hs-d-fil",
+   "locale": "fil",
+   "find": "Magpasya\\s+kung\\s+kailangan\\s+mo\\s+ng\\s+mabilis,\\s+pantay\\s+na\\s+takip\\s+\\(pabor\\s+sa\\s+na\\-scarify\\s+na\\s+buto\\)\\s+o\\s+kung\\s+maaari\\s+kang\\s+tumanggap\\s+ng\\s+paunti\\-unting\\s+paglitaw\\.",
+   "put": "Ibabad ang buto sa maligamgam na tubig bago itanim; hindi mo na kailangang i-scarify ang butong aming ibinibigay.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "hard-seed-germination-ph"
+   ]
+  },
+  {
+   "id": "hs-f-fil",
+   "locale": "fil",
+   "find": "\\s+upang\\s+maplano\\s+mo\\s+ang\\s+pagtatatag\\s+at\\s+makapagpasya\\s+sa\\s+scarification\\.",
+   "put": " upang maplano mo ang pagtatatag.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "hard-seed-germination-ph"
+   ]
+  },
+  {
+   "id": "hs-c-fil",
+   "locale": "fil",
+   "find": "(<p>\\s*)Gumamit\\s+ng\\s+scarification\\s+kapag[^<]*(</p>)",
+   "put": "\\g<1>Hindi mo na kailangang i-scarify ang anumang binhi ng cover crop na isinusupply ng Kudzu Seeds Trading. Na-scarify na ang binhi ng Mucuna bracteata bago ipadala, at ang Pueraria javanica, Calopogonium mucunoides, Centrosema pubescens at Calopogonium caeruleum ay itinatanim ayon sa pagkaka-supply. Ibabad ang binhi sa maligamgam na tubig bago itanim. Maaari pa ring lumitaw ang mga punla mula sa natitirang matigas na buto sa mga susunod na linggo.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "hard-seed-germination-ph"
+   ]
+  },
+  {
+   "id": "hs-e-fil",
+   "locale": "fil",
+   "find": "(<p>\\s*)I\\-scarify\\s+kapag\\s+kailangan[^<]*(</p>)",
+   "put": "\\g<1>Hindi na, para sa butong aming ibinibigay. Na-scarify na ang buto ng Mucuna bracteata bago ipadala, at ang ibang species ay itinatanim ayon sa pagkaka-supply. Ibabad ang buto sa maligamgam na tubig bago itanim.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "hard-seed-germination-ph"
+   ]
+  },
+  {
+   "id": "hs-a-es",
+   "locale": "es",
+   "find": "interpretar\\s+correctamente\\s+su\\s+lote\\s+de\\s+semilla\\s+y\\s+decidir\\s+si\\s+conviene\\s+escarificar\\s+antes\\s+de\\s+sembrar\\.",
+   "put": "interpretar correctamente su lote de semilla. No necesita escarificar la semilla que suministramos: la semilla de Mucuna bracteata se escarifica antes del despacho, y las demás especies se siembran tal como se suministran, después de remojarlas en agua tibia.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "hard-seed-germination-ph"
+   ]
+  },
+  {
+   "id": "hs-b-es",
+   "locale": "es",
+   "find": "¿Qué\\s+es\\s+la\\s+escarificación\\s+y\\s+cuándo\\s+debo\\s+usarla\\?",
+   "put": "¿Qué es la escarificación y necesito hacerla?",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "hard-seed-germination-ph"
+   ]
+  },
+  {
+   "id": "hs-d-es",
+   "locale": "es",
+   "find": "Decida\\s+si\\s+necesita\\s+una\\s+cobertura\\s+rápida\\s+y\\s+uniforme\\s+\\(lo\\s+que\\s+favorece\\s+la\\s+semilla\\s+escarificada\\)\\s+o\\s+si\\s+puede\\s+aceptar\\s+una\\s+emergencia\\s+escalonada\\.",
+   "put": "Remoje la semilla en agua tibia antes de sembrar; no necesita escarificar la semilla que suministramos.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "hard-seed-germination-ph"
+   ]
+  },
+  {
+   "id": "hs-f-es",
+   "locale": "es",
+   "find": "\\s+para\\s+que\\s+usted\\s+pueda\\s+planificar\\s+el\\s+establecimiento\\s+y\\s+decidir\\s+sobre\\s+la\\s+escarificación\\.",
+   "put": " para que usted pueda planificar el establecimiento.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "hard-seed-germination-ph"
+   ]
+  },
+  {
+   "id": "hs-c-es",
+   "locale": "es",
+   "find": "(<p>\\s*)Use\\s+la\\s+escarificación\\s+cuando[^<]*(</p>)",
+   "put": "\\g<1>No necesita escarificar ninguna semilla de cobertura suministrada por Kudzu Seeds Trading. La semilla de Mucuna bracteata se escarifica antes del despacho, y Pueraria javanica, Calopogonium mucunoides, Centrosema pubescens y Calopogonium caeruleum se siembran tal como se suministran. Remoje la semilla en agua tibia antes de sembrar. Las plántulas de la semilla dura restante pueden seguir apareciendo en las semanas siguientes.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "hard-seed-germination-ph"
+   ]
+  },
+  {
+   "id": "hs-e-es",
+   "locale": "es",
+   "find": "(<p>\\s*)Escarifique\\s+cuando\\s+necesite[^<]*(</p>)",
+   "put": "\\g<1>No, en el caso de la semilla que suministramos. La semilla de Mucuna bracteata se escarifica antes del despacho, y las demás especies se siembran tal como se suministran. Remoje la semilla en agua tibia antes de sembrar.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "hard-seed-germination-ph"
+   ]
+  },
+  {
+   "id": "hs-a-id",
+   "locale": "id",
+   "find": "membaca\\s+lot\\s+benih\\s+dengan\\s+benar\\s+dan\\s+memutuskan\\s+apakah\\s+perlu\\s+melakukan\\s+skarifikasi\\s+sebelum\\s+tanam\\.",
+   "put": "membaca lot benih dengan benar. Benih yang kami pasok tidak perlu Anda skarifikasi: benih Mucuna bracteata diskarifikasi sebelum dikirim, dan spesies lainnya ditanam sebagaimana dipasok setelah direndam dalam air hangat.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "hard-seed-germination-ph"
+   ]
+  },
+  {
+   "id": "hs-b-id",
+   "locale": "id",
+   "find": "Apa\\s+itu\\s+skarifikasi,\\s+dan\\s+kapan\\s+sebaiknya\\s+saya\\s+menggunakannya\\?",
+   "put": "Apa itu skarifikasi, dan apakah saya perlu melakukannya?",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "hard-seed-germination-ph"
+   ]
+  },
+  {
+   "id": "hs-d-id",
+   "locale": "id",
+   "find": "Putuskan\\s+apakah\\s+Anda\\s+membutuhkan\\s+penutup\\s+tanah\\s+yang\\s+cepat\\s+dan\\s+seragam\\s+\\(yang\\s+lebih\\s+cocok\\s+dengan\\s+benih\\s+yang\\s+diskarifikasi\\)\\s+atau\\s+dapat\\s+menerima\\s+kemunculan\\s+bertahap\\.",
+   "put": "Rendam benih dalam air hangat sebelum ditabur; benih yang kami pasok tidak perlu diskarifikasi.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "hard-seed-germination-ph"
+   ]
+  },
+  {
+   "id": "hs-f-id",
+   "locale": "id",
+   "find": "\\s+agar\\s+Anda\\s+dapat\\s+merencanakan\\s+penanaman\\s+dan\\s+memutuskan\\s+soal\\s+skarifikasi\\.",
+   "put": " agar Anda dapat merencanakan penanaman.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "hard-seed-germination-ph"
+   ]
+  },
+  {
+   "id": "hs-c-id",
+   "locale": "id",
+   "find": "(<p>\\s*)Gunakan\\s+skarifikasi\\s+ketika[^<]*(</p>)",
+   "put": "\\g<1>Anda tidak perlu melakukan skarifikasi pada benih penutup tanah yang dipasok Kudzu Seeds Trading. Benih Mucuna bracteata diskarifikasi sebelum dikirim, sedangkan Pueraria javanica, Calopogonium mucunoides, Centrosema pubescens, dan Calopogonium caeruleum ditanam sebagaimana dipasok. Rendam benih dalam air hangat sebelum ditabur. Kecambah dari benih keras yang tersisa masih dapat muncul pada minggu-minggu berikutnya.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "hard-seed-germination-ph"
+   ]
+  },
+  {
+   "id": "hs-e-id",
+   "locale": "id",
+   "find": "(<p>\\s*)Lakukan\\s+skarifikasi\\s+ketika[^<]*(</p>)",
+   "put": "\\g<1>Tidak perlu untuk benih yang kami pasok. Benih Mucuna bracteata diskarifikasi sebelum dikirim, dan spesies lainnya ditanam sebagaimana dipasok. Rendam benih dalam air hangat sebelum ditabur.\\g<2>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "hard-seed-germination-ph"
+   ]
+  }
+ ]
+}
