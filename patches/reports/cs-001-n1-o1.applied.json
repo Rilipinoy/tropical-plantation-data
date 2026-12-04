@@ -1,0 +1,3592 @@
+{
+ "check": [
+  {
+   "handle": "soilboost-ea-field-observations",
+   "locale": "ms",
+   "type": "page"
+  },
+  {
+   "handle": "soilboost-ea-field-observations",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-west-africa-oil-palm",
+   "locale": "ms",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-west-africa-oil-palm",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-cocoa-west-africa",
+   "locale": "ms",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-cocoa-west-africa",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-nigeria-oil-palm",
+   "locale": "ms",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-nigeria-oil-palm",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-latin-america-oil-palm",
+   "locale": "ms",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-latin-america-oil-palm",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-colombia-oil-palm",
+   "locale": "ms",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-colombia-oil-palm",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-central-america-oil-palm",
+   "locale": "ms",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-central-america-oil-palm",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-green-manure-brazil",
+   "locale": "ms",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-green-manure-brazil",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-africa",
+   "locale": "ms",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-africa",
+   "locale": "id",
+   "type": "page"
+  }
+ ],
+ "errors": [],
+ "left_after": [
+  {
+   "action": "by hand",
+   "handle": "33212058632279",
+   "key": "value",
+   "locale": "en",
+   "matched": [
+    "Up to 250 kg"
+   ],
+   "n": 1,
+   "near": "Up to 250 kg N/ha/yr accumulated in above-ground biomass in one northeast Thailand trial und",
+   "note": false,
+   "rule": "n1-b-en",
+   "type": "metafield"
+  },
+  {
+   "action": "by hand",
+   "handle": "37760507084887",
+   "key": "value",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "up to 250 kg N/ha/yr",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "metafield"
+  },
+  {
+   "action": "by hand",
+   "handle": "37760507347031",
+   "key": "value",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "rtheast Thailand; natural-abundance 15N.\nAbout 8 Mg/ha/yr above-ground biomass; up to 250 kg N/ha/yr accumulated in it; 85-93% of that N from fixation, depending on year.\nT",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "metafield"
+  }
+ ],
+ "mode": "applied",
+ "patch": "cs-001-n1-o1",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg",
+    "up to <span class=\"d\">250 kg"
+   ],
+   "n": 2,
+   "near": "> in one four-year trial under young rubber in northeast Thailand, accumulating up to <span class=\"d\">250 kg N/ha/yr</span> in above-ground biomass.</li>\n<li>\n<strong>Mucuna bracteata</str",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg",
+    "sehingga <span class=\"d\">250 kg"
+   ],
+   "n": 2,
+   "near": "baan empat tahun di bawah getah muda di timur laut Thailand, dengan pengumpulan sehingga <span class=\"d\">250 kg N/ha/tahun</span> dalam biojisim atas tanah.</li>\n<li>\n<strong>Mucuna bracteata",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg",
+    "hingga <span class=\"d\">250 kg"
+   ],
+   "n": 2,
+   "near": "lapang empat tahun di bawah karet muda di timur laut Thailand, dengan akumulasi hingga <span class=\"d\">250 kg N/ha/tahun</span> dalam biomassa di atas tanah.</li>\n<li>\n<strong>Mucuna bracte",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg",
+    "hasta <span class=\"d\">250 kg"
+   ],
+   "n": 2,
+   "near": "uatro años bajo caucho joven en el noreste de Tailandia, con una acumulación de hasta <span class=\"d\">250 kg N/ha/año</span> en la biomasa aérea.</li>\n<li>\n<strong>Mucuna bracteata</strong",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-oil-palm-southeast-asia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "ber-intercrop trial where it has been measured in detail, the cover accumulated up to 250 kg N/ha/yr in aboveground biomass at 85 to 93% Ndfa (Clermont-Dauphin et al. 2016,",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-oil-palm-southeast-asia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "erinci, iaitu di timur laut Thailand di bawah getah muda, penutup ini mengumpul sehingga 250 kg N/ha setahun dalam biojisim atas tanah, dengan 85 hingga 93% daripada nitrogen ",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-oil-palm-southeast-asia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "ci, yaitu di timur laut Thailand di bawah karet muda, penutup ini mengakumulasi hingga 250 kg N/ha per tahun dalam biomassa di atas tanah, dengan 85 hingga 93% nitrogen ters",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-oil-palm-southeast-asia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": " intercalado con caucho en el que se ha medido en detalle, la cobertura acumuló hasta 250 kg N/ha/año en la biomasa aérea con un 85 a 93% de Ndfa (Clermont-Dauphin et al. 2",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 2,
+   "near": "se PJ on open and immature blocks. Its drought tolerance is moderate. Nitrogen: up to 250 kg N/ha/yr accumulated in aboveground biomass at 85-93% Ndfa in one rubber-intercr",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 2,
+   "near": " percubaan tanaman selingan getah di timur laut Thailand, penutup ini mengumpul sehingga 250 kg N/ha setahun dalam biojisim atas tanah, dengan 85-93% Ndfa (Clermont-Dauphin et",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 2,
+   "near": "p>Gunakan PJ di blok terbuka dan TBM. Toleransi kekeringannya sedang. Nitrogen: hingga 250 kg N/ha/tahun terakumulasi dalam biomassa di atas tanah dengan 85-93% Ndfa dalam s",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 2,
+   "near": "bloques abiertos e inmaduros. Su tolerancia a la sequía es moderada. Nitrógeno: hasta 250 kg N/ha/año acumulados en la biomasa aérea con un 85-93% de Ndfa en un ensayo de i",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg",
+    "up to <strong>250 kg"
+   ],
+   "n": 2,
+   "near": "ingle rubber-intercrop trial in northeast Thailand, where the cover accumulated up to <strong>250 kg N per hectare per year in aboveground biomass</strong>, with 85 to 93 percent o",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Up to 250 kg"
+   ],
+   "n": 1,
+   "near": "g costs, improved soil retention</td>\n</tr>\n<tr>\n<td>Nitrogen fixation</td>\n<td>Up to 250 kg N/ha/yr accumulated in aboveground biomass at 85 to 93% Ndfa in one rubber-inte",
+   "note": false,
+   "rule": "n1-b-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg",
+    "sehingga <strong>250 kg"
+   ],
+   "n": 2,
+   "near": "an tanaman selingan getah di timur laut Thailand, di mana penutup ini mengumpul sehingga <strong>250 kg N per hektar setahun dalam biojisim atas tanah</strong>, dengan 85 hingga 93 pe",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "nan tanah yang lebih baik</td>\n\n\n</tr>\n\n<tr>\n\n<td>Pengikatan nitrogen</td>\n\n<td>Sehingga 250 kg N/ha/tahun terkumpul dalam biojisim atas tanah pada 85 hingga 93% Ndfa dalam sa",
+   "note": false,
+   "rule": "n1-b-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg",
+    "hingga <strong>250 kg"
+   ],
+   "n": 2,
+   "near": "ng tumpang sari karet di timur laut Thailand, di mana penutup ini mengakumulasi hingga <strong>250 kg N per hektar per tahun dalam biomassa di atas tanah</strong>, dengan 85 hingga ",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "ah, retensi tanah lebih baik</td>\n\n\n</tr>\n\n<tr>\n\n<td>Fiksasi nitrogen</td>\n\n<td>Hingga 250 kg N/ha/tahun terakumulasi dalam biomassa di atas tanah pada 85 hingga 93% Ndfa da",
+   "note": false,
+   "rule": "n1-b-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg",
+    "hasta <strong>250 kg"
+   ],
+   "n": 2,
+   "near": "e intercalado con caucho en el noreste de Tailandia, donde la cobertura acumuló hasta <strong>250 kg N por hectárea al año en la biomasa aérea</strong>, con un 85 a 93 por ciento d",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "e, mejor retención del suelo</td>\n</tr>\n<tr>\n<td>Fijación de nitrógeno</td>\n<td>Hasta 250 kg N/ha/año acumulados en la biomasa aérea con un 85 a 93% de Ndfa en un ensayo de",
+   "note": false,
+   "rule": "n1-b-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "an never be restated as an annual rate.\n\n- Pueraria javanica (P. phaseoloides): up to 250 kg N/ha/yr ACCUMULATED IN ABOVEGROUND BIOMASS, with 85 to 93% of that nitrogen fro",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "inyatakan semula sebagai kadar tahunan.\n\n- Pueraria javanica (P. phaseoloides): sehingga 250 kg N/ha/tahun TERKUMPUL DALAM BIOJISIM ATAS TANAH, dengan 85 hingga 93% daripada n",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": " dinyatakan ulang sebagai laju tahunan.\n\n- Pueraria javanica (P. phaseoloides): hingga 250 kg N/ha/tahun TERAKUMULASI DALAM BIOMASSA DI ATAS TANAH, dengan 85 hingga 93% nitr",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "a puede expresarse como una tasa anual.\n\n- Pueraria javanica (P. phaseoloides): hasta 250 kg N/ha/año ACUMULADOS EN LA BIOMASA AÉREA, con 85 a 93% de ese nitrógeno proceden",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 3,
+   "near": "Choose PJ.</strong> In one four-year NE Thailand trial the PJ cover accumulated up to 250 kg N/ha/yr in aboveground biomass at 85 to 93% Ndfa from about 8 Mg/ha/yr of bioma",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Up to 250 kg"
+   ],
+   "n": 1,
+   "near": "ible absolute kg N/ha figure exists for MB, and we do not publish one.</td>\n<td>Up to 250 kg N/ha/yr accumulated in aboveground biomass at 85 to 93% Ndfa in one rubber-inte",
+   "note": false,
+   "rule": "n1-b-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Up to 88%",
+    "up to 88%"
+   ],
+   "n": 3,
+   "near": ", Indonesia (Wawan, Dini and Hapsoh 2019; small plots, two replicates)</td>\n<td>Up to 88% less runoff and 98% less soil loss than bare soil where Pueraria was combined w",
+   "note": false,
+   "rule": "o1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 3,
+   "near": "> Dalam satu percubaan empat tahun di timur laut Thailand, penutup PJ mengumpul sehingga 250 kg N/ha/tahun dalam biojisim atas tanah pada 85 hingga 93% Ndfa daripada kira-kira",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "N/ha yang boleh dipertahankan untuk MB, dan kami tidak menerbitkannya.</td>\n<td>Sehingga 250 kg N/ha/tahun terkumpul dalam biojisim atas tanah pada 85 hingga 93% Ndfa dalam sa",
+   "note": false,
+   "rule": "n1-b-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "> sehingga 88%",
+    ">Sehingga 88%"
+   ],
+   "n": 2,
+   "near": "iau, Indonesia (Wawan, Dini dan Hapsoh 2019; plot kecil, dua replikasi)</td>\n<td>Sehingga 88% kurang larian dan 98% kurang kehilangan tanah berbanding tanah kosong apabila P",
+   "note": false,
+   "rule": "o1-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 88%"
+   ],
+   "n": 1,
+   "near": "a di Côte d'Ivoire, Pueraria yang digabungkan dengan sisa pembalakan memberikan sehingga 88% kurang larian dan 98% kurang kehilangan tanah berbanding tanah kosong pada plot",
+   "note": false,
+   "rule": "o1-b-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 3,
+   "near": "ng> Dalam satu uji empat tahun di timur laut Thailand, penutup PJ mengakumulasi hingga 250 kg N/ha/tahun dalam biomassa di atas tanah pada 85 hingga 93% Ndfa dari sekitar 8 ",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "apat dipertanggungjawabkan untuk MB, dan kami tidak memublikasikannya.</td>\n<td>Hingga 250 kg N/ha/tahun terakumulasi dalam biomassa di atas tanah pada 85 hingga 93% Ndfa da",
+   "note": false,
+   "rule": "n1-b-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "> hingga 88%",
+    ">Hingga 88%"
+   ],
+   "n": 2,
+   "near": "Riau, Indonesia (Wawan, Dini dan Hapsoh 2019; petak kecil, dua ulangan)</td>\n<td>Hingga 88% lebih sedikit limpasan dan 98% lebih sedikit kehilangan tanah dibanding tanah t",
+   "note": false,
+   "rule": "o1-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 88%"
+   ],
+   "n": 1,
+   "near": "i Côte d'Ivoire, Pueraria yang dikombinasikan dengan sisa tebangan menghasilkan hingga 88% lebih sedikit limpasan dan 98% lebih sedikit kehilangan tanah dibanding tanah t",
+   "note": false,
+   "rule": "o1-b-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 3,
+   "near": "un ensayo de cuatro años en el noreste de Tailandia, la cobertura de PJ acumuló hasta 250 kg N/ha/año en la biomasa aérea con 85 a 93% de Ndfa a partir de aproximadamente 8",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "cifra absoluta defendible en kg N/ha para MB, y no publicamos ninguna.</td>\n<td>Hasta 250 kg N/ha/año acumulados en la biomasa aérea con 85 a 93% de Ndfa en un ensayo inter",
+   "note": false,
+   "rule": "n1-b-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "> hasta 88%",
+    ">Hasta 88%"
+   ],
+   "n": 2,
+   "near": "esia (Wawan, Dini and Hapsoh 2019; parcelas pequeñas, dos repeticiones)</td>\n<td>Hasta 88% menos escorrentía y 98% menos pérdida de suelo que el suelo desnudo cuando Puer",
+   "note": false,
+   "rule": "o1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 88%"
+   ],
+   "n": 1,
+   "near": "oven replantado en Costa de Marfil, Pueraria combinada con residuos de tala dio hasta 88% menos escorrentía y 98% menos pérdida de suelo que el suelo desnudo en parcelas",
+   "note": false,
+   "rule": "o1-b-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 88%"
+   ],
+   "n": 2,
+   "near": "s the priority. In young rubber in Côte d'Ivoire, Perron et al. (2024) measured up to 88% less runoff and 98% less soil loss than bare soil where a Pueraria cover was co",
+   "note": false,
+   "rule": "o1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 88%"
+   ],
+   "n": 2,
+   "near": "getah muda di Côte d'Ivoire, Perron et al. (2024) mengukur aliran air permukaan sehingga 88% lebih rendah dan kehilangan tanah 98% lebih rendah berbanding tanah terdedah ap",
+   "note": false,
+   "rule": "o1-b-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 88%"
+   ],
+   "n": 2,
+   "near": "ritas. Pada karet muda di Pantai Gading, Perron et al. (2024) mengukur limpasan hingga 88% lebih rendah dan kehilangan tanah 98% lebih rendah dibandingkan tanah terbuka k",
+   "note": false,
+   "rule": "o1-b-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "> hasta 88%"
+   ],
+   "n": 1,
+   "near": "rong>Perron et al. (2024), Science of the Total Environment 913: 169335:</strong> hasta 88% menos escorrentía y 98% menos pérdida de suelo con Pueraria más residuos de tal",
+   "note": false,
+   "rule": "o1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 88%"
+   ],
+   "n": 1,
+   "near": "la prioridad. En caucho joven en Costa de Marfil, Perron et al. (2024) midieron hasta 88% menos escorrentía y 98% menos pérdida de suelo que el suelo desnudo donde una c",
+   "note": false,
+   "rule": "o1-b-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 2,
+   "near": "four-year rubber-intercrop trial in northeast Thailand the PJ cover accumulated up to 250 kg N/ha/yr in aboveground biomass at 85-93% Ndfa, from about 8 Mg/ha/yr of biomass",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Up to 250 kg"
+   ],
+   "n": 2,
+   "near": "ears 0-5, open)</h4>\n<p><strong>Primary: Pueraria javanica (PJ)</strong></p>\n<p>Up to 250 kg N/ha/yr accumulated in aboveground biomass at 85-93% Ndfa, from ~8 Mg/ha/yr of ",
+   "note": false,
+   "rule": "n1-b-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 2,
+   "near": " selingan getah selama empat tahun di timur laut Thailand, penutup PJ mengumpul sehingga 250 kg N/ha/tahun dalam biojisim atas tanah pada 85-93% Ndfa, daripada kira-kira 8 Mg/",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Sehingga 250 kg"
+   ],
+   "n": 2,
+   "near": "hun 0-5, terbuka)</h4>\n<p><strong>Utama: Pueraria javanica (PJ)</strong></p>\n<p>Sehingga 250 kg N/ha/tahun terkumpul dalam biojisim atas tanah pada 85-93% Ndfa, daripada kira-",
+   "note": false,
+   "rule": "n1-b-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 2,
+   "near": " sari karet selama empat tahun di timur laut Thailand, penutup PJ mengakumulasi hingga 250 kg N/ha/tahun dalam biomassa di atas tanah pada 85-93% Ndfa, dari sekitar 8 Mg/ha/",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Hingga 250 kg"
+   ],
+   "n": 2,
+   "near": "hun 0-5, terbuka)</h4>\n<p><strong>Utama: Pueraria javanica (PJ)</strong></p>\n<p>Hingga 250 kg N/ha/tahun terakumulasi dalam biomassa di atas tanah pada 85-93% Ndfa, dari sek",
+   "note": false,
+   "rule": "n1-b-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 2,
+   "near": "s intercalado con caucho en el noreste de Tailandia, la cobertura de PJ acumuló hasta 250 kg N/ha/año en la biomasa aérea con 85-93% de Ndfa, a partir de aproximadamente 8 ",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Hasta 250 kg"
+   ],
+   "n": 2,
+   "near": "0-5, abierto)</h4>\n<p><strong>Principal: Pueraria javanica (PJ)</strong></p>\n<p>Hasta 250 kg N/ha/año acumulados en la biomasa aérea con 85-93% de Ndfa, a partir de ~8 Mg/h",
+   "note": false,
+   "rule": "n1-b-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "plantation-buyer-cover-crop-seeds",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "re it has been measured in detail, in northeast Thailand, the cover accumulated up to 250 kg N/ha/yr in aboveground biomass at 85 to 93% Ndfa (Clermont-Dauphin et al. 2016,",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "plantation-buyer-cover-crop-seeds",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "ng mengukurnya secara terperinci, di timur laut Thailand, penutup ini mengumpul sehingga 250 kg N/ha setahun dalam biojisim atas tanah dengan 85 hingga 93% Ndfa (Clermont-Daup",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "plantation-buyer-cover-crop-seeds",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "ang mengukurnya secara rinci, di timur laut Thailand, penutup ini mengakumulasi hingga 250 kg N/ha/tahun dalam biomassa di atas tanah dengan 85 hingga 93% Ndfa (Clermont-Dau",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "plantation-buyer-cover-crop-seeds",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "l que se ha medido en detalle, en el noreste de Tailandia, la cobertura acumuló hasta 250 kg N/ha/año en la biomasa aérea con un 85 a 93% de Ndfa (Clermont-Dauphin et al. 2",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-b2g-cover-crop-supply",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "r documentation.</strong> The citable figures are these. For Pueraria javanica, up to 250 kg N/ha/yr accumulated in aboveground biomass at 85 to 93% Ndfa in one rubber-inte",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-b2g-cover-crop-supply",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "atu percubaan di timur laut Thailand di bawah getah muda, penutup ini mengumpul sehingga 250 kg N/ha setahun dalam biojisim atas tanah, dengan 85 hingga 93% daripada nitrogen ",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-b2g-cover-crop-supply",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "ji lapang di timur laut Thailand di bawah karet muda, penutup ini mengakumulasi hingga 250 kg N/ha per tahun dalam biomassa di atas tanah, dengan 85 hingga 93% nitrogen ters",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-b2g-cover-crop-supply",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "iones.</strong> Las cifras citables son las siguientes. Para Pueraria javanica, hasta 250 kg N/ha/año acumulados en la biomasa aérea con un 85 a 93% de Ndfa en un ensayo de",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "about <strong>250 kg"
+   ],
+   "n": 1,
+   "near": "eoloides</em> produced about 8 Mg/ha/yr of above-ground biomass and accumulated about <strong>250 kg N/ha/yr</strong>, with 85 to 93% of its nitrogen from fixation, depending on th",
+   "note": false,
+   "rule": "n1-c-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "unos <strong>250 kg"
+   ],
+   "n": 1,
+   "near": "a, <em>P. phaseoloides</em> produjo unos 8 Mg/ha/año de biomasa aérea y acumuló unos <strong>250 kg N/ha/año</strong>, con un 85 a 93% de su nitrógeno procedente de la fijación, s",
+   "note": false,
+   "rule": "n1-d-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Up to 88%"
+   ],
+   "n": 1,
+   "near": " runoff and soil loss.</p>\n<div class=\"ec-stats\">\n<div class=\"ec-stat\">\n<strong>Up to 88% / 98%</strong><span>Less runoff and less soil loss than bare soil in young rubb",
+   "note": false,
+   "rule": "o1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    ">Sehingga 88%"
+   ],
+   "n": 1,
+   "near": "serta kehilangan tanah.</p>\n<div class=\"ec-stats\">\n<div class=\"ec-stat\">\n<strong>Sehingga 88% / 98%</strong><span>Kurang aliran air dan kurang kehilangan tanah berbanding ta",
+   "note": false,
+   "rule": "o1-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ">Hingga 88%"
+   ],
+   "n": 1,
+   "near": "r dan kehilangan tanah.</p>\n<div class=\"ec-stats\">\n<div class=\"ec-stat\">\n<strong>Hingga 88% / 98%</strong><span>Lebih sedikit aliran permukaan dan kehilangan tanah dibandi",
+   "note": false,
+   "rule": "o1-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ">Hasta 88%"
+   ],
+   "n": 1,
+   "near": "mo la pérdida de suelo.</p>\n<div class=\"ec-stats\">\n<div class=\"ec-stat\">\n<strong>Hasta 88% / 98%</strong><span>Menos escorrentía y menos pérdida de suelo que el suelo des",
+   "note": false,
+   "rule": "o1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "her set out what is actually measured than give you one number per species. PJ: up to 250 kg N/ha/yr accumulated in aboveground biomass at 85 to 93% Ndfa, from a single rub",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "atu percubaan di timur laut Thailand di bawah getah muda, penutup ini mengumpul sehingga 250 kg N/ha setahun dalam biojisim atas tanah, dengan 85 hingga 93% daripada nitrogen ",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "ji lapang di timur laut Thailand di bawah karet muda, penutup ini mengakumulasi hingga 250 kg N/ha per tahun dalam biomassa di atas tanah, dengan 85 hingga 93% nitrogen ters",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "lo que realmente se ha medido en lugar de darle una sola cifra por especie. PJ: hasta 250 kg N/ha/año acumulados en la biomasa aérea con un 85 a 93% de Ndfa, en un único en",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "green-manure-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "nnot cite anything we say so.</p>\n<ul>\n<li>\n<strong>Pueraria javanica:</strong> up to 250 kg N per hectare per year accumulated in aboveground biomass at 85 to 93% Ndfa, ov",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "green-manure-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "n empat tahun di timur laut Thailand di bawah getah muda, penutup ini mengumpul sehingga 250 kg N sehektar setahun dalam biojisim atas tanah, dengan 85 hingga 93% daripada nit",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "green-manure-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "pat tahun di timur laut Thailand di bawah karet muda, penutup ini mengakumulasi hingga 250 kg N per hektar per tahun dalam biomassa di atas tanah, dengan 85 hingga 93% nitro",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "green-manure-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "demos citar nada, lo decimos.</p>\n<ul>\n<li>\n<strong>Pueraria javanica:</strong> hasta 250 kg de N por hectárea al año acumulados en la biomasa aérea con un 85 a 93% de Ndfa",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-indonesian-rubber",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 6,
+   "near": "ne four-year rubber-intercrop trial in northeast Thailand the cover accumulated up to 250 kg N/ha/yr in aboveground biomass, with 85 to 93% of that nitrogen drawn from the ",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-indonesian-rubber",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 6,
+   "near": "selingan getah selama empat tahun di timur laut Thailand, penutup ini mengumpul sehingga 250 kg N sehektar setahun dalam biojisim atas tanah, dengan 85 hingga 93% daripada nit",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-indonesian-rubber",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 6,
+   "near": "sari karet selama empat tahun di timur laut Thailand, penutup ini mengakumulasi hingga 250 kg N per hektar per tahun dalam biomassa di atas tanah, dengan 85 hingga 93% nitro",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-indonesian-rubber",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 6,
+   "near": "caucho con cultivo intercalado en el noreste de Tailandia, la cobertura acumuló hasta 250 kg N/ha/año en la biomasa aérea, y entre el 85 y el 93% de ese nitrógeno procedía ",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-oil-palm-replanting-malaysia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "ingle rubber-intercrop trial in northeast Thailand, where the cover accumulated up to 250 kg of nitrogen per hectare per year in aboveground biomass at 85 to 93% Ndfa (Cler",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-oil-palm-replanting-malaysia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "an tanaman selingan getah di timur laut Thailand, di mana penutup ini mengumpul sehingga 250 kg nitrogen sehektar setahun dalam biojisim atas tanah pada 85 hingga 93% Ndfa (Cl",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-oil-palm-replanting-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "uji tumpang sari karet di timur laut Thailand, tempat penutup ini mengakumulasi hingga 250 kg nitrogen per hektar per tahun dalam biomassa di atas tanah pada 85 hingga 93% N",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-oil-palm-replanting-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "e intercalado con caucho en el noreste de Tailandia, donde la cobertura acumuló hasta 250 kg de nitrógeno por hectárea por año en la biomasa aérea, con un 85 a 93% de Ndfa ",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-malaysian-smallholders",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "ingle rubber-intercrop trial in northeast Thailand, where the cover accumulated up to 250 kg of nitrogen per hectare per year in aboveground biomass, with 85 to 93% of it d",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-malaysian-smallholders",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "an tanaman selingan getah di timur laut Thailand, di mana penutup ini mengumpul sehingga 250 kg nitrogen sehektar setahun dalam biojisim atas tanah, dengan 85 hingga 93% darip",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-malaysian-smallholders",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "uji tumpang sari karet di timur laut Thailand, tempat penutup ini mengakumulasi hingga 250 kg nitrogen per hektar per tahun dalam biomassa di atas tanah, dengan 85 hingga 93",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-malaysian-smallholders",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "e intercalado con caucho en el noreste de Tailandia, donde la cobertura acumuló hasta 250 kg de nitrógeno por hectárea por año en la biomasa aérea, con un 85 a 93% obtenido",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-oil-palm-replanting-indonesia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 2,
+   "near": "ingle rubber-intercrop trial in northeast Thailand, where the cover accumulated up to 250 kg of nitrogen per hectare per year in aboveground biomass at 85 to 93% Ndfa (Cler",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-oil-palm-replanting-indonesia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 2,
+   "near": "an tanaman selingan getah di timur laut Thailand, di mana penutup ini mengumpul sehingga 250 kg nitrogen per hektar setahun dalam biojisim atas tanah pada 85 hingga 93% Ndfa (",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-oil-palm-replanting-indonesia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 2,
+   "near": "ng tumpang sari karet di timur laut Thailand, di mana penutup ini mengakumulasi hingga 250 kg nitrogen per hektar per tahun dalam biomassa di atas tanah pada 85 hingga 93% N",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-oil-palm-replanting-indonesia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 2,
+   "near": "e intercalado con caucho en el noreste de Tailandia, donde la cobertura acumuló hasta 250 kg de nitrógeno por hectárea por año en la biomasa aérea, con un 85 a 93% de Ndfa ",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-indonesian-smallholders",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 2,
+   "near": "ingle rubber-intercrop trial in northeast Thailand, where the cover accumulated up to 250 kg of nitrogen per hectare per year in aboveground biomass, with 85 to 93% of it d",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-indonesian-smallholders",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 2,
+   "near": "an tanaman selingan getah di timur laut Thailand, di mana penutup ini mengumpul sehingga 250 kg nitrogen sehektar setahun dalam biojisim atas tanah, dengan 85 hingga 93% darip",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-indonesian-smallholders",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 2,
+   "near": "uji tumpang sari karet di timur laut Thailand, tempat penutup ini mengakumulasi hingga 250 kg nitrogen per hektar per tahun dalam biomassa di atas tanah, dengan 85 hingga 93",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-indonesian-smallholders",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 2,
+   "near": "e intercalado con caucho en el noreste de Tailandia, donde la cobertura acumuló hasta 250 kg de nitrógeno por hectárea por año en la biomasa aérea, con un 85 a 93% obtenido",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "about 250 kg"
+   ],
+   "n": 1,
+   "near": "four-year trial under young rubber in northeast Thailand: the cover accumulated about 250 kg of nitrogen per hectare per year in its above-ground biomass, with 85 to 93% of",
+   "note": false,
+   "rule": "n1-c-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "unos 250 kg"
+   ],
+   "n": 1,
+   "near": " cuatro años bajo caucho joven en el noreste de Tailandia: la cobertura acumuló unos 250 kg de nitrógeno por hectárea por año en su biomasa aérea, con un 85 a 93% de ese n",
+   "note": false,
+   "rule": "n1-d-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-cocoa-west-africa",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "about 250 kg"
+   ],
+   "n": 1,
+   "near": "four-year trial under young rubber in northeast Thailand: the cover accumulated about 250 kg of nitrogen per hectare per year in its above-ground biomass, with 85 to 93% of",
+   "note": false,
+   "rule": "n1-c-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-cocoa-west-africa",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "alrededor de 250 kg"
+   ],
+   "n": 1,
+   "near": " cuatro años bajo caucho joven en el noreste de Tailandia: la cobertura acumuló alrededor de 250 kg de nitrógeno por hectárea por año en su biomasa aérea, y entre el 85 y el 93% d",
+   "note": false,
+   "rule": "n1-c-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-nigeria-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "about 250 kg"
+   ],
+   "n": 1,
+   "near": "four-year trial under young rubber in northeast Thailand: the cover accumulated about 250 kg of nitrogen per hectare per year in its above-ground biomass, with 85 to 93% of",
+   "note": false,
+   "rule": "n1-c-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-nigeria-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "alrededor de 250 kg"
+   ],
+   "n": 1,
+   "near": " cuatro años bajo caucho joven en el noreste de Tailandia: la cobertura acumuló alrededor de 250 kg de nitrógeno por hectárea por año en su biomasa aérea, y entre el 85 y el 93% d",
+   "note": false,
+   "rule": "n1-c-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "about 250 kg"
+   ],
+   "n": 1,
+   "near": "four-year trial under young rubber in northeast Thailand: the cover accumulated about 250 kg of nitrogen per hectare per year in its above-ground biomass, with 85 to 93% of",
+   "note": false,
+   "rule": "n1-c-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "alrededor de 250 kg"
+   ],
+   "n": 1,
+   "near": " cuatro años bajo caucho joven en el noreste de Tailandia: la cobertura acumuló alrededor de 250 kg de nitrógeno por hectárea por año en su biomasa aérea, y entre el 85 y el 93% d",
+   "note": false,
+   "rule": "n1-c-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "about 250 kg"
+   ],
+   "n": 1,
+   "near": "four-year trial under young rubber in northeast Thailand: the cover accumulated about 250 kg of nitrogen per hectare per year in its above-ground biomass, with 85 to 93% of",
+   "note": false,
+   "rule": "n1-c-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "alrededor de 250 kg"
+   ],
+   "n": 1,
+   "near": " cuatro años bajo caucho joven en el noreste de Tailandia: la cobertura acumuló alrededor de 250 kg de nitrógeno por hectárea por año en su biomasa aérea, y entre el 85 y el 93% d",
+   "note": false,
+   "rule": "n1-c-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-central-america-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "about 250 kg"
+   ],
+   "n": 1,
+   "near": "four-year trial under young rubber in northeast Thailand: the cover accumulated about 250 kg of nitrogen per hectare per year in its above-ground biomass, with 85 to 93% of",
+   "note": false,
+   "rule": "n1-c-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-central-america-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "alrededor de 250 kg"
+   ],
+   "n": 1,
+   "near": " cuatro años bajo caucho joven en el noreste de Tailandia: la cobertura acumuló alrededor de 250 kg de nitrógeno por hectárea por año en su biomasa aérea, y entre el 85 y el 93% d",
+   "note": false,
+   "rule": "n1-c-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "about 250 kg"
+   ],
+   "n": 1,
+   "near": "four-year trial under young rubber in northeast Thailand: the cover accumulated about 250 kg of nitrogen per hectare per year in its above-ground biomass, with 85 to 93% of",
+   "note": false,
+   "rule": "n1-c-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "alrededor de 250 kg"
+   ],
+   "n": 1,
+   "near": " cuatro años bajo caucho joven en el noreste de Tailandia: la cobertura acumuló alrededor de 250 kg de nitrógeno por hectárea por año en su biomasa aérea, y entre el 85 y el 93% d",
+   "note": false,
+   "rule": "n1-c-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-thailand",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "ingle rubber-intercrop trial in northeast Thailand, where the cover accumulated up to 250 kg N per hectare per year in aboveground biomass, with 85 to 93% of that nitrogen ",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-thailand",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "an tanaman selingan getah di timur laut Thailand, di mana penutup itu mengumpul sehingga 250 kg N per hektar setahun dalam biojisim atas tanah, dengan 85 hingga 93% daripada n",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-thailand",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "mpang sari karet di timur laut Thailand, di mana penutup tersebut mengakumulasi hingga 250 kg N per hektar per tahun dalam biomassa di atas tanah, dengan 85 hingga 93% nitro",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-thailand",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "o intercalado con caucho en el noreste de Tailandia, donde la cobertura acumuló hasta 250 kg de N por hectárea por año en la biomasa aérea, con un 85 a 93% de ese nitrógeno",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-vietnam",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "ingle rubber-intercrop trial in northeast Thailand, where the cover accumulated up to 250 kg N per hectare per year in aboveground biomass, with 85 to 93% of that nitrogen ",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-vietnam",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "an tanaman selingan getah di timur laut Thailand, di mana penutup itu mengumpul sehingga 250 kg N per hektar setahun dalam biojisim atas tanah, dengan 85 hingga 93% daripada n",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-vietnam",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "mpang sari karet di timur laut Thailand, di mana penutup tersebut mengakumulasi hingga 250 kg N per hektar per tahun dalam biomassa di atas tanah, dengan 85 hingga 93% nitro",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-vietnam",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "o intercalado con caucho en el noreste de Tailandia, donde la cobertura acumuló hasta 250 kg de N por hectárea por año en la biomasa aérea, con un 85 a 93% de ese nitrógeno",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-india",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "ingle rubber-intercrop trial in northeast Thailand, where the cover accumulated up to 250 kg N per hectare per year in aboveground biomass, with 85 to 93% of that nitrogen ",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-india",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "an tanaman selingan getah di timur laut Thailand, di mana penutup ini mengumpul sehingga 250 kg N sehektar setahun dalam biojisim atas tanah, dengan 85 hingga 93% daripada nit",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-india",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "uji tumpang sari karet di timur laut Thailand, tempat penutup ini mengakumulasi hingga 250 kg N per hektar per tahun dalam biomassa di atas tanah, dengan 85 hingga 93% nitro",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-india",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "o intercalado con caucho en el noreste de Tailandia, donde la cobertura acumuló hasta 250 kg de N por hectárea por año en la biomasa aérea, con un 85 a 93% de ese nitrógeno",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-png",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "ingle rubber-intercrop trial in northeast Thailand, where the cover accumulated up to 250 kg N per hectare per year in aboveground biomass, with 85 to 93% of that nitrogen ",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-png",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "an tanaman selingan getah di timur laut Thailand, di mana penutup ini mengumpul sehingga 250 kg N sehektar setahun dalam biojisim atas tanah, dengan 85 hingga 93% daripada nit",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-png",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "uji tumpang sari karet di timur laut Thailand, tempat penutup ini mengakumulasi hingga 250 kg N per hektar per tahun dalam biomassa di atas tanah, dengan 85 hingga 93% nitro",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-png",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "o intercalado con caucho en el noreste de Tailandia, donde la cobertura acumuló hasta 250 kg de N por hectárea por año en la biomasa aérea, con un 85 a 93% de ese nitrógeno",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-africa",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "about 250 kg"
+   ],
+   "n": 1,
+   "near": "four-year trial under young rubber in northeast Thailand: the cover accumulated about 250 kg of nitrogen per hectare per year in its above-ground biomass, with 85 to 93% of",
+   "note": false,
+   "rule": "n1-c-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-africa",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "alrededor de 250 kg"
+   ],
+   "n": 1,
+   "near": " cuatro años bajo caucho joven en el noreste de Tailandia: la cobertura acumuló alrededor de 250 kg de nitrógeno por hectárea por año en su biomasa aérea, con un 85 a 93% de ese n",
+   "note": false,
+   "rule": "n1-c-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-brunei",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "ingle rubber-intercrop trial in northeast Thailand, where the cover accumulated up to 250 kg N per hectare per year in aboveground biomass, with 85 to 93% of that nitrogen ",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-brunei",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "an tanaman selingan getah di timur laut Thailand, di mana penutup ini mengumpul sehingga 250 kg N sehektar setahun dalam biojisim atas tanah, dengan 85 hingga 93% daripada nit",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-brunei",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "uji tumpang sari karet di timur laut Thailand, tempat penutup ini mengakumulasi hingga 250 kg N per hektar per tahun dalam biomassa di atas tanah, dengan 85 hingga 93% nitro",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-brunei",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "o intercalado con caucho en el noreste de Tailandia, donde la cobertura acumuló hasta 250 kg de N por hectárea por año en la biomasa aérea, con un 85 a 93% de ese nitrógeno",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-cambodia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "ingle rubber-intercrop trial in northeast Thailand, where the cover accumulated up to 250 kg N per hectare per year in aboveground biomass, with 85 to 93% of that nitrogen ",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-cambodia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "an tanaman selingan getah di timur laut Thailand, di mana penutup ini mengumpul sehingga 250 kg N sehektar setahun dalam biojisim atas tanah, dengan 85 hingga 93% daripada nit",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-cambodia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "uji tumpang sari karet di timur laut Thailand, tempat penutup ini mengakumulasi hingga 250 kg N per hektar per tahun dalam biomassa di atas tanah, dengan 85 hingga 93% nitro",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-cambodia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "o intercalado con caucho en el noreste de Tailandia, donde la cobertura acumuló hasta 250 kg de N por hectárea por año en la biomasa aérea, con un 85 a 93% de ese nitrógeno",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-laos",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "ingle rubber-intercrop trial in northeast Thailand, where the cover accumulated up to 250 kg N per hectare per year in aboveground biomass, with 85 to 93% of that nitrogen ",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-laos",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "an tanaman selingan getah di timur laut Thailand, di mana penutup ini mengumpul sehingga 250 kg N sehektar setahun dalam biojisim atas tanah, dengan 85 hingga 93% daripada nit",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-laos",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "uji tumpang sari karet di timur laut Thailand, tempat penutup ini mengakumulasi hingga 250 kg N per hektar per tahun dalam biomassa di atas tanah, dengan 85 hingga 93% nitro",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-laos",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "o intercalado con caucho en el noreste de Tailandia, donde la cobertura acumuló hasta 250 kg de N por hectárea por año en la biomasa aérea, con un 85 a 93% de ese nitrógeno",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-myanmar",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "ingle rubber-intercrop trial in northeast Thailand, where the cover accumulated up to 250 kg N per hectare per year in aboveground biomass, with 85 to 93% of that nitrogen ",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-myanmar",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "an tanaman selingan getah di timur laut Thailand, di mana penutup ini mengumpul sehingga 250 kg N sehektar setahun dalam biojisim atas tanah, dengan 85 hingga 93% daripada nit",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-myanmar",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "uji tumpang sari karet di timur laut Thailand, tempat penutup ini mengakumulasi hingga 250 kg N per hektar per tahun dalam biomassa di atas tanah, dengan 85 hingga 93% nitro",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-myanmar",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "o intercalado con caucho en el noreste de Tailandia, donde la cobertura acumuló hasta 250 kg de N por hectárea por año en la biomasa aérea, con un 85 a 93% de ese nitrógeno",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-singapore",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "ingle rubber-intercrop trial in northeast Thailand, where the cover accumulated up to 250 kg N per hectare per year in aboveground biomass, with 85 to 93% of that nitrogen ",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-singapore",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "an tanaman selingan getah di timur laut Thailand, di mana penutup ini mengumpul sehingga 250 kg N sehektar setahun dalam biojisim atas tanah, dengan 85 hingga 93% daripada nit",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-singapore",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "uji tumpang sari karet di timur laut Thailand, tempat penutup ini mengakumulasi hingga 250 kg N per hektar per tahun dalam biomassa di atas tanah, dengan 85 hingga 93% nitro",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-singapore",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "o intercalado con caucho en el noreste de Tailandia, donde la cobertura acumuló hasta 250 kg de N por hectárea por año en la biomasa aérea, con un 85 a 93% de ese nitrógeno",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sri-lanka",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "ingle rubber-intercrop trial in northeast Thailand, where the cover accumulated up to 250 kg N per hectare per year in aboveground biomass, with 85 to 93% of that nitrogen ",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sri-lanka",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "an tanaman selingan getah di timur laut Thailand, di mana penutup itu mengumpul sehingga 250 kg N per hektar setahun dalam biojisim atas tanah, dengan 85 hingga 93% daripada n",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sri-lanka",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "mpang sari karet di timur laut Thailand, di mana penutup tersebut mengakumulasi hingga 250 kg N per hektar per tahun dalam biomassa di atas tanah, dengan 85 hingga 93% nitro",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sri-lanka",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "o intercalado con caucho en el noreste de Tailandia, donde la cobertura acumuló hasta 250 kg de N por hectárea por año en la biomasa aérea, con un 85 a 93% de ese nitrógeno",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 2,
+   "near": "for erosion control and nitrogen fixation. The best-measured reference point is up to 250 kg N per hectare per year accumulated in aboveground biomass at 85 to 93 percent N",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 2,
+   "near": "an hakisan dan pengikatan nitrogen. Titik rujukan yang paling baik diukur ialah sehingga 250 kg N sehektar setahun terkumpul dalam biojisim atas tanah pada 85 hingga 93 peratu",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 2,
+   "near": "tuk pengendalian erosi dan fiksasi nitrogen. Titik acuan terukur terbaik adalah hingga 250 kg N per hektar per tahun yang terakumulasi dalam biomassa di atas tanah pada 85 h",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 2,
+   "near": "a erosión y la fijación de nitrógeno. El punto de referencia mejor medido es de hasta 250 kg de N por hectárea por año acumulados en la biomasa aérea con un 85 a 93 por cie",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 3,
+   "near": "er: 10 kg/ha of seed sown alone (Chemiseed recommendation, 2026 catalogue), and up to 250 kg N/ha/yr accumulated in above-ground biomass in one trial under young rubber in ",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Up to 250 kg"
+   ],
+   "n": 1,
+   "near": "nd absolute kg N/ha/yr figure exists for MB, so we do not publish one.</td>\n<td>Up to 250 kg N/ha/yr accumulated in above-ground biomass, 85 to 93 percent from fixation, in",
+   "note": false,
+   "rule": "n1-b-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 3,
+   "near": "arap: 10 kg/ha benih jika ditanam sendirian (syor Chemiseed, katalog 2026), dan sehingga 250 kg N/ha/tahun terkumpul dalam biojisim atas tanah dalam satu ujian di bawah getah ",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "tlak kg N/ha/tahun yang kukuh bagi MB, maka kami tidak menerbitkannya.</td>\n<td>Sehingga 250 kg N/ha/tahun terkumpul dalam biojisim atas tanah, 85 hingga 93 peratus daripada p",
+   "note": false,
+   "rule": "n1-b-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 3,
+   "near": " 10 kg/ha benih bila ditanam tunggal (rekomendasi Chemiseed, katalog 2026), dan hingga 250 kg N/ha/tahun terakumulasi dalam biomassa di atas tanah dalam satu uji di bawah ka",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "dipertanggungjawabkan untuk MB, sehingga kami tidak memublikasikannya.</td>\n<td>Hingga 250 kg N/ha/tahun terakumulasi dalam biomassa di atas tanah, 85 hingga 93 persen beras",
+   "note": false,
+   "rule": "n1-b-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 3,
+   "near": "10 kg/ha de semilla sembrada sola (recomendación de Chemiseed, catálogo 2026) y hasta 250 kg de N/ha/año acumulados en la biomasa aérea en un ensayo bajo caucho joven en el",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "ta sólida en kg de N/ha/año para MB, por lo que no publicamos ninguna.</td>\n<td>Hasta 250 kg de N/ha/año acumulados en la biomasa aérea, del 85 al 93 por ciento procedente ",
+   "note": false,
+   "rule": "n1-b-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "from-bare-to-bountiful-the-cover-crop-chemiseed",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "lity: in one northeast Thailand trial under young rubber, the cover accumulated up to 250 kg N/ha per year in above-ground biomass, with 85 to 93% of that nitrogen from fix",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "from-bare-to-bountiful-the-cover-crop-chemiseed",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "atu percubaan di timur laut Thailand di bawah getah muda, penutup ini mengumpul sehingga 250 kg N/ha setahun dalam biojisim atas tanah, dengan 85 hingga 93% daripada nitrogen ",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "from-bare-to-bountiful-the-cover-crop-chemiseed",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "ji lapang di timur laut Thailand di bawah karet muda, penutup ini mengakumulasi hingga 250 kg N/ha per tahun dalam biomassa di atas tanah, dengan 85 hingga 93% nitrogen ters",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "from-bare-to-bountiful-the-cover-crop-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "en un ensayo en el noreste de Tailandia bajo caucho joven, la cobertura acumuló hasta 250 kg N/ha al año en la biomasa aérea, y entre el 85 y el 93% de ese nitrógeno proced",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-which-cover-crop-suits-your-estate",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Up to 250 kg"
+   ],
+   "n": 1,
+   "near": "ut as the palm canopy closes</td>\n</tr>\n    <tr>\n<td>Nitrogen evidence</td>\n<td>Up to 250 kg N/ha/yr accumulated in above-ground biomass, one trial under young rubber in no",
+   "note": false,
+   "rule": "n1-b-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-which-cover-crop-suits-your-estate",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "apabila kanopi sawit tertutup</td>\n</tr>\n    <tr>\n\n<td>Bukti nitrogen</td>\n\n<td>Sehingga 250 kg N/ha/tahun terkumpul dalam biojisim atas tanah, satu percubaan di bawah pokok g",
+   "note": false,
+   "rule": "n1-b-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-which-cover-crop-suits-your-estate",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "pis saat kanopi sawit menutup</td>\n</tr>\n    <tr>\n\n<td>Bukti nitrogen</td>\n\n<td>Hingga 250 kg N/ha/tahun terakumulasi dalam biomassa di atas tanah, satu uji lapang di bawah ",
+   "note": false,
+   "rule": "n1-b-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-which-cover-crop-suits-your-estate",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "sel de las palmas</td>\n</tr>\n    <tr>\n<td>Evidencia sobre el nitrógeno</td>\n<td>Hasta 250 kg N/ha/año acumulados en la biomasa aérea, en un ensayo bajo caucho joven en el n",
+   "note": false,
+   "rule": "n1-b-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "rong> in one northeast Thailand trial under young rubber, the cover accumulated up to 250 kg N/ha per year in above-ground biomass, with 85 to 93% of that nitrogen from fix",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "atu percubaan di timur laut Thailand di bawah getah muda, penutup ini mengumpul sehingga 250 kg N/ha setahun dalam biojisim atas tanah, dengan 85 hingga 93% daripada nitrogen ",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "ji lapang di timur laut Thailand di bawah karet muda, penutup ini mengakumulasi hingga 250 kg N/ha per tahun dalam biomassa di atas tanah, dengan 85 hingga 93% nitrogen ters",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "en un ensayo en el noreste de Tailandia bajo caucho joven, la cobertura acumuló hasta 250 kg N/ha al año en la biomasa aérea, y entre el 85 y el 93% de ese nitrógeno proced",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": " northeast Thailand trial under young rubber, a Pueraria (PJ) cover accumulated up to 250 kg of nitrogen per hectare per year in above-ground biomass, with 85 to 93% of it ",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "aan di timur laut Thailand di bawah getah muda, penutup Pueraria (PJ) mengumpul sehingga 250 kg nitrogen sehektar setahun dalam biojisim atas tanah, dengan 85 hingga 93% darip",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "di timur laut Thailand di bawah karet muda, penutup Pueraria (PJ) mengakumulasi hingga 250 kg nitrogen per hektar per tahun dalam biomassa di atas tanah, dengan 85 hingga 93",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": " noreste de Tailandia bajo caucho joven, una cobertura de Pueraria (PJ) acumuló hasta 250 kg de nitrógeno por hectárea y año en la biomasa aérea, y entre el 85 y el 93% de ",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "the-science-behind-soil-health-a-beginners-guide-chemiseed",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": " northeast Thailand trial under young rubber, a Pueraria (PJ) cover accumulated up to 250 kg of nitrogen per hectare per year in above-ground biomass, with 85 to 93% of it ",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "the-science-behind-soil-health-a-beginners-guide-chemiseed",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "aan di timur laut Thailand di bawah getah muda, penutup Pueraria (PJ) mengumpul sehingga 250 kg nitrogen sehektar setahun dalam biojisim atas tanah, dengan 85 hingga 93% darip",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "the-science-behind-soil-health-a-beginners-guide-chemiseed",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "di timur laut Thailand di bawah karet muda, penutup Pueraria (PJ) mengakumulasi hingga 250 kg nitrogen per hektar per tahun dalam biomassa di atas tanah, dengan 85 hingga 93",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "the-science-behind-soil-health-a-beginners-guide-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": " noreste de Tailandia bajo caucho joven, una cobertura de Pueraria (PJ) acumuló hasta 250 kg de nitrógeno por hectárea al año en la biomasa aérea, y entre el 85 y el 93% de",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crops-for-tropical-climates-in-malaysia-chemiseed",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "on:</strong> In one northeast Thailand trial under young rubber, PJ accumulated up to 250 kg of nitrogen per hectare per year in above-ground biomass, with 85 to 93% of it ",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crops-for-tropical-climates-in-malaysia-chemiseed",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "> Dalam satu percubaan di timur laut Thailand di bawah getah muda, PJ mengumpul sehingga 250 kg nitrogen sehektar setahun dalam biojisim atas tanah, dengan 85 hingga 93% darip",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crops-for-tropical-climates-in-malaysia-chemiseed",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "am satu uji lapang di timur laut Thailand di bawah karet muda, PJ mengakumulasi hingga 250 kg nitrogen per hektar per tahun dalam biomassa di atas tanah, dengan 85 hingga 93",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crops-for-tropical-climates-in-malaysia-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "trong> En un ensayo en el noreste de Tailandia bajo caucho joven, la PJ acumuló hasta 250 kg de nitrógeno por hectárea al año en la biomasa aérea, y entre el 85 y el 93% de",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pre-monsoon-soil-preparation-malaysia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": ").</p>\n\n  <p>In one northeast Thailand trial under young rubber, PJ accumulated up to 250 kg N/ha per year in above-ground biomass (Clermont-Dauphin et al., 2016). Legume c",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pre-monsoon-soil-preparation-malaysia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "p>Dalam satu percubaan di timur laut Thailand di bawah getah muda, PJ mengumpul sehingga 250 kg N/ha setahun dalam biojisim atas tanah (Clermont-Dauphin et al., 2016). Tanaman",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pre-monsoon-soil-preparation-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "am satu uji lapang di timur laut Thailand di bawah karet muda, PJ mengakumulasi hingga 250 kg N/ha per tahun dalam biomassa di atas tanah (Clermont-Dauphin et al., 2016). Ta",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pre-monsoon-soil-preparation-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "\n\n  <p>En un ensayo en el noreste de Tailandia bajo caucho joven, la PJ acumuló hasta 250 kg N/ha al año en la biomasa aérea (Clermont-Dauphin et al., 2016). Las leguminosa",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "  <p><strong>Year 2-3 outcome:</strong> The best-measured PJ nitrogen figure is up to 250 kg N/ha per year accumulated in above-ground biomass in one northeast Thailand tri",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "trong>Hasil Tahun 2-3:</strong> Angka nitrogen PJ yang paling baik diukur ialah sehingga 250 kg N/ha setahun yang terkumpul dalam biojisim atas tanah dalam satu percubaan di t",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "ong>Hasil Tahun 2-3:</strong> Angka nitrogen PJ yang paling baik terukur adalah hingga 250 kg N/ha per tahun yang terakumulasi dalam biomassa di atas tanah dalam satu uji la",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "ultado de los años 2-3:</strong> La cifra de nitrógeno de PJ mejor medida es de hasta 250 kg N/ha al año acumulados en la biomasa aérea, en un ensayo en el noreste de Taila",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rubber-replanting-soil-biology",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "c nitrogen once nodulated. The best-measured PJ figure comes from young rubber: up to 250 kg N/ha per year accumulated in above-ground biomass in one northeast Thailand tri",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rubber-replanting-soil-biology",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": " setelah bernodul. Angka PJ yang paling baik diukur datang daripada getah muda: sehingga 250 kg N/ha setahun terkumpul dalam biojisim atas tanah dalam satu percubaan di timur ",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rubber-replanting-soil-biology",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "lah membentuk nodul. Angka PJ yang paling baik terukur berasal dari karet muda: hingga 250 kg N/ha per tahun terakumulasi dalam biomassa di atas tanah dalam satu uji lapang ",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rubber-replanting-soil-biology",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "férico una vez noduladas. La cifra de PJ mejor medida proviene de caucho joven: hasta 250 kg N/ha al año acumulados en la biomasa aérea en un ensayo en el noreste de Tailan",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "nvironments, budget-constrained large-scale plantings.</p>\n<ul>\n  <li>Nitrogen: up to 250 kg N/ha per year accumulated in above-ground biomass in one northeast Thailand tri",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": " rendah, penanaman berskala besar dengan bajet terhad.</p>\n<ul>\n  <li>Nitrogen: sehingga 250 kg N/ha setahun terkumpul dalam biojisim atas tanah dalam satu percubaan di timur ",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "endah, penanaman skala besar dengan anggaran terbatas.</p>\n<ul>\n  <li>Nitrogen: hingga 250 kg N/ha per tahun terakumulasi dalam biomassa di atas tanah dalam satu uji coba di",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "ra y siembras a gran escala con presupuesto limitado.</p>\n<ul>\n  <li>Nitrógeno: hasta 250 kg N/ha por año acumulados en la biomasa aérea en un ensayo en el noreste de Taila",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soil-health-foundations-cover-crops-malaysian-plantations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "ted. <a href=\"/products/pueraria-javanica-pj\">Pueraria javanica</a> accumulated up to 250 kg N/ha per year in above-ground biomass in one northeast Thailand trial (Clermont",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soil-health-foundations-cover-crops-malaysian-plantations",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "takan. <a href=\"/products/pueraria-javanica-pj\">Pueraria javanica</a> mengumpul sehingga 250 kg N/ha setahun dalam biojisim atas tanah dalam satu percubaan di timur laut Thail",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soil-health-foundations-cover-crops-malaysian-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "n. <a href=\"/products/pueraria-javanica-pj\">Pueraria javanica</a> mengakumulasi hingga 250 kg N/ha per tahun dalam biomassa di atas tanah dalam satu uji lapang di timur laut",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soil-health-foundations-cover-crops-malaysian-plantations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "tinaria. <a href=\"/products/pueraria-javanica-pj\">Pueraria javanica</a> acumuló hasta 250 kg N/ha por año en la biomasa aérea en un ensayo en el noreste de Tailandia (Clerm",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-choose-cover-crops-malaysian-estate",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "from the air: in one northeast Thailand trial under young rubber it accumulated up to 250 kg N/ha per year in above-ground biomass, 85 to 93% of it from fixation (Clermont-",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-choose-cover-crops-malaysian-estate",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": ": dalam satu percubaan di timur laut Thailand di bawah getah muda, ia mengumpul sehingga 250 kg N/ha setahun dalam biojisim atas tanah, dengan 85 hingga 93% daripadanya hasil ",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-choose-cover-crops-malaysian-estate",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "am satu uji lapang di timur laut Thailand di bawah karet muda, PJ mengakumulasi hingga 250 kg N/ha per tahun dalam biomassa di atas tanah, dengan 85 hingga 93% di antaranya ",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-choose-cover-crops-malaysian-estate",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "su nitrógeno: en un ensayo en el noreste de Tailandia bajo caucho joven acumuló hasta 250 kg N/ha por año en la biomasa aérea, de 85 a 93% procedente de la fijación (Clermo",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "things and should not be compared directly. For PJ, the best-measured figure is up to 250 kg N per hectare per year accumulated in above-ground biomass in one northeast Tha",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "atut dibandingkan secara langsung. Bagi PJ, angka yang paling baik diukur ialah sehingga 250 kg N sehektar setahun yang terkumpul dalam biojisim atas tanah dalam satu percubaa",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "h dibandingkan secara langsung. Untuk PJ, angka yang paling baik terukur adalah hingga 250 kg N per hektar per tahun yang terakumulasi dalam biomassa di atas tanah dalam sat",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "rentes y no deben compararse directamente. Para PJ, la cifra mejor medida es de hasta 250 kg de N por hectárea al año acumulados en la biomasa aérea en un ensayo en el nore",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "species. Species-level figures measure different things: for Pueraria javanica, up to 250 kg N per hectare per year accumulated in above-ground biomass in one northeast Tha",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": " Angka peringkat spesies mengukur perkara yang berbeza: bagi Pueraria javanica, sehingga 250 kg N sehektar setahun terkumpul dalam biojisim atas tanah dalam satu percubaan di ",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "ngka tingkat spesies mengukur hal yang berbeda: untuk <i>Pueraria javanica</i>, hingga 250 kg N per hektar per tahun terakumulasi dalam biomassa di atas tanah dalam satu uji",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "especie. Las cifras por especie miden cosas diferentes: para Pueraria javanica, hasta 250 kg de N por hectárea al año acumulados en la biomasa aérea en un ensayo en el nore",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-design-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "trogen fixer: in one northeast Thailand trial under young rubber it accumulated up to 250 kg of nitrogen per hectare per year in above-ground biomass (Clermont-Dauphin et a",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-design-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": ": dalam satu percubaan di timur laut Thailand di bawah getah muda, ia mengumpul sehingga 250 kg nitrogen per hektar setahun dalam biojisim atas tanah (Clermont-Dauphin et al.,",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-design-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "ji lapang di timur laut Thailand di bawah karet muda, tanaman ini mengakumulasi hingga 250 kg nitrogen per hektar per tahun dalam biomassa di atas tanah (Clermont-Dauphin et",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-design-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "de nitrógeno: en un ensayo en el noreste de Tailandia bajo caucho joven acumuló hasta 250 kg de nitrógeno por hectárea al año en la biomasa aérea (Clermont-Dauphin et al., ",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "replant-year-cover-crop-establishment-calendar",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "e open replant and fixes nitrogen at a useful rate; the best-measured figure is up to 250 kg N per hectare per year accumulated in above-ground biomass in one northeast Tha",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "replant-year-cover-crop-establishment-calendar",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": " mengikat nitrogen pada kadar yang berguna; angka yang paling baik diukur ialah sehingga 250 kg N per hektar setahun terkumpul dalam biojisim atas tanah dalam satu percubaan d",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "replant-year-cover-crop-establishment-calendar",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "iksasi nitrogen dengan laju yang berguna; angka yang paling baik terukur adalah hingga 250 kg N per hektar per tahun yang terakumulasi dalam biomassa di atas tanah dalam sat",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "replant-year-cover-crop-establishment-calendar",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 1,
+   "near": "con dosel abierto y fija nitrógeno a un ritmo útil; la cifra mejor medida es de hasta 250 kg de N por hectárea al año acumulados en la biomasa aérea en un ensayo en el nore",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 2,
+   "near": "m. In one four-year rubber-intercrop trial in northeast Thailand it accumulated up to 250 kg N/ha/yr in aboveground biomass at 85 to 93% Ndfa (Clermont-Dauphin et al. 2016)",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sehingga 250 kg"
+   ],
+   "n": 2,
+   "near": " tanaman selingan getah selama empat tahun di timur laut Thailand, ia mengumpul sehingga 250 kg N/ha/tahun dalam biojisim atas tanah pada 85 hingga 93% Ndfa (Clermont-Dauphin ",
+   "note": false,
+   "rule": "n1-a-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hingga 250 kg"
+   ],
+   "n": 2,
+   "near": "sari karet selama empat tahun di timur laut Thailand, tanaman ini mengakumulasi hingga 250 kg N/ha/tahun dalam biomassa di atas tanah pada 85 sampai 93% Ndfa (Clermont-Dauph",
+   "note": false,
+   "rule": "n1-a-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "hasta 250 kg"
+   ],
+   "n": 2,
+   "near": "ensayo de cuatro años con caucho intercalado en el noreste de Tailandia acumuló hasta 250 kg N/ha/año en la biomasa aérea con 85 a 93% de Ndfa (Clermont-Dauphin et al. 2016",
+   "note": false,
+   "rule": "n1-a-es",
+   "type": "product"
+  },
+  {
+   "action": "by hand",
+   "handle": "33212058632279",
+   "key": "value",
+   "locale": "en",
+   "matched": [
+    "Up to 250 kg"
+   ],
+   "n": 1,
+   "near": "Up to 250 kg N/ha/yr accumulated in above-ground biomass in one northeast Thailand trial und",
+   "note": false,
+   "rule": "n1-b-en",
+   "type": "metafield"
+  },
+  {
+   "action": "change",
+   "handle": "33212058632279",
+   "key": "value",
+   "locale": "ms",
+   "matched": [
+    "Sehingga 250 kg"
+   ],
+   "n": 1,
+   "near": "Sehingga 250 kg N/ha/tahun terkumpul dalam biojisim atas tanah dalam satu percubaan di timur la",
+   "note": false,
+   "rule": "n1-b-ms",
+   "type": "metafield"
+  },
+  {
+   "action": "change",
+   "handle": "33212058632279",
+   "key": "value",
+   "locale": "id",
+   "matched": [
+    "Hingga 250 kg"
+   ],
+   "n": 1,
+   "near": "Hingga 250 kg N/ha/tahun terakumulasi dalam biomassa di atas tanah dalam satu uji lapang di t",
+   "note": false,
+   "rule": "n1-b-id",
+   "type": "metafield"
+  },
+  {
+   "action": "by hand",
+   "handle": "37760507084887",
+   "key": "value",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "up to 250 kg N/ha/yr",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "metafield"
+  },
+  {
+   "action": "by hand",
+   "handle": "37760507347031",
+   "key": "value",
+   "locale": "en",
+   "matched": [
+    "up to 250 kg"
+   ],
+   "n": 1,
+   "near": "rtheast Thailand; natural-abundance 15N.\nAbout 8 Mg/ha/yr above-ground biomass; up to 250 kg N/ha/yr accumulated in it; 85-93% of that N from fixation, depending on year.\nT",
+   "note": false,
+   "rule": "n1-a-en",
+   "type": "metafield"
+  }
+ ],
+ "saved": 208,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "n1-a-en | en | article | change": {
+   "matches": 15,
+   "records": 15
+  },
+  "n1-a-en | en | metafield | by hand": {
+   "matches": 2,
+   "records": 2
+  },
+  "n1-a-en | en | page | change": {
+   "matches": 44,
+   "records": 28
+  },
+  "n1-a-en | en | product | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "n1-a-es | es | article | change": {
+   "matches": 15,
+   "records": 15
+  },
+  "n1-a-es | es | page | change": {
+   "matches": 44,
+   "records": 28
+  },
+  "n1-a-es | es | product | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "n1-a-id | id | article | change": {
+   "matches": 15,
+   "records": 15
+  },
+  "n1-a-id | id | page | change": {
+   "matches": 44,
+   "records": 28
+  },
+  "n1-a-id | id | product | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "n1-a-ms | ms | article | change": {
+   "matches": 15,
+   "records": 15
+  },
+  "n1-a-ms | ms | page | change": {
+   "matches": 44,
+   "records": 28
+  },
+  "n1-a-ms | ms | product | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "n1-b-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n1-b-en | en | metafield | by hand": {
+   "matches": 1,
+   "records": 1
+  },
+  "n1-b-en | en | page | change": {
+   "matches": 5,
+   "records": 4
+  },
+  "n1-b-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n1-b-es | es | page | change": {
+   "matches": 5,
+   "records": 4
+  },
+  "n1-b-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n1-b-id | id | metafield | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n1-b-id | id | page | change": {
+   "matches": 5,
+   "records": 4
+  },
+  "n1-b-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n1-b-ms | ms | metafield | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n1-b-ms | ms | page | change": {
+   "matches": 5,
+   "records": 4
+  },
+  "n1-c-en | en | page | change": {
+   "matches": 9,
+   "records": 9
+  },
+  "n1-c-es | es | page | change": {
+   "matches": 7,
+   "records": 7
+  },
+  "n1-d-es | es | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "o1-a-en | en | page | change": {
+   "matches": 6,
+   "records": 3
+  },
+  "o1-a-es | es | page | change": {
+   "matches": 4,
+   "records": 3
+  },
+  "o1-a-id | id | page | change": {
+   "matches": 3,
+   "records": 2
+  },
+  "o1-a-ms | ms | page | change": {
+   "matches": 3,
+   "records": 2
+  },
+  "o1-b-es | es | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "o1-b-id | id | page | change": {
+   "matches": 3,
+   "records": 2
+  },
+  "o1-b-ms | ms | page | change": {
+   "matches": 3,
+   "records": 2
+  }
+ }
+}
