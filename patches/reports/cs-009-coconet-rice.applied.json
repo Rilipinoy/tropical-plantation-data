@@ -1,0 +1,308 @@
+{
+ "check": [],
+ "errors": [],
+ "left_after": [],
+ "mode": "applied",
+ "patch": "cs-009-coconet-rice",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "legume-green-manure-before-rice-rotation",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "in 17 countries (Yao et al., 2025)."
+   ],
+   "n": 1,
+   "near": "edian gain of 8.8 percent, across 1,483 paired comparisons from 96 publications in 17 countries (Yao et al., 2025). This article works through what that figure assumes, what the research does not",
+   "note": false,
+   "rule": "r1-syn-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-green-manure-before-rice-rotation",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "so the residue has time to break down before the rice goes in."
+   ],
+   "n": 1,
+   "near": "oon rainfall. The legume is terminated and incorporated during land preparation so the residue has time to break down before the rice goes in.</p>\n<p>Two practical cautions. First, incorporation timing matters more than to",
+   "note": false,
+   "rule": "r2r3-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-green-manure-before-rice-rotation",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "di 17 negara (Yao et al., 2025)."
+   ],
+   "n": 1,
+   "near": "edian 8.8 peratus, merentasi 1,483 pasangan perbandingan daripada 96 penerbitan di 17 negara (Yao et al., 2025). Artikel ini menerangkan andaian di sebalik angka itu, perkara yang tidak dijanj",
+   "note": false,
+   "rule": "r1-syn-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-green-manure-before-rice-rotation",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "supaya sisanya sempat terurai sebelum padi ditanam."
+   ],
+   "n": 1,
+   "near": "ripada hujan monsun. Kekacang ditamatkan dan dibenamkan semasa penyediaan tanah supaya sisanya sempat terurai sebelum padi ditanam.</p>\n<p>Dua perkara praktikal yang perlu diberi perhatian. Pertama, masa pembena",
+   "note": false,
+   "rule": "r2r3-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-green-manure-before-rice-rotation",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "di 17 negara (Yao dkk., 2025)."
+   ],
+   "n": 1,
+   "near": "an nilai median 8,8 persen, dari 1.483 pasangan perbandingan dalam 96 publikasi di 17 negara (Yao dkk., 2025). Artikel ini menjelaskan asumsi di balik angka tersebut, apa yang tidak dijanjik",
+   "note": false,
+   "rule": "r1-syn-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-green-manure-before-rice-rotation",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "agar sisa tanamannya sempat terurai sebelum padi ditanam."
+   ],
+   "n": 1,
+   "near": "aan tanah dari hujan monsun. Legum diakhiri dan dibenamkan saat persiapan lahan agar sisa tanamannya sempat terurai sebelum padi ditanam.</p>\n<p>Dua hal praktis yang perlu diperhatikan. Pertama, waktu pembenaman lebih",
+   "note": false,
+   "rule": "r2r3-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-green-manure-before-rice-rotation",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "de 17 países (Yao et al., 2025)."
+   ],
+   "n": 1,
+   "near": "mediana del 8.8 por ciento, en 1,483 comparaciones pareadas de 96 publicaciones de 17 países (Yao et al., 2025). Este artículo analiza lo que supone esa cifra, lo que la investigación no prome",
+   "note": false,
+   "rule": "r1-syn-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-green-manure-before-rice-rotation",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "para que los residuos tengan tiempo de descomponerse antes de que entre el arroz."
+   ],
+   "n": 1,
+   "near": "zón. La leguminosa se termina y se incorpora durante la preparación del terreno para que los residuos tengan tiempo de descomponerse antes de que entre el arroz.</p>\n<p>Dos precauciones prácticas. Primero, el momento de la incorporación impo",
+   "note": false,
+   "rule": "r2r3-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "coconut-fibre-net",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "For our legume seed, the recommended planting method is drill or in holes: sow before layi"
+   ],
+   "n": 1,
+   "near": "il roots take over, so it should go down with a ground cover, never on its own. For our legume seed, the recommended planting method is drill or in holes: sow before laying the net, or into the mesh straight after. Broadcasting does not guarantee good germination, especially where the soil dri",
+   "note": false,
+   "rule": "s4-a-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "coconut-fibre-net",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "For our legume cover crop seed, the recommended planting method is drill or in holes."
+   ],
+   "n": 2,
+   "near": "d and mulch sprayed over it, or the slope can be seeded before the net is laid. For our legume cover crop seed, the recommended planting method is drill or in holes.</p>\n<h3>Can you supply the cover crop seed as well?</h3>\n<p>Yes. Chemiseed supp",
+   "note": false,
+   "rule": "s4-c-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "coconut-fibre-net",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Bagi benih kekacang kami, kaedah penanaman yang disyorkan ialah dalam alur atau lubang: ta"
+   ],
+   "n": 1,
+   "near": "a perlu dipasang bersama tanaman penutup bumi dan tidak digunakan bersendirian. Bagi benih kekacang kami, kaedah penanaman yang disyorkan ialah dalam alur atau lubang: tanam benih sebelum jaring dibentangkan, atau terus ke dalam jaringan selepas itu. Menabur benih tidak menjamin percambahan yang baik, terutamanya jika tanah cepa",
+   "note": false,
+   "rule": "s4-a-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "coconut-fibre-net",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Bagi benih kekacang penutup bumi kami, kaedah penanaman yang disyorkan ialah dalam alur at"
+   ],
+   "n": 2,
+   "near": "n disembur di atasnya, atau benih disemai di cerun sebelum jaring dibentangkan. Bagi benih kekacang penutup bumi kami, kaedah penanaman yang disyorkan ialah dalam alur atau lubang.</p>\n<h3>Bolehkah anda membekalkan benih tanaman penutup bumi juga?</h3>\n<p>Bole",
+   "note": false,
+   "rule": "s4-c-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "coconut-fibre-net",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Untuk benih kacang-kacangan kami, cara tanam yang direkomendasikan adalah dalam alur atau "
+   ],
+   "n": 1,
+   "near": "adi harus dipasang bersama tanaman penutup tanah dan jangan dipasang sendirian. Untuk benih kacang-kacangan kami, cara tanam yang direkomendasikan adalah dalam alur atau lubang tanam: tanam benih sebelum jaring dipasang, atau langsung ke dalam anyaman sesudahnya. Menebar benih tidak menjamin perkecambahan yang baik, terutama bila tanah cepat",
+   "note": false,
+   "rule": "s4-a-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "coconut-fibre-net",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Untuk benih kacang-kacangan penutup tanah kami, cara tanam yang direkomendasikan adalah da"
+   ],
+   "n": 2,
+   "near": " disemprotkan di atasnya, atau benih ditanam di lereng sebelum jaring dipasang. Untuk benih kacang-kacangan penutup tanah kami, cara tanam yang direkomendasikan adalah dalam alur atau lubang tanam.</p>\n<h3>Apakah Anda juga memasok benih tanaman penutup tanah?</h3>\n<p>Ya. Chemi",
+   "note": false,
+   "rule": "s4-c-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "coconut-fibre-net",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Para nuestra semilla de leguminosa, el método de siembra recomendado es en surcos o en hoy"
+   ],
+   "n": 1,
+   "near": "n el relevo, por lo que debe colocarse con una cobertura del suelo, nunca sola. Para nuestra semilla de leguminosa, el método de siembra recomendado es en surcos o en hoyos: siembre antes de colocar la red, o en la malla inmediatamente después. La siembra al voleo no garantiza una buena germinación, sobre todo donde el sue",
+   "note": false,
+   "rule": "s4-a-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "coconut-fibre-net",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Para nuestra semilla de leguminosa de cobertura, el método de siembra recomendado es en su"
+   ],
+   "n": 2,
+   "near": "lla la semilla y el mulch, o se puede sembrar el talud antes de colocar la red. Para nuestra semilla de leguminosa de cobertura, el método de siembra recomendado es en surcos o en hoyos.</p>\n<h3>¿Pueden suministrar también la semilla del cultivo de cobertura?</h3>\n<",
+   "note": false,
+   "rule": "s4-c-es",
+   "type": "product"
+  }
+ ],
+ "saved": 8,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "r1-syn-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r1-syn-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r1-syn-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r1-syn-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2r3-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2r3-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2r3-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "r2r3-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s4-a-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s4-a-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s4-a-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s4-a-ms | ms | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s4-c-en | en | product | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "s4-c-es | es | product | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "s4-c-id | id | product | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "s4-c-ms | ms | product | change": {
+   "matches": 2,
+   "records": 1
+  }
+ }
+}
