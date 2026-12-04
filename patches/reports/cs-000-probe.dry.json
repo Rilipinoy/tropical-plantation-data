@@ -6,101 +6,227 @@
  "rows": [
   {
    "action": "change",
-   "handle": "pueraria-javanica-pj",
+   "handle": "best-cover-crop-oil-palm-southeast-asia",
    "key": "body_html",
    "locale": "en",
    "matched": [
-    "crs-num crs-num--xs\">Up to 250</div>\n    <div class=\"crs-tag\">kg N/ha/yr accumulated in ab"
+    "Up to 250, accumulated in above-ground biomass in one trial under young rubber,"
    ],
    "n": 1,
-   "near": "4-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5z\"></path></svg>\n    <div class=\"crs-num crs-num--xs\">Up to 250</div>\n    <div class=\"crs-tag\">kg N/ha/yr accumulated in aboveground biomass</div>\n    <div class=\"crs-ctx\">Measured in one four-year rubber-intercrop trial",
+   "near": "td>\n<td>10 kg/ha sown alone (Chemiseed recommendation, 2026 catalogue)</td>\n<td>Up to 250, accumulated in above-ground biomass in one trial under young rubber, NE Thailand (Clermont-Dauphin et al. 2016). Not a design value.</td>\n<td>85-93%",
    "note": false,
    "rule": "probe-en",
-   "type": "product"
+   "type": "page"
   },
   {
    "action": "change",
-   "handle": "pueraria-javanica-pj",
+   "handle": "best-cover-crop-oil-palm-southeast-asia",
    "key": "body_html",
    "locale": "ms",
    "matched": [
-    "crs-num crs-num--xs\">Sehingga 250</div>\n    <div class=\"crs-tag\">kg N/ha/tahun terkumpul d"
+    "Sehingga 250, terkumpul dalam biojisim atas tanah dalam satu percubaan di bawah ge"
    ],
    "n": 1,
-   "near": "4-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5z\"></path></svg>\n    <div class=\"crs-num crs-num--xs\">Sehingga 250</div>\n    <div class=\"crs-tag\">kg N/ha/tahun terkumpul dalam biojisim atas tanah</div>\n    <div class=\"crs-ctx\">Diukur dalam satu percubaan tanaman selingan get",
+   "near": "<td>10 kg/ha jika ditanam sendirian (Cadangan Chemiseed, katalog 2026)</td>\n<td>Sehingga 250, terkumpul dalam biojisim atas tanah dalam satu percubaan di bawah getah muda, timur laut Thailand (Clermont-Dauphin et al. 2016). Bukan angka peranc",
    "note": false,
    "rule": "probe-ms",
-   "type": "product"
+   "type": "page"
   },
   {
    "action": "change",
-   "handle": "pueraria-javanica-pj",
+   "handle": "best-cover-crop-oil-palm-southeast-asia",
    "key": "body_html",
    "locale": "id",
    "matched": [
-    "crs-num crs-num--xs\">Hingga 250</div>\n    <div class=\"crs-tag\">kg N/ha/tahun terakumulasi "
+    "Hingga 250, terakumulasi dalam biomassa di atas tanah dalam satu uji lapang di b"
    ],
    "n": 1,
-   "near": "4-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5z\"></path></svg>\n    <div class=\"crs-num crs-num--xs\">Hingga 250</div>\n    <div class=\"crs-tag\">kg N/ha/tahun terakumulasi dalam biomassa di atas tanah</div>\n    <div class=\"crs-ctx\">Diukur dalam satu uji tumpang sari karet selama ",
+   "near": "td>10 kg/ha bila ditanam tunggal (Rekomendasi Chemiseed, katalog 2026)</td>\n<td>Hingga 250, terakumulasi dalam biomassa di atas tanah dalam satu uji lapang di bawah karet muda, timur laut Thailand (Clermont-Dauphin et al. 2016). Bukan angka",
    "note": false,
    "rule": "probe-id",
-   "type": "product"
+   "type": "page"
   },
   {
    "action": "change",
-   "handle": "pueraria-javanica-pj",
+   "handle": "best-cover-crop-oil-palm-southeast-asia",
    "key": "body_html",
    "locale": "es",
    "matched": [
-    "crs-num crs-num--xs\">Hasta 250</div>\n    <div class=\"crs-tag\">kg N/ha/año acumulados en la"
+    "Hasta 250, acumulados en la biomasa aérea en un ensayo bajo caucho joven, nores"
    ],
    "n": 1,
-   "near": "4-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5z\"></path></svg>\n    <div class=\"crs-num crs-num--xs\">Hasta 250</div>\n    <div class=\"crs-tag\">kg N/ha/año acumulados en la biomasa aérea</div>\n    <div class=\"crs-ctx\">Medido en un ensayo de cuatro años con caucho in",
+   "near": "<td>10 kg/ha sembrada sola (recomendación de Chemiseed, catálogo 2026)</td>\n<td>Hasta 250, acumulados en la biomasa aérea en un ensayo bajo caucho joven, noreste de Tailandia (Clermont-Dauphin et al. 2016). No es un valor de diseño.</td>\n<",
    "note": false,
    "rule": "probe-es",
-   "type": "product"
+   "type": "page"
   },
   {
    "action": "change",
-   "handle": "mucuna-bracteata-mb",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
    "key": "body_html",
    "locale": "en",
    "matched": [
-    "crs-num crs-num--sm\">About 100%</div>\n    <div class=\"crs-tag\">Ground cover at 6 months"
+    "Up to 250, accumulated in above-ground biomass in one trial under young rubber,"
    ],
    "n": 1,
-   "near": "></circle><polyline points=\"12 6 12 12 16 14\"></polyline></svg>\n    <div class=\"crs-num crs-num--sm\">About 100%</div>\n    <div class=\"crs-tag\">Ground cover at 6 months</div>\n    <div class=\"crs-ctx\">Mineral soil, 680 seedlings/ha at 1.5 m spacing,",
+   "near": "ne</td>\n</tr>\n<tr>\n<td><strong>Annual N measured (kg N/ha/yr)</strong></td>\n<td>Up to 250, accumulated in above-ground biomass in one trial under young rubber, NE Thailand (Clermont-Dauphin et al. 2016). Not a design value; less under a cl",
    "note": false,
    "rule": "probe-en",
-   "type": "product"
+   "type": "page"
   },
   {
    "action": "change",
-   "handle": "mucuna-bracteata-mb",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
    "key": "body_html",
    "locale": "ms",
    "matched": [
-    "crs-num crs-num--sm\">Kira-kira 100%</div>\n    <div class=\"crs-tag\">Litupan tanah pada 6 bu"
+    "Sehingga 250, terkumpul dalam biojisim atas tanah dalam satu percubaan di bawah ge"
    ],
    "n": 1,
-   "near": "></circle><polyline points=\"12 6 12 12 16 14\"></polyline></svg>\n    <div class=\"crs-num crs-num--sm\">Kira-kira 100%</div>\n    <div class=\"crs-tag\">Litupan tanah pada 6 bulan</div>\n    <div class=\"crs-ctx\">Tanah mineral, 680 anak benih/ha pada jarak 1.5 ",
+   "near": "\n</tr>\n<tr>\n<td><strong>N tahunan yang diukur (kg N/ha/tahun)</strong></td>\n<td>Sehingga 250, terkumpul dalam biojisim atas tanah dalam satu percubaan di bawah getah muda, timur laut Thailand (Clermont-Dauphin et al. 2016). Bukan angka peranc",
    "note": false,
    "rule": "probe-ms",
-   "type": "product"
+   "type": "page"
   },
   {
    "action": "change",
-   "handle": "mucuna-bracteata-mb",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
    "key": "body_html",
    "locale": "id",
    "matched": [
-    "crs-num crs-num--sm\">Sekitar 100%</div>\n    <div class=\"crs-tag\">Penutupan tanah pada umur"
+    "Hingga 250, terakumulasi dalam biomassa di atas tanah dalam satu uji lapang di b"
    ],
    "n": 1,
-   "near": "></circle><polyline points=\"12 6 12 12 16 14\"></polyline></svg>\n    <div class=\"crs-num crs-num--sm\">Sekitar 100%</div>\n    <div class=\"crs-tag\">Penutupan tanah pada umur 6 bulan</div>\n    <div class=\"crs-ctx\">Tanah mineral, 680 bibit/ha dengan jarak 1,5 m, ",
+   "near": "/td>\n</tr>\n<tr>\n<td><strong>N tahunan terukur (kg N/ha/tahun)</strong></td>\n<td>Hingga 250, terakumulasi dalam biomassa di atas tanah dalam satu uji lapang di bawah karet muda, timur laut Thailand (Clermont-Dauphin et al. 2016). Bukan angka",
    "note": false,
    "rule": "probe-id",
-   "type": "product"
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Hasta 250, acumulados en la biomasa aérea en un ensayo bajo caucho joven, nores"
+   ],
+   "n": 1,
+   "near": "sola</td>\n</tr>\n<tr>\n<td><strong>N anual medido (kg N/ha/año)</strong></td>\n<td>Hasta 250, acumulados en la biomasa aérea en un ensayo bajo caucho joven, noreste de Tailandia (Clermont-Dauphin et al. 2016). No es un valor de diseño; menos ",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Up to 250, accumulated in above-ground biomass over four years in one trial und"
+   ],
+   "n": 1,
+   "near": "e tolerance</th>\n</tr></thead>\n<tbody>\n<tr>\n<td>Pueraria javanica (PJ)</td>\n<td>Up to 250, accumulated in above-ground biomass over four years in one trial under young rubber in northeast Thailand (Clermont-Dauphin et al. 2016, <em>Agricul",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Sehingga 250, terkumpul dalam biojisim atas tanah selama empat tahun dalam satu pe"
+   ],
+   "n": 1,
+   "near": "nsi teduhan</th>\n</tr></thead>\n<tbody>\n<tr>\n<td>Pueraria javanica (PJ)</td>\n<td>Sehingga 250, terkumpul dalam biojisim atas tanah selama empat tahun dalam satu percubaan di bawah getah muda di timur laut Thailand (Clermont-Dauphin et al. 2016",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Hingga 250, terakumulasi dalam biomassa di atas tanah selama empat tahun dalam s"
+   ],
+   "n": 1,
+   "near": "nsi naungan</th>\n</tr></thead>\n<tbody>\n<tr>\n<td>Pueraria javanica (PJ)</td>\n<td>Hingga 250, terakumulasi dalam biomassa di atas tanah selama empat tahun dalam satu uji lapang di bawah karet muda di timur laut Thailand (Clermont-Dauphin et a",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Hasta 250, acumulados en la biomasa aérea durante cuatro años en un ensayo bajo"
+   ],
+   "n": 1,
+   "near": "a la sombra</th>\n</tr></thead>\n<tbody>\n<tr>\n<td>Pueraria javanica (PJ)</td>\n<td>Hasta 250, acumulados en la biomasa aérea durante cuatro años en un ensayo bajo caucho joven en el noreste de Tailandia (Clermont-Dauphin et al. 2016, <em>Agri",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Up to 250, accumulated in above-ground biomass in one trial under young rubber "
+   ],
+   "n": 1,
+   "near": " it is not broadcast.</td>\n</tr>\n      <tr>\n<td>Pueraria javanica (PJ)</td>\n<td>Up to 250, accumulated in above-ground biomass in one trial under young rubber in northeast Thailand; less under a closing canopy or on drought-prone ground</t",
+   "note": false,
+   "rule": "probe-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Sehingga 250, terkumpul dalam biojisim atas tanah dalam satu percubaan di bawah ge"
+   ],
+   "n": 1,
+   "near": "an; MB tidak ditabur.</td>\n</tr>\n      <tr>\n<td>Pueraria javanica (PJ)</td>\n<td>Sehingga 250, terkumpul dalam biojisim atas tanah dalam satu percubaan di bawah getah muda di timur laut Thailand; lebih rendah di bawah kanopi yang semakin tertu",
+   "note": false,
+   "rule": "probe-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Hingga 250, terakumulasi dalam biomassa di atas tanah dalam satu uji lapang di b"
+   ],
+   "n": 1,
+   "near": "an; MB tidak disebar.</td>\n</tr>\n      <tr>\n<td>Pueraria javanica (PJ)</td>\n<td>Hingga 250, terakumulasi dalam biomassa di atas tanah dalam satu uji lapang di bawah karet muda di timur laut Thailand; lebih rendah di bawah kanopi yang mulai ",
+   "note": false,
+   "rule": "probe-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Hasta 250, acumulados en la biomasa aérea en un ensayo bajo caucho joven en el "
+   ],
+   "n": 1,
+   "near": " se siembra al voleo.</td>\n</tr>\n      <tr>\n<td>Pueraria javanica (PJ)</td>\n<td>Hasta 250, acumulados en la biomasa aérea en un ensayo bajo caucho joven en el noreste de Tailandia; menos bajo un dosel que se cierra o en terrenos propensos ",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
   }
  ],
  "saved": 0,
@@ -113,21 +239,21 @@
  "skipped": [],
  "store": "chemiseed",
  "tally": {
-  "probe-en | en | product | change": {
-   "matches": 2,
-   "records": 2
+  "probe-en | en | page | change": {
+   "matches": 4,
+   "records": 4
   },
-  "probe-es | es | product | change": {
-   "matches": 1,
-   "records": 1
+  "probe-es | es | page | change": {
+   "matches": 4,
+   "records": 4
   },
-  "probe-id | id | product | change": {
-   "matches": 2,
-   "records": 2
+  "probe-id | id | page | change": {
+   "matches": 4,
+   "records": 4
   },
-  "probe-ms | ms | product | change": {
-   "matches": 2,
-   "records": 2
+  "probe-ms | ms | page | change": {
+   "matches": 4,
+   "records": 4
   }
  }
 }
