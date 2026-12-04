@@ -1,6 +1,6 @@
 {
  "store": "chemiseed",
- "active": false,
+ "active": true,
  "apply": false,
  "languages": [
   "ms",
@@ -11,51 +11,50 @@
   {
    "id": "probe-en",
    "locale": "en",
-   "find": ".{200}15[.,]7 (?:percent|peratus|persen|por ciento).{260}",
+   "find": ".{300}(?:canopies close|kanopi bertaut|kanopi menutup|doseles se cierran).{420}",
    "put": "\\g<0>",
    "types": [
     "article"
    ],
    "handles": [
-    "legume-green-manure-before-rice-rotation"
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
    ]
   },
   {
    "id": "probe-ms",
    "locale": "ms",
-   "find": ".{200}15[.,]7 (?:percent|peratus|persen|por ciento).{260}",
+   "find": ".{300}(?:canopies close|kanopi bertaut|kanopi menutup|doseles se cierran).{420}",
    "put": "\\g<0>",
    "types": [
     "article"
    ],
    "handles": [
-    "legume-green-manure-before-rice-rotation"
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
    ]
   },
   {
    "id": "probe-id",
    "locale": "id",
-   "find": ".{200}15[.,]7 (?:percent|peratus|persen|por ciento).{260}",
+   "find": ".{300}(?:canopies close|kanopi bertaut|kanopi menutup|doseles se cierran).{420}",
    "put": "\\g<0>",
    "types": [
     "article"
    ],
    "handles": [
-    "legume-green-manure-before-rice-rotation"
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
    ]
   },
   {
    "id": "probe-es",
    "locale": "es",
-   "find": ".{200}15[.,]7 (?:percent|peratus|persen|por ciento).{260}",
+   "find": ".{300}(?:canopies close|kanopi bertaut|kanopi menutup|doseles se cierran).{420}",
    "put": "\\g<0>",
    "types": [
     "article"
    ],
    "handles": [
-    "legume-green-manure-before-rice-rotation"
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
    ]
   }
- ],
- "status": "Applied on Chemiseed (en, ms, id, es) on 4 Dec 2026 UTC; switched off."
+ ]
 }
