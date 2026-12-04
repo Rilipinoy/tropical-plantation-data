@@ -1,0 +1,644 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "fil",
+  "es",
+  "id"
+ ],
+ "rules": [
+  {
+   "id": "e4-three-en",
+   "locale": "en",
+   "find": ",\\s+and\\s+PJ\\s+performs\\s+adequately\\s+under\\s+moderate\\s+shade\\.",
+   "put": "; PJ's shade tolerance is low to moderate, so it may thin or decline as the canopy closes.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ]
+  },
+  {
+   "id": "e4-three-fil",
+   "locale": "fil",
+   "find": ",\\s+at\\s+sapat\\s+ang\\s+pagganap\\s+ng\\s+PJ\\s+sa\\s+ilalim\\s+ng\\s+katamtamang\\s+lilim\\.",
+   "put": "; mababa hanggang katamtaman ang tolerance ng PJ sa lilim, kaya maaari itong numipis o humina habang nagsasara ang canopy.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ]
+  },
+  {
+   "id": "e4-three-es",
+   "locale": "es",
+   "find": ",\\s+y\\s+PJ\\s+se\\s+desempeña\\s+de\\s+forma\\s+aceptable\\s+bajo\\s+sombra\\s+moderada\\.",
+   "put": "; la tolerancia de PJ a la sombra es de baja a moderada, por lo que puede ralearse o decaer a medida que el dosel se cierra.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ]
+  },
+  {
+   "id": "e4-three-id",
+   "locale": "id",
+   "find": ",\\s+dan\\s+PJ\\s+tumbuh\\s+cukup\\s+baik\\s+di\\s+bawah\\s+naungan\\s+sedang\\.",
+   "put": "; ketahanan PJ terhadap naungan rendah hingga sedang, sehingga dapat menipis atau menurun seiring tajuk menutup.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ]
+  },
+  {
+   "id": "c3-cogon-en",
+   "locale": "en",
+   "find": "PJ\\s+fills\\s+the\\s+gaps\\s+and\\s+carries\\s+longer\\-term\\s+cover\\s+as\\s+the\\s+crop\\s+canopy\\s+closes\\s+and\\s+MB\\s+naturally\\s+thins\\.",
+   "put": "PJ fills the gaps while the canopy is open. As the canopy closes PJ thins out first and MB holds on longer; more shade-persistent species such as Centro and CC can be used as successor covers.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "control-cogon-grass-imperata-cover-crops"
+   ]
+  },
+  {
+   "id": "c3-cogon-fil",
+   "locale": "fil",
+   "find": "Pinupunan\\s+ng\\s+PJ\\s+ang\\s+mga\\s+puwang\\s+at\\s+nagdadala\\s+ng\\s+mas\\s+pangmatagalang\\s+takip\\s+habang\\s+nagsasara\\s+ang\\s+canopy\\s+ng\\s+pananim\\s+at\\s+natural\\s+na\\s+numinipis\\s+ang\\s+MB\\.",
+   "put": "Pinupunan ng PJ ang mga puwang habang bukas pa ang canopy. Habang nagsasara ang canopy, unang numinipis ang PJ at mas tumatagal ang MB; maaaring gamitin bilang kahaliling takip ang mga species na mas matiisin sa lilim tulad ng Centro at CC.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "control-cogon-grass-imperata-cover-crops"
+   ]
+  },
+  {
+   "id": "c3-cogon-es",
+   "locale": "es",
+   "find": "PJ\\s+llena\\s+los\\s+vacíos\\s+y\\s+sostiene\\s+la\\s+cobertura\\s+a\\s+más\\s+largo\\s+plazo\\s+a\\s+medida\\s+que\\s+el\\s+dosel\\s+del\\s+cultivo\\s+se\\s+cierra\\s+y\\s+MB\\s+ralea\\s+de\\s+forma\\s+natural\\.",
+   "put": "PJ llena los vacíos mientras el dosel está abierto. A medida que el dosel se cierra, PJ se ralea primero y MB se mantiene más tiempo; especies más persistentes a la sombra, como Centro y CC, pueden usarse como coberturas sucesoras.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "control-cogon-grass-imperata-cover-crops"
+   ]
+  },
+  {
+   "id": "c3-cogon-id",
+   "locale": "id",
+   "find": "PJ\\s+mengisi\\s+celah\\s+dan\\s+menjaga\\s+penutupan\\s+jangka\\s+lebih\\s+panjang\\s+ketika\\s+tajuk\\s+tanaman\\s+menutup\\s+dan\\s+MB\\s+menipis\\s+secara\\s+alami\\.",
+   "put": "PJ mengisi celah selama tajuk masih terbuka. Seiring tajuk menutup, PJ menipis lebih dahulu dan MB bertahan lebih lama; spesies yang lebih tahan naungan seperti Centro dan CC dapat dipakai sebagai penutup tanah pengganti.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "control-cogon-grass-imperata-cover-crops"
+   ]
+  },
+  {
+   "id": "e8-op-a-en",
+   "locale": "en",
+   "find": "From\\s+around\\s+year\\s+4\\s+onward,\\s+MB\\s+and\\s+PJ\\s+thin\\s+out\\s+under\\s+shade\\.",
+   "put": "PJ dies off about 3 to 4 years after planting under plantation conditions (PROSEA 11). MB can persist under maturing and mature palms, though its biomass falls under canopy shade (Chiu and Bisad Madsun 2006, The Planter 82(961): 247-254).",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-oil-palm"
+   ]
+  },
+  {
+   "id": "e8-op-a-fil",
+   "locale": "fil",
+   "find": "Mula\\s+mga\\s+taon\\s+4\\s+pataas,\\s+numinipis\\s+ang\\s+MB\\s+at\\s+PJ\\s+sa\\s+ilalim\\s+ng\\s+lilim\\.",
+   "put": "Namamatay ang PJ mga 3 hanggang 4 na taon matapos itanim sa mga kondisyon ng plantasyon (PROSEA 11). Maaaring manatili ang MB sa ilalim ng nagma-mature at mature na palma, bagaman bumababa ang biomass nito sa lilim ng canopy (Chiu at Bisad Madsun 2006, The Planter 82(961): 247-254).",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-oil-palm"
+   ]
+  },
+  {
+   "id": "e8-op-a-es",
+   "locale": "es",
+   "find": "A\\s+partir\\s+del\\s+año\\s+4\\s+aproximadamente,\\s+MB\\s+y\\s+PJ\\s+pierden\\s+densidad\\s+bajo\\s+sombra\\.",
+   "put": "PJ muere unos 3 a 4 años después de la siembra en condiciones de plantación (PROSEA 11). MB puede persistir bajo palmas en maduración y maduras, aunque su biomasa disminuye bajo la sombra del dosel (Chiu y Bisad Madsun 2006, The Planter 82(961): 247-254).",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-oil-palm"
+   ]
+  },
+  {
+   "id": "e8-op-a-id",
+   "locale": "id",
+   "find": "Mulai\\s+sekitar\\s+tahun\\s+4,\\s+MB\\s+dan\\s+PJ\\s+menipis\\s+di\\s+bawah\\s+naungan\\.",
+   "put": "PJ mati sekitar 3 sampai 4 tahun setelah tanam dalam kondisi perkebunan (PROSEA 11). MB dapat bertahan di bawah kelapa sawit yang menuju dewasa dan dewasa, meskipun biomassanya menurun di bawah naungan tajuk (Chiu dan Bisad Madsun 2006, The Planter 82(961): 247-254).",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-oil-palm"
+   ]
+  },
+  {
+   "id": "e1-op-b-en",
+   "locale": "en",
+   "find": "Fast\\-establishing\\s+companion\\s+to\\s+MB\\s+during\\s+the\\s+immature\\s+phase;\\s+provides\\s+rapid\\s+weed\\s+suppression\\s+while\\s+the\\s+MB\\s+cover\\s+extends\\.",
+   "put": "Companion to MB during the immature phase; vigorous once established, it adds weed suppression while the MB cover extends.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-oil-palm"
+   ]
+  },
+  {
+   "id": "e1-op-b-fil",
+   "locale": "fil",
+   "find": "Mabilis\\s+maitatag\\s+na\\s+kasama\\s+ng\\s+MB\\s+sa\\s+immature\\s+phase;\\s+mabilis\\s+nitong\\s+pinipigilan\\s+ang\\s+mga\\s+damo\\s+habang\\s+lumalawak\\s+ang\\s+MB\\.",
+   "put": "Kasama ng MB sa immature phase; masigla kapag naitatag na, at nakatutulong itong pigilan ang mga damo habang lumalawak ang MB.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-oil-palm"
+   ]
+  },
+  {
+   "id": "e1-op-b-es",
+   "locale": "es",
+   "find": "Compañera\\s+de\\s+establecimiento\\s+rápido\\s+de\\s+MB\\s+durante\\s+la\\s+fase\\s+inmadura;\\s+ofrece\\s+una\\s+supresión\\s+rápida\\s+de\\s+malezas\\s+mientras\\s+la\\s+cobertura\\s+de\\s+MB\\s+se\\s+extiende\\.",
+   "put": "Compañera de MB durante la fase inmadura; vigorosa una vez establecida, ayuda a suprimir malezas mientras la cobertura de MB se extiende.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-oil-palm"
+   ]
+  },
+  {
+   "id": "e1-op-b-id",
+   "locale": "id",
+   "find": "Pendamping\\s+MB\\s+yang\\s+cepat\\s+mapan\\s+selama\\s+fase\\s+belum\\s+menghasilkan;\\s+memberikan\\s+penekanan\\s+gulma\\s+yang\\s+cepat\\s+sementara\\s+penutup\\s+MB\\s+meluas\\.",
+   "put": "Pendamping MB selama fase belum menghasilkan; tumbuh kuat setelah mapan dan membantu menekan gulma sementara penutup MB meluas.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-oil-palm"
+   ]
+  },
+  {
+   "id": "q3-estab-en",
+   "locale": "en",
+   "find": "Calopogonium\\s+mucunoides\\s+\\(CM\\)\\s+and\\s+Mucuna\\s+bracteata\\s+\\(MB\\)\\s+both\\s+require\\s+significant\\s+light\\s+to\\s+establish\\s+and\\s+will\\s+thin\\s+out\\s+and\\s+die\\s+under\\s+heavy\\s+shade\\.",
+   "put": "Calopogonium mucunoides (CM) requires significant light to establish and will thin out and die under heavy shade. Mucuna bracteata (MB) tolerates shade through canopy maturation, but its biomass falls under heavy, fully closed canopies.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-establishment-problems-philippines-diagnosis-solutions"
+   ]
+  },
+  {
+   "id": "q3-estab-fil",
+   "locale": "fil",
+   "find": "Ang\\s+Calopogonium\\s+mucunoides\\s+\\(CM\\)\\s+at\\s+Mucuna\\s+bracteata\\s+\\(MB\\)\\s+ay\\s+parehong\\s+nangangailangan\\s+ng\\s+sapat\\s+na\\s+liwanag\\s+upang\\s+maitatag\\s+at\\s+manipis\\s+at\\s+mamamatay\\s+sa\\s+ilalim\\s+ng\\s+matinding\\s+lilim\\.",
+   "put": "Ang Calopogonium mucunoides (CM) ay nangangailangan ng sapat na liwanag upang maitatag at numinipis at namamatay sa ilalim ng matinding lilim. Natitiis ng Mucuna bracteata (MB) ang lilim habang nagma-mature ang canopy, ngunit bumababa ang biomass nito sa ilalim ng makapal at ganap na saradong canopy.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-establishment-problems-philippines-diagnosis-solutions"
+   ]
+  },
+  {
+   "id": "q3-estab-es",
+   "locale": "es",
+   "find": "Calopogonium\\s+mucunoides\\s+\\(CM\\)\\s+y\\s+Mucuna\\s+bracteata\\s+\\(MB\\)\\s+requieren\\s+mucha\\s+luz\\s+para\\s+establecerse,\\s+y\\s+se\\s+ralean\\s+y\\s+mueren\\s+bajo\\s+sombra\\s+densa\\.",
+   "put": "Calopogonium mucunoides (CM) requiere mucha luz para establecerse, y se ralea y muere bajo sombra densa. Mucuna bracteata (MB) tolera la sombra durante la maduración del dosel, pero su biomasa disminuye bajo doseles densos y completamente cerrados.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-establishment-problems-philippines-diagnosis-solutions"
+   ]
+  },
+  {
+   "id": "q3-estab-id",
+   "locale": "id",
+   "find": "Calopogonium\\s+mucunoides\\s+\\(CM\\)\\s+dan\\s+Mucuna\\s+bracteata\\s+\\(MB\\)\\s+sama\\-sama\\s+memerlukan\\s+banyak\\s+cahaya\\s+untuk\\s+mapan\\s+dan\\s+akan\\s+menipis\\s+lalu\\s+mati\\s+di\\s+bawah\\s+naungan\\s+berat\\.",
+   "put": "Calopogonium mucunoides (CM) memerlukan banyak cahaya untuk mapan dan akan menipis lalu mati di bawah naungan berat. Mucuna bracteata (MB) tahan naungan selama tajuk berkembang, tetapi biomassanya menurun di bawah tajuk yang rapat dan tertutup penuh.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-establishment-problems-philippines-diagnosis-solutions"
+   ]
+  },
+  {
+   "id": "e4-pjg-en",
+   "locale": "en",
+   "find": "PJ\\s+ranks\\s+highly\\s+for\\s+shade\\s+tolerance,\\s+but\\s+under\\s+heavier\\s+shade\\s+it\\s+gives\\s+way",
+   "put": "PJ's shade tolerance is low to moderate, and under heavier shade it gives way",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-planting-guide-philippines"
+   ]
+  },
+  {
+   "id": "e4-pjg-fil",
+   "locale": "fil",
+   "find": "mataas\\s+ang\\s+ranggo\\s+ng\\s+PJ\\s+sa\\s+pagtitiis\\s+sa\\s+lilim,\\s+ngunit\\s+sa\\s+mas\\s+mabigat\\s+na\\s+lilim\\s+ay\\s+napapalitan",
+   "put": "mababa hanggang katamtaman ang tolerance ng PJ sa lilim, at sa mas mabigat na lilim ay napapalitan",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-planting-guide-philippines"
+   ]
+  },
+  {
+   "id": "e4-pjg-es",
+   "locale": "es",
+   "find": "PJ\\s+ocupa\\s+un\\s+lugar\\s+alto\\s+en\\s+tolerancia\\s+a\\s+la\\s+sombra,\\s+pero\\s+bajo\\s+sombra\\s+más\\s+densa\\s+cede",
+   "put": "la tolerancia de PJ a la sombra es de baja a moderada, y bajo sombra más densa cede",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-planting-guide-philippines"
+   ]
+  },
+  {
+   "id": "e4-pjg-id",
+   "locale": "id",
+   "find": "PJ\\s+berperingkat\\s+tinggi\\s+dalam\\s+ketahanan\\s+naungan,\\s+tetapi\\s+di\\s+bawah\\s+naungan\\s+yang\\s+lebih\\s+berat\\s+PJ\\s+tergeser",
+   "put": "ketahanan PJ terhadap naungan rendah hingga sedang, dan di bawah naungan yang lebih berat PJ tergeser",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-planting-guide-philippines"
+   ]
+  },
+  {
+   "id": "c3-101-en",
+   "locale": "en",
+   "find": "PJ\\s+thrives\\s+in\\s+the\\s+Philippine\\s+climate\\s+and\\s+tolerates\\s+moderate\\s+shade,\\s+making\\s+it\\s+well\\-suited\\s+for\\s+interrow\\s+planting\\s+in\\s+mature\\s+plantations\\.",
+   "put": "PJ thrives in the Philippine climate and provides effective pioneer ground cover under open to moderately shaded conditions, but may thin or decline as the canopy closes. More shade-persistent species such as Centro and CC can be used as successor covers.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crops-101-tropical-plantations-philippines"
+   ]
+  },
+  {
+   "id": "c3-101-fil",
+   "locale": "fil",
+   "find": "Umuunlad\\s+ang\\s+PJ\\s+sa\\s+klima\\s+ng\\s+Pilipinas\\s+at\\s+nakatatagal\\s+sa\\s+katamtamang\\s+lilim,\\s+na\\s+angkop\\s+para\\s+sa\\s+pagtatanim\\s+sa\\s+pagitan\\s+ng\\s+mga\\s+hilera\\s+sa\\s+mga\\s+lumang\\s+plantasyon\\.",
+   "put": "Umuunlad ang PJ sa klima ng Pilipinas at nagbibigay ng mabisang pioneer na takip sa lupa sa bukas hanggang katamtamang malilim na kondisyon, ngunit maaari itong numipis o humina habang nagsasara ang canopy. Maaaring gamitin bilang kahaliling takip ang mga species na mas matiisin sa lilim tulad ng Centro at CC.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crops-101-tropical-plantations-philippines"
+   ]
+  },
+  {
+   "id": "c3-101-es",
+   "locale": "es",
+   "find": "PJ\\s+prospera\\s+en\\s+el\\s+clima\\s+filipino\\s+y\\s+tolera\\s+una\\s+sombra\\s+moderada,\\s+lo\\s+que\\s+la\\s+hace\\s+adecuada\\s+para\\s+la\\s+siembra\\s+en\\s+las\\s+entrelíneas\\s+de\\s+plantaciones\\s+maduras\\.",
+   "put": "PJ prospera en el clima filipino y ofrece una cobertura pionera eficaz en condiciones abiertas a moderadamente sombreadas, pero puede ralearse o decaer a medida que el dosel se cierra. Especies más persistentes a la sombra, como Centro y CC, pueden usarse como coberturas sucesoras.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crops-101-tropical-plantations-philippines"
+   ]
+  },
+  {
+   "id": "c3-101-id",
+   "locale": "id",
+   "find": "PJ\\s+tumbuh\\s+subur\\s+di\\s+iklim\\s+Filipina\\s+dan\\s+tahan\\s+naungan\\s+sedang,\\s+sehingga\\s+sesuai\\s+untuk\\s+ditanam\\s+di\\s+gawangan\\s+perkebunan\\s+dewasa\\.",
+   "put": "PJ tumbuh subur di iklim Filipina dan memberikan penutup tanah perintis yang efektif pada kondisi terbuka hingga ternaungi sedang, tetapi dapat menipis atau menurun seiring tajuk menutup. Spesies yang lebih tahan naungan seperti Centro dan CC dapat dipakai sebagai penutup tanah pengganti.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crops-101-tropical-plantations-philippines"
+   ]
+  },
+  {
+   "id": "e2-exp-en",
+   "locale": "en",
+   "find": "PJ\\s+delivers\\s+long\\-term\\s+nitrogen\\s+fixation\\s+and\\s+slope\\s+stabilization,",
+   "put": "PJ delivers nitrogen fixation and slope cover while the canopy is open,",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-expansion-mindanao-soil-management-success"
+   ]
+  },
+  {
+   "id": "e2-exp-fil",
+   "locale": "fil",
+   "find": "naghahatid\\s+ang\\s+PJ\\s+ng\\s+pangmatagalang\\s+pag\\-fix\\s+ng\\s+nitrogen\\s+at\\s+pagpapatatag\\s+ng\\s+dalisdis,",
+   "put": "naghahatid ang PJ ng pag-fix ng nitrogen at takip sa dalisdis habang bukas ang canopy,",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-expansion-mindanao-soil-management-success"
+   ]
+  },
+  {
+   "id": "e2-exp-es",
+   "locale": "es",
+   "find": "PJ\\s+aporta\\s+fijación\\s+de\\s+nitrógeno\\s+a\\s+largo\\s+plazo\\s+y\\s+estabilización\\s+de\\s+pendientes,",
+   "put": "PJ aporta fijación de nitrógeno y cobertura de pendientes mientras el dosel está abierto,",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-expansion-mindanao-soil-management-success"
+   ]
+  },
+  {
+   "id": "e2-exp-id",
+   "locale": "id",
+   "find": "PJ\\s+memberikan\\s+penambatan\\s+nitrogen\\s+jangka\\s+panjang\\s+dan\\s+stabilisasi\\s+lereng,",
+   "put": "PJ memberikan penambatan nitrogen dan penutupan lereng selama tajuk masih terbuka,",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-expansion-mindanao-soil-management-success"
+   ]
+  },
+  {
+   "id": "q1-op27-en",
+   "locale": "en",
+   "find": "and\\s+CM\\s+or\\s+CP\\s+for\\s+wetter\\s+or\\s+shadier\\s+patches\\.",
+   "put": "CM for wetter patches, and CP or CC for shadier ones.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ]
+  },
+  {
+   "id": "q1-op27-fil",
+   "locale": "fil",
+   "find": "at\\s+CM\\s+o\\s+CP\\s+para\\s+sa\\s+mas\\s+basa\\s+o\\s+mas\\s+malilim\\s+na\\s+bahagi\\.",
+   "put": "CM para sa mas basang bahagi, at CP o CC para sa mas malilim na bahagi.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ]
+  },
+  {
+   "id": "q1-op27-es",
+   "locale": "es",
+   "find": "y\\s+CM\\s+o\\s+CP\\s+para\\s+los\\s+sectores\\s+más\\s+húmedos\\s+o\\s+más\\s+sombreados\\.",
+   "put": "CM para los sectores más húmedos, y CP o CC para los más sombreados.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ]
+  },
+  {
+   "id": "q1-op27-id",
+   "locale": "id",
+   "find": "dan\\s+CM\\s+atau\\s+CP\\s+untuk\\s+bagian\\s+yang\\s+lebih\\s+basah\\s+atau\\s+lebih\\s+ternaungi\\.",
+   "put": "CM untuk bagian yang lebih basah, dan CP atau CC untuk bagian yang lebih ternaungi.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ]
+  },
+  {
+   "id": "q2-buy-en",
+   "locale": "en",
+   "find": "(deep\\-rooting,\\s+drought\\-tolerant)(?!\\s+once)",
+   "put": "\\g<1> once established",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "buy-kudzu-seeds"
+   ]
+  },
+  {
+   "id": "q2-buy-fil",
+   "locale": "fil",
+   "find": "(malalim\\s+ang\\s+ugat,\\s+drought\\-tolerant)(?!\\s+kapag)",
+   "put": "\\g<1> kapag naitatag na",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "buy-kudzu-seeds"
+   ]
+  },
+  {
+   "id": "q2-buy-es",
+   "locale": "es",
+   "find": "(de\\s+enraizamiento\\s+profundo,\\s+tolerante\\s+a\\s+la\\s+sequía)(?!\\s+una)",
+   "put": "\\g<1> una vez establecida",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "buy-kudzu-seeds"
+   ]
+  },
+  {
+   "id": "q2-buy-id",
+   "locale": "id",
+   "find": "(berakar\\s+dalam,\\s+tahan\\s+kekeringan)(?!\\s+setelah)",
+   "put": "\\g<1> setelah mapan",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "buy-kudzu-seeds"
+   ]
+  },
+  {
+   "id": "q2-five-en",
+   "locale": "en",
+   "find": "drought\\s+tolerance\\s+once\\s+established([\\s\\S]{0,160}?2017[^.;]{0,12}\\))\\.",
+   "put": "drought tolerance once established\\g<1>; young seedlings need adequate moisture during establishment.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-mb-pj-cm-cp-cc"
+   ]
+  },
+  {
+   "id": "q2-five-fil",
+   "locale": "fil",
+   "find": "sa\\s+tagtuyot\\s+kapag\\s+naitatag\\s+na([\\s\\S]{0,160}?2017[^.;]{0,12}\\))\\.",
+   "put": "sa tagtuyot kapag naitatag na\\g<1>; kailangan ng mga batang punla ng sapat na halumigmig habang nagtatatag.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-mb-pj-cm-cp-cc"
+   ]
+  },
+  {
+   "id": "q2-five-es",
+   "locale": "es",
+   "find": "mejor\\s+documentada\\s+una\\s+vez\\s+establecida([\\s\\S]{0,160}?2017[^.;]{0,12}\\))\\.",
+   "put": "mejor documentada una vez establecida\\g<1>; las plántulas jóvenes necesitan humedad suficiente durante el establecimiento.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-mb-pj-cm-cp-cc"
+   ]
+  },
+  {
+   "id": "q2-five-id",
+   "locale": "id",
+   "find": "terdokumentasi\\s+setelah\\s+mapan([\\s\\S]{0,160}?2017[^.;]{0,12}\\))\\.",
+   "put": "terdokumentasi setelah mapan\\g<1>; bibit muda memerlukan kelengasan yang cukup selama pemapanan.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-mb-pj-cm-cp-cc"
+   ]
+  },
+  {
+   "id": "e1-pj-intro-en",
+   "locale": "en",
+   "find": "is\\s+a\\s+fast\\-growing\\s+tropical\\s+legume\\s+cover\\s+crop",
+   "put": "is a tropical legume cover crop",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "e1-pj-intro-fil",
+   "locale": "fil",
+   "find": "ay\\s+isang\\s+mabilis\\s+lumaking\\s+tropikal\\s+na\\s+legume\\s+cover\\s+crop",
+   "put": "ay isang tropikal na legume cover crop",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "e1-pj-intro-es",
+   "locale": "es",
+   "find": "es\\s+una\\s+leguminosa\\s+de\\s+cobertura\\s+tropical\\s+de\\s+crecimiento\\s+rápido\\s+para",
+   "put": "es una leguminosa de cobertura tropical para",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "e1-pj-intro-id",
+   "locale": "id",
+   "find": "adalah\\s+kacangan\\s+penutup\\s+tanah\\s+tropis\\s+yang\\s+cepat\\s+tumbuh\\s+untuk",
+   "put": "adalah kacangan penutup tanah tropis untuk",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "n1-bold-en",
+   "locale": "en",
+   "find": "up\\s+to\\s+(<(?:strong|b|em)>\\s*)250",
+   "put": "approximately \\g<1>250",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ]
+  },
+  {
+   "id": "n1-bold-fil",
+   "locale": "fil",
+   "find": "hanggang\\s+(<(?:strong|b|em)>\\s*)250",
+   "put": "humigit-kumulang \\g<1>250",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ]
+  },
+  {
+   "id": "n1-bold-es",
+   "locale": "es",
+   "find": "hasta\\s+(<(?:strong|b|em)>\\s*)250",
+   "put": "aproximadamente \\g<1>250",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ]
+  },
+  {
+   "id": "n1-bold-id",
+   "locale": "id",
+   "find": "hingga\\s+(<(?:strong|b|em)>\\s*)250",
+   "put": "sekitar \\g<1>250",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ]
+  }
+ ]
+}
