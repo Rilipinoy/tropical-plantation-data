@@ -542,10 +542,24 @@
    "key": "body_html",
    "locale": "en",
    "matched": [
+    "<strong>The shade-tolerant one.</strong> This is why MB is used under maturing oil palm. B"
+   ],
+   "n": 1,
+   "near": "e planting rows.</td>\n</tr>\n<tr>\n<td><strong>Shade tolerance</strong></td>\n<td>\n<strong>The shade-tolerant one.</strong> This is why MB is used under maturing oil palm. Biomass falls under full canopy closure.</td>\n<td>Moderate while the canopy is open. PJ thins as the canopy closes, so a",
+   "note": false,
+   "rule": "q3-vs1-mbs-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
     "Moderate while the canopy is open. PJ thins"
    ],
    "n": 1,
-   "near": "used under maturing oil palm. Biomass falls under full canopy closure.</td>\n<td>Moderate while the canopy is open. PJ thins as the canopy closes, so a shade-persistent successor (CP or CC) should be esta",
+   "near": "sed canopies.</strong> This is why MB is used under maturing oil palm.</td>\n<td>Moderate while the canopy is open. PJ thins as the canopy closes, so a shade-persistent successor (CP or CC) should be esta",
    "note": false,
    "rule": "e4-vs1-pjs-en",
    "type": "page"
@@ -584,10 +598,24 @@
    "key": "body_html",
    "locale": "ms",
    "matched": [
+    "<strong>Spesies yang tahan teduhan.</strong> Sebab itulah MB digunakan di bawah kelapa saw"
+   ],
+   "n": 1,
+   "near": "risan tanaman.</td>\n</tr>\n<tr>\n<td><strong>Toleransi teduhan</strong></td>\n<td>\n<strong>Spesies yang tahan teduhan.</strong> Sebab itulah MB digunakan di bawah kelapa sawit yang semakin matang. Biojisim berkurangan apabila kanopi tertutup sepenuhnya.</td>\n<td>Sederhana semasa kanopi masih terbuka. PJ menipis apabila kanopi tertu",
+   "note": false,
+   "rule": "q3-vs1-mbs-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
     "Sederhana semasa kanopi masih terbuka. PJ menipis"
    ],
    "n": 1,
-   "near": "makin matang. Biojisim berkurangan apabila kanopi tertutup sepenuhnya.</td>\n<td>Sederhana semasa kanopi masih terbuka. PJ menipis apabila kanopi tertutup, jadi spesies pengganti yang tahan teduhan (CP atau CC)",
+   "near": "> Sebab itulah MB digunakan di bawah kelapa sawit yang semakin matang.</td>\n<td>Sederhana semasa kanopi masih terbuka. PJ menipis apabila kanopi tertutup, jadi spesies pengganti yang tahan teduhan (CP atau CC)",
    "note": false,
    "rule": "e4-vs1-pjs-ms",
    "type": "page"
@@ -626,10 +654,24 @@
    "key": "body_html",
    "locale": "id",
    "matched": [
+    "<strong>Spesies yang toleran naungan.</strong> Inilah sebabnya MB digunakan di bawah kelap"
+   ],
+   "n": 1,
+   "near": "risan tanaman.</td>\n</tr>\n<tr>\n<td><strong>Toleransi naungan</strong></td>\n<td>\n<strong>Spesies yang toleran naungan.</strong> Inilah sebabnya MB digunakan di bawah kelapa sawit yang makin dewasa. Biomassa menurun saat kanopi tertutup penuh.</td>\n<td>Sedang selama kanopi masih terbuka. PJ menipis saat kanopi menutup, se",
+   "note": false,
+   "rule": "q3-vs1-mbs-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
     "Sedang selama kanopi masih terbuka. PJ menipis"
    ],
    "n": 1,
-   "near": " sawit yang makin dewasa. Biomassa menurun saat kanopi tertutup penuh.</td>\n<td>Sedang selama kanopi masih terbuka. PJ menipis saat kanopi menutup, sehingga spesies pengganti yang tahan naungan (CP atau CC)",
+   "near": " Inilah sebabnya MB digunakan di bawah kelapa sawit yang makin dewasa.</td>\n<td>Sedang selama kanopi masih terbuka. PJ menipis saat kanopi menutup, sehingga spesies pengganti yang tahan naungan (CP atau CC)",
    "note": false,
    "rule": "e4-vs1-pjs-id",
    "type": "page"
@@ -668,10 +710,24 @@
    "key": "body_html",
    "locale": "es",
    "matched": [
+    "<strong>La especie tolerante a la sombra.</strong> Por eso MB se utiliza bajo palma de ace"
+   ],
+   "n": 1,
+   "near": " siembra.</td>\n</tr>\n<tr>\n<td><strong>Tolerancia a la sombra</strong></td>\n<td>\n<strong>La especie tolerante a la sombra.</strong> Por eso MB se utiliza bajo palma de aceite en maduración. La biomasa disminuye cuando el dosel se cierra por completo.</td>\n<td>Moderada mientras el dosel está abierto. PJ se ralea a medida que el d",
+   "note": false,
+   "rule": "q3-vs1-mbs-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
     "Moderada mientras el dosel está abierto. PJ se ralea"
    ],
    "n": 1,
-   "near": "duración. La biomasa disminuye cuando el dosel se cierra por completo.</td>\n<td>Moderada mientras el dosel está abierto. PJ se ralea a medida que el dosel se cierra, por lo que debe establecerse una especie suces",
+   "near": "os.</strong> Por eso MB se utiliza bajo palma de aceite en maduración.</td>\n<td>Moderada mientras el dosel está abierto. PJ se ralea a medida que el dosel se cierra, por lo que debe establecerse una especie suces",
    "note": false,
    "rule": "e4-vs1-pjs-es",
    "type": "page"
@@ -1276,6 +1332,22 @@
    "records": 1
   },
   "q3-suits-mb-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-vs1-mbs-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-vs1-mbs-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-vs1-mbs-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-vs1-mbs-ms | ms | page | change": {
    "matches": 1,
    "records": 1
   },
