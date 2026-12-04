@@ -6,227 +6,185 @@
  "rows": [
   {
    "action": "change",
-   "handle": "best-cover-crop-oil-palm-southeast-asia",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "Up to 250, accumulated in above-ground biomass in one trial under young rubber,"
-   ],
-   "n": 1,
-   "near": "td>\n<td>10 kg/ha sown alone (Chemiseed recommendation, 2026 catalogue)</td>\n<td>Up to 250, accumulated in above-ground biomass in one trial under young rubber, NE Thailand (Clermont-Dauphin et al. 2016). Not a design value.</td>\n<td>85-93%",
-   "note": false,
-   "rule": "probe-en",
-   "type": "page"
-  },
-  {
-   "action": "change",
-   "handle": "best-cover-crop-oil-palm-southeast-asia",
-   "key": "body_html",
-   "locale": "ms",
-   "matched": [
-    "Sehingga 250, terkumpul dalam biojisim atas tanah dalam satu percubaan di bawah ge"
-   ],
-   "n": 1,
-   "near": "<td>10 kg/ha jika ditanam sendirian (Cadangan Chemiseed, katalog 2026)</td>\n<td>Sehingga 250, terkumpul dalam biojisim atas tanah dalam satu percubaan di bawah getah muda, timur laut Thailand (Clermont-Dauphin et al. 2016). Bukan angka peranc",
-   "note": false,
-   "rule": "probe-ms",
-   "type": "page"
-  },
-  {
-   "action": "change",
-   "handle": "best-cover-crop-oil-palm-southeast-asia",
-   "key": "body_html",
-   "locale": "id",
-   "matched": [
-    "Hingga 250, terakumulasi dalam biomassa di atas tanah dalam satu uji lapang di b"
-   ],
-   "n": 1,
-   "near": "td>10 kg/ha bila ditanam tunggal (Rekomendasi Chemiseed, katalog 2026)</td>\n<td>Hingga 250, terakumulasi dalam biomassa di atas tanah dalam satu uji lapang di bawah karet muda, timur laut Thailand (Clermont-Dauphin et al. 2016). Bukan angka",
-   "note": false,
-   "rule": "probe-id",
-   "type": "page"
-  },
-  {
-   "action": "change",
-   "handle": "best-cover-crop-oil-palm-southeast-asia",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
    "key": "body_html",
    "locale": "es",
    "matched": [
-    "Hasta 250, acumulados en la biomasa aérea en un ensayo bajo caucho joven, nores"
+    "tado en Costa de Marfil, una cobertura de Pueraria sola dio un 88% menos escorrentía y 98%"
    ],
    "n": 1,
-   "near": "<td>10 kg/ha sembrada sola (recomendación de Chemiseed, catálogo 2026)</td>\n<td>Hasta 250, acumulados en la biomasa aérea en un ensayo bajo caucho joven, noreste de Tailandia (Clermont-Dauphin et al. 2016). No es un valor de diseño.</td>\n<",
+   "near": "plantado en pendientes</h4>\n<p><strong>Elija PJ.</strong> En caucho joven replantado en Costa de Marfil, una cobertura de Pueraria sola dio un 88% menos escorrentía y 98% menos pérdida de suelo que el suelo desnudo en parcelas de 1 m², y al añadir residuos de tala ambas casi se elimin",
    "note": false,
    "rule": "probe-es",
    "type": "page"
   },
   {
    "action": "change",
-   "handle": "cover-crop-comparison-pj-cm-cp-mb",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "Up to 250, accumulated in above-ground biomass in one trial under young rubber,"
-   ],
-   "n": 1,
-   "near": "ne</td>\n</tr>\n<tr>\n<td><strong>Annual N measured (kg N/ha/yr)</strong></td>\n<td>Up to 250, accumulated in above-ground biomass in one trial under young rubber, NE Thailand (Clermont-Dauphin et al. 2016). Not a design value; less under a cl",
-   "note": false,
-   "rule": "probe-en",
-   "type": "page"
-  },
-  {
-   "action": "change",
-   "handle": "cover-crop-comparison-pj-cm-cp-mb",
-   "key": "body_html",
-   "locale": "ms",
-   "matched": [
-    "Sehingga 250, terkumpul dalam biojisim atas tanah dalam satu percubaan di bawah ge"
-   ],
-   "n": 1,
-   "near": "\n</tr>\n<tr>\n<td><strong>N tahunan yang diukur (kg N/ha/tahun)</strong></td>\n<td>Sehingga 250, terkumpul dalam biojisim atas tanah dalam satu percubaan di bawah getah muda, timur laut Thailand (Clermont-Dauphin et al. 2016). Bukan angka peranc",
-   "note": false,
-   "rule": "probe-ms",
-   "type": "page"
-  },
-  {
-   "action": "change",
-   "handle": "cover-crop-comparison-pj-cm-cp-mb",
-   "key": "body_html",
-   "locale": "id",
-   "matched": [
-    "Hingga 250, terakumulasi dalam biomassa di atas tanah dalam satu uji lapang di b"
-   ],
-   "n": 1,
-   "near": "/td>\n</tr>\n<tr>\n<td><strong>N tahunan terukur (kg N/ha/tahun)</strong></td>\n<td>Hingga 250, terakumulasi dalam biomassa di atas tanah dalam satu uji lapang di bawah karet muda, timur laut Thailand (Clermont-Dauphin et al. 2016). Bukan angka",
-   "note": false,
-   "rule": "probe-id",
-   "type": "page"
-  },
-  {
-   "action": "change",
-   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "handle": "best-cover-crop-for-oil-palm",
    "key": "body_html",
    "locale": "es",
    "matched": [
-    "Hasta 250, acumulados en la biomasa aérea en un ensayo bajo caucho joven, nores"
+    "cho joven en Costa de Marfil, Perron et al. (2024) midieron un 88% menos escorrentía y 98%"
    ],
    "n": 1,
-   "near": "sola</td>\n</tr>\n<tr>\n<td><strong>N anual medido (kg N/ha/año)</strong></td>\n<td>Hasta 250, acumulados en la biomasa aérea en un ensayo bajo caucho joven, noreste de Tailandia (Clermont-Dauphin et al. 2016). No es un valor de diseño; menos ",
+   "near": "redominio de PJ</strong></p>\n<p>El control de la erosión es la prioridad. En caucho joven en Costa de Marfil, Perron et al. (2024) midieron un 88% menos escorrentía y 98% menos pérdida de suelo que el suelo desnudo bajo una cobertura de Pueraria sola, en parcelas de 1 m2; al añadir re",
    "note": false,
    "rule": "probe-es",
    "type": "page"
   },
   {
    "action": "change",
-   "handle": "evidence-hub",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "Up to 250, accumulated in above-ground biomass over four years in one trial und"
-   ],
-   "n": 1,
-   "near": "e tolerance</th>\n</tr></thead>\n<tbody>\n<tr>\n<td>Pueraria javanica (PJ)</td>\n<td>Up to 250, accumulated in above-ground biomass over four years in one trial under young rubber in northeast Thailand (Clermont-Dauphin et al. 2016, <em>Agricul",
-   "note": false,
-   "rule": "probe-en",
-   "type": "page"
-  },
-  {
-   "action": "change",
-   "handle": "evidence-hub",
-   "key": "body_html",
-   "locale": "ms",
-   "matched": [
-    "Sehingga 250, terkumpul dalam biojisim atas tanah selama empat tahun dalam satu pe"
-   ],
-   "n": 1,
-   "near": "nsi teduhan</th>\n</tr></thead>\n<tbody>\n<tr>\n<td>Pueraria javanica (PJ)</td>\n<td>Sehingga 250, terkumpul dalam biojisim atas tanah selama empat tahun dalam satu percubaan di bawah getah muda di timur laut Thailand (Clermont-Dauphin et al. 2016",
-   "note": false,
-   "rule": "probe-ms",
-   "type": "page"
-  },
-  {
-   "action": "change",
-   "handle": "evidence-hub",
-   "key": "body_html",
-   "locale": "id",
-   "matched": [
-    "Hingga 250, terakumulasi dalam biomassa di atas tanah selama empat tahun dalam s"
-   ],
-   "n": 1,
-   "near": "nsi naungan</th>\n</tr></thead>\n<tbody>\n<tr>\n<td>Pueraria javanica (PJ)</td>\n<td>Hingga 250, terakumulasi dalam biomassa di atas tanah selama empat tahun dalam satu uji lapang di bawah karet muda di timur laut Thailand (Clermont-Dauphin et a",
-   "note": false,
-   "rule": "probe-id",
-   "type": "page"
-  },
-  {
-   "action": "change",
-   "handle": "evidence-hub",
+   "handle": "soilboost-ea-field-observations",
    "key": "body_html",
    "locale": "es",
    "matched": [
-    "Hasta 250, acumulados en la biomasa aérea durante cuatro años en un ensayo bajo"
+    "is de germinación de laboratorio publicado en 2024 registró un <strong>88 ± 9.1%"
    ],
    "n": 1,
-   "near": "a la sombra</th>\n</tr></thead>\n<tbody>\n<tr>\n<td>Pueraria javanica (PJ)</td>\n<td>Hasta 250, acumulados en la biomasa aérea durante cuatro años en un ensayo bajo caucho joven en el noreste de Tailandia (Clermont-Dauphin et al. 2016, <em>Agri",
+   "near": "racteata</em> tiene una cubierta seminal dura y una dormancia marcada. Un análisis de germinación de laboratorio publicado en 2024 registró un <strong>88 ± 9.1%</strong> de germinación con un corte de la cubierta combinado con un tratamient",
    "note": false,
    "rule": "probe-es",
    "type": "page"
   },
   {
    "action": "change",
-   "handle": "nitrogen-fixation-calculator",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "Up to 250, accumulated in above-ground biomass in one trial under young rubber "
-   ],
-   "n": 1,
-   "near": " it is not broadcast.</td>\n</tr>\n      <tr>\n<td>Pueraria javanica (PJ)</td>\n<td>Up to 250, accumulated in above-ground biomass in one trial under young rubber in northeast Thailand; less under a closing canopy or on drought-prone ground</t",
-   "note": false,
-   "rule": "probe-en",
-   "type": "page"
-  },
-  {
-   "action": "change",
-   "handle": "nitrogen-fixation-calculator",
-   "key": "body_html",
-   "locale": "ms",
-   "matched": [
-    "Sehingga 250, terkumpul dalam biojisim atas tanah dalam satu percubaan di bawah ge"
-   ],
-   "n": 1,
-   "near": "an; MB tidak ditabur.</td>\n</tr>\n      <tr>\n<td>Pueraria javanica (PJ)</td>\n<td>Sehingga 250, terkumpul dalam biojisim atas tanah dalam satu percubaan di bawah getah muda di timur laut Thailand; lebih rendah di bawah kanopi yang semakin tertu",
-   "note": false,
-   "rule": "probe-ms",
-   "type": "page"
-  },
-  {
-   "action": "change",
-   "handle": "nitrogen-fixation-calculator",
-   "key": "body_html",
-   "locale": "id",
-   "matched": [
-    "Hingga 250, terakumulasi dalam biomassa di atas tanah dalam satu uji lapang di b"
-   ],
-   "n": 1,
-   "near": "an; MB tidak disebar.</td>\n</tr>\n      <tr>\n<td>Pueraria javanica (PJ)</td>\n<td>Hingga 250, terakumulasi dalam biomassa di atas tanah dalam satu uji lapang di bawah karet muda di timur laut Thailand; lebih rendah di bawah kanopi yang mulai ",
-   "note": false,
-   "rule": "probe-id",
-   "type": "page"
-  },
-  {
-   "action": "change",
-   "handle": "nitrogen-fixation-calculator",
+   "handle": "cover-crops-west-africa-oil-palm",
    "key": "body_html",
    "locale": "es",
    "matched": [
-    "Hasta 250, acumulados en la biomasa aérea en un ensayo bajo caucho joven en el "
+    "aria phaseoloides en la entrelínea redujo la escorrentía en un 88% y la pérdida de suelo e"
    ],
    "n": 1,
-   "near": " se siembra al voleo.</td>\n</tr>\n      <tr>\n<td>Pueraria javanica (PJ)</td>\n<td>Hasta 250, acumulados en la biomasa aérea en un ensayo bajo caucho joven en el noreste de Tailandia; menos bajo un dosel que se cierra o en terrenos propensos ",
+   "near": " durante tres años en parcelas de 1 m<sup>2</sup>, sembrar una cobertura de Pueraria phaseoloides en la entrelínea redujo la escorrentía en un 88% y la pérdida de suelo en un 98% en comparación con el suelo desnudo, y combinar la leguminosa con los residuos de la tala eliminó casi por",
    "note": false,
    "rule": "probe-es",
    "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-cocoa-west-africa",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "aria phaseoloides en la entrelínea redujo la escorrentía en un 88% y la pérdida de suelo e"
+   ],
+   "n": 1,
+   "near": " durante tres años en parcelas de 1 m<sup>2</sup>, sembrar una cobertura de Pueraria phaseoloides en la entrelínea redujo la escorrentía en un 88% y la pérdida de suelo en un 98% en comparación con el suelo desnudo, y combinar la leguminosa con residuos de tala casi eliminó ambas (Per",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-nigeria-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "aria phaseoloides en la entrelínea redujo la escorrentía en un 88% y la pérdida de suelo e"
+   ],
+   "n": 1,
+   "near": " durante tres años en parcelas de 1 m<sup>2</sup>, sembrar una cobertura de Pueraria phaseoloides en la entrelínea redujo la escorrentía en un 88% y la pérdida de suelo en un 98% en comparación con el suelo desnudo, y combinar la leguminosa con residuos de tala casi eliminó ambas (Per",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "aria phaseoloides en la entrelínea redujo la escorrentía en un 88% y la pérdida de suelo e"
+   ],
+   "n": 1,
+   "near": " durante tres años en parcelas de 1 m<sup>2</sup>, sembrar una cobertura de Pueraria phaseoloides en la entrelínea redujo la escorrentía en un 88% y la pérdida de suelo en un 98% en comparación con el suelo desnudo, y combinar la leguminosa con residuos de tala casi eliminó ambas (Per",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "aria phaseoloides en la entrelínea redujo la escorrentía en un 88% y la pérdida de suelo e"
+   ],
+   "n": 1,
+   "near": " durante tres años en parcelas de 1 m<sup>2</sup>, sembrar una cobertura de Pueraria phaseoloides en la entrelínea redujo la escorrentía en un 88% y la pérdida de suelo en un 98% en comparación con el suelo desnudo, y combinar la leguminosa con residuos de tala casi eliminó ambas (Per",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-central-america-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "aria phaseoloides en la entrelínea redujo la escorrentía en un 88% y la pérdida de suelo e"
+   ],
+   "n": 1,
+   "near": " durante tres años en parcelas de 1 m<sup>2</sup>, sembrar una cobertura de Pueraria phaseoloides en la entrelínea redujo la escorrentía en un 88% y la pérdida de suelo en un 98% en comparación con el suelo desnudo, y combinar la leguminosa con residuos de tala casi eliminó ambas (Per",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "aria phaseoloides en la entrelínea redujo la escorrentía en un 88% y la pérdida de suelo e"
+   ],
+   "n": 1,
+   "near": " durante tres años en parcelas de 1 m<sup>2</sup>, sembrar una cobertura de Pueraria phaseoloides en la entrelínea redujo la escorrentía en un 88% y la pérdida de suelo en un 98% en comparación con el suelo desnudo, y combinar la leguminosa con residuos de tala casi eliminó ambas (Per",
+   "note": false,
+   "rule": "probe-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-calculate-cover-crop-seed-rates-for-your-plantation",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " si el certificado de prueba de su lote de semilla indica un 88% de germinación, divida la"
+   ],
+   "n": 1,
+   "near": "se confirma en la cotización.</li>\n<li>\n<strong>Ajuste por germinación:</strong> si el certificado de prueba de su lote de semilla indica un 88% de germinación, divida la dosis base entre 0.88.</li>\n<li>\n<strong>Añada un margen:</strong> pida algo más de lo calculado para ",
+   "note": false,
+   "rule": "probe-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "mersión en fungicida; en una prueba de laboratorio esto dio un 88% de germinación, con un "
+   ],
+   "n": 1,
+   "near": "amientos publicados figura la escarificación de la cubierta combinada con una inmersión en fungicida; en una prueba de laboratorio esto dio un 88% de germinación, con un tiempo medio de germinación de unos 4 días. La semilla puede sembrarse a la dosis recomendada de 1 kg/ha, en surcos",
+   "note": false,
+   "rule": "probe-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-sloping-oil-palm-malaysia-cover-crop-runoff-management",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "rtura de Pueraria en la entrelínea redujo la escorrentía en un 88% y la pérdida de suelo e"
+   ],
+   "n": 1,
+   "near": "ucho sobre terreno en pendiente en Côte d'Ivoire, sembrar una leguminosa de cobertura de Pueraria en la entrelínea redujo la escorrentía en un 88% y la pérdida de suelo en un 98% en comparación con el suelo desnudo, medido en parcelas de 1 m² durante tres años; añadir además residuos ",
+   "note": false,
+   "rule": "probe-es",
+   "type": "article"
   }
  ],
  "saved": 0,
@@ -239,21 +197,13 @@
  "skipped": [],
  "store": "chemiseed",
  "tally": {
-  "probe-en | en | page | change": {
-   "matches": 4,
-   "records": 4
+  "probe-es | es | article | change": {
+   "matches": 3,
+   "records": 3
   },
   "probe-es | es | page | change": {
-   "matches": 4,
-   "records": 4
-  },
-  "probe-id | id | page | change": {
-   "matches": 4,
-   "records": 4
-  },
-  "probe-ms | ms | page | change": {
-   "matches": 4,
-   "records": 4
+   "matches": 10,
+   "records": 10
   }
  }
 }
