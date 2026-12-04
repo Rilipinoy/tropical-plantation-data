@@ -1,0 +1,3738 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es"
+ ],
+ "rules": [
+  {
+   "id": "n2-01-p-en",
+   "locale": "en",
+   "find": "(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? or (?:<em>)?Rhizobium(?:</(?:em|i)>)? bacteria",
+   "put": "Compatible rhizobia (nitrogen-fixing bacteria)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-01-p-ms",
+   "locale": "ms",
+   "find": "[Bb]akteria (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? atau (?:<em>)?Rhizobium(?:</(?:em|i)>)?",
+   "put": "Rhizobia yang serasi (bakteria pengikat nitrogen)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-01-p-id",
+   "locale": "id",
+   "find": "[Bb]akteri (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? atau (?:<em>)?Rhizobium(?:</(?:em|i)>)?",
+   "put": "Rhizobia yang kompatibel (bakteri penambat nitrogen)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-01-p-es",
+   "locale": "es",
+   "find": "Las bacterias (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? o (?:<em>)?Rhizobium(?:</(?:em|i)>)?",
+   "put": "Los rizobios compatibles (bacterias fijadoras de nitrógeno)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-01-a-en",
+   "locale": "en",
+   "find": "(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? or (?:<em>)?Rhizobium(?:</(?:em|i)>)? bacteria",
+   "put": "Compatible rhizobia (nitrogen-fixing bacteria)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-01-a-ms",
+   "locale": "ms",
+   "find": "[Bb]akteria (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? atau (?:<em>)?Rhizobium(?:</(?:em|i)>)?",
+   "put": "Rhizobia yang serasi (bakteria pengikat nitrogen)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-01-a-id",
+   "locale": "id",
+   "find": "[Bb]akteri (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? atau (?:<em>)?Rhizobium(?:</(?:em|i)>)?",
+   "put": "Rhizobia yang kompatibel (bakteri penambat nitrogen)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-01-a-es",
+   "locale": "es",
+   "find": "Las bacterias (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? o (?:<em>)?Rhizobium(?:</(?:em|i)>)?",
+   "put": "Los rizobios compatibles (bacterias fijadoras de nitrógeno)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-01-r-en",
+   "locale": "en",
+   "find": "(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? or (?:<em>)?Rhizobium(?:</(?:em|i)>)? bacteria",
+   "put": "Compatible rhizobia (nitrogen-fixing bacteria)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-01-r-ms",
+   "locale": "ms",
+   "find": "[Bb]akteria (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? atau (?:<em>)?Rhizobium(?:</(?:em|i)>)?",
+   "put": "Rhizobia yang serasi (bakteria pengikat nitrogen)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-01-r-id",
+   "locale": "id",
+   "find": "[Bb]akteri (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? atau (?:<em>)?Rhizobium(?:</(?:em|i)>)?",
+   "put": "Rhizobia yang kompatibel (bakteri penambat nitrogen)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-01-r-es",
+   "locale": "es",
+   "find": "Las bacterias (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? o (?:<em>)?Rhizobium(?:</(?:em|i)>)?",
+   "put": "Los rizobios compatibles (bacterias fijadoras de nitrógeno)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-02-p-en",
+   "locale": "en",
+   "find": "the genera\\s+(?:<em>)?Rhizobium(?:</(?:em|i)>)?\\s*,\\s*(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?\\s*,\\s*and related groups",
+   "put": "the group known as rhizobia (nitrogen-fixing bacteria)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-02-p-ms",
+   "locale": "ms",
+   "find": "genus\\s+(?:<em>)?Rhizobium(?:</(?:em|i)>)?\\s*,\\s*(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?\\s*,\\s*dan kumpulan[^.<]*",
+   "put": "kumpulan yang dikenali sebagai rhizobia (bakteria pengikat nitrogen)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-02-p-id",
+   "locale": "id",
+   "find": "genus\\s+(?:<em>)?Rhizobium(?:</(?:em|i)>)?\\s*,\\s*(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?\\s*,\\s*dan kelompok[^.<]*",
+   "put": "kelompok yang dikenal sebagai rhizobia (bakteri penambat nitrogen)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-02-p-es",
+   "locale": "es",
+   "find": "de los géneros\\s+(?:<em>)?Rhizobium(?:</(?:em|i)>)?\\s*,\\s*(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?\\s+y grupos afines",
+   "put": "del grupo conocido como rizobios (bacterias fijadoras de nitrógeno)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-02-a-en",
+   "locale": "en",
+   "find": "the genera\\s+(?:<em>)?Rhizobium(?:</(?:em|i)>)?\\s*,\\s*(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?\\s*,\\s*and related groups",
+   "put": "the group known as rhizobia (nitrogen-fixing bacteria)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-02-a-ms",
+   "locale": "ms",
+   "find": "genus\\s+(?:<em>)?Rhizobium(?:</(?:em|i)>)?\\s*,\\s*(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?\\s*,\\s*dan kumpulan[^.<]*",
+   "put": "kumpulan yang dikenali sebagai rhizobia (bakteria pengikat nitrogen)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-02-a-id",
+   "locale": "id",
+   "find": "genus\\s+(?:<em>)?Rhizobium(?:</(?:em|i)>)?\\s*,\\s*(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?\\s*,\\s*dan kelompok[^.<]*",
+   "put": "kelompok yang dikenal sebagai rhizobia (bakteri penambat nitrogen)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-02-a-es",
+   "locale": "es",
+   "find": "de los géneros\\s+(?:<em>)?Rhizobium(?:</(?:em|i)>)?\\s*,\\s*(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?\\s+y grupos afines",
+   "put": "del grupo conocido como rizobios (bacterias fijadoras de nitrógeno)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-02-r-en",
+   "locale": "en",
+   "find": "the genera\\s+(?:<em>)?Rhizobium(?:</(?:em|i)>)?\\s*,\\s*(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?\\s*,\\s*and related groups",
+   "put": "the group known as rhizobia (nitrogen-fixing bacteria)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-02-r-ms",
+   "locale": "ms",
+   "find": "genus\\s+(?:<em>)?Rhizobium(?:</(?:em|i)>)?\\s*,\\s*(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?\\s*,\\s*dan kumpulan[^.<]*",
+   "put": "kumpulan yang dikenali sebagai rhizobia (bakteria pengikat nitrogen)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-02-r-id",
+   "locale": "id",
+   "find": "genus\\s+(?:<em>)?Rhizobium(?:</(?:em|i)>)?\\s*,\\s*(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?\\s*,\\s*dan kelompok[^.<]*",
+   "put": "kelompok yang dikenal sebagai rhizobia (bakteri penambat nitrogen)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-02-r-es",
+   "locale": "es",
+   "find": "de los géneros\\s+(?:<em>)?Rhizobium(?:</(?:em|i)>)?\\s*,\\s*(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?\\s+y grupos afines",
+   "put": "del grupo conocido como rizobios (bacterias fijadoras de nitrógeno)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-03-p-en",
+   "locale": "en",
+   "find": "\\((?:<em>)?Rhizobium(?:</(?:em|i)>)?,\\s*(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?\\)",
+   "put": "(rhizobia)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-03-p-ms",
+   "locale": "ms",
+   "find": "\\((?:<em>)?Rhizobium(?:</(?:em|i)>)?,\\s*(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?\\)",
+   "put": "(rhizobia)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-03-p-id",
+   "locale": "id",
+   "find": "\\((?:<em>)?Rhizobium(?:</(?:em|i)>)?,\\s*(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?\\)",
+   "put": "(rhizobia)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-03-p-es",
+   "locale": "es",
+   "find": "\\((?:<em>)?Rhizobium(?:</(?:em|i)>)?,\\s*(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?\\)",
+   "put": "(rizobios)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-03-a-en",
+   "locale": "en",
+   "find": "\\((?:<em>)?Rhizobium(?:</(?:em|i)>)?,\\s*(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?\\)",
+   "put": "(rhizobia)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-03-a-ms",
+   "locale": "ms",
+   "find": "\\((?:<em>)?Rhizobium(?:</(?:em|i)>)?,\\s*(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?\\)",
+   "put": "(rhizobia)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-03-a-id",
+   "locale": "id",
+   "find": "\\((?:<em>)?Rhizobium(?:</(?:em|i)>)?,\\s*(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?\\)",
+   "put": "(rhizobia)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-03-a-es",
+   "locale": "es",
+   "find": "\\((?:<em>)?Rhizobium(?:</(?:em|i)>)?,\\s*(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?\\)",
+   "put": "(rizobios)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-03-r-en",
+   "locale": "en",
+   "find": "\\((?:<em>)?Rhizobium(?:</(?:em|i)>)?,\\s*(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?\\)",
+   "put": "(rhizobia)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-03-r-ms",
+   "locale": "ms",
+   "find": "\\((?:<em>)?Rhizobium(?:</(?:em|i)>)?,\\s*(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?\\)",
+   "put": "(rhizobia)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-03-r-id",
+   "locale": "id",
+   "find": "\\((?:<em>)?Rhizobium(?:</(?:em|i)>)?,\\s*(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?\\)",
+   "put": "(rhizobia)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-03-r-es",
+   "locale": "es",
+   "find": "\\((?:<em>)?Rhizobium(?:</(?:em|i)>)?,\\s*(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?\\)",
+   "put": "(rizobios)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-04-p-en",
+   "locale": "en",
+   "find": "(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? bacteria \\(called",
+   "put": "rhizobia (called",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-04-p-ms",
+   "locale": "ms",
+   "find": "bakteria (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? \\(dipanggil",
+   "put": "rhizobia (dipanggil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-04-p-id",
+   "locale": "id",
+   "find": "bakteri (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? \\(disebut",
+   "put": "rhizobia (disebut",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-04-p-es",
+   "locale": "es",
+   "find": "las bacterias (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? \\(llamadas bacteroides",
+   "put": "los rizobios (llamados bacteroides",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-04-a-en",
+   "locale": "en",
+   "find": "(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? bacteria \\(called",
+   "put": "rhizobia (called",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-04-a-ms",
+   "locale": "ms",
+   "find": "bakteria (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? \\(dipanggil",
+   "put": "rhizobia (dipanggil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-04-a-id",
+   "locale": "id",
+   "find": "bakteri (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? \\(disebut",
+   "put": "rhizobia (disebut",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-04-a-es",
+   "locale": "es",
+   "find": "las bacterias (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? \\(llamadas bacteroides",
+   "put": "los rizobios (llamados bacteroides",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-04-r-en",
+   "locale": "en",
+   "find": "(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? bacteria \\(called",
+   "put": "rhizobia (called",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-04-r-ms",
+   "locale": "ms",
+   "find": "bakteria (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? \\(dipanggil",
+   "put": "rhizobia (dipanggil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-04-r-id",
+   "locale": "id",
+   "find": "bakteri (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? \\(disebut",
+   "put": "rhizobia (disebut",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-04-r-es",
+   "locale": "es",
+   "find": "las bacterias (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? \\(llamadas bacteroides",
+   "put": "los rizobios (llamados bacteroides",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-05-p-en",
+   "locale": "en",
+   "find": "nitrogen-fixing (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? bacteria",
+   "put": "nitrogen-fixing rhizobia",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-05-p-ms",
+   "locale": "ms",
+   "find": "bakteria (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? yang mengikat nitrogen",
+   "put": "rhizobia yang mengikat nitrogen",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-05-p-id",
+   "locale": "id",
+   "find": "bakteri (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? pengikat nitrogen",
+   "put": "rhizobia pengikat nitrogen",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-05-p-es",
+   "locale": "es",
+   "find": "bacterias (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? fijadoras de nitrógeno",
+   "put": "rizobios fijadores de nitrógeno",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-05-a-en",
+   "locale": "en",
+   "find": "nitrogen-fixing (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? bacteria",
+   "put": "nitrogen-fixing rhizobia",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-05-a-ms",
+   "locale": "ms",
+   "find": "bakteria (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? yang mengikat nitrogen",
+   "put": "rhizobia yang mengikat nitrogen",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-05-a-id",
+   "locale": "id",
+   "find": "bakteri (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? pengikat nitrogen",
+   "put": "rhizobia pengikat nitrogen",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-05-a-es",
+   "locale": "es",
+   "find": "bacterias (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? fijadoras de nitrógeno",
+   "put": "rizobios fijadores de nitrógeno",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-05-r-en",
+   "locale": "en",
+   "find": "nitrogen-fixing (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? bacteria",
+   "put": "nitrogen-fixing rhizobia",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-05-r-ms",
+   "locale": "ms",
+   "find": "bakteria (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? yang mengikat nitrogen",
+   "put": "rhizobia yang mengikat nitrogen",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-05-r-id",
+   "locale": "id",
+   "find": "bakteri (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? pengikat nitrogen",
+   "put": "rhizobia pengikat nitrogen",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-05-r-es",
+   "locale": "es",
+   "find": "bacterias (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? fijadoras de nitrógeno",
+   "put": "rizobios fijadores de nitrógeno",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-06-p-en",
+   "locale": "en",
+   "find": "Within these nodules, (?:<em>)?Rhizobium(?:</(?:em|i)>)? bacteria convert",
+   "put": "Within these nodules, the rhizobia convert",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-06-p-ms",
+   "locale": "ms",
+   "find": "nodul ini, bakteria (?:<em>)?Rhizobium(?:</(?:em|i)>)? menukarkan",
+   "put": "nodul ini, rhizobia menukarkan",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-06-p-id",
+   "locale": "id",
+   "find": "nodul ini, bakteri (?:<em>)?Rhizobium(?:</(?:em|i)>)? mengubah",
+   "put": "nodul ini, rhizobia mengubah",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-06-p-es",
+   "locale": "es",
+   "find": "estos nódulos, las bacterias (?:<em>)?Rhizobium(?:</(?:em|i)>)? convierten",
+   "put": "estos nódulos, los rizobios convierten",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-06-a-en",
+   "locale": "en",
+   "find": "Within these nodules, (?:<em>)?Rhizobium(?:</(?:em|i)>)? bacteria convert",
+   "put": "Within these nodules, the rhizobia convert",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-06-a-ms",
+   "locale": "ms",
+   "find": "nodul ini, bakteria (?:<em>)?Rhizobium(?:</(?:em|i)>)? menukarkan",
+   "put": "nodul ini, rhizobia menukarkan",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-06-a-id",
+   "locale": "id",
+   "find": "nodul ini, bakteri (?:<em>)?Rhizobium(?:</(?:em|i)>)? mengubah",
+   "put": "nodul ini, rhizobia mengubah",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-06-a-es",
+   "locale": "es",
+   "find": "estos nódulos, las bacterias (?:<em>)?Rhizobium(?:</(?:em|i)>)? convierten",
+   "put": "estos nódulos, los rizobios convierten",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-06-r-en",
+   "locale": "en",
+   "find": "Within these nodules, (?:<em>)?Rhizobium(?:</(?:em|i)>)? bacteria convert",
+   "put": "Within these nodules, the rhizobia convert",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-06-r-ms",
+   "locale": "ms",
+   "find": "nodul ini, bakteria (?:<em>)?Rhizobium(?:</(?:em|i)>)? menukarkan",
+   "put": "nodul ini, rhizobia menukarkan",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-06-r-id",
+   "locale": "id",
+   "find": "nodul ini, bakteri (?:<em>)?Rhizobium(?:</(?:em|i)>)? mengubah",
+   "put": "nodul ini, rhizobia mengubah",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-06-r-es",
+   "locale": "es",
+   "find": "estos nódulos, las bacterias (?:<em>)?Rhizobium(?:</(?:em|i)>)? convierten",
+   "put": "estos nódulos, los rizobios convierten",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-07-p-en",
+   "locale": "en",
+   "find": "(?:<em>)?(?:Bradyrhizobium|Rhizobium)(?:</(?:em|i)>)? bacteria",
+   "put": "compatible rhizobia (nitrogen-fixing bacteria)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-07-p-ms",
+   "locale": "ms",
+   "find": "bakteria (?:<em>)?(?:Bradyrhizobium|Rhizobium)(?:</(?:em|i)>)?",
+   "put": "rhizobia yang serasi (bakteria pengikat nitrogen)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-07-p-id",
+   "locale": "id",
+   "find": "bakteri (?:<em>)?(?:Bradyrhizobium|Rhizobium)(?:</(?:em|i)>)?",
+   "put": "rhizobia yang kompatibel (bakteri penambat nitrogen)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-07-p-es",
+   "locale": "es",
+   "find": "bacterias (?:<em>)?(?:Bradyrhizobium|Rhizobium)(?:</(?:em|i)>)?",
+   "put": "rizobios compatibles (bacterias fijadoras de nitrógeno)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-07-a-en",
+   "locale": "en",
+   "find": "(?:<em>)?(?:Bradyrhizobium|Rhizobium)(?:</(?:em|i)>)? bacteria",
+   "put": "compatible rhizobia (nitrogen-fixing bacteria)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-07-a-ms",
+   "locale": "ms",
+   "find": "bakteria (?:<em>)?(?:Bradyrhizobium|Rhizobium)(?:</(?:em|i)>)?",
+   "put": "rhizobia yang serasi (bakteria pengikat nitrogen)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-07-a-id",
+   "locale": "id",
+   "find": "bakteri (?:<em>)?(?:Bradyrhizobium|Rhizobium)(?:</(?:em|i)>)?",
+   "put": "rhizobia yang kompatibel (bakteri penambat nitrogen)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-07-a-es",
+   "locale": "es",
+   "find": "bacterias (?:<em>)?(?:Bradyrhizobium|Rhizobium)(?:</(?:em|i)>)?",
+   "put": "rizobios compatibles (bacterias fijadoras de nitrógeno)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-07-r-en",
+   "locale": "en",
+   "find": "(?:<em>)?(?:Bradyrhizobium|Rhizobium)(?:</(?:em|i)>)? bacteria",
+   "put": "compatible rhizobia (nitrogen-fixing bacteria)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-07-r-ms",
+   "locale": "ms",
+   "find": "bakteria (?:<em>)?(?:Bradyrhizobium|Rhizobium)(?:</(?:em|i)>)?",
+   "put": "rhizobia yang serasi (bakteria pengikat nitrogen)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-07-r-id",
+   "locale": "id",
+   "find": "bakteri (?:<em>)?(?:Bradyrhizobium|Rhizobium)(?:</(?:em|i)>)?",
+   "put": "rhizobia yang kompatibel (bakteri penambat nitrogen)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-07-r-es",
+   "locale": "es",
+   "find": "bacterias (?:<em>)?(?:Bradyrhizobium|Rhizobium)(?:</(?:em|i)>)?",
+   "put": "rizobios compatibles (bacterias fijadoras de nitrógeno)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-08-p-en",
+   "locale": "en",
+   "find": "([Ii]n association with )(?:<em>)?Rhizobium(?:</(?:em|i)>)?(?= in its roots| and (?:adds|contributes))",
+   "put": "\\g<1>compatible rhizobia (nitrogen-fixing bacteria)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-08-p-ms",
+   "locale": "ms",
+   "find": "([Bb]ersama )(?:<em>)?Rhizobium(?:</(?:em|i)>)?(?= pada akarnya| dan (?:menambah|menyumbang))",
+   "put": "\\g<1>rhizobia yang serasi (bakteria pengikat nitrogen)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-08-p-id",
+   "locale": "id",
+   "find": "([Bb]ersama )(?:<em>)?Rhizobium(?:</(?:em|i)>)?(?= di akarnya| dan (?:menambah|menyumbang))",
+   "put": "\\g<1>rhizobia yang kompatibel (bakteri penambat nitrogen)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-08-p-es",
+   "locale": "es",
+   "find": "([Ee]n asociación con )(?:<em>)?Rhizobium(?:</(?:em|i)>)?(?= en sus raíces| y aporta)",
+   "put": "\\g<1>rizobios compatibles (bacterias fijadoras de nitrógeno)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-08-a-en",
+   "locale": "en",
+   "find": "([Ii]n association with )(?:<em>)?Rhizobium(?:</(?:em|i)>)?(?= in its roots| and (?:adds|contributes))",
+   "put": "\\g<1>compatible rhizobia (nitrogen-fixing bacteria)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-08-a-ms",
+   "locale": "ms",
+   "find": "([Bb]ersama )(?:<em>)?Rhizobium(?:</(?:em|i)>)?(?= pada akarnya| dan (?:menambah|menyumbang))",
+   "put": "\\g<1>rhizobia yang serasi (bakteria pengikat nitrogen)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-08-a-id",
+   "locale": "id",
+   "find": "([Bb]ersama )(?:<em>)?Rhizobium(?:</(?:em|i)>)?(?= di akarnya| dan (?:menambah|menyumbang))",
+   "put": "\\g<1>rhizobia yang kompatibel (bakteri penambat nitrogen)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-08-a-es",
+   "locale": "es",
+   "find": "([Ee]n asociación con )(?:<em>)?Rhizobium(?:</(?:em|i)>)?(?= en sus raíces| y aporta)",
+   "put": "\\g<1>rizobios compatibles (bacterias fijadoras de nitrógeno)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-08-r-en",
+   "locale": "en",
+   "find": "([Ii]n association with )(?:<em>)?Rhizobium(?:</(?:em|i)>)?(?= in its roots| and (?:adds|contributes))",
+   "put": "\\g<1>compatible rhizobia (nitrogen-fixing bacteria)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-08-r-ms",
+   "locale": "ms",
+   "find": "([Bb]ersama )(?:<em>)?Rhizobium(?:</(?:em|i)>)?(?= pada akarnya| dan (?:menambah|menyumbang))",
+   "put": "\\g<1>rhizobia yang serasi (bakteria pengikat nitrogen)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-08-r-id",
+   "locale": "id",
+   "find": "([Bb]ersama )(?:<em>)?Rhizobium(?:</(?:em|i)>)?(?= di akarnya| dan (?:menambah|menyumbang))",
+   "put": "\\g<1>rhizobia yang kompatibel (bakteri penambat nitrogen)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-08-r-es",
+   "locale": "es",
+   "find": "([Ee]n asociación con )(?:<em>)?Rhizobium(?:</(?:em|i)>)?(?= en sus raíces| y aporta)",
+   "put": "\\g<1>rizobios compatibles (bacterias fijadoras de nitrógeno)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-09-p-en",
+   "locale": "en",
+   "find": "compatible (?:<em>)?Rhizobium(?:</(?:em|i)>)? inoculation supports",
+   "put": "inoculation with compatible rhizobia (nitrogen-fixing bacteria) supports",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-09-p-ms",
+   "locale": "ms",
+   "find": "inokulasi (?:<em>)?Rhizobium(?:</(?:em|i)>)? yang serasi menyokong",
+   "put": "inokulasi dengan rhizobia yang serasi (bakteria pengikat nitrogen) menyokong",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-09-p-id",
+   "locale": "id",
+   "find": "inokulasi (?:<em>)?Rhizobium(?:</(?:em|i)>)? yang sesuai mendukung",
+   "put": "inokulasi dengan rhizobia yang kompatibel (bakteri penambat nitrogen) mendukung",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-09-p-es",
+   "locale": "es",
+   "find": "la inoculación con un (?:<em>)?Rhizobium(?:</(?:em|i)>)? compatible favorece",
+   "put": "la inoculación con rizobios compatibles (bacterias fijadoras de nitrógeno) favorece",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-09-a-en",
+   "locale": "en",
+   "find": "compatible (?:<em>)?Rhizobium(?:</(?:em|i)>)? inoculation supports",
+   "put": "inoculation with compatible rhizobia (nitrogen-fixing bacteria) supports",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-09-a-ms",
+   "locale": "ms",
+   "find": "inokulasi (?:<em>)?Rhizobium(?:</(?:em|i)>)? yang serasi menyokong",
+   "put": "inokulasi dengan rhizobia yang serasi (bakteria pengikat nitrogen) menyokong",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-09-a-id",
+   "locale": "id",
+   "find": "inokulasi (?:<em>)?Rhizobium(?:</(?:em|i)>)? yang sesuai mendukung",
+   "put": "inokulasi dengan rhizobia yang kompatibel (bakteri penambat nitrogen) mendukung",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-09-a-es",
+   "locale": "es",
+   "find": "la inoculación con un (?:<em>)?Rhizobium(?:</(?:em|i)>)? compatible favorece",
+   "put": "la inoculación con rizobios compatibles (bacterias fijadoras de nitrógeno) favorece",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-09-r-en",
+   "locale": "en",
+   "find": "compatible (?:<em>)?Rhizobium(?:</(?:em|i)>)? inoculation supports",
+   "put": "inoculation with compatible rhizobia (nitrogen-fixing bacteria) supports",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-09-r-ms",
+   "locale": "ms",
+   "find": "inokulasi (?:<em>)?Rhizobium(?:</(?:em|i)>)? yang serasi menyokong",
+   "put": "inokulasi dengan rhizobia yang serasi (bakteria pengikat nitrogen) menyokong",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-09-r-id",
+   "locale": "id",
+   "find": "inokulasi (?:<em>)?Rhizobium(?:</(?:em|i)>)? yang sesuai mendukung",
+   "put": "inokulasi dengan rhizobia yang kompatibel (bakteri penambat nitrogen) mendukung",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-09-r-es",
+   "locale": "es",
+   "find": "la inoculación con un (?:<em>)?Rhizobium(?:</(?:em|i)>)? compatible favorece",
+   "put": "la inoculación con rizobios compatibles (bacterias fijadoras de nitrógeno) favorece",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-10-p-en",
+   "locale": "en",
+   "find": "with compatible (?:<em>)?Rhizobium(?:</(?:em|i)>)? to support",
+   "put": "with compatible rhizobia (nitrogen-fixing bacteria) to support",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-10-p-ms",
+   "locale": "ms",
+   "find": "dengan (?:<em>)?Rhizobium(?:</(?:em|i)>)? yang serasi untuk",
+   "put": "dengan rhizobia yang serasi (bakteria pengikat nitrogen) untuk",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-10-p-id",
+   "locale": "id",
+   "find": "dengan (?:<em>)?Rhizobium(?:</(?:em|i)>)? yang kompatibel untuk",
+   "put": "dengan rhizobia yang kompatibel (bakteri penambat nitrogen) untuk",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-10-p-es",
+   "locale": "es",
+   "find": "con un (?:<em>)?Rhizobium(?:</(?:em|i)>)? compatible para apoyar",
+   "put": "con rizobios compatibles (bacterias fijadoras de nitrógeno) para apoyar",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-10-a-en",
+   "locale": "en",
+   "find": "with compatible (?:<em>)?Rhizobium(?:</(?:em|i)>)? to support",
+   "put": "with compatible rhizobia (nitrogen-fixing bacteria) to support",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-10-a-ms",
+   "locale": "ms",
+   "find": "dengan (?:<em>)?Rhizobium(?:</(?:em|i)>)? yang serasi untuk",
+   "put": "dengan rhizobia yang serasi (bakteria pengikat nitrogen) untuk",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-10-a-id",
+   "locale": "id",
+   "find": "dengan (?:<em>)?Rhizobium(?:</(?:em|i)>)? yang kompatibel untuk",
+   "put": "dengan rhizobia yang kompatibel (bakteri penambat nitrogen) untuk",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-10-a-es",
+   "locale": "es",
+   "find": "con un (?:<em>)?Rhizobium(?:</(?:em|i)>)? compatible para apoyar",
+   "put": "con rizobios compatibles (bacterias fijadoras de nitrógeno) para apoyar",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-10-r-en",
+   "locale": "en",
+   "find": "with compatible (?:<em>)?Rhizobium(?:</(?:em|i)>)? to support",
+   "put": "with compatible rhizobia (nitrogen-fixing bacteria) to support",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-10-r-ms",
+   "locale": "ms",
+   "find": "dengan (?:<em>)?Rhizobium(?:</(?:em|i)>)? yang serasi untuk",
+   "put": "dengan rhizobia yang serasi (bakteria pengikat nitrogen) untuk",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-10-r-id",
+   "locale": "id",
+   "find": "dengan (?:<em>)?Rhizobium(?:</(?:em|i)>)? yang kompatibel untuk",
+   "put": "dengan rhizobia yang kompatibel (bakteri penambat nitrogen) untuk",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-10-r-es",
+   "locale": "es",
+   "find": "con un (?:<em>)?Rhizobium(?:</(?:em|i)>)? compatible para apoyar",
+   "put": "con rizobios compatibles (bacterias fijadoras de nitrógeno) para apoyar",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-11-p-en",
+   "locale": "en",
+   "find": "Inoculation with compatible (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? strains is recommended",
+   "put": "Inoculation with compatible rhizobia (nitrogen-fixing bacteria) is recommended",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-11-p-ms",
+   "locale": "ms",
+   "find": "Inokulasi dengan strain (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? yang serasi disyorkan",
+   "put": "Inokulasi dengan rhizobia yang serasi (bakteria pengikat nitrogen) disyorkan",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-11-p-id",
+   "locale": "id",
+   "find": "Inokulasi dengan strain (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? yang kompatibel direkomendasikan",
+   "put": "Inokulasi dengan rhizobia yang kompatibel (bakteri penambat nitrogen) direkomendasikan",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-11-p-es",
+   "locale": "es",
+   "find": "con cepas compatibles de (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? en suelos",
+   "put": "con rizobios compatibles (bacterias fijadoras de nitrógeno) en suelos",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-11-a-en",
+   "locale": "en",
+   "find": "Inoculation with compatible (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? strains is recommended",
+   "put": "Inoculation with compatible rhizobia (nitrogen-fixing bacteria) is recommended",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-11-a-ms",
+   "locale": "ms",
+   "find": "Inokulasi dengan strain (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? yang serasi disyorkan",
+   "put": "Inokulasi dengan rhizobia yang serasi (bakteria pengikat nitrogen) disyorkan",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-11-a-id",
+   "locale": "id",
+   "find": "Inokulasi dengan strain (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? yang kompatibel direkomendasikan",
+   "put": "Inokulasi dengan rhizobia yang kompatibel (bakteri penambat nitrogen) direkomendasikan",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-11-a-es",
+   "locale": "es",
+   "find": "con cepas compatibles de (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? en suelos",
+   "put": "con rizobios compatibles (bacterias fijadoras de nitrógeno) en suelos",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-11-r-en",
+   "locale": "en",
+   "find": "Inoculation with compatible (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? strains is recommended",
+   "put": "Inoculation with compatible rhizobia (nitrogen-fixing bacteria) is recommended",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-11-r-ms",
+   "locale": "ms",
+   "find": "Inokulasi dengan strain (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? yang serasi disyorkan",
+   "put": "Inokulasi dengan rhizobia yang serasi (bakteria pengikat nitrogen) disyorkan",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-11-r-id",
+   "locale": "id",
+   "find": "Inokulasi dengan strain (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? yang kompatibel direkomendasikan",
+   "put": "Inokulasi dengan rhizobia yang kompatibel (bakteri penambat nitrogen) direkomendasikan",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-11-r-es",
+   "locale": "es",
+   "find": "con cepas compatibles de (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? en suelos",
+   "put": "con rizobios compatibles (bacterias fijadoras de nitrógeno) en suelos",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-12-p-en",
+   "locale": "en",
+   "find": "through (their )?(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? symbiosis",
+   "put": "through \\g<1>symbiosis with compatible rhizobia (nitrogen-fixing bacteria)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-12-p-ms",
+   "locale": "ms",
+   "find": "melalui simbiosis (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? mereka",
+   "put": "melalui simbiosis mereka dengan rhizobia yang serasi (bakteria pengikat nitrogen)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-12-p-id",
+   "locale": "id",
+   "find": "melalui simbiosis (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? mereka",
+   "put": "melalui simbiosis mereka dengan rhizobia yang kompatibel (bakteri penambat nitrogen)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-12-p-es",
+   "locale": "es",
+   "find": "mediante (la|su) simbiosis con (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?",
+   "put": "mediante \\g<1> simbiosis con rizobios compatibles (bacterias fijadoras de nitrógeno)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-12-a-en",
+   "locale": "en",
+   "find": "through (their )?(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? symbiosis",
+   "put": "through \\g<1>symbiosis with compatible rhizobia (nitrogen-fixing bacteria)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-12-a-ms",
+   "locale": "ms",
+   "find": "melalui simbiosis (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? mereka",
+   "put": "melalui simbiosis mereka dengan rhizobia yang serasi (bakteria pengikat nitrogen)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-12-a-id",
+   "locale": "id",
+   "find": "melalui simbiosis (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? mereka",
+   "put": "melalui simbiosis mereka dengan rhizobia yang kompatibel (bakteri penambat nitrogen)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-12-a-es",
+   "locale": "es",
+   "find": "mediante (la|su) simbiosis con (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?",
+   "put": "mediante \\g<1> simbiosis con rizobios compatibles (bacterias fijadoras de nitrógeno)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-12-r-en",
+   "locale": "en",
+   "find": "through (their )?(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? symbiosis",
+   "put": "through \\g<1>symbiosis with compatible rhizobia (nitrogen-fixing bacteria)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-12-r-ms",
+   "locale": "ms",
+   "find": "melalui simbiosis (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? mereka",
+   "put": "melalui simbiosis mereka dengan rhizobia yang serasi (bakteria pengikat nitrogen)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-12-r-id",
+   "locale": "id",
+   "find": "melalui simbiosis (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? mereka",
+   "put": "melalui simbiosis mereka dengan rhizobia yang kompatibel (bakteri penambat nitrogen)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-12-r-es",
+   "locale": "es",
+   "find": "mediante (la|su) simbiosis con (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?",
+   "put": "mediante \\g<1> simbiosis con rizobios compatibles (bacterias fijadoras de nitrógeno)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-13-p-en",
+   "locale": "en",
+   "find": "soil bacteria of the (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? genus",
+   "put": "soil bacteria known as rhizobia (nitrogen-fixing bacteria)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-13-p-ms",
+   "locale": "ms",
+   "find": "melalui simbiosis (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?,",
+   "put": "melalui simbiosis dengan rhizobia yang serasi (bakteria pengikat nitrogen),",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-13-p-id",
+   "locale": "id",
+   "find": "melalui simbiosis (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?,",
+   "put": "melalui simbiosis dengan rhizobia yang kompatibel (bakteri penambat nitrogen),",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-13-p-es",
+   "locale": "es",
+   "find": "bacterias del suelo del género (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?,",
+   "put": "bacterias del suelo conocidas como rizobios (bacterias fijadoras de nitrógeno),",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-13-a-en",
+   "locale": "en",
+   "find": "soil bacteria of the (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? genus",
+   "put": "soil bacteria known as rhizobia (nitrogen-fixing bacteria)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-13-a-ms",
+   "locale": "ms",
+   "find": "melalui simbiosis (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?,",
+   "put": "melalui simbiosis dengan rhizobia yang serasi (bakteria pengikat nitrogen),",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-13-a-id",
+   "locale": "id",
+   "find": "melalui simbiosis (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?,",
+   "put": "melalui simbiosis dengan rhizobia yang kompatibel (bakteri penambat nitrogen),",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-13-a-es",
+   "locale": "es",
+   "find": "bacterias del suelo del género (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?,",
+   "put": "bacterias del suelo conocidas como rizobios (bacterias fijadoras de nitrógeno),",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-13-r-en",
+   "locale": "en",
+   "find": "soil bacteria of the (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? genus",
+   "put": "soil bacteria known as rhizobia (nitrogen-fixing bacteria)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-13-r-ms",
+   "locale": "ms",
+   "find": "melalui simbiosis (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?,",
+   "put": "melalui simbiosis dengan rhizobia yang serasi (bakteria pengikat nitrogen),",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-13-r-id",
+   "locale": "id",
+   "find": "melalui simbiosis (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?,",
+   "put": "melalui simbiosis dengan rhizobia yang kompatibel (bakteri penambat nitrogen),",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-13-r-es",
+   "locale": "es",
+   "find": "bacterias del suelo del género (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?,",
+   "put": "bacterias del suelo conocidas como rizobios (bacterias fijadoras de nitrógeno),",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-14-p-en",
+   "locale": "en",
+   "find": "soil bacteria called (?:<em>)?Rhizobium(?:</(?:em|i)>)?,",
+   "put": "soil bacteria called rhizobia (nitrogen-fixing bacteria),",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-14-p-ms",
+   "locale": "ms",
+   "find": "bakteria tanah genus (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?",
+   "put": "bakteria tanah yang dikenali sebagai rhizobia (bakteria pengikat nitrogen)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-14-p-id",
+   "locale": "id",
+   "find": "bakteri tanah dari genus\\s+(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?\\s*,",
+   "put": "bakteri tanah yang dikenal sebagai rhizobia (bakteri penambat nitrogen),",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-14-p-es",
+   "locale": "es",
+   "find": "bacterias del suelo llamadas (?:<em>)?Rhizobium(?:</(?:em|i)>)?,",
+   "put": "bacterias del suelo llamadas rizobios (bacterias fijadoras de nitrógeno),",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-14-a-en",
+   "locale": "en",
+   "find": "soil bacteria called (?:<em>)?Rhizobium(?:</(?:em|i)>)?,",
+   "put": "soil bacteria called rhizobia (nitrogen-fixing bacteria),",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-14-a-ms",
+   "locale": "ms",
+   "find": "bakteria tanah genus (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?",
+   "put": "bakteria tanah yang dikenali sebagai rhizobia (bakteria pengikat nitrogen)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-14-a-id",
+   "locale": "id",
+   "find": "bakteri tanah dari genus\\s+(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?\\s*,",
+   "put": "bakteri tanah yang dikenal sebagai rhizobia (bakteri penambat nitrogen),",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-14-a-es",
+   "locale": "es",
+   "find": "bacterias del suelo llamadas (?:<em>)?Rhizobium(?:</(?:em|i)>)?,",
+   "put": "bacterias del suelo llamadas rizobios (bacterias fijadoras de nitrógeno),",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-14-r-en",
+   "locale": "en",
+   "find": "soil bacteria called (?:<em>)?Rhizobium(?:</(?:em|i)>)?,",
+   "put": "soil bacteria called rhizobia (nitrogen-fixing bacteria),",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-14-r-ms",
+   "locale": "ms",
+   "find": "bakteria tanah genus (?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?",
+   "put": "bakteria tanah yang dikenali sebagai rhizobia (bakteria pengikat nitrogen)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-14-r-id",
+   "locale": "id",
+   "find": "bakteri tanah dari genus\\s+(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)?\\s*,",
+   "put": "bakteri tanah yang dikenal sebagai rhizobia (bakteri penambat nitrogen),",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-14-r-es",
+   "locale": "es",
+   "find": "bacterias del suelo llamadas (?:<em>)?Rhizobium(?:</(?:em|i)>)?,",
+   "put": "bacterias del suelo llamadas rizobios (bacterias fijadoras de nitrógeno),",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-15-p-en",
+   "locale": "en",
+   "find": "fast-growing (?:<em>)?Rhizobium(?:</(?:em|i)>)? species",
+   "put": "fast-growing rhizobia",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-15-p-ms",
+   "locale": "ms",
+   "find": "tanah yang dipanggil (?:<em>)?Rhizobium(?:</(?:em|i)>)?,",
+   "put": "tanah yang dipanggil rhizobia (bakteria pengikat nitrogen),",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-15-p-id",
+   "locale": "id",
+   "find": "tanah yang disebut (?:<em>)?Rhizobium(?:</(?:em|i)>)?,",
+   "put": "tanah yang disebut rhizobia (bakteri penambat nitrogen),",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-15-p-es",
+   "locale": "es",
+   "find": "muchas especies de (?:<em>)?Rhizobium(?:</(?:em|i)>)? de crecimiento rápido",
+   "put": "muchos rizobios de crecimiento rápido",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-15-a-en",
+   "locale": "en",
+   "find": "fast-growing (?:<em>)?Rhizobium(?:</(?:em|i)>)? species",
+   "put": "fast-growing rhizobia",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-15-a-ms",
+   "locale": "ms",
+   "find": "tanah yang dipanggil (?:<em>)?Rhizobium(?:</(?:em|i)>)?,",
+   "put": "tanah yang dipanggil rhizobia (bakteria pengikat nitrogen),",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-15-a-id",
+   "locale": "id",
+   "find": "tanah yang disebut (?:<em>)?Rhizobium(?:</(?:em|i)>)?,",
+   "put": "tanah yang disebut rhizobia (bakteri penambat nitrogen),",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-15-a-es",
+   "locale": "es",
+   "find": "muchas especies de (?:<em>)?Rhizobium(?:</(?:em|i)>)? de crecimiento rápido",
+   "put": "muchos rizobios de crecimiento rápido",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-15-r-en",
+   "locale": "en",
+   "find": "fast-growing (?:<em>)?Rhizobium(?:</(?:em|i)>)? species",
+   "put": "fast-growing rhizobia",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-15-r-ms",
+   "locale": "ms",
+   "find": "tanah yang dipanggil (?:<em>)?Rhizobium(?:</(?:em|i)>)?,",
+   "put": "tanah yang dipanggil rhizobia (bakteria pengikat nitrogen),",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-15-r-id",
+   "locale": "id",
+   "find": "tanah yang disebut (?:<em>)?Rhizobium(?:</(?:em|i)>)?,",
+   "put": "tanah yang disebut rhizobia (bakteri penambat nitrogen),",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-15-r-es",
+   "locale": "es",
+   "find": "muchas especies de (?:<em>)?Rhizobium(?:</(?:em|i)>)? de crecimiento rápido",
+   "put": "muchos rizobios de crecimiento rápido",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-16-p-en",
+   "locale": "en",
+   "find": "(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? strains that nodulate Malaysian",
+   "put": "Rhizobia strains that nodulate Malaysian",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-16-p-ms",
+   "locale": "ms",
+   "find": "banyak spesies (?:<em>)?Rhizobium(?:</(?:em|i)>)? yang cepat tumbuh",
+   "put": "banyak rhizobia yang cepat tumbuh",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-16-p-id",
+   "locale": "id",
+   "find": "banyak spesies (?:<em>)?Rhizobium(?:</(?:em|i)>)? yang tumbuh cepat",
+   "put": "banyak rhizobia yang tumbuh cepat",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-16-p-es",
+   "locale": "es",
+   "find": "entre la leguminosa y (?:<em>)?Rhizobium(?:</(?:em|i)>)?",
+   "put": "entre la leguminosa y los rizobios",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-16-a-en",
+   "locale": "en",
+   "find": "(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? strains that nodulate Malaysian",
+   "put": "Rhizobia strains that nodulate Malaysian",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-16-a-ms",
+   "locale": "ms",
+   "find": "banyak spesies (?:<em>)?Rhizobium(?:</(?:em|i)>)? yang cepat tumbuh",
+   "put": "banyak rhizobia yang cepat tumbuh",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-16-a-id",
+   "locale": "id",
+   "find": "banyak spesies (?:<em>)?Rhizobium(?:</(?:em|i)>)? yang tumbuh cepat",
+   "put": "banyak rhizobia yang tumbuh cepat",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-16-a-es",
+   "locale": "es",
+   "find": "entre la leguminosa y (?:<em>)?Rhizobium(?:</(?:em|i)>)?",
+   "put": "entre la leguminosa y los rizobios",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-16-r-en",
+   "locale": "en",
+   "find": "(?:<em>)?Bradyrhizobium(?:</(?:em|i)>)? strains that nodulate Malaysian",
+   "put": "Rhizobia strains that nodulate Malaysian",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-16-r-ms",
+   "locale": "ms",
+   "find": "banyak spesies (?:<em>)?Rhizobium(?:</(?:em|i)>)? yang cepat tumbuh",
+   "put": "banyak rhizobia yang cepat tumbuh",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-16-r-id",
+   "locale": "id",
+   "find": "banyak spesies (?:<em>)?Rhizobium(?:</(?:em|i)>)? yang tumbuh cepat",
+   "put": "banyak rhizobia yang tumbuh cepat",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-16-r-es",
+   "locale": "es",
+   "find": "entre la leguminosa y (?:<em>)?Rhizobium(?:</(?:em|i)>)?",
+   "put": "entre la leguminosa y los rizobios",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-17-p-en",
+   "locale": "en",
+   "find": "(?:<em>)?Rhizobium(?:</(?:em|i)>)? survival in liquid",
+   "put": "Rhizobia survival in liquid",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-17-p-ms",
+   "locale": "ms",
+   "find": "(?<!5 g )(?<!5 g inokulan )(?<!5 g <em>)(?<!5 g <i>)\\b(?:Bradyrhizobium|Bradyrhizobia|Rhizobium)\\b(?!(?:</(?:em|i)>)?\\s*(?:\\(strain RRI|bagi setiap))(?!(?:</(?:em|i)>)?\\s+yang\\s+sesuai,\\s+membantu)",
+   "put": "rhizobia",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-17-p-id",
+   "locale": "id",
+   "find": "(?<!5 g )(?<!5 g inokulan )(?<!5 g <em>)(?<!5 g <i>)\\b(?:Bradyrhizobium|Bradyrhizobia|Rhizobium)\\b(?!(?:</(?:em|i)>)?\\s*(?:\\((?:strain|galur) RRI|per kg))(?!(?:</(?:em|i)>)?\\s+yang\\s+sesuai,\\s+membantu)",
+   "put": "rhizobia",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-17-p-es",
+   "locale": "es",
+   "find": "(?<!g de )(?<!g de inoculante de )(?<!g de <em>)(?<!g de <i>)\\b(?:Bradyrhizobium|Bradyrhizobia|Rhizobium)\\b(?!(?:</(?:em|i)>)?\\s*(?:\\(cepa RRI|por kg))(?!(?:</(?:em|i)>)?\\s+adecuado,\\s+ayuda\\s+a)",
+   "put": "rizobios",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-17-a-en",
+   "locale": "en",
+   "find": "(?:<em>)?Rhizobium(?:</(?:em|i)>)? survival in liquid",
+   "put": "Rhizobia survival in liquid",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-17-a-ms",
+   "locale": "ms",
+   "find": "(?<!5 g )(?<!5 g inokulan )(?<!5 g <em>)(?<!5 g <i>)\\b(?:Bradyrhizobium|Bradyrhizobia|Rhizobium)\\b(?!(?:</(?:em|i)>)?\\s*(?:\\(strain RRI|bagi setiap))(?!(?:</(?:em|i)>)?\\s+yang\\s+sesuai,\\s+membantu)",
+   "put": "rhizobia",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-17-a-id",
+   "locale": "id",
+   "find": "(?<!5 g )(?<!5 g inokulan )(?<!5 g <em>)(?<!5 g <i>)\\b(?:Bradyrhizobium|Bradyrhizobia|Rhizobium)\\b(?!(?:</(?:em|i)>)?\\s*(?:\\((?:strain|galur) RRI|per kg))(?!(?:</(?:em|i)>)?\\s+yang\\s+sesuai,\\s+membantu)",
+   "put": "rhizobia",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-17-a-es",
+   "locale": "es",
+   "find": "(?<!g de )(?<!g de inoculante de )(?<!g de <em>)(?<!g de <i>)\\b(?:Bradyrhizobium|Bradyrhizobia|Rhizobium)\\b(?!(?:</(?:em|i)>)?\\s*(?:\\(cepa RRI|por kg))(?!(?:</(?:em|i)>)?\\s+adecuado,\\s+ayuda\\s+a)",
+   "put": "rizobios",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-17-r-en",
+   "locale": "en",
+   "find": "(?:<em>)?Rhizobium(?:</(?:em|i)>)? survival in liquid",
+   "put": "Rhizobia survival in liquid",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-17-r-ms",
+   "locale": "ms",
+   "find": "(?<!5 g )(?<!5 g inokulan )(?<!5 g <em>)(?<!5 g <i>)\\b(?:Bradyrhizobium|Bradyrhizobia|Rhizobium)\\b(?!(?:</(?:em|i)>)?\\s*(?:\\(strain RRI|bagi setiap))(?!(?:</(?:em|i)>)?\\s+yang\\s+sesuai,\\s+membantu)(?!(?:</(?:em|i)>)?\\.)",
+   "put": "rhizobia",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-17-r-id",
+   "locale": "id",
+   "find": "(?<!5 g )(?<!5 g inokulan )(?<!5 g <em>)(?<!5 g <i>)\\b(?:Bradyrhizobium|Bradyrhizobia|Rhizobium)\\b(?!(?:</(?:em|i)>)?\\s*(?:\\((?:strain|galur) RRI|per kg))(?!(?:</(?:em|i)>)?\\s+yang\\s+sesuai,\\s+membantu)(?!(?:</(?:em|i)>)?\\.)",
+   "put": "rhizobia",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-17-r-es",
+   "locale": "es",
+   "find": "(?<!g de )(?<!g de inoculante de )(?<!g de <em>)(?<!g de <i>)\\b(?:Bradyrhizobium|Bradyrhizobia|Rhizobium)\\b(?!(?:</(?:em|i)>)?\\s*(?:\\(cepa RRI|por kg))(?!(?:</(?:em|i)>)?\\s+adecuado,\\s+ayuda\\s+a)(?!(?:</(?:em|i)>)?\\.)",
+   "put": "rizobios",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "n2-18-p-en",
+   "locale": "en",
+   "find": "(?<!5 g )(?<!5 g of )(?<!5 g <em>)(?<!5 g <i>)(?<!5 g of <em>)(?<!5 g of <i>)\\b(?:Bradyrhizobium|Bradyrhizobia|Rhizobium)\\b(?!(?:</(?:em|i)>)?\\s*(?:\\(RRI|inoculant \\(RRI|inoculant per kg|per kg))(?!(?:</(?:em|i)>)?\\s+inoculant\\s+gives\\s+the\\s+best)(?!(?:</(?:em|i)>)?\\s+inoculant,\\s+helps\\s+lay)",
+   "put": "rhizobia",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide",
+    "cover-crops-guide",
+    "centrosema-pubescens-cover-crop-guide",
+    "calopogonium-mucunoides-cover-crop-guide",
+    "calopogonium-caeruleum-cover-crop-guide",
+    "cover-crops-indonesian-rubber",
+    "humic-acid-vs-biofertiliser"
+   ]
+  },
+  {
+   "id": "n2-18-a-en",
+   "locale": "en",
+   "find": "(?<!5 g )(?<!5 g of )(?<!5 g <em>)(?<!5 g <i>)(?<!5 g of <em>)(?<!5 g of <i>)\\b(?:Bradyrhizobium|Bradyrhizobia|Rhizobium)\\b(?!(?:</(?:em|i)>)?\\s*(?:\\(RRI|inoculant \\(RRI|inoculant per kg|per kg))(?!(?:</(?:em|i)>)?\\s+inoculant\\s+gives\\s+the\\s+best)(?!(?:</(?:em|i)>)?\\s+inoculant,\\s+helps\\s+lay)",
+   "put": "rhizobia",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+    "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+    "reducing-urea-oil-palm",
+    "soil-biology-malaysian-paddy-systems",
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+    "soil-health-foundations-cover-crops-malaysian-plantations",
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+    "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf"
+   ]
+  },
+  {
+   "id": "n2-18-r-en",
+   "locale": "en",
+   "find": "(?<!5 g )(?<!5 g of )(?<!5 g <em>)(?<!5 g <i>)(?<!5 g of <em>)(?<!5 g of <i>)\\b(?:Bradyrhizobium|Bradyrhizobia|Rhizobium)\\b(?!(?:</(?:em|i)>)?\\s*(?:\\(RRI|inoculant \\(RRI|inoculant per kg|per kg))(?!(?:</(?:em|i)>)?\\s+inoculant\\s+gives\\s+the\\s+best)(?!(?:</(?:em|i)>)?\\s+inoculant,\\s+helps\\s+lay)(?!(?:</(?:em|i)>)?\\s+inoculant\\.)",
+   "put": "rhizobia",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  }
+ ]
+}
