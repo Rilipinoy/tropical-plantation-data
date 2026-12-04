@@ -3,68 +3,7 @@
  "errors": [],
  "mode": "dry",
  "patch": "cs-000-probe",
- "rows": [
-  {
-   "action": "change",
-   "handle": "pueraria-javanica-pj",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "design value. It forms rapid ground cover; in young rubber in Côte d'Ivoire, a Pueraria co",
-    "design value. The same trial found the cover reduced young rubber trees' drought resilienc"
-   ],
-   "n": 2,
-   "near": " (Clermont-Dauphin et al. 2016), a measured upper reference point rather than a design value. It forms rapid ground cover; in young rubber in Côte d'Ivoire, a Pueraria cover in the inter-row cut runoff by 88% and soil loss by 98% versus bare soil on 1 m² plots over three years, and adding spread logging residues almost eliminated both (Perron et al. 2024). Chemiseed Sdn",
-   "note": false,
-   "rule": "probe-en",
-   "type": "product"
-  },
-  {
-   "action": "change",
-   "handle": "pueraria-javanica-pj",
-   "key": "body_html",
-   "locale": "ms",
-   "matched": [
-    "nilai reka bentuk. Ia membentuk litupan tanah dengan cepat; di kawasan getah muda di Côte ",
-    "nilai reka bentuk. Percubaan yang sama mendapati tanaman penutup itu mengurangkan daya tah"
-   ],
-   "n": 2,
-   "near": "dfa (Clermont-Dauphin et al. 2016), iaitu titik rujukan atas yang diukur, bukan nilai reka bentuk. Ia membentuk litupan tanah dengan cepat; di kawasan getah muda di Côte d'Ivoire, litupan Pueraria di antara barisan mengurangkan air larian sebanyak 88% dan kehilangan tanah sebanyak 98% berbanding tanah terdedah pada plot 1 m² dalam tempoh tiga tahun, dan apabila sisa tebangan",
-   "note": false,
-   "rule": "probe-ms",
-   "type": "product"
-  },
-  {
-   "action": "change",
-   "handle": "pueraria-javanica-pj",
-   "key": "body_html",
-   "locale": "id",
-   "matched": [
-    "nilai desain. Tanaman ini cepat menutup tanah; pada karet muda di Pantai Gading, penutup P",
-    "nilai desain. Uji yang sama menemukan bahwa tanaman penutup menurunkan ketahanan kekeringa"
-   ],
-   "n": 2,
-   "near": " (Clermont-Dauphin et al. 2016), yaitu titik acuan atas hasil pengukuran, bukan nilai desain. Tanaman ini cepat menutup tanah; pada karet muda di Pantai Gading, penutup Pueraria di gawangan menurunkan aliran permukaan sebesar 88% dan kehilangan tanah sebesar 98% dibandingkan tanah terbuka pada plot 1 m² selama tiga tahun, dan bila sisa tebangan juga disebar, keduanya ha",
-   "note": false,
-   "rule": "probe-id",
-   "type": "product"
-  },
-  {
-   "action": "change",
-   "handle": "pueraria-javanica-pj",
-   "key": "body_html",
-   "locale": "es",
-   "matched": [
-    "valor de diseño. El mismo ensayo encontró que la cobertura redujo la resiliencia a la sequ",
-    "valor de diseño. Forma una cobertura del suelo rápida; en caucho joven en Côte d'Ivoire, u"
-   ],
-   "n": 2,
-   "near": " (Clermont-Dauphin et al. 2016), un punto de referencia superior medido y no un valor de diseño. Forma una cobertura del suelo rápida; en caucho joven en Côte d'Ivoire, una cobertura de Pueraria en la entrelínea redujo la escorrentía en 88% y la pérdida de suelo en 98% frente al suelo desnudo en parcelas de 1 m² durante tres años, y añadir residuos de tala esparcidos elimi",
-   "note": false,
-   "rule": "probe-es",
-   "type": "product"
-  }
- ],
+ "rows": [],
  "saved": 0,
  "scopes": [
   "write_content",
@@ -74,22 +13,5 @@
  ],
  "skipped": [],
  "store": "chemiseed",
- "tally": {
-  "probe-en | en | product | change": {
-   "matches": 2,
-   "records": 1
-  },
-  "probe-es | es | product | change": {
-   "matches": 2,
-   "records": 1
-  },
-  "probe-id | id | product | change": {
-   "matches": 2,
-   "records": 1
-  },
-  "probe-ms | ms | product | change": {
-   "matches": 2,
-   "records": 1
-  }
- }
+ "tally": {}
 }
