@@ -1,6 +1,6 @@
 {
  "store": "chemiseed",
- "active": false,
+ "active": true,
  "apply": false,
  "languages": [
   "ms",
@@ -11,7 +11,7 @@
   {
    "id": "probe-en",
    "locale": "en",
-   "find": "(?i)[^<>]{0,50}\\b(?:up to|about|around|sehingga|hingga|hasta|unos|alrededor de|cerca de|lebih kurang)(?:\\s|&nbsp;|<[^>]+>)+250\\b[^<>]{0,70}",
+   "find": "(?i)[^<>]{0,60}\\b(?:up to|by about|about|sehingga|hingga|hasta|sekitar|kira-kira|aproximadamente|alrededor de(?:l)?|un)(?:\\s|&nbsp;|<[^>]+>)+(?:88|98)\\b[^<>]{0,60}",
    "put": "\\g<0>",
    "types": [
     "page",
@@ -24,7 +24,7 @@
   {
    "id": "probe-ms",
    "locale": "ms",
-   "find": "(?i)[^<>]{0,50}\\b(?:up to|about|around|sehingga|hingga|hasta|unos|alrededor de|cerca de|lebih kurang)(?:\\s|&nbsp;|<[^>]+>)+250\\b[^<>]{0,70}",
+   "find": "(?i)[^<>]{0,60}\\b(?:up to|by about|about|sehingga|hingga|hasta|sekitar|kira-kira|aproximadamente|alrededor de(?:l)?|un)(?:\\s|&nbsp;|<[^>]+>)+(?:88|98)\\b[^<>]{0,60}",
    "put": "\\g<0>",
    "types": [
     "page",
@@ -37,7 +37,7 @@
   {
    "id": "probe-id",
    "locale": "id",
-   "find": "(?i)[^<>]{0,50}\\b(?:up to|about|around|sehingga|hingga|hasta|unos|alrededor de|cerca de|lebih kurang)(?:\\s|&nbsp;|<[^>]+>)+250\\b[^<>]{0,70}",
+   "find": "(?i)[^<>]{0,60}\\b(?:up to|by about|about|sehingga|hingga|hasta|sekitar|kira-kira|aproximadamente|alrededor de(?:l)?|un)(?:\\s|&nbsp;|<[^>]+>)+(?:88|98)\\b[^<>]{0,60}",
    "put": "\\g<0>",
    "types": [
     "page",
@@ -50,7 +50,7 @@
   {
    "id": "probe-es",
    "locale": "es",
-   "find": "(?i)[^<>]{0,50}\\b(?:up to|about|around|sehingga|hingga|hasta|unos|alrededor de|cerca de|lebih kurang)(?:\\s|&nbsp;|<[^>]+>)+250\\b[^<>]{0,70}",
+   "find": "(?i)[^<>]{0,60}\\b(?:up to|by about|about|sehingga|hingga|hasta|sekitar|kira-kira|aproximadamente|alrededor de(?:l)?|un)(?:\\s|&nbsp;|<[^>]+>)+(?:88|98)\\b[^<>]{0,60}",
    "put": "\\g<0>",
    "types": [
     "page",
@@ -60,6 +60,5 @@
     "metafield"
    ]
   }
- ],
- "status": "Applied on Chemiseed (en, ms, id, es) on 4 Dec 2026 UTC; switched off."
+ ]
 }
