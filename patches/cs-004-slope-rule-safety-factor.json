@@ -1,0 +1,348 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es"
+ ],
+ "rules": [
+  {
+   "id": "e7-choose-a-en",
+   "locale": "en",
+   "find": "For\\s+new\\s+oil\\s+palm\\s+planting\\s+on\\s+flat\\s+to\\s+moderate\\s+slopes,\\s+a\\s+PJ\\s+and\\s+MB\\s+combination\\s+gives\\s+early\\s+cover\\s+with\\s+strong\\s+long\\-term\\s+performance\\.",
+   "put": "For new oil palm planting, a PJ and MB combination gives ground cover through the immature years with strong long-term performance.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-choose-cover-crops-malaysian-estate"
+   ]
+  },
+  {
+   "id": "e7-choose-a-ms",
+   "locale": "ms",
+   "find": "Untuk\\s+penanaman\\s+kelapa\\s+sawit\\s+baharu\\s+di\\s+kawasan\\s+rata\\s+hingga\\s+cerun\\s+sederhana,\\s+gabungan\\s+PJ\\s+dan\\s+MB\\s+memberikan\\s+litupan\\s+awal\\s+dengan\\s+prestasi\\s+jangka\\s+panjang\\s+yang\\s+kukuh\\.",
+   "put": "Untuk penanaman kelapa sawit baharu, gabungan PJ dan MB memberikan litupan bumi sepanjang tahun-tahun belum matang dengan prestasi jangka panjang yang kukuh.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-choose-cover-crops-malaysian-estate"
+   ]
+  },
+  {
+   "id": "e7-choose-a-id",
+   "locale": "id",
+   "find": "Untuk\\s+penanaman\\s+kelapa\\s+sawit\\s+baru\\s+di\\s+lahan\\s+datar\\s+hingga\\s+lereng\\s+sedang,\\s+kombinasi\\s+PJ\\s+dan\\s+MB\\s+memberikan\\s+tutupan\\s+awal\\s+dengan\\s+kinerja\\s+jangka\\s+panjang\\s+yang\\s+kuat\\.",
+   "put": "Untuk penanaman kelapa sawit baru, kombinasi PJ dan MB memberikan tutupan tanah selama masa tanaman belum menghasilkan dengan kinerja jangka panjang yang kuat.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-choose-cover-crops-malaysian-estate"
+   ]
+  },
+  {
+   "id": "e7-choose-a-es",
+   "locale": "es",
+   "find": "Para\\s+una\\s+nueva\\s+siembra\\s+de\\s+palma\\s+de\\s+aceite\\s+en\\s+terreno\\s+plano\\s+o\\s+de\\s+pendiente\\s+moderada,\\s+una\\s+combinación\\s+de\\s+PJ\\s+y\\s+MB\\s+brinda\\s+cobertura\\s+temprana\\s+con\\s+un\\s+desempeño\\s+sólido\\s+a\\s+largo\\s+plazo\\.",
+   "put": "Para una nueva siembra de palma de aceite, una combinación de PJ y MB brinda cobertura del suelo durante los años inmaduros con un desempeño sólido a largo plazo.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-choose-cover-crops-malaysian-estate"
+   ]
+  },
+  {
+   "id": "q1-choose-b-en",
+   "locale": "en",
+   "find": "use\\s+CP\\s+as\\s+the\\s+main\\s+species,\\s+possibly\\s+with\\s+PJ\\s+in\\s+lighter\\s+areas",
+   "put": "use CP or CC as the main species, possibly with PJ in lighter areas",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-choose-cover-crops-malaysian-estate"
+   ]
+  },
+  {
+   "id": "q1-choose-b-ms",
+   "locale": "ms",
+   "find": "gunakan\\s+CP\\s+sebagai\\s+spesies\\s+utama,\\s+mungkin\\s+dengan\\s+PJ",
+   "put": "gunakan CP atau CC sebagai spesies utama, mungkin dengan PJ",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-choose-cover-crops-malaysian-estate"
+   ]
+  },
+  {
+   "id": "q1-choose-b-id",
+   "locale": "id",
+   "find": "gunakan\\s+CP\\s+sebagai\\s+spesies\\s+utama,\\s+mungkin\\s+dengan\\s+PJ",
+   "put": "gunakan CP atau CC sebagai spesies utama, mungkin dengan PJ",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-choose-cover-crops-malaysian-estate"
+   ]
+  },
+  {
+   "id": "q1-choose-b-es",
+   "locale": "es",
+   "find": "use\\s+CP\\s+como\\s+especie\\s+principal,\\s+posiblemente\\s+con\\s+PJ",
+   "put": "use CP o CC como especie principal, posiblemente con PJ",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-choose-cover-crops-malaysian-estate"
+   ]
+  },
+  {
+   "id": "e7-choose-c-en",
+   "locale": "en",
+   "find": "For\\s+steep\\s+terrain\\s+needing\\s+erosion\\s+control,\\s+use\\s+MB\\s+as\\s+the\\s+main\\s+species\\s+with\\s+PJ\\s+for\\s+early\\s+cover\\s+while\\s+MB\\s+establishes\\.",
+   "put": "For sloping terrain needing erosion control, both MB and PJ are used; choose between them from site conditions and how much management the team can give, not from slope steepness alone.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-choose-cover-crops-malaysian-estate"
+   ]
+  },
+  {
+   "id": "e7-choose-c-ms",
+   "locale": "ms",
+   "find": "Untuk\\s+rupa\\s+bumi\\s+curam\\s+yang\\s+memerlukan\\s+kawalan\\s+hakisan,\\s+gunakan\\s+MB\\s+sebagai\\s+spesies\\s+utama\\s+dengan\\s+PJ\\s+untuk\\s+litupan\\s+awal\\s+sementara\\s+MB\\s+bertapak\\.",
+   "put": "Untuk rupa bumi bercerun yang memerlukan kawalan hakisan, MB dan PJ kedua-duanya digunakan; pilih antara keduanya berdasarkan keadaan tapak dan tahap pengurusan yang mampu diberikan oleh pasukan, bukan berdasarkan kecuraman cerun semata-mata.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-choose-cover-crops-malaysian-estate"
+   ]
+  },
+  {
+   "id": "e7-choose-c-id",
+   "locale": "id",
+   "find": "Untuk\\s+medan\\s+curam\\s+yang\\s+memerlukan\\s+pengendalian\\s+erosi,\\s+gunakan\\s+MB\\s+sebagai\\s+spesies\\s+utama\\s+dengan\\s+PJ\\s+untuk\\s+tutupan\\s+awal\\s+selama\\s+MB\\s+tumbuh\\.",
+   "put": "Untuk lahan berlereng yang memerlukan pengendalian erosi, MB dan PJ sama-sama digunakan; pilih di antara keduanya berdasarkan kondisi lokasi dan tingkat pengelolaan yang mampu diberikan tim, bukan berdasarkan kecuraman lereng semata.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-choose-cover-crops-malaysian-estate"
+   ]
+  },
+  {
+   "id": "e7-choose-c-es",
+   "locale": "es",
+   "find": "Para\\s+terrenos\\s+escarpados\\s+que\\s+necesitan\\s+control\\s+de\\s+la\\s+erosión,\\s+use\\s+MB\\s+como\\s+especie\\s+principal\\s+con\\s+PJ\\s+para\\s+la\\s+cobertura\\s+temprana\\s+mientras\\s+se\\s+establece\\s+la\\s+MB\\.",
+   "put": "Para terrenos con pendiente que necesitan control de la erosión, se usan tanto MB como PJ; elija entre ellas según las condiciones del sitio y el manejo que el equipo pueda dar, no solo según la inclinación de la pendiente.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-choose-cover-crops-malaysian-estate"
+   ]
+  },
+  {
+   "id": "e1-choose-d-en",
+   "locale": "en",
+   "find": "PJ(’|&rsquo;|&#8217;|')s trailing habit and relatively quick establishment give good early erosion protection\\.",
+   "put": "PJ\\g<1>s trailing habit gives good erosion protection once the cover is established.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-choose-cover-crops-malaysian-estate"
+   ]
+  },
+  {
+   "id": "e1-choose-d-ms",
+   "locale": "ms",
+   "find": "Tabiat\\s+PJ\\s+yang\\s+menjalar\\s+dan\\s+penubuhannya\\s+yang\\s+agak\\s+cepat\\s+memberikan\\s+perlindungan\\s+awal\\s+yang\\s+baik\\s+terhadap\\s+hakisan\\.",
+   "put": "Tabiat PJ yang menjalar memberikan perlindungan yang baik terhadap hakisan setelah litupan bertapak.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-choose-cover-crops-malaysian-estate"
+   ]
+  },
+  {
+   "id": "e1-choose-d-id",
+   "locale": "id",
+   "find": "Sifat\\s+PJ\\s+yang\\s+merambat\\s+dan\\s+pertumbuhannya\\s+yang\\s+relatif\\s+cepat\\s+memberikan\\s+perlindungan\\s+awal\\s+yang\\s+baik\\s+terhadap\\s+erosi\\.",
+   "put": "Sifat PJ yang merambat memberikan perlindungan yang baik terhadap erosi setelah penutup tanahnya mapan.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-choose-cover-crops-malaysian-estate"
+   ]
+  },
+  {
+   "id": "e1-choose-d-es",
+   "locale": "es",
+   "find": "El\\s+hábito\\s+rastrero\\s+de\\s+la\\s+PJ\\s+y\\s+su\\s+establecimiento\\s+relativamente\\s+rápido\\s+brindan\\s+una\\s+buena\\s+protección\\s+temprana\\s+contra\\s+la\\s+erosión\\.",
+   "put": "El hábito rastrero de la PJ brinda una buena protección contra la erosión una vez establecida la cobertura.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-choose-cover-crops-malaysian-estate"
+   ]
+  },
+  {
+   "id": "e7-moist-en",
+   "locale": "en",
+   "find": "Where ((?:<[^>]+>)*Mucuna bracteata(?:</[^>]+>)*) has limitations, such as steep terrain or partial shade zones,",
+   "put": "Where \\g<1> is not the right fit, for example where the team cannot keep it off young palms,",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-mulch-soil-moisture-evapotranspiration-malaysia-water"
+   ]
+  },
+  {
+   "id": "e7-moist-ms",
+   "locale": "ms",
+   "find": "Di mana ((?:<[^>]+>)*Mucuna bracteata(?:</[^>]+>)*) mempunyai batasan, seperti kawasan curam atau zon teduhan separa,",
+   "put": "Di mana \\g<1> kurang sesuai, contohnya apabila pasukan tidak dapat menghalangnya daripada memanjat sawit muda,",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-mulch-soil-moisture-evapotranspiration-malaysia-water"
+   ]
+  },
+  {
+   "id": "e7-moist-id",
+   "locale": "id",
+   "find": "Di mana ((?:<[^>]+>)*Mucuna bracteata(?:</[^>]+>)*) memiliki keterbatasan, seperti medan curam atau zona naungan parsial,",
+   "put": "Di mana \\g<1> kurang cocok, misalnya ketika tim tidak dapat mencegahnya memanjat kelapa sawit muda,",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-mulch-soil-moisture-evapotranspiration-malaysia-water"
+   ]
+  },
+  {
+   "id": "e7-moist-es",
+   "locale": "es",
+   "find": "Donde ((?:<[^>]+>)*Mucuna bracteata(?:</[^>]+>)*) tiene limitaciones, como en terrenos de fuerte pendiente o zonas de sombra parcial,",
+   "put": "Donde \\g<1> no es la opción adecuada, por ejemplo cuando el equipo no puede mantenerla alejada de las palmas jóvenes,",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-mulch-soil-moisture-evapotranspiration-malaysia-water"
+   ]
+  },
+  {
+   "id": "c10-a-en",
+   "locale": "en",
+   "find": "\\s+x\\s+Safety\\s+factor",
+   "put": "",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ]
+  },
+  {
+   "id": "c10-a-ms",
+   "locale": "ms",
+   "find": "\\s+x\\s+Faktor\\s+keselamatan",
+   "put": "",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ]
+  },
+  {
+   "id": "c10-a-id",
+   "locale": "id",
+   "find": "\\s+x\\s+Faktor\\s+keamanan",
+   "put": "",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ]
+  },
+  {
+   "id": "c10-a-es",
+   "locale": "es",
+   "find": "\\s+x\\s+Factor\\s+de\\s+seguridad",
+   "put": "",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ]
+  },
+  {
+   "id": "c10-b-en",
+   "locale": "en",
+   "find": "Add\\s+a\\s+safety\\s+factor\\s+that\\s+suits\\s+your\\s+site\\s+\\(for\\s+example\\s+1\\.1\\s+to\\s+1\\.2,\\s+meaning\\s+10\\s+to\\s+20%\\s+extra\\)\\s+to\\s+account\\s+for\\s+nursery\\s+losses,\\s+field\\s+mortality\\s+during\\s+establishment,\\s+and\\s+spot\\s+gap\\-filling\\s+in\\s+the\\s+first\\s+weeks\\.",
+   "put": "The quantity for your site is confirmed on the quotation.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ]
+  },
+  {
+   "id": "c10-b-ms",
+   "locale": "ms",
+   "find": "Tambah\\s+faktor\\s+keselamatan\\s+yang\\s+sesuai\\s+dengan\\s+tapak\\s+anda\\s+\\(contohnya\\s+1\\.1\\s+hingga\\s+1\\.2,\\s+iaitu\\s+tambahan\\s+10\\s+hingga\\s+20%\\)\\s+untuk\\s+mengambil\\s+kira\\s+kehilangan\\s+di\\s+tapak\\s+semaian,\\s+kematian\\s+di\\s+lapangan\\s+semasa\\s+penanaman,\\s+dan\\s+keperluan\\s+mengisi\\s+jurang\\s+dalam\\s+minggu\\-minggu\\s+pertama\\.",
+   "put": "Kuantiti untuk tapak anda disahkan dalam sebut harga.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ]
+  },
+  {
+   "id": "c10-b-id",
+   "locale": "id",
+   "find": "Tambahkan\\s+faktor\\s+keamanan\\s+yang\\s+sesuai\\s+dengan\\s+lokasi\\s+Anda\\s+\\(misalnya\\s+1,1\\s+hingga\\s+1,2,\\s+atau\\s+tambahan\\s+10\\s+hingga\\s+20%\\)\\s+untuk\\s+memperhitungkan\\s+kehilangan\\s+di\\s+pembibitan,\\s+kematian\\s+di\\s+lapangan\\s+selama\\s+penanaman,\\s+dan\\s+penyulaman\\s+pada\\s+minggu\\-minggu\\s+pertama\\.",
+   "put": "Jumlah untuk lokasi Anda dikonfirmasi dalam penawaran.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ]
+  },
+  {
+   "id": "c10-b-es",
+   "locale": "es",
+   "find": "Añada\\s+un\\s+factor\\s+de\\s+seguridad\\s+adecuado\\s+para\\s+su\\s+sitio\\s+\\(por\\s+ejemplo,\\s+de\\s+1\\.1\\s+a\\s+1\\.2,\\s+es\\s+decir,\\s+de\\s+10\\s+a\\s+20%\\s+adicional\\)\\s+para\\s+cubrir\\s+las\\s+pérdidas\\s+en\\s+vivero,\\s+la\\s+mortalidad\\s+en\\s+campo\\s+durante\\s+el\\s+establecimiento\\s+y\\s+la\\s+resiembra\\s+puntual\\s+de\\s+huecos\\s+en\\s+las\\s+primeras\\s+semanas\\.",
+   "put": "La cantidad para su sitio se confirma en la cotización.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ]
+  }
+ ]
+}
