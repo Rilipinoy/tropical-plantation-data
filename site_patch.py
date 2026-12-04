@@ -195,6 +195,7 @@ def run(path):
         t[1] += r["n"]
     rep.update(patch=name, store=brand, mode="applied" if apply else "dry", scopes=sorted(have),
                tally={k: {"records": v[0], "matches": v[1]} for k, v in sorted(tally.items())})
+    os.makedirs(os.path.join(ROOT, "patches", "reports"), exist_ok=True)
     out = os.path.join(ROOT, "patches", "reports", "%s.%s.json" % (name, rep["mode"]))
     json.dump(rep, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
     print("%s (%s, %s): scopes %s" % (name, brand, rep["mode"], ", ".join(sorted(have))))
@@ -211,7 +212,10 @@ if __name__ == "__main__":
     for f in sorted(glob.glob(os.path.join(ROOT, "patches", "*.json"))):
         try:
             failed += run(f)
-        except RuntimeError as err:
+        except Exception as err:
+            import traceback
             print("%s: stopped: %s" % (os.path.basename(f), err))
+            os.makedirs(os.path.join(ROOT, "patches", "reports"), exist_ok=True)
+            open(os.path.join(ROOT, "patches", "reports", os.path.basename(f) + ".stopped.txt"), "w").write(traceback.format_exc()[-2000:])
             failed += 1
     sys.exit(1 if failed else 0)
