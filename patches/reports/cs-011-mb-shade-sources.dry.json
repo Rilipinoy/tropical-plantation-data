@@ -1,0 +1,163 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "patch": "cs-011-mb-shade-sources",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<td>Moderate to high through canopy maturation; biomass falls under heavy, fully closed ca"
+   ],
+   "n": 1,
+   "near": "r at 6, 12, 18 and 24 months at 320 seedlings/ha on peat (MPOB TT No. 501)</td>\n<td>Moderate to high through canopy maturation; biomass falls under heavy, fully closed canopies</td>\n</tr>\n<tr>\n<td>Calopogonium caeruleum (CC)</td>\n<td>No verified annual rate</td",
+   "note": false,
+   "rule": "mbsh-cell-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "MacDicken, K.G. et al. (1996), <em>Agroforestry Systems</em> 36:131-149;"
+   ],
+   "n": 1,
+   "near": "Perron, T. et al. (2024), <em>Science of the Total Environment</em> 913:169335; MacDicken, K.G. et al. (1996), <em>Agroforestry Systems</em> 36:131-149; Tropical Forages (CIAT and ILRI 2020); PROSEA 4 (Forages) and PROSEA 11 (Chen C",
+   "note": false,
+   "rule": "mbsh-src-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<td>Sederhana hingga tinggi sepanjang kanopi menjadi matang; biojisim berkurangan di bawah"
+   ],
+   "n": 1,
+   "near": "18 dan 24 bulan dengan 320 anak pokok/ha di tanah gambut (MPOB TT No. 501)</td>\n<td>Sederhana hingga tinggi sepanjang kanopi menjadi matang; biojisim berkurangan di bawah kanopi tebal yang tertutup sepenuhnya</td>\n</tr>\n<tr>\n<td>Calopogonium caeruleum (CC)</td>\n<td>Tiada kadar tahunan yang di",
+   "note": false,
+   "rule": "mbsh-cell-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "MacDicken, K.G. et al. (1996), <em>Agroforestry Systems</em> 36:131-149;"
+   ],
+   "n": 1,
+   "near": "Perron, T. et al. (2024), <em>Science of the Total Environment</em> 913:169335; MacDicken, K.G. et al. (1996), <em>Agroforestry Systems</em> 36:131-149; Tropical Forages (CIAT dan ILRI 2020); PROSEA 4 (Forages) dan PROSEA 11 (Chen C",
+   "note": false,
+   "rule": "mbsh-src-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<td>Sedang hingga tinggi selama kanopi menuju dewasa; biomassa menurun di bawah kanopi rap"
+   ],
+   "n": 1,
+   "near": "12, 18, dan 24 bulan dengan 320 bibit/ha di lahan gambut (MPOB TT No. 501)</td>\n<td>Sedang hingga tinggi selama kanopi menuju dewasa; biomassa menurun di bawah kanopi rapat yang tertutup penuh</td>\n</tr>\n<tr>\n<td>Calopogonium caeruleum (CC)</td>\n<td>Tidak ada laju tahunan yang",
+   "note": false,
+   "rule": "mbsh-cell-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "MacDicken, K.G. et al. (1996), <em>Agroforestry Systems</em> 36:131-149;"
+   ],
+   "n": 1,
+   "near": "Perron, T. et al. (2024), <em>Science of the Total Environment</em> 913:169335; MacDicken, K.G. et al. (1996), <em>Agroforestry Systems</em> 36:131-149; Tropical Forages (CIAT dan ILRI 2020); PROSEA 4 (Forages) dan PROSEA 11 (Chen C",
+   "note": false,
+   "rule": "mbsh-src-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<td>Moderada a alta durante la maduración del dosel; la biomasa disminuye bajo doseles den"
+   ],
+   "n": 1,
+   "near": "a los 6, 12, 18 y 24 meses con 320 plántulas/ha en turba (MPOB TT No. 501)</td>\n<td>Moderada a alta durante la maduración del dosel; la biomasa disminuye bajo doseles densos y totalmente cerrados</td>\n</tr>\n<tr>\n<td>Calopogonium caeruleum (CC)</td>\n<td>Sin tasa anual verificada</",
+   "note": false,
+   "rule": "mbsh-cell-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "MacDicken, K.G. et al. (1996), <em>Agroforestry Systems</em> 36:131-149;"
+   ],
+   "n": 1,
+   "near": "Perron, T. et al. (2024), <em>Science of the Total Environment</em> 913:169335; MacDicken, K.G. et al. (1996), <em>Agroforestry Systems</em> 36:131-149; Tropical Forages (CIAT and ILRI 2020); PROSEA 4 (Forages) and PROSEA 11 (Chen C",
+   "note": false,
+   "rule": "mbsh-src-es",
+   "type": "page"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "mbsh-cell-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "mbsh-cell-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "mbsh-cell-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "mbsh-cell-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "mbsh-src-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "mbsh-src-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "mbsh-src-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "mbsh-src-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
