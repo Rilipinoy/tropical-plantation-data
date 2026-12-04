@@ -1,0 +1,25 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "fil",
+  "es",
+  "id"
+ ],
+ "rules": [
+  {
+   "id": "n1-cerca-es",
+   "locale": "es",
+   "find": "cerca\\s+de\\s+250\\s+kg",
+   "put": "aproximadamente 250 kg",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ]
+  }
+ ]
+}
