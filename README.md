@@ -57,3 +57,7 @@ Every page ends with a quote form that posts to the store's own `/contact` endpo
 ## Search titles and descriptions
 
 Each page's search title and description are set in `build_pages.py` and written to `site/manifest.json`. `push_shopify.py` compares them with the store on every run and updates the store when they differ, so do not edit them in Shopify: the next run would put the repo's wording back. Keep descriptions within 160 characters.
+
+## Wording patches on store content
+
+`site_patch.py` makes exact find-and-replace changes to text already on the two stores (pages, and with wider app scopes also articles, products, collections and their translations). It is separate from the data refresh. Each file in `patches/` lists its rules; a file runs only while `"active"` is true, and changes nothing unless `"apply"` is true. Every run writes a report to `patches/reports/` (each match, what was saved, what was skipped for lack of scope, and what is left afterwards), and the text as it was is kept as a workflow artifact. The workflow is `.github/workflows/site-patch.yml`.
