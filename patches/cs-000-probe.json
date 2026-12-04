@@ -1,0 +1,60 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es"
+ ],
+ "rules": [
+  {
+   "id": "probe-en",
+   "locale": "en",
+   "find": "15[.,]7",
+   "put": "\\g<0>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-green-manure-before-rice-rotation"
+   ]
+  },
+  {
+   "id": "probe-ms",
+   "locale": "ms",
+   "find": "15[.,]7",
+   "put": "\\g<0>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-green-manure-before-rice-rotation"
+   ]
+  },
+  {
+   "id": "probe-id",
+   "locale": "id",
+   "find": "15[.,]7",
+   "put": "\\g<0>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-green-manure-before-rice-rotation"
+   ]
+  },
+  {
+   "id": "probe-es",
+   "locale": "es",
+   "find": "15[.,]7",
+   "put": "\\g<0>",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-green-manure-before-rice-rotation"
+   ]
+  }
+ ]
+}
