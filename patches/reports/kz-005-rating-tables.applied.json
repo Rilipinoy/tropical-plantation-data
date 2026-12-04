@@ -1,0 +1,176 @@
+{
+ "check": [],
+ "errors": [],
+ "left_after": [],
+ "mode": "applied",
+ "patch": "kz-005-rating-tables",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "best-cover-crop-seeds-coconut-oil-palm-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Shade tolerance</td>\n<td>Moderate</td>"
+   ],
+   "n": 1,
+   "near": "d>No verified species-specific nitrogen figure is published</td>\n</tr>\n<tr>\n<td>Shade tolerance</td>\n<td>Moderate</td>\n<td>Low to moderate. First to be shaded out in a mixture</td>\n<td>Moderate to h",
+   "note": false,
+   "rule": "e4e5-pj-shade-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-seeds-coconut-oil-palm-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Drought tolerance</td>\n<td>Moderate to high</td>"
+   ],
+   "n": 1,
+   "near": "</td>\n<td>Fast, the quickest of the three</td>\n<td>Moderate</td>\n</tr>\n<tr>\n<td>Drought tolerance</td>\n<td>Moderate to high</td>\n<td>Moderate</td>\n<td>Moderate</td>\n</tr>\n<tr>\n<td>Recommended seeding rate</td",
+   "note": false,
+   "rule": "e4e5-pj-drought-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica-comparison",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Moderate to good once established"
+   ],
+   "n": 1,
+   "near": "pecies for young, open plantings</td>\n</tr>\n<tr>\n<td>Drought tolerance</td>\n<td>Moderate to good once established</td>\n<td>Moderate once established, but on shallow or light soils with low wate",
+   "note": false,
+   "rule": "q2-mb-drought-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica-comparison",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Moderate once established, but on shallow or light soils"
+   ],
+   "n": 1,
+   "near": "tablished; young seedlings need adequate moisture during establishment</td>\n<td>Moderate once established, but on shallow or light soils with low water-holding capacity the cover competes for water. See the note belo",
+   "note": false,
+   "rule": "q4-pj-drought-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Good (PROSEA)"
+   ],
+   "n": 1,
+   "near": ">60 to 70% cover at about 4 months, 90 to 100% at 8 months (PROSEA 11)</td>\n<td>Good (PROSEA)</td>\n</tr>\n<tr>\n<td>\n<em>Calopogonium mucunoides</em> (CM)</td>\n<td>10 kg/ha so",
+   "note": false,
+   "rule": "e4-hub-pj-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Moderate; not quantified in the sources cited here"
+   ],
+   "n": 1,
+   "near": "at 18 and 78% at 24 on deep peat at 320 seedlings/ha (MPOB TT No. 501)</td>\n<td>Moderate; not quantified in the sources cited here</td>\n</tr>\n<tr>\n<td>\n<em>Calopogonium caeruleum</em> (CC)</td>\n<td>5 kg/ha sown",
+   "note": false,
+   "rule": "q3-hub-mb-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-mb-pj-cm-cp-cc",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "High once established (Afandi et al. 2017, qualitative)"
+   ],
+   "n": 1,
+   "near": "sed canopy</td>\n</tr>\n<tr>\n<td class=\"ks-cc-rowhead\">Drought tolerance</td>\n<td>High once established (Afandi et al. 2017, qualitative)</td>\n<td>Low-moderate. In the Clermont-Dauphin et al. (2016) rubber trial the P",
+   "note": false,
+   "rule": "q2-mb-drought5-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Moderate to good once established"
+   ],
+   "n": 1,
+   "near": "on et al. 2024)</td>\n</tr>\n<tr>\n<td><strong>Drought tolerance</strong></td>\n<td>Moderate to good once established</td>\n<td>Moderate once established, but on shallow or light soils with low wate",
+   "note": false,
+   "rule": "q2-mb-drought-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Moderate once established, but on shallow or light soils"
+   ],
+   "n": 1,
+   "near": "tablished; young seedlings need adequate moisture during establishment</td>\n<td>Moderate once established, but on shallow or light soils with low water-holding capacity the cover competes for water. See the caveat un",
+   "note": false,
+   "rule": "q4-pj-drought-en",
+   "type": "page"
+  }
+ ],
+ "saved": 5,
+ "scopes": [
+  "write_online_store_pages"
+ ],
+ "skipped": [
+  "other languages: the app has no read_translations scope",
+  "product: [{\"message\": \"Access denied for products field.\", \"locations\": [{\"line\": 1, \"column\": 21}], \"extensions\": {\"code\": \"ACCESS_DENIED\", \"documentation\": \"https://shopify.dev/api/usage/access-scopes\"}, \"path\": [\"products\"]}]",
+  "collection: [{\"message\": \"Access denied for collections field.\", \"locations\": [{\"line\": 1, \"column\": 21}], \"extensions\": {\"code\": \"ACCESS_DENIED\", \"documentation\": \"https://shopify.dev/api/usage/access-scopes\"}, \"path\": [\"collection",
+  "metafield: [{\"message\": \"Access denied for translatableResources field. Required access: `read_translations` access scope.\", \"locations\": [{\"line\": 1, \"column\": 21}], \"extensions\": {\"code\": \"ACCESS_DENIED\", \"documentation\": \"https:"
+ ],
+ "store": "kudzu",
+ "tally": {
+  "e4-hub-pj-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4e5-pj-drought-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4e5-pj-shade-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q2-mb-drought-en | en | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "q2-mb-drought5-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-hub-mb-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q4-pj-drought-en | en | page | change": {
+   "matches": 2,
+   "records": 2
+  }
+ }
+}
