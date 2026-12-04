@@ -1,7 +1,7 @@
 {
  "store": "kudzu",
- "active": true,
- "apply": true,
+ "active": false,
+ "apply": false,
  "languages": [
   "fil",
   "es",
@@ -353,5 +353,5 @@
    ]
   }
  ],
- "status": "Applied to English pages on 4 Dec 2026 UTC. fil, es and id rules are tested and wait for the translation scopes."
+ "status": "Applied in all four languages on 4 Dec 2026 UTC; switched off."
 }
