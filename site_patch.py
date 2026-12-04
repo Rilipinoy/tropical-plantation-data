@@ -29,7 +29,7 @@ KINDS = {
     "PAGE": ("page", "pages", "body", ("write_online_store_pages", "write_content"), "pageUpdate",
              "mutation($id: ID!, $v: String!) { pageUpdate(id: $id, page: {body: $v}) { userErrors { field message } } }"),
     "ARTICLE": ("article", "articles", "body", ("write_content",), "articleUpdate",
-                "mutation($id: ID!, $v: String!) { articleUpdate(id: $id, article: {body: $v}) { userErrors { field message } } }"),
+                "mutation($id: ID!, $v: HTML!) { articleUpdate(id: $id, article: {body: $v}) { userErrors { field message } } }"),
     "PRODUCT": ("product", "products", "descriptionHtml", ("write_products",), "productUpdate",
                 "mutation($id: ID!, $v: String!) { productUpdate(product: {id: $id, descriptionHtml: $v}) { userErrors { field message } } }"),
     "COLLECTION": ("collection", "collections", "descriptionHtml", ("write_products",), "collectionUpdate",
