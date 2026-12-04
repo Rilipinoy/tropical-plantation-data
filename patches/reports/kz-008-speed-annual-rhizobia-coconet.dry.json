@@ -1531,6 +1531,34 @@
    "type": "article"
   },
   {
+   "action": "by hand",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_description",
+   "locale": "en",
+   "matched": [
+    "with the right Bradyrhizobium matters on"
+   ],
+   "n": 1,
+   "near": "Why inoculating cover-crop legume seed with the right Bradyrhizobium matters on acidic Philippine soils, and how to do it for reliable nitrogen fixation.",
+   "note": false,
+   "rule": "n2-idesc-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "title",
+   "locale": "fil",
+   "matched": [
+    "bakit mahalaga ang Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "Pagbabakuna para sa mga lupaing may asido: bakit mahalaga ang Bradyrhizobium",
+   "note": false,
+   "rule": "n2-ititle2-fil",
+   "type": "article"
+  },
+  {
    "action": "change",
    "handle": "inoculation-bradyrhizobium-acid-soils-ph",
    "key": "body_html",
@@ -1673,6 +1701,20 @@
   {
    "action": "change",
    "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "bakit mahalaga ang Bradyrhizobium"
+   ],
+   "n": 1,
+   "near": "<h1>Inoculation para sa lupaing maasim: bakit mahalaga ang Bradyrhizobium</h1>\n<p>Ang pag-inoculate ng buto ng cover-crop legume gamit ang katugmang rhiz",
+   "note": false,
+   "rule": "n2-ititle2-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
    "key": "summary_html",
    "locale": "fil",
    "matched": [
@@ -1696,6 +1738,20 @@
    "near": "Inokulasyon sa maasidong lupa: kahalagahan ng Bradyrhizobium",
    "note": false,
    "rule": "n2-ititle-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_description",
+   "locale": "fil",
+   "matched": [
+    "Bakit mahalaga ang tamang Bradyrhizobium sa"
+   ],
+   "n": 1,
+   "near": "Bakit mahalaga ang tamang Bradyrhizobium sa binhi ng legume cover crop sa maasidong lupa ng Pilipinas, at paano ito gawin p",
+   "note": false,
+   "rule": "n2-idesc-fil",
    "type": "article"
   },
   {
@@ -1897,6 +1953,20 @@
   {
    "action": "change",
    "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_description",
+   "locale": "es",
+   "matched": [
+    "con el Bradyrhizobium correcto importa"
+   ],
+   "n": 1,
+   "near": "Por qué inocular la semilla de leguminosas de cobertura con el Bradyrhizobium correcto importa en los suelos ácidos de Filipinas, y cómo hacerlo bien.",
+   "note": false,
+   "rule": "n2-idesc-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
    "key": "title",
    "locale": "id",
    "matched": [
@@ -2092,6 +2162,20 @@
   },
   {
    "action": "change",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_description",
+   "locale": "id",
+   "matched": [
+    "dengan Bradyrhizobium yang tepat penting"
+   ],
+   "n": 1,
+   "near": "Mengapa inokulasi benih kacangan penutup tanah dengan Bradyrhizobium yang tepat penting di tanah masam Filipina, dan cara melakukannya dengan benar.",
+   "note": false,
+   "rule": "n2-idesc-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
    "handle": "calopogonium-caeruleum-shaded-ph-plantations",
    "key": "body_html",
    "locale": "en",
@@ -2158,6 +2242,20 @@
    "near": "ical Forages). Ang pagiging matibay na iyon ang dahilan kung bakit ito pinipili kaysa sa mga maikli ang buhay na taunang pantakip para sa mga mature na bloke.</p>\n<h3>Dapat ko bang itanim ang CC nang mag-isa o sa isan",
    "note": false,
    "rule": "e3-cc-b-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-shaded-ph-plantations",
+   "key": "summary_html",
+   "locale": "fil",
+   "matched": [
+    "kung saan ang mas mabilis na taunang mga panakip ay nawawala matapos magsara ang canopy"
+   ],
+   "n": 1,
+   "near": "y na gumagawa ng biomass at nagfi-fix ng nitrogen sa ilalim ng matinding lilim, kung saan ang mas mabilis na taunang mga panakip ay nawawala matapos magsara ang canopy.",
+   "note": false,
+   "rule": "e3-cc-a2-fil",
    "type": "article"
   },
   {
@@ -2287,6 +2385,20 @@
    "type": "article"
   },
   {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Together they cover fast establishment,"
+   ],
+   "n": 1,
+   "near": "losing canopy, and Centrosema pubescens as an additional shade-tolerant legume. Together they cover fast establishment, long-term nitrogen fixation, and shade tolerance, which no single species does ",
+   "note": false,
+   "rule": "e1-mix-d-en",
+   "type": "article"
+  },
+  {
    "action": "by hand",
    "handle": "cover-crop-seed-mix-ph-estates",
    "key": "summary_html",
@@ -2298,6 +2410,20 @@
    "near": "A good cover-crop seed mix for a Philippine estate combines a fast establisher, a long-term nitrogen fixer, and a shade-tolerant species so the cover holds up ",
    "note": false,
    "rule": "e1-mix-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "meta_description",
+   "locale": "fil",
+   "matched": [
+    "pagsamahin ang mabilis tumubo,"
+   ],
+   "n": 1,
+   "near": "Paano bumuo ng cover-crop seed mix para sa asyenda sa Pilipinas: pagsamahin ang mabilis tumubo, pangmatagalang nitrogen fixer at species na matibay sa lilim.",
+   "note": false,
+   "rule": "e1-mix-a3-fil",
    "type": "article"
   },
   {
@@ -2340,6 +2466,34 @@
    "near": "ng site ang dami ng bawat species. Sa isang sariwa at bukas na muling pagtatanim kung saan kailangan mo ng mabilis na takip, timbangin ang mix patungo sa mabilis na tumutubong Pueraria. Kung malapit nang magsara ang canopy o mabigat na ito, dagdagan ang bahagi ng C",
    "note": false,
    "rule": "e1-mix-c-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Sama-sama silang sumasakop sa mabilis na pagtatanim,"
+   ],
+   "n": 1,
+   "near": "arang canopy, at Centrosema pubescens bilang karagdagang shade-tolerant legume. Sama-sama silang sumasakop sa mabilis na pagtatanim, pangmatagalang pag-fix ng nitrogen, at pagiging tolerante sa lilim, na walang i",
+   "note": false,
+   "rule": "e1-mix-d-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "summary_html",
+   "locale": "fil",
+   "matched": [
+    "pinagsasama ang mabilis na tumutubo,"
+   ],
+   "n": 1,
+   "near": "Ang magandang halo ng buto ng cover-crop para sa isang asyenda sa Pilipinas ay pinagsasama ang mabilis na tumutubo, isang pangmatagalang nagfi-fix ng nitrogen, at isang species na matibay sa lili",
+   "note": false,
+   "rule": "e1-mix-a2-fil",
    "type": "article"
   },
   {
@@ -2416,6 +2570,34 @@
    "action": "change",
    "handle": "cover-crop-seed-mix-ph-estates",
    "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Juntas cubren el establecimiento rápido,"
+   ],
+   "n": 1,
+   "near": " cierra y Centrosema pubescens como leguminosa adicional tolerante a la sombra. Juntas cubren el establecimiento rápido, la fijación de nitrógeno de largo plazo y la tolerancia a la sombra, algo que n",
+   "note": false,
+   "rule": "e1-mix-d-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "meta_description",
+   "locale": "id",
+   "matched": [
+    "spesies cepat mapan, penambat"
+   ],
+   "n": 1,
+   "near": "ara menyusun campuran benih tanaman penutup tanah untuk perkebunan di Filipina: spesies cepat mapan, penambat nitrogen jangka panjang, dan tahan naungan.",
+   "note": false,
+   "rule": "e1-mix-a2-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "body_html",
    "locale": "id",
    "matched": [
     "spesies yang cepat mapan,"
@@ -2452,6 +2634,20 @@
    "near": " dalam penawaran untuk lokasi Anda. Pada lahan tanam ulang yang baru dan terbuka tempat Anda memerlukan penutupan cepat, beratkan campuran ke arah Pueraria yang cepat mapan. Di tempat tajuk akan segera menutup atau sudah rapat, tingkatkan porsi Calopogo",
    "note": false,
    "rule": "e1-mix-c-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Bersama-sama ketiganya mencakup pemapanan yang cepat,"
+   ],
+   "n": 1,
+   "near": "dang menutup, dan Centrosema pubescens sebagai kacangan tahan naungan tambahan. Bersama-sama ketiganya mencakup pemapanan yang cepat, penambatan nitrogen jangka panjang, dan ketahanan terhadap naungan, yang tidak ",
+   "note": false,
+   "rule": "e1-mix-d-id",
    "type": "article"
   },
   {
@@ -3167,6 +3363,18 @@
    "matches": 2,
    "records": 2
   },
+  "e1-mix-a2-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-mix-a2-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-mix-a3-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
   "e1-mix-b-en | en | article | change": {
    "matches": 1,
    "records": 1
@@ -3196,6 +3404,22 @@
    "records": 1
   },
   "e1-mix-c-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-mix-d-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-mix-d-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-mix-d-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-mix-d-id | id | article | change": {
    "matches": 1,
    "records": 1
   },
@@ -3330,6 +3554,10 @@
   "e3-cc-a-id | id | article | change": {
    "matches": 2,
    "records": 2
+  },
+  "e3-cc-a2-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
   },
   "e3-cc-b-en | en | article | change": {
    "matches": 1,
@@ -3543,6 +3771,22 @@
    "matches": 1,
    "records": 1
   },
+  "n2-idesc-en | en | article | by hand": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-idesc-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-idesc-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n2-idesc-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
   "n2-ititle-en | en | article | by hand": {
    "matches": 2,
    "records": 2
@@ -3562,6 +3806,10 @@
   "n2-ititle-id | id | article | change": {
    "matches": 3,
    "records": 3
+  },
+  "n2-ititle2-fil | fil | article | change": {
+   "matches": 2,
+   "records": 2
   },
   "n2-nfix-en | en | article | change": {
    "matches": 1,
