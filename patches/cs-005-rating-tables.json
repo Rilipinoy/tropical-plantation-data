@@ -1,7 +1,7 @@
 {
  "store": "chemiseed",
- "active": true,
- "apply": true,
+ "active": false,
+ "apply": false,
  "languages": [
   "ms",
   "id",
@@ -876,5 +876,6 @@
     "pueraria-javanica-vs-mucuna-bracteata-which-cover-crop-suits-your-estate"
    ]
   }
- ]
+ ],
+ "status": "Applied on Chemiseed (en, ms, id, es) on 4 Dec 2026 UTC; switched off."
 }
