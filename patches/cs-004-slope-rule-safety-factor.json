@@ -1,7 +1,7 @@
 {
  "store": "chemiseed",
- "active": true,
- "apply": true,
+ "active": false,
+ "apply": false,
  "languages": [
   "ms",
   "id",
@@ -344,5 +344,6 @@
     "cover-crop-seed-buyers-guide-malaysian-plantations"
    ]
   }
- ]
+ ],
+ "status": "Applied on Chemiseed (en, ms, id, es) on 4 Dec 2026 UTC; switched off."
 }
