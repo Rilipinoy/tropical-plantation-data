@@ -1,21 +1,5 @@
 {
- "check": [
-  {
-   "handle": "seed-priming-legume-cover-crops-germination-tropical-malaysia",
-   "locale": "ms",
-   "type": "article"
-  },
-  {
-   "handle": "seed-priming-legume-cover-crops-germination-tropical-malaysia",
-   "locale": "id",
-   "type": "article"
-  },
-  {
-   "handle": "seed-priming-legume-cover-crops-germination-tropical-malaysia",
-   "locale": "es",
-   "type": "article"
-  }
- ],
+ "check": [],
  "errors": [],
  "mode": "dry",
  "patch": "cs-002-stylo-scarification",
@@ -1265,6 +1249,48 @@
    "note": false,
    "rule": "s5-prime-en",
    "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "seed-priming-legume-cover-crops-germination-tropical-malaysia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    ": benih keras tidak diskarifikasi, atau benih kering disemai ke dalam tanah yang kering."
+   ],
+   "n": 1,
+   "near": "nutup sama sekali. Punca yang biasa ialah benih tidak disediakan sebelum disemai: benih keras tidak diskarifikasi, atau benih kering disemai ke dalam tanah yang kering.</p>\n\n<p>Percambahan dalam kekacang tropika bukanlah kejadian pasif. Benih memba",
+   "note": false,
+   "rule": "s5-prime-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "seed-priming-legume-cover-crops-germination-tropical-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ": benih keras tidak diskarifikasi, atau benih kering ditanam ke dalam tanah yang kering."
+   ],
+   "n": 1,
+   "near": " sama sekali. Penyebab yang umum adalah benih tidak dipersiapkan sebelum ditanam: benih keras tidak diskarifikasi, atau benih kering ditanam ke dalam tanah yang kering.</p>\n\n<p>Perkecambahan pada legum tropis bukanlah peristiwa pasif. Benih membawa",
+   "note": false,
+   "rule": "s5-prime-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "seed-priming-legume-cover-crops-germination-tropical-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ": semilla dura sin escarificar, o semilla seca sembrada en suelo seco."
+   ],
+   "n": 1,
+   "near": "errarse. Una causa frecuente es que la semilla no se preparó antes de la siembra: semilla dura sin escarificar, o semilla seca sembrada en suelo seco.</p>\n<p>La germinación de las leguminosas tropicales no es un proceso pasivo. La",
+   "note": false,
+   "rule": "s5-prime-es",
+   "type": "article"
   }
  ],
  "saved": 0,
@@ -1598,6 +1624,18 @@
    "records": 1
   },
   "s5-prime-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-prime-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-prime-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-prime-ms | ms | article | change": {
    "matches": 1,
    "records": 1
   }
