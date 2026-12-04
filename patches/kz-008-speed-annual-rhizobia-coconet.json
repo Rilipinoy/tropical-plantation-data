@@ -2271,6 +2271,162 @@
    "handles": [
     "knowledge-hub"
    ]
+  },
+  {
+   "id": "n2-idesc-en",
+   "locale": "en",
+   "find": "with\\s+the\\s+right\\s+Bradyrhizobium\\s+matters\\s+on",
+   "put": "with compatible rhizobia matters on",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-idesc-fil",
+   "locale": "fil",
+   "find": "Bakit\\s+mahalaga\\s+ang\\s+tamang\\s+Bradyrhizobium\\s+sa",
+   "put": "Bakit mahalaga ang katugmang rhizobia sa",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-idesc-es",
+   "locale": "es",
+   "find": "con\\s+el\\s+Bradyrhizobium\\s+correcto\\s+importa",
+   "put": "con rizobios compatibles importa",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-idesc-id",
+   "locale": "id",
+   "find": "dengan\\s+Bradyrhizobium\\s+yang\\s+tepat\\s+penting",
+   "put": "dengan rhizobia yang sesuai penting",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "n2-ititle2-fil",
+   "locale": "fil",
+   "find": "bakit\\s+mahalaga\\s+ang\\s+Bradyrhizobium",
+   "put": "bakit mahalaga ang tamang rhizobia",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ]
+  },
+  {
+   "id": "e3-cc-a2-fil",
+   "locale": "fil",
+   "find": "kung\\s+saan\\s+ang\\s+mas\\s+mabilis\\s+na\\s+taunang\\s+mga\\s+panakip\\s+ay\\s+nawawala\\s+matapos\\s+magsara\\s+ang\\s+canopy",
+   "put": "kung saan humihina ang mga pantakip na hindi gaanong matiisin sa lilim, tulad ng Pueraria javanica at Calopogonium mucunoides, matapos magsara ang canopy",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-shaded-ph-plantations"
+   ]
+  },
+  {
+   "id": "e1-mix-a2-fil",
+   "locale": "fil",
+   "find": "pinagsasama\\s+ang\\s+mabilis\\s+na\\s+tumutubo,",
+   "put": "pinagsasama ang isang pioneer na takip para sa bukas na lupa,",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-mix-ph-estates"
+   ]
+  },
+  {
+   "id": "e1-mix-a2-id",
+   "locale": "id",
+   "find": "spesies\\s+cepat\\s+mapan,\\s+penambat",
+   "put": "penutup tanah perintis, penambat",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-mix-ph-estates"
+   ]
+  },
+  {
+   "id": "e1-mix-a3-fil",
+   "locale": "fil",
+   "find": "pagsamahin\\s+ang\\s+mabilis\\s+tumubo,",
+   "put": "pagsamahin ang pioneer na takip,",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-mix-ph-estates"
+   ]
+  },
+  {
+   "id": "e1-mix-d-en",
+   "locale": "en",
+   "find": "Together\\s+they\\s+cover\\s+fast\\s+establishment,",
+   "put": "Together they provide pioneer ground cover,",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-mix-ph-estates"
+   ]
+  },
+  {
+   "id": "e1-mix-d-fil",
+   "locale": "fil",
+   "find": "Sama\\-sama\\s+silang\\s+sumasakop\\s+sa\\s+mabilis\\s+na\\s+pagtatanim,",
+   "put": "Sama-sama silang nagbibigay ng pioneer na takip sa lupa,",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-mix-ph-estates"
+   ]
+  },
+  {
+   "id": "e1-mix-d-es",
+   "locale": "es",
+   "find": "Juntas\\s+cubren\\s+el\\s+establecimiento\\s+rápido,",
+   "put": "Juntas aportan la cobertura pionera,",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-mix-ph-estates"
+   ]
+  },
+  {
+   "id": "e1-mix-d-id",
+   "locale": "id",
+   "find": "Bersama\\-sama\\s+ketiganya\\s+mencakup\\s+pemapanan\\s+yang\\s+cepat,",
+   "put": "Bersama-sama ketiganya memberikan penutup tanah perintis,",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-mix-ph-estates"
+   ]
   }
  ]
 }
