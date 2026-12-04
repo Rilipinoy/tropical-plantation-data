@@ -1,0 +1,300 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "fil",
+  "es",
+  "id"
+ ],
+ "rules": [
+  {
+   "id": "s5a-planting-en",
+   "locale": "en",
+   "find": "new\\s+areas\\s+\\(PROSEA\\s+11\\)",
+   "put": "new areas (PROSEA 11). Buyers do not need to scarify seed we supply; soak the seed in warm water before sowing",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-planting-guide-philippines"
+   ]
+  },
+  {
+   "id": "s5a-planting-fil",
+   "locale": "fil",
+   "find": "para\\s+sa\\s+mga\\s+bagong\\s+lugar\\s+\\(PROSEA\\s+11\\)",
+   "put": "para sa mga bagong lugar (PROSEA 11). Hindi na kailangang i-scarify ng mamimili ang butong aming ibinibigay; ibabad ang buto sa maligamgam na tubig bago itanim",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-planting-guide-philippines"
+   ]
+  },
+  {
+   "id": "s5a-planting-es",
+   "locale": "es",
+   "find": "en\\s+áreas\\s+nuevas\\s+\\(PROSEA\\s+11\\)",
+   "put": "en áreas nuevas (PROSEA 11). El comprador no necesita escarificar la semilla que suministramos; remoje la semilla en agua tibia antes de sembrar",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-planting-guide-philippines"
+   ]
+  },
+  {
+   "id": "s5a-planting-id",
+   "locale": "id",
+   "find": "untuk\\s+areal\\s+baru\\s+\\(PROSEA\\s+11\\)",
+   "put": "untuk areal baru (PROSEA 11). Pembeli tidak perlu melakukan skarifikasi pada benih yang kami pasok; rendam benih dalam air hangat sebelum ditabur",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-planting-guide-philippines"
+   ]
+  },
+  {
+   "id": "s5a-program-en",
+   "locale": "en",
+   "find": "Scarify\\s+seeds\\s+\\(nick\\s+the\\s+seed\\s+coat\\s+or\\s+soak\\s+them\\)\\s+before\\s+nursery\\s+sowing",
+   "put": "Soak the seeds in warm water before nursery sowing; buyers do not need to scarify seed we supply",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "start-cover-crop-program-philippine-estate"
+   ]
+  },
+  {
+   "id": "s5a-program-fil",
+   "locale": "fil",
+   "find": "I\\-scarify\\s+ang\\s+mga\\s+buto\\s+\\(gasgasan\\s+ang\\s+balat\\s+ng\\s+buto\\s+o\\s+ibabad\\)\\s+bago\\s+magtanim\\s+sa\\s+nursery",
+   "put": "Ibabad ang mga buto sa maligamgam na tubig bago magtanim sa nursery; hindi na kailangang i-scarify ang butong aming ibinibigay",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "start-cover-crop-program-philippine-estate"
+   ]
+  },
+  {
+   "id": "s5a-program-es",
+   "locale": "es",
+   "find": "Escarifique\\s+las\\s+semillas\\s+\\(haga\\s+una\\s+muesca\\s+en\\s+la\\s+cubierta\\s+de\\s+la\\s+semilla\\s+o\\s+remójelas\\)\\s+antes\\s+de\\s+la\\s+siembra\\s+en\\s+vivero",
+   "put": "Remoje las semillas en agua tibia antes de la siembra en vivero; no necesita escarificar la semilla que suministramos",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "start-cover-crop-program-philippine-estate"
+   ]
+  },
+  {
+   "id": "s5a-program-id",
+   "locale": "id",
+   "find": "Lakukan\\s+skarifikasi\\s+benih\\s+\\(lukai\\s+kulit\\s+benih\\s+atau\\s+rendam\\)\\s+sebelum\\s+disemai\\s+di\\s+pembibitan",
+   "put": "Rendam benih dalam air hangat sebelum disemai di pembibitan; benih yang kami pasok tidak perlu diskarifikasi",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "start-cover-crop-program-philippine-estate"
+   ]
+  },
+  {
+   "id": "s5a-guide-cp-en",
+   "locale": "en",
+   "find": "Tropical\\s+Forages\\),\\s+so\\s+the\\s+seed\\s+should\\s+be\\s+scarified\\s+before\\s+sowing\\.",
+   "put": "Tropical Forages). Buyers do not need to scarify seed we supply; soak the seed in warm water before sowing.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-philippines"
+   ]
+  },
+  {
+   "id": "s5a-guide-cp-fil",
+   "locale": "fil",
+   "find": "Tropical\\s+Forages\\),\\s+kaya\\s+dapat\\s+i\\-scarify\\s+ang\\s+buto\\s+bago\\s+itanim\\.",
+   "put": "Tropical Forages). Hindi na kailangang i-scarify ng mamimili ang butong aming ibinibigay; ibabad ang buto sa maligamgam na tubig bago itanim.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-philippines"
+   ]
+  },
+  {
+   "id": "s5a-guide-cp-es",
+   "locale": "es",
+   "find": "Tropical\\s+Forages\\),\\s+por\\s+lo\\s+que\\s+la\\s+semilla\\s+debe\\s+escarificarse\\s+antes\\s+de\\s+la\\s+siembra\\.",
+   "put": "Tropical Forages). El comprador no necesita escarificar la semilla que suministramos; remoje la semilla en agua tibia antes de sembrar.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-philippines"
+   ]
+  },
+  {
+   "id": "s5a-guide-cp-id",
+   "locale": "id",
+   "find": "Tropical\\s+Forages\\),\\s+sehingga\\s+benih\\s+perlu\\s+diskarifikasi\\s+sebelum\\s+tanam\\.",
+   "put": "Tropical Forages). Pembeli tidak perlu melakukan skarifikasi pada benih yang kami pasok; rendam benih dalam air hangat sebelum ditabur.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-philippines"
+   ]
+  },
+  {
+   "id": "s5a-guide-list-en",
+   "locale": "en",
+   "find": "<li>\\s*Seed\\s+treatment\\s+details\\s+\\(if\\s+pre\\-scarified\\s+or\\s+treated\\)\\s*</li>\\s*",
+   "put": "",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-philippines"
+   ]
+  },
+  {
+   "id": "s5a-guide-list-fil",
+   "locale": "fil",
+   "find": "<li>\\s*Mga\\s+detalye\\s+ng\\s+seed\\s+treatment\\s+\\(kung\\s+pre\\-scarified\\s+o\\s+treated\\)\\s*</li>\\s*",
+   "put": "",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-philippines"
+   ]
+  },
+  {
+   "id": "s5a-guide-list-es",
+   "locale": "es",
+   "find": "<li>\\s*Detalles\\s+del\\s+tratamiento\\s+de\\s+la\\s+semilla\\s+\\(si\\s+viene\\s+preescarificada\\s+o\\s+tratada\\)\\s*</li>\\s*",
+   "put": "",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-philippines"
+   ]
+  },
+  {
+   "id": "s5a-guide-list-id",
+   "locale": "id",
+   "find": "<li>\\s*Rincian\\s+perlakuan\\s+benih\\s+\\(jika\\s+sudah\\s+diskarifikasi\\s+atau\\s+diberi\\s+perlakuan\\)\\s*</li>\\s*",
+   "put": "",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-philippines"
+   ]
+  },
+  {
+   "id": "s5a-oilpalm-en",
+   "locale": "en",
+   "find": "Sown\\s+from\\s+scarified\\s+seed,\\s+CM\\s+establishes\\s+quickly",
+   "put": "CM establishes quickly",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-expansion-mindanao-soil-management-success"
+   ]
+  },
+  {
+   "id": "s5a-oilpalm-fil",
+   "locale": "fil",
+   "find": "Kapag\\s+itinanim\\s+mula\\s+sa\\s+butong\\s+na\\-scarify,\\s+mabilis\\s+maitatag\\s+ang\\s+CM",
+   "put": "Mabilis maitatag ang CM",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-expansion-mindanao-soil-management-success"
+   ]
+  },
+  {
+   "id": "s5a-oilpalm-es",
+   "locale": "es",
+   "find": "Sembrada\\s+con\\s+semilla\\s+escarificada,\\s+CM\\s+se\\s+establece",
+   "put": "CM se establece",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-expansion-mindanao-soil-management-success"
+   ]
+  },
+  {
+   "id": "s5a-oilpalm-id",
+   "locale": "id",
+   "find": "Ditanam\\s+dari\\s+benih\\s+yang\\s+telah\\s+diskarifikasi,\\s+CM\\s+cepat\\s+mapan",
+   "put": "CM cepat mapan",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-expansion-mindanao-soil-management-success"
+   ]
+  },
+  {
+   "id": "s5a-storage-en",
+   "locale": "en",
+   "find": "and\\s+is\\s+handled\\s+by\\s+scarification\\s+at\\s+planting\\s+rather\\s+than\\s+by\\s+anything\\s+done\\s+in\\s+the\\s+store\\.",
+   "put": "and is handled before sowing, not in the store. Mucuna bracteata seed is scarified before dispatch, and buyers do not need to scarify any cover crop seed we supply; soak the seed in warm water before sowing.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-storage-viability-humid"
+   ]
+  },
+  {
+   "id": "s5a-storage-fil",
+   "locale": "fil",
+   "find": "at\\s+hinahawakan\\s+sa\\s+pamamagitan\\s+ng\\s+scarification\\s+sa\\s+pagtatanim\\s+sa\\s+halip\\s+na\\s+sa\\s+anumang\\s+ginawa\\s+sa\\s+imbakan\\.",
+   "put": "at hinaharap bago magtanim, hindi sa imbakan. Ang binhi ng Mucuna bracteata ay na-scarify na bago ipadala, at hindi na kailangang i-scarify ng mamimili ang anumang binhi ng cover crop na aming ibinibigay; ibabad ang binhi sa maligamgam na tubig bago itanim.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-storage-viability-humid"
+   ]
+  },
+  {
+   "id": "s5a-storage-es",
+   "locale": "es",
+   "find": "y\\s+se\\s+resuelve\\s+con\\s+escarificación\\s+al\\s+momento\\s+de\\s+la\\s+siembra\\s+y\\s+no\\s+con\\s+nada\\s+que\\s+se\\s+haga\\s+en\\s+el\\s+almacén\\.",
+   "put": "y se resuelve antes de la siembra, no en el almacén. La semilla de Mucuna bracteata se escarifica antes del despacho, y el comprador no necesita escarificar ninguna semilla de cobertura que suministramos; remoje la semilla en agua tibia antes de sembrar.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-storage-viability-humid"
+   ]
+  },
+  {
+   "id": "s5a-storage-id",
+   "locale": "id",
+   "find": "dan\\s+ditangani\\s+dengan\\s+skarifikasi\\s+saat\\s+tanam,\\s+bukan\\s+dengan\\s+tindakan\\s+apa\\s+pun\\s+di\\s+gudang\\.",
+   "put": "dan ditangani sebelum tanam, bukan di gudang. Benih Mucuna bracteata diskarifikasi sebelum dikirim, dan pembeli tidak perlu melakukan skarifikasi pada benih penutup tanah yang kami pasok; rendam benih dalam air hangat sebelum ditabur.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-storage-viability-humid"
+   ]
+  }
+ ]
+}
