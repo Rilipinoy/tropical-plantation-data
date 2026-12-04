@@ -1,6 +1,6 @@
 {
  "store": "chemiseed",
- "active": false,
+ "active": true,
  "apply": false,
  "languages": [
   "ms",
@@ -11,43 +11,50 @@
   {
    "id": "probe-en",
    "locale": "en",
-   "find": "(?i)[^.<>]{0,120}(?:fast-growing|fast-establishing|quickly|rapid|annual\\b|long-term|persisten|shade|drought|scarif|Rhizobium|88%|250 kg)[^.<>]{0,120}",
+   "find": "(?:design value|nilai reka bentuk|nilai desain|valor de diseño)[^<]{0,200}",
    "put": "\\g<0>",
    "types": [
-    "product",
-    "collection"
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
    ]
   },
   {
    "id": "probe-ms",
    "locale": "ms",
-   "find": "(?i)[^.<>]{0,120}(?:fast-growing|fast-establishing|quickly|rapid|annual\\b|long-term|persisten|shade|drought|scarif|Rhizobium|88%|250 kg)[^.<>]{0,120}",
+   "find": "(?:design value|nilai reka bentuk|nilai desain|valor de diseño)[^<]{0,200}",
    "put": "\\g<0>",
    "types": [
-    "product",
-    "collection"
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
    ]
   },
   {
    "id": "probe-id",
    "locale": "id",
-   "find": "(?i)[^.<>]{0,120}(?:fast-growing|fast-establishing|quickly|rapid|annual\\b|long-term|persisten|shade|drought|scarif|Rhizobium|88%|250 kg)[^.<>]{0,120}",
+   "find": "(?:design value|nilai reka bentuk|nilai desain|valor de diseño)[^<]{0,200}",
    "put": "\\g<0>",
    "types": [
-    "product",
-    "collection"
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
    ]
   },
   {
    "id": "probe-es",
    "locale": "es",
-   "find": "(?i)[^.<>]{0,120}(?:fast-growing|fast-establishing|quickly|rapid|annual\\b|long-term|persisten|shade|drought|scarif|Rhizobium|88%|250 kg)[^.<>]{0,120}",
+   "find": "(?:design value|nilai reka bentuk|nilai desain|valor de diseño)[^<]{0,200}",
    "put": "\\g<0>",
    "types": [
-    "product",
-    "collection"
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
    ]
   }
- ],
- "status": "Applied on Chemiseed (en, ms, id, es) on 4 Dec 2026 UTC; switched off."
+ ]
 }
