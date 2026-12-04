@@ -570,12 +570,40 @@
    "key": "body_html",
    "locale": "en",
    "matched": [
+    "MB biomass production drops, and a more shade-tolerant cover (<a href=\"/products/centrosem"
+   ],
+   "n": 1,
+   "near": "et closed off light at the inter-row floor. As palms mature and canopies close, MB biomass production drops, and a more shade-tolerant cover (<a href=\"/products/centrosema-pubescens-cp\">Centrosema pubescens</a>, <a href=\"/products/calopogonium-caeruleum-cc\">Calopogonium caeruleum</a>) becomes the better choice.</p>\n<p>This is why our calculator recommendation matrix lists CC and CP-type le",
+   "note": false,
+   "rule": "e8-fg-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
     "Biomass production declines under closed mature canopies."
    ],
    "n": 1,
    "near": " Does Mucuna bracteata work in mature oil palm?</strong><br><strong>A:</strong> Biomass production declines under closed mature canopies. For mature shaded oil palm, more shade-tolerant covers such as <em>Calopogonium",
    "note": false,
    "rule": "e8-fg-b-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "pengeluaran biomassa MB menurun, dan penutup yang lebih tahan teduh (<a href=\"/products/ce"
+   ],
+   "n": 1,
+   "near": "p cahaya di lantai antara baris. Apabila pokok sawit matang dan kanopi bertaut, pengeluaran biomassa MB menurun, dan penutup yang lebih tahan teduh (<a href=\"/products/centrosema-pubescens-cp\">Centrosema pubescens</a>, <a href=\"/products/calopogonium-caeruleum-cc\">Calopogonium caeruleum</a>) menjadi pilihan yang lebih baik.</p>\n<p>Inilah sebabnya mengapa matriks cadangan kalkulator kami menyenaraikan l",
+   "note": false,
+   "rule": "e8-fg-a-ms",
    "type": "article"
   },
   {
@@ -598,12 +626,40 @@
    "key": "body_html",
    "locale": "id",
    "matched": [
+    "produksi biomassa MB menurun, dan penutup yang lebih toleran naungan (<a href=\"/products/c"
+   ],
+   "n": 1,
+   "near": "menutup cahaya di lantai gawangan. Saat kelapa sawit dewasa dan kanopi menutup, produksi biomassa MB menurun, dan penutup yang lebih toleran naungan (<a href=\"/products/centrosema-pubescens-cp\">Centrosema pubescens</a>, <a href=\"/products/calopogonium-caeruleum-cc\">Calopogonium caeruleum</a>) menjadi pilihan yang lebih baik.</p>\n<p>Inilah mengapa matriks rekomendasi kalkulator kami mencantumkan legum je",
+   "note": false,
+   "rule": "e8-fg-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
     "Produksi biomassa menurun di bawah kanopi dewasa yang tertutup."
    ],
    "n": 1,
    "near": "racteata</em> bekerja pada kelapa sawit dewasa?</strong><br><strong>J:</strong> Produksi biomassa menurun di bawah kanopi dewasa yang tertutup. Untuk kelapa sawit dewasa yang teduh, penutup yang lebih toleran terhadap naung",
    "note": false,
    "rule": "e8-fg-b-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "la producción de biomasa de la MB disminuye, y una cobertura más tolerante a la sombra (<a"
+   ],
+   "n": 1,
+   "near": "elo de la entrelínea. A medida que las palmas maduran y los doseles se cierran, la producción de biomasa de la MB disminuye, y una cobertura más tolerante a la sombra (<a href=\"/products/centrosema-pubescens-cp\">Centrosema pubescens</a>, <a href=\"/products/calopogonium-caeruleum-cc\">Calopogonium caeruleum</a>) pasa a ser la mejor opción.</p>\n<p>Por eso la matriz de recomendaciones de nuestra calculadora indica las l",
+   "note": false,
+   "rule": "e8-fg-a-es",
    "type": "article"
   },
   {
@@ -1292,6 +1348,22 @@
    "records": 1
   },
   "e5-shadeart-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e8-fg-a-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e8-fg-a-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e8-fg-a-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e8-fg-a-ms | ms | article | change": {
    "matches": 1,
    "records": 1
   },
