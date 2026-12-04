@@ -1,0 +1,976 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es"
+ ],
+ "rules": [
+  {
+   "id": "e5-nino-pj-en",
+   "locale": "en",
+   "find": "((?:<[^>]+>)*Pueraria\\s+javanica(?:</[^>]+>)*)\\s+is\\s+one\\s+of\\s+the\\s+more\\s+drought\\-tolerant\\s+major\\s+cover\\s+crop\\s+species[\\s\\S]*?(?=</p>)",
+   "put": "\\g<1> has low to moderate drought tolerance. Tropical Forages describes its drought tolerance as poor: it survives a 4 to 5 month dry season, with appreciable leaf loss. In areas with regular dry spells, expect PJ to shed leaf and thin during the dry months.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-dry-spell-management-malaysia-el-nino-moisture-conservation"
+   ]
+  },
+  {
+   "id": "e5-nino-pj-ms",
+   "locale": "ms",
+   "find": "((?:<[^>]+>)*Pueraria\\s+javanica(?:</[^>]+>)*)\\s+ialah\\s+antara\\s+spesies\\s+tanaman\\s+penutup\\s+tanah\\s+utama\\s+yang\\s+lebih\\s+tahan\\s+kemarau[\\s\\S]*?(?=</p>)",
+   "put": "\\g<1> mempunyai toleransi kemarau yang rendah hingga sederhana. Tropical Forages menyifatkan toleransi kemaraunya sebagai lemah: ia bertahan dalam musim kering 4 hingga 5 bulan, dengan keguguran daun yang ketara. Di kawasan yang kerap mengalami tempoh kemarau, jangkakan PJ menggugurkan daun dan menipis pada bulan-bulan kering.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-dry-spell-management-malaysia-el-nino-moisture-conservation"
+   ]
+  },
+  {
+   "id": "e5-nino-pj-id",
+   "locale": "id",
+   "find": "((?:<[^>]+>)*Pueraria\\s+javanica(?:</[^>]+>)*)\\s+adalah\\s+salah\\s+satu\\s+spesies\\s+tanaman\\s+penutup\\s+tanah\\s+utama\\s+yang\\s+lebih\\s+toleran\\s+kekeringan[\\s\\S]*?(?=</p>)",
+   "put": "\\g<1> memiliki toleransi kekeringan yang rendah hingga sedang. Tropical Forages menggambarkan toleransi kekeringannya rendah: tanaman ini bertahan pada musim kemarau 4 sampai 5 bulan, dengan kerontokan daun yang nyata. Di daerah yang rutin mengalami kekeringan, perkirakan PJ merontokkan daun dan menipis selama bulan-bulan kering.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-dry-spell-management-malaysia-el-nino-moisture-conservation"
+   ]
+  },
+  {
+   "id": "e5-nino-pj-es",
+   "locale": "es",
+   "find": "((?:<[^>]+>)*Pueraria\\s+javanica(?:</[^>]+>)*)\\s+es\\s+una\\s+de\\s+las\\s+principales\\s+especies\\s+de\\s+cultivo\\s+de\\s+cobertura\\s+más\\s+tolerantes\\s+a\\s+la\\s+sequía[\\s\\S]*?(?=</p>)",
+   "put": "\\g<1> tiene una tolerancia a la sequía de baja a moderada. Tropical Forages describe su tolerancia a la sequía como escasa: sobrevive a una estación seca de 4 a 5 meses, con una pérdida apreciable de hojas. En zonas con periodos secos habituales, prevea que PJ pierda hojas y se ralee durante los meses secos.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-dry-spell-management-malaysia-el-nino-moisture-conservation"
+   ]
+  },
+  {
+   "id": "q2-nino-mb-en",
+   "locale": "en",
+   "find": "is\\s+moderately\\s+drought\\-tolerant\\s+for\\s+a\\s+tropical\\s+legume,\\s+but\\s+extended\\s+dry\\s+spells\\s+without\\s+significant\\s+rain\\s+cause\\s+leaf\\s+roll",
+   "put": "has moderate to high drought tolerance once established, and young seedlings need adequate moisture during establishment; extended dry spells without significant rain can still cause leaf roll",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-dry-spell-management-malaysia-el-nino-moisture-conservation"
+   ]
+  },
+  {
+   "id": "q2-nino-mb-ms",
+   "locale": "ms",
+   "find": "sederhana\\s+tahan\\s+kemarau\\s+untuk\\s+legum\\s+tropika,\\s+tetapi\\s+tempoh\\s+kemarau\\s+yang\\s+berpanjangan\\s+tanpa\\s+hujan\\s+yang\\s+ketara\\s+menyebabkan\\s+daun\\s+menggulung",
+   "put": "mempunyai toleransi kemarau yang sederhana hingga tinggi setelah bertapak, dan anak benih muda memerlukan kelembapan yang mencukupi semasa penubuhan; tempoh kemarau yang berpanjangan tanpa hujan yang ketara masih boleh menyebabkan daun menggulung",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-dry-spell-management-malaysia-el-nino-moisture-conservation"
+   ]
+  },
+  {
+   "id": "q2-nino-mb-id",
+   "locale": "id",
+   "find": "cukup\\s+toleran\\s+kekeringan\\s+untuk\\s+legum\\s+tropis,\\s+tetapi\\s+kekeringan\\s+berkepanjangan\\s+tanpa\\s+hujan\\s+signifikan\\s+menyebabkan\\s+daun\\s+menggulung",
+   "put": "memiliki toleransi kekeringan sedang hingga tinggi setelah mapan, dan bibit muda memerlukan kelembapan yang cukup selama masa pemapanan; kekeringan berkepanjangan tanpa hujan signifikan tetap dapat menyebabkan daun menggulung",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-dry-spell-management-malaysia-el-nino-moisture-conservation"
+   ]
+  },
+  {
+   "id": "q2-nino-mb-es",
+   "locale": "es",
+   "find": "es\\s+moderadamente\\s+tolerante\\s+a\\s+la\\s+sequía\\s+para\\s+ser\\s+una\\s+leguminosa\\s+tropical,\\s+pero\\s+los\\s+periodos\\s+secos\\s+prolongados\\s+sin\\s+lluvia\\s+significativa\\s+causan\\s+enrollamiento",
+   "put": "tiene una tolerancia a la sequía de moderada a alta una vez establecida, y las plántulas jóvenes necesitan humedad adecuada durante el establecimiento; los periodos secos prolongados sin lluvia significativa aún pueden causar enrollamiento",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-dry-spell-management-malaysia-el-nino-moisture-conservation"
+   ]
+  },
+  {
+   "id": "e5-nino-rec-en",
+   "locale": "en",
+   "find": "PJ\\s+and\\s+CC,\\s+with\\s+their\\s+deeper\\s+root\\s+systems,\\s+typically\\s+recover\\s+faster\\s+than\\s+MB,\\s+producing\\s+new\\s+shoots\\s+from\\s+live\\s+crown\\s+tissue\\s+soon\\s+after\\s+rainfall\\s+returns\\.\\s+MB\\s+on\\s+strongly\\s+stressed\\s+sites\\s+recovers\\s+more\\s+slowly\\s+and\\s+may\\s+need\\s+reseeding\\s+in\\s+severely\\s+damaged\\s+patches\\.",
+   "put": "Covers whose crowns and roots stayed alive produce new shoots soon after rainfall returns; severely damaged patches may need reseeding.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-dry-spell-management-malaysia-el-nino-moisture-conservation"
+   ]
+  },
+  {
+   "id": "e5-nino-rec-ms",
+   "locale": "ms",
+   "find": "PJ\\s+dan\\s+CC,\\s+dengan\\s+sistem\\s+akar\\s+yang\\s+lebih\\s+dalam,\\s+biasanya\\s+pulih\\s+lebih\\s+cepat\\s+daripada\\s+MB,\\s+menghasilkan\\s+pucuk\\s+baru\\s+dari\\s+tisu\\s+mahkota\\s+hidup\\s+tidak\\s+lama\\s+selepas\\s+hujan\\s+kembali\\.\\s+MB\\s+di\\s+tapak\\s+yang\\s+sangat\\s+tertekan\\s+pulih\\s+lebih\\s+perlahan\\s+dan\\s+mungkin\\s+memerlukan\\s+penanaman\\s+semula\\s+di\\s+kawasan\\s+yang\\s+rosak\\s+teruk\\.",
+   "put": "Tanaman penutup yang pangkal dan akarnya masih hidup menghasilkan pucuk baru tidak lama selepas hujan kembali; kawasan yang rosak teruk mungkin memerlukan penanaman semula.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-dry-spell-management-malaysia-el-nino-moisture-conservation"
+   ]
+  },
+  {
+   "id": "e5-nino-rec-id",
+   "locale": "id",
+   "find": "PJ\\s+dan\\s+CC,\\s+dengan\\s+sistem\\s+akar\\s+yang\\s+lebih\\s+dalam,\\s+biasanya\\s+pulih\\s+lebih\\s+cepat\\s+daripada\\s+MB,\\s+menghasilkan\\s+tunas\\s+baru\\s+dari\\s+jaringan\\s+tajuk\\s+hidup\\s+tidak\\s+lama\\s+setelah\\s+hujan\\s+kembali\\.\\s+MB\\s+di\\s+lokasi\\s+yang\\s+sangat\\s+tertekan\\s+pulih\\s+lebih\\s+lambat\\s+dan\\s+mungkin\\s+perlu\\s+ditanam\\s+kembali\\s+di\\s+area\\s+yang\\s+rusak\\s+parah\\.",
+   "put": "Penutup tanah yang pangkal batang dan akarnya tetap hidup menghasilkan tunas baru tidak lama setelah hujan kembali; area yang rusak parah mungkin perlu ditanam kembali.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-dry-spell-management-malaysia-el-nino-moisture-conservation"
+   ]
+  },
+  {
+   "id": "e5-nino-rec-es",
+   "locale": "es",
+   "find": "PJ\\s+y\\s+CC,\\s+con\\s+sus\\s+sistemas\\s+radiculares\\s+más\\s+profundos,\\s+suelen\\s+recuperarse\\s+más\\s+rápido\\s+que\\s+MB\\s+y\\s+producen\\s+nuevos\\s+brotes\\s+a\\s+partir\\s+del\\s+tejido\\s+vivo\\s+de\\s+la\\s+corona\\s+poco\\s+después\\s+del\\s+regreso\\s+de\\s+la\\s+lluvia\\.\\s+MB\\s+en\\s+sitios\\s+muy\\s+estresados\\s+se\\s+recupera\\s+más\\s+lentamente\\s+y\\s+puede\\s+necesitar\\s+resiembra\\s+en\\s+las\\s+zonas\\s+muy\\s+dañadas\\.",
+   "put": "Las coberturas cuya corona y raíces siguieron vivas producen nuevos brotes poco después del regreso de la lluvia; las zonas muy dañadas pueden necesitar resiembra.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-dry-spell-management-malaysia-el-nino-moisture-conservation"
+   ]
+  },
+  {
+   "id": "e5-rubber-en",
+   "locale": "en",
+   "find": "Its\\s+drought\\s+tolerance,\\s+which\\s+matters\\s+in\\s+the\\s+east\\s+coast\\s+rubber\\s+belt\\s+of\\s+Peninsular\\s+Malaysia\\s+where\\s+dry\\s+seasons\\s+are\\s+more\\s+pronounced,\\s+makes\\s+it\\s+a\\s+reliable\\s+choice\\s+for\\s+smallholders\\s+who\\s+want\\s+low\\-maintenance\\s+ground\\s+cover\\s+while\\s+the\\s+trees\\s+are\\s+young;\\s+as\\s+the\\s+canopy\\s+closes,\\s+PJ\\s+thins\\s+out\\s+and\\s+shade\\-tolerant\\s+species\\s+take\\s+over\\.",
+   "put": "It gives smallholders ground cover while the trees are young. Its drought tolerance is low to moderate (Tropical Forages: it survives a 4 to 5 month dry season with appreciable leaf loss), which matters in the east coast rubber belt of Peninsular Malaysia where dry seasons are more pronounced. As the canopy closes, PJ thins out and shade-tolerant species take over.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "e5-rubber-ms",
+   "locale": "ms",
+   "find": "Ketahanannya\\s+terhadap\\s+kemarau,\\s+yang\\s+penting\\s+di\\s+kawasan\\s+getah\\s+pantai\\s+timur\\s+Semenanjung\\s+Malaysia\\s+di\\s+mana\\s+musim\\s+kering\\s+lebih\\s+ketara,\\s+menjadikannya\\s+pilihan\\s+yang\\s+boleh\\s+dipercayai\\s+untuk\\s+pekebun\\s+kecil\\s+yang\\s+mahukan\\s+penutup\\s+bumi\\s+penyelenggaraan\\s+rendah\\s+semasa\\s+pokok\\s+masih\\s+muda;\\s+apabila\\s+kanopi\\s+tertutup,\\s+PJ\\s+menipis\\s+dan\\s+spesies\\s+tahan\\s+teduh\\s+mengambil\\s+alih\\.",
+   "put": "Ia memberi pekebun kecil penutup bumi semasa pokok masih muda. Toleransi kemaraunya rendah hingga sederhana (Tropical Forages: ia bertahan dalam musim kering 4 hingga 5 bulan dengan keguguran daun yang ketara), dan ini penting di kawasan getah pantai timur Semenanjung Malaysia di mana musim kering lebih ketara. Apabila kanopi tertutup, PJ menipis dan spesies tahan teduh mengambil alih.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "e5-rubber-id",
+   "locale": "id",
+   "find": "Toleransinya\\s+terhadap\\s+kekeringan,\\s+yang\\s+penting\\s+di\\s+sabuk\\s+karet\\s+pantai\\s+timur\\s+Semenanjung\\s+Malaysia\\s+di\\s+mana\\s+musim\\s+kemarau\\s+lebih\\s+jelas,\\s+menjadikannya\\s+pilihan\\s+andal\\s+bagi\\s+petani\\s+kecil\\s+yang\\s+menginginkan\\s+penutup\\s+tanah\\s+rendah\\s+pemeliharaan\\s+selama\\s+pohon\\s+masih\\s+muda;\\s+ketika\\s+kanopi\\s+menutup,\\s+PJ\\s+menipis\\s+dan\\s+spesies\\s+yang\\s+toleran\\s+naungan\\s+mengambil\\s+alih\\.",
+   "put": "Tanaman ini memberi petani kecil penutup tanah selama pohon masih muda. Toleransi kekeringannya rendah hingga sedang (Tropical Forages: bertahan pada musim kemarau 4 sampai 5 bulan dengan kerontokan daun yang nyata), dan hal ini penting di sabuk karet pantai timur Semenanjung Malaysia di mana musim kemarau lebih jelas. Ketika kanopi menutup, PJ menipis dan spesies yang toleran naungan mengambil alih.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "e5-rubber-es",
+   "locale": "es",
+   "find": "Su\\s+tolerancia\\s+a\\s+la\\s+sequía,\\s+importante\\s+en\\s+el\\s+cinturón\\s+cauchero\\s+de\\s+la\\s+costa\\s+este\\s+de\\s+la\\s+Malasia\\s+peninsular,\\s+donde\\s+las\\s+estaciones\\s+secas\\s+son\\s+más\\s+marcadas,\\s+la\\s+convierte\\s+en\\s+una\\s+opción\\s+fiable\\s+para\\s+los\\s+pequeños\\s+productores\\s+que\\s+quieren\\s+una\\s+cobertura\\s+del\\s+suelo\\s+de\\s+bajo\\s+mantenimiento\\s+mientras\\s+los\\s+árboles\\s+son\\s+jóvenes;\\s+a\\s+medida\\s+que\\s+el\\s+dosel\\s+se\\s+cierra,\\s+PJ\\s+se\\s+aclara\\s+y\\s+las\\s+especies\\s+tolerantes\\s+a\\s+la\\s+sombra\\s+toman\\s+el\\s+relevo\\.",
+   "put": "Ofrece a los pequeños productores una cobertura del suelo mientras los árboles son jóvenes. Su tolerancia a la sequía es de baja a moderada (Tropical Forages: sobrevive a una estación seca de 4 a 5 meses con una pérdida apreciable de hojas), lo que importa en el cinturón cauchero de la costa este de la Malasia peninsular, donde las estaciones secas son más marcadas. A medida que el dosel se cierra, PJ se aclara y las especies tolerantes a la sombra toman el relevo.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ]
+  },
+  {
+   "id": "e5-shadeart-en",
+   "locale": "en",
+   "find": "PJ\\s+\\(for\\s+drought\\s+tolerance\\s+and\\s+acid\\s+soil\\s+performance\\)",
+   "put": "PJ (for acid soil performance)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-shade-tolerant-cover-crop-malaysia-oil-palm-canopy"
+   ]
+  },
+  {
+   "id": "e5-shadeart-ms",
+   "locale": "ms",
+   "find": "PJ\\s+\\(untuk\\s+toleransi\\s+kemarau\\s+dan\\s+prestasi\\s+tanah\\s+berasid\\)",
+   "put": "PJ (untuk prestasi tanah berasid)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-shade-tolerant-cover-crop-malaysia-oil-palm-canopy"
+   ]
+  },
+  {
+   "id": "e5-shadeart-id",
+   "locale": "id",
+   "find": "PJ\\s+\\(untuk\\s+toleransi\\s+kekeringan\\s+dan\\s+kinerja\\s+tanah\\s+asam\\)",
+   "put": "PJ (untuk kinerja tanah asam)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-shade-tolerant-cover-crop-malaysia-oil-palm-canopy"
+   ]
+  },
+  {
+   "id": "e5-shadeart-es",
+   "locale": "es",
+   "find": "PJ\\s+\\(por\\s+su\\s+tolerancia\\s+a\\s+la\\s+sequía\\s+y\\s+su\\s+rendimiento\\s+en\\s+suelos\\s+ácidos\\)",
+   "put": "PJ (por su rendimiento en suelos ácidos)",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-shade-tolerant-cover-crop-malaysia-oil-palm-canopy"
+   ]
+  },
+  {
+   "id": "e1-cmp-cc-en",
+   "locale": "en",
+   "find": "persists\\s+where\\s+faster\\s+species\\s+thin\\s+out",
+   "put": "persists where less shade-tolerant species thin out",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ]
+  },
+  {
+   "id": "e1-cmp-cc-ms",
+   "locale": "ms",
+   "find": "bertahan\\s+di\\s+tempat\\s+spesies\\s+yang\\s+lebih\\s+cepat\\s+menipis",
+   "put": "bertahan di tempat spesies yang kurang tahan teduhan menipis",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ]
+  },
+  {
+   "id": "e1-cmp-cc-id",
+   "locale": "id",
+   "find": "bertahan\\s+di\\s+tempat\\s+spesies\\s+yang\\s+lebih\\s+cepat\\s+mulai\\s+menipis",
+   "put": "bertahan di tempat spesies yang kurang tahan naungan mulai menipis",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ]
+  },
+  {
+   "id": "e1-cmp-cc-es",
+   "locale": "es",
+   "find": "persiste\\s+donde\\s+las\\s+especies\\s+más\\s+rápidas\\s+se\\s+ralean",
+   "put": "persiste donde las especies menos tolerantes a la sombra se ralean",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ]
+  },
+  {
+   "id": "q3-pjmb-art-en",
+   "locale": "en",
+   "find": "and\\s+both\\s+MB\\s+and\\s+PJ\\s+thin\\s+out\\s+progressively\\s+as\\s+the\\s+palm\\s+canopy\\s+closes\\.",
+   "put": "and PJ thins out as the palm canopy closes; MB tolerates shade through canopy maturation, with less biomass under heavy, fully closed canopies.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm"
+   ]
+  },
+  {
+   "id": "q3-pjmb-art-ms",
+   "locale": "ms",
+   "find": "dan\\s+kedua\\-dua\\s+MB\\s+dan\\s+PJ\\s+akan\\s+menipis\\s+secara\\s+beransur\\-ansur\\s+apabila\\s+kanopi\\s+sawit\\s+tertutup\\.",
+   "put": "dan PJ menipis apabila kanopi sawit tertutup; MB tahan teduhan sepanjang kanopi menjadi matang, dengan biojisim yang berkurangan di bawah kanopi tebal yang tertutup sepenuhnya.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm"
+   ]
+  },
+  {
+   "id": "q3-pjmb-art-id",
+   "locale": "id",
+   "find": "dan\\s+baik\\s+MB\\s+maupun\\s+PJ\\s+akan\\s+menipis\\s+secara\\s+bertahap\\s+saat\\s+kanopi\\s+sawit\\s+menutup\\.",
+   "put": "dan PJ menipis saat kanopi sawit menutup; MB toleran naungan selama kanopi menuju dewasa, dengan biomassa yang menurun di bawah kanopi rapat yang tertutup penuh.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm"
+   ]
+  },
+  {
+   "id": "q3-pjmb-art-es",
+   "locale": "es",
+   "find": "y\\s+tanto\\s+MB\\s+como\\s+PJ\\s+se\\s+van\\s+aclarando\\s+progresivamente\\s+a\\s+medida\\s+que\\s+se\\s+cierra\\s+el\\s+dosel\\s+de\\s+las\\s+palmas\\.",
+   "put": "y PJ se aclara a medida que se cierra el dosel de las palmas; MB tolera la sombra durante la maduración del dosel, con menos biomasa bajo doseles densos y totalmente cerrados.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm"
+   ]
+  },
+  {
+   "id": "q3-centro-a-en",
+   "locale": "en",
+   "find": ",\\s+and\\s+that\\s+neither\\s+performs\\s+well\\s+under\\s+a\\s+closed\\s+canopy\\.",
+   "put": ", although its biomass falls under heavy, fully closed canopies.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ]
+  },
+  {
+   "id": "q3-centro-a-ms",
+   "locale": "ms",
+   "find": ",\\s+dan\\s+kedua\\-duanya\\s+tidak\\s+berprestasi\\s+baik\\s+di\\s+bawah\\s+kanopi\\s+tertutup\\.",
+   "put": ", walaupun biojisimnya berkurangan di bawah kanopi tebal yang tertutup sepenuhnya.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ]
+  },
+  {
+   "id": "q3-centro-a-id",
+   "locale": "id",
+   "find": ",\\s+dan\\s+bahwa\\s+keduanya\\s+tidak\\s+berkinerja\\s+baik\\s+di\\s+bawah\\s+kanopi\\s+tertutup\\.",
+   "put": ", meskipun biomassanya menurun di bawah kanopi rapat yang tertutup penuh.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ]
+  },
+  {
+   "id": "q3-centro-a-es",
+   "locale": "es",
+   "find": ",\\s+y\\s+que\\s+ninguna\\s+de\\s+las\\s+dos\\s+rinde\\s+bien\\s+bajo\\s+un\\s+dosel\\s+cerrado\\.",
+   "put": ", aunque su biomasa disminuye bajo doseles densos y totalmente cerrados.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ]
+  },
+  {
+   "id": "q3-centro-b-en",
+   "locale": "en",
+   "find": "before\\s+canopy\\s+closure\\s+removes\\s+the\\s+window\\s+for\\s+PJ\\s+and\\s+Mucuna\\s+to\\s+regenerate\\s+effectively\\.",
+   "put": "before the canopy closes, when PJ thins and Mucuna produces less biomass.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ]
+  },
+  {
+   "id": "q3-centro-b-ms",
+   "locale": "ms",
+   "find": "sebelum\\s+penutupan\\s+kanopi\\s+menghilangkan\\s+peluang\\s+untuk\\s+PJ\\s+dan\\s+Mucuna\\s+untuk\\s+menjana\\s+semula\\s+dengan\\s+berkesan\\.",
+   "put": "sebelum kanopi tertutup, apabila PJ menipis dan Mucuna menghasilkan kurang biojisim.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ]
+  },
+  {
+   "id": "q3-centro-b-id",
+   "locale": "id",
+   "find": "sebelum\\s+penutupan\\s+kanopi\\s+menghilangkan\\s+kesempatan\\s+bagi\\s+PJ\\s+dan\\s+Mucuna\\s+untuk\\s+beregenerasi\\s+secara\\s+efektif\\.",
+   "put": "sebelum kanopi menutup, ketika PJ menipis dan Mucuna menghasilkan lebih sedikit biomassa.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ]
+  },
+  {
+   "id": "q3-centro-b-es",
+   "locale": "es",
+   "find": "antes\\s+de\\s+que\\s+el\\s+cierre\\s+del\\s+dosel\\s+elimine\\s+la\\s+oportunidad\\s+de\\s+que\\s+PJ\\s+y\\s+Mucuna\\s+se\\s+regeneren\\s+con\\s+eficacia\\.",
+   "put": "antes de que el dosel se cierre, cuando PJ se ralea y Mucuna produce menos biomasa.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ]
+  },
+  {
+   "id": "e8-fg-a-en",
+   "locale": "en",
+   "find": "MB biomass production drops, and a more shade-tolerant cover \\((.{0,120}?)\\) becomes the better choice\\.",
+   "put": "MB can persist under mature stands with less biomass, and a more shade-tolerant cover (\\g<1>) becomes the first choice under a heavy, fully closed canopy.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ]
+  },
+  {
+   "id": "e8-fg-a-ms",
+   "locale": "ms",
+   "find": "pengeluaran biomassa MB menurun, dan penutup yang lebih tahan teduh \\((.{0,120}?)\\) menjadi pilihan yang lebih baik\\.",
+   "put": "MB boleh kekal di bawah dirian matang dengan biojisim yang lebih rendah, dan penutup yang lebih tahan teduh (\\g<1>) menjadi pilihan pertama di bawah kanopi tebal yang tertutup sepenuhnya.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ]
+  },
+  {
+   "id": "e8-fg-a-id",
+   "locale": "id",
+   "find": "produksi biomassa MB menurun, dan penutup yang lebih toleran naungan \\((.{0,120}?)\\) menjadi pilihan yang lebih baik\\.",
+   "put": "MB dapat bertahan di bawah tegakan dewasa dengan biomassa yang lebih rendah, dan penutup yang lebih toleran naungan (\\g<1>) menjadi pilihan pertama di bawah kanopi rapat yang tertutup penuh.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ]
+  },
+  {
+   "id": "e8-fg-a-es",
+   "locale": "es",
+   "find": "la producción de biomasa de la MB disminuye, y una cobertura más tolerante a la sombra \\((.{0,120}?)\\) pasa a ser la mejor opción\\.",
+   "put": "la MB puede persistir bajo plantaciones maduras con menos biomasa, y una cobertura más tolerante a la sombra (\\g<1>) pasa a ser la primera opción bajo un dosel denso y totalmente cerrado.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ]
+  },
+  {
+   "id": "e8-fg-b-en",
+   "locale": "en",
+   "find": "Biomass\\s+production\\s+declines\\s+under\\s+closed\\s+mature\\s+canopies\\.",
+   "put": "MB can persist under mature stands, but its biomass falls under heavy, fully closed canopies.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ]
+  },
+  {
+   "id": "e8-fg-b-ms",
+   "locale": "ms",
+   "find": "Pengeluaran\\s+biojisim\\s+menurun\\s+di\\s+bawah\\s+kanopi\\s+matang\\s+yang\\s+tertutup\\.",
+   "put": "MB boleh kekal di bawah dirian matang, tetapi biojisimnya berkurangan di bawah kanopi tebal yang tertutup sepenuhnya.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ]
+  },
+  {
+   "id": "e8-fg-b-id",
+   "locale": "id",
+   "find": "Produksi\\s+biomassa\\s+menurun\\s+di\\s+bawah\\s+kanopi\\s+dewasa\\s+yang\\s+tertutup\\.",
+   "put": "MB dapat bertahan di bawah tegakan dewasa, tetapi biomassanya menurun di bawah kanopi rapat yang tertutup penuh.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ]
+  },
+  {
+   "id": "e8-fg-b-es",
+   "locale": "es",
+   "find": "La\\s+producción\\s+de\\s+biomasa\\s+disminuye\\s+bajo\\s+doseles\\s+maduros\\s+cerrados\\.",
+   "put": "La MB puede persistir bajo plantaciones maduras, pero su biomasa disminuye bajo doseles densos y totalmente cerrados.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ]
+  },
+  {
+   "id": "q3-mbguide-en",
+   "locale": "en",
+   "find": "that\\s+suppresses\\s+weeds\\s+more\\s+aggressively\\s+and\\s+persists\\s+under\\s+moderate\\s+shade\\.",
+   "put": "that suppresses weeds more aggressively, and it tolerates shade through canopy maturation.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-mb-the-complete-plantation-guide"
+   ]
+  },
+  {
+   "id": "q3-mbguide-ms",
+   "locale": "ms",
+   "find": "yang\\s+menekan\\s+rumpai\\s+dengan\\s+lebih\\s+agresif\\s+dan\\s+kekal\\s+di\\s+bawah\\s+naungan\\s+sederhana\\.",
+   "put": "yang menekan rumpai dengan lebih agresif, dan ia tahan teduhan sepanjang kanopi menjadi matang.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-mb-the-complete-plantation-guide"
+   ]
+  },
+  {
+   "id": "q3-mbguide-id",
+   "locale": "id",
+   "find": "yang\\s+menekan\\s+gulma\\s+dengan\\s+lebih\\s+agresif\\s+dan\\s+bertahan\\s+di\\s+bawah\\s+naungan\\s+sedang\\.",
+   "put": "yang menekan gulma dengan lebih agresif, dan toleran naungan selama kanopi menuju dewasa.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-mb-the-complete-plantation-guide"
+   ]
+  },
+  {
+   "id": "q3-mbguide-es",
+   "locale": "es",
+   "find": "que\\s+suprime\\s+las\\s+malezas\\s+con\\s+más\\s+fuerza\\s+y\\s+persiste\\s+bajo\\s+sombra\\s+moderada\\.",
+   "put": "que suprime las malezas con más fuerza, y tolera la sombra durante la maduración del dosel.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-mb-the-complete-plantation-guide"
+   ]
+  },
+  {
+   "id": "q3-vn-en",
+   "locale": "en",
+   "find": "\\s+well\\s+suited\\s+to\\s+mature\\s+rubber\\.",
+   "put": "; it tolerates shade through canopy maturation, with less biomass under heavy, fully closed canopies.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-vietnam"
+   ]
+  },
+  {
+   "id": "q3-vn-ms",
+   "locale": "ms",
+   "find": "\\s+yang\\s+sangat\\s+sesuai\\s+untuk\\s+getah\\s+matang\\.",
+   "put": "; ia tahan teduhan sepanjang kanopi menjadi matang, dengan biojisim yang berkurangan di bawah kanopi tebal yang tertutup sepenuhnya.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-vietnam"
+   ]
+  },
+  {
+   "id": "q3-vn-id",
+   "locale": "id",
+   "find": "\\s+yang\\s+sangat\\s+cocok\\s+untuk\\s+karet\\s+dewasa\\.",
+   "put": "; MB toleran naungan selama kanopi menuju dewasa, dengan biomassa yang menurun di bawah kanopi rapat yang tertutup penuh.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-vietnam"
+   ]
+  },
+  {
+   "id": "q3-vn-es",
+   "locale": "es",
+   "find": ",\\s+muy\\s+adecuada\\s+para\\s+el\\s+caucho\\s+maduro\\.",
+   "put": "; tolera la sombra durante la maduración del dosel, con menos biomasa bajo doseles densos y totalmente cerrados.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-vietnam"
+   ]
+  },
+  {
+   "id": "q3-in-en",
+   "locale": "en",
+   "find": "\\s+well\\s+suited\\s+to\\s+oil\\s+palm\\s+and\\s+mature\\s+rubber\\.",
+   "put": " well suited to oil palm; it tolerates shade through canopy maturation, with less biomass under heavy, fully closed canopies.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-india"
+   ]
+  },
+  {
+   "id": "q3-in-ms",
+   "locale": "ms",
+   "find": ",\\s+sangat\\s+sesuai\\s+untuk\\s+kelapa\\s+sawit\\s+dan\\s+getah\\s+matang\\.",
+   "put": ", sangat sesuai untuk kelapa sawit; ia tahan teduhan sepanjang kanopi menjadi matang, dengan biojisim yang berkurangan di bawah kanopi tebal yang tertutup sepenuhnya.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-india"
+   ]
+  },
+  {
+   "id": "q3-in-id",
+   "locale": "id",
+   "find": ",\\s+sangat\\s+cocok\\s+untuk\\s+kelapa\\s+sawit\\s+dan\\s+karet\\s+menghasilkan\\.",
+   "put": ", sangat cocok untuk kelapa sawit; MB toleran naungan selama kanopi menuju dewasa, dengan biomassa yang menurun di bawah kanopi rapat yang tertutup penuh.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-india"
+   ]
+  },
+  {
+   "id": "q3-in-es",
+   "locale": "es",
+   "find": ",\\s+muy\\s+adecuada\\s+para\\s+la\\s+palma\\s+de\\s+aceite\\s+y\\s+el\\s+caucho\\s+maduro\\.",
+   "put": ", muy adecuada para la palma de aceite; tolera la sombra durante la maduración del dosel, con menos biomasa bajo doseles densos y totalmente cerrados.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-india"
+   ]
+  },
+  {
+   "id": "e8-weedart-en",
+   "locale": "en",
+   "find": "MB(?:’|&rsquo;|&#8217;|')s vigorous growth in mature stands actually reduces maintenance labour relative to younger stands, because the competition from other weed species diminishes as MB dominance increases\\.",
+   "put": "Where MB persists in mature stands, maintenance labour is lower than in younger stands, because competition from other weed species diminishes under an established MB cover.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-weed-suppression-vs-herbicide-cost-malaysia-oil-palm"
+   ]
+  },
+  {
+   "id": "e8-weedart-ms",
+   "locale": "ms",
+   "find": "Pertumbuhan\\s+MB\\s+yang\\s+cergas\\s+di\\s+ladang\\s+matang\\s+sebenarnya\\s+mengurangkan\\s+buruh\\s+penyelenggaraan\\s+berbanding\\s+ladang\\s+muda,\\s+kerana\\s+persaingan\\s+daripada\\s+spesies\\s+rumpai\\s+lain\\s+berkurangan\\s+apabila\\s+dominasi\\s+MB\\s+meningkat\\.",
+   "put": "Di tempat MB kekal di ladang matang, buruh penyelenggaraan lebih rendah berbanding ladang muda, kerana persaingan daripada spesies rumpai lain berkurangan di bawah litupan MB yang sudah mantap.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-weed-suppression-vs-herbicide-cost-malaysia-oil-palm"
+   ]
+  },
+  {
+   "id": "e8-weedart-id",
+   "locale": "id",
+   "find": "Pertumbuhan\\s+MB\\s+yang\\s+kuat\\s+pada\\s+tegakan\\s+dewasa\\s+sebenarnya\\s+mengurangi\\s+tenaga\\s+kerja\\s+pemeliharaan\\s+relatif\\s+terhadap\\s+tegakan\\s+yang\\s+lebih\\s+muda,\\s+karena\\s+persaingan\\s+dari\\s+spesies\\s+gulma\\s+lain\\s+berkurang\\s+seiring\\s+dengan\\s+meningkatnya\\s+dominasi\\s+MB\\.",
+   "put": "Di tempat MB bertahan pada tegakan dewasa, tenaga kerja pemeliharaan lebih rendah daripada pada tegakan yang lebih muda, karena persaingan dari spesies gulma lain berkurang di bawah penutup MB yang sudah mapan.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-weed-suppression-vs-herbicide-cost-malaysia-oil-palm"
+   ]
+  },
+  {
+   "id": "e8-weedart-es",
+   "locale": "es",
+   "find": "El\\s+vigoroso\\s+crecimiento\\s+de\\s+MB\\s+en\\s+las\\s+plantaciones\\s+maduras\\s+en\\s+realidad\\s+reduce\\s+la\\s+mano\\s+de\\s+obra\\s+de\\s+mantenimiento\\s+en\\s+comparación\\s+con\\s+las\\s+plantaciones\\s+más\\s+jóvenes,\\s+porque\\s+la\\s+competencia\\s+de\\s+otras\\s+especies\\s+de\\s+malezas\\s+disminuye\\s+a\\s+medida\\s+que\\s+aumenta\\s+el\\s+dominio\\s+de\\s+MB\\.",
+   "put": "Donde MB persiste en las plantaciones maduras, la mano de obra de mantenimiento es menor que en las plantaciones más jóvenes, porque la competencia de otras especies de malezas disminuye bajo una cobertura de MB establecida.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-weed-suppression-vs-herbicide-cost-malaysia-oil-palm"
+   ]
+  },
+  {
+   "id": "c9-vs-a-en",
+   "locale": "en",
+   "find": "than\\s+bare\\s+soil\\s+where\\s+Pueraria\\s+was\\s+combined\\s+with\\s+logging\\s+residues\\s+in\\s+young\\s+replanted\\s+rubber,\\s+Côte\\s+d'Ivoire,\\s+on\\s+1\\s+m²\\s+plots\\s+\\(Perron\\s+et\\s+al\\.\\s+2024\\)",
+   "put": "than bare soil under a Pueraria cover alone in young replanted rubber, Côte d'Ivoire, on 1 m² plots; adding logging residues almost eliminated both (Perron et al. 2024)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ]
+  },
+  {
+   "id": "c9-vs-a-ms",
+   "locale": "ms",
+   "find": "berbanding\\s+tanah\\s+kosong\\s+apabila\\s+Pueraria\\s+digabungkan\\s+dengan\\s+sisa\\s+pembalakan\\s+dalam\\s+getah\\s+tanam\\s+semula\\s+muda,\\s+Côte\\s+d'Ivoire,\\s+pada\\s+plot\\s+1\\s+m²\\s+\\(Perron\\s+et\\s+al\\.\\s+2024\\)",
+   "put": "berbanding tanah kosong di bawah litupan Pueraria sahaja dalam getah tanam semula muda, Côte d'Ivoire, pada plot 1 m²; penambahan sisa pembalakan hampir menghapuskan kedua-duanya (Perron et al. 2024)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ]
+  },
+  {
+   "id": "c9-vs-a-id",
+   "locale": "id",
+   "find": "dibanding\\s+tanah\\s+terbuka\\s+bila\\s+Pueraria\\s+dikombinasikan\\s+dengan\\s+sisa\\s+tebangan\\s+pada\\s+karet\\s+tanam\\s+ulang\\s+muda,\\s+Côte\\s+d'Ivoire,\\s+pada\\s+petak\\s+1\\s+m²\\s+\\(Perron\\s+et\\s+al\\.\\s+2024\\)",
+   "put": "dibanding tanah terbuka di bawah penutup Pueraria saja pada karet tanam ulang muda, Côte d'Ivoire, pada petak 1 m²; penambahan sisa tebangan hampir menghilangkan keduanya (Perron et al. 2024)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ]
+  },
+  {
+   "id": "c9-vs-a-es",
+   "locale": "es",
+   "find": "que\\s+el\\s+suelo\\s+desnudo\\s+cuando\\s+Pueraria\\s+se\\s+combinó\\s+con\\s+residuos\\s+de\\s+tala\\s+en\\s+caucho\\s+joven\\s+replantado,\\s+Costa\\s+de\\s+Marfil,\\s+en\\s+parcelas\\s+de\\s+1\\s+m²\\s+\\(Perron\\s+et\\s+al\\.\\s+2024\\)",
+   "put": "que el suelo desnudo bajo una cobertura de Pueraria sola en caucho joven replantado, Costa de Marfil, en parcelas de 1 m²; al añadir residuos de tala, ambas casi se eliminaron (Perron et al. 2024)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ]
+  },
+  {
+   "id": "c9-vs-b-en",
+   "locale": "en",
+   "find": "Pueraria\\s+combined\\s+with\\s+logging\\s+residues\\s+gave\\s+88%\\s+less\\s+runoff\\s+and\\s+98%\\s+less\\s+soil\\s+loss\\s+than\\s+bare\\s+soil\\s+on\\s+1\\s+m²\\s+plots\\s+\\(Perron\\s+et\\s+al\\.\\s+2024\\)\\.",
+   "put": "a Pueraria cover alone gave 88% less runoff and 98% less soil loss than bare soil on 1 m² plots, and adding logging residues almost eliminated both (Perron et al. 2024).",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ]
+  },
+  {
+   "id": "c9-vs-b-ms",
+   "locale": "ms",
+   "find": "Pueraria\\s+yang\\s+digabungkan\\s+dengan\\s+sisa\\s+pembalakan\\s+memberikan\\s+88%\\s+kurang\\s+larian\\s+dan\\s+98%\\s+kurang\\s+kehilangan\\s+tanah\\s+berbanding\\s+tanah\\s+kosong\\s+pada\\s+plot\\s+1\\s+m²\\s+\\(Perron\\s+et\\s+al\\.\\s+2024\\)\\.",
+   "put": "litupan Pueraria sahaja memberikan 88% kurang larian dan 98% kurang kehilangan tanah berbanding tanah kosong pada plot 1 m², dan penambahan sisa pembalakan hampir menghapuskan kedua-duanya (Perron et al. 2024).",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ]
+  },
+  {
+   "id": "c9-vs-b-id",
+   "locale": "id",
+   "find": "Pueraria\\s+yang\\s+dikombinasikan\\s+dengan\\s+sisa\\s+tebangan\\s+menghasilkan\\s+88%\\s+lebih\\s+sedikit\\s+limpasan\\s+dan\\s+98%\\s+lebih\\s+sedikit\\s+kehilangan\\s+tanah\\s+dibanding\\s+tanah\\s+terbuka\\s+pada\\s+petak\\s+1\\s+m²\\s+\\(Perron\\s+et\\s+al\\.\\s+2024\\)\\.",
+   "put": "penutup Pueraria saja menghasilkan 88% lebih sedikit limpasan dan 98% lebih sedikit kehilangan tanah dibanding tanah terbuka pada petak 1 m², dan penambahan sisa tebangan hampir menghilangkan keduanya (Perron et al. 2024).",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ]
+  },
+  {
+   "id": "c9-vs-b-es",
+   "locale": "es",
+   "find": "Pueraria\\s+combinada\\s+con\\s+residuos\\s+de\\s+tala\\s+dio\\s+un\\s+88%\\s+menos\\s+escorrentía\\s+y\\s+98%\\s+menos\\s+pérdida\\s+de\\s+suelo\\s+que\\s+el\\s+suelo\\s+desnudo\\s+en\\s+parcelas\\s+de\\s+1\\s+m²\\s+\\(Perron\\s+et\\s+al\\.\\s+2024\\)\\.",
+   "put": "una cobertura de Pueraria sola dio un 88% menos escorrentía y 98% menos pérdida de suelo que el suelo desnudo en parcelas de 1 m², y al añadir residuos de tala ambas casi se eliminaron (Perron et al. 2024).",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ]
+  },
+  {
+   "id": "c9-ref-en",
+   "locale": "en",
+   "find": "with Pueraria plus logging residues in young rubber",
+   "put": "under a Pueraria cover alone, and almost none with logging residues added, in young rubber",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison",
+    "best-cover-crop-for-oil-palm"
+   ]
+  },
+  {
+   "id": "c9-ref-ms",
+   "locale": "ms",
+   "find": "dengan Pueraria serta sisa (?:pembalakan|tebangan) dalam getah muda",
+   "put": "di bawah litupan Pueraria sahaja, dan hampir tiada apabila sisa pembalakan ditambah, dalam getah muda",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison",
+    "best-cover-crop-for-oil-palm"
+   ]
+  },
+  {
+   "id": "c9-ref-id",
+   "locale": "id",
+   "find": "dengan Pueraria (?:ditambah|plus) sisa tebangan pada karet muda",
+   "put": "di bawah penutup Pueraria saja, dan hampir tidak ada bila sisa tebangan ditambahkan, pada karet muda",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison",
+    "best-cover-crop-for-oil-palm"
+   ]
+  },
+  {
+   "id": "c9-ref-es",
+   "locale": "es",
+   "find": "con Pueraria más residuos de tala en caucho joven",
+   "put": "bajo una cobertura de Pueraria sola, y casi nula al añadir residuos de tala, en caucho joven",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison",
+    "best-cover-crop-for-oil-palm"
+   ]
+  },
+  {
+   "id": "c9-op-a-en",
+   "locale": "en",
+   "find": "than\\s+bare\\s+soil\\s+where\\s+a\\s+Pueraria\\s+cover\\s+was\\s+combined\\s+with\\s+spread\\s+logging\\s+residues,\\s+on\\s+1\\s+m2\\s+plots\\.",
+   "put": "than bare soil under a Pueraria cover alone, on 1 m2 plots; adding spread logging residues almost eliminated both.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ]
+  },
+  {
+   "id": "c9-op-a-ms",
+   "locale": "ms",
+   "find": "berbanding\\s+tanah\\s+terdedah\\s+apabila\\s+penutup\\s+Pueraria\\s+digabungkan\\s+dengan\\s+sisa\\s+tebangan\\s+yang\\s+ditabur,\\s+pada\\s+plot\\s+1\\s+m2\\.",
+   "put": "berbanding tanah terdedah di bawah penutup Pueraria sahaja, pada plot 1 m2; penambahan sisa tebangan yang ditabur hampir menghapuskan kedua-duanya.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ]
+  },
+  {
+   "id": "c9-op-a-id",
+   "locale": "id",
+   "find": "dibandingkan\\s+tanah\\s+terbuka\\s+ketika\\s+penutup\\s+Pueraria\\s+dikombinasikan\\s+dengan\\s+sisa\\s+tebangan\\s+yang\\s+disebar,\\s+pada\\s+plot\\s+1\\s+m2\\.",
+   "put": "dibandingkan tanah terbuka di bawah penutup Pueraria saja, pada plot 1 m2; penambahan sisa tebangan yang disebar hampir menghilangkan keduanya.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ]
+  },
+  {
+   "id": "c9-op-a-es",
+   "locale": "es",
+   "find": "que\\s+el\\s+suelo\\s+desnudo\\s+donde\\s+una\\s+cobertura\\s+de\\s+Pueraria\\s+se\\s+combinó\\s+con\\s+residuos\\s+de\\s+tala\\s+esparcidos,\\s+en\\s+parcelas\\s+de\\s+1\\s+m2\\.",
+   "put": "que el suelo desnudo bajo una cobertura de Pueraria sola, en parcelas de 1 m2; al añadir residuos de tala esparcidos, ambas casi se eliminaron.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ]
+  },
+  {
+   "id": "c9-op-b-en",
+   "locale": "en",
+   "find": "\\(young\\s+rubber,\\s+Pueraria\\s+with\\s+logging\\s+residues\\)",
+   "put": "(young rubber, Pueraria cover alone)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ]
+  },
+  {
+   "id": "c9-op-b-ms",
+   "locale": "ms",
+   "find": "\\(getah\\s+muda,\\s+Pueraria\\s+dengan\\s+sisa\\s+tebangan\\)",
+   "put": "(getah muda, penutup Pueraria sahaja)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ]
+  },
+  {
+   "id": "c9-op-b-id",
+   "locale": "id",
+   "find": "\\(karet\\s+muda,\\s+Pueraria\\s+dengan\\s+sisa\\s+tebangan\\)",
+   "put": "(karet muda, penutup Pueraria saja)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ]
+  },
+  {
+   "id": "c9-op-b-es",
+   "locale": "es",
+   "find": "\\(caucho\\s+joven,\\s+Pueraria\\s+con\\s+residuos\\s+de\\s+tala\\)",
+   "put": "(caucho joven, cobertura de Pueraria sola)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ]
+  }
+ ]
+}
