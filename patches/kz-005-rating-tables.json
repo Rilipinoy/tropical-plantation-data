@@ -1,0 +1,356 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "fil",
+  "es",
+  "id"
+ ],
+ "rules": [
+  {
+   "id": "e4e5-pj-shade-en",
+   "locale": "en",
+   "find": "(Shade\\s+tolerance\\s*</t[dh]>\\s*<td[^>]*>\\s*)Moderate(\\s*</td>)",
+   "put": "\\g<1>Low to moderate\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ]
+  },
+  {
+   "id": "e4e5-pj-drought-en",
+   "locale": "en",
+   "find": "(Drought\\s+tolerance\\s*</t[dh]>\\s*<td[^>]*>\\s*)Moderate\\s+to\\s+high(\\s*</td>)",
+   "put": "\\g<1>Low to moderate\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ]
+  },
+  {
+   "id": "e4e5-pj-shade-fil",
+   "locale": "fil",
+   "find": "(Toleransiya\\s+sa\\s+lilim\\s*</t[dh]>\\s*<td[^>]*>\\s*)Katamtaman(\\s*</td>)",
+   "put": "\\g<1>Mababa hanggang katamtaman\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ]
+  },
+  {
+   "id": "e4e5-pj-drought-fil",
+   "locale": "fil",
+   "find": "(Toleransiya\\s+sa\\s+tagtuyot\\s*</t[dh]>\\s*<td[^>]*>\\s*)Katamtaman\\s+hanggang\\s+mataas(\\s*</td>)",
+   "put": "\\g<1>Mababa hanggang katamtaman\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ]
+  },
+  {
+   "id": "e4e5-pj-shade-es",
+   "locale": "es",
+   "find": "(Tolerancia\\s+a\\s+la\\s+sombra\\s*</t[dh]>\\s*<td[^>]*>\\s*)Moderada(\\s*</td>)",
+   "put": "\\g<1>De baja a moderada\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ]
+  },
+  {
+   "id": "e4e5-pj-drought-es",
+   "locale": "es",
+   "find": "(Tolerancia\\s+a\\s+la\\s+sequía\\s*</t[dh]>\\s*<td[^>]*>\\s*)De\\s+moderada\\s+a\\s+alta(\\s*</td>)",
+   "put": "\\g<1>De baja a moderada\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ]
+  },
+  {
+   "id": "e4e5-pj-shade-id",
+   "locale": "id",
+   "find": "(Toleransi\\s+naungan\\s*</t[dh]>\\s*<td[^>]*>\\s*)Sedang(\\s*</td>)",
+   "put": "\\g<1>Rendah hingga sedang\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ]
+  },
+  {
+   "id": "e4e5-pj-drought-id",
+   "locale": "id",
+   "find": "(Toleransi\\s+kekeringan\\s*</t[dh]>\\s*<td[^>]*>\\s*)Sedang\\s+hingga\\s+tinggi(\\s*</td>)",
+   "put": "\\g<1>Rendah hingga sedang\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ]
+  },
+  {
+   "id": "q2-mb-drought-en",
+   "locale": "en",
+   "find": "Moderate\\s+to\\s+good\\s+once\\s+established",
+   "put": "Moderate to high once established; young seedlings need adequate moisture during establishment",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica-comparison",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ]
+  },
+  {
+   "id": "q2-mb-drought-fil",
+   "locale": "fil",
+   "find": "Katamtaman\\s+hanggang\\s+mahusay\\s+kapag\\s+naitatag\\s+na",
+   "put": "Katamtaman hanggang mataas kapag naitatag na; kailangan ng mga batang punla ng sapat na halumigmig habang nagtatatag",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica-comparison",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ]
+  },
+  {
+   "id": "q2-mb-drought-es",
+   "locale": "es",
+   "find": "De\\s+moderada\\s+a\\s+buena\\s+una\\s+vez\\s+establecida",
+   "put": "De moderada a alta una vez establecida; las plántulas jóvenes necesitan humedad suficiente durante el establecimiento",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica-comparison",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ]
+  },
+  {
+   "id": "q2-mb-drought-id",
+   "locale": "id",
+   "find": "Sedang\\s+hingga\\s+baik\\s+setelah\\s+mapan",
+   "put": "Sedang hingga tinggi setelah mapan; bibit muda memerlukan kelembapan yang cukup selama masa pemapanan",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica-comparison",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ]
+  },
+  {
+   "id": "q4-pj-drought-en",
+   "locale": "en",
+   "find": "Moderate\\s+once\\s+established,\\s+but\\s+on\\s+shallow\\s+or\\s+light\\s+soils",
+   "put": "Low to moderate (Tropical Forages: poor drought tolerance; survives a 4 to 5 month dry season with appreciable leaf loss). On shallow or light soils",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica-comparison",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ]
+  },
+  {
+   "id": "q4-pj-drought-fil",
+   "locale": "fil",
+   "find": "Katamtaman\\s+kapag\\s+naitatag\\s+na,\\s+pero\\s+sa\\s+mababaw\\s+o\\s+magaan\\s+na\\s+lupa",
+   "put": "Mababa hanggang katamtaman (Tropical Forages: mahina ang pagtitiis sa tagtuyot; nakatatagal sa 4 hanggang 5 buwang tag-araw nang may kapansin-pansing pagkalagas ng dahon). Sa mababaw o magaan na lupa",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica-comparison",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ]
+  },
+  {
+   "id": "q4-pj-drought-es",
+   "locale": "es",
+   "find": "Moderada\\s+una\\s+vez\\s+establecida,\\s+pero\\s+en\\s+suelos\\s+poco\\s+profundos\\s+o\\s+livianos",
+   "put": "De baja a moderada (Tropical Forages: escasa tolerancia a la sequía; sobrevive a una estación seca de 4 a 5 meses con pérdida apreciable de hojas). En suelos poco profundos o livianos",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica-comparison",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ]
+  },
+  {
+   "id": "q4-pj-drought-id",
+   "locale": "id",
+   "find": "Sedang\\s+setelah\\s+mapan,\\s+tetapi\\s+pada\\s+tanah\\s+dangkal\\s+atau\\s+ringan",
+   "put": "Rendah hingga sedang (Tropical Forages: toleransi kekeringan rendah; bertahan melewati musim kemarau 4 sampai 5 bulan dengan gugur daun yang nyata). Pada tanah dangkal atau ringan",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica-comparison",
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ]
+  },
+  {
+   "id": "q2-mb-drought5-en",
+   "locale": "en",
+   "find": "High\\s+once\\s+established\\s+\\(Afandi\\s+et\\s+al\\.\\s+2017,\\s+qualitative\\)",
+   "put": "Moderate to high once established; young seedlings need adequate moisture during establishment (Afandi et al. 2017, qualitative)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-mb-pj-cm-cp-cc"
+   ]
+  },
+  {
+   "id": "q2-mb-drought5-fil",
+   "locale": "fil",
+   "find": "Mataas\\s+kapag\\s+naitatag\\s+na\\s+\\(Afandi\\s+et\\s+al\\.\\s+2017,\\s+kwalitatibo\\)",
+   "put": "Katamtaman hanggang mataas kapag naitatag na; kailangan ng mga batang punla ng sapat na halumigmig habang nagtatatag (Afandi et al. 2017, kwalitatibo)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-mb-pj-cm-cp-cc"
+   ]
+  },
+  {
+   "id": "q2-mb-drought5-es",
+   "locale": "es",
+   "find": "Alta\\s+una\\s+vez\\s+establecida\\s+\\(Afandi\\s+et\\s+al\\.\\s+2017,\\s+cualitativo\\)",
+   "put": "De moderada a alta una vez establecida; las plántulas jóvenes necesitan humedad suficiente durante el establecimiento (Afandi et al. 2017, cualitativo)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-mb-pj-cm-cp-cc"
+   ]
+  },
+  {
+   "id": "q2-mb-drought5-id",
+   "locale": "id",
+   "find": "Tinggi\\s+setelah\\s+mapan\\s+\\(Afandi\\s+et\\s+al\\.\\s+2017,\\s+kualitatif\\)",
+   "put": "Sedang hingga tinggi setelah mapan; bibit muda memerlukan kelembapan yang cukup selama masa pemapanan (Afandi et al. 2017, kualitatif)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-mb-pj-cm-cp-cc"
+   ]
+  },
+  {
+   "id": "e4-hub-pj-en",
+   "locale": "en",
+   "find": "Good\\s+\\(PROSEA\\)",
+   "put": "Low to moderate. May thin or decline as the canopy closes (PROSEA: dies off about 3 to 4 years after planting under the documented plantation conditions)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  },
+  {
+   "id": "e4-hub-pj-fil",
+   "locale": "fil",
+   "find": "Mahusay\\s+\\(PROSEA\\)",
+   "put": "Mababa hanggang katamtaman. Maaaring numipis o humina habang nagsasara ang canopy (PROSEA: namamatay mga 3 hanggang 4 na taon matapos itanim sa naitalang kondisyon ng plantasyon)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  },
+  {
+   "id": "e4-hub-pj-es",
+   "locale": "es",
+   "find": "Buena\\s+\\(PROSEA\\)",
+   "put": "De baja a moderada. Puede ralearse o decaer a medida que el dosel se cierra (PROSEA: muere unos 3 a 4 años después de la siembra en las condiciones de plantación documentadas)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  },
+  {
+   "id": "e4-hub-pj-id",
+   "locale": "id",
+   "find": "Baik\\s+\\(PROSEA\\)",
+   "put": "Rendah hingga sedang. Dapat menipis atau merosot saat tajuk menutup (PROSEA: mati sekitar 3 sampai 4 tahun setelah tanam pada kondisi perkebunan yang didokumentasikan)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  },
+  {
+   "id": "q3-hub-mb-en",
+   "locale": "en",
+   "find": "Moderate;\\s+not\\s+quantified\\s+in\\s+the\\s+sources\\s+cited\\s+here",
+   "put": "Moderate to high through canopy maturation; biomass falls under heavy, fully closed canopies",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  },
+  {
+   "id": "q3-hub-mb-fil",
+   "locale": "fil",
+   "find": "Katamtaman;\\s+hindi\\s+nasukat\\s+sa\\s+mga\\s+source\\s+na\\s+sinipi\\s+rito",
+   "put": "Katamtaman hanggang mataas habang nagma-mature ang canopy; bumababa ang biomass sa ilalim ng makapal at ganap na saradong canopy",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  },
+  {
+   "id": "q3-hub-mb-es",
+   "locale": "es",
+   "find": "Moderada;\\s+no\\s+cuantificada\\s+en\\s+las\\s+fuentes\\s+citadas\\s+aquí",
+   "put": "De moderada a alta durante la maduración del dosel; la biomasa disminuye bajo doseles densos y completamente cerrados",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  },
+  {
+   "id": "q3-hub-mb-id",
+   "locale": "id",
+   "find": "Sedang;\\s+tidak\\s+dikuantifikasi\\s+dalam\\s+sumber\\s+yang\\s+dikutip\\s+di\\s+sini",
+   "put": "Sedang hingga tinggi selama tajuk berkembang; biomassa menurun di bawah tajuk yang rapat dan tertutup penuh",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  }
+ ]
+}
