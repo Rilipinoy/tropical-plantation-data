@@ -1,0 +1,129 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "patch": "kz-004-scarify-articles",
+ "rows": [
+  {
+   "action": "no scope",
+   "handle": "pueraria-javanica-planting-guide-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "new areas (PROSEA 11)"
+   ],
+   "n": 1,
+   "near": "ation, and inoculation with a suitable Bradyrhizobium strain is recommended for new areas (PROSEA 11)</li>\n</ul>\n\n<p>Calculate your total seed requirement as: <strong>Planted area (",
+   "note": false,
+   "rule": "s5a-planting-en",
+   "type": "article"
+  },
+  {
+   "action": "no scope",
+   "handle": "start-cover-crop-program-philippine-estate",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Scarify seeds (nick the seed coat or soak them) before nursery sowing"
+   ],
+   "n": 1,
+   "near": "  <li>Start the nursery ahead of the target field transplanting date</li>\n  <li>Scarify seeds (nick the seed coat or soak them) before nursery sowing</li>\n  <li>Transplant seedlings at the density set for your block (see Step 4) ",
+   "note": false,
+   "rule": "s5a-program-en",
+   "type": "article"
+  },
+  {
+   "action": "no scope",
+   "handle": "cover-crop-seed-buyers-guide-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Tropical Forages), so the seed should be scarified before sowing."
+   ],
+   "n": 1,
+   "near": " planted in holes. Hard seed is common in centro (up to more than 60% of a lot, Tropical Forages), so the seed should be scarified before sowing. Nitrogen fixation: no verified annual rate.</p>\n\n<h3><a href=\"/products/calopog",
+   "note": false,
+   "rule": "s5a-guide-cp-en",
+   "type": "article"
+  },
+  {
+   "action": "no scope",
+   "handle": "cover-crop-seed-buyers-guide-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<li>Seed treatment details (if pre-scarified or treated)</li>\n  "
+   ],
+   "n": 1,
+   "near": "ion, purity, moisture, lot number)</li>\n  <li>Harvest date and test date</li>\n  <li>Seed treatment details (if pre-scarified or treated)</li>\n  <li>Seeds-per-kilogram count (for accurate seeding rate calculation)</li>\n</ul>\n",
+   "note": false,
+   "rule": "s5a-guide-list-en",
+   "type": "article"
+  },
+  {
+   "action": "no scope",
+   "handle": "oil-palm-expansion-mindanao-soil-management-success",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Sown from scarified seed, CM establishes quickly"
+   ],
+   "n": 1,
+   "near": "ck ground coverage is essential to prevent erosion before PJ fully establishes. Sown from scarified seed, CM establishes quickly and covers the soil 3 to 6 months after sowing, sooner on newly cleared fertile",
+   "note": false,
+   "rule": "s5a-oilpalm-en",
+   "type": "article"
+  },
+  {
+   "action": "no scope",
+   "handle": "cover-crop-seed-storage-viability-humid",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "and is handled by scarification at planting rather than by anything done in the store."
+   ],
+   "n": 1,
+   "near": " be slow and uneven to germinate, which is a sowing issue, not a storage fault, and is handled by scarification at planting rather than by anything done in the store.</p>\n<h2>How do I check seed is still viable before sowing?</h2>\n<p>Run a germin",
+   "note": false,
+   "rule": "s5a-storage-en",
+   "type": "article"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_online_store_pages"
+ ],
+ "skipped": [
+  "other languages: the app has no read_translations scope",
+  "product: [{\"message\": \"Access denied for products field.\", \"locations\": [{\"line\": 1, \"column\": 21}], \"extensions\": {\"code\": \"ACCESS_DENIED\", \"documentation\": \"https://shopify.dev/api/usage/access-scopes\"}, \"path\": [\"products\"]}]",
+  "collection: [{\"message\": \"Access denied for collections field.\", \"locations\": [{\"line\": 1, \"column\": 21}], \"extensions\": {\"code\": \"ACCESS_DENIED\", \"documentation\": \"https://shopify.dev/api/usage/access-scopes\"}, \"path\": [\"collection",
+  "metafield: [{\"message\": \"Access denied for translatableResources field. Required access: `read_translations` access scope.\", \"locations\": [{\"line\": 1, \"column\": 21}], \"extensions\": {\"code\": \"ACCESS_DENIED\", \"documentation\": \"https:"
+ ],
+ "store": "kudzu",
+ "tally": {
+  "s5a-guide-cp-en | en | article | no scope": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5a-guide-list-en | en | article | no scope": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5a-oilpalm-en | en | article | no scope": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5a-planting-en | en | article | no scope": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5a-program-en | en | article | no scope": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5a-storage-en | en | article | no scope": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
