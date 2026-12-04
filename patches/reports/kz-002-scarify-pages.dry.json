@@ -1,0 +1,529 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "patch": "kz-002-scarify-pages",
+ "rows": [
+  {
+   "action": "note",
+   "handle": "terms-of-service",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "scarif"
+   ],
+   "n": 1,
+   "near": "n the field. Field results depend on storage after delivery, seed treatment and scarification, sowing method and depth, soil moisture, temperature, shade, pests and l",
+   "note": true,
+   "rule": "note-left-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "trust",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "All five are hard-seeded tropical legumes and need scarification before sowing."
+   ],
+   "n": 1,
+   "near": "class=\"kzq-note\">\n<p><strong>These are tested ranges, not a guarantee.</strong> All five are hard-seeded tropical legumes and need scarification before sowing. Field emergence also depends on storage after delivery, sowing depth, moisture,",
+   "note": false,
+   "rule": "s5-en-t1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "trust",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "We supply scarification guidance with the seed."
+   ],
+   "n": 1,
+   "near": "depth, moisture, temperature and seedbed preparation, none of which we control. We supply scarification guidance with the seed. Anyone offering you a guaranteed field germination percentage is offering somet",
+   "note": false,
+   "rule": "s5-en-t2",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "trust",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "scarif"
+   ],
+   "n": 2,
+   "near": "e.</strong> All five are hard-seeded tropical legumes. Mucuna bracteata seed is scarified before dispatch, and buyers do not need to scarify any cover crop seed we su",
+   "note": true,
+   "rule": "note-left-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-invasive-kudzu",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "PJ is drilled or planted in holes from scarified seed."
+   ],
+   "n": 1,
+   "near": "ntation agronomy guidance as a nitrogen-fixing cover crop for soil improvement. PJ is drilled or planted in holes from scarified seed. Recommended seeding rate (sown alone): 10 kg/ha, our recommendation; PJ is usua",
+   "note": false,
+   "rule": "s5-en-k1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-invasive-kudzu",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Drill scarified seed or plant it in holes during the wet season"
+   ],
+   "n": 2,
+   "near": "ails class=\"faq-item\"><summary>How do I manage PJ on my plantation?</summary><p>Drill scarified seed or plant it in holes during the wet season; broadcasting does not guarantee good germination, especially where the soil dr",
+   "note": false,
+   "rule": "s5-en-k2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica-comparison",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "We supply scarification guidance with the seed."
+   ],
+   "n": 2,
+   "near": "ad raise MB in polybags and transplant the seedlings, which adds nursery labor. We supply scarification guidance with the seed.</p></div></details>\n<details><summary>Will Mucuna bracteata climb and damage my",
+   "note": false,
+   "rule": "s5-en-t2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica-comparison",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Hard seed coat and pronounced dormancy. Scarification before sowing is essential, whether "
+   ],
+   "n": 1,
+   "near": " strain) inoculant per kg of seed</td>\n</tr>\n<tr>\n<td>Seed preparation</td>\n<td>Hard seed coat and pronounced dormancy. Scarification before sowing is essential, whether you sow it in drills or holes or raise it in polybags as nursery seedlings</td>\n<td>Ask us about seed treatment for your lot. Prepare the seedbed and dril",
+   "note": false,
+   "rule": "s5-en-m1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica-comparison",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Ask us about seed treatment for your lot. Prepare the seedbed"
+   ],
+   "n": 1,
+   "near": "sow it in drills or holes or raise it in polybags as nursery seedlings</td>\n<td>Ask us about seed treatment for your lot. Prepare the seedbed and drill the seed or plant it in holes</td>\n</tr>\n<tr>\n<td>Cost profile</td>\n<",
+   "note": false,
+   "rule": "s5-en-m2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica-comparison",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "It has a hard seed coat and pronounced dormancy, so it needs scarification before sowing. "
+   ],
+   "n": 2,
+   "near": "ails><summary>Is Mucuna bracteata hard to establish from seed?</summary><div><p>It has a hard seed coat and pronounced dormancy, so it needs scarification before sowing. Scarified seed is drilled or planted in holes at 1 kg/ha sown alone; some growers instead raise MB in polybags and transplant the seedlings, which ",
+   "note": false,
+   "rule": "s5-en-m3",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica-comparison",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "scarif"
+   ],
+   "n": 7,
+   "near": "td>Seed preparation</td>\n<td>Hard seed coat and pronounced dormancy. MB seed is scarified before dispatch, so buyers do not need to scarify it, whether they sow it in",
+   "note": true,
+   "rule": "note-left-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Tropical Forages advises sowing scarified seed."
+   ],
+   "n": 2,
+   "near": " rate (sown alone): 10 kg/ha, drilled or planted in holes (our recommendation). Tropical Forages advises sowing scarified seed. Early growth over the first six months is slower than that of Calopogonium mucu",
+   "note": false,
+   "rule": "s5-en-l1",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "scarif"
+   ],
+   "n": 2,
+   "near": " kg/ha, drilled or planted in holes (our recommendation). Buyers do not need to scarify seed we supply. Early growth over the first six months is slower than that of ",
+   "note": true,
+   "rule": "note-left-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-mb-pj-cm-cp-cc",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Why does seed scarification matter for PJ, CP, and CC?"
+   ],
+   "n": 2,
+   "near": "e raised in a nursery and transplanted.</p></div>\n</details>\n<details>\n<summary>Why does seed scarification matter for PJ, CP, and CC?</summary>\n<div class=\"ks-cc-answer\"><p>PJ, CP, and CC all have hard-seed dorman",
+   "note": false,
+   "rule": "s5-en-c1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-mb-pj-cm-cp-cc",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "PJ, CP, and CC all have hard-seed dormancy. Without scarification much of the seed stays d"
+   ],
+   "n": 2,
+   "near": " need to scarify the seed before sowing?</summary>\n<div class=\"ks-cc-answer\"><p>PJ, CP, and CC all have hard-seed dormancy. Without scarification much of the seed stays dormant, and poor germination leads to patchy establishment and weed competition. When ordering seed, specify whether you need scarified or untreated seed and plan accordingly. We do not guarantee a germination percentage; test a sample against your own co",
+   "note": false,
+   "rule": "s5-en-c2",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-comparison-mb-pj-cm-cp-cc",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "scarif"
+   ],
+   "n": 6,
+   "near": " nursery and transplanted.</p></div>\n</details>\n<details>\n<summary>Do I need to scarify the seed before sowing?</summary>\n<div class=\"ks-cc-answer\"><p>No. Buyers do n",
+   "note": true,
+   "rule": "note-left-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ", scarification and germination, what each species costs"
+   ],
+   "n": 1,
+   "near": "ing rates, ordering for seed sown in drills or holes or for MB nursery seedlings, scarification and germination, what each species costs to establish, and current seed availability in the Philippines. This page stays",
+   "note": false,
+   "rule": "s5-en-v1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "order quantities, scarification or pricing"
+   ],
+   "n": 1,
+   "near": "d weed suppression. It does not make crop-yield promises, and it does not cover order quantities, scarification or pricing; for those, see <a href=\"/pages/mucuna-bracteata-vs-pueraria-javanica-compariso",
+   "note": false,
+   "rule": "s5-en-v2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "complete-guide-tropical-cover-crop-seeds",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    " Hard-seed dormancy requires scarification for best germination."
+   ],
+   "n": 1,
+   "near": "tion:</strong> Short-lived perennial that thins out over time without reseeding. Hard-seed dormancy requires scarification for best germination. Poorly adapted to shade: top growth, root growth and nodulation all decline as ",
+   "note": false,
+   "rule": "s5-en-g1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeding-rates-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "adequate moisture; scarify or treat hard seed where germination testing indicates."
+   ],
+   "n": 1,
+   "near": "ction on mixtures below). Sow into a seedbed with good seed-to-soil contact and adequate moisture; scarify or treat hard seed where germination testing indicates.</p>\n\n<div class=\"ks-warn\">\n<strong>Mucuna bracteata: 1 kg/ha, or nursery seedli",
+   "note": false,
+   "rule": "s5-en-r1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeding-rates-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Treat hard seed."
+   ],
+   "n": 1,
+   "near": " seedlings get reliable moisture while the cover establishes.</li>\n<li>\n<strong>Treat hard seed.</strong> Pueraria, Centrosema, and Calopogonium have hard seed coats; scarify o",
+   "note": false,
+   "rule": "s5-en-r2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeding-rates-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Pueraria, Centrosema, and Calopogonium have hard seed coats; scarify or use a brief hot-wa"
+   ],
+   "n": 1,
+   "near": "moisture while the cover establishes.</li>\n<li>\n<strong>Soak the seed.</strong> Pueraria, Centrosema, and Calopogonium have hard seed coats; scarify or use a brief hot-water treatment where germination tests show low emergence.</li>\n<li>\n<strong>Sow at the right rate, drilled or in holes.</strong> Broadcas",
+   "note": false,
+   "rule": "s5-en-r3",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-seeding-rates-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "scarif"
+   ],
+   "n": 3,
+   "near": "bed with good seed-to-soil contact and adequate moisture. Buyers do not need to scarify seed we supply; soak the seed in warm water before sowing.</p>\n\n<div class=\"ks",
+   "note": true,
+   "rule": "note-left-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "have hard seed coats and benefit from scarification to improve and synchronize germination"
+   ],
+   "n": 1,
+   "near": "ies between lots. Some species, such as Mucuna bracteata and Pueraria javanica, have hard seed coats and benefit from scarification to improve and synchronize germination.</dd>\n<dt id=\"phytosanitary\">Phytosanitary certificate</dt>\n<dd>An official docu",
+   "note": false,
+   "rule": "s5-en-gl",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "scarif"
+   ],
+   "n": 4,
+   "near": "cies, such as Mucuna bracteata and Pueraria javanica, have hard seed coats, and scarification improves and synchronizes germination. Mucuna bracteata seed is scarifie",
+   "note": true,
+   "rule": "note-left-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "buy-cover-crop-seeds-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "supplies scarified, germination-tested tropical cover crop seed"
+   ],
+   "n": 1,
+   "near": "eeds in the Philippines: Pueraria javanica and More</h1>\n<p>Kudzu Seeds Trading supplies scarified, germination-tested tropical cover crop seed for coconut, oil palm, rubber, and fruit plantations. Request a quote for trial",
+   "note": false,
+   "rule": "s5-en-b1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "buy-cover-crop-seeds-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "cover crop seed, scarified and germination-tested."
+   ],
+   "n": 1,
+   "near": "s Trading in the Philippines\" loading=\"lazy\"><figcaption>Pueraria javanica (PJ) cover crop seed, scarified and germination-tested.</figcaption></figure>\n\n<h2>Cover crop seeds we supply</h2>\n<div class=\"kzl__gri",
+   "note": false,
+   "rule": "s5-en-b2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "buy-cover-crop-seeds-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Scarified and germination-tested."
+   ],
+   "n": 1,
+   "near": "e the seed.\n</div>\n\n<h2>Why buy from Kudzu Seeds Trading</h2>\n<ul>\n<li>\n<strong>Scarified and germination-tested.</strong> Seed lots are germination- and purity-tested to ISTA and AOSA methods ",
+   "note": false,
+   "rule": "s5-en-b3",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "buy-cover-crop-seeds-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Scarified, germination-tested tropical cover crop seed"
+   ],
+   "n": 1,
+   "near": " Crop Seeds in the Philippines: Pueraria javanica and More\",\n   \"description\": \"Scarified, germination-tested tropical cover crop seed (PJ, MB, CM, CP, CC) for Philippine coconut, oil palm, rubber and fruit plantat",
+   "note": false,
+   "rule": "s5-en-b4",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-research-index",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Scarif"
+   ],
+   "n": 1,
+   "near": ">\n<a href=\"https://doi.org/10.18343/jipi.31.4.777\" rel=\"noopener nofollow\">Seed Scarification Improves Viability and Vigour of Mucuna bracteata Seedlings</a><span>202",
+   "note": true,
+   "rule": "note-left-en",
+   "type": "page"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_online_store_pages"
+ ],
+ "skipped": [
+  "other languages: the app has no read_translations scope",
+  "product: [{\"message\": \"Access denied for products field.\", \"locations\": [{\"line\": 1, \"column\": 21}], \"extensions\": {\"code\": \"ACCESS_DENIED\", \"documentation\": \"https://shopify.dev/api/usage/access-scopes\"}, \"path\": [\"products\"]}]",
+  "collection: [{\"message\": \"Access denied for collections field.\", \"locations\": [{\"line\": 1, \"column\": 21}], \"extensions\": {\"code\": \"ACCESS_DENIED\", \"documentation\": \"https://shopify.dev/api/usage/access-scopes\"}, \"path\": [\"collection",
+  "metafield: [{\"message\": \"Access denied for translatableResources field. Required access: `read_translations` access scope.\", \"locations\": [{\"line\": 1, \"column\": 21}], \"extensions\": {\"code\": \"ACCESS_DENIED\", \"documentation\": \"https:"
+ ],
+ "store": "kudzu",
+ "tally": {
+  "note-left-en | en | page | note": {
+   "matches": 26,
+   "records": 8
+  },
+  "s5-en-b1 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-en-b2 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-en-b3 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-en-b4 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-en-c1 | en | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "s5-en-c2 | en | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "s5-en-g1 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-en-gl | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-en-k1 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-en-k2 | en | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "s5-en-l1 | en | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "s5-en-m1 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-en-m2 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-en-m3 | en | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "s5-en-r1 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-en-r2 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-en-r3 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-en-t1 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-en-t2 | en | page | change": {
+   "matches": 3,
+   "records": 2
+  },
+  "s5-en-v1 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-en-v2 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
