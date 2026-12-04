@@ -1,6 +1,6 @@
 {
  "store": "kudzu",
- "active": true,
+ "active": false,
  "apply": false,
  "languages": [
   "fil",
@@ -266,5 +266,6 @@
    ],
    "put": "have hard seed coats, and scarification improves germination. Buyers do not need to scarify any cover crop seed we supply."
   }
- ]
+ ],
+ "status": "Dry run only. Waits for the article and translation scopes; switch active on to run."
 }
