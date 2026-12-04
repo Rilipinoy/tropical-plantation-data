@@ -11,53 +11,49 @@
   {
    "id": "probe-en",
    "locale": "en",
-   "find": "(?i)[^<>]{0,60}(?:up to|by about|sehingga|hingga|hasta)(?:\\s|&nbsp;|<[^>]+>)+(?:88|98)(?:\\s|&nbsp;)?(?:%|percent|peratus|persen|por ciento)[^<>]{0,60}",
+   "find": "(?i)(?:up to|sehingga|hingga|hasta)[\\s\\S]{0,60}?250[\\s\\S]{0,80}",
    "put": "\\g<0>",
    "types": [
-    "page",
-    "article",
-    "product",
-    "collection",
-    "metafield"
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
    ]
   },
   {
    "id": "probe-ms",
    "locale": "ms",
-   "find": "(?i)[^<>]{0,60}(?:up to|by about|sehingga|hingga|hasta)(?:\\s|&nbsp;|<[^>]+>)+(?:88|98)(?:\\s|&nbsp;)?(?:%|percent|peratus|persen|por ciento)[^<>]{0,60}",
+   "find": "(?i)(?:up to|sehingga|hingga|hasta)[\\s\\S]{0,60}?250[\\s\\S]{0,80}",
    "put": "\\g<0>",
    "types": [
-    "page",
-    "article",
-    "product",
-    "collection",
-    "metafield"
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
    ]
   },
   {
    "id": "probe-id",
    "locale": "id",
-   "find": "(?i)[^<>]{0,60}(?:up to|by about|sehingga|hingga|hasta)(?:\\s|&nbsp;|<[^>]+>)+(?:88|98)(?:\\s|&nbsp;)?(?:%|percent|peratus|persen|por ciento)[^<>]{0,60}",
+   "find": "(?i)(?:up to|sehingga|hingga|hasta)[\\s\\S]{0,60}?250[\\s\\S]{0,80}",
    "put": "\\g<0>",
    "types": [
-    "page",
-    "article",
-    "product",
-    "collection",
-    "metafield"
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
    ]
   },
   {
    "id": "probe-es",
    "locale": "es",
-   "find": "(?i)[^<>]{0,60}(?:up to|by about|sehingga|hingga|hasta)(?:\\s|&nbsp;|<[^>]+>)+(?:88|98)(?:\\s|&nbsp;)?(?:%|percent|peratus|persen|por ciento)[^<>]{0,60}",
+   "find": "(?i)(?:up to|sehingga|hingga|hasta)[\\s\\S]{0,60}?250[\\s\\S]{0,80}",
    "put": "\\g<0>",
    "types": [
-    "page",
-    "article",
-    "product",
-    "collection",
-    "metafield"
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
    ]
   }
  ]
