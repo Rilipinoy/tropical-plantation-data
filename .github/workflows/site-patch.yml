@@ -1,0 +1,42 @@
+name: Site wording patch
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["patches/*.json", "site_patch.py"]
+permissions:
+  contents: write
+concurrency: site-patch
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run the active patches
+        env:
+          SHOPIFY_KUDZU_SHOP: ${{ secrets.SHOPIFY_KUDZU_SHOP }}
+          SHOPIFY_KUDZU_CLIENT_ID: ${{ secrets.SHOPIFY_KUDZU_CLIENT_ID }}
+          SHOPIFY_KUDZU_CLIENT_SECRET: ${{ secrets.SHOPIFY_KUDZU_CLIENT_SECRET }}
+          SHOPIFY_CHEMISEED_SHOP: ${{ secrets.SHOPIFY_CHEMISEED_SHOP }}
+          SHOPIFY_CHEMISEED_CLIENT_ID: ${{ secrets.SHOPIFY_CHEMISEED_CLIENT_ID }}
+          SHOPIFY_CHEMISEED_CLIENT_SECRET: ${{ secrets.SHOPIFY_CHEMISEED_CLIENT_SECRET }}
+        run: python site_patch.py
+      - name: Keep the text as it was
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: before-text
+          path: patch_backup/
+          if-no-files-found: ignore
+      - name: Keep the report
+        if: always()
+        run: |
+          git config user.name "site-patch"
+          git config user.email "actions@users.noreply.github.com"
+          git add patches/reports
+          git diff --cached --quiet || git commit -m "Patch report $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase -X theirs
+          git push

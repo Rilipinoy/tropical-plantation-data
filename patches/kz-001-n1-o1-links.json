@@ -1,0 +1,151 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "fil",
+  "es",
+  "id"
+ ],
+ "rules": [
+  {
+   "id": "n1-en-a",
+   "locale": "en",
+   "find": "\\bup to 250 kg",
+   "put": "approximately 250 kg"
+  },
+  {
+   "id": "n1-en-b",
+   "locale": "en",
+   "find": "\\bUp to 250 kg",
+   "put": "Approximately 250 kg"
+  },
+  {
+   "id": "n1-en-c",
+   "locale": "en",
+   "find": "\\babout 250 kg",
+   "put": "approximately 250 kg"
+  },
+  {
+   "id": "n1-en-d",
+   "locale": "en",
+   "find": "\\bAbout 250 kg",
+   "put": "Approximately 250 kg"
+  },
+  {
+   "id": "n1-fil-a",
+   "locale": "fil",
+   "find": "\\bhanggang 250 kg",
+   "put": "humigit-kumulang 250 kg"
+  },
+  {
+   "id": "n1-fil-b",
+   "locale": "fil",
+   "find": "\\bHanggang 250 kg",
+   "put": "Humigit-kumulang 250 kg"
+  },
+  {
+   "id": "n1-fil-c",
+   "locale": "fil",
+   "find": "\\bmga 250 kg",
+   "put": "humigit-kumulang 250 kg"
+  },
+  {
+   "id": "n1-fil-d",
+   "locale": "fil",
+   "find": "\\bMga 250 kg",
+   "put": "Humigit-kumulang 250 kg"
+  },
+  {
+   "id": "n1-es-a",
+   "locale": "es",
+   "find": "\\bhasta 250 kg",
+   "put": "aproximadamente 250 kg"
+  },
+  {
+   "id": "n1-es-b",
+   "locale": "es",
+   "find": "\\bHasta 250 kg",
+   "put": "Aproximadamente 250 kg"
+  },
+  {
+   "id": "n1-es-c",
+   "locale": "es",
+   "find": "\\bunos 250 kg",
+   "put": "aproximadamente 250 kg"
+  },
+  {
+   "id": "n1-es-d",
+   "locale": "es",
+   "find": "\\bUnos 250 kg",
+   "put": "Aproximadamente 250 kg"
+  },
+  {
+   "id": "n1-id-a",
+   "locale": "id",
+   "find": "\\bhingga 250 kg",
+   "put": "sekitar 250 kg"
+  },
+  {
+   "id": "n1-id-b",
+   "locale": "id",
+   "find": "\\bHingga 250 kg",
+   "put": "Sekitar 250 kg"
+  },
+  {
+   "id": "o1-en",
+   "locale": "en",
+   "find": "\\b[Uu]p to (88 ?(?:percent|%))",
+   "put": "\\1"
+  },
+  {
+   "id": "o1-fil",
+   "locale": "fil",
+   "find": "\\bhanggang (88 ?(?:porsyento|porsiyento|%))",
+   "put": "\\1"
+  },
+  {
+   "id": "o1-es",
+   "locale": "es",
+   "find": "\\bhasta (un )?(88 ?(?:por ciento|%))",
+   "put": "\\g<1>\\2"
+  },
+  {
+   "id": "o1-id",
+   "locale": "id",
+   "find": "\\bhingga (88 ?(?:persen|%))",
+   "put": "\\1"
+  },
+  {
+   "id": "links-gone",
+   "locale": "*",
+   "find": "<li>\\s*<a href=\\\"[^\\\"]*/blogs/news/(?:stylosanthes-acid-manganese-ph|cover-crops-saline-coastal-ph-soils)\\\"[^>]*>.*?</a>\\s*</li>\\s*",
+   "put": "",
+   "dotall": true
+  },
+  {
+   "id": "note-links",
+   "locale": "*",
+   "find": "stylosanthes-acid-manganese-ph|cover-crops-saline-coastal-ph-soils",
+   "note": true
+  },
+  {
+   "id": "note-stylo",
+   "locale": "*",
+   "find": "[Ss]tylo(?!santhes-acid)",
+   "note": true
+  },
+  {
+   "id": "note-250",
+   "locale": "*",
+   "find": "\\b\\w+ \\w+ 250 kg",
+   "note": true
+  },
+  {
+   "id": "note-88",
+   "locale": "*",
+   "find": "\\b(?:[Uu]p to|hanggang|hasta(?: un)?|hingga) (?:88|98) ?%",
+   "note": true
+  }
+ ]
+}
