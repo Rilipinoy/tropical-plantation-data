@@ -1,0 +1,524 @@
+{
+ "check": [],
+ "errors": [],
+ "left_after": [],
+ "mode": "applied",
+ "patch": "cs-012-product-descriptions",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "is a fast-growing tropical legume cover crop for rubber, coconut and oil palm."
+   ],
+   "n": 1,
+   "near": "ria javanica (PJ)</strong>, also called tropical kudzu (Pueraria phaseoloides), is a fast-growing tropical legume cover crop for rubber, coconut and oil palm. In one four-year rubber-intercrop trial in northeast Thailand it accumulated ap",
+   "note": false,
+   "rule": "e1-pj-intro-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "It forms rapid ground cover; in young rubber"
+   ],
+   "n": 1,
+   "near": "phin et al. 2016), a measured upper reference point rather than a design value. It forms rapid ground cover; in young rubber in Côte d'Ivoire, a Pueraria cover in the inter-row cut runoff by 88% and soil ",
+   "note": false,
+   "rule": "e1-pj-rapid-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Fast-growing, trailing to twining annual/short-lived perennial legume."
+   ],
+   "n": 1,
+   "near": "e on request, from Malaysia.\n</div>\n\n<p><strong>PLANT CHARACTER</strong></p>\n<p>Fast-growing, trailing to twining annual/short-lived perennial legume. Forms a dense, self-regenerating ground cover under plantation canopies. Deep r",
+   "note": false,
+   "rule": "e2-pj-character-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Forms a dense, self-regenerating ground cover under plantation canopies."
+   ],
+   "n": 1,
+   "near": "r and may decline after approximately 3 to 4 years under plantation conditions. Forms a dense, self-regenerating ground cover under plantation canopies. Deep root system contributes to subsoil moisture access and nutrient cycling.</",
+   "note": false,
+   "rule": "e4-pj-canopy-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Vigorous establishment under full sun and moderate shade."
+   ],
+   "n": 1,
+   "near": "son\">PJ vs MB Comparison</a>.</p>\n<p> </p>\n<p><strong>GROWTH HABIT</strong><br>\nVigorous establishment under full sun and moderate shade. Reaches <strong>60 to 70% ground cover at about 4 months and 90 to 100% at abou",
+   "note": false,
+   "rule": "e1-pj-habit-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "crs-num crs-num--xs\">Up to 250"
+   ],
+   "n": 1,
+   "near": "4-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5z\"></path></svg>\n    <div class=\"crs-num crs-num--xs\">Up to 250</div>\n    <div class=\"crs-tag\">kg N/ha/yr accumulated in aboveground biomass</d",
+   "note": false,
+   "rule": "n1-pj-card-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "ialah tanaman penutup bumi kekacang tropika yang cepat tumbuh untuk getah, kelapa dan kela"
+   ],
+   "n": 1,
+   "near": "ica (PJ)</strong>, juga dikenali sebagai kudzu tropika (Pueraria phaseoloides), ialah tanaman penutup bumi kekacang tropika yang cepat tumbuh untuk getah, kelapa dan kelapa sawit. Dalam satu percubaan tanaman selingan getah selama empat tahun di timur laut Th",
+   "note": false,
+   "rule": "e1-pj-intro-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Ia membentuk litupan tanah dengan cepat; di kawasan getah muda"
+   ],
+   "n": 1,
+   "near": "in et al. 2016), iaitu titik rujukan atas yang diukur, bukan nilai reka bentuk. Ia membentuk litupan tanah dengan cepat; di kawasan getah muda di Côte d'Ivoire, litupan Pueraria di antara barisan mengurangkan air larian se",
+   "note": false,
+   "rule": "e1-pj-rapid-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Kekacang menjalar hingga membelit yang cepat tumbuh, bersifat semusim atau saka berumur pe"
+   ],
+   "n": 1,
+   "near": "ermintaan, dari Malaysia.\n</div>\n\n<p><strong>CIRI-CIRI TUMBUHAN</strong></p>\n<p>Kekacang menjalar hingga membelit yang cepat tumbuh, bersifat semusim atau saka berumur pendek. Membentuk litupan tanah yang padat dan tumbuh semula sendiri di bawah kanopi la",
+   "note": false,
+   "rule": "e2-pj-character-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Membentuk litupan tanah yang padat dan tumbuh semula sendiri di bawah kanopi ladang."
+   ],
+   "n": 1,
+   "near": "ra dan mungkin merosot selepas kira-kira 3 hingga 4 tahun dalam keadaan ladang. Membentuk litupan tanah yang padat dan tumbuh semula sendiri di bawah kanopi ladang. Sistem akar yang dalam membantu akses kepada lembapan subtanah dan kitaran nutr",
+   "note": false,
+   "rule": "e4-pj-canopy-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Tumbuh dengan cergas di bawah cahaya matahari penuh dan teduhan sederhana."
+   ],
+   "n": 1,
+   "near": "andingan PJ dan MB</a>.</p>\n<p> </p>\n<p><strong>TABIAT PERTUMBUHAN</strong><br>\nTumbuh dengan cergas di bawah cahaya matahari penuh dan teduhan sederhana. Mencapai <strong>litupan tanah 60 hingga 70% pada kira-kira 4 bulan dan 90 hing",
+   "note": false,
+   "rule": "e1-pj-habit-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "crs-num crs-num--xs\">Sehingga 250"
+   ],
+   "n": 1,
+   "near": "4-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5z\"></path></svg>\n    <div class=\"crs-num crs-num--xs\">Sehingga 250</div>\n    <div class=\"crs-tag\">kg N/ha/tahun terkumpul dalam biojisim atas tana",
+   "note": false,
+   "rule": "n1-pj-card-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "adalah tanaman penutup tanah kacang-kacangan tropis yang cepat tumbuh untuk karet, kelapa,"
+   ],
+   "n": 1,
+   "near": "javanica (PJ)</strong>, yang juga disebut kudzu tropis (Pueraria phaseoloides), adalah tanaman penutup tanah kacang-kacangan tropis yang cepat tumbuh untuk karet, kelapa, dan kelapa sawit. Dalam satu uji tumpang sari karet selama empat tahun di timur laut Thailand, ta",
+   "note": false,
+   "rule": "e1-pj-intro-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Tanaman ini cepat menutup tanah; pada karet muda"
+   ],
+   "n": 1,
+   "near": "phin et al. 2016), yaitu titik acuan atas hasil pengukuran, bukan nilai desain. Tanaman ini cepat menutup tanah; pada karet muda di Pantai Gading, penutup Pueraria di gawangan menurunkan aliran permukaan sebe",
+   "note": false,
+   "rule": "e1-pj-rapid-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kacang-kacangan merambat hingga membelit yang cepat tumbuh, semusim atau tahunan berumur p"
+   ],
+   "n": 1,
+   "near": " permintaan, dari Malaysia.\n</div>\n\n<p><strong>KARAKTER TANAMAN</strong></p>\n<p>Kacang-kacangan merambat hingga membelit yang cepat tumbuh, semusim atau tahunan berumur pendek. Membentuk penutupan tanah yang rapat dan dapat beregenerasi sendiri di bawah ka",
+   "note": false,
+   "rule": "e2-pj-character-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Membentuk penutupan tanah yang rapat dan dapat beregenerasi sendiri di bawah kanopi perkeb"
+   ],
+   "n": 1,
+   "near": "a, dan dapat menurun setelah sekitar 3 sampai 4 tahun dalam kondisi perkebunan. Membentuk penutupan tanah yang rapat dan dapat beregenerasi sendiri di bawah kanopi perkebunan. Sistem perakaran yang dalam membantu akses ke kelembapan lapisan bawah tanah da",
+   "note": false,
+   "rule": "e4-pj-canopy-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Tumbuh kuat di bawah sinar matahari penuh dan naungan sedang."
+   ],
+   "n": 1,
+   "near": "rbandingan PJ dan MB</a>.</p>\n<p> </p>\n<p><strong>KEBIASAAN TUMBUH</strong><br>\nTumbuh kuat di bawah sinar matahari penuh dan naungan sedang. Mencapai <strong>penutupan tanah 60 sampai 70% pada umur sekitar 4 bulan dan 90",
+   "note": false,
+   "rule": "e1-pj-habit-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "crs-num crs-num--xs\">Hingga 250"
+   ],
+   "n": 1,
+   "near": "4-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5z\"></path></svg>\n    <div class=\"crs-num crs-num--xs\">Hingga 250</div>\n    <div class=\"crs-tag\">kg N/ha/tahun terakumulasi dalam biomassa di ata",
+   "note": false,
+   "rule": "n1-pj-card-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "es una leguminosa de cobertura tropical de crecimiento rápido para caucho, cocotero y palm"
+   ],
+   "n": 1,
+   "near": "javanica (PJ)</strong>, también llamada kudzu tropical (Pueraria phaseoloides), es una leguminosa de cobertura tropical de crecimiento rápido para caucho, cocotero y palma de aceite. En un ensayo de cuatro años con caucho intercalado en el noreste de Tailandia a",
+   "note": false,
+   "rule": "e1-pj-intro-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Forma una cobertura del suelo rápida; en caucho joven"
+   ],
+   "n": 1,
+   "near": "n et al. 2016), un punto de referencia superior medido y no un valor de diseño. Forma una cobertura del suelo rápida; en caucho joven en Côte d'Ivoire, una cobertura de Pueraria en la entrelínea redujo la escorren",
+   "note": false,
+   "rule": "e1-pj-rapid-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Leguminosa anual o perenne de vida corta, de crecimiento rápido, rastrera a trepadora."
+   ],
+   "n": 1,
+   "near": " desde Malasia.\n</div>\n\n<p><strong>CARACTERÍSTICAS DE LA PLANTA</strong></p>\n<p>Leguminosa anual o perenne de vida corta, de crecimiento rápido, rastrera a trepadora. Forma una cobertura del suelo densa y autorregenerable bajo el dosel de las pla",
+   "note": false,
+   "rule": "e2-pj-character-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Forma una cobertura del suelo densa y autorregenerable bajo el dosel de las plantaciones."
+   ],
+   "n": 1,
+   "near": "uede decaer después de aproximadamente 3 a 4 años en condiciones de plantación. Forma una cobertura del suelo densa y autorregenerable bajo el dosel de las plantaciones. Su sistema radicular profundo contribuye al acceso a la humedad del subsuelo y ",
+   "note": false,
+   "rule": "e4-pj-canopy-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Establecimiento vigoroso a pleno sol y con sombra moderada."
+   ],
+   "n": 1,
+   "near": " PJ frente a MB</a>.</p>\n<p> </p>\n<p><strong>HÁBITO DE CRECIMIENTO</strong><br>\nEstablecimiento vigoroso a pleno sol y con sombra moderada. Alcanza <strong>60 a 70% de cobertura del suelo a los 4 meses aproximadamente y",
+   "note": false,
+   "rule": "e1-pj-habit-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "crs-num crs-num--xs\">Hasta 250"
+   ],
+   "n": 1,
+   "near": "4-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5z\"></path></svg>\n    <div class=\"crs-num crs-num--xs\">Hasta 250</div>\n    <div class=\"crs-tag\">kg N/ha/año acumulados en la biomasa aérea</div>",
+   "note": false,
+   "rule": "n1-pj-card-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-mb",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Shade tolerant during establishment."
+   ],
+   "n": 1,
+   "near": "son\">PJ vs MB Comparison</a>.</p>\n<p> </p>\n<p><strong>GROWTH HABIT</strong><br>\nShade tolerant during establishment. Growth is slow for the first 2 to 3 months before the cover spreads. Two Malays",
+   "note": false,
+   "rule": "q3-mb-habit-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-mb",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Tahan teduhan semasa peringkat awal."
+   ],
+   "n": 1,
+   "near": "andingan PJ dan MB</a>.</p>\n<p> </p>\n<p><strong>TABIAT PERTUMBUHAN</strong><br>\nTahan teduhan semasa peringkat awal. Pertumbuhan perlahan pada 2 hingga 3 bulan pertama sebelum litupan merebak. Dua",
+   "note": false,
+   "rule": "q3-mb-habit-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-mb",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Toleran naungan pada fase awal."
+   ],
+   "n": 1,
+   "near": "rbandingan PJ dan MB</a>.</p>\n<p> </p>\n<p><strong>KEBIASAAN TUMBUH</strong><br>\nToleran naungan pada fase awal. Pertumbuhan lambat pada 2 sampai 3 bulan pertama sebelum penutup menyebar. Dua ",
+   "note": false,
+   "rule": "q3-mb-habit-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-mb",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Tolerante a la sombra durante el establecimiento."
+   ],
+   "n": 1,
+   "near": " PJ frente a MB</a>.</p>\n<p> </p>\n<p><strong>HÁBITO DE CRECIMIENTO</strong><br>\nTolerante a la sombra durante el establecimiento. El crecimiento es lento durante los primeros 2 a 3 meses antes de que la cobert",
+   "note": false,
+   "rule": "q3-mb-habit-es",
+   "type": "product"
+  }
+ ],
+ "saved": 8,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "e1-pj-habit-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-pj-habit-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-pj-habit-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-pj-habit-ms | ms | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-pj-intro-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-pj-intro-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-pj-intro-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-pj-intro-ms | ms | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-pj-rapid-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-pj-rapid-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-pj-rapid-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e1-pj-rapid-ms | ms | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e2-pj-character-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e2-pj-character-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e2-pj-character-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e2-pj-character-ms | ms | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-pj-canopy-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-pj-canopy-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-pj-canopy-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "e4-pj-canopy-ms | ms | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n1-pj-card-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n1-pj-card-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n1-pj-card-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n1-pj-card-ms | ms | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-mb-habit-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-mb-habit-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-mb-habit-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q3-mb-habit-ms | ms | product | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
