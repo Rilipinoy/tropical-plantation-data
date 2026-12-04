@@ -345,54 +345,6 @@
    ]
   },
   {
-   "id": "r3-faqj-en",
-   "locale": "en",
-   "find": "(\"text\":\\s*\")For\\s+the\\s+April\\s+to\\s+June\\s+fallow\\s+on\\s+irrigated\\s+land[^\"]*(\")",
-   "put": "\\g<1>It depends on the length of your fallow, which follows your local cropping calendar (see PhilRice and IRRI guidance for your area). Pueraria javanica and Mucuna bracteata are not 1 to 2 month fallow crops; a shorter-duration green manure outside the five species we supply would need separate assessment. Where the fallow or rotation is long enough, Calopogonium mucunoides covers the soil 3 to 6 months after sowing (PROSEA 11); its recommended seeding rate is 10 kg/ha sown alone, drilled or planted in holes, and the rate for your block is confirmed on the quotation.\\g<2>",
-   "types": [
-    "page"
-   ],
-   "handles": [
-    "cover-crops-for-philippine-rice"
-   ]
-  },
-  {
-   "id": "r3-faqj-fil",
-   "locale": "fil",
-   "find": "(\"text\":\\s*\")Para\\s+sa\\s+fallow\\s+mula\\s+Abril\\s+hanggang\\s+Hunyo[^\"]*(\")",
-   "put": "\\g<1>Nakadepende ito sa haba ng iyong fallow, na sumusunod sa lokal na kalendaryo ng pagtatanim (tingnan ang gabay ng PhilRice at IRRI para sa iyong lugar). Ang Pueraria javanica at Mucuna bracteata ay hindi pananim para sa fallow na 1 hanggang 2 buwan; ang green manure na mas maikli ang tagal at wala sa limang species na aming isinusupply ay mangangailangan ng hiwalay na pagsusuri. Kung sapat ang haba ng fallow o rotation, natatakpan ng Calopogonium mucunoides ang lupa 3 hanggang 6 na buwan matapos ihasik (PROSEA 11); ang inirerekomendang seeding rate nito ay 10 kg/ha kapag itinanim nang mag-isa, sa hilera o sa butas, at kinukumpirma sa quotation ang rate para sa iyong block.\\g<2>",
-   "types": [
-    "page"
-   ],
-   "handles": [
-    "cover-crops-for-philippine-rice"
-   ]
-  },
-  {
-   "id": "r3-faqj-es",
-   "locale": "es",
-   "find": "(\"text\":\\s*\")Para\\s+el\\s+barbecho\\s+de\\s+abril\\s+a\\s+junio[^\"]*(\")",
-   "put": "\\g<1>Depende de la duración de su barbecho, que sigue el calendario de cultivo local (consulte las guías de PhilRice e IRRI para su zona). Pueraria javanica y Mucuna bracteata no son cultivos para barbechos de 1 a 2 meses; un abono verde de ciclo más corto, fuera de las cinco especies que suministramos, requeriría una evaluación aparte. Cuando el barbecho o la rotación es lo bastante largo, Calopogonium mucunoides cubre el suelo de 3 a 6 meses después de la siembra (PROSEA 11); su dosis de siembra recomendada es de 10 kg/ha sembrada sola, en surcos o en hoyos, y la dosis para su lote se confirma en la cotización.\\g<2>",
-   "types": [
-    "page"
-   ],
-   "handles": [
-    "cover-crops-for-philippine-rice"
-   ]
-  },
-  {
-   "id": "r3-faqj-id",
-   "locale": "id",
-   "find": "(\"text\":\\s*\")Untuk\\s+masa\\s+bera\\s+April\\s+hingga\\s+Juni[^\"]*(\")",
-   "put": "\\g<1>Hal itu bergantung pada lamanya masa bera Anda, yang mengikuti kalender tanam setempat (lihat panduan PhilRice dan IRRI untuk wilayah Anda). Pueraria javanica dan Mucuna bracteata bukan tanaman untuk masa bera 1 sampai 2 bulan; pupuk hijau berumur lebih pendek di luar lima spesies yang kami pasok memerlukan penilaian tersendiri. Bila masa bera atau rotasinya cukup panjang, Calopogonium mucunoides menutup tanah 3 sampai 6 bulan setelah tanam (PROSEA 11); dosis benih yang direkomendasikan adalah 10 kg/ha ditanam tunggal, dalam larikan atau lubang tanam, dan dosis untuk blok Anda dikonfirmasi dalam penawaran.\\g<2>",
-   "types": [
-    "page"
-   ],
-   "handles": [
-    "cover-crops-for-philippine-rice"
-   ]
-  },
-  {
    "id": "r2-faq2-en",
    "locale": "en",
    "find": "(<p>\\s*)Yes\\.\\s+Rainfed\\s+systems\\s+in\\s+Western\\s+Visayas[\\s\\S]*?(</p>)",
@@ -1326,6 +1278,78 @@
    ],
    "handles": [
     "annual-soil-program-philippine-farms"
+   ]
+  },
+  {
+   "id": "r1-a2-8t-en",
+   "locale": "en",
+   "find": "found\\s+rice\\s+yields\\s+after\\s+a\\s+legume\\s+averaged\\s+15\\.7%\\s+higher\\s+than\\s+in\\s+rotations\\s+without\\s+one[\\s\\S]{0,140}?not\\s+a\\s+promise\\s+for\\s+any\\s+one\\s+farm\\.",
+   "put": "found that legume inclusion increased subsequent rice yield by an average of 15.7%, with a median effect of 8.8% (Yao et al. 2025). That is a global systematic synthesis, not a controlled Philippine-only field trial, and not a promise for any one farm.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r1-a2-8t-fil",
+   "locale": "fil",
+   "find": "kaysa\\s+sa\\s+mga\\s+rotasyong\\s+walang\\s+legume[\\s\\S]{0,140}?hindi\\s+pangako\\s+para\\s+sa\\s+iisang\\s+sakahan\\.",
+   "put": "kaysa sa mga rotasyong walang legume, na may median na 8.8% (Yao et al. 2025). Isa itong pandaigdigang sistematikong sintesis, hindi kontroladong field trial na sa Pilipinas lamang, at hindi pangako para sa iisang sakahan.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rice-after-legume-rotation-philippines"
+   ]
+  },
+  {
+   "id": "r1-biot-en",
+   "locale": "en",
+   "find": "found\\s+rice\\s+yields\\s+after\\s+a\\s+legume\\s+averaged\\s+15\\.7%\\s+higher\\s+than\\s+without\\s+one[\\s\\S]{0,40}?2025\\)\\.",
+   "put": "found that legume inclusion increased subsequent rice yield by an average of 15.7%, with a median effect of 8.8% (Yao et al. 2025); that is a global synthesis, not a controlled Philippine-only field trial.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soil-biology-philippine-rice"
+   ]
+  },
+  {
+   "id": "r1-biot-fil",
+   "locale": "fil",
+   "find": "kaysa\\s+kung\\s+wala\\s+nito[\\s\\S]{0,40}?2025\\)\\.",
+   "put": "kaysa kung wala nito, na may median na 8.8% (Yao et al. 2025); isa itong pandaigdigang sintesis, hindi kontroladong field trial na sa Pilipinas lamang.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soil-biology-philippine-rice"
+   ]
+  },
+  {
+   "id": "r1-a1-sum-es",
+   "locale": "es",
+   "find": "^(?!\\s*<)(?!En una síntesis global)(?=[\\s\\S]*15,7)[\\s\\S]*$",
+   "put": "En una síntesis global, no un ensayo filipino, la leguminosa elevó el rendimiento del arroz siguiente un 15,7% en promedio (mediana 8,8%). Cómo probarlo.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-before-rice-ph-paddy"
+   ]
+  },
+  {
+   "id": "r1-a1-sum-id",
+   "locale": "id",
+   "find": "^(?!\\s*<)(?!Dalam sintesis global)(?=[\\s\\S]*15,7)[\\s\\S]*$",
+   "put": "Dalam sintesis global, bukan uji di Filipina, kacangan menaikkan hasil padi berikutnya rata-rata 15,7% (median 8,8%). Cara mengujinya di sawah Anda.",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-before-rice-ph-paddy"
    ]
   }
  ]
