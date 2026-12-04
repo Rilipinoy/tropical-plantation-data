@@ -1,0 +1,108 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "fil",
+  "es",
+  "id"
+ ],
+ "rules": [
+  {
+   "id": "mbsh-cell-en",
+   "locale": "en",
+   "find": "(<td>\\s*Moderate\\s+to\\s+high\\s+through\\s+canopy\\s+maturation;\\s+biomass\\s+falls\\s+under\\s+heavy,\\s+fully\\s+closed\\s+canopies)(\\s*</td>)",
+   "put": "\\g<1> (Chiu and Bisad Madsun 2006: full cover persisted under eight- to nine-year-old oil palm, with 40% less biomass than in the open; Mohd Noor et al. 2021: MB cover still standing under 10-year-old palms)\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  },
+  {
+   "id": "mbsh-src-en",
+   "locale": "en",
+   "find": "(012021</a>;[^<]*</li>)(\\s*</ul>)",
+   "put": "\\g<1>\n<li>Chiu, S.B. &amp; Bisad Madsun (2006). <em>Mucuna bracteata</em>: biomass, litter and nutrient production. <em>The Planter</em> 82(961): 247-254. <a href=\"https://doi.org/10.56333/tp.2006.004\" rel=\"nofollow\">doi:10.56333/tp.2006.004</a>. West Kalimantan, Indonesia; full MB cover persisted under eight- to nine-year-old oil palm, with total dry biomass of 517 g/m<sup>2</sup> against 855 g/m<sup>2</sup> in the open (40% less). Published in the journal of the Incorporated Society of Planters; we have not confirmed that the journal is peer-reviewed.</li>\n<li>Mohd Noor, M.A.Z., Sulaiman, M.F., Wan Abdul Karim Ghani, W.A. &amp; Teh, C.B.S. (2021). Effects of harvesting <em>Mucuna bracteata</em> on the legume biomass and soil properties under mature oil palm. <em>Pertanika Journal of Tropical Agricultural Science</em> 44(1): 139-155. <a href=\"https://doi.org/10.47836/pjtas.44.1.08\" rel=\"nofollow\">doi:10.47836/pjtas.44.1.08</a>. 24-month harvesting study of MB under 10-year-old oil palm, Negeri Sembilan, Malaysia; cited for MB cover standing under mature palms, not for a light measurement.</li>\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  },
+  {
+   "id": "mbsh-cell-fil",
+   "locale": "fil",
+   "find": "(<td>\\s*Katamtaman\\s+hanggang\\s+mataas\\s+habang\\s+nagma\\-mature\\s+ang\\s+canopy;\\s+bumababa\\s+ang\\s+biomass\\s+sa\\s+ilalim\\s+ng\\s+makapal\\s+at\\s+ganap\\s+na\\s+saradong\\s+canopy)(\\s*</td>)",
+   "put": "\\g<1> (Chiu at Bisad Madsun 2006: nanatili ang buong takip sa ilalim ng oil palm na walo hanggang siyam na taong gulang, na may 40% na mas kaunting biomass kaysa sa bukas na lugar; Mohd Noor et al. 2021: nakatayo pa rin ang takip na MB sa ilalim ng 10-taong-gulang na palma)\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  },
+  {
+   "id": "mbsh-src-fil",
+   "locale": "fil",
+   "find": "(012021</a>;[^<]*</li>)(\\s*</ul>)",
+   "put": "\\g<1>\n<li>Chiu, S.B. &amp; Bisad Madsun (2006). <em>Mucuna bracteata</em>: biomass, litter and nutrient production. <em>The Planter</em> 82(961): 247-254. <a href=\"https://doi.org/10.56333/tp.2006.004\" rel=\"nofollow\">doi:10.56333/tp.2006.004</a>. West Kalimantan, Indonesia; nanatili ang buong takip na MB sa ilalim ng oil palm na walo hanggang siyam na taong gulang, na may kabuuang tuyong biomass na 517 g/m<sup>2</sup> kumpara sa 855 g/m<sup>2</sup> sa bukas na lugar (40% na mas kaunti). Inilathala sa journal ng Incorporated Society of Planters; hindi pa namin nakukumpirma kung peer-reviewed ang journal.</li>\n<li>Mohd Noor, M.A.Z., Sulaiman, M.F., Wan Abdul Karim Ghani, W.A. &amp; Teh, C.B.S. (2021). Effects of harvesting <em>Mucuna bracteata</em> on the legume biomass and soil properties under mature oil palm. <em>Pertanika Journal of Tropical Agricultural Science</em> 44(1): 139-155. <a href=\"https://doi.org/10.47836/pjtas.44.1.08\" rel=\"nofollow\">doi:10.47836/pjtas.44.1.08</a>. 24-buwang pag-aaral ng pag-aani ng MB sa ilalim ng 10-taong-gulang na oil palm, Negeri Sembilan, Malaysia; binanggit para sa takip na MB na nakatayo pa sa ilalim ng mature na palma, hindi para sa sukat ng liwanag.</li>\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  },
+  {
+   "id": "mbsh-cell-es",
+   "locale": "es",
+   "find": "(<td>\\s*De\\s+moderada\\s+a\\s+alta\\s+durante\\s+la\\s+maduración\\s+del\\s+dosel;\\s+la\\s+biomasa\\s+disminuye\\s+bajo\\s+doseles\\s+densos\\s+y\\s+completamente\\s+cerrados)(\\s*</td>)",
+   "put": "\\g<1> (Chiu y Bisad Madsun 2006: la cobertura completa persistió bajo palma aceitera de ocho a nueve años, con un 40% menos de biomasa que a pleno sol; Mohd Noor et al. 2021: cobertura de MB aún presente bajo palmas de 10 años)\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  },
+  {
+   "id": "mbsh-src-es",
+   "locale": "es",
+   "find": "(012021</a>;[^<]*</li>)(\\s*</ul>)",
+   "put": "\\g<1>\n<li>Chiu, S.B. &amp; Bisad Madsun (2006). <em>Mucuna bracteata</em>: biomass, litter and nutrient production. <em>The Planter</em> 82(961): 247-254. <a href=\"https://doi.org/10.56333/tp.2006.004\" rel=\"nofollow\">doi:10.56333/tp.2006.004</a>. Kalimantan Occidental, Indonesia; la cobertura completa de MB persistió bajo palma aceitera de ocho a nueve años, con una biomasa seca total de 517 g/m<sup>2</sup> frente a 855 g/m<sup>2</sup> a pleno sol (40% menos). Publicado en la revista de la Incorporated Society of Planters; no hemos confirmado que la revista tenga revisión por pares.</li>\n<li>Mohd Noor, M.A.Z., Sulaiman, M.F., Wan Abdul Karim Ghani, W.A. &amp; Teh, C.B.S. (2021). Effects of harvesting <em>Mucuna bracteata</em> on the legume biomass and soil properties under mature oil palm. <em>Pertanika Journal of Tropical Agricultural Science</em> 44(1): 139-155. <a href=\"https://doi.org/10.47836/pjtas.44.1.08\" rel=\"nofollow\">doi:10.47836/pjtas.44.1.08</a>. Estudio de cosecha de MB de 24 meses bajo palma aceitera de 10 años, Negeri Sembilan, Malasia; se cita por la cobertura de MB presente bajo palmas maduras, no por una medición de luz.</li>\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  },
+  {
+   "id": "mbsh-cell-id",
+   "locale": "id",
+   "find": "(<td>\\s*Sedang\\s+hingga\\s+tinggi\\s+selama\\s+tajuk\\s+berkembang;\\s+biomassa\\s+menurun\\s+di\\s+bawah\\s+tajuk\\s+yang\\s+rapat\\s+dan\\s+tertutup\\s+penuh)(\\s*</td>)",
+   "put": "\\g<1> (Chiu dan Bisad Madsun 2006: penutupan penuh bertahan di bawah kelapa sawit berumur delapan sampai sembilan tahun, dengan biomassa 40% lebih rendah daripada di tempat terbuka; Mohd Noor et al. 2021: penutup MB masih ada di bawah sawit berumur 10 tahun)\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  },
+  {
+   "id": "mbsh-src-id",
+   "locale": "id",
+   "find": "(012021</a>;[^<]*</li>)(\\s*</ul>)",
+   "put": "\\g<1>\n<li>Chiu, S.B. &amp; Bisad Madsun (2006). <em>Mucuna bracteata</em>: biomass, litter and nutrient production. <em>The Planter</em> 82(961): 247-254. <a href=\"https://doi.org/10.56333/tp.2006.004\" rel=\"nofollow\">doi:10.56333/tp.2006.004</a>. Kalimantan Barat, Indonesia; penutupan penuh MB bertahan di bawah kelapa sawit berumur delapan sampai sembilan tahun, dengan total biomassa kering 517 g/m<sup>2</sup> dibandingkan 855 g/m<sup>2</sup> di tempat terbuka (40% lebih rendah). Diterbitkan dalam jurnal Incorporated Society of Planters; kami belum memastikan apakah jurnal tersebut ditelaah sejawat.</li>\n<li>Mohd Noor, M.A.Z., Sulaiman, M.F., Wan Abdul Karim Ghani, W.A. &amp; Teh, C.B.S. (2021). Effects of harvesting <em>Mucuna bracteata</em> on the legume biomass and soil properties under mature oil palm. <em>Pertanika Journal of Tropical Agricultural Science</em> 44(1): 139-155. <a href=\"https://doi.org/10.47836/pjtas.44.1.08\" rel=\"nofollow\">doi:10.47836/pjtas.44.1.08</a>. Studi pemanenan MB selama 24 bulan di bawah kelapa sawit berumur 10 tahun, Negeri Sembilan, Malaysia; dikutip untuk penutup MB yang masih ada di bawah sawit dewasa, bukan untuk pengukuran cahaya.</li>\\g<2>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ]
+  }
+ ]
+}
