@@ -1,0 +1,1605 @@
+{
+ "check": [
+  {
+   "handle": "seed-priming-legume-cover-crops-germination-tropical-malaysia",
+   "locale": "ms",
+   "type": "article"
+  },
+  {
+   "handle": "seed-priming-legume-cover-crops-germination-tropical-malaysia",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "seed-priming-legume-cover-crops-germination-tropical-malaysia",
+   "locale": "es",
+   "type": "article"
+  }
+ ],
+ "errors": [],
+ "mode": "dry",
+ "patch": "cs-002-stylo-scarification",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "We supply scarification guidance with the seed and will walk your team through it."
+   ],
+   "n": 1,
+   "near": "ned with a fungicide treatment, with mean germination time of 4.25 days.</p>\n<p>We supply scarification guidance with the seed and will walk your team through it. Germination test certificates are issued per lot on request.</p>\n<p class=\"src\"",
+   "note": false,
+   "rule": "s5-faq-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Kami membekalkan panduan menggores kulit biji bersama benih dan akan membimbing pasukan an"
+   ],
+   "n": 1,
+   "near": "i bersama rawatan racun kulat, dengan purata masa percambahan 4.25 hari.</p>\n<p>Kami membekalkan panduan menggores kulit biji bersama benih dan akan membimbing pasukan anda. Sijil ujian percambahan dikeluarkan bagi setiap lot atas permintaan.</p>\n<p cla",
+   "note": false,
+   "rule": "s5-faq-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kami menyertakan panduan skarifikasi bersama benih dan akan memandu tim Anda."
+   ],
+   "n": 1,
+   "near": "engan perlakuan fungisida, dengan rata-rata waktu berkecambah 4,25 hari.</p>\n<p>Kami menyertakan panduan skarifikasi bersama benih dan akan memandu tim Anda. Sertifikat uji daya kecambah diterbitkan per lot atas permintaan.</p>\n<p class=",
+   "note": false,
+   "rule": "s5-faq-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Entregamos instrucciones de escarificación con la semilla y guiaremos a su equipo en el pr"
+   ],
+   "n": 1,
+   "near": " tratamiento fungicida, con un tiempo medio de germinación de 4.25 días.</p>\n<p>Entregamos instrucciones de escarificación con la semilla y guiaremos a su equipo en el proceso. Los certificados de prueba de germinación se emiten por lote a solicitud.</p>\n<",
+   "note": false,
+   "rule": "s5-faq-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "; scarify the seed before sowing."
+   ],
+   "n": 1,
+   "near": "gram (Tropical Forages, where the species is listed as Neustanthus phaseoloides); scarify the seed before sowing. This rate is for PJ sown alone. For a mixture, the quantity of each species is ",
+   "note": false,
+   "rule": "s5-pjg-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "; lakukan skarifikasi biji benih sebelum ditanam."
+   ],
+   "n": 1,
+   "near": "opical Forages, yang menyenaraikan spesies ini sebagai Neustanthus phaseoloides); lakukan skarifikasi biji benih sebelum ditanam. Kadar ini adalah untuk PJ yang ditanam sendirian. Bagi campuran, kuantiti setia",
+   "note": false,
+   "rule": "s5-pjg-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "; lakukan skarifikasi benih sebelum ditanam."
+   ],
+   "n": 1,
+   "near": "ropical Forages, yang mencantumkan spesies ini sebagai Neustanthus phaseoloides); lakukan skarifikasi benih sebelum ditanam. Tingkat ini untuk PJ yang ditanam tunggal. Untuk campuran, jumlah tiap spesies ",
+   "note": false,
+   "rule": "s5-pjg-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "; escarifique la semilla antes de sembrar."
+   ],
+   "n": 1,
+   "near": "ogramo (Tropical Forages, donde la especie figura como Neustanthus phaseoloides); escarifique la semilla antes de sembrar. Esta dosis es para PJ sembrada sola. Para una mezcla, la cantidad de cada espec",
+   "note": false,
+   "rule": "s5-pjg-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Hard-seeded tropical legumes need scarification before the numbers mean anything in the fi"
+   ],
+   "n": 1,
+   "near": "eed\" width=\"2084\" height=\"480\" loading=\"lazy\">\n<figcaption>Germination testing. Hard-seeded tropical legumes need scarification before the numbers mean anything in the field.</figcaption>\n</figure>\n<p><em>M. bracteata</em> has a hard seed coat and pronou",
+   "note": false,
+   "rule": "s5-obs-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    " Untreated seed will disappoint you regardless of its quality."
+   ],
+   "n": 1,
+   "near": ", with mean germination time of 4.25 days.<sup><a href=\"#r-hastuti\">12</a></sup> Untreated seed will disappoint you regardless of its quality.</p>\n\n<h3>Vigour cuts both ways</h3>\n<p>A 2024 review of <em>Mucuna</em> cover c",
+   "note": false,
+   "rule": "s5-obs-b-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Benih kekacang tropika yang berkulit keras perlu dikikis sebelum angkanya bermakna di lapa"
+   ],
+   "n": 1,
+   "near": "iseed\" width=\"2084\" height=\"480\" loading=\"lazy\">\n<figcaption>Ujian percambahan. Benih kekacang tropika yang berkulit keras perlu dikikis sebelum angkanya bermakna di lapangan.</figcaption>\n</figure>\n<p><em>M. bracteata</em> mempunyai kulit benih yang kera",
+   "note": false,
+   "rule": "s5-obs-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    " Benih yang tidak dirawat akan mengecewakan anda tanpa mengira kualitinya."
+   ],
+   "n": 1,
+   "near": " dengan purata masa percambahan 4.25 hari.<sup><a href=\"#r-hastuti\">12</a></sup> Benih yang tidak dirawat akan mengecewakan anda tanpa mengira kualitinya.</p>\n\n<h3>Kesuburan ada baik dan buruknya</h3>\n<p>Satu ulasan 2024 tentang tanam",
+   "note": false,
+   "rule": "s5-obs-b-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Benih legum tropis berkulit keras perlu diskarifikasi sebelum angkanya bermakna di lapanga"
+   ],
+   "n": 1,
+   "near": "iseed\" width=\"2084\" height=\"480\" loading=\"lazy\">\n<figcaption>Uji perkecambahan. Benih legum tropis berkulit keras perlu diskarifikasi sebelum angkanya bermakna di lapangan.</figcaption>\n</figure>\n<p><em>M. bracteata</em> memiliki kulit benih yang keras",
+   "note": false,
+   "rule": "s5-obs-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " Benih tanpa perlakuan akan mengecewakan Anda, berapa pun mutunya."
+   ],
+   "n": 1,
+   "near": "gan rata-rata waktu berkecambah 4,25 hari.<sup><a href=\"#r-hastuti\">12</a></sup> Benih tanpa perlakuan akan mengecewakan Anda, berapa pun mutunya.</p>\n\n<h3>Pertumbuhan kuat punya dua sisi</h3>\n<p>Sebuah tinjauan tahun 2024 ten",
+   "note": false,
+   "rule": "s5-obs-b-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Las leguminosas tropicales de semilla dura necesitan escarificación antes de que las cifra"
+   ],
+   "n": 1,
+   "near": " width=\"2084\" height=\"480\" loading=\"lazy\">\n<figcaption>Análisis de germinación. Las leguminosas tropicales de semilla dura necesitan escarificación antes de que las cifras signifiquen algo en el campo.</figcaption>\n</figure>\n<p><em>M. bracteata</em> tiene una cubierta seminal dura",
+   "note": false,
+   "rule": "s5-obs-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " La semilla sin tratar le decepcionará, sea cual sea su calidad."
+   ],
+   "n": 1,
+   "near": " tiempo medio de germinación de 4.25 días.<sup><a href=\"#r-hastuti\">12</a></sup> La semilla sin tratar le decepcionará, sea cual sea su calidad.</p>\n\n<h3>El vigor tiene dos caras</h3>\n<p>Una revisión de 2024 sobre el uso de ",
+   "note": false,
+   "rule": "s5-obs-b-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-cover-crop-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Hard MB seed benefits from scarification, commonly a hot-water soak, to improve and synchr"
+   ],
+   "n": 1,
+   "near": "n a nursery and transplant it:</p>\n<ol>\n<li>\n<strong>Prepare the seed.</strong> Hard MB seed benefits from scarification, commonly a hot-water soak, to improve and synchronise germination.</li>\n<li>\n<strong>Raise seedlings.</strong> Germinate and grow seedlings in pol",
+   "note": false,
+   "rule": "s5-mbg-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-cover-crop-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Biji benih MB yang keras mendapat manfaat daripada skarifikasi, biasanya rendaman air pana"
+   ],
+   "n": 1,
+   "near": "maian dan memindahkannya:</p>\n<ol>\n\n<li>\n\n<strong>Sediakan biji benih.</strong> Biji benih MB yang keras mendapat manfaat daripada skarifikasi, biasanya rendaman air panas, untuk meningkatkan dan menyegerakkan percambahan.</li>\n\n<li>\n\n<strong>Menanam anak benih.</strong> Bercambahkan dan tanam anak be",
+   "note": false,
+   "rule": "s5-mbg-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-cover-crop-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Benih MB yang keras membutuhkan skarifikasi, biasanya perendaman air panas, untuk meningka"
+   ],
+   "n": 1,
+   "near": "pembibitan lalu memindahkannya:</p>\n<ol>\n\n<li>\n\n<strong>Siapkan benih.</strong> Benih MB yang keras membutuhkan skarifikasi, biasanya perendaman air panas, untuk meningkatkan dan menyinkronkan perkecambahan.</li>\n\n<li>\n\n<strong>Membudidayakan bibit.</strong> Tumbuhkan dan tanam bibit da",
+   "note": false,
+   "rule": "s5-mbg-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-cover-crop-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "La semilla dura de MB se beneficia de la escarificación, por lo general un remojo en agua "
+   ],
+   "n": 1,
+   "near": "a en vivero y trasplantarla:</p>\n<ol>\n<li>\n<strong>Prepare la semilla.</strong> La semilla dura de MB se beneficia de la escarificación, por lo general un remojo en agua caliente, para mejorar y sincronizar la germinación.</li>\n<li>\n<strong>Críe las plántulas.</strong> Haga germinar y crecer las plánt",
+   "note": false,
+   "rule": "s5-mbg-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Sow after scarifying."
+   ],
+   "n": 1,
+   "near": "catalogue); in a mixture, the quantity of each species is set on the quotation. Sow after scarifying.</li>\n<li>\n<strong>Best for:</strong> maturing and mature oil palm and rubber, p",
+   "note": false,
+   "rule": "s5-cpg-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Hard CP seed germinates more evenly after scarification, commonly a hot-water soak."
+   ],
+   "n": 1,
+   "near": "stablish Centrosema pubescens</h2>\n<ol>\n<li>\n<strong>Scarify the seed.</strong> Hard CP seed germinates more evenly after scarification, commonly a hot-water soak.</li>\n<li>\n<strong>Sow.</strong> Recommended seeding rate (sown alone): 10 kg/ha",
+   "note": false,
+   "rule": "s5-cpg-b-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Scarify the seed"
+   ],
+   "n": 1,
+   "near": "e=\"color:#0f4c3a;\">How to establish Centrosema pubescens</h2>\n<ol>\n<li>\n<strong>Scarify the seed.</strong> Soak the seed in warm water before sowing. Buyers do not need to scar",
+   "note": false,
+   "rule": "s5-cpg-c-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    " after scarifying"
+   ],
+   "n": 1,
+   "near": "<br>Recommended seeding rate (sown alone): 10 kg/ha, drilled or planted in holes after scarifying (Chemiseed recommendation, 2026 catalogue). For a mixture, the quantity of each",
+   "note": false,
+   "rule": "s5-after-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Semai selepas kulit biji digores."
+   ],
+   "n": 1,
+   "near": "og 2026); dalam campuran, kuantiti setiap spesies ditetapkan dalam sebut harga. Semai selepas kulit biji digores.</li>\n<li>\n<strong>Paling sesuai untuk:</strong> kelapa sawit dan getah yang sem",
+   "note": false,
+   "rule": "s5-cpg-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Biji CP yang keras bercambah dengan lebih sekata selepas kulitnya digores, lazimnya melalu"
+   ],
+   "n": 1,
+   "near": "nubuhkan Centrosema pubescens</h2>\n<ol>\n<li>\n<strong>Gores kulit biji.</strong> Biji CP yang keras bercambah dengan lebih sekata selepas kulitnya digores, lazimnya melalui rendaman air panas.</li>\n<li>\n<strong>Semai.</strong> Kadar semaian yang disyorkan (ditanam sendiri",
+   "note": false,
+   "rule": "s5-cpg-b-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Gores kulit biji"
+   ],
+   "n": 1,
+   "near": "le=\"color:#0f4c3a;\">Cara menubuhkan Centrosema pubescens</h2>\n<ol>\n<li>\n<strong>Gores kulit biji.</strong> Rendam biji benih dalam air suam sebelum menyemai. Pembeli tidak perl",
+   "note": false,
+   "rule": "s5-cpg-c-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    " selepas kulit biji digores"
+   ],
+   "n": 1,
+   "near": "dar semaian yang disyorkan (ditanam sendirian): 10 kg/ha, dalam alur atau lubang selepas kulit biji digores (Cadangan Chemiseed, katalog 2026). Bagi campuran, kuantiti setiap spesies dite",
+   "note": false,
+   "rule": "s5-after-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Tanam setelah skarifikasi."
+   ],
+   "n": 1,
+   "near": " katalog 2026); dalam campuran, jumlah tiap spesies ditetapkan dalam penawaran. Tanam setelah skarifikasi.</li>\n<li>\n<strong>Paling cocok untuk:</strong> kelapa sawit dan karet yang mula",
+   "note": false,
+   "rule": "s5-cpg-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Benih CP yang keras berkecambah lebih merata setelah skarifikasi, umumnya dengan perendama"
+   ],
+   "n": 1,
+   "near": "Centrosema pubescens</h2>\n<ol>\n<li>\n<strong>Lakukan skarifikasi benih.</strong> Benih CP yang keras berkecambah lebih merata setelah skarifikasi, umumnya dengan perendaman dalam air panas.</li>\n<li>\n<strong>Tanam.</strong> Dosis benih yang direkomendasikan (ditanam tu",
+   "note": false,
+   "rule": "s5-cpg-b-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Lakukan skarifikasi benih"
+   ],
+   "n": 1,
+   "near": "style=\"color:#0f4c3a;\">Cara menanam Centrosema pubescens</h2>\n<ol>\n<li>\n<strong>Lakukan skarifikasi benih.</strong> Rendam benih dalam air hangat sebelum ditanam. Pembeli tidak perlu me",
+   "note": false,
+   "rule": "s5-cpg-c-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " setelah skarifikasi"
+   ],
+   "n": 1,
+   "near": " yang direkomendasikan (ditanam tunggal): 10 kg/ha, dalam alur atau lubang tanam setelah skarifikasi (Rekomendasi Chemiseed, katalog 2026). Untuk campuran, jumlah tiap spesies dite",
+   "note": false,
+   "rule": "s5-after-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Siembre después de escarificar."
+   ],
+   "n": 1,
+   "near": "ogo 2026); en una mezcla, la cantidad de cada especie se fija en la cotización. Siembre después de escarificar.</li>\n<li>\n<strong>Ideal para:</strong> palma de aceite y caucho en maduración y",
+   "note": false,
+   "rule": "s5-cpg-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "La semilla dura de CP germina de forma más uniforme después de la escarificación, por lo g"
+   ],
+   "n": 1,
+   "near": "er Centrosema pubescens</h2>\n<ol>\n<li>\n<strong>Escarifique la semilla.</strong> La semilla dura de CP germina de forma más uniforme después de la escarificación, por lo general un remojo en agua caliente.</li>\n<li>\n<strong>Siembre.</strong> Dosis de siembra recomendada (sembrada sola",
+   "note": false,
+   "rule": "s5-cpg-b-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Escarifique la semilla"
+   ],
+   "n": 1,
+   "near": "le=\"color:#0f4c3a;\">Cómo establecer Centrosema pubescens</h2>\n<ol>\n<li>\n<strong>Escarifique la semilla.</strong> Remoje la semilla en agua tibia antes de sembrar. El comprador no nec",
+   "note": false,
+   "rule": "s5-cpg-c-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " después de escarificar"
+   ],
+   "n": 1,
+   "near": "<br>Dosis de siembra recomendada (sembrada sola): 10 kg/ha, en surcos o en hoyos después de escarificar (recomendación de Chemiseed, catálogo 2026). Para una mezcla, la cantidad de ca",
+   "note": false,
+   "rule": "s5-after-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cover-crop-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    " after scarifying"
+   ],
+   "n": 2,
+   "near": "y of each species is set on the quotation for your site; drill or plant in holes after scarifying</li>\n<li>\n<strong>Best for:</strong> rapid early cover and erosion control in y",
+   "note": false,
+   "rule": "s5-after-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cover-crop-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    " selepas kulit biji digores"
+   ],
+   "n": 2,
+   "near": "sies ditetapkan dalam sebut harga untuk tapak anda; semai dalam alur atau lubang selepas kulit biji digores</li>\n<li>\n<strong>Paling sesuai untuk:</strong> litupan awal yang pantas dan ka",
+   "note": false,
+   "rule": "s5-after-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cover-crop-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " setelah skarifikasi"
+   ],
+   "n": 2,
+   "near": "tetapkan dalam penawaran untuk lokasi Anda; ditanam dalam alur atau lubang tanam setelah skarifikasi</li>\n<li>\n<strong>Paling cocok untuk:</strong> penutupan awal yang cepat dan pe",
+   "note": false,
+   "rule": "s5-after-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cover-crop-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " después de escarificar"
+   ],
+   "n": 2,
+   "near": "ada especie se fija en la cotización para su sitio; siembre en surcos o en hoyos después de escarificar</li>\n<li>\n<strong>Ideal para:</strong> cobertura temprana rápida y control de l",
+   "note": false,
+   "rule": "s5-after-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "; scarify the seed before sowing."
+   ],
+   "n": 1,
+   "near": "trong> recommended 5 kg/ha sown alone (Chemiseed recommendation, 2026 catalogue); scarify the seed before sowing. In a mixture, the quantity is set on the quotation</li>\n<li>\n<strong>Best for:<",
+   "note": false,
+   "rule": "s5-ccg-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Scarify the seed before sowing."
+   ],
+   "n": 1,
+   "near": " seeding rate (sown alone): 5 kg/ha (Chemiseed recommendation, 2026 catalogue). Scarify the seed before sowing. For a mixture, the quantity of each species is set on the quotation for your si",
+   "note": false,
+   "rule": "s5-ccg-c-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "; gores kulit biji sebelum menyemai."
+   ],
+   "n": 1,
+   "near": "yang disyorkan 5 kg/ha jika ditanam sendirian (Cadangan Chemiseed, katalog 2026); gores kulit biji sebelum menyemai. Bagi campuran, kuantiti ditetapkan dalam sebut harga</li>\n<li>\n<strong>Paling s",
+   "note": false,
+   "rule": "s5-ccg-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Gores kulit biji sebelum menyemai."
+   ],
+   "n": 1,
+   "near": "yang disyorkan (ditanam sendirian): 5 kg/ha (Cadangan Chemiseed, katalog 2026). Gores kulit biji sebelum menyemai. Bagi campuran, kuantiti setiap spesies ditetapkan dalam sebut harga untuk tapak",
+   "note": false,
+   "rule": "s5-ccg-c-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "; lakukan skarifikasi sebelum tanam."
+   ],
+   "n": 1,
+   "near": "ekomendasikan 5 kg/ha bila ditanam tunggal (Rekomendasi Chemiseed, katalog 2026); lakukan skarifikasi sebelum tanam. Untuk campuran, jumlahnya ditetapkan dalam penawaran</li>\n<li>\n<strong>Paling c",
+   "note": false,
+   "rule": "s5-ccg-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Lakukan skarifikasi sebelum tanam."
+   ],
+   "n": 1,
+   "near": "ekomendasikan (ditanam tunggal): 5 kg/ha (Rekomendasi Chemiseed, katalog 2026). Lakukan skarifikasi sebelum tanam. Untuk campuran, jumlah tiap spesies ditetapkan dalam penawaran untuk lokasi And",
+   "note": false,
+   "rule": "s5-ccg-c-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "; escarifique la semilla antes de sembrar."
+   ],
+   "n": 1,
+   "near": "> 5 kg/ha recomendados sembrada sola (recomendación de Chemiseed, catálogo 2026); escarifique la semilla antes de sembrar. En una mezcla, la cantidad se fija en la cotización</li>\n<li>\n<strong>Ideal par",
+   "note": false,
+   "rule": "s5-ccg-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Escarifique la semilla antes de sembrar."
+   ],
+   "n": 1,
+   "near": "comendada (sembrada sola): 5 kg/ha (recomendación de Chemiseed, catálogo 2026). Escarifique la semilla antes de sembrar. Para una mezcla, la cantidad de cada especie se fija en la cotización para su s",
+   "note": false,
+   "rule": "s5-ccg-c-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Stylosanthes guianensis obtained the most nitrogen from fixation, while kudzu (Pueraria ph"
+   ],
+   "n": 1,
+   "near": "e years (Thomas et al. 1997). In a comparison of seven tropical forage legumes, Stylosanthes guianensis obtained the most nitrogen from fixation, while kudzu (Pueraria phaseoloides) had a more limited capacity (Viera-Vargas et al. 1995). Fixation depends on the species, the soil and how w",
+   "note": false,
+   "rule": "q8-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Stylosanthes guianensis memperoleh nitrogen paling banyak daripada pengikatan, manakala ku"
+   ],
+   "n": 1,
+   "near": "homas et al. 1997). Dalam perbandingan tujuh kekacang makanan ternakan tropika, Stylosanthes guianensis memperoleh nitrogen paling banyak daripada pengikatan, manakala kudzu (Pueraria phaseoloides) mempunyai keupayaan yang lebih terhad (Viera-Vargas et al. 1995). Pengikatan bergantung pada spesies, tanah dan sejau",
+   "note": false,
+   "rule": "q8-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Stylosanthes guianensis memperoleh nitrogen terbanyak dari penambatan, sedangkan kudzu (Pu"
+   ],
+   "n": 1,
+   "near": "a tiga tahun (Thomas et al. 1997). Dalam perbandingan tujuh legum pakan tropis, Stylosanthes guianensis memperoleh nitrogen terbanyak dari penambatan, sedangkan kudzu (Pueraria phaseoloides) kemampuannya lebih terbatas (Viera-Vargas et al. 1995). Penambatan bergantung pada spesies, tanah, dan sebe",
+   "note": false,
+   "rule": "q8-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Stylosanthes guianensis obtuvo la mayor cantidad de nitrógeno de la fijación, mientras que"
+   ],
+   "n": 1,
+   "near": "as et al. 1997). En una comparación de siete leguminosas forrajeras tropicales, Stylosanthes guianensis obtuvo la mayor cantidad de nitrógeno de la fijación, mientras que el kudzu (Pueraria phaseoloides) tuvo una capacidad más limitada (Viera-Vargas et al. 1995). La fijación depende de la especie, del suelo y de l",
+   "note": false,
+   "rule": "q8-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    " (Stylosanthes capitata, Centrosema acutifolium and Arachis pintoi)"
+   ],
+   "n": 1,
+   "near": " two Oxisols of the acid-soil savanna of Colombia, three tropical forage legumes (Stylosanthes capitata, Centrosema acutifolium and Arachis pintoi) generally took more than 80% of their nitrogen from fixation on both soils (Tho",
+   "note": false,
+   "rule": "q8-b-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    " (Stylosanthes capitata, Centrosema acutifolium dan Arachis pintoi)"
+   ],
+   "n": 1,
+   "near": " Oxisol di savana tanah berasid Colombia, tiga kekacang makanan ternakan tropika (Stylosanthes capitata, Centrosema acutifolium dan Arachis pintoi) secara amnya memperoleh lebih 80% nitrogennya daripada pengikatan di kedua-dua ",
+   "note": false,
+   "rule": "q8-b-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " (Stylosanthes capitata, Centrosema acutifolium, dan Arachis pintoi)"
+   ],
+   "n": 1,
+   "near": "ahun di dua tanah Oxisol di sabana tanah masam Kolombia, tiga legum pakan tropis (Stylosanthes capitata, Centrosema acutifolium, dan Arachis pintoi) umumnya memperoleh lebih dari 80% nitrogennya dari penambatan di kedua jenis ta",
+   "note": false,
+   "rule": "q8-b-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " (Stylosanthes capitata, Centrosema acutifolium y Arachis pintoi)"
+   ],
+   "n": 1,
+   "near": "e la sabana de suelos ácidos de Colombia, tres leguminosas forrajeras tropicales (Stylosanthes capitata, Centrosema acutifolium y Arachis pintoi) obtuvieron en general más del 80% de su nitrógeno de la fijación en ambos suelo",
+   "note": false,
+   "rule": "q8-b-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Stylosanthes guianensis obtained the most nitrogen from fixation, while kudzu (Pueraria ph"
+   ],
+   "n": 1,
+   "near": "ion varies by species</h3>\n<p>In a comparison of seven tropical forage legumes, Stylosanthes guianensis obtained the most nitrogen from fixation, while kudzu (Pueraria phaseoloides) had a more limited capacity (Viera-Vargas et al. 1995). The choice of legume matters as much as the decisio",
+   "note": false,
+   "rule": "q8-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Stylosanthes guianensis memperoleh nitrogen paling banyak daripada pengikatan, manakala ku"
+   ],
+   "n": 1,
+   "near": "ikut spesies</h3><p>Dalam perbandingan tujuh kekacang makanan ternakan tropika, Stylosanthes guianensis memperoleh nitrogen paling banyak daripada pengikatan, manakala kudzu (Pueraria phaseoloides) mempunyai keupayaan yang lebih terhad (Viera-Vargas et al. 1995). Pilihan kekacang sama penting dengan keputusan untu",
+   "note": false,
+   "rule": "q8-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Stylosanthes guianensis memperoleh nitrogen terbanyak dari penambatan, sedangkan kudzu (Pu"
+   ],
+   "n": 1,
+   "near": "gen berbeda menurut spesies</h3><p>Dalam perbandingan tujuh legum pakan tropis, Stylosanthes guianensis memperoleh nitrogen terbanyak dari penambatan, sedangkan kudzu (Pueraria phaseoloides) kemampuannya lebih terbatas (Viera-Vargas et al. 1995). Pilihan legum sama pentingnya dengan keputusan untu",
+   "note": false,
+   "rule": "q8-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Stylosanthes guianensis obtuvo la mayor cantidad de nitrógeno de la fijación, mientras que"
+   ],
+   "n": 1,
+   "near": " especie</h3>\n<p>En una comparación de siete leguminosas forrajeras tropicales, Stylosanthes guianensis obtuvo la mayor cantidad de nitrógeno de la fijación, mientras que el kudzu (Pueraria phaseoloides) tuvo una capacidad más limitada (Viera-Vargas et al. 1995). La elección de la leguminosa importa tanto como la ",
+   "note": false,
+   "rule": "q8-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "have hard seed coats and benefit from scarification to improve and synchronise germination"
+   ],
+   "n": 1,
+   "near": " test conditions. Some species, such as Mucuna bracteata and Pueraria javanica, have hard seed coats and benefit from scarification to improve and synchronise germination.</dd>\n<dt id=\"phytosanitary\">Phytosanitary certificate</dt>\n<dd>An official docu",
+   "note": false,
+   "rule": "s5-gloss-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "mempunyai kulit biji yang keras dan mendapat manfaat daripada skarifikasi untuk memperbaik"
+   ],
+   "n": 1,
+   "near": "ian piawai. Sesetengah spesies, seperti Mucuna bracteata dan Pueraria javanica, mempunyai kulit biji yang keras dan mendapat manfaat daripada skarifikasi untuk memperbaiki dan menyeragamkan percambahan.</dd>\n<dt id=\"phytosanitary\">Sijil fitosanitari</dt>\n<dd>Dokumen rasmi yang dike",
+   "note": false,
+   "rule": "s5-gloss-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "memiliki kulit biji yang keras dan terbantu oleh skarifikasi untuk meningkatkan dan menyer"
+   ],
+   "n": 1,
+   "near": " uji standar. Beberapa spesies, seperti Mucuna bracteata dan Pueraria javanica, memiliki kulit biji yang keras dan terbantu oleh skarifikasi untuk meningkatkan dan menyeragamkan perkecambahan.</dd>\n<dt id=\"phytosanitary\">Sertifikat fitosanitari</dt>\n<dd>Dokumen resmi yang",
+   "note": false,
+   "rule": "s5-gloss-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "tienen cubiertas seminales duras y se benefician de la escarificación para mejorar y sincr"
+   ],
+   "n": 1,
+   "near": "e ensayo estándar. Algunas especies, como Mucuna bracteata y Pueraria javanica, tienen cubiertas seminales duras y se benefician de la escarificación para mejorar y sincronizar la germinación.</dd>\n<dt id=\"phytosanitary\">Certificado fitosanitario</dt>\n<dd>Un documento ofi",
+   "note": false,
+   "rule": "s5-gloss-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-mb-the-complete-plantation-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "MB seed has a hard coat, and scarifying it (for example by nicking the seed coat) before s"
+   ],
+   "n": 1,
+   "near": " a mixture, the quantity of each species is set on the quotation for your site. MB seed has a hard coat, and scarifying it (for example by nicking the seed coat) before sowing improves germination. Use <a href=\"https://chemiseed.com/collections/cover-crop-seeds\">Mucuna bractea",
+   "note": false,
+   "rule": "s5-mbart-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-mb-the-complete-plantation-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Benih MB berkulit keras, dan skarifikasi (contohnya menggores kulit benih) sebelum menyema"
+   ],
+   "n": 1,
+   "near": "ampuran, kuantiti setiap spesies ditetapkan dalam sebut harga untuk tapak anda. Benih MB berkulit keras, dan skarifikasi (contohnya menggores kulit benih) sebelum menyemai meningkatkan percambahan. Gunakan <a href=\"https://chemiseed.com/collections/cover-crop-seeds\">benih Mucu",
+   "note": false,
+   "rule": "s5-mbart-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-mb-the-complete-plantation-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Benih MB berkulit keras, dan skarifikasi (misalnya menggores kulit benih) sebelum semai me"
+   ],
+   "n": 1,
+   "near": "tuk campuran, jumlah tiap spesies ditetapkan dalam penawaran untuk lokasi Anda. Benih MB berkulit keras, dan skarifikasi (misalnya menggores kulit benih) sebelum semai meningkatkan perkecambahan. Gunakan <a href=\"https://chemiseed.com/collections/cover-crop-seeds\">benih Mucu",
+   "note": false,
+   "rule": "s5-mbart-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-mb-the-complete-plantation-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "La semilla de MB tiene una cubierta dura, y escarificarla (por ejemplo, haciendo una peque"
+   ],
+   "n": 1,
+   "near": "una mezcla, la cantidad de cada especie se fija en la cotización para su sitio. La semilla de MB tiene una cubierta dura, y escarificarla (por ejemplo, haciendo una pequeña muesca en la cubierta) antes de sembrar mejora la germinación. Use <a href=\"https://chemiseed.com/collections/cover-crop-seeds\">semilla de Muc",
+   "note": false,
+   "rule": "s5-mbart-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "For operators who do not run an in-house scarification line, nursery seedlings are the oth"
+   ],
+   "n": 1,
+   "near": "p></p>\n<p>Seed is sown at the recommended 1 kg/ha, drilled or planted in holes. For operators who do not run an in-house scarification line, nursery seedlings are the other option: the approach used in MPOB's peat trial, raising seedlings in a nursery and tran",
+   "note": false,
+   "rule": "s5-field-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Bagi pengusaha ladang yang tidak mempunyai barisan skarifikasi sendiri, anak benih dari ta"
+   ],
+   "n": 1,
+   "near": "p>\n<p>Benih disemai pada kadar yang disyorkan, 1 kg/ha, dalam alur atau lubang. Bagi pengusaha ladang yang tidak mempunyai barisan skarifikasi sendiri, anak benih dari tapak semaian ialah pilihan lain: pendekatan yang digunakan dalam ujian gambut MPOB, iaitu menyemai anak benih di",
+   "note": false,
+   "rule": "s5-field-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Bagi pengelola perkebunan yang tidak memiliki lini skarifikasi sendiri, bibit dari pembibi"
+   ],
+   "n": 1,
+   "near": "anam dengan dosis yang direkomendasikan, 1 kg/ha, dalam alur atau lubang tanam. Bagi pengelola perkebunan yang tidak memiliki lini skarifikasi sendiri, bibit dari pembibitan adalah pilihan lain: pendekatan yang dipakai dalam uji gambut MPOB, yaitu membibitkan di pembibitan ",
+   "note": false,
+   "rule": "s5-field-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Para los operadores que no cuentan con una línea propia de escarificación, las plántulas d"
+   ],
+   "n": 1,
+   "near": ">La semilla se siembra a la dosis recomendada de 1 kg/ha, en surcos o en hoyos. Para los operadores que no cuentan con una línea propia de escarificación, las plántulas de vivero son la otra opción: el enfoque utilizado en el ensayo del MPOB en turba, que consiste en producir p",
+   "note": false,
+   "rule": "s5-field-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<p>MB has a hard seed coat that needs scarification for good germination. Mechanical scari"
+   ],
+   "n": 1,
+   "near": "and check the test date.</li>\n</ul>\n\n<h3>Seed treatment and scarification</h3>\n\n<p>MB has a hard seed coat that needs scarification for good germination. Mechanical scarification (nicking or abrasion) or hot water treatment improves germination and speeds emergence. Some suppliers provide pre-scarified seed: verify this before purchase, as it affects your nursery timeline. PJ, CM, CP and CC seed can also contain a proportion of hard seed, so ask whether the lot has been treated and follow the supplier's pre-sowing instructions.</p>\n\n<h2>Calculating your seed requirement</h2>\n\n<p>Accurate seed quantity estimati",
+   "note": false,
+   "rule": "s5-buy-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Seed treatment and scarification"
+   ],
+   "n": 1,
+   "near": "storage. Buy seed from recent harvests and check the test date.</li>\n</ul>\n\n<h3>Seed treatment and scarification</h3>\n\n<p>MB has a hard seed coat. Mucuna bracteata seed supplied by Chemiseed i",
+   "note": false,
+   "rule": "s5-buy-b-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<p>MB mempunyai kulit benih yang keras yang memerlukan skarifikasi untuk percambahan yang "
+   ],
+   "n": 1,
+   "near": "rkini dan semak tarikh ujian.</li>\n</ul>\n<h3>Rawatan benih dan skarifikasi</h3>\n<p>MB mempunyai kulit benih yang keras yang memerlukan skarifikasi untuk percambahan yang baik. Skarifikasi mekanikal (calar atau lelasan) atau rawatan air panas meningkatkan percambahan dan mempercepatkan kemunculan. Sesetengah pembekal menyediakan benih yang telah diskarifikasi: sahkan ini sebelum membeli, kerana ia mempengaruhi garis masa tapak semaian anda. Benih PJ, CM, CP dan CC juga boleh mengandungi sebahagian benih keras, jadi tanya sama ada lot telah dirawat dan ikut arahan pra-tanam pembekal.</p>\n<h2>Mengira keperluan benih anda</h2>\n<p>Pengiraan kuantiti benih yang tepat me",
+   "note": false,
+   "rule": "s5-buy-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rawatan benih dan skarifikasi"
+   ],
+   "n": 1,
+   "near": "mbap. Beli benih daripada tuaian terkini dan semak tarikh ujian.</li>\n</ul>\n<h3>Rawatan benih dan skarifikasi</h3>\n<p>MB mempunyai kulit benih yang keras. Biji benih Mucuna bracteata yang d",
+   "note": false,
+   "rule": "s5-buy-b-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<p>MB memiliki kulit biji yang keras sehingga memerlukan skarifikasi agar berkecambah deng"
+   ],
+   "n": 1,
+   "near": "riksa tanggal pengujiannya.</li>\n</ul>\n<h3>Perlakuan benih dan skarifikasi</h3>\n<p>MB memiliki kulit biji yang keras sehingga memerlukan skarifikasi agar berkecambah dengan baik. Skarifikasi mekanis (penggoresan atau pengamplasan) atau perlakuan air panas meningkatkan daya kecambah dan mempercepat kemunculan. Beberapa pemasok menyediakan benih yang sudah diskarifikasi: pastikan hal ini sebelum membeli, karena memengaruhi jadwal pembibitan Anda. Benih PJ, CM, CP, dan CC juga dapat mengandung sebagian biji keras, jadi tanyakan apakah lot sudah diberi perlakuan dan ikuti petunjuk pra-tanam dari pemasok.</p>\n<h2>Menghitung kebutuhan benih Anda</h2>\n<p>Perkiraan jumlah benih yang akurat ",
+   "note": false,
+   "rule": "s5-buy-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Perlakuan benih dan skarifikasi"
+   ],
+   "n": 1,
+   "near": " Beli benih dari panen terbaru dan periksa tanggal pengujiannya.</li>\n</ul>\n<h3>Perlakuan benih dan skarifikasi</h3>\n<p>MB memiliki kulit biji yang keras. Benih Mucuna bracteata yang dipasok ",
+   "note": false,
+   "rule": "s5-buy-b-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<p>La MB tiene una cubierta seminal dura que necesita escarificación para germinar bien. L"
+   ],
+   "n": 1,
+   "near": " del análisis.</li>\n</ul>\n\n<h3>Tratamiento y escarificación de la semilla</h3>\n\n<p>La MB tiene una cubierta seminal dura que necesita escarificación para germinar bien. La escarificación mecánica (muesca o abrasión) o el tratamiento con agua caliente mejoran la germinación y aceleran la emergencia. Algunos proveedores ofrecen semilla ya escarificada: verifíquelo antes de comprar, ya que afecta el calendario de su vivero. La semilla de PJ, CM, CP y CC también puede contener una proporción de semilla dura, así que pregunte si el lote ha sido tratado y siga las instrucciones del proveedor previas a la siembra.</p>\n\n<h2>Cálculo de la cantidad de semilla necesaria</h2>\n\n<p>Una estimación precis",
+   "note": false,
+   "rule": "s5-buy-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Tratamiento y escarificación de la semilla"
+   ],
+   "n": 1,
+   "near": "emilla de cosechas recientes y verifique la fecha del análisis.</li>\n</ul>\n\n<h3>Tratamiento y escarificación de la semilla</h3>\n\n<p>La MB tiene una cubierta seminal dura. La semilla de Mucuna bracteata ",
+   "note": false,
+   "rule": "s5-buy-b-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Hard-coated legume seeds benefit from scarification or priming before field sowing."
+   ],
+   "n": 1,
+   "near": "ol for Malaysian plantations</strong></h3>\n<p>Seed treatment is the first step. Hard-coated legume seeds benefit from scarification or priming before field sowing. Apply <a href=\"/products/seed-activator\" style=\"color:#1a5276;\">Seed Activator<",
+   "note": false,
+   "rule": "s5-cpart-a-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "10 kg/ha of scarified seed for centro"
+   ],
+   "n": 1,
+   "near": "niformity in tropical conditions.</p>\n<p>Recommended seeding rate (sown alone): 10 kg/ha of scarified seed for centro, drilled or planted in holes in the interrow zone and covered lightly by harrow",
+   "note": false,
+   "rule": "s5-cpart-b-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Biji kekacang berkulit keras mendapat manfaat daripada skarifikasi atau rawatan awal (prim"
+   ],
+   "n": 1,
+   "near": "an untuk ladang Malaysia</strong></h3>\n<p>Rawatan benih adalah langkah pertama. Biji kekacang berkulit keras mendapat manfaat daripada skarifikasi atau rawatan awal (priming) sebelum menyemai di ladang. Sapukan <a href=\"/products/seed-activator\" style=\"color:#1a5276;\">Seed Activato",
+   "note": false,
+   "rule": "s5-cpart-a-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "10 kg/ha biji yang telah diskarifikasi untuk centro"
+   ],
+   "n": 1,
+   "near": "tropika dengan ketara.</p>\n<p>Kadar semaian yang disyorkan (ditanam sendirian): 10 kg/ha biji yang telah diskarifikasi untuk centro, dalam alur atau lubang di zon antara baris dan ditutup ringan dengan menggaru ",
+   "note": false,
+   "rule": "s5-cpart-b-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Benih legum berkulit keras mendapat manfaat dari skarifikasi atau priming sebelum penanama"
+   ],
+   "n": 1,
+   "near": "uk perkebunan Malaysia</strong></h3>\n<p>Perlakuan benih adalah langkah pertama. Benih legum berkulit keras mendapat manfaat dari skarifikasi atau priming sebelum penanaman di lapangan. Aplikasikan <a href=\"/products/seed-activator\" style=\"color:#1a5276;\">Seed Acti",
+   "note": false,
+   "rule": "s5-cpart-a-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "10 kg/ha benih yang telah diskarifikasi untuk centro"
+   ],
+   "n": 1,
+   "near": "lam kondisi tropis.</p>\n<p>Dosis benih yang direkomendasikan (ditanam tunggal): 10 kg/ha benih yang telah diskarifikasi untuk centro, dalam alur atau lubang tanam di zona sela barisan lalu ditutup tipis dengan pe",
+   "note": false,
+   "rule": "s5-cpart-b-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Las semillas de leguminosas de cubierta dura se benefician de la escarificación o el acond"
+   ],
+   "n": 1,
+   "near": "nes de Malasia</strong></h3>\n<p>El tratamiento de la semilla es el primer paso. Las semillas de leguminosas de cubierta dura se benefician de la escarificación o el acondicionamiento antes de la siembra en campo. Aplique <a href=\"/products/seed-activator\" style=\"color:#1a5276;\">Seed Activato",
+   "note": false,
+   "rule": "s5-cpart-a-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "10 kg/ha de semilla escarificada para el centro"
+   ],
+   "n": 1,
+   "near": "en condiciones tropicales.</p>\n<p>Dosis de siembra recomendada (sembrada sola): 10 kg/ha de semilla escarificada para el centro, sembrada en surcos o en hoyos en la zona de la entrelínea y cubierta ligeramen",
+   "note": false,
+   "rule": "s5-cpart-b-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "seed-priming-legume-cover-crops-germination-tropical-malaysia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ": hard seed not scarified, or seed sown dry into dry soil."
+   ],
+   "n": 1,
+   "near": "it closes at all. A common cause is that the seed was not prepared before sowing: hard seed not scarified, or seed sown dry into dry soil.</p>\n<p>Germination in tropical legumes is not a passive event. The seed carries",
+   "note": false,
+   "rule": "s5-prime-en",
+   "type": "article"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "q8-a-en | en | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "q8-a-es | es | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "q8-a-id | id | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "q8-a-ms | ms | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "q8-b-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q8-b-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q8-b-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "q8-b-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-after-en | en | page | change": {
+   "matches": 3,
+   "records": 2
+  },
+  "s5-after-es | es | page | change": {
+   "matches": 3,
+   "records": 2
+  },
+  "s5-after-id | id | page | change": {
+   "matches": 3,
+   "records": 2
+  },
+  "s5-after-ms | ms | page | change": {
+   "matches": 3,
+   "records": 2
+  },
+  "s5-buy-a-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-buy-a-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-buy-a-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-buy-a-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-buy-b-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-buy-b-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-buy-b-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-buy-b-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-ccg-a-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-ccg-a-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-ccg-a-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-ccg-a-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-ccg-c-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-ccg-c-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-ccg-c-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-ccg-c-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-cpart-a-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-cpart-a-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-cpart-a-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-cpart-a-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-cpart-b-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-cpart-b-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-cpart-b-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-cpart-b-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-cpg-a-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-cpg-a-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-cpg-a-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-cpg-a-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-cpg-b-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-cpg-b-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-cpg-b-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-cpg-b-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-cpg-c-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-cpg-c-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-cpg-c-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-cpg-c-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-faq-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-faq-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-faq-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-faq-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-field-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-field-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-field-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-field-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-gloss-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-gloss-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-gloss-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-gloss-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-mbart-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-mbart-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-mbart-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-mbart-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-mbg-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-mbg-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-mbg-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-mbg-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-obs-a-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-obs-a-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-obs-a-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-obs-a-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-obs-b-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-obs-b-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-obs-b-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-obs-b-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-pjg-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-pjg-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-pjg-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-pjg-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s5-prime-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
