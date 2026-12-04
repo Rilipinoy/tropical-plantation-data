@@ -1,0 +1,275 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "patch": "cs-003-scarification-cc-cm-guides",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cover-crop-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Scarify the seed"
+   ],
+   "n": 1,
+   "near": "color:#0f4c3a;\">How to establish Calopogonium mucunoides</h2>\n<ol>\n<li>\n<strong>Scarify the seed.</strong> A hot-water soak improves and evens out germination of hard seed.</li",
+   "note": false,
+   "rule": "s5-g-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cover-crop-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "A hot-water soak improves and evens out germination of hard seed."
+   ],
+   "n": 1,
+   "near": "stablish Calopogonium mucunoides</h2>\n<ol>\n<li>\n<strong>Soak the seed.</strong> A hot-water soak improves and evens out germination of hard seed.</li>\n<li>\n<strong>Sow in drills or in holes.</strong> Broadcasting does not gua",
+   "note": false,
+   "rule": "s5-g-b-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cover-crop-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Gores kulit biji"
+   ],
+   "n": 1,
+   "near": "\"color:#0f4c3a;\">Cara menubuhkan Calopogonium mucunoides</h2>\n<ol>\n<li>\n<strong>Gores kulit biji.</strong> Rendaman air panas meningkatkan dan menyeragamkan percambahan biji be",
+   "note": false,
+   "rule": "s5-g-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cover-crop-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rendaman air panas meningkatkan dan menyeragamkan percambahan biji benih yang keras."
+   ],
+   "n": 1,
+   "near": "hkan Calopogonium mucunoides</h2>\n<ol>\n<li>\n<strong>Rendam biji benih.</strong> Rendaman air panas meningkatkan dan menyeragamkan percambahan biji benih yang keras.</li>\n<li>\n<strong>Semai dalam alur atau lubang.</strong> Menabur benih tidak me",
+   "note": false,
+   "rule": "s5-g-b-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cover-crop-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Lakukan skarifikasi benih"
+   ],
+   "n": 1,
+   "near": "le=\"color:#0f4c3a;\">Cara menanam Calopogonium mucunoides</h2>\n<ol>\n<li>\n<strong>Lakukan skarifikasi benih.</strong> Perendaman dalam air panas meningkatkan dan menyeragamkan perkecambah",
+   "note": false,
+   "rule": "s5-g-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cover-crop-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Perendaman dalam air panas meningkatkan dan menyeragamkan perkecambahan benih yang keras."
+   ],
+   "n": 1,
+   "near": "a menanam Calopogonium mucunoides</h2>\n<ol>\n<li>\n<strong>Rendam benih.</strong> Perendaman dalam air panas meningkatkan dan menyeragamkan perkecambahan benih yang keras.</li>\n<li>\n<strong>Tanam dalam alur atau lubang tanam.</strong> Menebar benih ti",
+   "note": false,
+   "rule": "s5-g-b-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cover-crop-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Escarifique la semilla"
+   ],
+   "n": 1,
+   "near": "\"color:#0f4c3a;\">Cómo establecer Calopogonium mucunoides</h2>\n<ol>\n<li>\n<strong>Escarifique la semilla.</strong> Un remojo en agua caliente mejora y uniformiza la germinación de la s",
+   "note": false,
+   "rule": "s5-g-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cover-crop-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Un remojo en agua caliente mejora y uniformiza la germinación de la semilla dura."
+   ],
+   "n": 1,
+   "near": "ecer Calopogonium mucunoides</h2>\n<ol>\n<li>\n<strong>Remoje la semilla.</strong> Un remojo en agua caliente mejora y uniformiza la germinación de la semilla dura.</li>\n<li>\n<strong>Siembre en surcos o en hoyos.</strong> La siembra al voleo no",
+   "note": false,
+   "rule": "s5-g-b-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Scarify the seed"
+   ],
+   "n": 1,
+   "near": "\"color:#0f4c3a;\">How to establish Calopogonium caeruleum</h2>\n<ol>\n<li>\n<strong>Scarify the seed.</strong> A hot-water soak improves germination of hard seed.</li>\n<li>\n<strong",
+   "note": false,
+   "rule": "s5-g-a-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "A hot-water soak improves germination of hard seed."
+   ],
+   "n": 1,
+   "near": "establish Calopogonium caeruleum</h2>\n<ol>\n<li>\n<strong>Soak the seed.</strong> A hot-water soak improves germination of hard seed.</li>\n<li>\n<strong>Sow in drills or in holes.</strong> Broadcasting does not gua",
+   "note": false,
+   "rule": "s5-g-b-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Gores kulit biji"
+   ],
+   "n": 1,
+   "near": "=\"color:#0f4c3a;\">Cara menubuhkan Calopogonium caeruleum</h2>\n<ol>\n<li>\n<strong>Gores kulit biji.</strong> Rendaman air panas meningkatkan percambahan biji benih yang keras.</l",
+   "note": false,
+   "rule": "s5-g-a-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Rendaman air panas meningkatkan percambahan biji benih yang keras."
+   ],
+   "n": 1,
+   "near": "uhkan Calopogonium caeruleum</h2>\n<ol>\n<li>\n<strong>Rendam biji benih.</strong> Rendaman air panas meningkatkan percambahan biji benih yang keras.</li>\n<li>\n<strong>Tanam dalam alur atau lubang.</strong> Menabur benih tidak me",
+   "note": false,
+   "rule": "s5-g-b-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Lakukan skarifikasi benih"
+   ],
+   "n": 1,
+   "near": "yle=\"color:#0f4c3a;\">Cara menanam Calopogonium caeruleum</h2>\n<ol>\n<li>\n<strong>Lakukan skarifikasi benih.</strong> Perendaman dalam air panas meningkatkan perkecambahan benih yang kera",
+   "note": false,
+   "rule": "s5-g-a-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Perendaman dalam air panas meningkatkan perkecambahan benih yang keras."
+   ],
+   "n": 1,
+   "near": "ra menanam Calopogonium caeruleum</h2>\n<ol>\n<li>\n<strong>Rendam benih.</strong> Perendaman dalam air panas meningkatkan perkecambahan benih yang keras.</li>\n<li>\n<strong>Tanam dalam alur atau lubang tanam.</strong> Menebar benih ti",
+   "note": false,
+   "rule": "s5-g-b-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Escarifique la semilla"
+   ],
+   "n": 1,
+   "near": "=\"color:#0f4c3a;\">Cómo establecer Calopogonium caeruleum</h2>\n<ol>\n<li>\n<strong>Escarifique la semilla.</strong> Un remojo en agua caliente mejora la germinación de la semilla dura.<",
+   "note": false,
+   "rule": "s5-g-a-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Un remojo en agua caliente mejora la germinación de la semilla dura."
+   ],
+   "n": 1,
+   "near": "lecer Calopogonium caeruleum</h2>\n<ol>\n<li>\n<strong>Remoje la semilla.</strong> Un remojo en agua caliente mejora la germinación de la semilla dura.</li>\n<li>\n<strong>Siembre en surcos o en hoyos.</strong> La siembra al voleo no",
+   "note": false,
+   "rule": "s5-g-b-es",
+   "type": "page"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "s5-g-a-en | en | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "s5-g-a-es | es | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "s5-g-a-id | id | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "s5-g-a-ms | ms | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "s5-g-b-en | en | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "s5-g-b-es | es | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "s5-g-b-id | id | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "s5-g-b-ms | ms | page | change": {
+   "matches": 2,
+   "records": 2
+  }
+ }
+}
