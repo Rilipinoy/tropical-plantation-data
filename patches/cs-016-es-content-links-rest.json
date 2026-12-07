@@ -1,6 +1,6 @@
 {
  "store": "chemiseed",
- "active": true,
+ "active": false,
  "apply": true,
  "languages": [
   "es"
@@ -31,5 +31,5 @@
    "find": "href=\"(?:https://chemiseed\\.com)?/(?:pages|products|collections)/(?!all[\"?#])[a-z0-9-]+"
   }
  ],
- "status": "Apply, 7 Dec 2026: three Spanish links left after cs-015."
+ "status": "Applied on Chemiseed (es) on 7 Dec 2026: 3 links, no Spanish content link left with an English address; switched off."
 }
