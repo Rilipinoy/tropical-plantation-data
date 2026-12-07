@@ -1,0 +1,74 @@
+{
+ "check": [],
+ "errors": [],
+ "left_after": [],
+ "mode": "applied",
+ "patch": "cs-016-es-content-links-rest",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "how-can-we-help",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/cover-crops-vietnam"
+   ],
+   "n": 1,
+   "near": "landia</a>: sistemas de caucho, palma de aceite y caña de azúcar</li>\n  <li>\n<a href=\"/pages/cover-crops-vietnam\" style=\"color:#1B5E20;font-weight:bold\">Vietnam</a>: sistemas de caucho, café, ",
+   "note": false,
+   "rule": "es-page-cover-crops-vietnam",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "how-can-we-help",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/event-meeting-request"
+   ],
+   "n": 1,
+   "near": "is, hojas de datos de seguridad o documentación de importación.</span>\n</a>\n\n<a href=\"/pages/event-meeting-request\" style=\"display:block;padding:20px 24px;background:#065F46;color:#fff;text-deco",
+   "note": false,
+   "rule": "es-page-event-meeting-request",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "how-can-we-help",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/institutional-buyer-intake"
+   ],
+   "n": 1,
+   "near": "evender los productos de Chemiseed en su región? Comience aquí.</span>\n</a>\n\n<a href=\"/pages/institutional-buyer-intake\" style=\"display:block;padding:20px 24px;background:#4E342E;color:#fff;text-deco",
+   "note": false,
+   "rule": "es-page-institutional-buyer-intake",
+   "type": "page"
+  }
+ ],
+ "saved": 1,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "es-page-cover-crops-vietnam | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "es-page-event-meeting-request | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "es-page-institutional-buyer-intake | es | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
