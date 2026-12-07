@@ -1,0 +1,16 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": ["ms", "id", "es"],
+ "rules": [
+  {"id": "alt-humic-en", "locale": "en", "types": ["article"], "find": "<img(?![^>]*\\balt=)([^>]*ChatGPT_Image_Jun_30_2025_02_06_58_PM\\.png[^>]*)>", "put": "<img alt=\"How humic substances bind nutrients in the soil\"\\g<1>>"},
+  {"id": "alt-humic-ms", "locale": "ms", "types": ["article"], "find": "<img(?![^>]*\\balt=)([^>]*ChatGPT_Image_Jun_30_2025_02_06_58_PM\\.png[^>]*)>", "put": "<img alt=\"Cara bahan humik mengikat nutrien dalam tanah\"\\g<1>>"},
+  {"id": "alt-humic-id", "locale": "id", "types": ["article"], "find": "<img(?![^>]*\\balt=)([^>]*ChatGPT_Image_Jun_30_2025_02_06_58_PM\\.png[^>]*)>", "put": "<img alt=\"Cara zat humat mengikat hara di dalam tanah\"\\g<1>>"},
+  {"id": "alt-humic-es", "locale": "es", "types": ["article"], "find": "<img(?![^>]*\\balt=)([^>]*ChatGPT_Image_Jun_30_2025_02_06_58_PM\\.png[^>]*)>", "put": "<img alt=\"Cómo las sustancias húmicas retienen nutrientes en el suelo\"\\g<1>>"},
+  {"id": "img-width-whatsapp", "locale": "*", "types": ["article"], "find": "(WhatsApp_Image_2025-06-25_at_22\\.41\\.10\\.png\\?v=1753408839)(?!&)", "put": "\\g<1>&amp;width=1200"},
+  {"id": "note-img-no-alt", "locale": "*", "note": true, "find": "<img(?![^>]*\\balt=)[^>]*>"},
+  {"id": "note-es-internal-links", "locale": "es", "note": true, "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/(?:pages|products|collections)/[a-z0-9-]+"}
+ ],
+ "status": "Dry run, 7 Dec 2026: Ahrefs crawl of 1 Dec (missing alt, large image) and a survey of internal links in Spanish content."
+}
