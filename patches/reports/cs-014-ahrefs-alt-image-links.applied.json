@@ -1,0 +1,164 @@
+{
+ "check": [],
+ "errors": [],
+ "left_after": [],
+ "mode": "applied",
+ "patch": "cs-014-ahrefs-alt-image-links",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "from-bare-to-bountiful-the-cover-crop-chemiseed",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "WhatsApp_Image_2025-06-25_at_22.41.10.png?v=1753408839"
+   ],
+   "n": 1,
+   "near": ";\" alt=\"Cover crop\" src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/WhatsApp_Image_2025-06-25_at_22.41.10.png?v=1753408839\">\n<p><i><b>Cover crops are plants that are planted to cover the soil</b></i></p",
+   "note": false,
+   "rule": "img-width-whatsapp",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "from-bare-to-bountiful-the-cover-crop-chemiseed",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "WhatsApp_Image_2025-06-25_at_22.41.10.png?v=1753408839"
+   ],
+   "n": 1,
+   "near": ";\" alt=\"Cover crop\" src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/WhatsApp_Image_2025-06-25_at_22.41.10.png?v=1753408839\">\n<p><i><b>Tanaman penutup bumi adalah tumbuhan yang ditanam untuk menutupi tan",
+   "note": false,
+   "rule": "img-width-whatsapp",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "from-bare-to-bountiful-the-cover-crop-chemiseed",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "WhatsApp_Image_2025-06-25_at_22.41.10.png?v=1753408839"
+   ],
+   "n": 1,
+   "near": ";\" alt=\"Cover crop\" src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/WhatsApp_Image_2025-06-25_at_22.41.10.png?v=1753408839\">\n<p><i><b>Tanaman penutup tanah adalah tanaman yang ditanam untuk menutupi tan",
+   "note": false,
+   "rule": "img-width-whatsapp",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "from-bare-to-bountiful-the-cover-crop-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "WhatsApp_Image_2025-06-25_at_22.41.10.png?v=1753408839"
+   ],
+   "n": 1,
+   "near": "ltivo de cobertura\" src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/WhatsApp_Image_2025-06-25_at_22.41.10.png?v=1753408839\">\n<p><i><b>Los cultivos de cobertura son plantas que se siembran para cubrir el",
+   "note": false,
+   "rule": "img-width-whatsapp",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<img src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/ChatGPT_Image_Jun_30_2025"
+   ],
+   "n": 1,
+   "near": "iliser programme; it does not replace it.</p>\n<div style=\"text-align: center;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/ChatGPT_Image_Jun_30_2025_02_06_58_PM.png?v=1752650165\" style=\"max-width: 100%; height: auto;\">\n<p><b><i>How humic substances bind nutrients in the soil</i></b></p>\n</div>\n<h4",
+   "note": false,
+   "rule": "alt-humic-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<img src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/ChatGPT_Image_Jun_30_2025"
+   ],
+   "n": 1,
+   "near": "gram baja anda; ia tidak menggantikannya.</p>\n<div style=\"text-align: center;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/ChatGPT_Image_Jun_30_2025_02_06_58_PM.png?v=1752650165\" style=\"max-width: 100%; height: auto;\">\n<p><b><i>Bagaimana bahan humik mengikat nutrien di dalam tanah</i></b></p>\n</di",
+   "note": false,
+   "rule": "alt-humic-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<img src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/ChatGPT_Image_Jun_30_2025"
+   ],
+   "n": 1,
+   "near": "am pemupukan Anda; bukan menggantikannya.</p>\n<div style=\"text-align: center;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/ChatGPT_Image_Jun_30_2025_02_06_58_PM.png?v=1752650165\" style=\"max-width: 100%; height: auto;\">\n<p><b><i>Cara zat humat mengikat unsur hara di dalam tanah</i></b></p>\n</div>\n<",
+   "note": false,
+   "rule": "alt-humic-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<img src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/ChatGPT_Image_Jun_30_2025"
+   ],
+   "n": 1,
+   "near": "ograma de fertilización; no lo sustituye.</p>\n<div style=\"text-align: center;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/ChatGPT_Image_Jun_30_2025_02_06_58_PM.png?v=1752650165\" style=\"max-width: 100%; height: auto;\">\n<p><b><i>Cómo las sustancias húmicas ligan los nutrientes en el suelo</i></b></",
+   "note": false,
+   "rule": "alt-humic-es",
+   "type": "article"
+  }
+ ],
+ "saved": 8,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "alt-humic-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "alt-humic-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "alt-humic-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "alt-humic-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "img-width-whatsapp | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "img-width-whatsapp | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "img-width-whatsapp | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "img-width-whatsapp | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
