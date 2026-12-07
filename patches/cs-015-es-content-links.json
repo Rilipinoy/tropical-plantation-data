@@ -1,6 +1,6 @@
 {
  "store": "chemiseed",
- "active": true,
+ "active": false,
  "apply": true,
  "languages": [
   "es"
@@ -649,5 +649,5 @@
    "find": "href=\"(?:https://chemiseed\\.com)?/(?:pages|products|collections)/(?!all[\"?#])[a-z0-9-]+"
   }
  ],
- "status": "Apply, 7 Dec 2026: links inside Spanish content point at the Spanish addresses (Ahrefs: page has links to redirect). Map read from the live site, patches/cs-es-handle-map.txt."
+ "status": "Applied on Chemiseed (es) on 7 Dec 2026: 234 records, 1,926 links; switched off."
 }

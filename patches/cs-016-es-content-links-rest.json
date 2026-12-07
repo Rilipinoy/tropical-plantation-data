@@ -1,0 +1,35 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": true,
+ "languages": [
+  "es"
+ ],
+ "rules": [
+  {
+   "id": "es-page-cover-crops-vietnam",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-vietnam(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-de-cobertura-vietnam"
+  },
+  {
+   "id": "es-page-event-meeting-request",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/event\\-meeting\\-request(?=[\"?#])",
+   "put": "href=\"/es/pages/solicitud-reunion-evento"
+  },
+  {
+   "id": "es-page-institutional-buyer-intake",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/institutional\\-buyer\\-intake(?=[\"?#])",
+   "put": "href=\"/es/pages/formulario-compradores-institucionales"
+  },
+  {
+   "id": "note-es-left",
+   "locale": "es",
+   "note": true,
+   "find": "href=\"(?:https://chemiseed\\.com)?/(?:pages|products|collections)/(?!all[\"?#])[a-z0-9-]+"
+  }
+ ],
+ "status": "Apply, 7 Dec 2026: three Spanish links left after cs-015."
+}
