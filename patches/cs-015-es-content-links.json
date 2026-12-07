@@ -1,7 +1,7 @@
 {
  "store": "chemiseed",
  "active": true,
- "apply": false,
+ "apply": true,
  "languages": [
   "es"
  ],
@@ -565,11 +565,89 @@
    "put": "href=\"/es/products/acondicionador-de-suelo-soilboost-ea-1kg"
   },
   {
+   "id": "es-page-soil-health-tropical-plantations-guide",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/soil\\-health\\-tropical\\-plantations\\-guide(?=[\"?#])",
+   "put": "href=\"/es/pages/guia-salud-del-suelo-plantaciones-tropicales"
+  },
+  {
+   "id": "es-page-government-cover-crop-supply-indonesia",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/government\\-cover\\-crop\\-supply\\-indonesia(?=[\"?#])",
+   "put": "href=\"/es/pages/suministro-gubernamental-cultivos-cobertura-indonesia"
+  },
+  {
+   "id": "es-page-humic-acid-vs-biofertiliser",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/humic\\-acid\\-vs\\-biofertiliser(?=[\"?#])",
+   "put": "href=\"/es/pages/acido-humico-frente-a-biofertilizante"
+  },
+  {
+   "id": "es-page-cover-crops-laos",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-laos(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-de-cobertura-laos"
+  },
+  {
+   "id": "es-page-cover-crops-mena",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-mena(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-de-cobertura-mena"
+  },
+  {
+   "id": "es-page-cover-crops-myanmar",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-myanmar(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-de-cobertura-myanmar"
+  },
+  {
+   "id": "es-page-cover-crops-png",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-png(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-de-cobertura-papua-nueva-guinea"
+  },
+  {
+   "id": "es-page-cover-crops-singapore",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-singapore(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-de-cobertura-singapur"
+  },
+  {
+   "id": "es-page-cover-crops-sri-lanka",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-sri\\-lanka(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-de-cobertura-sri-lanka"
+  },
+  {
+   "id": "es-page-cover-crops-taiwan",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-taiwan(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-de-cobertura-taiwan"
+  },
+  {
+   "id": "es-page-cover-crops-thailand",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-thailand(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-de-cobertura-tailandia"
+  },
+  {
+   "id": "es-page-climate-suitability",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/climate\\-suitability(?=[\"?#])",
+   "put": "href=\"/es/pages/calculadora-idoneidad-climatica"
+  },
+  {
+   "id": "es-page-request-availability",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/request\\-availability(?=[\"?#])",
+   "put": "href=\"/es/pages/solicitar-disponibilidad"
+  },
+  {
    "id": "note-es-left",
    "locale": "es",
    "note": true,
    "find": "href=\"(?:https://chemiseed\\.com)?/(?:pages|products|collections)/(?!all[\"?#])[a-z0-9-]+"
   }
  ],
- "status": "Dry run, 7 Dec 2026: links inside Spanish content point at the Spanish addresses (Ahrefs: page has links to redirect). Map read from the live site, patches/cs-es-handle-map.txt."
+ "status": "Apply, 7 Dec 2026: links inside Spanish content point at the Spanish addresses (Ahrefs: page has links to redirect). Map read from the live site, patches/cs-es-handle-map.txt."
 }
