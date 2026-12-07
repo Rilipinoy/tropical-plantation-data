@@ -1,0 +1,17 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "es"
+ ],
+ "rules": [
+  {
+   "id": "note-es-blog-links",
+   "locale": "es",
+   "note": true,
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/blogs/[a-z0-9-]+/[a-z0-9-]+"
+  }
+ ],
+ "status": "Dry run, 7 Dec 2026: survey of blog article links inside Spanish content."
+}
