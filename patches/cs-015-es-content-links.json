@@ -1,0 +1,575 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "es"
+ ],
+ "rules": [
+  {
+   "id": "es-coll-cover-crop-seeds",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/collections/cover\\-crop\\-seeds(?=[\"?#])",
+   "put": "href=\"/es/collections/semillas-de-cultivos-de-cobertura"
+  },
+  {
+   "id": "es-coll-slope-protection",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/collections/slope\\-protection(?=[\"?#])",
+   "put": "href=\"/es/collections/proteccion-de-taludes"
+  },
+  {
+   "id": "es-coll-soil-conditioners",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/collections/soil\\-conditioners(?=[\"?#])",
+   "put": "href=\"/es/collections/acondicionadores-de-suelo"
+  },
+  {
+   "id": "es-coll-vegetable-seeds",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/collections/vegetable\\-seeds(?=[\"?#])",
+   "put": "href=\"/es/collections/semillas-de-hortalizas"
+  },
+  {
+   "id": "es-page-advanced-cover-crop-calculator",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/advanced\\-cover\\-crop\\-calculator(?=[\"?#])",
+   "put": "href=\"/es/pages/calculadora-avanzada-cultivos-de-cobertura"
+  },
+  {
+   "id": "es-page-become-a-distributor",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/become\\-a\\-distributor(?=[\"?#])",
+   "put": "href=\"/es/pages/conviertase-en-distribuidor"
+  },
+  {
+   "id": "es-page-best-cover-crop-for-oil-palm",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/best\\-cover\\-crop\\-for\\-oil\\-palm(?=[\"?#])",
+   "put": "href=\"/es/pages/mejor-cultivo-de-cobertura-para-palma-de-aceite"
+  },
+  {
+   "id": "es-page-best-cover-crop-for-rubber",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/best\\-cover\\-crop\\-for\\-rubber(?=[\"?#])",
+   "put": "href=\"/es/pages/mejor-cultivo-de-cobertura-para-caucho"
+  },
+  {
+   "id": "es-page-calopogonium-caeruleum-cover-crop-guide",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/calopogonium\\-caeruleum\\-cover\\-crop\\-guide(?=[\"?#])",
+   "put": "href=\"/es/pages/guia-cultivo-de-cobertura-calopogonium-caeruleum"
+  },
+  {
+   "id": "es-page-calopogonium-mucunoides-cover-crop-guide",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/calopogonium\\-mucunoides\\-cover\\-crop\\-guide(?=[\"?#])",
+   "put": "href=\"/es/pages/guia-cultivo-de-cobertura-calopogonium-mucunoides"
+  },
+  {
+   "id": "es-page-careers",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/careers(?=[\"?#])",
+   "put": "href=\"/es/pages/empleo"
+  },
+  {
+   "id": "es-page-centrosema-pubescens-cover-crop-guide",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/centrosema\\-pubescens\\-cover\\-crop\\-guide(?=[\"?#])",
+   "put": "href=\"/es/pages/guia-cultivo-de-cobertura-centrosema-pubescens"
+  },
+  {
+   "id": "es-page-climate-suitability-calculator",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/climate\\-suitability\\-calculator(?=[\"?#])",
+   "put": "href=\"/es/pages/calculadora-idoneidad-climatica"
+  },
+  {
+   "id": "es-page-comprehensive-faq-about-chemiseed-cover-",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/comprehensive\\-faq\\-about\\-chemiseed\\-cover\\-crops\\-growth\\-soil\\-sustainability\\-more(?=[\"?#])",
+   "put": "href=\"/es/pages/preguntas-frecuentes-cultivos-de-cobertura-y-suelo"
+  },
+  {
+   "id": "es-page-consultation-request",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/consultation\\-request(?=[\"?#])",
+   "put": "href=\"/es/pages/solicitud-de-consulta"
+  },
+  {
+   "id": "es-page-contact-us",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/contact\\-us(?=[\"?#])",
+   "put": "href=\"/es/pages/contacto"
+  },
+  {
+   "id": "es-page-cover-crop-comparison-pj-cm-cp-mb",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crop\\-comparison\\-pj\\-cm\\-cp\\-mb(?=[\"?#])",
+   "put": "href=\"/es/pages/comparacion-cultivos-cobertura-pj-cm-cp-mb"
+  },
+  {
+   "id": "es-page-cover-crop-seeds-supplier-southeast-asia",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crop\\-seeds\\-supplier\\-southeast\\-asia(?=[\"?#])",
+   "put": "href=\"/es/pages/proveedor-semillas-cultivos-cobertura-sudeste-asiatico"
+  },
+  {
+   "id": "es-page-cover-crops-africa",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-africa(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-de-cobertura-africa"
+  },
+  {
+   "id": "es-page-cover-crops-brunei",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-brunei(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-de-cobertura-brunei"
+  },
+  {
+   "id": "es-page-cover-crops-cambodia",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-cambodia(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-de-cobertura-camboya"
+  },
+  {
+   "id": "es-page-cover-crops-central-america-oil-palm",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-central\\-america\\-oil\\-palm(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-cobertura-palma-aceite-centroamerica"
+  },
+  {
+   "id": "es-page-cover-crops-cocoa-west-africa",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-cocoa\\-west\\-africa(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-cobertura-cacao-africa-occidental"
+  },
+  {
+   "id": "es-page-cover-crops-colombia-oil-palm",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-colombia\\-oil\\-palm(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-cobertura-palma-aceite-colombia"
+  },
+  {
+   "id": "es-page-cover-crops-erosion-control-tropical-pla",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-erosion\\-control\\-tropical\\-plantations(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-de-cobertura-control-erosion-plantaciones-tropicales"
+  },
+  {
+   "id": "es-page-cover-crops-green-manure-brazil",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-green\\-manure\\-brazil(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-cobertura-abono-verde-brasil"
+  },
+  {
+   "id": "es-page-cover-crops-guide",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-guide(?=[\"?#])",
+   "put": "href=\"/es/pages/guia-cultivos-de-cobertura"
+  },
+  {
+   "id": "es-page-cover-crops-india",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-india(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-de-cobertura-india"
+  },
+  {
+   "id": "es-page-cover-crops-indonesian-oil-palm",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-indonesian\\-oil\\-palm(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-de-cobertura-palma-de-aceite-indonesia"
+  },
+  {
+   "id": "es-page-cover-crops-indonesian-rubber",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-indonesian\\-rubber(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-de-cobertura-caucho-indonesia"
+  },
+  {
+   "id": "es-page-cover-crops-indonesian-smallholders",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-indonesian\\-smallholders(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-cobertura-pequenos-productores-indonesia"
+  },
+  {
+   "id": "es-page-cover-crops-kalimantan-oil-palm",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-kalimantan\\-oil\\-palm(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-de-cobertura-palma-de-aceite-kalimantan"
+  },
+  {
+   "id": "es-page-cover-crops-latin-america-oil-palm",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-latin\\-america\\-oil\\-palm(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-cobertura-palma-aceite-america-latina"
+  },
+  {
+   "id": "es-page-cover-crops-nigeria-oil-palm",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-nigeria\\-oil\\-palm(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-cobertura-palma-aceite-nigeria"
+  },
+  {
+   "id": "es-page-cover-crops-oil-palm-replanting-indonesi",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-oil\\-palm\\-replanting\\-indonesia(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-cobertura-renovacion-palma-aceite-indonesia"
+  },
+  {
+   "id": "es-page-cover-crops-oil-palm-replanting-malaysia",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-oil\\-palm\\-replanting\\-malaysia(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-cobertura-renovacion-palma-aceite-malasia"
+  },
+  {
+   "id": "es-page-cover-crops-sabah-oil-palm",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-sabah\\-oil\\-palm(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-de-cobertura-palma-de-aceite-sabah"
+  },
+  {
+   "id": "es-page-cover-crops-sarawak-oil-palm",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-sarawak\\-oil\\-palm(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-de-cobertura-palma-de-aceite-sarawak"
+  },
+  {
+   "id": "es-page-cover-crops-sumatra-oil-palm",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-sumatra\\-oil\\-palm(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-de-cobertura-palma-de-aceite-sumatra"
+  },
+  {
+   "id": "es-page-cover-crops-weed-suppression-tropical-pl",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-weed\\-suppression\\-tropical\\-plantations(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-de-cobertura-supresion-malezas-plantaciones-tropicales"
+  },
+  {
+   "id": "es-page-cover-crops-west-africa-oil-palm",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-west\\-africa\\-oil\\-palm(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-cobertura-palma-aceite-africa-occidental"
+  },
+  {
+   "id": "es-page-distributor-application",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/distributor\\-application(?=[\"?#])",
+   "put": "href=\"/es/pages/solicitud-de-distribuidor"
+  },
+  {
+   "id": "es-page-distributor-soilboost-indonesia",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/distributor\\-soilboost\\-indonesia(?=[\"?#])",
+   "put": "href=\"/es/pages/distribuidor-soilboost-indonesia"
+  },
+  {
+   "id": "es-page-document-center",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/document\\-center(?=[\"?#])",
+   "put": "href=\"/es/pages/centro-de-documentos"
+  },
+  {
+   "id": "es-page-e-catalogue",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/e\\-catalogue(?=[\"?#])",
+   "put": "href=\"/es/pages/catalogo-electronico"
+  },
+  {
+   "id": "es-page-evidence-hub",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/evidence\\-hub(?=[\"?#])",
+   "put": "href=\"/es/pages/centro-de-evidencia"
+  },
+  {
+   "id": "es-page-government-b2g-cover-crop-supply",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/government\\-b2g\\-cover\\-crop\\-supply(?=[\"?#])",
+   "put": "href=\"/es/pages/suministro-cultivos-cobertura-gobierno-b2g"
+  },
+  {
+   "id": "es-page-green-manure-guide",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/green\\-manure\\-guide(?=[\"?#])",
+   "put": "href=\"/es/pages/guia-abono-verde"
+  },
+  {
+   "id": "es-page-how-can-we-help",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/how\\-can\\-we\\-help(?=[\"?#])",
+   "put": "href=\"/es/pages/como-podemos-ayudarle"
+  },
+  {
+   "id": "es-page-how-to-order-from-indonesia",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/how\\-to\\-order\\-from\\-indonesia(?=[\"?#])",
+   "put": "href=\"/es/pages/como-pedir-desde-indonesia"
+  },
+  {
+   "id": "es-page-humic-acid-for-plantations",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/humic\\-acid\\-for\\-plantations(?=[\"?#])",
+   "put": "href=\"/es/pages/acido-humico-para-plantaciones"
+  },
+  {
+   "id": "es-page-humic-acid-for-soil-guide",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/humic\\-acid\\-for\\-soil\\-guide(?=[\"?#])",
+   "put": "href=\"/es/pages/guia-acido-humico-para-el-suelo"
+  },
+  {
+   "id": "es-page-leonardite-humic-acid-soil-conditioner",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/leonardite\\-humic\\-acid\\-soil\\-conditioner(?=[\"?#])",
+   "put": "href=\"/es/pages/acondicionador-suelo-acido-humico-leonardita"
+  },
+  {
+   "id": "es-page-mucuna-bracteata-cover-crop-guide",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/mucuna\\-bracteata\\-cover\\-crop\\-guide(?=[\"?#])",
+   "put": "href=\"/es/pages/guia-cultivo-de-cobertura-mucuna-bracteata"
+  },
+  {
+   "id": "es-page-nitrogen-fixation-calculator",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/nitrogen\\-fixation\\-calculator(?=[\"?#])",
+   "put": "href=\"/es/pages/calculadora-fijacion-de-nitrogeno"
+  },
+  {
+   "id": "es-page-our-team",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/our\\-team(?=[\"?#])",
+   "put": "href=\"/es/pages/nuestro-equipo"
+  },
+  {
+   "id": "es-page-plantation-buyer-cover-crop-seeds",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/plantation\\-buyer\\-cover\\-crop\\-seeds(?=[\"?#])",
+   "put": "href=\"/es/pages/semillas-cultivos-cobertura-para-plantaciones"
+  },
+  {
+   "id": "es-page-potassium-for-oil-palm",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/potassium\\-for\\-oil\\-palm(?=[\"?#])",
+   "put": "href=\"/es/pages/potasio-para-palma-de-aceite"
+  },
+  {
+   "id": "es-page-privacy-policy",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/privacy\\-policy(?=[\"?#])",
+   "put": "href=\"/es/pages/politica-de-privacidad"
+  },
+  {
+   "id": "es-page-pueraria-javanica-tropical-plantations-g",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/pueraria\\-javanica\\-tropical\\-plantations\\-guide(?=[\"?#])",
+   "put": "href=\"/es/pages/guia-pueraria-javanica-plantaciones-tropicales"
+  },
+  {
+   "id": "es-page-pueraria-javanica-vs-mucuna-bracteata-co",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/pueraria\\-javanica\\-vs\\-mucuna\\-bracteata\\-comparison(?=[\"?#])",
+   "put": "href=\"/es/pages/comparacion-pueraria-javanica-vs-mucuna-bracteata"
+  },
+  {
+   "id": "es-page-rhinoceros-beetle-pheromone-trap-rb-lure",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/rhinoceros\\-beetle\\-pheromone\\-trap\\-rb\\-lure(?=[\"?#])",
+   "put": "href=\"/es/pages/trampa-feromona-escarabajo-rinoceronte-rb-lure"
+  },
+  {
+   "id": "es-page-sample-request",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/sample\\-request(?=[\"?#])",
+   "put": "href=\"/es/pages/solicitud-de-muestra"
+  },
+  {
+   "id": "es-page-soil-enhancer-vs-fertilizer-difference",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/soil\\-enhancer\\-vs\\-fertilizer\\-difference(?=[\"?#])",
+   "put": "href=\"/es/pages/mejorador-de-suelo-vs-fertilizante-diferencia"
+  },
+  {
+   "id": "es-page-soil-erosion-calculator",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/soil\\-erosion\\-calculator(?=[\"?#])",
+   "put": "href=\"/es/pages/calculadora-erosion-del-suelo"
+  },
+  {
+   "id": "es-page-soilboost-distributor-borneo",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/soilboost\\-distributor\\-borneo(?=[\"?#])",
+   "put": "href=\"/es/pages/distribuidor-soilboost-borneo"
+  },
+  {
+   "id": "es-page-soilboost-ea-application-rate-calculator",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/soilboost\\-ea\\-application\\-rate\\-calculator(?=[\"?#])",
+   "put": "href=\"/es/pages/calculadora-dosis-aplicacion-soilboost-ea"
+  },
+  {
+   "id": "es-page-soilboost-ea-banana-field-trial-fpa-3227",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/soilboost\\-ea\\-banana\\-field\\-trial\\-fpa\\-3227(?=[\"?#])",
+   "put": "href=\"/es/pages/ensayo-campo-soilboost-ea-banano-fpa-3227"
+  },
+  {
+   "id": "es-page-soilboost-ea-durian-fruit-trees-guide",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/soilboost\\-ea\\-durian\\-fruit\\-trees\\-guide(?=[\"?#])",
+   "put": "href=\"/es/pages/guia-soilboost-ea-durian-arboles-frutales"
+  },
+  {
+   "id": "es-page-soilboost-ea-field-observations",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/soilboost\\-ea\\-field\\-observations(?=[\"?#])",
+   "put": "href=\"/es/pages/observaciones-de-campo-soilboost-ea"
+  },
+  {
+   "id": "es-page-soilboost-ea-vs-compost-humic-acid-compa",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/soilboost\\-ea\\-vs\\-compost\\-humic\\-acid\\-comparison(?=[\"?#])",
+   "put": "href=\"/es/pages/comparacion-soilboost-ea-vs-compost-acido-humico"
+  },
+  {
+   "id": "es-page-tools",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/tools(?=[\"?#])",
+   "put": "href=\"/es/pages/herramientas"
+  },
+  {
+   "id": "es-page-unit-converter",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/unit\\-converter(?=[\"?#])",
+   "put": "href=\"/es/pages/conversor-de-unidades"
+  },
+  {
+   "id": "es-page-events",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/events(?=[\"?#])",
+   "put": "href=\"/es/pages/eventos"
+  },
+  {
+   "id": "es-page-terms-of-service",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/terms\\-of\\-service(?=[\"?#])",
+   "put": "href=\"/es/pages/terminos-del-servicio"
+  },
+  {
+   "id": "es-page-cookie-policy",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cookie\\-policy(?=[\"?#])",
+   "put": "href=\"/es/pages/politica-de-cookies"
+  },
+  {
+   "id": "es-page-trust",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/trust(?=[\"?#])",
+   "put": "href=\"/es/pages/confianza"
+  },
+  {
+   "id": "es-page-about-us",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/about\\-us(?=[\"?#])",
+   "put": "href=\"/es/pages/sobre-nosotros"
+  },
+  {
+   "id": "es-page-knowledge-hub",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/knowledge\\-hub(?=[\"?#])",
+   "put": "href=\"/es/pages/centro-de-conocimiento"
+  },
+  {
+   "id": "es-page-cover-crops-malaysian-smallholders",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/pages/cover\\-crops\\-malaysian\\-smallholders(?=[\"?#])",
+   "put": "href=\"/es/pages/cultivos-cobertura-pequenos-productores-malasia"
+  },
+  {
+   "id": "es-prod-calopogonium-caeruleum-cc",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/products/calopogonium\\-caeruleum\\-cc(?=[\"?#])",
+   "put": "href=\"/es/products/semillas-calopogonium-caeruleum-cc"
+  },
+  {
+   "id": "es-prod-calopogonium-mucunoides-cm",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/products/calopogonium\\-mucunoides\\-cm(?=[\"?#])",
+   "put": "href=\"/es/products/semillas-calopogonium-mucunoides-cm"
+  },
+  {
+   "id": "es-prod-centrosema-pubescens-cp",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/products/centrosema\\-pubescens\\-cp(?=[\"?#])",
+   "put": "href=\"/es/products/semillas-centrosema-pubescens-cp"
+  },
+  {
+   "id": "es-prod-coconut-fibre-net",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/products/coconut\\-fibre\\-net(?=[\"?#])",
+   "put": "href=\"/es/products/red-fibra-de-coco"
+  },
+  {
+   "id": "es-prod-csb-organico-the-organic-fertilizer",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/products/csb\\-organico\\-the\\-organic\\-fertilizer(?=[\"?#])",
+   "put": "href=\"/es/products/csb-organico-fertilizante-organico"
+  },
+  {
+   "id": "es-prod-hyacinth-plus",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/products/hyacinth\\-plus(?=[\"?#])",
+   "put": "href=\"/es/products/hyacinth-plus-acondicionador-de-suelo-jacinto-de-agua"
+  },
+  {
+   "id": "es-prod-mucuna-bracteata-mb",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/products/mucuna\\-bracteata\\-mb(?=[\"?#])",
+   "put": "href=\"/es/products/semillas-mucuna-bracteata-mb"
+  },
+  {
+   "id": "es-prod-plant-boost",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/products/plant\\-boost(?=[\"?#])",
+   "put": "href=\"/es/products/acondicionador-de-suelo-soilboost-ea-25kg"
+  },
+  {
+   "id": "es-prod-pueraria-javanica-pj",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/products/pueraria\\-javanica\\-pj(?=[\"?#])",
+   "put": "href=\"/es/products/semillas-pueraria-javanica-pj"
+  },
+  {
+   "id": "es-prod-rootlife-the-organic-water-nutrient-rese",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/products/rootlife\\-the\\-organic\\-water\\-nutrient\\-reservoir\\-for\\-plants(?=[\"?#])",
+   "put": "href=\"/es/products/rootlife-reservorio-organico-de-agua-y-nutrientes-para-plantas"
+  },
+  {
+   "id": "es-prod-seed-activator",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/products/seed\\-activator(?=[\"?#])",
+   "put": "href=\"/es/products/seed-activator-activador-de-semillas"
+  },
+  {
+   "id": "es-prod-soil-conditioner-soilboost-ea-500g",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/products/soil\\-conditioner\\-soilboost\\-ea\\-500g(?=[\"?#])",
+   "put": "href=\"/es/products/acondicionador-de-suelo-soilboost-ea-500g"
+  },
+  {
+   "id": "es-prod-soilboost-ea-1kg",
+   "locale": "es",
+   "find": "href=\"(?:https://chemiseed\\.com)?(?:/es)?/products/soilboost\\-ea\\-1kg(?=[\"?#])",
+   "put": "href=\"/es/products/acondicionador-de-suelo-soilboost-ea-1kg"
+  },
+  {
+   "id": "note-es-left",
+   "locale": "es",
+   "note": true,
+   "find": "href=\"(?:https://chemiseed\\.com)?/(?:pages|products|collections)/(?!all[\"?#])[a-z0-9-]+"
+  }
+ ],
+ "status": "Dry run, 7 Dec 2026: links inside Spanish content point at the Spanish addresses (Ahrefs: page has links to redirect). Map read from the live site, patches/cs-es-handle-map.txt."
+}
