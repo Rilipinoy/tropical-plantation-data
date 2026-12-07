@@ -1,0 +1,405 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "patch": "cs-017-es-blog-links",
+ "rows": [
+  {
+   "action": "note",
+   "handle": "mucuna-bracteata-cover-crop-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/blogs/cover-crops-seeds/cover-crop-establishment-guide-from-planting-to-80-ground-c",
+    "href=\"/blogs/cover-crops-seeds/mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors",
+    "href=\"/blogs/cover-crops-seeds/mucuna-bracteata-mb-the-complete-plantation-guide",
+    "href=\"/blogs/cover-crops-seeds/pueraria-javanica-vs-mucuna-bracteata-which-cover-crop-suit"
+   ],
+   "n": 4,
+   "near": "n juntas.</p>\n<h2 style=\"color:#0f4c3a;\">Lecturas relacionadas</h2>\n<ul>\n<li><a href=\"/blogs/cover-crops-seeds/mucuna-bracteata-mb-the-complete-plantation-guide\">Mucuna bracteata (MB): la guía completa para plantaciones</a></li>\n<li><a href",
+   "note": true,
+   "rule": "note-es-blog-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/blogs/cover-crops-seeds/best-cover-crops-for-tropical-climates-in-malaysia-chemisee",
+    "href=\"/blogs/cover-crops-seeds/cover-crop-establishment-guide-from-planting-to-80-ground-c",
+    "href=\"/blogs/cover-crops-seeds/cover-crop-seed-buyers-guide-malaysian-plantations",
+    "href=\"/blogs/cover-crops-seeds/multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages",
+    "href=\"/blogs/cover-crops-seeds/soil-health-foundations-cover-crops-malaysian-plantations"
+   ],
+   "n": 5,
+   "near": "tentes.</div>\n<h2 style=\"color:#0f4c3a;\">Lecturas relacionadas</h2>\n<ul>\n<li><a href=\"/blogs/cover-crops-seeds/best-cover-crops-for-tropical-climates-in-malaysia-chemiseed\">Los mejores cultivos de cobertura para climas tropicales en Malasia</a></li>\n<",
+   "note": true,
+   "rule": "note-es-blog-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/blogs/cover-crops-seeds/best-cover-crops-for-tropical-climates-in-malaysia-chemisee",
+    "href=\"/blogs/cover-crops-seeds/how-to-choose-cover-crops-malaysian-estate",
+    "href=\"/blogs/cover-crops-seeds/multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages",
+    "href=\"/blogs/cover-crops-seeds/nitrogen-fixation-in-tropical-plantations-how-legume-cover-"
+   ],
+   "n": 4,
+   "near": "aeruleum.</p>\n<h2 style=\"color:#0f4c3a;\">Lecturas relacionadas</h2>\n<ul>\n<li><a href=\"/blogs/cover-crops-seeds/multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages\">Mezclas multiespecie de cultivos de cobertura: por qué la combinación supera a",
+   "note": true,
+   "rule": "note-es-blog-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "calopogonium-mucunoides-cover-crop-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/blogs/cover-crops-seeds/calopogonium-mucunoides-cm-erosion-control-for-young-oil-pa",
+    "href=\"/blogs/cover-crops-seeds/cover-crop-establishment-guide-from-planting-to-80-ground-c",
+    "href=\"/blogs/cover-crops-seeds/multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages"
+   ],
+   "n": 3,
+   "near": "go plazo.</p>\n<h2 style=\"color:#0f4c3a;\">Lecturas relacionadas</h2>\n<ul>\n<li><a href=\"/blogs/cover-crops-seeds/calopogonium-mucunoides-cm-erosion-control-for-young-oil-palm-blocks\">Calopogonium mucunoides (CM): control de la erosión en bloques jóvenes de palm",
+   "note": true,
+   "rule": "note-es-blog-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/blogs/cover-crops-seeds/best-cover-crops-for-tropical-climates-in-malaysia-chemisee",
+    "href=\"/blogs/cover-crops-seeds/how-to-choose-cover-crops-malaysian-estate",
+    "href=\"/blogs/cover-crops-seeds/multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages",
+    "href=\"/blogs/cover-crops-seeds/nitrogen-fixation-in-tropical-plantations-how-legume-cover-"
+   ],
+   "n": 4,
+   "near": " maduras.</p>\n<h2 style=\"color:#0f4c3a;\">Lecturas relacionadas</h2>\n<ul>\n<li><a href=\"/blogs/cover-crops-seeds/multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages\">Mezclas multiespecie de cultivos de cobertura: por qué combinar PJ, CM y CC su",
+   "note": true,
+   "rule": "note-es-blog-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-for-soil-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/blogs/cover-crops-seeds/how-humic-acid-works-in-agriculture-chemiseed",
+    "href=\"/blogs/cover-crops-seeds/how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+    "href=\"/blogs/cover-crops-seeds/humic-acid-soil-conditioners-for-degraded-plantation-soils",
+    "href=\"/blogs/cover-crops-seeds/maximize-soilboost-ea-application-tips-plantation-managers"
+   ],
+   "n": 4,
+   "near": "a\">Ácido húmico de leonardita: origen, composición y cómo actúa</a></li>\n<li><a href=\"/blogs/cover-crops-seeds/how-humic-acid-works-in-agriculture-chemiseed\">Cómo actúa el ácido húmico en la agricultura</a></li>\n<li><a href=\"/blogs/cove",
+   "note": true,
+   "rule": "note-es-blog-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "green-manure-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/blogs/cover-crops-seeds/green-manure-rice-nitrogen-hack-not-fertilizer",
+    "href=\"/blogs/cover-crops-seeds/nitrogen-fixation-in-tropical-plantations-how-legume-cover-",
+    "href=\"/blogs/cover-crops-seeds/reducing-urea-oil-palm",
+    "href=\"/blogs/cover-crops-seeds/the-role-of-leguminous-plants-nature-s-powerful-soil-fertil"
+   ],
+   "n": 4,
+   "near": "su sitio.</p>\n<h2 style=\"color:#0f4c3a;\">Lecturas relacionadas</h2>\n<ul>\n<li><a href=\"/blogs/cover-crops-seeds/green-manure-rice-nitrogen-hack-not-fertilizer\">Abono verde en arroz: el recurso de nitrógeno que no es fertilizante</a></li>\n",
+   "note": true,
+   "rule": "note-es-blog-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soil-health-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/blogs/cover-crops-seeds/how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+    "href=\"/blogs/cover-crops-seeds/organic-vs-chemical-fertilizers-research-based-guide-chemis",
+    "href=\"/blogs/cover-crops-seeds/soil-health-assessment-checklist-resource-guide-estate-mana",
+    "href=\"/blogs/cover-crops-seeds/soil-health-foundations-cover-crops-malaysian-plantations",
+    "href=\"/blogs/cover-crops-seeds/the-science-behind-soil-health-a-beginners-guide-chemiseed"
+   ],
+   "n": 5,
+   "near": "ganismos.</p>\n<h2 style=\"color:#0f4c3a;\">Lecturas relacionadas</h2>\n<ul>\n<li><a href=\"/blogs/cover-crops-seeds/the-science-behind-soil-health-a-beginners-guide-chemiseed\">La ciencia de la salud del suelo: guía para principiantes</a></li>\n<li><a href",
+   "note": true,
+   "rule": "note-es-blog-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "potassium-for-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/blogs/cover-crops-seeds/potassium-deficiency-oil-palm-malaysia-yield-smallholder"
+   ],
+   "n": 1,
+   "near": "iseed.com</a>\n</li>\n</ul>\n<h2>Páginas y productos relacionados</h2>\n<ul>\n<li><a href=\"/blogs/cover-crops-seeds/potassium-deficiency-oil-palm-malaysia-yield-smallholder\">Deficiencia de potasio en la palma de aceite: la brecha de rendimiento oculta ",
+   "note": true,
+   "rule": "note-es-blog-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-oil-palm-replanting-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/blogs/cover-crops-seeds/tspks-2-oil-palm-replanting-malaysia-grant"
+   ],
+   "n": 1,
+   "near": "r los antecedentes del programa, consulte nuestro artículo del blog sobre el <a href=\"/blogs/cover-crops-seeds/tspks-2-oil-palm-replanting-malaysia-grant\">apoyo a la renovación de palma de aceite en Malasia</a>. No administramos el p",
+   "note": true,
+   "rule": "note-es-blog-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "integrated-weed-management-using-leguminous-ground-cover-in-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/blogs/cover-crops-seeds/pueraria-javanica-vs-mucuna-bracteata-which-cover-crop-suit"
+   ],
+   "n": 1,
+   "near": "vo de cobertura para plantaciones de palma de aceite en Malasia</a></li>\n<li><a href=\"/blogs/cover-crops-seeds/pueraria-javanica-vs-mucuna-bracteata-which-cover-crop-suits-your-estate\">Pueraria javanica frente a Mucuna bracteata: ¿qué cultivo de cobertura es el a",
+   "note": true,
+   "rule": "note-es-blog-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"https://chemiseed.com/blogs/cover-crops-seeds/pueraria-javanica-vs-mucuna-bracteata-"
+   ],
+   "n": 1,
+   "near": " each species sown alone.</p>\n\n  <h3>Recursos relacionados</h3>\n  <ul>\n  <li><a href=\"https://chemiseed.com/blogs/cover-crops-seeds/pueraria-javanica-vs-mucuna-bracteata-which-cover-crop-suits-your-estate\">Pueraria javanica frente a Mucuna bracteata: ¿qué cultivo de cobertura es el a",
+   "note": true,
+   "rule": "note-es-blog-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "calopogonium-mucunoides-cm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/blogs/soil-health-sustainability-1/eudr-compliance-malaysia-traceability-2026",
+    "href=\"/blogs/soil-health-sustainability-1/mspo-ghg-reporting-fertiliser-programme-malaysia",
+    "href=\"/blogs/soil-health-sustainability-1/rspo-ish-2024-standard-changes-smallholder-guide",
+    "href=\"/blogs/soil-health-sustainability-1/tspks-2-oil-palm-replanting-malaysia-grant"
+   ],
+   "n": 4,
+   "near": "micos de Chemiseed:</p>\n  <ul style=\"margin:0;padding-left:1.25em;\">\n    <li><a href=\"/blogs/soil-health-sustainability-1/eudr-compliance-malaysia-traceability-2026\" style=\"color:#1a5276;\">El EUDR se ha aplazado. Sus obligaciones de trazabilida",
+   "note": true,
+   "rule": "note-es-blog-links",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/blogs/soil-health-sustainability-1/eudr-compliance-malaysia-traceability-2026",
+    "href=\"/blogs/soil-health-sustainability-1/indonesia-b40-biodiesel-palm-oil-supply-impact",
+    "href=\"/blogs/soil-health-sustainability-1/rubber-ccru-2024-controlled-release-urea-hevea",
+    "href=\"/blogs/soil-health-sustainability-1/tspks-2-oil-palm-replanting-malaysia-grant"
+   ],
+   "n": 4,
+   "near": "micos de Chemiseed:</p>\n  <ul style=\"margin:0;padding-left:1.25em;\">\n    <li><a href=\"/blogs/soil-health-sustainability-1/eudr-compliance-malaysia-traceability-2026\" style=\"color:#1a5276;\">El EUDR se ha aplazado. Sus obligaciones de trazabilida",
+   "note": true,
+   "rule": "note-es-blog-links",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/blogs/soil-health-sustainability-1/eudr-compliance-malaysia-traceability-2026",
+    "href=\"/blogs/soil-health-sustainability-1/oil-palm-planting-density-research-malaysia",
+    "href=\"/blogs/soil-health-sustainability-1/rspo-ish-2024-standard-changes-smallholder-guide",
+    "href=\"/blogs/soil-health-sustainability-1/tspks-2-oil-palm-replanting-malaysia-grant"
+   ],
+   "n": 4,
+   "near": "micos de Chemiseed:</p>\n  <ul style=\"margin:0;padding-left:1.25em;\">\n    <li><a href=\"/blogs/soil-health-sustainability-1/eudr-compliance-malaysia-traceability-2026\" style=\"color:#1a5276;\">El EUDR se ha aplazado. Sus obligaciones de trazabilida",
+   "note": true,
+   "rule": "note-es-blog-links",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "mucuna-bracteata-mb",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/blogs/soil-health-sustainability-1/eudr-compliance-malaysia-traceability-2026",
+    "href=\"/blogs/soil-health-sustainability-1/oil-palm-planting-density-research-malaysia",
+    "href=\"/blogs/soil-health-sustainability-1/rspo-ish-2024-standard-changes-smallholder-guide",
+    "href=\"/blogs/soil-health-sustainability-1/tspks-2-oil-palm-replanting-malaysia-grant"
+   ],
+   "n": 4,
+   "near": "micos de Chemiseed:</p>\n  <ul style=\"margin:0;padding-left:1.25em;\">\n    <li><a href=\"/blogs/soil-health-sustainability-1/eudr-compliance-malaysia-traceability-2026\" style=\"color:#1a5276;\">El EUDR se ha aplazado. Sus obligaciones de trazabilida",
+   "note": true,
+   "rule": "note-es-blog-links",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "calopogonium-caeruleum-cc",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/blogs/soil-health-sustainability-1/eudr-compliance-malaysia-traceability-2026",
+    "href=\"/blogs/soil-health-sustainability-1/indonesia-b40-biodiesel-palm-oil-supply-impact",
+    "href=\"/blogs/soil-health-sustainability-1/mspo-ghg-reporting-fertiliser-programme-malaysia",
+    "href=\"/blogs/soil-health-sustainability-1/rspo-ish-2024-standard-changes-smallholder-guide"
+   ],
+   "n": 4,
+   "near": "micos de Chemiseed:</p>\n  <ul style=\"margin:0;padding-left:1.25em;\">\n    <li><a href=\"/blogs/soil-health-sustainability-1/eudr-compliance-malaysia-traceability-2026\" style=\"color:#1a5276;\">El EUDR se ha aplazado. Sus obligaciones de trazabilida",
+   "note": true,
+   "rule": "note-es-blog-links",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "rootlife-the-organic-water-nutrient-reservoir-for-plants",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/blogs/soil-health-sustainability-1/black-pepper-nutrition-sarawak-malaysia-yield",
+    "href=\"/blogs/soil-health-sustainability-1/calcium-boron-tropical-fruit-mango-malaysia",
+    "href=\"/blogs/soil-health-sustainability-1/pineapple-nutrition-management-site-specific-mal"
+   ],
+   "n": 3,
+   "near": "micos de Chemiseed:</p>\n  <ul style=\"margin:0;padding-left:1.25em;\">\n    <li><a href=\"/blogs/soil-health-sustainability-1/black-pepper-nutrition-sarawak-malaysia-yield\" style=\"color:#1a5276;\">Sarawak produce el 97% de la pimienta de Malasia. La ma",
+   "note": true,
+   "rule": "note-es-blog-links",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "seed-activator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/blogs/soil-health-sustainability-1/eudr-compliance-malaysia-traceability-2026",
+    "href=\"/blogs/soil-health-sustainability-1/rspo-ish-2024-standard-changes-smallholder-guide",
+    "href=\"/blogs/soil-health-sustainability-1/rubber-ccru-2024-controlled-release-urea-hevea",
+    "href=\"/blogs/soil-health-sustainability-1/tspks-2-oil-palm-replanting-malaysia-grant"
+   ],
+   "n": 4,
+   "near": "micos de Chemiseed:</p>\n  <ul style=\"margin:0;padding-left:1.25em;\">\n    <li><a href=\"/blogs/soil-health-sustainability-1/tspks-2-oil-palm-replanting-malaysia-grant\" style=\"color:#1a5276;\">RM14,000 por hectárea para la renovación de la plantaci",
+   "note": true,
+   "rule": "note-es-blog-links",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "csb-organico-the-organic-fertilizer",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/blogs/soil-health-sustainability-1/iron-toxicity-rice-paddy-soil-management-malaysi",
+    "href=\"/blogs/soil-health-sustainability-1/pineapple-nutrition-management-site-specific-mal",
+    "href=\"/blogs/soil-health-sustainability-1/zinc-deficiency-paddy-rice-malaysia-agronomic-so"
+   ],
+   "n": 3,
+   "near": "micos de Chemiseed:</p>\n  <ul style=\"margin:0;padding-left:1.25em;\">\n    <li><a href=\"/blogs/soil-health-sustainability-1/iron-toxicity-rice-paddy-soil-management-malaysia\" style=\"color:#1a5276;\">Las manchas marrones en las hojas de su arroz no son un",
+   "note": true,
+   "rule": "note-es-blog-links",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "rootlife-sachet-the-organic-water-nutrient-reservoir-for-plants",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/blogs/soil-health-sustainability-1/black-pepper-nutrition-sarawak-malaysia-yield",
+    "href=\"/blogs/soil-health-sustainability-1/calcium-boron-tropical-fruit-mango-malaysia",
+    "href=\"/blogs/soil-health-sustainability-1/pineapple-nutrition-management-site-specific-mal"
+   ],
+   "n": 3,
+   "near": "micos de Chemiseed:</p>\n  <ul style=\"margin:0;padding-left:1.25em;\">\n    <li><a href=\"/blogs/soil-health-sustainability-1/calcium-boron-tropical-fruit-mango-malaysia\" style=\"color:#1a5276;\">La caída, el agrietamiento y la corta vida útil del man",
+   "note": true,
+   "rule": "note-es-blog-links",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "hyacinth-plus",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/blogs/cover-crops-seeds/calcium-boron-tropical-fruit-mango-malaysia",
+    "href=\"/blogs/cover-crops-seeds/liming-acid-soils-tropical-malaysia-guide",
+    "href=\"/blogs/cover-crops-seeds/pineapple-nutrition-management-site-specific-malaysia",
+    "href=\"/blogs/cover-crops-seeds/vermicompost-tropical-plantation-research-malaysia"
+   ],
+   "n": 4,
+   "near": "micos de Chemiseed:</p>\n  <ul style=\"margin:0;padding-left:1.25em;\">\n    <li><a href=\"/blogs/cover-crops-seeds/pineapple-nutrition-management-site-specific-malaysia\" style=\"color:#1a5276;\">Los rendimientos de la piña varían mucho. La nutrición ",
+   "note": true,
+   "rule": "note-es-blog-links",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "coconut-fibre-net",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/blogs/cover-crops-seeds/vetiver-hedgerows-vs-cover-crops-slopes"
+   ],
+   "n": 1,
+   "near": "ertura para el control de la erosión en plantaciones tropicales</a></li>\n<li><a href=\"/blogs/cover-crops-seeds/vetiver-hedgerows-vs-cover-crops-slopes\">Setos de vetiver frente a cultivos de cobertura en taludes empinados</a></li>\n",
+   "note": true,
+   "rule": "note-es-blog-links",
+   "type": "product"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "note-es-blog-links | es | article | note": {
+   "matches": 2,
+   "records": 2
+  },
+  "note-es-blog-links | es | page | note": {
+   "matches": 35,
+   "records": 10
+  },
+  "note-es-blog-links | es | product | note": {
+   "matches": 38,
+   "records": 11
+  }
+ }
+}
