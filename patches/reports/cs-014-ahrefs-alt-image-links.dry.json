@@ -1,0 +1,4477 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "patch": "cs-014-ahrefs-alt-image-links",
+ "rows": [
+  {
+   "action": "note",
+   "handle": "contact-us",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/distributor-application",
+    "href=\"/pages/how-can-we-help",
+    "href=\"/pages/privacy-policy"
+   ],
+   "n": 3,
+   "near": "div class=\"cs-eq-gate\">\n<p>¿Busca algo en particular? Utilice nuestra página <a href=\"/pages/how-can-we-help\">¿Cómo podemos ayudarle?</a> para llegar directamente al equipo adecuado, o pos",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/collections/soil-conditioners",
+    "href=\"/pages/become-a-distributor",
+    "href=\"/pages/careers",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/evidence-hub",
+    "href=\"/pages/government-b2g-cover-crop-supply",
+    "href=\"/pages/plantation-buyer-cover-crop-seeds"
+   ],
+   "n": 12,
+   "near": "xportación internacional con documentación fitosanitaria cuando se requiere. <a href=\"/collections/cover-crop-seeds\" style=\"color: #0F4C3A;\">Ver productos de cultivos de cobertura</a></p>\n</div>\n",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "events",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us"
+   ],
+   "n": 1,
+   "near": "eunirme%20con%20ustedes.\">Escríbanos por WhatsApp</a>\n<a class=\"csev-btn ghost\" href=\"/pages/contact-us\">Formulario de contacto</a>\n</div>\n</div>\n\n<h2>Preguntas frecuentes</h2>\n\n<div ",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/advanced-cover-crop-calculator",
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/best-cover-crop-for-rubber",
+    "href=\"/pages/climate-suitability-calculator",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/pages/document-center",
+    "href=\"/pages/soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "n": 13,
+   "near": "idad está vendiendo, no informando. Nuestro análisis más completo está en la <a href=\"/pages/soilboost-ea-field-observations\">página de investigación</a>.</p>\n</div>\n\n<h2 id=\"nitrogen\">Nitrógeno y crecimi",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/pages/e-catalogue",
+    "href=\"/pages/how-to-order-from-indonesia",
+    "href=\"/pages/soilboost-distributor-borneo",
+    "href=\"/products/plant-boost"
+   ],
+   "n": 5,
+   "near": "di%20distributor%20SoilBoost%20EA%20di%20Indonesia\">WhatsApp</a>\n<a class=\"alt\" href=\"/pages/contact-us?country=Indonesia\">Formulario de contacto</a>\n</div>\n\n<p class=\"cs-foot\">SoilBo",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/become-a-distributor",
+    "href=\"/pages/cover-crops-brunei",
+    "href=\"/pages/cover-crops-kalimantan-oil-palm",
+    "href=\"/pages/cover-crops-sabah-oil-palm",
+    "href=\"/pages/cover-crops-sarawak-oil-palm",
+    "href=\"/pages/distributor-application",
+    "href=\"/pages/distributor-soilboost-indonesia",
+    "href=\"/pages/e-catalogue"
+   ],
+   "n": 16,
+   "near": "rgen para el distribuidor.</li>\n<li>\n<strong>Cómo empezar:</strong> envíe el <a href=\"/pages/distributor-application\">formulario de solicitud para distribuidores</a>, o escríbanos por WhatsApp o c",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "advanced-cover-crop-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/climate-suitability-calculator",
+    "href=\"/pages/contact-us",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/centrosema-pubescens-cp",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj"
+   ],
+   "n": 8,
+   "near": "disponibles en Chemiseed:</p>\n<ul style=\"margin:0.5rem 0 1rem 1.5rem;\">\n<li>\n<a href=\"/products/pueraria-javanica-pj\" style=\"color:#2e75b6;\">Pueraria javanica (PJ)</a>: el estándar del sector para",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "climate-suitability-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/advanced-cover-crop-calculator",
+    "href=\"/pages/contact-us",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/centrosema-pubescens-cp",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj"
+   ],
+   "n": 10,
+   "near": "gricultura de plantación:</p>\n<ul style=\"margin:0.5rem 0 1rem 1.5rem;\">\n<li>\n<a href=\"/products/pueraria-javanica-pj\" style=\"color:#2e75b6;\">Pueraria javanica (PJ)</a>: rastrera vigorosa una vez e",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/pages/distributor-application",
+    "href=\"/pages/privacy-policy",
+    "href=\"/pages/sample-request"
+   ],
+   "n": 4,
+   "near": ".</p>\n\n<div class=\"cs-cr-gate\">\n<p>¿No busca asesoría agronómica? Utilice el <a href=\"/pages/contact-us\">formulario de consulta general</a>, solicite una <a href=\"/pages/sample-reques",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "distributor-application",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/become-a-distributor",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/privacy-policy"
+   ],
+   "n": 3,
+   "near": "div class=\"cs-da-gate\">\n<p>¿Su consulta no es sobre distribución? Utilice el <a href=\"/pages/contact-us\">formulario de consulta general</a>, o lea <a href=\"/pages/become-a-distributor",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "sample-request",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/consultation-request",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/distributor-application",
+    "href=\"/pages/privacy-policy"
+   ],
+   "n": 4,
+   "near": "p>\n\n<div class=\"cs-sr-gate\">\n<p>¿Desea asesoría antes de elegir un producto? <a href=\"/pages/consultation-request\">Reserve una consulta gratuita</a> con un agrónomo, utilice el <a href=\"/pages/",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "knowledge-hub",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/calopogonium-caeruleum-cover-crop-guide",
+    "href=\"/pages/calopogonium-mucunoides-cover-crop-guide",
+    "href=\"/pages/centrosema-pubescens-cover-crop-guide",
+    "href=\"/pages/cover-crops-guide",
+    "href=\"/pages/green-manure-guide",
+    "href=\"/pages/humic-acid-for-soil-guide",
+    "href=\"/pages/mucuna-bracteata-cover-crop-guide",
+    "href=\"/pages/pueraria-javanica-tropical-plantations-guide"
+   ],
+   "n": 9,
+   "near": "(PDF)</a>\n</div>\n<h2 style=\"color:#0f4c3a;\">Guías relacionadas</h2>\n<ul>\n<li><a href=\"/pages/cover-crops-guide\">Cultivos de cobertura para plantaciones tropicales: la guía completa</a></li>\n",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "e-catalogue",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/pages/document-center"
+   ],
+   "n": 3,
+   "near": "o es el documento aplicable a este producto.</li>\n</ul>\n<p>Solicítelos en el <a href=\"/pages/document-center\">centro de documentos</a>. Los permisos de importación y la admisibilidad sigue",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "best-cover-crop-oil-palm-southeast-asia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/advanced-cover-crop-calculator",
+    "href=\"/pages/contact-us",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/centrosema-pubescens-cp",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/plant-boost",
+    "href=\"/products/pueraria-javanica-pj"
+   ],
+   "n": 7,
+   "near": "alea a medida que el dosel se cierra, así que planifique una sucesora.</p>\n  <a href=\"/products/pueraria-javanica-pj\" class=\"btn-primary\">Ver el producto PJ</a>\n</div>\n\n<div class=\"product-card\">\n",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/advanced-cover-crop-calculator",
+    "href=\"/pages/contact-us",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/centrosema-pubescens-cp",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj"
+   ],
+   "n": 8,
+   "near": "osel se cierra, así que planifique una sucesora persistente a la sombra.</p>\n<a href=\"/products/pueraria-javanica-pj\" class=\"btn-primary\">Ver semillas de PJ</a>\n</div>\n<div class=\"product-card\">\n<",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "pueraria-javanica-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/advanced-cover-crop-calculator",
+    "href=\"/pages/contact-us",
+    "href=\"/products/pueraria-javanica-pj"
+   ],
+   "n": 3,
+   "near": "ción analizada a Chemiseed y construya la salud del suelo a largo plazo.</p>\n<a href=\"/products/pueraria-javanica-pj\" class=\"btn-primary\">Ver nuestra semilla de PJ</a><a href=\"/pages/advanced-cove",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea-durian-fruit-trees-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/products/plant-boost",
+    "href=\"/products/soil-conditioner-soilboost-ea-500g",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 4,
+   "near": "rtificado de análisis del lote suministrado está disponible a solicitud.</p>\n<a href=\"/products/soil-conditioner-soilboost-ea-500g\" class=\"btn-primary\">Ver 500g</a><a href=\"/products/soilboost-ea-1kg\" class=\"bt",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-seeds-supplier-southeast-asia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us"
+   ],
+   "n": 3,
+   "near": "el Departamento de Agricultura de Malasia en el marco de la CIPF (IPPC).</p>\n<a href=\"/pages/contact-us\" class=\"btn-primary\">Solicitar cotización</a>\n</div>\n<div class=\"container\">\n<h",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/pages/soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "n": 3,
+   "near": " de crecimiento fueron estadísticamente significativas (p &lt; 0.01).</p>\n<p><a href=\"/pages/soilboost-ea-banana-field-trial-fpa-3227\" style=\"color:#0F4C3A;font-weight:600;\">Lea el ensayo completo de SoilBoost EA ",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "become-a-distributor",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/distributor-application",
+    "href=\"/pages/e-catalogue",
+    "href=\"/pages/soilboost-distributor-borneo"
+   ],
+   "n": 3,
+   "near": "de distribución de regiones tropicales de todo el mundo. Consulte también la <a href=\"/pages/soilboost-distributor-borneo\">oportunidad de distribución de SoilBoost EA en Borneo</a>.</p>\n<h2>Preguntas f",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj"
+   ],
+   "n": 3,
+   "near": "adas a su sistema de cultivo, su país o región y sus condiciones de siembra. <a href=\"/pages/contact-us\">Solicite una recomendación y una cotización</a>.</p>\n<p>WhatsApp: <a href=\"htt",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soil-enhancer-vs-fertilizer-difference",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/products/soil-conditioner-soilboost-ea-500g",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 3,
+   "near": "class=\"cs-cta\">\n<h3>¿Desea mejorar la eficiencia de su fertilizante?</h3>\n<p><a href=\"/pages/contact-us?product=soilboost-ea-1kg\">Comuníquese con Chemiseed Sdn. Bhd.</a> para conversa",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea-vs-compost-humic-acid-comparison",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/pages/leonardite-humic-acid-soil-conditioner",
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/products/soil-conditioner-soilboost-ea-500g",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 5,
+   "near": "Boost EA a las condiciones de su suelo y a la escala de su operación.</p>\n<p><a href=\"/pages/contact-us?product=soilboost-ea-1kg\">Solicitar cotización</a> o escríbanos por WhatsApp al",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "best-cover-crop-for-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/centrosema-pubescens-cp",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj"
+   ],
+   "n": 6,
+   "near": "apa de crecimiento, su tipo de suelo y su estado o región en Malasia.</p>\n<p><a href=\"/pages/contact-us\">Solicitar cotización</a> o WhatsApp: <a href=\"https://wa.me/60172374058\">+60 1",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/centrosema-pubescens-cp",
+    "href=\"/products/pueraria-javanica-pj"
+   ],
+   "n": 5,
+   "near": "s adaptadas a la etapa de su dosel y a su estado o región en Malasia.</p>\n<p><a href=\"/pages/contact-us\">Solicitar cotización</a> o WhatsApp: <a href=\"https://wa.me/60172374058\">+60 1",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "rhinoceros-beetle-pheromone-trap-rb-lure",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-africa",
+    "href=\"/products/mucuna-bracteata-mb"
+   ],
+   "n": 14,
+   "near": "por cotización.</div>\n<div class=\"cs-cta-row\">\n<a class=\"cs-btn cs-btn-primary\" href=\"/pages/contact-us?product=rb-lure\">Solicitar cotización</a><a class=\"cs-btn cs-btn-secondary\" hre",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "plantation-buyer-cover-crop-seeds",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/soil-conditioners",
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/best-cover-crop-for-rubber",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/pueraria-javanica-vs-mucuna-bracteata-comparison",
+    "href=\"/pages/rhinoceros-beetle-pheromone-trap-rb-lure",
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/pages/soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "n": 15,
+   "near": "cial del suelo en terrenos con pendiente.</p>\n<p style=\"margin: 18px 0 0 0;\"><a href=\"/pages/contact-us\" class=\"cs-btn\" style=\"display: inline-block; background: #0F4C3A; color: #ffff",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "government-b2g-cover-crop-supply",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/soil-conditioners",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/rhinoceros-beetle-pheromone-trap-rb-lure"
+   ],
+   "n": 4,
+   "near": " de la erosión en terrenos con pendiente.</p>\n<p style=\"margin: 18px 0 0 0;\"><a href=\"/pages/contact-us\" style=\"display: inline-block; background: #0F4C3A; color: #ffffff; padding: 14",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us"
+   ],
+   "n": 1,
+   "near": "%20de%20investigaci%C3%B3n\">Pregunte por WhatsApp</a>\n<a class=\"csev-btn ghost\" href=\"/pages/contact-us\">Formulario de contacto</a>\n</div>\n</div>\n\n<h2 id=\"faq\">Preguntas frecuentes</h",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "our-team",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/advanced-cover-crop-calculator",
+    "href=\"/pages/become-a-distributor",
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/rhinoceros-beetle-pheromone-trap-rb-lure",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm"
+   ],
+   "n": 14,
+   "near": " de productos incluye cinco especies de leguminosas tropicales de cobertura (<a href=\"/products/pueraria-javanica-pj\" style=\"color:#0F4C3A;\">Pueraria javanica</a>, <a href=\"/products/calopogonium-",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/advanced-cover-crop-calculator",
+    "href=\"/pages/contact-us"
+   ],
+   "n": 2,
+   "near": "nómico le asesorará sobre la mezcla de especies y la dosis de siembra. Puede <a href=\"/pages/contact-us\">contactarnos</a> para solicitar una cotización, o evaluar primero las especies",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us"
+   ],
+   "n": 1,
+   "near": "u región, y le recomendaremos una estrategia de cultivos de cobertura. Puede <a href=\"/pages/contact-us\">contactarnos</a> para solicitar una cotización.</p>\n</section>\n",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/pages/evidence-hub"
+   ],
+   "n": 2,
+   "near": "s de ensayos locales antes de extenderlas a toda una plantación. Consulte el <a href=\"/pages/evidence-hub\">centro de evidencia</a> para ver los datos de los ensayos. Valores revisados e",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "tools",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/advanced-cover-crop-calculator",
+    "href=\"/pages/climate-suitability-calculator",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/nitrogen-fixation-calculator",
+    "href=\"/pages/soil-erosion-calculator",
+    "href=\"/pages/soilboost-ea-application-rate-calculator",
+    "href=\"/pages/unit-converter"
+   ],
+   "n": 7,
+   "near": "ue necesita para su superficie de siembra y su cultivo.</p>\n<a class=\"cht-open\" href=\"/pages/advanced-cover-crop-calculator\">Abrir calculadora</a>\n</div>\n<div class=\"cht-card\">\n<div class=\"cht-ico\"><svg ",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "unit-converter",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/advanced-cover-crop-calculator",
+    "href=\"/pages/contact-us"
+   ],
+   "n": 2,
+   "near": "cesita y luego envíenos sus datos para una cotización.</p>\n<a class=\"uconv-btn\" href=\"/pages/advanced-cover-crop-calculator\">Calcular la cantidad de semilla</a><a class=\"uconv-btn alt\" href=\"/pages/conta",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "trust",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/advanced-cover-crop-calculator",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/pages/e-catalogue",
+    "href=\"/pages/evidence-hub",
+    "href=\"/pages/nitrogen-fixation-calculator",
+    "href=\"/pages/our-team",
+    "href=\"/pages/soilboost-ea-field-observations"
+   ],
+   "n": 10,
+   "near": "ductos ligadas a la especificación documentada y no a lenguaje publicitario. <a href=\"/pages/soilboost-ea-field-observations\">Lea nuestra revisión de la investigación sobre cultivos de cobertura e insumos",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "document-center",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/collections/soil-conditioners",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/e-catalogue",
+    "href=\"/pages/evidence-hub",
+    "href=\"/pages/rhinoceros-beetle-pheromone-trap-rb-lure",
+    "href=\"/pages/soilboost-ea-field-observations"
+   ],
+   "n": 8,
+   "near": "ado fitosanitario, catálogo)</li>\n</ul>\n<p>Envíe su solicitud a través de la <a href=\"/pages/contact-us\">página de contacto</a> y le responderemos con los documentos y una cotización.",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/slope-protection",
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/best-cover-crop-for-rubber",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/pages/evidence-hub",
+    "href=\"/pages/soil-erosion-calculator",
+    "href=\"/products/coconut-fibre-net"
+   ],
+   "n": 10,
+   "near": "cimiento, la tolerancia a la sombra y la biomasa de las cinco especies en la <a href=\"/pages/cover-crop-comparison-pj-cm-cp-mb\">guía comparativa de cultivos de cobertura</a>.</p>\n</div>\n<div class=\"ec-sec\">",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-weed-suppression-tropical-plantations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/advanced-cover-crop-calculator",
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/best-cover-crop-for-rubber",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/pages/cover-crops-erosion-control-tropical-plantations",
+    "href=\"/pages/evidence-hub"
+   ],
+   "n": 8,
+   "near": " supresión de malezas junto con la tolerancia a la sombra y la biomasa en la <a href=\"/pages/cover-crop-comparison-pj-cm-cp-mb\">guía comparativa de cultivos de cobertura</a>.</p>\n</div>\n<div class=\"ws-sec\">",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "mucuna-bracteata-cover-crop-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/advanced-cover-crop-calculator",
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/products/mucuna-bracteata-mb"
+   ],
+   "n": 5,
+   "near": " CC 1, en total 8 kg/ha, con 5 g de Rhizobium por kg de semilla. Consulte la <a href=\"/pages/cover-crop-comparison-pj-cm-cp-mb\">comparación de cinco especies</a> y la guía del <a href=\"/pages/best-cover-cro",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/advanced-cover-crop-calculator",
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/best-cover-crop-for-rubber",
+    "href=\"/pages/calopogonium-caeruleum-cover-crop-guide",
+    "href=\"/pages/calopogonium-mucunoides-cover-crop-guide",
+    "href=\"/pages/centrosema-pubescens-cover-crop-guide",
+    "href=\"/pages/contact-us"
+   ],
+   "n": 19,
+   "near": "nsulte las guías detalladas y las páginas de producto.</p>\n<ul>\n<li>\n<strong><a href=\"/products/mucuna-bracteata-mb\">Mucuna bracteata (MB)</a>:</strong> vigorosa y de raíces profundas, tolera la ",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/advanced-cover-crop-calculator",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/pages/cover-crops-guide",
+    "href=\"/products/centrosema-pubescens-cp"
+   ],
+   "n": 5,
+   "near": "yos, como las demás, a 1 kg/ha, o se trasplanta desde un vivero. Consulte la <a href=\"/pages/cover-crop-comparison-pj-cm-cp-mb\">comparación de cinco especies</a> y la <a href=\"/pages/cover-crops-guide\">guía",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "calopogonium-mucunoides-cover-crop-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/advanced-cover-crop-calculator",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/pages/cover-crops-guide",
+    "href=\"/products/calopogonium-mucunoides-cm"
+   ],
+   "n": 5,
+   "near": "demás, a 1 kg/ha sembrada sola, o se trasplanta desde un vivero. Consulte la <a href=\"/pages/cover-crop-comparison-pj-cm-cp-mb\">comparación de cinco especies</a> y la <a href=\"/pages/cover-crops-guide\">guía",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/advanced-cover-crop-calculator",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/pages/cover-crops-guide",
+    "href=\"/products/calopogonium-caeruleum-cc"
+   ],
+   "n": 5,
+   "near": "cos o en hoyos, como las demás, o se trasplanta desde un vivero. Consulte la <a href=\"/pages/cover-crop-comparison-pj-cm-cp-mb\">comparación de cinco especies</a> y la <a href=\"/pages/cover-crops-guide\">guía",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-for-soil-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/pages/leonardite-humic-acid-soil-conditioner",
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/pages/soilboost-ea-application-rate-calculator",
+    "href=\"/pages/soilboost-ea-vs-compost-humic-acid-comparison",
+    "href=\"/products/plant-boost"
+   ],
+   "n": 8,
+   "near": "sumo comercial para el suelo, el ácido húmico se extrae por lo general de la <a href=\"/pages/leonardite-humic-acid-soil-conditioner\">leonardita</a>, una forma blanda y muy oxidada de lignito rica en sustancias h",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "green-manure-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/advanced-cover-crop-calculator",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/pages/cover-crops-guide",
+    "href=\"/pages/mucuna-bracteata-cover-crop-guide",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm"
+   ],
+   "n": 11,
+   "near": "ferencia en el Sudeste Asiático y en climas similares:</p>\n<ul>\n<li>\n<strong><a href=\"/products/mucuna-bracteata-mb\">Mucuna bracteata</a>:</strong> vigorosa, de raíces profundas y la especie tole",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soil-health-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/advanced-cover-crop-calculator",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-erosion-control-tropical-plantations",
+    "href=\"/pages/cover-crops-guide",
+    "href=\"/pages/green-manure-guide",
+    "href=\"/pages/humic-acid-for-soil-guide",
+    "href=\"/pages/soilboost-ea-application-rate-calculator"
+   ],
+   "n": 11,
+   "near": "ierto</h3>\n<p>El suelo desnudo pierde humedad, se erosiona y se endurece. Un <a href=\"/pages/cover-crops-guide\">cultivo de cobertura</a> vivo en las entrelíneas protege la superficie, retien",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "how-to-order-from-indonesia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/contact-us",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 6,
+   "near": "no a usted. Todo el proceso cuenta con atención en Bahasa Indonesia.</p>\n\n<p><a href=\"/pages/contact-us?country=Indonesia\" style=\"display: inline-block; background: #0F4C3A; color: #f",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-indonesian-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-indonesian-rubber",
+    "href=\"/pages/cover-crops-indonesian-smallholders",
+    "href=\"/pages/cover-crops-kalimantan-oil-palm",
+    "href=\"/pages/cover-crops-oil-palm-replanting-indonesia",
+    "href=\"/pages/cover-crops-sumatra-oil-palm"
+   ],
+   "n": 21,
+   "near": "rmedades. Para conocer el mecanismo completo, consulte nuestra guía sobre el <a href=\"/pages/humic-acid-for-plantations\">ácido húmico (asam humat) para plantaciones tropicales</a>, la diferencia entr",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-sumatra-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-indonesian-oil-palm",
+    "href=\"/pages/cover-crops-kalimantan-oil-palm",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 7,
+   "near": "/p>\n<h2>Obtenga una cotización para su plantación en Sumatra</h2>\n<p><strong><a href=\"/pages/contact-us?country=Indonesia\">Solicitar cotización</a></strong> o <strong>contacte a Windh",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-kalimantan-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-indonesian-oil-palm",
+    "href=\"/pages/cover-crops-sumatra-oil-palm",
+    "href=\"/pages/soilboost-distributor-borneo",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 9,
+   "near": "de cobertura en Kalimantan?</h3>\n<p>Solicite una cotización mediante nuestro <a href=\"/pages/contact-us?country=Indonesia\">formulario de cotización</a>, o contacte a Windhi, la repres",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-for-plantations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-indonesian-oil-palm",
+    "href=\"/pages/leonardite-humic-acid-soil-conditioner",
+    "href=\"/pages/potassium-for-oil-palm",
+    "href=\"/products/plant-boost",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 10,
+   "near": "ricado exclusivamente para Chemiseed Sdn. Bhd. y Kudzu Seeds Trading.</p>\n<p><a href=\"/pages/contact-us?product=soilboost-ea-1kg&amp;country=Indonesia\" style=\"display: inline-block; b",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "potassium-for-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-indonesian-oil-palm",
+    "href=\"/pages/humic-acid-for-plantations",
+    "href=\"/products/plant-boost",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 7,
+   "near": "er con más detalle el mecanismo de retención, consulte nuestra guía sobre el <a href=\"/pages/humic-acid-for-plantations\">ácido húmico (asam humat) para plantaciones tropicales</a>.</p>\n<h2>Preguntas ",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-vs-biofertiliser",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-indonesian-oil-palm",
+    "href=\"/products/plant-boost",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 5,
+   "near": "na cotización, utilice nuestro formulario de contacto.</p>\n<p><a class=\"cs-btn\" href=\"/pages/contact-us?product=soilboost-ea-1kg&amp;country=Indonesia\">Solicitar cotización</a> <a cla",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-indonesian-rubber",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-indonesian-oil-palm",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 5,
+   "near": "s, dosis y manejo del suelo para su terreno de caucho.</p>\n<p><a class=\"cs-btn\" href=\"/pages/contact-us?country=Indonesia\">Solicitar cotización</a></p>\n<p><a class=\"cs-btn\" href=\"http",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-sabah-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-guide",
+    "href=\"/pages/cover-crops-sarawak-oil-palm",
+    "href=\"/pages/soilboost-distributor-borneo",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 9,
+   "near": "omo a pequeños productores, con especies y cantidades adaptadas a su bloque. <a href=\"/pages/contact-us?country=Malaysia\">Solicite una cotización</a> al equipo de Chemiseed en Malasia",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-sarawak-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-guide",
+    "href=\"/pages/cover-crops-sabah-oil-palm",
+    "href=\"/pages/soilboost-distributor-borneo",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 9,
+   "near": " especies y cantidades adaptadas a su tipo de terreno y etapa de plantación. <a href=\"/pages/contact-us?country=Malaysia\">Solicite una cotización</a> al equipo de Chemiseed en Malasia",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-oil-palm-replanting-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-guide",
+    "href=\"/pages/cover-crops-sabah-oil-palm",
+    "href=\"/pages/cover-crops-sarawak-oil-palm",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 10,
+   "near": "Para saber más sobre cómo adecuar las especies a cada fase, consulte nuestra <a href=\"/pages/best-cover-crop-for-oil-palm\">guía del mejor cultivo de cobertura para palma de aceite</a> y la <a href=\"/pa",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-malaysian-smallholders",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-guide",
+    "href=\"/pages/cover-crops-oil-palm-replanting-malaysia",
+    "href=\"/pages/cover-crops-sabah-oil-palm",
+    "href=\"/pages/cover-crops-sarawak-oil-palm",
+    "href=\"/products/pueraria-javanica-pj"
+   ],
+   "n": 13,
+   "near": "elas secas manténgala controlada y alejada del círculo de la palma. Consulte <a href=\"/products/pueraria-javanica-pj\">semilla de Pueraria javanica (PJ)</a>.</p>\n<h2>La supresión de malezas reduce ",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/consultation-request",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-erosion-control-tropical-plantations",
+    "href=\"/pages/government-b2g-cover-crop-supply",
+    "href=\"/products/plant-boost",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 10,
+   "near": "n o contacte a nuestro equipo en Malasia.</p>\n<p style=\"margin: 18px 0 0 0;\"><a href=\"/pages/contact-us?country=Malaysia\" style=\"display: inline-block; background: #0F4C3A; color: #ff",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-oil-palm-replanting-indonesia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-indonesian-oil-palm",
+    "href=\"/pages/cover-crops-indonesian-smallholders",
+    "href=\"/pages/cover-crops-kalimantan-oil-palm",
+    "href=\"/pages/cover-crops-sumatra-oil-palm",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 9,
+   "near": "la renovación en Indonesia?</h3>\n<p>Solicite una cotización mediante nuestro <a href=\"/pages/contact-us?country=Indonesia\">formulario de cotización</a>, o contacte a Windhi, represent",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-indonesian-smallholders",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-indonesian-oil-palm",
+    "href=\"/pages/cover-crops-kalimantan-oil-palm",
+    "href=\"/pages/cover-crops-oil-palm-replanting-indonesia",
+    "href=\"/pages/cover-crops-sumatra-oil-palm",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 9,
+   "near": " de cobertura en Indonesia?</h3>\n<p>Solicite una cotización mediante nuestro <a href=\"/pages/contact-us?country=Indonesia\">formulario de cotización</a>, o contacte a Windhi, represent",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "government-cover-crop-supply-indonesia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-erosion-control-tropical-plantations",
+    "href=\"/pages/cover-crops-indonesian-smallholders",
+    "href=\"/pages/cover-crops-oil-palm-replanting-indonesia",
+    "href=\"/pages/government-b2g-cover-crop-supply",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 9,
+   "near": "esia los tramita el comprador importador.</p>\n<p style=\"margin: 18px 0 0 0;\"><a href=\"/pages/contact-us?country=Indonesia\" style=\"display: inline-block; background: #0F4C3A; color: #f",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-africa",
+    "href=\"/pages/cover-crops-cocoa-west-africa",
+    "href=\"/pages/cover-crops-nigeria-oil-palm",
+    "href=\"/pages/rhinoceros-beetle-pheromone-trap-rb-lure",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm"
+   ],
+   "n": 21,
+   "near": "a por cotización.</p>\n<div class=\"cs-cta-row\">\n<a class=\"cs-btn cs-btn-primary\" href=\"/pages/contact-us?country=West%20Africa\">Solicitar cotización</a><a class=\"cs-btn cs-btn-secondar",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-cocoa-west-africa",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-africa",
+    "href=\"/pages/cover-crops-nigeria-oil-palm",
+    "href=\"/pages/cover-crops-west-africa-oil-palm",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/centrosema-pubescens-cp"
+   ],
+   "n": 16,
+   "near": "a por cotización.</p>\n<div class=\"cs-cta-row\">\n<a class=\"cs-btn cs-btn-primary\" href=\"/pages/contact-us?country=West%20Africa\">Solicitar cotización</a><a class=\"cs-btn cs-btn-secondar",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-nigeria-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-africa",
+    "href=\"/pages/cover-crops-cocoa-west-africa",
+    "href=\"/pages/cover-crops-west-africa-oil-palm",
+    "href=\"/pages/rhinoceros-beetle-pheromone-trap-rb-lure",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm"
+   ],
+   "n": 15,
+   "near": "a por cotización.</p>\n<div class=\"cs-cta-row\">\n<a class=\"cs-btn cs-btn-primary\" href=\"/pages/contact-us?country=Nigeria\">Solicitar cotización</a><a class=\"cs-btn cs-btn-secondary\" hre",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-central-america-oil-palm",
+    "href=\"/pages/cover-crops-colombia-oil-palm",
+    "href=\"/pages/cover-crops-green-manure-brazil",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/centrosema-pubescens-cp"
+   ],
+   "n": 23,
+   "near": "no abarca México.</p>\n<div class=\"cs-cta-row\">\n<a class=\"cs-btn cs-btn-primary\" href=\"/pages/contact-us?country=Latin%20America\">Solicitar cotización</a><a class=\"cs-btn cs-btn-second",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-central-america-oil-palm",
+    "href=\"/pages/cover-crops-latin-america-oil-palm",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/centrosema-pubescens-cp",
+    "href=\"/products/mucuna-bracteata-mb"
+   ],
+   "n": 13,
+   "near": "a por cotización.</p>\n<div class=\"cs-cta-row\">\n<a class=\"cs-btn cs-btn-primary\" href=\"/pages/contact-us?country=Colombia\">Solicitar cotización</a><a class=\"cs-btn cs-btn-secondary\" hr",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-central-america-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-colombia-oil-palm",
+    "href=\"/pages/cover-crops-latin-america-oil-palm",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/centrosema-pubescens-cp",
+    "href=\"/products/mucuna-bracteata-mb"
+   ],
+   "n": 15,
+   "near": "e de esta página.</p>\n<div class=\"cs-cta-row\">\n<a class=\"cs-btn cs-btn-primary\" href=\"/pages/contact-us?country=Central%20America\">Solicitar cotización</a><a class=\"cs-btn cs-btn-seco",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-latin-america-oil-palm",
+    "href=\"/pages/leonardite-humic-acid-soil-conditioner",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/centrosema-pubescens-cp",
+    "href=\"/products/mucuna-bracteata-mb"
+   ],
+   "n": 12,
+   "near": "n está permitida.</p>\n<div class=\"cs-cta-row\">\n<a class=\"cs-btn cs-btn-primary\" href=\"/pages/contact-us?country=Brazil\">Solicitar cotización</a><a class=\"cs-btn cs-btn-secondary\" href",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "how-can-we-help",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/become-a-distributor",
+    "href=\"/pages/consultation-request",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-africa",
+    "href=\"/pages/cover-crops-brunei",
+    "href=\"/pages/cover-crops-cambodia",
+    "href=\"/pages/cover-crops-india",
+    "href=\"/pages/cover-crops-indonesian-oil-palm"
+   ],
+   "n": 23,
+   "near": "te-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-bottom:32px\">\n\n<a href=\"/pages/contact-us\" style=\"display:block;padding:20px 24px;background:#1B5E20;color:#fff;text-deco",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "vendor-supplier-contact",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/become-a-distributor",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/privacy-policy"
+   ],
+   "n": 4,
+   "near": "abastecerse o distribuir nuestros productos, utilice nuestros formularios de <a href=\"/pages/contact-us\" style=\"color:#1B5E20\">solicitud de cotización</a> o de <a href=\"/pages/become-",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "request-availability",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/privacy-policy"
+   ],
+   "n": 2,
+   "near": "d. Opcional: responderemos a su consulta en cualquier caso. Consulte nuestra <a href=\"/pages/privacy-policy\" style=\"color:#1B5E20\">política de privacidad</a>.</label>\n</div>\n\n<button type",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "event-meeting-request",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/privacy-policy"
+   ],
+   "n": 2,
+   "near": "d. Opcional: responderemos a su consulta en cualquier caso. Consulte nuestra <a href=\"/pages/privacy-policy\" style=\"color:#1B5E20\">política de privacidad</a>.</label>\n</div>\n\n<button type",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "project-intake",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/privacy-policy"
+   ],
+   "n": 2,
+   "near": "d. Opcional: responderemos a su consulta en cualquier caso. Consulte nuestra <a href=\"/pages/privacy-policy\" style=\"color:#1B5E20\">política de privacidad</a>.</label>\n</div>\n\n<button type",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "field-trial-request",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/privacy-policy"
+   ],
+   "n": 2,
+   "near": "d. Opcional: responderemos a su consulta en cualquier caso. Consulte nuestra <a href=\"/pages/privacy-policy\" style=\"color:#1B5E20\">política de privacidad</a>.</label>\n</div>\n\n<button type",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/privacy-policy"
+   ],
+   "n": 2,
+   "near": "d. Opcional: responderemos a su consulta en cualquier caso. Consulte nuestra <a href=\"/pages/privacy-policy\" style=\"color:#1B5E20\">política de privacidad</a>.</label>\n</div>\n\n<button type",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "thank-you-project-intake",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/cover-crops-guide"
+   ],
+   "n": 2,
+   "near": "lay:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:28px\">\n<a href=\"/pages/cover-crops-guide\" style=\"display:inline-block;padding:12px 24px;background:#1B5E20;color:#fff;te",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "thank-you-consultation",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/cover-crops-guide",
+    "href=\"/pages/distributor-soilboost-indonesia"
+   ],
+   "n": 2,
+   "near": "ock;font-size:16px;line-height:1.9;margin:8px 0 24px;padding-left:24px\">\n<li><a href=\"/pages/cover-crops-guide\" style=\"color:#1B5E20;font-weight:bold\">Cultivos de cobertura: guía completa</a",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "thank-you-distributor",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/document-center"
+   ],
+   "n": 1,
+   "near": "lay:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:28px\">\n<a href=\"/pages/document-center\" style=\"display:inline-block;padding:12px 24px;background:#1B5E20;color:#fff;te",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-thailand",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-guide",
+    "href=\"/pages/distributor-application",
+    "href=\"/pages/document-center",
+    "href=\"/pages/how-can-we-help"
+   ],
+   "n": 8,
+   "near": "lta</strong> según la especie, el volumen y las condiciones de envío.</p>\n<p><a href=\"/pages/contact-us?country=Thailand\" style=\"display: inline-block; background: #1B5E20; color: #ff",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-vietnam",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-guide",
+    "href=\"/pages/distributor-application",
+    "href=\"/pages/document-center",
+    "href=\"/pages/how-can-we-help"
+   ],
+   "n": 8,
+   "near": "lta</strong> según la especie, el volumen y las condiciones de envío.</p>\n<p><a href=\"/pages/contact-us?country=Vietnam\" style=\"display: inline-block; background: #1B5E20; color: #fff",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-india",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-guide",
+    "href=\"/pages/distributor-application",
+    "href=\"/pages/document-center",
+    "href=\"/pages/how-can-we-help"
+   ],
+   "n": 8,
+   "near": "lta</strong> según la especie, el volumen y las condiciones de envío.</p>\n<p><a href=\"/pages/contact-us?country=India\" style=\"display: inline-block; background: #1B5E20; color: #fff; ",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-png",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-guide",
+    "href=\"/pages/distributor-application",
+    "href=\"/pages/document-center",
+    "href=\"/pages/how-can-we-help"
+   ],
+   "n": 8,
+   "near": "lta</strong> según la especie, el volumen y las condiciones de envío.</p>\n<p><a href=\"/pages/contact-us?country=Papua%20New%20Guinea\" style=\"display: inline-block; background: #1B5E20",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-africa",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-cocoa-west-africa",
+    "href=\"/pages/cover-crops-guide",
+    "href=\"/pages/cover-crops-nigeria-oil-palm",
+    "href=\"/pages/cover-crops-west-africa-oil-palm",
+    "href=\"/pages/document-center",
+    "href=\"/pages/rhinoceros-beetle-pheromone-trap-rb-lure"
+   ],
+   "n": 27,
+   "near": "o, desde Malasia.</p>\n<div class=\"cs-cta-row\">\n<a class=\"cs-btn cs-btn-primary\" href=\"/pages/contact-us?country=Africa\">Solicitar cotización</a><a class=\"cs-btn cs-btn-secondary\" href",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-brunei",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-guide",
+    "href=\"/pages/distributor-application",
+    "href=\"/pages/document-center",
+    "href=\"/pages/how-can-we-help",
+    "href=\"/pages/soilboost-distributor-borneo"
+   ],
+   "n": 9,
+   "near": "lta</strong> según la especie, el volumen y las condiciones de envío.</p>\n<p><a href=\"/pages/contact-us?country=Brunei\" style=\"display: inline-block; background: #1B5E20; color: #fff;",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-cambodia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/best-cover-crop-for-rubber",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-guide",
+    "href=\"/pages/distributor-application",
+    "href=\"/pages/document-center",
+    "href=\"/pages/how-can-we-help"
+   ],
+   "n": 8,
+   "near": "lta</strong> según la especie, el volumen y las condiciones de envío.</p>\n<p><a href=\"/pages/contact-us?country=Cambodia\" style=\"display: inline-block; background: #1B5E20; color: #ff",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-laos",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/best-cover-crop-for-rubber",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-guide",
+    "href=\"/pages/distributor-application",
+    "href=\"/pages/document-center",
+    "href=\"/pages/how-can-we-help"
+   ],
+   "n": 8,
+   "near": "lta</strong> según la especie, el volumen y las condiciones de envío.</p>\n<p><a href=\"/pages/contact-us?country=Laos\" style=\"display: inline-block; background: #1B5E20; color: #fff; p",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-myanmar",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/best-cover-crop-for-rubber",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-guide",
+    "href=\"/pages/distributor-application",
+    "href=\"/pages/document-center",
+    "href=\"/pages/how-can-we-help"
+   ],
+   "n": 8,
+   "near": "lta</strong> según la especie, el volumen y las condiciones de envío.</p>\n<p><a href=\"/pages/contact-us?country=Myanmar\" style=\"display: inline-block; background: #1B5E20; color: #fff",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-singapore",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-guide",
+    "href=\"/pages/distributor-application",
+    "href=\"/pages/document-center",
+    "href=\"/pages/how-can-we-help"
+   ],
+   "n": 8,
+   "near": "a especie, el volumen, el país de destino y las condiciones de envío.</p>\n<p><a href=\"/pages/contact-us?country=Singapore\" style=\"display: inline-block; background: #1B5E20; color: #f",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-taiwan",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/centrosema-pubescens-cover-crop-guide",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-guide",
+    "href=\"/pages/distributor-application",
+    "href=\"/pages/document-center",
+    "href=\"/pages/how-can-we-help"
+   ],
+   "n": 8,
+   "near": "lta</strong> según la especie, el volumen y las condiciones de envío.</p>\n<p><a href=\"/pages/contact-us?country=Taiwan\" style=\"display: inline-block; background: #1B5E20; color: #fff;",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-sri-lanka",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/best-cover-crop-for-rubber",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-guide",
+    "href=\"/pages/distributor-application",
+    "href=\"/pages/document-center",
+    "href=\"/pages/how-can-we-help"
+   ],
+   "n": 8,
+   "near": "lta</strong> según la especie, el volumen y las condiciones de envío.</p>\n<p><a href=\"/pages/contact-us?country=Sri%20Lanka\" style=\"display: inline-block; background: #1B5E20; color: ",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-mena",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-africa",
+    "href=\"/pages/cover-crops-guide",
+    "href=\"/pages/distributor-application",
+    "href=\"/pages/document-center",
+    "href=\"/pages/how-can-we-help",
+    "href=\"/pages/leonardite-humic-acid-soil-conditioner",
+    "href=\"/products/plant-boost"
+   ],
+   "n": 18,
+   "near": "o, desde Malasia.</p>\n<div class=\"cs-cta-row\">\n<a class=\"cs-btn cs-btn-primary\" href=\"/pages/contact-us?country=MENA\">Solicitar cotización</a><a class=\"cs-btn cs-btn-secondary\" href=\"",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/advanced-cover-crop-calculator",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/pages/cover-crops-guide",
+    "href=\"/pages/cover-crops-weed-suppression-tropical-plantations",
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/pages/soilboost-ea-vs-compost-humic-acid-comparison",
+    "href=\"/products/calopogonium-caeruleum-cc"
+   ],
+   "n": 12,
+   "near": "r malezas, retener la humedad y aportar nitrógeno al suelo. Consulte nuestra <a href=\"/pages/cover-crops-guide\">guía completa de cultivos de cobertura</a>.</dd>\n<dt id=\"legume-cover-crop\">Le",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/pages/evidence-hub",
+    "href=\"/pages/humic-acid-for-soil-guide",
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/pages/soilboost-ea-application-rate-calculator",
+    "href=\"/pages/soilboost-ea-vs-compost-humic-acid-comparison",
+    "href=\"/pages/tools",
+    "href=\"/products/plant-boost"
+   ],
+   "n": 15,
+   "near": "ampo de SoilBoost EA, incluido el ensayo en banano FPA EUP 3227, consulte el <a href=\"/pages/evidence-hub\">Centro de evidencias</a>.</p>\n<h2>Por qué es importante para las plantaciones ",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/pages/evidence-hub",
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 4,
+   "near": " de leonardita extraído de mina.</li>\n</ul>\n<p><strong>Relacionado:</strong> <a href=\"/products/soilboost-ea-1kg\">Acondicionador de suelo SoilBoost EA</a> | <a href=\"/pages/evidence-hub\">Centr",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/contact-us",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj"
+   ],
+   "n": 4,
+   "near": "</div>\n<p>Para el programa completo de especies etapa por etapa, consulte la <a href=\"/pages/best-cover-crop-for-oil-palm\">guía del mejor cultivo de cobertura para palma de aceite</a>. En la mayoría de",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "from-bare-to-bountiful-the-cover-crop-chemiseed",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "WhatsApp_Image_2025-06-25_at_22.41.10.png?v=1753408839"
+   ],
+   "n": 1,
+   "near": ";\" alt=\"Cover crop\" src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/WhatsApp_Image_2025-06-25_at_22.41.10.png?v=1753408839\">\n<p><i><b>Cover crops are plants that are planted to cover the soil</b></i></p",
+   "note": false,
+   "rule": "img-width-whatsapp",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "from-bare-to-bountiful-the-cover-crop-chemiseed",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "WhatsApp_Image_2025-06-25_at_22.41.10.png?v=1753408839"
+   ],
+   "n": 1,
+   "near": ";\" alt=\"Cover crop\" src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/WhatsApp_Image_2025-06-25_at_22.41.10.png?v=1753408839\">\n<p><i><b>Tanaman penutup bumi adalah tumbuhan yang ditanam untuk menutupi tan",
+   "note": false,
+   "rule": "img-width-whatsapp",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "from-bare-to-bountiful-the-cover-crop-chemiseed",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "WhatsApp_Image_2025-06-25_at_22.41.10.png?v=1753408839"
+   ],
+   "n": 1,
+   "near": ";\" alt=\"Cover crop\" src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/WhatsApp_Image_2025-06-25_at_22.41.10.png?v=1753408839\">\n<p><i><b>Tanaman penutup tanah adalah tanaman yang ditanam untuk menutupi tan",
+   "note": false,
+   "rule": "img-width-whatsapp",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "from-bare-to-bountiful-the-cover-crop-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "WhatsApp_Image_2025-06-25_at_22.41.10.png?v=1753408839"
+   ],
+   "n": 1,
+   "near": "ltivo de cobertura\" src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/WhatsApp_Image_2025-06-25_at_22.41.10.png?v=1753408839\">\n<p><i><b>Los cultivos de cobertura son plantas que se siembran para cubrir el",
+   "note": false,
+   "rule": "img-width-whatsapp",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "from-bare-to-bountiful-the-cover-crop-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/centrosema-pubescens-cp",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"https://chemiseed.com/pages/contact-us"
+   ],
+   "n": 12,
+   "near": "itio.</p>\n<!-- CTA BUTTON: Brown button with white text, hover animation --> <a href=\"https://chemiseed.com/pages/contact-us\" class=\"cta-button\">Solicitar asesoría experta</a>\n</div>\n<!-- REFERENCES SECTI",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "mucuna-bracteata-mb-the-complete-plantation-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/best-cover-crop-for-rubber",
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/pages/pueraria-javanica-vs-mucuna-bracteata-comparison",
+    "href=\"/products/centrosema-pubescens-cp"
+   ],
+   "n": 14,
+   "near": "les/cover-crop-seeds-mucuna-bracteata-mb-3116690.jpg?v=1752388976\"></div>\n<p><a href=\"/products/mucuna-bracteata-mb\">Mucuna bracteata</a> (MB) se ha convertido en la leguminosa de cobertura de re",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-which-cover-crop-suits-your-estate",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/pages/pueraria-javanica-tropical-plantations-guide",
+    "href=\"/pages/pueraria-javanica-vs-mucuna-bracteata-comparison",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj"
+   ],
+   "n": 12,
+   "near": "agrónomos de plantaciones de Malasia y el Sudeste Asiático, elegir entre <em><a href=\"/products/pueraria-javanica-pj\">Pueraria javanica</a></em> (PJ) y <em><a href=\"/products/mucuna-bracteata-mb\">",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/best-cover-crop-for-rubber",
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/pages/nitrogen-fixation-calculator",
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference"
+   ],
+   "n": 24,
+   "near": "zante es uno de los mayores costos variables en el manejo de plantaciones de <a href=\"/pages/best-cover-crop-for-oil-palm\">palma de aceite</a> y <a href=\"/pages/best-cover-crop-for-rubber\">caucho</a>. ",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "how-to-calculate-cover-crop-seed-rates-for-your-plantation",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/centrosema-pubescens-cp",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"https://chemiseed.com/collections/cover-crop-seeds"
+   ],
+   "n": 18,
+   "near": "omendación de Chemiseed, catálogo 2026)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><a href=\"/products/mucuna-bracteata-mb\">Mucuna bracteata (MB)</a></td>\n<td>No figura</td>\n<td>1 kg/ha sembrada sola, e",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "calopogonium-mucunoides-cm-erosion-control-for-young-oil-palm-blocks",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/best-cover-crop-for-rubber",
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/pages/pueraria-javanica-vs-mucuna-bracteata-comparison",
+    "href=\"/products/calopogonium-mucunoides-cm"
+   ],
+   "n": 14,
+   "near": "rop-seeds-calopogonium-mucunoides-cm-1387940.jpg?v=1752388976\"></div>\n<p><em><a href=\"/products/calopogonium-mucunoides-cm\">Calopogonium mucunoides</a></em> (CM) es una leguminosa de cobertura rastrera ",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "integrated-weed-management-using-leguminous-ground-cover-in-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm"
+   ],
+   "n": 19,
+   "near": "bertura continua del suelo:</strong> el dosel vivo de una cobertura como <em><a href=\"/products/mucuna-bracteata-mb\">Mucuna bracteata</a></em> o <em><a href=\"/products/pueraria-javanica-pj\">Puera",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/centrosema-pubescens-cp",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"https://chemiseed.com/collections/cover-crop-seeds"
+   ],
+   "n": 18,
+   "near": "idad de siembra y el sitio. Los ensayos publicados sirven de referencia: <em><a href=\"https://chemiseed.com/products/mucuna-bracteata-mb\">Mucuna bracteata</a></em> plantada a 680 plántulas/ha (espaciamiento de 1.5 m)",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-soil-conditioners-for-degraded-plantation-soils",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/advanced-cover-crop-calculator",
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/pages/soilboost-ea-field-observations",
+    "href=\"/pages/soilboost-ea-vs-compost-humic-acid-comparison",
+    "href=\"/products/calopogonium-mucunoides-cm"
+   ],
+   "n": 13,
+   "near": "el suelo y presión de malezas a la vez, una leguminosa de cobertura como <em><a href=\"/products/mucuna-bracteata-mb\">Mucuna bracteata</a></em> o <em><a href=\"/products/calopogonium-mucunoides-cm\"",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "organic-vs-chemical-fertilizers-research-based-guide-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/evidence-hub",
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/pages/soilboost-ea-field-observations",
+    "href=\"/pages/soilboost-ea-vs-compost-humic-acid-comparison",
+    "href=\"/products/csb-organico-the-organic-fertilizer",
+    "href=\"/products/plant-boost"
+   ],
+   "n": 14,
+   "near": "a sobre ambos enfoques, junto con algunas razones por las que productos como <a href=\"/products/rootlife-the-organic-water-nutrient-reservoir-for-plants\">RootLife</a> y <a href=\"/products/soilboost-ea-1kg\">SoilBoost EA</a> de Chemis",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "from-crop-loss-to-crop-boss-conquering-acidic-soil-challenges-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/pages/soilboost-ea-durian-fruit-trees-guide",
+    "href=\"/pages/soilboost-ea-vs-compost-humic-acid-comparison",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/plant-boost"
+   ],
+   "n": 12,
+   "near": "kground with \"Chemiseed's Choice\" label -->\n<div class=\"key-takeaway\">\n<p><b><a href=\"/products/soilboost-ea-1kg\">SoilBoost EA</a>:</b> elaborado con 100% leonardita, este acondicionador de su",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "from-wilt-to-wow-why-your-plants-won-t-grow-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/evidence-hub",
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/pages/soilboost-ea-field-observations",
+    "href=\"/pages/soilboost-ea-vs-compost-humic-acid-comparison",
+    "href=\"/products/plant-boost",
+    "href=\"/products/rootlife-the-organic-water-nutrient-reservoir-for-plants"
+   ],
+   "n": 12,
+   "near": " y respaldadas por la ciencia con productos especializados de Chemiseed como <a href=\"/products/soilboost-ea-1kg\">SoilBoost EA</a> y <a href=\"/products/rootlife-the-organic-water-nutrient-rese",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/best-cover-crop-for-rubber",
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm"
+   ],
+   "n": 20,
+   "near": " Así contribuye cada una a la fertilidad sostenible del suelo.</p>\n<h4>1. <i><a href=\"/products/calopogonium-mucunoides-cm\">Calopogonium mucunoides</a></i> (CM): cobertura rápida para zonas en pendiente",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "how-humic-acid-works-in-agriculture-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/plant-boost"
+   ],
+   "n": 4,
+   "near": " su manejo.</p>\n<p>Para hablar de las cantidades para su finca o plantación, <a href=\"/pages/contact-us?product=plant-boost\">solicite una cotización</a>.</p>\n</div>\n</div>\n</div><hr s",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<img src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/ChatGPT_Image_Jun_30_2025"
+   ],
+   "n": 1,
+   "near": "iliser programme; it does not replace it.</p>\n<div style=\"text-align: center;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/ChatGPT_Image_Jun_30_2025_02_06_58_PM.png?v=1752650165\" style=\"max-width: 100%; height: auto;\">\n<p><b><i>How humic substances bind nutrients in the soil</i></b></p>\n</div>\n<h4",
+   "note": false,
+   "rule": "alt-humic-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<img src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/ChatGPT_Image_Jun_30_2025"
+   ],
+   "n": 1,
+   "near": "gram baja anda; ia tidak menggantikannya.</p>\n<div style=\"text-align: center;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/ChatGPT_Image_Jun_30_2025_02_06_58_PM.png?v=1752650165\" style=\"max-width: 100%; height: auto;\">\n<p><b><i>Bagaimana bahan humik mengikat nutrien di dalam tanah</i></b></p>\n</di",
+   "note": false,
+   "rule": "alt-humic-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<img src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/ChatGPT_Image_Jun_30_2025"
+   ],
+   "n": 1,
+   "near": "am pemupukan Anda; bukan menggantikannya.</p>\n<div style=\"text-align: center;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/ChatGPT_Image_Jun_30_2025_02_06_58_PM.png?v=1752650165\" style=\"max-width: 100%; height: auto;\">\n<p><b><i>Cara zat humat mengikat unsur hara di dalam tanah</i></b></p>\n</div>\n<",
+   "note": false,
+   "rule": "alt-humic-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<img src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/ChatGPT_Image_Jun_30_2025"
+   ],
+   "n": 1,
+   "near": "ograma de fertilización; no lo sustituye.</p>\n<div style=\"text-align: center;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/ChatGPT_Image_Jun_30_2025_02_06_58_PM.png?v=1752650165\" style=\"max-width: 100%; height: auto;\">\n<p><b><i>Cómo las sustancias húmicas ligan los nutrientes en el suelo</i></b></",
+   "note": false,
+   "rule": "alt-humic-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/plant-boost"
+   ],
+   "n": 4,
+   "near": "uct-cta-section\">\n<p>Para hablar de SoilBoost EA para su finca o plantación, <a href=\"/pages/contact-us?product=plant-boost\">solicite una cotización</a>.</p>\n</div>\n</div>\n</div>\n</di",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "the-science-behind-soil-health-a-beginners-guide-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/plant-boost",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"https://chemiseed.com/pages/contact-us"
+   ],
+   "n": 8,
+   "near": " cobertura y acondicionadores de suelo para su sitio.</p>\n<a class=\"cta-button\" href=\"https://chemiseed.com/pages/contact-us\">Solicitar asesoría experta</a>\n</div>\n<div class=\"references\">\n<h3>Referencias",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "best-cover-crops-for-tropical-climates-in-malaysia-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/centrosema-pubescens-cp",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"https://chemiseed.com/products/calopogonium-mucunoides-cm"
+   ],
+   "n": 14,
+   "near": "!-- UPDATED PRODUCT BUTTONS -->\n<div class=\"cta-buttons\">\n<a class=\"cta-button\" href=\"https://chemiseed.com/products/pueraria-javanica-pj\"><em>Pueraria javanica</em> (PJ)</a> <a class=\"cta-button\" href=\"https://chemis",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "pre-monsoon-soil-preparation-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/plant-boost",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"https://chemiseed.com/pages/best-cover-crop-for-oil-palm"
+   ],
+   "n": 19,
+   "near": "s lluvias. Busque zonas ralas, caída de hojas maduras e invasión de malezas. <a href=\"https://chemiseed.com/products/pueraria-javanica-pj\">Pueraria javanica (PJ)</a>, en particular, se vuelve rala a medida que la cobe",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/plant-boost",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"https://chemiseed.com/pages/best-cover-crop-for-oil-palm",
+    "href=\"https://chemiseed.com/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"https://chemiseed.com/pages/soilboost-ea-field-observations"
+   ],
+   "n": 12,
+   "near": "ontinuación presentamos un protocolo que combina la fijación de nitrógeno de <a href=\"https://chemiseed.com/products/pueraria-javanica-pj\">Pueraria javanica (PJ)</a> con <a href=\"https://chemiseed.com/products/plant-b",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "durian-fruit-set-humic-acid-drought-resilience",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/plant-boost",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/rootlife-the-organic-water-nutrient-reservoir-for-plants",
+    "href=\"https://chemiseed.com/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soi",
+    "href=\"https://chemiseed.com/pages/soil-enhancer-vs-fertilizer-difference"
+   ],
+   "n": 13,
+   "near": "humedad del suelo, la nutrición y el estado del suelo, y el lugar que ocupan <a href=\"/products/plant-boost\">SoilBoost EA</a> y los cultivos de cobertura.</p>\n  <h3>Por qué se caen los fr",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "soil-biology-malaysian-paddy-systems",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/plant-boost",
+    "href=\"/products/pueraria-javanica-pj"
+   ],
+   "n": 10,
+   "near": "mos del suelo.</p>\n\n  <h3>El ácido húmico y la biología del suelo</h3>\n\n  <p><a href=\"/products/plant-boost\">SoilBoost EA</a> es un acondicionador de suelo de ácido húmico derivado de leo",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "rubber-replanting-soil-biology",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/best-cover-crop-for-rubber",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/pages/pueraria-javanica-vs-mucuna-bracteata-comparison",
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/products/centrosema-pubescens-cp",
+    "href=\"/products/mucuna-bracteata-mb"
+   ],
+   "n": 15,
+   "near": "y la superficie quede lista para el cultivo de cobertura.<br>\n  • Si utiliza <a href=\"/products/soilboost-ea-1kg\">SoilBoost EA</a>, un acondicionador de suelo de ácido húmico, aplíquelo durant",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "reading-soil-test-reports-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/pages/soilboost-ea-vs-compost-humic-acid-comparison",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/plant-boost",
+    "href=\"/products/pueraria-javanica-pj"
+   ],
+   "n": 10,
+   "near": "tierras altas arenosas o francas). Decisión: Un acondicionador de suelo como <a href=\"/products/soilboost-ea-1kg\">SoilBoost EA</a>, utilizado a la dosis de la etiqueta, puede favorecer las con",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "oil-palm-replanting-soil-structure-cec-whc",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/pages/soilboost-ea-field-observations",
+    "href=\"/pages/soilboost-ea-vs-compost-humic-acid-comparison",
+    "href=\"/products/hyacinth-plus",
+    "href=\"/products/mucuna-bracteata-mb"
+   ],
+   "n": 14,
+   "near": "echar el potencial productivo del sitio.</p>\n\n  <h3>La vía del ácido húmico: <a href=\"/products/soilboost-ea-1kg\">SoilBoost EA</a>\n</h3>\n  <p>Los productos de ácido húmico de leonardita como S",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "potassium-stress-tolerance-rubber-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/best-cover-crop-for-rubber",
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/products/csb-organico-the-organic-fertilizer",
+    "href=\"/products/plant-boost",
+    "href=\"/products/rootlife-the-organic-water-nutrient-reservoir-for-plants"
+   ],
+   "n": 9,
+   "near": " de potasio (muriato de potasa), a la dosis que respalde su análisis foliar. <a href=\"/products/rootlife-the-organic-water-nutrient-reservoir-for-plants\">Rootlife</a>, un bioestimulante con capacidad de retención de agua y alto cont",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "paddy-iron-deficiency-humic-acid-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/pages/soilboost-ea-field-observations",
+    "href=\"/products/plant-boost",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 8,
+   "near": "entemente del hierro total del suelo.</p>\n\n  <h3>Quelación con ácido húmico: <a href=\"/products/soilboost-ea-1kg\">SoilBoost EA</a>\n</h3>\n  <p>Los ácidos húmicos pueden quelar el hierro. Un com",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "durian-phosphorus-root-depth-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/pages/soilboost-ea-durian-fruit-trees-guide",
+    "href=\"/pages/soilboost-ea-field-observations",
+    "href=\"/products/plant-boost",
+    "href=\"/products/rootlife-the-organic-water-nutrient-reservoir-for-plants",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 10,
+   "near": " fertilizante sobre suelo muy seco.</p>\n  <h3>El lugar de Rootlife</h3>\n  <p><a href=\"/products/rootlife-the-organic-water-nutrient-reservoir-for-plants\">Rootlife</a> es un acondicionador de suelo que retiene agua, fabricado por Che",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-cec-light-soils-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/pages/soilboost-ea-field-observations",
+    "href=\"/pages/soilboost-ea-vs-compost-humic-acid-comparison",
+    "href=\"/products/hyacinth-plus",
+    "href=\"/products/plant-boost",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 9,
+   "near": "teria orgánica aporta una parte tan grande de la CIC en los suelos arenosos. <a href=\"/products/soilboost-ea-1kg\">SoilBoost EA</a> es un acondicionador de suelo húmico a base de leonardita (un",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "amino-acid-stress-recovery-drought-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/pages/soilboost-ea-field-observations",
+    "href=\"/products/hyacinth-plus",
+    "href=\"/products/plant-boost",
+    "href=\"/products/rootlife-the-organic-water-nutrient-reservoir-for-plants"
+   ],
+   "n": 11,
+   "near": "a a estar activa.</p>\n\n  <h3>El rescate con tres aminoácidos: composición de <a href=\"/products/hyacinth-plus\">Hyacinth Plus</a></h3>\n  <p>Hyacinth Plus contiene tres aminoácidos en concent",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/pages/evidence-hub",
+    "href=\"/pages/pueraria-javanica-vs-mucuna-bracteata-comparison",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/centrosema-pubescens-cp"
+   ],
+   "n": 12,
+   "near": "<h2>Puntos clave</h2>\n<ul>\n<li>\n<strong>El MPOB reconoce a <a href=\"/products/mucuna-bracteata-mb\">Mucuna bracteata</a> como cultivo de cobertura del suelo en las buenas práctic",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "stop-tapping-panel-dryness-potassium-recycling-strategy-rubber",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/best-cover-crop-for-rubber",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/centrosema-pubescens-cp",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj"
+   ],
+   "n": 9,
+   "near": "s de cobertura</h2><h3>El mecanismo</h3><p>Las leguminosas de cobertura como <a href=\"/products/pueraria-javanica-pj\">Pueraria javanica</a>, <a href=\"/products/calopogonium-mucunoides-cm\">Calopogo",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "disease-suppressive-soil-cacao-biological-approach-black-pod",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/centrosema-pubescens-cp",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 7,
+   "near": "eficio principal</th>\n<th>Nota de manejo</th>\n</tr></thead>\n<tbody>\n<tr>\n<td><a href=\"/products/calopogonium-mucunoides-cm\"><em>Calopogonium mucunoides</em></a></td>\n<td>Necesita luz; es la primera en q",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "durian-below-ph-5-acidic-soil-stem-canker-fix",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/pages/soilboost-ea-durian-fruit-trees-guide",
+    "href=\"/pages/soilboost-ea-field-observations",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/centrosema-pubescens-cp",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 8,
+   "near": "das incluyen:</p><ul>\n<li>\n<strong>Huertos jóvenes (de 0 a 5 años):</strong> <a href=\"/products/pueraria-javanica-pj\">Pueraria javanica</a> o <a href=\"/products/calopogonium-mucunoides-cm\">Calopog",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "fusarium-tr4-cant-be-killed-starved-out",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/pages/soilboost-ea-field-observations",
+    "href=\"/pages/soilboost-ea-vs-compost-humic-acid-comparison",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 5,
+   "near": "es limitada.</li>\n<li>\n<strong>Evite:</strong> Las trepadoras vigorosas como <a href=\"/products/mucuna-bracteata-mb\">Mucuna bracteata</a> en el banano, ya que asfixiarán a las plantas.</li>\n</ul>",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "coconut-dry-season-bare-soil-evaporation",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/pages/soilboost-ea-vs-compost-humic-acid-comparison",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/centrosema-pubescens-cp",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 7,
+   "near": "a a la sequía</th>\n<th>Ventaja principal</th>\n</tr></thead>\n<tbody>\n<tr>\n<td><a href=\"/products/pueraria-javanica-pj\"><em>Pueraria phaseoloides</em></a></td>\n<td>Pleno sol a sombra moderada</td>\n<",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "green-manure-rice-nitrogen-hack-not-fertilizer",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/pages/soilboost-ea-field-observations",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 6,
+   "near": "sintético, que funciona igual de bien en todos los sistemas arroceros, o que <a href=\"/products/soilboost-ea-1kg\">SoilBoost EA</a> por sí solo reemplaza la urea. El abono verde es una fuente d",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "sugarcane-acidic-soil-combination-treatments-yields-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/pages/soilboost-ea-field-observations",
+    "href=\"/pages/soilboost-ea-vs-compost-humic-acid-comparison",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 6,
+   "near": "los tratamientos combinados funcionan igual en todos los tipos de suelo, que <a href=\"/products/soilboost-ea-1kg\">SoilBoost EA</a> por sí solo corrige el suelo ácido, ni que estos enfoques sus",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/best-cover-crop-for-rubber",
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm"
+   ],
+   "n": 26,
+   "near": "y se comporta de manera diferente según las condiciones del sitio.</p>\n\n<h3>\n<a href=\"/products/mucuna-bracteata-mb\">Mucuna bracteata</a> (MB)</h3>\n<p><strong>Ideal para:</strong> lotes con fuert",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "soil-health-foundations-cover-crops-malaysian-plantations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/pages/evidence-hub",
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/products/calopogonium-mucunoides-cm"
+   ],
+   "n": 12,
+   "near": "ferente, y la evidencia de cada una corresponde a un tipo de cifra distinto. <a href=\"/products/mucuna-bracteata-mb\">Mucuna bracteata</a> obtuvo del aire entre 67 y 84% de su nitrógeno en un estu",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "how-to-choose-cover-crops-malaysian-estate",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/best-cover-crop-for-rubber",
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/pages/pueraria-javanica-vs-mucuna-bracteata-comparison",
+    "href=\"/products/calopogonium-mucunoides-cm"
+   ],
+   "n": 14,
+   "near": "a presión de malezas es alta y el suelo desnudo está expuesto a la erosión), <a href=\"/products/calopogonium-mucunoides-cm\">Calopogonium mucunoides</a> (CM) y <a href=\"/products/pueraria-javanica-pj\">Pu",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "maximize-soilboost-ea-application-tips-plantation-managers",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/pages/soilboost-ea-durian-fruit-trees-guide",
+    "href=\"/pages/soilboost-ea-field-observations",
+    "href=\"/pages/soilboost-ea-vs-compost-humic-acid-comparison",
+    "href=\"/products/mucuna-bracteata-mb"
+   ],
+   "n": 10,
+   "near": "<h2>Qué es SoilBoost EA y por qué importa el método de aplicación</h2><p><a href=\"/products/soilboost-ea-1kg\">SoilBoost EA</a> es un acondicionador de suelo húmico a base de leonardita, fa",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "soil-health-assessment-checklist-resource-guide-estate-managers",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/pages/evidence-hub",
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/pages/soilboost-ea-field-observations",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 9,
+   "near": "las especies según sus condiciones específicas con la orientación de nuestra <a href=\"/pages/cover-crop-comparison-pj-cm-cp-mb\">guía comparativa de especies</a>.</p><p>Tercero, considere <a href=\"/products/",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/pages/pueraria-javanica-vs-mucuna-bracteata-comparison",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/centrosema-pubescens-cp",
+    "href=\"/products/mucuna-bracteata-mb"
+   ],
+   "n": 11,
+   "near": "iembran por defecto una sola especie de cultivo de cobertura, por lo general <a href=\"/products/mucuna-bracteata-mb\">Mucuna bracteata</a> o <a href=\"/products/pueraria-javanica-pj\">Pueraria javan",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "why-cover-crop-failed-7-common-mistakes-fix",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/best-cover-crop-for-rubber",
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/centrosema-pubescens-cp",
+    "href=\"/products/mucuna-bracteata-mb"
+   ],
+   "n": 12,
+   "near": "germinación. Solicite el resultado de germinación de cada lote de semilla de <a href=\"/products/pueraria-javanica-pj\">PJ</a>, <a href=\"/products/calopogonium-mucunoides-cm\">CM</a> o <a href=\"/prod",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "eudr-compliance-malaysia-traceability-2026",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 10,
+   "near": "ma de suelo, por ejemplo las aplicaciones de un acondicionador de suelo como <a href=\"/products/soilboost-ea-1kg\" style=\"color:#1a5276;\">SoilBoost EA</a> y la cobertura del suelo establecida c",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "tspks-2-oil-palm-replanting-malaysia-grant",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/seed-activator",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 13,
+   "near": "ón.</p>\n<p>Los cultivos de cobertura desempeñan un papel central. Establecer <a href=\"/products/mucuna-bracteata-mb\" style=\"color:#1a5276;\">Mucuna bracteata</a> o <a href=\"/products/pueraria-java",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "tr4-banana-fusarium-wilt-soil-recovery-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/csb-organico-the-organic-fertilizer",
+    "href=\"/products/rootlife-the-organic-water-nutrient-reservoir-for-plants",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 10,
+   "near": "enmiendas orgánicas como el compost, y productos a base de ácido húmico como <a href=\"/products/soilboost-ea-1kg\" style=\"color:#1a5276;\">SoilBoost EA</a>, para apoyar la materia orgánica del s",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "mspo-ghg-reporting-fertiliser-programme-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/csb-organico-the-organic-fertilizer",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 10,
+   "near": "do de nitrógeno de cada producto, incluidos los fertilizantes orgánicos como <a href=\"/products/csb-organico-the-organic-fertilizer\" style=\"color:#1a5276;\">CSB Organico</a>, que fabrica Chemiseed.</p>\n<p><a href",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "indonesia-b40-biodiesel-palm-oil-supply-impact",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 10,
+   "near": " orgánica del suelo es un problema que se agrava en las plantaciones viejas. <a href=\"/products/soilboost-ea-1kg\" style=\"color:#1a5276;\">SoilBoost EA</a>, un acondicionador de suelo húmico, pu",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "rspo-ish-2024-standard-changes-smallholder-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/csb-organico-the-organic-fertilizer",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/seed-activator",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 13,
+   "near": "a a mantener y prepare un plan escrito de manejo de la fertilización. Si usa <a href=\"/products/seed-activator\" style=\"color:#1a5276;\">Seed Activator</a> o establece un cultivo de cobertura ",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "iron-toxicity-rice-paddy-soil-management-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/csb-organico-the-organic-fertilizer",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 7,
+   "near": "tensidad del bronceado incluso sin cambiar el estado del hierro en el suelo. <a href=\"/products/soilboost-ea-1kg\" style=\"color:#1a5276;\">SoilBoost EA</a>, un acondicionador de suelo húmico que",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "liming-acid-soils-tropical-malaysia-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/csb-organico-the-organic-fertilizer",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 7,
+   "near": "lo. Es un suelo que aprovecha mejor cada kilogramo de fertilizante aplicado. <a href=\"/products/soilboost-ea-1kg\" style=\"color:#1a5276;\">SoilBoost EA</a>, un acondicionador de suelo húmico que",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "kcl-potassium-chloride-oil-palm-fertiliser-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 10,
+   "near": "a edad de sus palmas.</p>\n<p>La salud del suelo apoya el manejo del cloruro. <a href=\"/products/soilboost-ea-1kg\" style=\"color:#1a5276;\">SoilBoost EA</a>, un acondicionador de suelo húmico, pu",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "black-pepper-nutrition-sarawak-malaysia-yield",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/csb-organico-the-organic-fertilizer",
+    "href=\"/products/rootlife-the-organic-water-nutrient-reservoir-for-plants",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 10,
+   "near": "entre aplicaciones fraccionadas, aunque esto no se ha medido en la pimienta. <a href=\"/products/soilboost-ea-1kg\" style=\"color:#1a5276;\">SoilBoost EA</a>, un acondicionador de suelo húmico que",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "zinc-deficiency-paddy-rice-malaysia-agronomic-solutions",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/csb-organico-the-organic-fertilizer",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 7,
+   "near": " del grano.</p>\n<p>La materia orgánica del suelo también influye en el zinc. <a href=\"/products/soilboost-ea-1kg\" style=\"color:#1a5276;\">SoilBoost EA</a>, un acondicionador de suelo a base de ",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "pineapple-nutrition-management-site-specific-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/csb-organico-the-organic-fertilizer",
+    "href=\"/products/hyacinth-plus",
+    "href=\"/products/rootlife-the-organic-water-nutrient-reservoir-for-plants",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 13,
+   "near": "osta oeste, que incluyen turba además de suelos minerales de textura ligera. <a href=\"/products/soilboost-ea-1kg\" style=\"color:#1a5276;\">SoilBoost EA</a>, aplicado durante la preparación de la",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "rubber-ccru-2024-controlled-release-urea-hevea",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/seed-activator",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 13,
+   "near": "n ambas fases desaprovecha la oportunidad de optimizar cada etapa. El uso de <a href=\"/products/mucuna-bracteata-mb\" style=\"color:#1a5276;\">Mucuna bracteata</a> o <a href=\"/products/pueraria-java",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "oil-palm-planting-density-research-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 10,
+   "near": "dad de volumen de suelo aumenta la competencia por los nutrientes retenidos. <a href=\"/products/soilboost-ea-1kg\" style=\"color:#1a5276;\">SoilBoost EA</a>, aplicado a lo largo de las hileras de",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "vermicompost-tropical-plantation-research-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/csb-organico-the-organic-fertilizer",
+    "href=\"/products/hyacinth-plus",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 10,
+   "near": "cación de vermicompost suelen informar una mayor actividad de estas enzimas. <a href=\"/products/soilboost-ea-1kg\" style=\"color:#1a5276;\">SoilBoost EA</a>, un acondicionador de suelo a base de ",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "calcium-boron-tropical-fruit-mango-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/csb-organico-the-organic-fertilizer",
+    "href=\"/products/hyacinth-plus",
+    "href=\"/products/rootlife-the-organic-water-nutrient-reservoir-for-plants",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 13,
+   "near": "ucto.</p>\n<h3><strong>La estrategia de aplicación combinada</strong></h3>\n<p><a href=\"/products/soilboost-ea-1kg\" style=\"color:#1a5276;\">SoilBoost EA</a>, aplicado antes de la floración, mejor",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "magnesium-deficiency-oil-palm-orange-frond-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 6,
+   "near": "plificado por la alta carga de K de los programas de fertilización estándar. <a href=\"/products/soilboost-ea-1kg\" style=\"color:#1a5276;\">SoilBoost EA</a>, un acondicionador de suelo húmico, pu",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "soil-organic-carbon-sequestration-oil-palm-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/csb-organico-the-organic-fertilizer",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 13,
+   "near": "iran los microbios en lugar de estabilizarse. Los cultivos de cobertura como <a href=\"/products/mucuna-bracteata-mb\" style=\"color:#1a5276;\">Mucuna bracteata</a> y <a href=\"/products/pueraria-java",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "mycorrhizal-fungi-oil-palm-phosphorus-uptake-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 13,
+   "near": " las poblaciones de HMA entre las palmas. Las leguminosas de cobertura, como <a href=\"/products/mucuna-bracteata-mb\" style=\"color:#1a5276;\">Mucuna bracteata</a>, <a href=\"/products/pueraria-javan",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "phosphorus-fixation-acid-soils-malaysia-ultisols-management",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/csb-organico-the-organic-fertilizer",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 9,
+   "near": "el fosfato aplicado.</p>\n<p>La materia orgánica, incluido el ácido húmico de <a href=\"/products/soilboost-ea-1kg\" style=\"color:#1a5276;\">SoilBoost EA</a>, se propone a menudo como forma de red",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "soil-compaction-oil-palm-plantation-heavy-machinery-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/rootlife-the-organic-water-nutrient-reservoir-for-plants",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 17,
+   "near": " corregir el problema físico de fondo.</p>\n<p>Los cultivos de cobertura como <a href=\"/products/mucuna-bracteata-mb\" style=\"color:#1a5276;\">Mucuna bracteata</a> y <a href=\"/products/pueraria-java",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "boron-deficiency-oil-palm-unopened-spear-malaysia-management",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/csb-organico-the-organic-fertilizer",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 7,
+   "near": "con más materia orgánica tienden a perder menos boro por lixiviación.</p>\n<p><a href=\"/products/soilboost-ea-1kg\" style=\"color:#1a5276;\">SoilBoost EA</a> puede formar parte de un programa de m",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "foliar-amino-acid-biostimulant-stress-recovery-oil-palm-rubber-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/seed-activator",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 7,
+   "near": "odo, se vería comprometido durante ese largo período de recuperación.</p>\n<p><a href=\"/products/soilboost-ea-1kg\" style=\"color:#1a5276;\">SoilBoost EA</a> puede utilizarse junto con las pulveri",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "water-hyacinth-green-manure-soil-amendment-malaysia-hyacinth-plus",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/csb-organico-the-organic-fertilizer",
+    "href=\"/products/hyacinth-plus",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 14,
+   "near": "rada, tienen más sentido aplicaciones de mantenimiento menores. Las dosis de <a href=\"/products/hyacinth-plus\" style=\"color:#1a5276;\">Hyacinth Plus</a> se definen en la cotización, a partir",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/centrosema-pubescens-cp",
+    "href=\"/products/seed-activator",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 11,
+   "near": "dales en maduración, junto con otras leguminosas tolerantes a la sombra como <a href=\"/products/calopogonium-caeruleum-cc\" style=\"color:#1a5276;\">Calopogonium caeruleum</a>.</p>\n<p>En ensayos en entrel",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-mulch-soil-moisture-evapotranspiration-malaysia-water",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/rootlife-the-organic-water-nutrient-reservoir-for-plants",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 17,
+   "near": " solo puede no bastar para superar períodos secos prolongados. Aquí es donde <a href=\"/products/rootlife-the-organic-water-nutrient-reservoir-for-plants\" style=\"color:#1a5276;\">Rootlife</a> cumple una función complementaria. Rootlif",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "seed-priming-legume-cover-crops-germination-tropical-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/centrosema-pubescens-cp",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/seed-activator"
+   ],
+   "n": 20,
+   "near": ">El acondicionamiento con bioestimulante, que es el mecanismo en que se basa <a href=\"/products/seed-activator\" style=\"color:#1a5276;\">Seed Activator</a>, combina la hidratación con el aport",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/centrosema-pubescens-cp",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 20,
+   "near": "de fijación de nitrógeno inferior a la óptima.</p>\n<p>En el caso concreto de <a href=\"/products/mucuna-bracteata-mb\" style=\"color:#1a5276;\">Mucuna bracteata</a>, un estudio de dilución isotópica ",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "sulfur-nutrition-rubber-tree-hevea-brasiliensis-latex-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/csb-organico-the-organic-fertilizer",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 8,
+   "near": "por lo que aumentar la CIC no detiene por sí solo la lixiviación de sulfato. <a href=\"/products/soilboost-ea-1kg\" style=\"color:#1a5276;\">SoilBoost EA</a>, un acondicionador de suelo a base de ",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "zinc-copper-deficiency-cacao-theobroma-malaysia-sabah-micronutrients",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/seed-activator",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 8,
+   "near": "uajado de mazorcas abastecen al cultivo cuando la demanda alcanza su máximo. <a href=\"/products/soilboost-ea-1kg\" style=\"color:#1a5276;\">SoilBoost EA</a>, un acondicionador de suelo a base de ",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "organic-matter-decomposition-tropical-soil-humic-acid-stability-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/csb-organico-the-organic-fertilizer",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 10,
+   "near": "a vez forman una reserva grande y persistente de carbono en el suelo.</p>\n<p><a href=\"/products/soilboost-ea-1kg\" style=\"color:#1a5276;\">SoilBoost EA</a> aporta ácido húmico, una forma de carb",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "oil-palm-frond-stacking-nutrient-recycling-decomposition-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/all",
+    "href=\"/pages/contact-us",
+    "href=\"/products/csb-organico-the-organic-fertilizer",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 13,
+   "near": "ia al captar la liberación temprana de K que de otro modo podría lixiviarse. <a href=\"/products/mucuna-bracteata-mb\" style=\"color:#1a5276;\">Mucuna bracteata</a> y <a href=\"/products/pueraria-java",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "ganoderma-basal-stem-rot-oil-palm-malaysia-biological-control-soil",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/csb-organico-the-organic-fertilizer",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 4,
+   "near": "una forma de estimular los agentes biológicos (Susanto et al., 2005).</p>\n<p><a href=\"/products/soilboost-ea-1kg\">SoilBoost EA</a>, un acondicionador de suelo húmico a base de leonardita, pued",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "silicon-nutrition-oil-palm-malaysia-ganoderma-resistance-stem-strength",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/products/csb-organico-the-organic-fertilizer",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 4,
+   "near": "n silicio se integra de forma natural con un programa de biología del suelo. <a href=\"/products/soilboost-ea-1kg\">SoilBoost EA</a>, un acondicionador de suelo a base de ácido húmico, se utiliz",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "liming-acid-soils-dolomite-oil-palm-malaysia-ph-calcium-magnesium",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/csb-organico-the-organic-fertilizer",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 6,
+   "near": "idad que los mismos insumos en suelos fuertemente ácidos sin tratar.</p>\n\n<p><a href=\"/products/soilboost-ea-1kg\">SoilBoost EA</a>, un acondicionador de suelo húmico, y <a href=\"/products/csb-",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "biochar-oil-palm-biomass-tropical-acid-soil-malaysia-emissions",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/products/csb-organico-the-organic-fertilizer",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 3,
+   "near": "isponible para la planta. Utilizado junto con acondicionadores de suelo como <a href=\"/products/soilboost-ea-1kg\">SoilBoost EA</a> e insumos orgánicos, el biocarbón puede formar parte de un pr",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "empty-fruit-bunch-efb-soil-amendment-compost-oil-palm-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/products/csb-organico-the-organic-fertilizer",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 3,
+   "near": "geno, potasio y material estructural. Un acondicionador de suelo húmico como <a href=\"/products/soilboost-ea-1kg\">SoilBoost EA</a> añade carbono orgánico y puede favorecer la estructura del su",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/products/csb-organico-the-organic-fertilizer",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 5,
+   "near": " superficial de amonio que impulsa el escape de amoníaco de la urea.</p>\n\n<p><a href=\"/products/csb-organico-the-organic-fertilizer\">CSB Organico</a> aporta nitrógeno en formas ligadas a compuestos orgánicos que",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "ffb-quality-peak-harvest-season-oil-palm-malaysia-nutrition-ripeness",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/products/csb-organico-the-organic-fertilizer",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/plant-boost"
+   ],
+   "n": 4,
+   "near": "ues sin tratar antes de usarlos de forma amplia.</p>\n\n<p>En cuanto al suelo, <a href=\"/products/plant-boost\">SoilBoost EA</a> aplicado en la zona radicular durante el periodo previo a la ",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "oil-palm-trunk-recycling-replanting-zero-burn-malaysia-soil-organic-matter",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/products/csb-organico-the-organic-fertilizer",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 5,
+   "near": "gánicas) reduce la relación C:N efectiva y puede acelerar la descomposición. <a href=\"/products/soilboost-ea-1kg\">SoilBoost EA</a>, un acondicionador de suelo, puede aplicarse a las pilas de a",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "soil-erosion-sloping-oil-palm-malaysia-cover-crop-runoff-management",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/seed-activator",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 6,
+   "near": "geno y suprimen las malezas, por lo que hacen algo más que sujetar el suelo. <a href=\"/products/mucuna-bracteata-mb\">Mucuna bracteata</a> puede alcanzar una cobertura completa del suelo en la ent",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "mucuna-bracteata-weed-suppression-vs-herbicide-cost-malaysia-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/seed-activator",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 4,
+   "near": "ento de MB. Para una cotización de semilla de MB para su sitio y superficie, <a href=\"/pages/contact-us?product=mucuna-bracteata-mb\">solicite una cotización</a>.</p>\n\n<p>MB además fij",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/centrosema-pubescens-cp",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/seed-activator"
+   ],
+   "n": 6,
+   "near": "ecuadas para diferentes condiciones del sitio y objetivos de manejo.</p>\n\n<p><a href=\"/products/mucuna-bracteata-mb\">Mucuna bracteata</a> es la opción principal en la mayoría de las situaciones d",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/seed-activator"
+   ],
+   "n": 5,
+   "near": "de ambas especies puede ser deficiente sin un inoculante de rizobios eficaz. <a href=\"/products/seed-activator\">Seed Activator</a>, que contiene un inoculante de rizobios, puede apoyar la no",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "calopogonium-caeruleum-shade-tolerant-cover-crop-malaysia-oil-palm-canopy",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/centrosema-pubescens-cp",
+    "href=\"/products/seed-activator"
+   ],
+   "n": 5,
+   "near": "y requiere un manejo inicial de malezas más cuidadoso. Tratar la semilla con <a href=\"/products/seed-activator\">Seed Activator</a> antes de la siembra tiene como objetivo favorecer la germin",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "biological-nitrogen-fixation-legume-cover-crops-oil-palm-malaysia-bnf",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/products/calopogonium-mucunoides-cm",
+    "href=\"/products/centrosema-pubescens-cp",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/seed-activator",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 6,
+   "near": "e del momento oportuno (en particular durante el desarrollo de los racimos). <a href=\"/products/soilboost-ea-1kg\">SoilBoost EA</a>, un acondicionador de suelo y no una fuente de nitrógeno, pue",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-dry-spell-management-malaysia-el-nino-moisture-conservation",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 4,
+   "near": "rada no se ajusta bien a la severidad de la estación seca del sitio.</p>\n\n<p><a href=\"/products/pueraria-javanica-pj\">Pueraria javanica</a> tiene una tolerancia a la sequía de baja a moderada. Tro",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/csb-organico-the-organic-fertilizer",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/seed-activator",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 8,
+   "near": "to comparable, sobre todo una vez que se cierra el dosel del caucho.</p>\n\n<p><a href=\"/products/pueraria-javanica-pj\">Pueraria javanica</a> es una especie principal habitual en las entrelíneas del",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "palm-oil-mill-effluent-pome-soil-amendment-malaysia-biofertiliser",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/contact-us",
+    "href=\"/products/csb-organico-the-organic-fertilizer",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 6,
+   "near": "que favorece el desarrollo de las raíces y la infiltración del agua.</p>\n\n<p><a href=\"/products/soilboost-ea-1kg\">SoilBoost EA</a>, un acondicionador de suelo de ácido húmico, puede usarse en ",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "potassium-deficiency-oil-palm-smallholder",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/contact-us",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 3,
+   "near": "nes frente a la lixiviación. Un acondicionador de suelo de ácido húmico como <a href=\"/products/soilboost-ea-1kg\">SoilBoost EA</a> (pH 3.84) puede apoyar la estructura del suelo y la capacidad",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "calopogonium-caeruleum-vs-mucunoides",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/calopogonium-mucunoides-cm"
+   ],
+   "n": 3,
+   "near": "e más una mezcla que una sola especie. Chemiseed suministra semilla tanto de <a href=\"/products/calopogonium-caeruleum-cc\">Calopogonium caeruleum</a> como de <a href=\"/products/calopogonium-mucunoides-",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-tropical-acid-soils-meta-analysis",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/products/plant-boost"
+   ],
+   "n": 2,
+   "near": "sladado desde otra franja de pH.</p>\n<h2>¿Dónde encaja SoilBoost EA?</h2>\n<p><a href=\"/products/plant-boost\">SoilBoost EA</a> es un acondicionador de suelo húmico de leonardita. El anális",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-seed-mix-design-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/centrosema-pubescens-cp",
+    "href=\"/products/pueraria-javanica-pj"
+   ],
+   "n": 4,
+   "near": " pendientes y su etapa de siembra. Para diseñar una mezcla para sus bloques, <a href=\"/pages/contact-us\">solicite una cotización</a> o hable con un agrónomo de Chemiseed por WhatsApp ",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "oryctes-rhinoceros-lure-management",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/pages/rhinoceros-beetle-pheromone-trap-rb-lure"
+   ],
+   "n": 2,
+   "near": "en marcha un programa de trampeo y saneamiento ajustado a sus bloques con el <a href=\"/pages/rhinoceros-beetle-pheromone-trap-rb-lure\">RB Lure</a>, <a href=\"/pages/contact-us?product=rb-lure\">solicite una cotizaci",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "sugarcane-weevil-cane-phorus-ipm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us"
+   ],
+   "n": 1,
+   "near": "n marcha un programa de trampeo y saneamiento con Cane-Phorus en sus campos, <a href=\"/pages/contact-us\">solicite una cotización</a> o hable con un agrónomo de Chemiseed por <a href=\"",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "legume-green-manure-before-rice-rotation",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/contact-us"
+   ],
+   "n": 2,
+   "near": "y el inoculante a su suelo, hable con un agrónomo de Chemiseed sobre nuestra <a href=\"/collections/cover-crop-seeds\">gama de semillas de leguminosas</a>. <a href=\"/pages/contact-us\">Solicite una ",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea-cover-crop-pairing-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/pueraria-javanica-pj",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 4,
+   "near": "a.</p>\n<h2>¿Qué aporta cada insumo?</h2>\n<p>Una leguminosa de cobertura como <a href=\"/products/pueraria-javanica-pj\">Pueraria javanica</a> o <a href=\"/products/calopogonium-caeruleum-cc\">Calopogo",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "durian-phytophthora-integrated-soil",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/contact-us",
+    "href=\"/products/plant-boost"
+   ],
+   "n": 3,
+   "near": " se infiltre en lugar de encharcarse. Un acondicionador de suelo húmico como <a href=\"/products/plant-boost\">SoilBoost EA</a> puede apoyar la estructura del suelo y la capacidad de interc",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "stylosanthes-guianensis-manganese-acid-soils",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/contact-us",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/pueraria-javanica-pj"
+   ],
+   "n": 4,
+   "near": "ónomo de Chemiseed sobre la semilla, el inoculante y el diseño de un ensayo. <a href=\"/pages/contact-us\">Solicite una cotización</a> o escríbanos por <a href=\"https://wa.me/6017237405",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "boron-cover-crops-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/contact-us"
+   ],
+   "n": 2,
+   "near": " corrección y selección del cultivo de cobertura. Solicite una cotización de <a href=\"/collections/cover-crop-seeds\">semilla de cultivo de cobertura</a> mediante nuestro <a href=\"/pages/contact-u",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "cacao-black-pod-husk-compost-shade",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/products/plant-boost"
+   ],
+   "n": 2,
+   "near": "o donde la estructura sea deficiente. Un acondicionador de ácido húmico como <a href=\"/products/plant-boost\">SoilBoost EA</a> puede apoyar la estructura del suelo y la retención de nutrie",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "mycorrhizae-nursery-stage-phosphorus-seedling",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 2,
+   "near": " de Chemiseed. Para sustratos de vivero ácidos, Chemiseed también suministra <a href=\"/products/soilboost-ea-1kg\">SoilBoost EA</a>, un acondicionador de suelo húmico que puede apoyar las condi",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "living-mulch-or-irrigation-dry-season",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/contact-us"
+   ],
+   "n": 2,
+   "near": "en la estación seca, hable con un agrónomo de Chemiseed sobre cómo elegir un <a href=\"/collections/cover-crop-seeds\">cultivo de cobertura</a> adecuado a su pendiente, su suelo y su riesgo de perí",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "vetiver-hedgerows-vs-cover-crops-slopes",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/contact-us"
+   ],
+   "n": 2,
+   "near": "a. Para planificar el control de la erosión en su terreno, consulte nuestras <a href=\"/collections/cover-crop-seeds\">semillas de cultivos de cobertura</a>, <a href=\"/pages/contact-us\">solicite un",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "replant-year-cover-crop-establishment-calendar",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/mucuna-bracteata-mb",
+    "href=\"/products/pueraria-javanica-pj"
+   ],
+   "n": 4,
+   "near": "s lluvias, hable con un agrónomo de Chemiseed. Semilla para este calendario: <a href=\"/products/pueraria-javanica-pj\">Pueraria javanica (PJ)</a>, <a href=\"/products/calopogonium-caeruleum-cc\">Calo",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "cost-stack-cover-crop-vs-herbicide-vs-manual",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/products/calopogonium-caeruleum-cc",
+    "href=\"/products/pueraria-javanica-pj"
+   ],
+   "n": 3,
+   "near": "ca de las palmas jóvenes.</li>\n</ul>\n<p>Una cobertura bien establecida, como <a href=\"/products/pueraria-javanica-pj\">Pueraria javanica</a> o <a href=\"/products/calopogonium-caeruleum-cc\">Calopogo",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "biofertilisers-oil-palm-pgpr-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/pages/contact-us",
+    "href=\"/products/plant-boost"
+   ],
+   "n": 5,
+   "near": "l suelo para que los microorganismos tengan de qué vivir. Las leguminosas de <a href=\"/collections/cover-crop-seeds\">cobertura</a> aportan materia orgánica y fijan nitrógeno, alimentando a la com",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "soil-microbiome-testing-estates",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us"
+   ],
+   "n": 1,
+   "near": "una línea base razonable del microbioma, hable con un agrónomo de Chemiseed. <a href=\"/pages/contact-us\">Solicite una cotización</a> o escríbanos por <a href=\"https://wa.me/6017237405",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "eudr-documentation-toolkit-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/products/pueraria-javanica-pj"
+   ],
+   "n": 2,
+   "near": "es sustentables son específicas y modestas. Una leguminosa de cobertura como <a href=\"/products/pueraria-javanica-pj\">Pueraria javanica</a> proporciona cobertura del suelo que protege la superfici",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/evidence-hub",
+    "href=\"/pages/humic-acid-for-soil-guide",
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/pages/soilboost-ea-application-rate-calculator",
+    "href=\"/pages/soilboost-ea-banana-field-trial-fpa-3227",
+    "href=\"/pages/soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "n": 12,
+   "near": "nsayo completo, con la tabla de resultados, el gráfico y la cita, en nuestra <a href=\"/pages/soilboost-ea-banana-field-trial-fpa-3227\">página del ensayo de campo de SoilBoost EA en banano</a> (FPA EUP 3227), o en ",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "calopogonium-mucunoides-cm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/advanced-cover-crop-calculator",
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/best-cover-crop-for-rubber",
+    "href=\"/pages/calopogonium-mucunoides-cover-crop-guide",
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/pages/cover-crops-guide"
+   ],
+   "n": 15,
+   "near": "verificada y específica para CM. Para una germinación óptima, considere usar <a href=\"/products/seed-activator\">Seed Activator</a> durante la siembra.</p>\n<p> </p>\n<p><strong>HÁBITO DE CRECI",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/advanced-cover-crop-calculator",
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/best-cover-crop-for-rubber",
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/pages/nitrogen-fixation-calculator",
+    "href=\"/pages/pueraria-javanica-tropical-plantations-guide"
+   ],
+   "n": 16,
+   "near": "> 913:169335). Para obtener resultados óptimos de germinación, combínela con <a href=\"/products/seed-activator\">Seed Activator</a> durante la siembra. Vea también: <a href=\"/pages/pueraria-j",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/advanced-cover-crop-calculator",
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/best-cover-crop-for-rubber",
+    "href=\"/pages/centrosema-pubescens-cover-crop-guide",
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/pages/cover-crops-guide"
+   ],
+   "n": 16,
+   "near": " verificada y específica para CP. Para una germinación óptima, combínela con <a href=\"/products/seed-activator\">Seed Activator</a>.</p>\n<p> </p>\n<p><strong>HÁBITO DE CRECIMIENTO</strong><br>",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "mucuna-bracteata-mb",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/advanced-cover-crop-calculator",
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/best-cover-crop-for-rubber",
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/pages/cover-crops-guide",
+    "href=\"/pages/mucuna-bracteata-cover-crop-guide"
+   ],
+   "n": 17,
+   "near": "e fertilizante. Para una comparación detallada especie por especie, consulte <a href=\"/pages/pueraria-javanica-vs-mucuna-bracteata-comparison\">Comparación PJ frente a MB</a>.</p>\n<p> </p>\n<p><strong>HÁBITO DE CRECIMIENTO<",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "calopogonium-caeruleum-cc",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/advanced-cover-crop-calculator",
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/best-cover-crop-for-rubber",
+    "href=\"/pages/calopogonium-caeruleum-cover-crop-guide",
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/pages/cover-crops-guide"
+   ],
+   "n": 16,
+   "near": "a cifra que no podemos respaldar. Para una germinación óptima, combínela con <a href=\"/products/seed-activator\">Seed Activator</a>.</p>\n<p> </p>\n<p><strong>HÁBITO DE CRECIMIENTO</strong><br>",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "rootlife-the-organic-water-nutrient-reservoir-for-plants",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/contact-us",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 6,
+   "near": "asplantadas. Para un mejor acondicionamiento del suelo, combine Rootlife con <a href=\"/products/soilboost-ea-1kg\">SoilBoost EA</a> para una mejora integral de la zona radicular.</p>\n<p dir=\"lt",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "seed-activator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb"
+   ],
+   "n": 6,
+   "near": "ar el establecimiento del cultivo. Es especialmente eficaz cuando se usa con <a href=\"/pages/cover-crop-comparison-pj-cm-cp-mb\">semillas de leguminosas de cobertura</a> como PJ, CM, CP y MB.</p>\n<p dir=\"ltr",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "csb-organico-the-organic-fertilizer",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/contact-us",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 6,
+   "near": "alidad del suelo duradera. Para mejores resultados, combine CSB Organico con <a href=\"/products/soilboost-ea-1kg\">SoilBoost EA</a> para mejorar la retención de nutrientes y la estructura del s",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/evidence-hub",
+    "href=\"/pages/humic-acid-for-soil-guide",
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/pages/soilboost-ea-application-rate-calculator",
+    "href=\"/pages/soilboost-ea-banana-field-trial-fpa-3227",
+    "href=\"/pages/soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "n": 12,
+   "near": "nsayo completo, con la tabla de resultados, el gráfico y la cita, en nuestra <a href=\"/pages/soilboost-ea-banana-field-trial-fpa-3227\">página del ensayo de campo de SoilBoost EA en banano</a> (FPA EUP 3227), o en ",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "soil-conditioner-soilboost-ea-500g",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/evidence-hub",
+    "href=\"/pages/humic-acid-for-soil-guide",
+    "href=\"/pages/soil-enhancer-vs-fertilizer-difference",
+    "href=\"/pages/soilboost-ea-application-rate-calculator",
+    "href=\"/pages/soilboost-ea-durian-fruit-trees-guide",
+    "href=\"/pages/soilboost-ea-field-observations"
+   ],
+   "n": 12,
+   "near": "a dosis y métodos de aplicación a escala de plantación, consulte la ficha de <a href=\"/products/plant-boost\">SoilBoost EA 25kg</a>.</p>\n<div style=\"margin:1.5em 0;padding:1em 1.25em;backg",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "rootlife-sachet-the-organic-water-nutrient-reservoir-for-plants",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/contact-us",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 6,
+   "near": "asplantadas. Para un mejor acondicionamiento del suelo, combine Rootlife con <a href=\"/products/soilboost-ea-1kg\">SoilBoost EA</a> para una mejora integral de la zona radicular.</p>\n<p dir=\"lt",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "hyacinth-plus",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "href=\"/pages/contact-us",
+    "href=\"/products/soilboost-ea-1kg"
+   ],
+   "n": 4,
+   "near": "dicionador de suelo, no una fuente de NPK.</p>\n<p>Puede utilizarse junto con <a href=\"/products/soilboost-ea-1kg\">SoilBoost EA</a> en un programa de acondicionamiento del suelo.</p>\n<h2 dir=\"l",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "eggplant-long-purple-seeds",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us"
+   ],
+   "n": 1,
+   "near": "tro a granel para productores, distribuidores y compradores institucionales. <a href=\"/pages/contact-us?product=eggplant-long-purple-seeds\">Solicite una cotización</a> para conocer lo",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "squash-extra-maligat-seeds",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us"
+   ],
+   "n": 1,
+   "near": "tro a granel para productores, distribuidores y compradores institucionales. <a href=\"/pages/contact-us?product=squash-extra-maligat-seeds\">Solicite una cotización</a> para conocer lo",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "okra-smooth-green-seeds",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us"
+   ],
+   "n": 1,
+   "near": "tro a granel para productores, distribuidores y compradores institucionales. <a href=\"/pages/contact-us?product=okra-smooth-green-seeds\">Solicite una cotización</a> para conocer los t",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "pechay-black-behi-seeds",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us"
+   ],
+   "n": 1,
+   "near": "tro a granel para productores, distribuidores y compradores institucionales. <a href=\"/pages/contact-us?product=pechay-black-behi-seeds\">Solicite una cotización</a> para conocer los t",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "pole-sitao-super-green-xl-seeds",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us"
+   ],
+   "n": 1,
+   "near": "tro a granel para productores, distribuidores y compradores institucionales. <a href=\"/pages/contact-us?product=pole-sitao-super-green-xl-seeds\">Solicite una cotización</a> para conoc",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "coconut-fibre-net",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/cover-crop-seeds",
+    "href=\"/collections/slope-protection",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-comparison-pj-cm-cp-mb",
+    "href=\"/pages/cover-crops-erosion-control-tropical-plantations",
+    "href=\"/pages/soil-erosion-calculator"
+   ],
+   "n": 8,
+   "near": " especie o la mezcla adecuada para su talud, su pluviometría y su dosel. Lea <a href=\"/pages/cover-crops-erosion-control-tropical-plantations\">cultivos de cobertura para el control de la erosión</a>, compare las especies ",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-seeds",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/collections/slope-protection",
+    "href=\"/pages/become-a-distributor",
+    "href=\"/pages/best-cover-crop-for-oil-palm",
+    "href=\"/pages/best-cover-crop-for-rubber",
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crop-seeds-supplier-southeast-asia",
+    "href=\"/pages/cover-crops-erosion-control-tropical-plantations",
+    "href=\"/pages/cover-crops-guide"
+   ],
+   "n": 22,
+   "near": "aptadas a la etapa del dosel, el tipo de suelo y la superficie en hectáreas. <a href=\"/pages/best-cover-crop-for-oil-palm\" style=\"color:#2E75B6;\">Guía para palma de aceite</a> | <a href=\"/pages/best-co",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "collection"
+  },
+  {
+   "action": "note",
+   "handle": "soil-conditioners",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us"
+   ],
+   "n": 1,
+   "near": "res de todo el mundo a petición, desde Malasia; indíquenos el destino cuando <a href=\"/pages/contact-us\">solicite una cotización</a>. Cuando el país de destino exige un certificado fi",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "collection"
+  },
+  {
+   "action": "note",
+   "handle": "all-products",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us"
+   ],
+   "n": 1,
+   "near": "de 2003. Atendemos a compradores de todo el mundo a petición, desde Malasia; <a href=\"/pages/contact-us\">solicite una cotización</a> para conocer precios, pedido mínimo y plazo de ent",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "collection"
+  },
+  {
+   "action": "note",
+   "handle": "vegetable-seeds",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us"
+   ],
+   "n": 1,
+   "near": "n, pechay Black Behi y sitao de guía Super Green XL. Suministro a granel por <a href=\"/pages/contact-us\">cotización</a>, con datos de germinación del lote actual disponibles a petició",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "collection"
+  },
+  {
+   "action": "note",
+   "handle": "slope-protection",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "href=\"/pages/contact-us",
+    "href=\"/pages/cover-crops-erosion-control-tropical-plantations"
+   ],
+   "n": 2,
+   "near": "inco especies de leguminosas según su talud, su pluviometría y su dosel. Lea <a href=\"/pages/cover-crops-erosion-control-tropical-plantations\">cultivos de cobertura para el control de la erosión</a>, o <a href=\"/pages/con",
+   "note": true,
+   "rule": "note-es-internal-links",
+   "type": "collection"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "alt-humic-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "alt-humic-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "alt-humic-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "alt-humic-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "img-width-whatsapp | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "img-width-whatsapp | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "img-width-whatsapp | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "img-width-whatsapp | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "note-es-internal-links | es | article | note": {
+   "matches": 1022,
+   "records": 113
+  },
+  "note-es-internal-links | es | collection | note": {
+   "matches": 27,
+   "records": 5
+  },
+  "note-es-internal-links | es | page | note": {
+   "matches": 785,
+   "records": 97
+  },
+  "note-es-internal-links | es | product | note": {
+   "matches": 157,
+   "records": 19
+  }
+ }
+}
