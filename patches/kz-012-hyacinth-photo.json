@@ -1,0 +1,19 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "fil",
+  "es",
+  "id"
+ ],
+ "rules": [
+  {
+   "id": "hyacinth-photo-jpg",
+   "locale": "*",
+   "find": "Kudzuseeds_Hyacinth_Plus\\.png(\\?v=\\d+)?",
+   "put": "Kudzuseeds_Hyacinth_Plus_25kg_front.jpg?v=1796697735"
+  }
+ ],
+ "status": "Dry run, 7 Dec 2026: page text that shows the Hyacinth Plus bag photo points at the smaller JPEG (Ahrefs: image file size too large)."
+}
