@@ -1,0 +1,92 @@
+{
+ "check": [],
+ "errors": [],
+ "left_after": [],
+ "mode": "applied",
+ "patch": "kz-012-hyacinth-photo",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "e-catalogue",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Kudzuseeds_Hyacinth_Plus.png?v=1779777004"
+   ],
+   "n": 1,
+   "near": "ground: #fff;\"><img src=\"https://cdn.shopify.com/s/files/1/0676/3505/2854/files/Kudzuseeds_Hyacinth_Plus.png?v=1779777004&amp;width=600\" alt=\"Hyacinth Plus bag, an organic soil amendment made from wate",
+   "note": false,
+   "rule": "hyacinth-photo-jpg",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "e-catalogue",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Kudzuseeds_Hyacinth_Plus.png?v=1779777004"
+   ],
+   "n": 1,
+   "near": "ground: #fff;\"><img src=\"https://cdn.shopify.com/s/files/1/0676/3505/2854/files/Kudzuseeds_Hyacinth_Plus.png?v=1779777004&amp;width=600\" alt=\"Bag ng Hyacinth Plus, organic na pampabuti ng lupa na gawa ",
+   "note": false,
+   "rule": "hyacinth-photo-jpg",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "e-catalogue",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Kudzuseeds_Hyacinth_Plus.png?v=1779777004"
+   ],
+   "n": 1,
+   "near": "ground: #fff;\"><img src=\"https://cdn.shopify.com/s/files/1/0676/3505/2854/files/Kudzuseeds_Hyacinth_Plus.png?v=1779777004&amp;width=600\" alt=\"Saco de Hyacinth Plus, una enmienda orgánica del suelo elab",
+   "note": false,
+   "rule": "hyacinth-photo-jpg",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "e-catalogue",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kudzuseeds_Hyacinth_Plus.png?v=1779777004"
+   ],
+   "n": 1,
+   "near": "ground: #fff;\"><img src=\"https://cdn.shopify.com/s/files/1/0676/3505/2854/files/Kudzuseeds_Hyacinth_Plus.png?v=1779777004&amp;width=600\" alt=\"Karung Hyacinth Plus, pembenah tanah organik yang dibuat da",
+   "note": false,
+   "rule": "hyacinth-photo-jpg",
+   "type": "page"
+  }
+ ],
+ "saved": 4,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "kudzu",
+ "tally": {
+  "hyacinth-photo-jpg | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hyacinth-photo-jpg | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hyacinth-photo-jpg | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hyacinth-photo-jpg | id | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
