@@ -1,7 +1,7 @@
 {
  "store": "kudzu",
- "active": true,
- "apply": true,
+ "active": false,
+ "apply": false,
  "languages": [
   "fil",
   "es",
@@ -15,5 +15,5 @@
    "put": "Kudzuseeds_Hyacinth_Plus_25kg_front.jpg?v=1796697735"
   }
  ],
- "status": "Apply, 7 Dec 2026: e-catalogue page shows the smaller JPEG of the Hyacinth Plus bag photo in en, fil, es, id."
+ "status": "Applied 7 Dec 2026 and switched off: e-catalogue page (en, fil, es, id) now shows Kudzuseeds_Hyacinth_Plus_25kg_front.jpg in place of the 1.2 MB PNG. 4 records saved."
 }
