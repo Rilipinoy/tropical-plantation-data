@@ -1,0 +1,91 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "patch": "cs-019-help-page-note",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "how-can-we-help",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "A friendly note for suppliers: at this time, Chemiseed is not taking on products from othe"
+   ],
+   "n": 1,
+   "near": "6px;background:#f5f5f5;border-left:4px solid #9E9D24;border-radius:0 4px 4px 0\">A friendly note for suppliers: at this time, Chemiseed is not taking on products from other companies to distribute or represent, so we are not able to reply to offers of that kind. Would you like to distribute our products? Please choose <a href=\"/pages/become",
+   "note": false,
+   "rule": "hcwh-note-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "how-can-we-help",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Nota mesra untuk pembekal: buat masa ini, Chemiseed tidak menerima produk daripada syarika"
+   ],
+   "n": 1,
+   "near": "6px;background:#f5f5f5;border-left:4px solid #9E9D24;border-radius:0 4px 4px 0\">Nota mesra untuk pembekal: buat masa ini, Chemiseed tidak menerima produk daripada syarikat lain untuk diedarkan atau diwakili, jadi kami tidak dapat membalas tawaran sedemikian. Berminat untuk mengedarkan produk kami? Sila pilih <a href=\"/ms/pages/become-a-",
+   "note": false,
+   "rule": "hcwh-note-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "how-can-we-help",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Catatan untuk pemasok: saat ini Chemiseed belum menerima produk dari perusahaan lain untuk"
+   ],
+   "n": 1,
+   "near": "6px;background:#f5f5f5;border-left:4px solid #9E9D24;border-radius:0 4px 4px 0\">Catatan untuk pemasok: saat ini Chemiseed belum menerima produk dari perusahaan lain untuk didistribusikan atau diwakili, sehingga kami tidak dapat membalas penawaran semacam itu. Ingin menjadi distributor produk kami? Silakan pilih <a href=\"/id/pages/become-",
+   "note": false,
+   "rule": "hcwh-note-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "how-can-we-help",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Una nota para proveedores: por el momento, Chemiseed no está incorporando productos de otr"
+   ],
+   "n": 1,
+   "near": "6px;background:#f5f5f5;border-left:4px solid #9E9D24;border-radius:0 4px 4px 0\">Una nota para proveedores: por el momento, Chemiseed no está incorporando productos de otras empresas para distribuirlos o representarlos, por lo que no podemos responder a ese tipo de propuestas. ¿Le gustaría distribuir nuestros productos? Elija <a href=\"/es/pages/conviertas",
+   "note": false,
+   "rule": "hcwh-note-es",
+   "type": "page"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "hcwh-note-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hcwh-note-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hcwh-note-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hcwh-note-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
