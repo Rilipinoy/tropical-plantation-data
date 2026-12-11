@@ -1,13 +1,13 @@
 {
  "store": "chemiseed",
- "active": true,
- "apply": true,
+ "active": false,
+ "apply": false,
  "languages": [
   "ms",
   "id",
   "es"
  ],
- "status": "Apply, 12 Dec 2026: phone number becomes a required field on seven Chemiseed lead forms (contact, consultation, availability, event meeting, project intake, field trial, institutional intake). Honeypot fields untouched.",
+ "status": "Applied 12 Dec 2026 and switched off: phone is a required field on seven Chemiseed lead forms (contact, consultation, availability, event meeting, project intake, field trial, institutional intake) in en, ms, id, es. Honeypots unchanged.",
  "rules": [
   {
    "id": "cs-eq-phone-input",

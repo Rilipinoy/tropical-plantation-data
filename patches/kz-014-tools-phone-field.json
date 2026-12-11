@@ -1,0 +1,577 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "fil",
+  "es",
+  "id"
+ ],
+ "status": "Dry run, 12 Dec 2026: required phone field added to the send-my-result step of the three calculators and to the climate checker lead form (Shaharil, 12 Dec: every form requires name, email and phone with a checked country code). Honeypot fields untouched.",
+ "rules": [
+  {
+   "id": "nfc-css",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "nitrogen-fixation-calculator"
+   ],
+   "find": "\\.nfc-tool input\\[type=\"email\"\\],(\\.nfc-tool textarea\\{[^}]*\\})(?!\\.nfc-tool \\.iti)",
+   "put": ".nfc-tool input[type=\"email\"],.nfc-tool input[type=\"tel\"],\\1.nfc-tool .iti{display:block;width:100%}"
+  },
+  {
+   "id": "nfc-var",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "nitrogen-fixation-calculator"
+   ],
+   "find": "(email=\\$\\(\"nfcLeadEmail\"\\)\\.value\\.trim\\(\\))(?!,phone)",
+   "put": "\\1,phone"
+  },
+  {
+   "id": "nfc-field-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "nitrogen-fixation-calculator"
+   ],
+   "find": "(<input type=\"email\" id=\"nfcLeadEmail\" autocomplete=\"email\" required>\\s*</div>)(?!\\s*<div>\\s*<label class=\"nfc-label\" for=\"nfcLeadPhone\")",
+   "put": "\\1<div><label class=\"nfc-label\" for=\"nfcLeadPhone\">Phone or WhatsApp</label><input type=\"tel\" id=\"nfcLeadPhone\" autocomplete=\"tel\" required></div>"
+  },
+  {
+   "id": "nfc-valid-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "nitrogen-fixation-calculator"
+   ],
+   "find": "\\{name(?::name)?,email(?::email)?\\}(:\\((formMsg|leadMsg)\\()",
+   "put": "(phone=(function(){var el=$(\"nfcLeadPhone\"),raw=el?el.value.trim():\"\",iti=el&&window.intlTelInput&&window.intlTelInput.getInstance?window.intlTelInput.getInstance(el):null,ok=null,full=\"\",cd=null;if(iti){try{ok=iti.isValidNumber();full=iti.getNumber()||\"\";cd=iti.getSelectedCountryData()}catch(e){}}if(ok!==!0&&ok!==!1){ok=/^[+]?[0-9][0-9 ().-]{6,18}$/.test(raw)}if(!full){full=(cd&&cd.dialCode&&raw.charAt(0)!==\"+\"?\"+\"+cd.dialCode+\" \":\"\")+raw}return raw&&ok?full:\"\"})())?{name:name,email:email,phone:phone}:(\\2(\"Please enter a valid phone number and pick your country code.\",!0),!1)\\1"
+  },
+  {
+   "id": "nfc-text-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "nitrogen-fixation-calculator"
+   ],
+   "find": "(\\+lead\\.email)(\\+)(?!String\\.fromCharCode\\(10\\)\\+\"Phone\\ or\\ WhatsApp)",
+   "put": "\\1+String.fromCharCode(10)+\"Phone or WhatsApp: \"+lead.phone\\2"
+  },
+  {
+   "id": "nfc-field-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "nitrogen-fixation-calculator"
+   ],
+   "find": "(<input type=\"email\" id=\"nfcLeadEmail\" autocomplete=\"email\" required>\\s*</div>)(?!\\s*<div>\\s*<label class=\"nfc-label\" for=\"nfcLeadPhone\")",
+   "put": "\\1<div><label class=\"nfc-label\" for=\"nfcLeadPhone\">Telepono o WhatsApp</label><input type=\"tel\" id=\"nfcLeadPhone\" autocomplete=\"tel\" required></div>"
+  },
+  {
+   "id": "nfc-valid-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "nitrogen-fixation-calculator"
+   ],
+   "find": "\\{name(?::name)?,email(?::email)?\\}(:\\((formMsg|leadMsg)\\()",
+   "put": "(phone=(function(){var el=$(\"nfcLeadPhone\"),raw=el?el.value.trim():\"\",iti=el&&window.intlTelInput&&window.intlTelInput.getInstance?window.intlTelInput.getInstance(el):null,ok=null,full=\"\",cd=null;if(iti){try{ok=iti.isValidNumber();full=iti.getNumber()||\"\";cd=iti.getSelectedCountryData()}catch(e){}}if(ok!==!0&&ok!==!1){ok=/^[+]?[0-9][0-9 ().-]{6,18}$/.test(raw)}if(!full){full=(cd&&cd.dialCode&&raw.charAt(0)!==\"+\"?\"+\"+cd.dialCode+\" \":\"\")+raw}return raw&&ok?full:\"\"})())?{name:name,email:email,phone:phone}:(\\2(\"Pakilagay ang wastong numero ng telepono at piliin ang country code.\",!0),!1)\\1"
+  },
+  {
+   "id": "nfc-text-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "nitrogen-fixation-calculator"
+   ],
+   "find": "(\\+lead\\.email)(\\+)(?!String\\.fromCharCode\\(10\\)\\+\"Telepono\\ o\\ WhatsApp)",
+   "put": "\\1+String.fromCharCode(10)+\"Telepono o WhatsApp: \"+lead.phone\\2"
+  },
+  {
+   "id": "nfc-field-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "nitrogen-fixation-calculator"
+   ],
+   "find": "(<input type=\"email\" id=\"nfcLeadEmail\" autocomplete=\"email\" required>\\s*</div>)(?!\\s*<div>\\s*<label class=\"nfc-label\" for=\"nfcLeadPhone\")",
+   "put": "\\1<div><label class=\"nfc-label\" for=\"nfcLeadPhone\">Teléfono o WhatsApp</label><input type=\"tel\" id=\"nfcLeadPhone\" autocomplete=\"tel\" required></div>"
+  },
+  {
+   "id": "nfc-valid-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "nitrogen-fixation-calculator"
+   ],
+   "find": "\\{name(?::name)?,email(?::email)?\\}(:\\((formMsg|leadMsg)\\()",
+   "put": "(phone=(function(){var el=$(\"nfcLeadPhone\"),raw=el?el.value.trim():\"\",iti=el&&window.intlTelInput&&window.intlTelInput.getInstance?window.intlTelInput.getInstance(el):null,ok=null,full=\"\",cd=null;if(iti){try{ok=iti.isValidNumber();full=iti.getNumber()||\"\";cd=iti.getSelectedCountryData()}catch(e){}}if(ok!==!0&&ok!==!1){ok=/^[+]?[0-9][0-9 ().-]{6,18}$/.test(raw)}if(!full){full=(cd&&cd.dialCode&&raw.charAt(0)!==\"+\"?\"+\"+cd.dialCode+\" \":\"\")+raw}return raw&&ok?full:\"\"})())?{name:name,email:email,phone:phone}:(\\2(\"Ingrese un número de teléfono válido y elija el código de su país.\",!0),!1)\\1"
+  },
+  {
+   "id": "nfc-text-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "nitrogen-fixation-calculator"
+   ],
+   "find": "(\\+lead\\.email)(\\+)(?!String\\.fromCharCode\\(10\\)\\+\"Teléfono\\ o\\ WhatsApp)",
+   "put": "\\1+String.fromCharCode(10)+\"Teléfono o WhatsApp: \"+lead.phone\\2"
+  },
+  {
+   "id": "nfc-field-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "nitrogen-fixation-calculator"
+   ],
+   "find": "(<input type=\"email\" id=\"nfcLeadEmail\" autocomplete=\"email\" required>\\s*</div>)(?!\\s*<div>\\s*<label class=\"nfc-label\" for=\"nfcLeadPhone\")",
+   "put": "\\1<div><label class=\"nfc-label\" for=\"nfcLeadPhone\">Telepon atau WhatsApp</label><input type=\"tel\" id=\"nfcLeadPhone\" autocomplete=\"tel\" required></div>"
+  },
+  {
+   "id": "nfc-valid-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "nitrogen-fixation-calculator"
+   ],
+   "find": "\\{name(?::name)?,email(?::email)?\\}(:\\((formMsg|leadMsg)\\()",
+   "put": "(phone=(function(){var el=$(\"nfcLeadPhone\"),raw=el?el.value.trim():\"\",iti=el&&window.intlTelInput&&window.intlTelInput.getInstance?window.intlTelInput.getInstance(el):null,ok=null,full=\"\",cd=null;if(iti){try{ok=iti.isValidNumber();full=iti.getNumber()||\"\";cd=iti.getSelectedCountryData()}catch(e){}}if(ok!==!0&&ok!==!1){ok=/^[+]?[0-9][0-9 ().-]{6,18}$/.test(raw)}if(!full){full=(cd&&cd.dialCode&&raw.charAt(0)!==\"+\"?\"+\"+cd.dialCode+\" \":\"\")+raw}return raw&&ok?full:\"\"})())?{name:name,email:email,phone:phone}:(\\2(\"Mohon masukkan nomor telepon yang valid dan pilih kode negara Anda.\",!0),!1)\\1"
+  },
+  {
+   "id": "nfc-text-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "nitrogen-fixation-calculator"
+   ],
+   "find": "(\\+lead\\.email)(\\+)(?!String\\.fromCharCode\\(10\\)\\+\"Telepon\\ atau\\ WhatsApp)",
+   "put": "\\1+String.fromCharCode(10)+\"Telepon atau WhatsApp: \"+lead.phone\\2"
+  },
+  {
+   "id": "erc-css",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-erosion-calculator"
+   ],
+   "find": "\\.erc-tool input\\[type=\"email\"\\],(\\.erc-tool textarea\\{[^}]*\\})(?!\\.erc-tool \\.iti)",
+   "put": ".erc-tool input[type=\"email\"],.erc-tool input[type=\"tel\"],\\1.erc-tool .iti{display:block;width:100%}"
+  },
+  {
+   "id": "erc-var",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-erosion-calculator"
+   ],
+   "find": "(email=\\$\\(\"ercLeadEmail\"\\)\\.value\\.trim\\(\\))(?!,phone)",
+   "put": "\\1,phone"
+  },
+  {
+   "id": "erc-field-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-erosion-calculator"
+   ],
+   "find": "(<input type=\"email\" id=\"ercLeadEmail\" autocomplete=\"email\" required>\\s*</div>)(?!\\s*<div>\\s*<label class=\"erc-label\" for=\"ercLeadPhone\")",
+   "put": "\\1<div><label class=\"erc-label\" for=\"ercLeadPhone\">Phone or WhatsApp</label><input type=\"tel\" id=\"ercLeadPhone\" autocomplete=\"tel\" required></div>"
+  },
+  {
+   "id": "erc-valid-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-erosion-calculator"
+   ],
+   "find": "\\{name(?::name)?,email(?::email)?\\}(:\\((formMsg|leadMsg)\\()",
+   "put": "(phone=(function(){var el=$(\"ercLeadPhone\"),raw=el?el.value.trim():\"\",iti=el&&window.intlTelInput&&window.intlTelInput.getInstance?window.intlTelInput.getInstance(el):null,ok=null,full=\"\",cd=null;if(iti){try{ok=iti.isValidNumber();full=iti.getNumber()||\"\";cd=iti.getSelectedCountryData()}catch(e){}}if(ok!==!0&&ok!==!1){ok=/^[+]?[0-9][0-9 ().-]{6,18}$/.test(raw)}if(!full){full=(cd&&cd.dialCode&&raw.charAt(0)!==\"+\"?\"+\"+cd.dialCode+\" \":\"\")+raw}return raw&&ok?full:\"\"})())?{name:name,email:email,phone:phone}:(\\2(\"Please enter a valid phone number and pick your country code.\",!0),!1)\\1"
+  },
+  {
+   "id": "erc-text-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-erosion-calculator"
+   ],
+   "find": "(\\+lead\\.email)(\\+)(?!String\\.fromCharCode\\(10\\)\\+\"Phone\\ or\\ WhatsApp)",
+   "put": "\\1+String.fromCharCode(10)+\"Phone or WhatsApp: \"+lead.phone\\2"
+  },
+  {
+   "id": "erc-field-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-erosion-calculator"
+   ],
+   "find": "(<input type=\"email\" id=\"ercLeadEmail\" autocomplete=\"email\" required>\\s*</div>)(?!\\s*<div>\\s*<label class=\"erc-label\" for=\"ercLeadPhone\")",
+   "put": "\\1<div><label class=\"erc-label\" for=\"ercLeadPhone\">Telepono o WhatsApp</label><input type=\"tel\" id=\"ercLeadPhone\" autocomplete=\"tel\" required></div>"
+  },
+  {
+   "id": "erc-valid-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-erosion-calculator"
+   ],
+   "find": "\\{name(?::name)?,email(?::email)?\\}(:\\((formMsg|leadMsg)\\()",
+   "put": "(phone=(function(){var el=$(\"ercLeadPhone\"),raw=el?el.value.trim():\"\",iti=el&&window.intlTelInput&&window.intlTelInput.getInstance?window.intlTelInput.getInstance(el):null,ok=null,full=\"\",cd=null;if(iti){try{ok=iti.isValidNumber();full=iti.getNumber()||\"\";cd=iti.getSelectedCountryData()}catch(e){}}if(ok!==!0&&ok!==!1){ok=/^[+]?[0-9][0-9 ().-]{6,18}$/.test(raw)}if(!full){full=(cd&&cd.dialCode&&raw.charAt(0)!==\"+\"?\"+\"+cd.dialCode+\" \":\"\")+raw}return raw&&ok?full:\"\"})())?{name:name,email:email,phone:phone}:(\\2(\"Pakilagay ang wastong numero ng telepono at piliin ang country code.\",!0),!1)\\1"
+  },
+  {
+   "id": "erc-text-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-erosion-calculator"
+   ],
+   "find": "(\\+lead\\.email)(\\+)(?!String\\.fromCharCode\\(10\\)\\+\"Telepono\\ o\\ WhatsApp)",
+   "put": "\\1+String.fromCharCode(10)+\"Telepono o WhatsApp: \"+lead.phone\\2"
+  },
+  {
+   "id": "erc-field-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-erosion-calculator"
+   ],
+   "find": "(<input type=\"email\" id=\"ercLeadEmail\" autocomplete=\"email\" required>\\s*</div>)(?!\\s*<div>\\s*<label class=\"erc-label\" for=\"ercLeadPhone\")",
+   "put": "\\1<div><label class=\"erc-label\" for=\"ercLeadPhone\">Teléfono o WhatsApp</label><input type=\"tel\" id=\"ercLeadPhone\" autocomplete=\"tel\" required></div>"
+  },
+  {
+   "id": "erc-valid-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-erosion-calculator"
+   ],
+   "find": "\\{name(?::name)?,email(?::email)?\\}(:\\((formMsg|leadMsg)\\()",
+   "put": "(phone=(function(){var el=$(\"ercLeadPhone\"),raw=el?el.value.trim():\"\",iti=el&&window.intlTelInput&&window.intlTelInput.getInstance?window.intlTelInput.getInstance(el):null,ok=null,full=\"\",cd=null;if(iti){try{ok=iti.isValidNumber();full=iti.getNumber()||\"\";cd=iti.getSelectedCountryData()}catch(e){}}if(ok!==!0&&ok!==!1){ok=/^[+]?[0-9][0-9 ().-]{6,18}$/.test(raw)}if(!full){full=(cd&&cd.dialCode&&raw.charAt(0)!==\"+\"?\"+\"+cd.dialCode+\" \":\"\")+raw}return raw&&ok?full:\"\"})())?{name:name,email:email,phone:phone}:(\\2(\"Ingrese un número de teléfono válido y elija el código de su país.\",!0),!1)\\1"
+  },
+  {
+   "id": "erc-text-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-erosion-calculator"
+   ],
+   "find": "(\\+lead\\.email)(\\+)(?!String\\.fromCharCode\\(10\\)\\+\"Teléfono\\ o\\ WhatsApp)",
+   "put": "\\1+String.fromCharCode(10)+\"Teléfono o WhatsApp: \"+lead.phone\\2"
+  },
+  {
+   "id": "erc-field-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-erosion-calculator"
+   ],
+   "find": "(<input type=\"email\" id=\"ercLeadEmail\" autocomplete=\"email\" required>\\s*</div>)(?!\\s*<div>\\s*<label class=\"erc-label\" for=\"ercLeadPhone\")",
+   "put": "\\1<div><label class=\"erc-label\" for=\"ercLeadPhone\">Telepon atau WhatsApp</label><input type=\"tel\" id=\"ercLeadPhone\" autocomplete=\"tel\" required></div>"
+  },
+  {
+   "id": "erc-valid-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-erosion-calculator"
+   ],
+   "find": "\\{name(?::name)?,email(?::email)?\\}(:\\((formMsg|leadMsg)\\()",
+   "put": "(phone=(function(){var el=$(\"ercLeadPhone\"),raw=el?el.value.trim():\"\",iti=el&&window.intlTelInput&&window.intlTelInput.getInstance?window.intlTelInput.getInstance(el):null,ok=null,full=\"\",cd=null;if(iti){try{ok=iti.isValidNumber();full=iti.getNumber()||\"\";cd=iti.getSelectedCountryData()}catch(e){}}if(ok!==!0&&ok!==!1){ok=/^[+]?[0-9][0-9 ().-]{6,18}$/.test(raw)}if(!full){full=(cd&&cd.dialCode&&raw.charAt(0)!==\"+\"?\"+\"+cd.dialCode+\" \":\"\")+raw}return raw&&ok?full:\"\"})())?{name:name,email:email,phone:phone}:(\\2(\"Mohon masukkan nomor telepon yang valid dan pilih kode negara Anda.\",!0),!1)\\1"
+  },
+  {
+   "id": "erc-text-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-erosion-calculator"
+   ],
+   "find": "(\\+lead\\.email)(\\+)(?!String\\.fromCharCode\\(10\\)\\+\"Telepon\\ atau\\ WhatsApp)",
+   "put": "\\1+String.fromCharCode(10)+\"Telepon atau WhatsApp: \"+lead.phone\\2"
+  },
+  {
+   "id": "sbe-css",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "\\.sbe-tool input\\[type=\"email\"\\],(\\.sbe-tool textarea\\{[^}]*\\})(?!\\.sbe-tool \\.iti)",
+   "put": ".sbe-tool input[type=\"email\"],.sbe-tool input[type=\"tel\"],\\1.sbe-tool .iti{display:block;width:100%}"
+  },
+  {
+   "id": "sbe-var",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "(email=\\$\\(\"sbeLeadEmail\"\\)\\.value\\.trim\\(\\))(?!,phone)",
+   "put": "\\1,phone"
+  },
+  {
+   "id": "sbe-field-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "(<input type=\"email\" id=\"sbeLeadEmail\" autocomplete=\"email\" required>\\s*</div>)(?!\\s*<div>\\s*<label class=\"sbe-label\" for=\"sbeLeadPhone\")",
+   "put": "\\1<div><label class=\"sbe-label\" for=\"sbeLeadPhone\">Phone or WhatsApp</label><input type=\"tel\" id=\"sbeLeadPhone\" autocomplete=\"tel\" required></div>"
+  },
+  {
+   "id": "sbe-valid-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "\\{name(?::name)?,email(?::email)?\\}(:\\((formMsg|leadMsg)\\()",
+   "put": "(phone=(function(){var el=$(\"sbeLeadPhone\"),raw=el?el.value.trim():\"\",iti=el&&window.intlTelInput&&window.intlTelInput.getInstance?window.intlTelInput.getInstance(el):null,ok=null,full=\"\",cd=null;if(iti){try{ok=iti.isValidNumber();full=iti.getNumber()||\"\";cd=iti.getSelectedCountryData()}catch(e){}}if(ok!==!0&&ok!==!1){ok=/^[+]?[0-9][0-9 ().-]{6,18}$/.test(raw)}if(!full){full=(cd&&cd.dialCode&&raw.charAt(0)!==\"+\"?\"+\"+cd.dialCode+\" \":\"\")+raw}return raw&&ok?full:\"\"})())?{name:name,email:email,phone:phone}:(\\2(\"Please enter a valid phone number and pick your country code.\",!0),!1)\\1"
+  },
+  {
+   "id": "sbe-text-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "(\\+lead\\.email)(\\+)(?!String\\.fromCharCode\\(10\\)\\+\"Phone\\ or\\ WhatsApp)",
+   "put": "\\1+String.fromCharCode(10)+\"Phone or WhatsApp: \"+lead.phone\\2"
+  },
+  {
+   "id": "sbe-field-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "(<input type=\"email\" id=\"sbeLeadEmail\" autocomplete=\"email\" required>\\s*</div>)(?!\\s*<div>\\s*<label class=\"sbe-label\" for=\"sbeLeadPhone\")",
+   "put": "\\1<div><label class=\"sbe-label\" for=\"sbeLeadPhone\">Telepono o WhatsApp</label><input type=\"tel\" id=\"sbeLeadPhone\" autocomplete=\"tel\" required></div>"
+  },
+  {
+   "id": "sbe-valid-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "\\{name(?::name)?,email(?::email)?\\}(:\\((formMsg|leadMsg)\\()",
+   "put": "(phone=(function(){var el=$(\"sbeLeadPhone\"),raw=el?el.value.trim():\"\",iti=el&&window.intlTelInput&&window.intlTelInput.getInstance?window.intlTelInput.getInstance(el):null,ok=null,full=\"\",cd=null;if(iti){try{ok=iti.isValidNumber();full=iti.getNumber()||\"\";cd=iti.getSelectedCountryData()}catch(e){}}if(ok!==!0&&ok!==!1){ok=/^[+]?[0-9][0-9 ().-]{6,18}$/.test(raw)}if(!full){full=(cd&&cd.dialCode&&raw.charAt(0)!==\"+\"?\"+\"+cd.dialCode+\" \":\"\")+raw}return raw&&ok?full:\"\"})())?{name:name,email:email,phone:phone}:(\\2(\"Pakilagay ang wastong numero ng telepono at piliin ang country code.\",!0),!1)\\1"
+  },
+  {
+   "id": "sbe-text-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "(\\+lead\\.email)(\\+)(?!String\\.fromCharCode\\(10\\)\\+\"Telepono\\ o\\ WhatsApp)",
+   "put": "\\1+String.fromCharCode(10)+\"Telepono o WhatsApp: \"+lead.phone\\2"
+  },
+  {
+   "id": "sbe-field-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "(<input type=\"email\" id=\"sbeLeadEmail\" autocomplete=\"email\" required>\\s*</div>)(?!\\s*<div>\\s*<label class=\"sbe-label\" for=\"sbeLeadPhone\")",
+   "put": "\\1<div><label class=\"sbe-label\" for=\"sbeLeadPhone\">Teléfono o WhatsApp</label><input type=\"tel\" id=\"sbeLeadPhone\" autocomplete=\"tel\" required></div>"
+  },
+  {
+   "id": "sbe-valid-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "\\{name(?::name)?,email(?::email)?\\}(:\\((formMsg|leadMsg)\\()",
+   "put": "(phone=(function(){var el=$(\"sbeLeadPhone\"),raw=el?el.value.trim():\"\",iti=el&&window.intlTelInput&&window.intlTelInput.getInstance?window.intlTelInput.getInstance(el):null,ok=null,full=\"\",cd=null;if(iti){try{ok=iti.isValidNumber();full=iti.getNumber()||\"\";cd=iti.getSelectedCountryData()}catch(e){}}if(ok!==!0&&ok!==!1){ok=/^[+]?[0-9][0-9 ().-]{6,18}$/.test(raw)}if(!full){full=(cd&&cd.dialCode&&raw.charAt(0)!==\"+\"?\"+\"+cd.dialCode+\" \":\"\")+raw}return raw&&ok?full:\"\"})())?{name:name,email:email,phone:phone}:(\\2(\"Ingrese un número de teléfono válido y elija el código de su país.\",!0),!1)\\1"
+  },
+  {
+   "id": "sbe-text-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "(\\+lead\\.email)(\\+)(?!String\\.fromCharCode\\(10\\)\\+\"Teléfono\\ o\\ WhatsApp)",
+   "put": "\\1+String.fromCharCode(10)+\"Teléfono o WhatsApp: \"+lead.phone\\2"
+  },
+  {
+   "id": "sbe-field-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "(<input type=\"email\" id=\"sbeLeadEmail\" autocomplete=\"email\" required>\\s*</div>)(?!\\s*<div>\\s*<label class=\"sbe-label\" for=\"sbeLeadPhone\")",
+   "put": "\\1<div><label class=\"sbe-label\" for=\"sbeLeadPhone\">Telepon atau WhatsApp</label><input type=\"tel\" id=\"sbeLeadPhone\" autocomplete=\"tel\" required></div>"
+  },
+  {
+   "id": "sbe-valid-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "\\{name(?::name)?,email(?::email)?\\}(:\\((formMsg|leadMsg)\\()",
+   "put": "(phone=(function(){var el=$(\"sbeLeadPhone\"),raw=el?el.value.trim():\"\",iti=el&&window.intlTelInput&&window.intlTelInput.getInstance?window.intlTelInput.getInstance(el):null,ok=null,full=\"\",cd=null;if(iti){try{ok=iti.isValidNumber();full=iti.getNumber()||\"\";cd=iti.getSelectedCountryData()}catch(e){}}if(ok!==!0&&ok!==!1){ok=/^[+]?[0-9][0-9 ().-]{6,18}$/.test(raw)}if(!full){full=(cd&&cd.dialCode&&raw.charAt(0)!==\"+\"?\"+\"+cd.dialCode+\" \":\"\")+raw}return raw&&ok?full:\"\"})())?{name:name,email:email,phone:phone}:(\\2(\"Mohon masukkan nomor telepon yang valid dan pilih kode negara Anda.\",!0),!1)\\1"
+  },
+  {
+   "id": "sbe-text-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "(\\+lead\\.email)(\\+)(?!String\\.fromCharCode\\(10\\)\\+\"Telepon\\ atau\\ WhatsApp)",
+   "put": "\\1+String.fromCharCode(10)+\"Telepon atau WhatsApp: \"+lead.phone\\2"
+  },
+  {
+   "id": "csc-field",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "(<input id=\"csc-email\" name=\"contact\\[email\\]\" type=\"email\" autocomplete=\"email\" required></div>)(</div>')",
+   "put": "\\1<div class=\"csc__field\"><label for=\"csc-phone\">' + T.phone + '</label><input id=\"csc-phone\" name=\"contact[phone]\" type=\"tel\" autocomplete=\"tel\" required></div>\\2"
+  },
+  {
+   "id": "csc-label-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "(\"email\":\"[^\"]*\",)(\"msgLabel\")",
+   "put": "\\1\"phone\":\"Phone or WhatsApp\",\\2"
+  },
+  {
+   "id": "csc-label-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "(\"email\":\"[^\"]*\",)(\"msgLabel\")",
+   "put": "\\1\"phone\":\"Telepono o WhatsApp\",\\2"
+  },
+  {
+   "id": "csc-label-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "(\"email\":\"[^\"]*\",)(\"msgLabel\")",
+   "put": "\\1\"phone\":\"Teléfono o WhatsApp\",\\2"
+  },
+  {
+   "id": "csc-label-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "(\"email\":\"[^\"]*\",)(\"msgLabel\")",
+   "put": "\\1\"phone\":\"Telepon atau WhatsApp\",\\2"
+  }
+ ]
+}
