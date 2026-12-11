@@ -1,13 +1,13 @@
 {
  "store": "kudzu",
- "active": true,
- "apply": true,
+ "active": false,
+ "apply": false,
  "languages": [
   "fil",
   "es",
   "id"
  ],
- "status": "Apply, 12 Dec 2026: phone number becomes a required field on the main contact form and the institutional buyer intake (Shaharil, 11 and 12 Dec: every form requires name, email and phone). Honeypot fields untouched.",
+ "status": "Applied 12 Dec 2026 and switched off: phone is a required field on the main contact form and the institutional buyer intake, in en, fil, es, id (8 records). Checked live: empty phone blocked, wrong-length number blocked, honeypots unchanged.",
  "rules": [
   {
    "id": "kz-contact-phone-input",
