@@ -275,7 +275,7 @@ def cta(B, text, key):
     out.append(row("name", F["name_l"], '<input type="text" id="pdq-name" name="contact[name]" autocomplete="name" required>', req=True))
     out.append(row("company", F["company_l"], '<input type="text" id="pdq-company" name="contact[company]" autocomplete="organization">'))
     out.append(row("email", "Email", '<input type="email" id="pdq-email" name="contact[email]" autocomplete="email" required>', req=True))
-    out.append(row("phone", "Phone or WhatsApp", '<input type="tel" id="pdq-phone" name="contact[phone]" autocomplete="tel">', F["phone_h"]))
+    out.append(row("phone", "Phone or WhatsApp", '<input type="tel" id="pdq-phone" name="contact[phone]" autocomplete="tel" required>', F["phone_h"], req=True))
     out.append(row("country", "Country", '<select id="pdq-country" name="contact[Country]" autocomplete="country-name" required><option value="">Select your country or region</option>'
                    + opts(countries) + '<option value="Other">Other or not listed</option></select>', req=True))
     out.append(row("product", "Product of interest", '<select id="pdq-product" name="contact[products_of_interest]"><option value="">%s</option>' % F["pick"] + opts(F["products"]) + "</select>"))
