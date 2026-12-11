@@ -1,0 +1,900 @@
+{
+ "check": [],
+ "errors": [],
+ "left_after": [],
+ "mode": "applied",
+ "patch": "cs-018-phone-required",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "contact-us",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<input id=\"cs-eq-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\">"
+   ],
+   "n": 1,
+   "near": "ass=\"cs-eq-hint\">Include your country code, e.g. +60 17-237-4058</span></label>\n<input id=\"cs-eq-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\">\n</div>\n</div>\n\n<div class=\"cs-eq-grid\">\n<div class=\"cs-eq-row\">\n<label for=\"cs-",
+   "note": false,
+   "rule": "cs-eq-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact-us",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<label for=\"cs-eq-phone\">Phone or WhatsApp <span class=\"cs-eq-hint\">"
+   ],
+   "n": 1,
+   "near": "=\"contact[email]\" autocomplete=\"email\" required>\n</div>\n<div class=\"cs-eq-row\">\n<label for=\"cs-eq-phone\">Phone or WhatsApp <span class=\"cs-eq-hint\">Include your country code, e.g. +60 17-237-4058</span></label>\n<input id=\"cs-eq-",
+   "note": false,
+   "rule": "cs-eq-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact-us",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<input id=\"cs-eq-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\">"
+   ],
+   "n": 1,
+   "near": "lass=\"cs-eq-hint\">Sertakan kod negara anda, cth. +60 17-237-4058</span></label>\n<input id=\"cs-eq-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\">\n</div>\n</div>\n\n<div class=\"cs-eq-grid\">\n<div class=\"cs-eq-row\">\n<label for=\"cs-",
+   "note": false,
+   "rule": "cs-eq-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact-us",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<label for=\"cs-eq-phone\">Telefon atau WhatsApp <span class=\"cs-eq-hint\">"
+   ],
+   "n": 1,
+   "near": "=\"contact[email]\" autocomplete=\"email\" required>\n</div>\n<div class=\"cs-eq-row\">\n<label for=\"cs-eq-phone\">Telefon atau WhatsApp <span class=\"cs-eq-hint\">Sertakan kod negara anda, cth. +60 17-237-4058</span></label>\n<input id=\"cs-eq-p",
+   "note": false,
+   "rule": "cs-eq-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<input id=\"cs-eq-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\">"
+   ],
+   "n": 1,
+   "near": "ass=\"cs-eq-hint\">Sertakan kode negara Anda, mis. +60 17-237-4058</span></label>\n<input id=\"cs-eq-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\">\n</div>\n</div>\n\n<div class=\"cs-eq-grid\">\n<div class=\"cs-eq-row\">\n<label for=\"cs-",
+   "note": false,
+   "rule": "cs-eq-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<label for=\"cs-eq-phone\">Telepon atau WhatsApp <span class=\"cs-eq-hint\">"
+   ],
+   "n": 1,
+   "near": "=\"contact[email]\" autocomplete=\"email\" required>\n</div>\n<div class=\"cs-eq-row\">\n<label for=\"cs-eq-phone\">Telepon atau WhatsApp <span class=\"cs-eq-hint\">Sertakan kode negara Anda, mis. +60 17-237-4058</span></label>\n<input id=\"cs-eq-",
+   "note": false,
+   "rule": "cs-eq-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact-us",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<input id=\"cs-eq-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\">"
+   ],
+   "n": 1,
+   "near": "-hint\">Incluya el código de su país, por ejemplo +60 17-237-4058</span></label>\n<input id=\"cs-eq-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\">\n</div>\n</div>\n\n<div class=\"cs-eq-grid\">\n<div class=\"cs-eq-row\">\n<label for=\"cs-",
+   "note": false,
+   "rule": "cs-eq-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact-us",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<label for=\"cs-eq-phone\">Teléfono o WhatsApp <span class=\"cs-eq-hint\">"
+   ],
+   "n": 1,
+   "near": "=\"contact[email]\" autocomplete=\"email\" required>\n</div>\n<div class=\"cs-eq-row\">\n<label for=\"cs-eq-phone\">Teléfono o WhatsApp <span class=\"cs-eq-hint\">Incluya el código de su país, por ejemplo +60 17-237-4058</span></label>\n<input ",
+   "note": false,
+   "rule": "cs-eq-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<input id=\"cs-cr-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\">"
+   ],
+   "n": 1,
+   "near": "ass=\"cs-cr-hint\">Include your country code, e.g. +60 17-237-4058</span></label>\n<input id=\"cs-cr-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\">\n</div>\n</div>\n\n<div class=\"cs-cr-grid\">\n<div class=\"cs-cr-row\">\n<label for=\"cs-",
+   "note": false,
+   "rule": "cs-cr-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<label for=\"cs-cr-phone\">Phone or WhatsApp <span class=\"cs-cr-hint\">"
+   ],
+   "n": 1,
+   "near": "=\"contact[email]\" autocomplete=\"email\" required>\n</div>\n<div class=\"cs-cr-row\">\n<label for=\"cs-cr-phone\">Phone or WhatsApp <span class=\"cs-cr-hint\">Include your country code, e.g. +60 17-237-4058</span></label>\n<input id=\"cs-cr-",
+   "note": false,
+   "rule": "cs-cr-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<input id=\"cs-cr-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\">"
+   ],
+   "n": 1,
+   "near": "lass=\"cs-cr-hint\">Sertakan kod negara anda, cth. +60 17-237-4058</span></label>\n<input id=\"cs-cr-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\">\n</div>\n</div>\n\n<div class=\"cs-cr-grid\">\n<div class=\"cs-cr-row\">\n<label for=\"cs-",
+   "note": false,
+   "rule": "cs-cr-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<label for=\"cs-cr-phone\">Telefon atau WhatsApp <span class=\"cs-cr-hint\">"
+   ],
+   "n": 1,
+   "near": "=\"contact[email]\" autocomplete=\"email\" required>\n</div>\n<div class=\"cs-cr-row\">\n<label for=\"cs-cr-phone\">Telefon atau WhatsApp <span class=\"cs-cr-hint\">Sertakan kod negara anda, cth. +60 17-237-4058</span></label>\n<input id=\"cs-cr-p",
+   "note": false,
+   "rule": "cs-cr-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<input id=\"cs-cr-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\">"
+   ],
+   "n": 1,
+   "near": "ass=\"cs-cr-hint\">Sertakan kode negara Anda, mis. +60 17-237-4058</span></label>\n<input id=\"cs-cr-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\">\n</div>\n</div>\n\n<div class=\"cs-cr-grid\">\n<div class=\"cs-cr-row\">\n<label for=\"cs-",
+   "note": false,
+   "rule": "cs-cr-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<label for=\"cs-cr-phone\">Telepon atau WhatsApp <span class=\"cs-cr-hint\">"
+   ],
+   "n": 1,
+   "near": "=\"contact[email]\" autocomplete=\"email\" required>\n</div>\n<div class=\"cs-cr-row\">\n<label for=\"cs-cr-phone\">Telepon atau WhatsApp <span class=\"cs-cr-hint\">Sertakan kode negara Anda, mis. +60 17-237-4058</span></label>\n<input id=\"cs-cr-",
+   "note": false,
+   "rule": "cs-cr-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<input id=\"cs-cr-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\">"
+   ],
+   "n": 1,
+   "near": "cs-cr-hint\">Incluya el código de su país, p. ej. +60 17-237-4058</span></label>\n<input id=\"cs-cr-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\">\n</div>\n</div>\n\n<div class=\"cs-cr-grid\">\n<div class=\"cs-cr-row\">\n<label for=\"cs-",
+   "note": false,
+   "rule": "cs-cr-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<label for=\"cs-cr-phone\">Teléfono o WhatsApp <span class=\"cs-cr-hint\">"
+   ],
+   "n": 1,
+   "near": "=\"contact[email]\" autocomplete=\"email\" required>\n</div>\n<div class=\"cs-cr-row\">\n<label for=\"cs-cr-phone\">Teléfono o WhatsApp <span class=\"cs-cr-hint\">Incluya el código de su país, p. ej. +60 17-237-4058</span></label>\n<input id=\"c",
+   "note": false,
+   "rule": "cs-cr-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "request-availability",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<input id=\"avail-phone\" type=\"tel\" name=\"contact[phone]\" style="
+   ],
+   "n": 1,
+   "near": "yle=\"display:block;font-weight:bold;margin-bottom:4px\">Phone / WhatsApp</label>\n<input id=\"avail-phone\" type=\"tel\" name=\"contact[phone]\" style=\"width:100%;padding:10px;border:1px solid #ccc;border-radius:4px;font-size:16px;",
+   "note": false,
+   "rule": "cs-five-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "request-availability",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<label for=\"avail-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Phone / "
+   ],
+   "n": 1,
+   "near": "s:4px;font-size:16px;min-height:48px\">\n</div>\n\n<div style=\"margin-bottom:16px\">\n<label for=\"avail-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Phone / WhatsApp</label>\n<input id=\"avail-phone\" type=\"tel\" name=\"contact[phone]\" required style=\"width:",
+   "note": false,
+   "rule": "cs-five-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "request-availability",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<input id=\"avail-phone\" type=\"tel\" name=\"contact[phone]\" style="
+   ],
+   "n": 1,
+   "near": "e=\"display:block;font-weight:bold;margin-bottom:4px\">Telefon / WhatsApp</label>\n<input id=\"avail-phone\" type=\"tel\" name=\"contact[phone]\" style=\"width:100%;padding:10px;border:1px solid #ccc;border-radius:4px;font-size:16px;",
+   "note": false,
+   "rule": "cs-five-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "request-availability",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<label for=\"avail-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Telefon "
+   ],
+   "n": 1,
+   "near": "s:4px;font-size:16px;min-height:48px\">\n</div>\n\n<div style=\"margin-bottom:16px\">\n<label for=\"avail-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Telefon / WhatsApp</label>\n<input id=\"avail-phone\" type=\"tel\" name=\"contact[phone]\" required style=\"width:",
+   "note": false,
+   "rule": "cs-five-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "request-availability",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<input id=\"avail-phone\" type=\"tel\" name=\"contact[phone]\" style="
+   ],
+   "n": 1,
+   "near": "e=\"display:block;font-weight:bold;margin-bottom:4px\">Telepon / WhatsApp</label>\n<input id=\"avail-phone\" type=\"tel\" name=\"contact[phone]\" style=\"width:100%;padding:10px;border:1px solid #ccc;border-radius:4px;font-size:16px;",
+   "note": false,
+   "rule": "cs-five-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "request-availability",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<label for=\"avail-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Telepon "
+   ],
+   "n": 1,
+   "near": "s:4px;font-size:16px;min-height:48px\">\n</div>\n\n<div style=\"margin-bottom:16px\">\n<label for=\"avail-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Telepon / WhatsApp</label>\n<input id=\"avail-phone\" type=\"tel\" name=\"contact[phone]\" required style=\"width:",
+   "note": false,
+   "rule": "cs-five-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "request-availability",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<input id=\"avail-phone\" type=\"tel\" name=\"contact[phone]\" style="
+   ],
+   "n": 1,
+   "near": "=\"display:block;font-weight:bold;margin-bottom:4px\">Teléfono o WhatsApp</label>\n<input id=\"avail-phone\" type=\"tel\" name=\"contact[phone]\" style=\"width:100%;padding:10px;border:1px solid #ccc;border-radius:4px;font-size:16px;",
+   "note": false,
+   "rule": "cs-five-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "request-availability",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<label for=\"avail-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Teléfono"
+   ],
+   "n": 1,
+   "near": "s:4px;font-size:16px;min-height:48px\">\n</div>\n\n<div style=\"margin-bottom:16px\">\n<label for=\"avail-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Teléfono o WhatsApp</label>\n<input id=\"avail-phone\" type=\"tel\" name=\"contact[phone]\" required style=\"width:",
+   "note": false,
+   "rule": "cs-five-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "event-meeting-request",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<input id=\"event-phone\" type=\"tel\" name=\"contact[phone]\" style="
+   ],
+   "n": 1,
+   "near": "yle=\"display:block;font-weight:bold;margin-bottom:4px\">Phone / WhatsApp</label>\n<input id=\"event-phone\" type=\"tel\" name=\"contact[phone]\" style=\"width:100%;padding:10px;border:1px solid #ccc;border-radius:4px;font-size:16px;",
+   "note": false,
+   "rule": "cs-five-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "event-meeting-request",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<label for=\"event-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Phone / "
+   ],
+   "n": 1,
+   "near": "s:4px;font-size:16px;min-height:48px\">\n</div>\n\n<div style=\"margin-bottom:16px\">\n<label for=\"event-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Phone / WhatsApp</label>\n<input id=\"event-phone\" type=\"tel\" name=\"contact[phone]\" required style=\"width:",
+   "note": false,
+   "rule": "cs-five-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "event-meeting-request",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<input id=\"event-phone\" type=\"tel\" name=\"contact[phone]\" style="
+   ],
+   "n": 1,
+   "near": "e=\"display:block;font-weight:bold;margin-bottom:4px\">Telefon / WhatsApp</label>\n<input id=\"event-phone\" type=\"tel\" name=\"contact[phone]\" style=\"width:100%;padding:10px;border:1px solid #ccc;border-radius:4px;font-size:16px;",
+   "note": false,
+   "rule": "cs-five-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "event-meeting-request",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<label for=\"event-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Telefon "
+   ],
+   "n": 1,
+   "near": "s:4px;font-size:16px;min-height:48px\">\n</div>\n\n<div style=\"margin-bottom:16px\">\n<label for=\"event-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Telefon / WhatsApp</label>\n<input id=\"event-phone\" type=\"tel\" name=\"contact[phone]\" required style=\"width:",
+   "note": false,
+   "rule": "cs-five-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "event-meeting-request",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<input id=\"event-phone\" type=\"tel\" name=\"contact[phone]\" style="
+   ],
+   "n": 1,
+   "near": "e=\"display:block;font-weight:bold;margin-bottom:4px\">Telepon / WhatsApp</label>\n<input id=\"event-phone\" type=\"tel\" name=\"contact[phone]\" style=\"width:100%;padding:10px;border:1px solid #ccc;border-radius:4px;font-size:16px;",
+   "note": false,
+   "rule": "cs-five-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "event-meeting-request",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<label for=\"event-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Telepon "
+   ],
+   "n": 1,
+   "near": "s:4px;font-size:16px;min-height:48px\">\n</div>\n\n<div style=\"margin-bottom:16px\">\n<label for=\"event-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Telepon / WhatsApp</label>\n<input id=\"event-phone\" type=\"tel\" name=\"contact[phone]\" required style=\"width:",
+   "note": false,
+   "rule": "cs-five-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "event-meeting-request",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<input id=\"event-phone\" type=\"tel\" name=\"contact[phone]\" style="
+   ],
+   "n": 1,
+   "near": "=\"display:block;font-weight:bold;margin-bottom:4px\">Teléfono o WhatsApp</label>\n<input id=\"event-phone\" type=\"tel\" name=\"contact[phone]\" style=\"width:100%;padding:10px;border:1px solid #ccc;border-radius:4px;font-size:16px;",
+   "note": false,
+   "rule": "cs-five-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "event-meeting-request",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<label for=\"event-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Teléfono"
+   ],
+   "n": 1,
+   "near": "s:4px;font-size:16px;min-height:48px\">\n</div>\n\n<div style=\"margin-bottom:16px\">\n<label for=\"event-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Teléfono o WhatsApp</label>\n<input id=\"event-phone\" type=\"tel\" name=\"contact[phone]\" required style=\"width:",
+   "note": false,
+   "rule": "cs-five-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "project-intake",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<input id=\"intake-phone\" type=\"tel\" name=\"contact[phone]\" style="
+   ],
+   "n": 1,
+   "near": "yle=\"display:block;font-weight:bold;margin-bottom:4px\">Phone / WhatsApp</label>\n<input id=\"intake-phone\" type=\"tel\" name=\"contact[phone]\" style=\"width:100%;padding:10px;border:1px solid #ccc;border-radius:4px;font-size:16px;",
+   "note": false,
+   "rule": "cs-five-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "project-intake",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<label for=\"intake-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Phone /"
+   ],
+   "n": 1,
+   "near": "s:4px;font-size:16px;min-height:48px\">\n</div>\n\n<div style=\"margin-bottom:16px\">\n<label for=\"intake-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Phone / WhatsApp</label>\n<input id=\"intake-phone\" type=\"tel\" name=\"contact[phone]\" required style=\"width",
+   "note": false,
+   "rule": "cs-five-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "project-intake",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<input id=\"intake-phone\" type=\"tel\" name=\"contact[phone]\" style="
+   ],
+   "n": 1,
+   "near": "e=\"display:block;font-weight:bold;margin-bottom:4px\">Telefon / WhatsApp</label>\n<input id=\"intake-phone\" type=\"tel\" name=\"contact[phone]\" style=\"width:100%;padding:10px;border:1px solid #ccc;border-radius:4px;font-size:16px;",
+   "note": false,
+   "rule": "cs-five-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "project-intake",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<label for=\"intake-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Telefon"
+   ],
+   "n": 1,
+   "near": "s:4px;font-size:16px;min-height:48px\">\n</div>\n\n<div style=\"margin-bottom:16px\">\n<label for=\"intake-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Telefon / WhatsApp</label>\n<input id=\"intake-phone\" type=\"tel\" name=\"contact[phone]\" required style=\"width",
+   "note": false,
+   "rule": "cs-five-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "project-intake",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<input id=\"intake-phone\" type=\"tel\" name=\"contact[phone]\" style="
+   ],
+   "n": 1,
+   "near": "e=\"display:block;font-weight:bold;margin-bottom:4px\">Telepon / WhatsApp</label>\n<input id=\"intake-phone\" type=\"tel\" name=\"contact[phone]\" style=\"width:100%;padding:10px;border:1px solid #ccc;border-radius:4px;font-size:16px;",
+   "note": false,
+   "rule": "cs-five-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "project-intake",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<label for=\"intake-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Telepon"
+   ],
+   "n": 1,
+   "near": "s:4px;font-size:16px;min-height:48px\">\n</div>\n\n<div style=\"margin-bottom:16px\">\n<label for=\"intake-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Telepon / WhatsApp</label>\n<input id=\"intake-phone\" type=\"tel\" name=\"contact[phone]\" required style=\"width",
+   "note": false,
+   "rule": "cs-five-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "project-intake",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<input id=\"intake-phone\" type=\"tel\" name=\"contact[phone]\" style="
+   ],
+   "n": 1,
+   "near": "=\"display:block;font-weight:bold;margin-bottom:4px\">Teléfono o WhatsApp</label>\n<input id=\"intake-phone\" type=\"tel\" name=\"contact[phone]\" style=\"width:100%;padding:10px;border:1px solid #ccc;border-radius:4px;font-size:16px;",
+   "note": false,
+   "rule": "cs-five-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "project-intake",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<label for=\"intake-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Teléfon"
+   ],
+   "n": 1,
+   "near": "s:4px;font-size:16px;min-height:48px\">\n</div>\n\n<div style=\"margin-bottom:16px\">\n<label for=\"intake-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Teléfono o WhatsApp</label>\n<input id=\"intake-phone\" type=\"tel\" name=\"contact[phone]\" required style=\"width",
+   "note": false,
+   "rule": "cs-five-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "field-trial-request",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<input id=\"trial-phone\" type=\"tel\" name=\"contact[phone]\" style="
+   ],
+   "n": 1,
+   "near": "yle=\"display:block;font-weight:bold;margin-bottom:4px\">Phone / WhatsApp</label>\n<input id=\"trial-phone\" type=\"tel\" name=\"contact[phone]\" style=\"width:100%;padding:10px;border:1px solid #ccc;border-radius:4px;font-size:16px;",
+   "note": false,
+   "rule": "cs-five-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "field-trial-request",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<label for=\"trial-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Phone / "
+   ],
+   "n": 1,
+   "near": "s:4px;font-size:16px;min-height:48px\">\n</div>\n\n<div style=\"margin-bottom:16px\">\n<label for=\"trial-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Phone / WhatsApp</label>\n<input id=\"trial-phone\" type=\"tel\" name=\"contact[phone]\" required style=\"width:",
+   "note": false,
+   "rule": "cs-five-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "field-trial-request",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<input id=\"trial-phone\" type=\"tel\" name=\"contact[phone]\" style="
+   ],
+   "n": 1,
+   "near": "e=\"display:block;font-weight:bold;margin-bottom:4px\">Telefon / WhatsApp</label>\n<input id=\"trial-phone\" type=\"tel\" name=\"contact[phone]\" style=\"width:100%;padding:10px;border:1px solid #ccc;border-radius:4px;font-size:16px;",
+   "note": false,
+   "rule": "cs-five-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "field-trial-request",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<label for=\"trial-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Telefon "
+   ],
+   "n": 1,
+   "near": "s:4px;font-size:16px;min-height:48px\">\n</div>\n\n<div style=\"margin-bottom:16px\">\n<label for=\"trial-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Telefon / WhatsApp</label>\n<input id=\"trial-phone\" type=\"tel\" name=\"contact[phone]\" required style=\"width:",
+   "note": false,
+   "rule": "cs-five-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "field-trial-request",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<input id=\"trial-phone\" type=\"tel\" name=\"contact[phone]\" style="
+   ],
+   "n": 1,
+   "near": "e=\"display:block;font-weight:bold;margin-bottom:4px\">Telepon / WhatsApp</label>\n<input id=\"trial-phone\" type=\"tel\" name=\"contact[phone]\" style=\"width:100%;padding:10px;border:1px solid #ccc;border-radius:4px;font-size:16px;",
+   "note": false,
+   "rule": "cs-five-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "field-trial-request",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<label for=\"trial-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Telepon "
+   ],
+   "n": 1,
+   "near": "s:4px;font-size:16px;min-height:48px\">\n</div>\n\n<div style=\"margin-bottom:16px\">\n<label for=\"trial-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Telepon / WhatsApp</label>\n<input id=\"trial-phone\" type=\"tel\" name=\"contact[phone]\" required style=\"width:",
+   "note": false,
+   "rule": "cs-five-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "field-trial-request",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<input id=\"trial-phone\" type=\"tel\" name=\"contact[phone]\" style="
+   ],
+   "n": 1,
+   "near": "=\"display:block;font-weight:bold;margin-bottom:4px\">Teléfono o WhatsApp</label>\n<input id=\"trial-phone\" type=\"tel\" name=\"contact[phone]\" style=\"width:100%;padding:10px;border:1px solid #ccc;border-radius:4px;font-size:16px;",
+   "note": false,
+   "rule": "cs-five-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "field-trial-request",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<label for=\"trial-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Teléfono"
+   ],
+   "n": 1,
+   "near": "s:4px;font-size:16px;min-height:48px\">\n</div>\n\n<div style=\"margin-bottom:16px\">\n<label for=\"trial-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Teléfono o WhatsApp</label>\n<input id=\"trial-phone\" type=\"tel\" name=\"contact[phone]\" required style=\"width:",
+   "note": false,
+   "rule": "cs-five-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<input id=\"inst-phone\" type=\"tel\" name=\"contact[phone]\" style="
+   ],
+   "n": 1,
+   "near": "yle=\"display:block;font-weight:bold;margin-bottom:4px\">Phone / WhatsApp</label>\n<input id=\"inst-phone\" type=\"tel\" name=\"contact[phone]\" style=\"width:100%;padding:10px;border:1px solid #ccc;border-radius:4px;font-size:16px;",
+   "note": false,
+   "rule": "cs-five-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<label for=\"inst-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Phone / W"
+   ],
+   "n": 1,
+   "near": "s:4px;font-size:16px;min-height:48px\">\n</div>\n\n<div style=\"margin-bottom:16px\">\n<label for=\"inst-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Phone / WhatsApp</label>\n<input id=\"inst-phone\" type=\"tel\" name=\"contact[phone]\" required style=\"width:1",
+   "note": false,
+   "rule": "cs-five-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<input id=\"inst-phone\" type=\"tel\" name=\"contact[phone]\" style="
+   ],
+   "n": 1,
+   "near": "e=\"display:block;font-weight:bold;margin-bottom:4px\">Telefon / WhatsApp</label>\n<input id=\"inst-phone\" type=\"tel\" name=\"contact[phone]\" style=\"width:100%;padding:10px;border:1px solid #ccc;border-radius:4px;font-size:16px;",
+   "note": false,
+   "rule": "cs-five-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<label for=\"inst-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Telefon /"
+   ],
+   "n": 1,
+   "near": "s:4px;font-size:16px;min-height:48px\">\n</div>\n\n<div style=\"margin-bottom:16px\">\n<label for=\"inst-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Telefon / WhatsApp</label>\n<input id=\"inst-phone\" type=\"tel\" name=\"contact[phone]\" required style=\"width:1",
+   "note": false,
+   "rule": "cs-five-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<input id=\"inst-phone\" type=\"tel\" name=\"contact[phone]\" style="
+   ],
+   "n": 1,
+   "near": "e=\"display:block;font-weight:bold;margin-bottom:4px\">Telepon / WhatsApp</label>\n<input id=\"inst-phone\" type=\"tel\" name=\"contact[phone]\" style=\"width:100%;padding:10px;border:1px solid #ccc;border-radius:4px;font-size:16px;",
+   "note": false,
+   "rule": "cs-five-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<label for=\"inst-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Telepon /"
+   ],
+   "n": 1,
+   "near": "s:4px;font-size:16px;min-height:48px\">\n</div>\n\n<div style=\"margin-bottom:16px\">\n<label for=\"inst-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Telepon / WhatsApp</label>\n<input id=\"inst-phone\" type=\"tel\" name=\"contact[phone]\" required style=\"width:1",
+   "note": false,
+   "rule": "cs-five-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<input id=\"inst-phone\" type=\"tel\" name=\"contact[phone]\" style="
+   ],
+   "n": 1,
+   "near": "=\"display:block;font-weight:bold;margin-bottom:4px\">Teléfono o WhatsApp</label>\n<input id=\"inst-phone\" type=\"tel\" name=\"contact[phone]\" style=\"width:100%;padding:10px;border:1px solid #ccc;border-radius:4px;font-size:16px;",
+   "note": false,
+   "rule": "cs-five-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<label for=\"inst-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Teléfono "
+   ],
+   "n": 1,
+   "near": "s:4px;font-size:16px;min-height:48px\">\n</div>\n\n<div style=\"margin-bottom:16px\">\n<label for=\"inst-phone\" style=\"display:block;font-weight:bold;margin-bottom:4px\">Teléfono o WhatsApp</label>\n<input id=\"inst-phone\" type=\"tel\" name=\"contact[phone]\" required style=\"width:1",
+   "note": false,
+   "rule": "cs-five-phone-label",
+   "type": "page"
+  }
+ ],
+ "saved": 28,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "cs-cr-phone-input | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "cs-cr-phone-input | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "cs-cr-phone-input | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "cs-cr-phone-input | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "cs-cr-phone-label | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "cs-cr-phone-label | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "cs-cr-phone-label | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "cs-cr-phone-label | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "cs-eq-phone-input | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "cs-eq-phone-input | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "cs-eq-phone-input | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "cs-eq-phone-input | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "cs-eq-phone-label | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "cs-eq-phone-label | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "cs-eq-phone-label | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "cs-eq-phone-label | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "cs-five-phone-input | en | page | change": {
+   "matches": 5,
+   "records": 5
+  },
+  "cs-five-phone-input | es | page | change": {
+   "matches": 5,
+   "records": 5
+  },
+  "cs-five-phone-input | id | page | change": {
+   "matches": 5,
+   "records": 5
+  },
+  "cs-five-phone-input | ms | page | change": {
+   "matches": 5,
+   "records": 5
+  },
+  "cs-five-phone-label | en | page | change": {
+   "matches": 5,
+   "records": 5
+  },
+  "cs-five-phone-label | es | page | change": {
+   "matches": 5,
+   "records": 5
+  },
+  "cs-five-phone-label | id | page | change": {
+   "matches": 5,
+   "records": 5
+  },
+  "cs-five-phone-label | ms | page | change": {
+   "matches": 5,
+   "records": 5
+  }
+ }
+}
