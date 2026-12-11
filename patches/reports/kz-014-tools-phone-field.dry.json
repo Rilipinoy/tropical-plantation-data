@@ -1,0 +1,1243 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "patch": "kz-014-tools-phone-field",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ".nfc-tool input[type=\"email\"],.nfc-tool textarea{\n  width:100%;font-size:16px;min-height:4"
+   ],
+   "n": 1,
+   "near": ";}\n.nfc-tool select,.nfc-tool input[type=\"number\"],.nfc-tool input[type=\"text\"],.nfc-tool input[type=\"email\"],.nfc-tool textarea{\n  width:100%;font-size:16px;min-height:48px;padding:10px 12px;\n  border:1px solid var(--nfc-line);border-radius:10px;background:#fff;color:var(--nfc-ink);\n  -webkit-appearance:none;appearance:none;font-family:inherit;\n}\n.nfc-tool textarea{min-height:84px;}\n.nfc-tool select:focus,.nfc-tool input:foc",
+   "note": false,
+   "rule": "nfc-css",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "email=$(\"nfcLeadEmail\").value.trim()"
+   ],
+   "n": 1,
+   "near": "alid(){if($(\"nfcLeadUrl\").value)return!1;var name=$(\"nfcLeadName\").value.trim(),email=$(\"nfcLeadEmail\").value.trim(),okEmail=/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email);return name?okEmail?{name,emai",
+   "note": false,
+   "rule": "nfc-var",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<input type=\"email\" id=\"nfcLeadEmail\" autocomplete=\"email\" required>\n          </div>"
+   ],
+   "n": 1,
+   "near": "          <label class=\"nfc-label\" for=\"nfcLeadEmail\">Email</label>\n            <input type=\"email\" id=\"nfcLeadEmail\" autocomplete=\"email\" required>\n          </div>\n          <div>\n            <label class=\"nfc-label\" for=\"nfcLeadCountry\">Count",
+   "note": false,
+   "rule": "nfc-field-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "{name,email}:(formMsg("
+   ],
+   "n": 1,
+   "near": "im(),phone,okEmail=/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email);return name?okEmail?{name,email}:(formMsg(\"Please enter a valid email address.\",!0),!1):(formMsg(\"Please enter your name.\"",
+   "note": false,
+   "rule": "nfc-valid-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "+lead.email+"
+   ],
+   "n": 1,
+   "near": "ame: \"+lead.name+`\nCompany: `+($(\"nfcLeadCompany\").value.trim()||\"-\")+`\nEmail: `+lead.email+`\nCountry: `+($(\"nfcLeadCountry\").value.trim()||\"-\")+`\nMessage: `+($(\"nfcLeadMsg",
+   "note": false,
+   "rule": "nfc-text-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    ".nfc-tool input[type=\"email\"],.nfc-tool textarea{\n  width:100%;font-size:16px;min-height:4"
+   ],
+   "n": 1,
+   "near": ";}\n.nfc-tool select,.nfc-tool input[type=\"number\"],.nfc-tool input[type=\"text\"],.nfc-tool input[type=\"email\"],.nfc-tool textarea{\n  width:100%;font-size:16px;min-height:48px;padding:10px 12px;\n  border:1px solid var(--nfc-line);border-radius:10px;background:#fff;color:var(--nfc-ink);\n  -webkit-appearance:none;appearance:none;font-family:inherit;\n}\n.nfc-tool textarea{min-height:84px;}\n.nfc-tool select:focus,.nfc-tool input:foc",
+   "note": false,
+   "rule": "nfc-css",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "email=$(\"nfcLeadEmail\").value.trim()"
+   ],
+   "n": 1,
+   "near": "alid(){if($(\"nfcLeadUrl\").value)return!1;var name=$(\"nfcLeadName\").value.trim(),email=$(\"nfcLeadEmail\").value.trim(),okEmail=/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email);return name?okEmail?{name,emai",
+   "note": false,
+   "rule": "nfc-var",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<input type=\"email\" id=\"nfcLeadEmail\" autocomplete=\"email\" required>\n          </div>"
+   ],
+   "n": 1,
+   "near": "          <label class=\"nfc-label\" for=\"nfcLeadEmail\">Email</label>\n            <input type=\"email\" id=\"nfcLeadEmail\" autocomplete=\"email\" required>\n          </div>\n          <div>\n            <label class=\"nfc-label\" for=\"nfcLeadCountry\">Bansa",
+   "note": false,
+   "rule": "nfc-field-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "{name,email}:(formMsg("
+   ],
+   "n": 1,
+   "near": "im(),phone,okEmail=/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email);return name?okEmail?{name,email}:(formMsg(\"Pakilagay ang wastong email address.\",!0),!1):(formMsg(\"Pakilagay ang iyong pan",
+   "note": false,
+   "rule": "nfc-valid-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "+lead.email+"
+   ],
+   "n": 1,
+   "near": "an: \"+lead.name+`\nKumpanya: `+($(\"nfcLeadCompany\").value.trim()||\"-\")+`\nEmail: `+lead.email+`\nBansa: `+($(\"nfcLeadCountry\").value.trim()||\"-\")+`\nMensahe: `+($(\"nfcLeadMsg\")",
+   "note": false,
+   "rule": "nfc-text-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ".nfc-tool input[type=\"email\"],.nfc-tool textarea{\n  width:100%;font-size:16px;min-height:4"
+   ],
+   "n": 1,
+   "near": ";}\n.nfc-tool select,.nfc-tool input[type=\"number\"],.nfc-tool input[type=\"text\"],.nfc-tool input[type=\"email\"],.nfc-tool textarea{\n  width:100%;font-size:16px;min-height:48px;padding:10px 12px;\n  border:1px solid var(--nfc-line);border-radius:10px;background:#fff;color:var(--nfc-ink);\n  -webkit-appearance:none;appearance:none;font-family:inherit;\n}\n.nfc-tool textarea{min-height:84px;}\n.nfc-tool select:focus,.nfc-tool input:foc",
+   "note": false,
+   "rule": "nfc-css",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "email=$(\"nfcLeadEmail\").value.trim()"
+   ],
+   "n": 1,
+   "near": "alid(){if($(\"nfcLeadUrl\").value)return!1;var name=$(\"nfcLeadName\").value.trim(),email=$(\"nfcLeadEmail\").value.trim(),okEmail=/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email);return name?okEmail?{name,emai",
+   "note": false,
+   "rule": "nfc-var",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<input type=\"email\" id=\"nfcLeadEmail\" autocomplete=\"email\" required>\n          </div>"
+   ],
+   "n": 1,
+   "near": "bel class=\"nfc-label\" for=\"nfcLeadEmail\">Correo electrónico</label>\n            <input type=\"email\" id=\"nfcLeadEmail\" autocomplete=\"email\" required>\n          </div>\n          <div>\n            <label class=\"nfc-label\" for=\"nfcLeadCountry\">País<",
+   "note": false,
+   "rule": "nfc-field-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "{name,email}:(formMsg("
+   ],
+   "n": 1,
+   "near": "im(),phone,okEmail=/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email);return name?okEmail?{name,email}:(formMsg(\"Ingrese una dirección de correo electrónico válida.\",!0),!1):(formMsg(\"Ingrese ",
+   "note": false,
+   "rule": "nfc-valid-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "+lead.email+"
+   ],
+   "n": 1,
+   "near": "ame+`\nEmpresa: `+($(\"nfcLeadCompany\").value.trim()||\"-\")+`\nCorreo electrónico: `+lead.email+`\nPaís: `+($(\"nfcLeadCountry\").value.trim()||\"-\")+`\nMensaje: `+($(\"nfcLeadMsg\").",
+   "note": false,
+   "rule": "nfc-text-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ".nfc-tool input[type=\"email\"],.nfc-tool textarea{\n  width:100%;font-size:16px;min-height:4"
+   ],
+   "n": 1,
+   "near": ";}\n.nfc-tool select,.nfc-tool input[type=\"number\"],.nfc-tool input[type=\"text\"],.nfc-tool input[type=\"email\"],.nfc-tool textarea{\n  width:100%;font-size:16px;min-height:48px;padding:10px 12px;\n  border:1px solid var(--nfc-line);border-radius:10px;background:#fff;color:var(--nfc-ink);\n  -webkit-appearance:none;appearance:none;font-family:inherit;\n}\n.nfc-tool textarea{min-height:84px;}\n.nfc-tool select:focus,.nfc-tool input:foc",
+   "note": false,
+   "rule": "nfc-css",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "email=$(\"nfcLeadEmail\").value.trim()"
+   ],
+   "n": 1,
+   "near": "alid(){if($(\"nfcLeadUrl\").value)return!1;var name=$(\"nfcLeadName\").value.trim(),email=$(\"nfcLeadEmail\").value.trim(),okEmail=/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email);return name?okEmail?{name,emai",
+   "note": false,
+   "rule": "nfc-var",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<input type=\"email\" id=\"nfcLeadEmail\" autocomplete=\"email\" required>\n          </div>"
+   ],
+   "n": 1,
+   "near": "          <label class=\"nfc-label\" for=\"nfcLeadEmail\">Email</label>\n            <input type=\"email\" id=\"nfcLeadEmail\" autocomplete=\"email\" required>\n          </div>\n          <div>\n            <label class=\"nfc-label\" for=\"nfcLeadCountry\">Negar",
+   "note": false,
+   "rule": "nfc-field-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "{name,email}:(formMsg("
+   ],
+   "n": 1,
+   "near": "im(),phone,okEmail=/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email);return name?okEmail?{name,email}:(formMsg(\"Mohon masukkan alamat email yang valid.\",!0),!1):(formMsg(\"Mohon masukkan nama ",
+   "note": false,
+   "rule": "nfc-valid-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "+lead.email+"
+   ],
+   "n": 1,
+   "near": ": \"+lead.name+`\nPerusahaan: `+($(\"nfcLeadCompany\").value.trim()||\"-\")+`\nEmail: `+lead.email+`\nNegara: `+($(\"nfcLeadCountry\").value.trim()||\"-\")+`\nPesan: `+($(\"nfcLeadMsg\").",
+   "note": false,
+   "rule": "nfc-text-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ".erc-tool input[type=\"email\"],.erc-tool textarea{\\n  width:100%;font-size:16px;min-height:"
+   ],
+   "n": 1,
+   "near": "}\\n.erc-tool select,.erc-tool input[type=\"number\"],.erc-tool input[type=\"text\"],.erc-tool input[type=\"email\"],.erc-tool textarea{\\n  width:100%;font-size:16px;min-height:48px;padding:10px 12px;border:1px solid var(--erc-line);border-radius:10px;background:#fff;color:var(--erc-ink);-webkit-appearance:none;appearance:none;font-family:inherit;}\\n.erc-tool textarea{min-height:84px;}\\n.erc-tool select:focus,.erc-tool input:f",
+   "note": false,
+   "rule": "erc-css",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "email=$(\"ercLeadEmail\").value.trim()"
+   ],
+   "n": 1,
+   "near": "alid(){if($(\"ercLeadUrl\").value)return!1;var name=$(\"ercLeadName\").value.trim(),email=$(\"ercLeadEmail\").value.trim();return name?/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)?{name:name,email:email}:(f",
+   "note": false,
+   "rule": "erc-var",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<input type=\"email\" id=\"ercLeadEmail\" autocomplete=\"email\" required></div>"
+   ],
+   "n": 1,
+   "near": "</div>\\n          <div><label class=\"erc-label\" for=\"ercLeadEmail\">Email</label><input type=\"email\" id=\"ercLeadEmail\" autocomplete=\"email\" required></div>\\n          <div><label class=\"erc-label\" for=\"ercLeadCountry\">Country</label><i",
+   "note": false,
+   "rule": "erc-field-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "{name:name,email:email}:(formMsg("
+   ],
+   "n": 1,
+   "near": "Email\").value.trim(),phone;return name?/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)?{name:name,email:email}:(formMsg(\"Please enter a valid email address.\",!0),!1):(formMsg(\"Please enter your name.\"",
+   "note": false,
+   "rule": "erc-valid-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "+lead.email+"
+   ],
+   "n": 1,
+   "near": "e: \"+lead.name+\"\\nCompany: \"+($(\"ercLeadCompany\").value.trim()||\"-\")+\"\\nEmail: \"+lead.email+\"\\nCountry: \"+($(\"ercLeadCountry\").value.trim()||\"-\")+\"\\nMessage: \"+($(\"ercLeadM",
+   "note": false,
+   "rule": "erc-text-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    ".erc-tool input[type=\"email\"],.erc-tool textarea{\\n  width:100%;font-size:16px;min-height:"
+   ],
+   "n": 1,
+   "near": "}\\n.erc-tool select,.erc-tool input[type=\"number\"],.erc-tool input[type=\"text\"],.erc-tool input[type=\"email\"],.erc-tool textarea{\\n  width:100%;font-size:16px;min-height:48px;padding:10px 12px;border:1px solid var(--erc-line);border-radius:10px;background:#fff;color:var(--erc-ink);-webkit-appearance:none;appearance:none;font-family:inherit;}\\n.erc-tool textarea{min-height:84px;}\\n.erc-tool select:focus,.erc-tool input:f",
+   "note": false,
+   "rule": "erc-css",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "email=$(\"ercLeadEmail\").value.trim()"
+   ],
+   "n": 1,
+   "near": "alid(){if($(\"ercLeadUrl\").value)return!1;var name=$(\"ercLeadName\").value.trim(),email=$(\"ercLeadEmail\").value.trim();return name?/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)?{name:name,email:email}:(f",
+   "note": false,
+   "rule": "erc-var",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<input type=\"email\" id=\"ercLeadEmail\" autocomplete=\"email\" required></div>"
+   ],
+   "n": 1,
+   "near": "</div>\\n          <div><label class=\"erc-label\" for=\"ercLeadEmail\">Email</label><input type=\"email\" id=\"ercLeadEmail\" autocomplete=\"email\" required></div>\\n          <div><label class=\"erc-label\" for=\"ercLeadCountry\">Bansa</label><inp",
+   "note": false,
+   "rule": "erc-field-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "{name:name,email:email}:(formMsg("
+   ],
+   "n": 1,
+   "near": "Email\").value.trim(),phone;return name?/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)?{name:name,email:email}:(formMsg(\"Pakilagay ang wastong email address.\",!0),!1):(formMsg(\"Pakilagay ang iyong pan",
+   "note": false,
+   "rule": "erc-valid-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "+lead.email+"
+   ],
+   "n": 1,
+   "near": ": \"+lead.name+\"\\nKumpanya: \"+($(\"ercLeadCompany\").value.trim()||\"-\")+\"\\nEmail: \"+lead.email+\"\\nBansa: \"+($(\"ercLeadCountry\").value.trim()||\"-\")+\"\\nMensahe: \"+($(\"ercLeadMsg",
+   "note": false,
+   "rule": "erc-text-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ".erc-tool input[type=\"email\"],.erc-tool textarea{\\n  width:100%;font-size:16px;min-height:"
+   ],
+   "n": 1,
+   "near": "}\\n.erc-tool select,.erc-tool input[type=\"number\"],.erc-tool input[type=\"text\"],.erc-tool input[type=\"email\"],.erc-tool textarea{\\n  width:100%;font-size:16px;min-height:48px;padding:10px 12px;border:1px solid var(--erc-line);border-radius:10px;background:#fff;color:var(--erc-ink);-webkit-appearance:none;appearance:none;font-family:inherit;}\\n.erc-tool textarea{min-height:84px;}\\n.erc-tool select:focus,.erc-tool input:f",
+   "note": false,
+   "rule": "erc-css",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "email=$(\"ercLeadEmail\").value.trim()"
+   ],
+   "n": 1,
+   "near": "alid(){if($(\"ercLeadUrl\").value)return!1;var name=$(\"ercLeadName\").value.trim(),email=$(\"ercLeadEmail\").value.trim();return name?/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)?{name:name,email:email}:(f",
+   "note": false,
+   "rule": "erc-var",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<input type=\"email\" id=\"ercLeadEmail\" autocomplete=\"email\" required></div>"
+   ],
+   "n": 1,
+   "near": "     <div><label class=\"erc-label\" for=\"ercLeadEmail\">Correo electrónico</label><input type=\"email\" id=\"ercLeadEmail\" autocomplete=\"email\" required></div>\\n          <div><label class=\"erc-label\" for=\"ercLeadCountry\">País</label><inpu",
+   "note": false,
+   "rule": "erc-field-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "{name:name,email:email}:(formMsg("
+   ],
+   "n": 1,
+   "near": "Email\").value.trim(),phone;return name?/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)?{name:name,email:email}:(formMsg(\"Ingrese una dirección de correo electrónico válida.\",!0),!1):(formMsg(\"Ingrese ",
+   "note": false,
+   "rule": "erc-valid-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "+lead.email+"
+   ],
+   "n": 1,
+   "near": "e+\"\\nEmpresa: \"+($(\"ercLeadCompany\").value.trim()||\"-\")+\"\\nCorreo electrónico: \"+lead.email+\"\\nPaís: \"+($(\"ercLeadCountry\").value.trim()||\"-\")+\"\\nMensaje: \"+($(\"ercLeadMsg\"",
+   "note": false,
+   "rule": "erc-text-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ".erc-tool input[type=\"email\"],.erc-tool textarea{\\n  width:100%;font-size:16px;min-height:"
+   ],
+   "n": 1,
+   "near": "}\\n.erc-tool select,.erc-tool input[type=\"number\"],.erc-tool input[type=\"text\"],.erc-tool input[type=\"email\"],.erc-tool textarea{\\n  width:100%;font-size:16px;min-height:48px;padding:10px 12px;border:1px solid var(--erc-line);border-radius:10px;background:#fff;color:var(--erc-ink);-webkit-appearance:none;appearance:none;font-family:inherit;}\\n.erc-tool textarea{min-height:84px;}\\n.erc-tool select:focus,.erc-tool input:f",
+   "note": false,
+   "rule": "erc-css",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "email=$(\"ercLeadEmail\").value.trim()"
+   ],
+   "n": 1,
+   "near": "alid(){if($(\"ercLeadUrl\").value)return!1;var name=$(\"ercLeadName\").value.trim(),email=$(\"ercLeadEmail\").value.trim();return name?/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)?{name:name,email:email}:(f",
+   "note": false,
+   "rule": "erc-var",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<input type=\"email\" id=\"ercLeadEmail\" autocomplete=\"email\" required></div>"
+   ],
+   "n": 1,
+   "near": "</div>\\n          <div><label class=\"erc-label\" for=\"ercLeadEmail\">Email</label><input type=\"email\" id=\"ercLeadEmail\" autocomplete=\"email\" required></div>\\n          <div><label class=\"erc-label\" for=\"ercLeadCountry\">Negara</label><in",
+   "note": false,
+   "rule": "erc-field-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "{name:name,email:email}:(formMsg("
+   ],
+   "n": 1,
+   "near": "Email\").value.trim(),phone;return name?/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)?{name:name,email:email}:(formMsg(\"Mohon masukkan alamat email yang valid.\",!0),!1):(formMsg(\"Mohon masukkan nama ",
+   "note": false,
+   "rule": "erc-valid-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "+lead.email+"
+   ],
+   "n": 1,
+   "near": "\"+lead.name+\"\\nPerusahaan: \"+($(\"ercLeadCompany\").value.trim()||\"-\")+\"\\nEmail: \"+lead.email+\"\\nNegara: \"+($(\"ercLeadCountry\").value.trim()||\"-\")+\"\\nPesan: \"+($(\"ercLeadMsg\"",
+   "note": false,
+   "rule": "erc-text-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ".sbe-tool input[type=\"email\"],.sbe-tool textarea{width:100%;font-size:16px;min-height:48px"
+   ],
+   "n": 1,
+   "near": "display:grid;grid-template-columns:1fr;gap:12px;}\\n.sbe-tool input[type=\"text\"],.sbe-tool input[type=\"email\"],.sbe-tool textarea{width:100%;font-size:16px;min-height:48px;padding:10px 12px;border:1px solid var(--sbe-line);border-radius:10px;background:#fff;color:var(--sbe-ink);font-family:inherit;-webkit-appearance:none;appearance:none;}\\n.sbe-tool textarea{min-height:84px;}\\n.sbe-honey{position:absolute;left:-9999p",
+   "note": false,
+   "rule": "sbe-css",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "email=$(\"sbeLeadEmail\").value.trim()"
+   ],
+   "n": 1,
+   "near": "alid(){if($(\"sbeLeadUrl\").value)return!1;var name=$(\"sbeLeadName\").value.trim(),email=$(\"sbeLeadEmail\").value.trim();return name?/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)?{name:name,email:email}:(l",
+   "note": false,
+   "rule": "sbe-var",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<input type=\"email\" id=\"sbeLeadEmail\" autocomplete=\"email\" required></div>"
+   ],
+   "n": 1,
+   "near": "</div>\\n          <div><label class=\"sbe-label\" for=\"sbeLeadEmail\">Email</label><input type=\"email\" id=\"sbeLeadEmail\" autocomplete=\"email\" required></div>\\n          <div><label class=\"sbe-label\" for=\"sbeLeadCountry\">Country</label><i",
+   "note": false,
+   "rule": "sbe-field-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "{name:name,email:email}:(leadMsg("
+   ],
+   "n": 1,
+   "near": "Email\").value.trim(),phone;return name?/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)?{name:name,email:email}:(leadMsg(\"Please enter a valid email address.\",!0),!1):(leadMsg(\"Please enter your name.\"",
+   "note": false,
+   "rule": "sbe-valid-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "+lead.email+"
+   ],
+   "n": 1,
+   "near": "e: \"+lead.name+\"\\nCompany: \"+($(\"sbeLeadCompany\").value.trim()||\"-\")+\"\\nEmail: \"+lead.email+\"\\nCountry: \"+($(\"sbeLeadCountry\").value.trim()||\"-\")+\"\\nMessage: \"+($(\"sbeLeadM",
+   "note": false,
+   "rule": "sbe-text-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    ".sbe-tool input[type=\"email\"],.sbe-tool textarea{width:100%;font-size:16px;min-height:48px"
+   ],
+   "n": 1,
+   "near": "display:grid;grid-template-columns:1fr;gap:12px;}\\n.sbe-tool input[type=\"text\"],.sbe-tool input[type=\"email\"],.sbe-tool textarea{width:100%;font-size:16px;min-height:48px;padding:10px 12px;border:1px solid var(--sbe-line);border-radius:10px;background:#fff;color:var(--sbe-ink);font-family:inherit;-webkit-appearance:none;appearance:none;}\\n.sbe-tool textarea{min-height:84px;}\\n.sbe-honey{position:absolute;left:-9999p",
+   "note": false,
+   "rule": "sbe-css",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "email=$(\"sbeLeadEmail\").value.trim()"
+   ],
+   "n": 1,
+   "near": "alid(){if($(\"sbeLeadUrl\").value)return!1;var name=$(\"sbeLeadName\").value.trim(),email=$(\"sbeLeadEmail\").value.trim();return name?/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)?{name:name,email:email}:(l",
+   "note": false,
+   "rule": "sbe-var",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<input type=\"email\" id=\"sbeLeadEmail\" autocomplete=\"email\" required></div>"
+   ],
+   "n": 1,
+   "near": "</div>\\n          <div><label class=\"sbe-label\" for=\"sbeLeadEmail\">Email</label><input type=\"email\" id=\"sbeLeadEmail\" autocomplete=\"email\" required></div>\\n          <div><label class=\"sbe-label\" for=\"sbeLeadCountry\">Bansa</label><inp",
+   "note": false,
+   "rule": "sbe-field-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "{name:name,email:email}:(leadMsg("
+   ],
+   "n": 1,
+   "near": "Email\").value.trim(),phone;return name?/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)?{name:name,email:email}:(leadMsg(\"Pakilagay ang wastong email address.\",!0),!1):(leadMsg(\"Pakilagay ang iyong pan",
+   "note": false,
+   "rule": "sbe-valid-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "+lead.email+"
+   ],
+   "n": 1,
+   "near": ": \"+lead.name+\"\\nKumpanya: \"+($(\"sbeLeadCompany\").value.trim()||\"-\")+\"\\nEmail: \"+lead.email+\"\\nBansa: \"+($(\"sbeLeadCountry\").value.trim()||\"-\")+\"\\nMensahe: \"+($(\"sbeLeadMsg",
+   "note": false,
+   "rule": "sbe-text-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ".sbe-tool input[type=\"email\"],.sbe-tool textarea{width:100%;font-size:16px;min-height:48px"
+   ],
+   "n": 1,
+   "near": "display:grid;grid-template-columns:1fr;gap:12px;}\\n.sbe-tool input[type=\"text\"],.sbe-tool input[type=\"email\"],.sbe-tool textarea{width:100%;font-size:16px;min-height:48px;padding:10px 12px;border:1px solid var(--sbe-line);border-radius:10px;background:#fff;color:var(--sbe-ink);font-family:inherit;-webkit-appearance:none;appearance:none;}\\n.sbe-tool textarea{min-height:84px;}\\n.sbe-honey{position:absolute;left:-9999p",
+   "note": false,
+   "rule": "sbe-css",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "email=$(\"sbeLeadEmail\").value.trim()"
+   ],
+   "n": 1,
+   "near": "alid(){if($(\"sbeLeadUrl\").value)return!1;var name=$(\"sbeLeadName\").value.trim(),email=$(\"sbeLeadEmail\").value.trim();return name?/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)?{name:name,email:email}:(l",
+   "note": false,
+   "rule": "sbe-var",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<input type=\"email\" id=\"sbeLeadEmail\" autocomplete=\"email\" required></div>"
+   ],
+   "n": 1,
+   "near": "     <div><label class=\"sbe-label\" for=\"sbeLeadEmail\">Correo electrónico</label><input type=\"email\" id=\"sbeLeadEmail\" autocomplete=\"email\" required></div>\\n          <div><label class=\"sbe-label\" for=\"sbeLeadCountry\">País</label><inpu",
+   "note": false,
+   "rule": "sbe-field-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "{name:name,email:email}:(leadMsg("
+   ],
+   "n": 1,
+   "near": "Email\").value.trim(),phone;return name?/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)?{name:name,email:email}:(leadMsg(\"Ingrese una dirección de correo electrónico válida.\",!0),!1):(leadMsg(\"Ingrese ",
+   "note": false,
+   "rule": "sbe-valid-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "+lead.email+"
+   ],
+   "n": 1,
+   "near": "e+\"\\nEmpresa: \"+($(\"sbeLeadCompany\").value.trim()||\"-\")+\"\\nCorreo electrónico: \"+lead.email+\"\\nPaís: \"+($(\"sbeLeadCountry\").value.trim()||\"-\")+\"\\nMensaje: \"+($(\"sbeLeadMsg\"",
+   "note": false,
+   "rule": "sbe-text-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ".sbe-tool input[type=\"email\"],.sbe-tool textarea{width:100%;font-size:16px;min-height:48px"
+   ],
+   "n": 1,
+   "near": "display:grid;grid-template-columns:1fr;gap:12px;}\\n.sbe-tool input[type=\"text\"],.sbe-tool input[type=\"email\"],.sbe-tool textarea{width:100%;font-size:16px;min-height:48px;padding:10px 12px;border:1px solid var(--sbe-line);border-radius:10px;background:#fff;color:var(--sbe-ink);font-family:inherit;-webkit-appearance:none;appearance:none;}\\n.sbe-tool textarea{min-height:84px;}\\n.sbe-honey{position:absolute;left:-9999p",
+   "note": false,
+   "rule": "sbe-css",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "email=$(\"sbeLeadEmail\").value.trim()"
+   ],
+   "n": 1,
+   "near": "alid(){if($(\"sbeLeadUrl\").value)return!1;var name=$(\"sbeLeadName\").value.trim(),email=$(\"sbeLeadEmail\").value.trim();return name?/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)?{name:name,email:email}:(l",
+   "note": false,
+   "rule": "sbe-var",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<input type=\"email\" id=\"sbeLeadEmail\" autocomplete=\"email\" required></div>"
+   ],
+   "n": 1,
+   "near": "</div>\\n          <div><label class=\"sbe-label\" for=\"sbeLeadEmail\">Email</label><input type=\"email\" id=\"sbeLeadEmail\" autocomplete=\"email\" required></div>\\n          <div><label class=\"sbe-label\" for=\"sbeLeadCountry\">Negara</label><in",
+   "note": false,
+   "rule": "sbe-field-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "{name:name,email:email}:(leadMsg("
+   ],
+   "n": 1,
+   "near": "Email\").value.trim(),phone;return name?/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)?{name:name,email:email}:(leadMsg(\"Mohon masukkan alamat email yang valid.\",!0),!1):(leadMsg(\"Mohon masukkan nama ",
+   "note": false,
+   "rule": "sbe-valid-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "+lead.email+"
+   ],
+   "n": 1,
+   "near": "\"+lead.name+\"\\nPerusahaan: \"+($(\"sbeLeadCompany\").value.trim()||\"-\")+\"\\nEmail: \"+lead.email+\"\\nNegara: \"+($(\"sbeLeadCountry\").value.trim()||\"-\")+\"\\nPesan: \"+($(\"sbeLeadMsg\"",
+   "note": false,
+   "rule": "sbe-text-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<input id=\"csc-email\" name=\"contact[email]\" type=\"email\" autocomplete=\"email\" required></d"
+   ],
+   "n": 1,
+   "near": "\n      + '<div class=\"csc__field\"><label for=\"csc-email\">' + T.email + '</label><input id=\"csc-email\" name=\"contact[email]\" type=\"email\" autocomplete=\"email\" required></div></div>'\n      + '<div class=\"csc__field\" style=\"margin-top:12px\"><label for=\"csc-msg\">'",
+   "note": false,
+   "rule": "csc-field",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "\"email\":\"Email\",\"msgLabel\""
+   ],
+   "n": 1,
+   "near": "ng-rate advice for your site.\",\"hpLabel\":\"Leave this field empty\",\"name\":\"Name\",\"email\":\"Email\",\"msgLabel\":\"Your site and crop (optional)\",\"msgPh\":\"Region, elevation, crop and area\",\"sub",
+   "note": false,
+   "rule": "csc-label-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<input id=\"csc-email\" name=\"contact[email]\" type=\"email\" autocomplete=\"email\" required></d"
+   ],
+   "n": 1,
+   "near": "\n      + '<div class=\"csc__field\"><label for=\"csc-email\">' + T.email + '</label><input id=\"csc-email\" name=\"contact[email]\" type=\"email\" autocomplete=\"email\" required></div></div>'\n      + '<div class=\"csc__field\" style=\"margin-top:12px\"><label for=\"csc-msg\">'",
+   "note": false,
+   "rule": "csc-field",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"email\":\"Email\",\"msgLabel\""
+   ],
+   "n": 1,
+   "near": "a inyong lugar.\",\"hpLabel\":\"Iwanang blangko ang field na ito\",\"name\":\"Pangalan\",\"email\":\"Email\",\"msgLabel\":\"Ang inyong lugar at pananim (opsyonal)\",\"msgPh\":\"Rehiyon, elebasyon, pananim a",
+   "note": false,
+   "rule": "csc-label-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<input id=\"csc-email\" name=\"contact[email]\" type=\"email\" autocomplete=\"email\" required></d"
+   ],
+   "n": 1,
+   "near": "\n      + '<div class=\"csc__field\"><label for=\"csc-email\">' + T.email + '</label><input id=\"csc-email\" name=\"contact[email]\" type=\"email\" autocomplete=\"email\" required></div></div>'\n      + '<div class=\"csc__field\" style=\"margin-top:12px\"><label for=\"csc-msg\">'",
+   "note": false,
+   "rule": "csc-field",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"email\":\"Correo electrónico\",\"msgLabel\""
+   ],
+   "n": 1,
+   "near": "is de siembra para su sitio.\",\"hpLabel\":\"Deje este campo vacío\",\"name\":\"Nombre\",\"email\":\"Correo electrónico\",\"msgLabel\":\"Su sitio y cultivo (opcional)\",\"msgPh\":\"Región, elevación, cultivo y área\",\"su",
+   "note": false,
+   "rule": "csc-label-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<input id=\"csc-email\" name=\"contact[email]\" type=\"email\" autocomplete=\"email\" required></d"
+   ],
+   "n": 1,
+   "near": "\n      + '<div class=\"csc__field\"><label for=\"csc-email\">' + T.email + '</label><input id=\"csc-email\" name=\"contact[email]\" type=\"email\" autocomplete=\"email\" required></div></div>'\n      + '<div class=\"csc__field\" style=\"margin-top:12px\"><label for=\"csc-msg\">'",
+   "note": false,
+   "rule": "csc-field",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"email\":\"Email\",\"msgLabel\""
+   ],
+   "n": 1,
+   "near": "is benih untuk lokasi Anda.\",\"hpLabel\":\"Biarkan kolom ini kosong\",\"name\":\"Nama\",\"email\":\"Email\",\"msgLabel\":\"Lokasi dan tanaman Anda (opsional)\",\"msgPh\":\"Wilayah, ketinggian tempat, tanam",
+   "note": false,
+   "rule": "csc-label-id",
+   "type": "page"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "kudzu",
+ "tally": {
+  "csc-field | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "csc-field | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "csc-field | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "csc-field | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "csc-label-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "csc-label-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "csc-label-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "csc-label-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "erc-css | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "erc-css | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "erc-css | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "erc-css | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "erc-field-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "erc-field-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "erc-field-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "erc-field-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "erc-text-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "erc-text-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "erc-text-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "erc-text-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "erc-valid-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "erc-valid-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "erc-valid-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "erc-valid-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "erc-var | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "erc-var | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "erc-var | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "erc-var | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "nfc-css | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "nfc-css | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "nfc-css | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "nfc-css | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "nfc-field-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "nfc-field-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "nfc-field-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "nfc-field-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "nfc-text-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "nfc-text-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "nfc-text-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "nfc-text-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "nfc-valid-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "nfc-valid-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "nfc-valid-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "nfc-valid-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "nfc-var | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "nfc-var | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "nfc-var | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "nfc-var | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sbe-css | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sbe-css | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sbe-css | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sbe-css | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sbe-field-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sbe-field-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sbe-field-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sbe-field-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sbe-text-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sbe-text-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sbe-text-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sbe-text-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sbe-valid-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sbe-valid-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sbe-valid-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sbe-valid-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sbe-var | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sbe-var | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sbe-var | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sbe-var | id | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
