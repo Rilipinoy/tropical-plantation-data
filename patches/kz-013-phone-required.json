@@ -1,0 +1,49 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "fil",
+  "es",
+  "id"
+ ],
+ "status": "Dry run, 12 Dec 2026: phone number becomes a required field on the main contact form and the institutional buyer intake (Shaharil, 11 and 12 Dec: every form requires name, email and phone). Honeypot fields untouched.",
+ "rules": [
+  {
+   "id": "kz-contact-phone-input",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ],
+   "find": "(<input type=\"tel\" id=\"kzc-phone\" name=\"contact\\[phone\\]\" autocomplete=\"tel\")>",
+   "put": "\\1 required>"
+  },
+  {
+   "id": "kz-contact-phone-label",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ],
+   "find": "(<label for=\"kzc-phone\">[^<]*?) ?(<span class=\"kzc-hint\">)",
+   "put": "\\1 <span class=\"kzc-req\" aria-hidden=\"true\">*</span> \\2"
+  },
+  {
+   "id": "kz-inst-phone-input",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "institutional-buyer-intake"
+   ],
+   "find": "(<input type=\"tel\" id=\"ibi_phone\" name=\"contact\\[phone\\]\")(?! required)",
+   "put": "\\1 required"
+  }
+ ]
+}

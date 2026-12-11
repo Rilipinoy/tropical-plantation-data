@@ -1,0 +1,67 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es"
+ ],
+ "status": "Dry run, 12 Dec 2026: phone number becomes a required field on seven Chemiseed lead forms (contact, consultation, availability, event meeting, project intake, field trial, institutional intake). Honeypot fields untouched.",
+ "rules": [
+  {
+   "id": "cs-eq-phone-input",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "find": "(<input id=\"cs-eq-phone\" type=\"tel\" name=\"contact\\[phone\\]\" autocomplete=\"tel\")>",
+   "put": "\\1 required>"
+  },
+  {
+   "id": "cs-eq-phone-label",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "find": "(<label for=\"cs-eq-phone\">[^<]*?) ?(<span class=\"cs-eq-hint\">)",
+   "put": "\\1 <span class=\"cs-eq-req\">*</span> \\2"
+  },
+  {
+   "id": "cs-cr-phone-input",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "find": "(<input id=\"cs-cr-phone\" type=\"tel\" name=\"contact\\[phone\\]\" autocomplete=\"tel\")>",
+   "put": "\\1 required>"
+  },
+  {
+   "id": "cs-cr-phone-label",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "find": "(<label for=\"cs-cr-phone\">[^<]*?) ?(<span class=\"cs-cr-hint\">)",
+   "put": "\\1 <span class=\"cs-cr-req\">*</span> \\2"
+  },
+  {
+   "id": "cs-five-phone-input",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "find": "(<input id=\"(?:avail|event|intake|trial|inst)-phone\" type=\"tel\" name=\"contact\\[phone\\]\")( style=)",
+   "put": "\\1 required\\2"
+  },
+  {
+   "id": "cs-five-phone-label",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "find": "(<label for=\"(?:avail|event|intake|trial|inst)-phone\" style=\"[^\"]*\">[^<]*?)(</label>)",
+   "put": "\\1 <span style=\"color:#c00\">*</span>\\2"
+  }
+ ]
+}
