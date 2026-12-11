@@ -1,0 +1,235 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "patch": "kz-013-phone-required",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<input type=\"tel\" id=\"kzc-phone\" name=\"contact[phone]\" autocomplete=\"tel\">"
+   ],
+   "n": 1,
+   "near": "one or WhatsApp <span class=\"kzc-hint\">Include your country code</span></label>\n<input type=\"tel\" id=\"kzc-phone\" name=\"contact[phone]\" autocomplete=\"tel\">\n</div>\n</div>\n<div class=\"kzc-row\">\n<div class=\"kzc-field\">\n<label for=\"kzc-cou",
+   "note": false,
+   "rule": "kz-contact-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<label for=\"kzc-phone\">Phone or WhatsApp <span class=\"kzc-hint\">"
+   ],
+   "n": 1,
+   "near": "=\"contact[email]\" autocomplete=\"email\" required>\n</div>\n<div class=\"kzc-field\">\n<label for=\"kzc-phone\">Phone or WhatsApp <span class=\"kzc-hint\">Include your country code</span></label>\n<input type=\"tel\" id=\"kzc-phone\" name=\"",
+   "note": false,
+   "rule": "kz-contact-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<input type=\"tel\" id=\"kzc-phone\" name=\"contact[phone]\" autocomplete=\"tel\">"
+   ],
+   "n": 1,
+   "near": "elepono o WhatsApp <span class=\"kzc-hint\">Isama ang country code</span></label>\n<input type=\"tel\" id=\"kzc-phone\" name=\"contact[phone]\" autocomplete=\"tel\">\n</div>\n</div>\n<div class=\"kzc-row\">\n<div class=\"kzc-field\">\n<label for=\"kzc-cou",
+   "note": false,
+   "rule": "kz-contact-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<label for=\"kzc-phone\">Telepono o WhatsApp <span class=\"kzc-hint\">"
+   ],
+   "n": 1,
+   "near": "=\"contact[email]\" autocomplete=\"email\" required>\n</div>\n<div class=\"kzc-field\">\n<label for=\"kzc-phone\">Telepono o WhatsApp <span class=\"kzc-hint\">Isama ang country code</span></label>\n<input type=\"tel\" id=\"kzc-phone\" name=\"con",
+   "note": false,
+   "rule": "kz-contact-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<input type=\"tel\" id=\"kzc-phone\" name=\"contact[phone]\" autocomplete=\"tel\">"
+   ],
+   "n": 1,
+   "near": "o o WhatsApp <span class=\"kzc-hint\">Incluya el código de su país</span></label>\n<input type=\"tel\" id=\"kzc-phone\" name=\"contact[phone]\" autocomplete=\"tel\">\n</div>\n</div>\n<div class=\"kzc-row\">\n<div class=\"kzc-field\">\n<label for=\"kzc-cou",
+   "note": false,
+   "rule": "kz-contact-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<label for=\"kzc-phone\">Teléfono o WhatsApp <span class=\"kzc-hint\">"
+   ],
+   "n": 1,
+   "near": "=\"contact[email]\" autocomplete=\"email\" required>\n</div>\n<div class=\"kzc-field\">\n<label for=\"kzc-phone\">Teléfono o WhatsApp <span class=\"kzc-hint\">Incluya el código de su país</span></label>\n<input type=\"tel\" id=\"kzc-phone\" nam",
+   "note": false,
+   "rule": "kz-contact-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<input type=\"tel\" id=\"kzc-phone\" name=\"contact[phone]\" autocomplete=\"tel\">"
+   ],
+   "n": 1,
+   "near": "n atau WhatsApp <span class=\"kzc-hint\">Sertakan kode negara Anda</span></label>\n<input type=\"tel\" id=\"kzc-phone\" name=\"contact[phone]\" autocomplete=\"tel\">\n</div>\n</div>\n<div class=\"kzc-row\">\n<div class=\"kzc-field\">\n<label for=\"kzc-cou",
+   "note": false,
+   "rule": "kz-contact-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<label for=\"kzc-phone\">Telepon atau WhatsApp <span class=\"kzc-hint\">"
+   ],
+   "n": 1,
+   "near": "=\"contact[email]\" autocomplete=\"email\" required>\n</div>\n<div class=\"kzc-field\">\n<label for=\"kzc-phone\">Telepon atau WhatsApp <span class=\"kzc-hint\">Sertakan kode negara Anda</span></label>\n<input type=\"tel\" id=\"kzc-phone\" name=\"",
+   "note": false,
+   "rule": "kz-contact-phone-label",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<input type=\"tel\" id=\"ibi_phone\" name=\"contact[phone]\""
+   ],
+   "n": 1,
+   "near": "x;font-weight:600;font-size:16px\" for=\"ibi_phone\">Phone or WhatsApp</label>\n    <input type=\"tel\" id=\"ibi_phone\" name=\"contact[phone]\" style=\"width:100%;padding:10px;border:1px solid #c9c2ad;border-radius:4px;font-",
+   "note": false,
+   "rule": "kz-inst-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<input type=\"tel\" id=\"ibi_phone\" name=\"contact[phone]\""
+   ],
+   "n": 1,
+   "near": "font-weight:600;font-size:16px\" for=\"ibi_phone\">Telepono o WhatsApp</label>\n    <input type=\"tel\" id=\"ibi_phone\" name=\"contact[phone]\" style=\"width:100%;padding:10px;border:1px solid #c9c2ad;border-radius:4px;font-",
+   "note": false,
+   "rule": "kz-inst-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<input type=\"tel\" id=\"ibi_phone\" name=\"contact[phone]\""
+   ],
+   "n": 1,
+   "near": "font-weight:600;font-size:16px\" for=\"ibi_phone\">Teléfono o WhatsApp</label>\n    <input type=\"tel\" id=\"ibi_phone\" name=\"contact[phone]\" style=\"width:100%;padding:10px;border:1px solid #c9c2ad;border-radius:4px;font-",
+   "note": false,
+   "rule": "kz-inst-phone-input",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<input type=\"tel\" id=\"ibi_phone\" name=\"contact[phone]\""
+   ],
+   "n": 1,
+   "near": "nt-weight:600;font-size:16px\" for=\"ibi_phone\">Telepon atau WhatsApp</label>\n    <input type=\"tel\" id=\"ibi_phone\" name=\"contact[phone]\" style=\"width:100%;padding:10px;border:1px solid #c9c2ad;border-radius:4px;font-",
+   "note": false,
+   "rule": "kz-inst-phone-input",
+   "type": "page"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "kudzu",
+ "tally": {
+  "kz-contact-phone-input | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "kz-contact-phone-input | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "kz-contact-phone-input | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "kz-contact-phone-input | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "kz-contact-phone-label | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "kz-contact-phone-label | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "kz-contact-phone-label | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "kz-contact-phone-label | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "kz-inst-phone-input | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "kz-inst-phone-input | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "kz-inst-phone-input | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "kz-inst-phone-input | id | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
