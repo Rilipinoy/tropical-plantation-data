@@ -1,0 +1,61 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es"
+ ],
+ "status": "Dry run, 12 Dec 2026: the supplier note in the text of the How can we help page gets the clear wording Shaharil approved on 12 Dec (same as the form note in CS v56).",
+ "rules": [
+  {
+   "id": "hcwh-note-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-can-we-help"
+   ],
+   "find": "A friendly note for suppliers: at this time, Chemiseed is not taking on products from other companies to distribute or represent, so we are not able to reply to offers of that kind\\.",
+   "put": "Please note: Chemiseed is not looking to become a distributor for other companies at this time. Emails and messages about this will not be answered."
+  },
+  {
+   "id": "hcwh-note-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-can-we-help"
+   ],
+   "find": "Nota mesra untuk pembekal: buat masa ini, Chemiseed tidak menerima produk daripada syarikat lain untuk diedarkan atau diwakili, jadi kami tidak dapat membalas tawaran sedemikian\\.",
+   "put": "Sila ambil perhatian: buat masa ini, Chemiseed tidak berhasrat menjadi pengedar bagi syarikat lain. E-mel dan mesej mengenai perkara ini tidak akan dibalas."
+  },
+  {
+   "id": "hcwh-note-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-can-we-help"
+   ],
+   "find": "Catatan untuk pemasok: saat ini Chemiseed belum menerima produk dari perusahaan lain untuk didistribusikan atau diwakili, sehingga kami tidak dapat membalas penawaran semacam itu\\.",
+   "put": "Mohon diperhatikan: saat ini Chemiseed tidak berminat menjadi distributor bagi perusahaan lain. Email dan pesan mengenai hal ini tidak akan dibalas."
+  },
+  {
+   "id": "hcwh-note-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-can-we-help"
+   ],
+   "find": "Una nota para proveedores: por el momento, Chemiseed no está incorporando productos de otras empresas para distribuirlos o representarlos, por lo que no podemos responder a ese tipo de propuestas\\.",
+   "put": "Tenga en cuenta: por el momento, Chemiseed no busca ser distribuidor de otras empresas. No se responderán los correos ni los mensajes sobre este tema."
+  }
+ ]
+}
