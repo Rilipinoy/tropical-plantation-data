@@ -1,13 +1,13 @@
 {
  "store": "chemiseed",
- "active": true,
- "apply": true,
+ "active": false,
+ "apply": false,
  "languages": [
   "ms",
   "id",
   "es"
  ],
- "status": "Apply, 12 Dec 2026: the supplier note in the text of the How can we help page gets the clear wording Shaharil approved on 12 Dec (same as the form note in CS v56).",
+ "status": "Applied 12 Dec 2026 and switched off: the supplier note in the text of the How can we help page carries the clear wording in en, ms, id, es (4 records).",
  "rules": [
   {
    "id": "hcwh-note-en",
