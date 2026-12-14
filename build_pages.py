@@ -5,6 +5,7 @@ Each body is plain HTML with its own scoped CSS, so search engines and AI crawle
 read the figures without running scripts. Scripts only add the pickers.
 """
 import datetime, functools, html, json, os, re, unicodedata
+import languages
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = "Rilipinoy/tropical-plantation-data"
@@ -966,13 +967,14 @@ META = {
     "hub": ("Tropical Plantation Data", "Tropical Plantation Data: Area, Prices, Rainfall, Research", "Open data for tropical plantations: crop area by country, {fert} and commodity prices, rainfall for 144 countries and a cover crop research index."),
     "area": ("Plantation Area by Country", "Oil Palm, Coconut and Rubber Area by Country (FAOSTAT)", "Harvested area of oil palm, coconut, rubber, cocoa and banana for every producing country, 1961 to the latest year. FAOSTAT figures with a country search."),
     "prices": ("{Fert} and Commodity Prices", "Urea, {Fert} and Palm Oil Prices by Month (World Bank)", "Monthly world prices for urea, DAP, potash, palm oil, coconut oil and rubber, with ten-year charts. World Bank Commodity Price Data, refreshed monthly."),
-    "rain": ("Tropical Rainfall by Region", "Monthly Rainfall by Country: 144 Tropical Countries (NASA POWER)", "Average monthly rainfall for more than 900 places in 144 tropical countries across Asia, Africa, the Americas and the Pacific. Search by country or town."),
-    "papers": ("Cover Crop Research Index", "Cover Crop Research Index: Mucuna, Pueraria, Calopogonium, Centrosema", "The newest journal articles on Mucuna bracteata, Pueraria javanica, Calopogonium and Centrosema cover crops, with links to each paper. From OpenAlex."),
+    "rain": ("Tropical Rainfall by Region", "Monthly Rainfall in 144 Tropical Countries (NASA POWER)", "Average monthly rainfall for more than 900 places in 144 tropical countries across Asia, Africa, the Americas and the Pacific. Search by country or town."),
+    "papers": ("Cover Crop Research Index", "Legume Cover Crop Research Index: Mucuna, Pueraria and More", "The newest journal articles on Mucuna bracteata, Pueraria javanica, Calopogonium and Centrosema cover crops, with links to each paper. From OpenAlex."),
 }
 
 if __name__ == "__main__":
     write_profiles()
     manifest = {}
+    hits = {}
     for brand in BRANDS:
         out = os.path.join(HERE, "site", brand)
         os.makedirs(out, exist_ok=True)
@@ -980,6 +982,7 @@ if __name__ == "__main__":
         manifest[brand] = {}
         for key, fn in (("hub", page_hub), ("area", page_area), ("prices", page_prices), ("rain", page_rain), ("papers", page_papers)):
             handle, body = fn(brand)
+            raw = body
             body = shrink(themefit(body))
             if brand == "kudzu":
                 body = american(body)
@@ -990,6 +993,20 @@ if __name__ == "__main__":
                 f.write(body)
             t, st, sd = [x.replace("{fert}", BRANDS[brand]["fert"]).replace("{Fert}", BRANDS[brand]["Fert"]) for x in META[key]]
             manifest[brand][key] = {"handle": handle, "title": t, "seo_title": st, "seo_description": sd, "bytes": len(body.encode("utf-8"))}
+            # The same page in the store's other languages (languages.py): only the fixed wording changes.
+            manifest[brand][key]["languages"] = {}
+            for lang in languages.LANGS[brand]:
+                tb = transit(shrink(themefit(languages.translate(raw, brand, key, lang, hits.setdefault((brand, lang), {})))))
+                bad = [c for c in ("—", "–") if c in tb]
+                assert not bad, "dash found in %s %s %s" % (brand, lang, key)
+                os.makedirs(os.path.join(out, lang), exist_ok=True)
+                with open(os.path.join(out, lang, handle + ".html"), "w", encoding="utf-8") as f:
+                    f.write(tb)
+                lt, lst, lsd = languages.META[key][lang]
+                assert len(lst) <= 60 and len(lsd) <= 160, "search title or description too long: %s %s %s" % (brand, lang, key)
+                manifest[brand][key]["languages"][lang] = {"title": lt, "seo_title": lst, "seo_description": lsd, "bytes": len(tb.encode("utf-8"))}
+        missing = languages.unused(hits, brand)
+        assert not missing, "wording not found, update languages.py:\n" + "\n".join(missing)
     with open(os.path.join(HERE, "site", "manifest.json"), "w", encoding="utf-8") as f:
-        json.dump(manifest, f, indent=1)
+        json.dump(manifest, f, indent=1, ensure_ascii=False)
     print(json.dumps({b: {k: v["bytes"] for k, v in m.items()} for b, m in manifest.items()}))

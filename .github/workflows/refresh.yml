@@ -3,9 +3,18 @@ on:
   schedule:
     - cron: "17 3 6 * *"   # 6th of every month, after the World Bank release
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Report what would change in the stores, change nothing"
+        type: boolean
+        default: false
+      try_languages:
+        description: "Dry run only: languages to try, e.g. chemiseed:ms,id,es;kudzu:fil,es,id"
+        required: false
+        default: ""
   push:
     branches: [main]
-    paths: [build_pages.py, fetch.py, push_shopify.py, regions.json]
+    paths: [build_pages.py, languages.py, languages.json, fetch.py, push_shopify.py, regions.json]
 permissions:
   contents: write
 jobs:
@@ -44,4 +53,5 @@ jobs:
           SHOPIFY_CHEMISEED_SHOP: ${{ secrets.SHOPIFY_CHEMISEED_SHOP }}
           SHOPIFY_CHEMISEED_CLIENT_ID: ${{ secrets.SHOPIFY_CHEMISEED_CLIENT_ID }}
           SHOPIFY_CHEMISEED_CLIENT_SECRET: ${{ secrets.SHOPIFY_CHEMISEED_CLIENT_SECRET }}
-        run: python push_shopify.py
+          TRY_LANGUAGES: ${{ inputs.try_languages }}
+        run: python push_shopify.py ${{ inputs.dry_run && '--dry-run' || '' }}

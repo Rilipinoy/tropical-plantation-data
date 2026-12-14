@@ -12,6 +12,7 @@ Runs after build_pages.py. For each store it needs three environment values
 
 What it does, and what it never does:
   - updates the body of a page that already exists, found by its handle
+  - registers the page's text in the languages switched on in languages.json
   - never creates a page, never publishes or unpublishes one, never changes
     a title, a handle, a template or an SEO field
   - reads the page back after saving and reports whether the stored body
@@ -111,6 +112,62 @@ def link_tools(shop, tok, brand):
 
 def sha(s):
     return hashlib.sha256(s.encode("utf-8")).hexdigest()[:12]
+
+# Languages switched on for each store. A language goes in this file only after a reader of that
+# language has read every page in it; until then its pages are built but never sent to the store.
+ENABLED = json.load(open(os.path.join(ROOT, "languages.json"), encoding="utf-8"))
+# A dry run can also try languages that are not switched on yet: TRY_LANGUAGES="chemiseed:ms,id,es;kudzu:fil,es,id".
+if DRY:
+    for part in filter(None, os.environ.get("TRY_LANGUAGES", "").split(";")):
+        b, _, ls = part.partition(":")
+        ENABLED.setdefault(b.strip(), [])
+        ENABLED[b.strip()] += [l.strip() for l in ls.split(",") if l.strip() and l.strip() not in ENABLED[b.strip()]]
+TR_READ = "query($id: ID!, $l: String!) { translatableResource(resourceId: $id) { translatableContent { key digest } translations(locale: $l) { key value outdated } } }"
+TR_SAVE = "mutation($id: ID!, $t: [TranslationInput!]!) { translationsRegister(resourceId: $id, translations: $t) { userErrors { field message } } }"
+
+def translate_page(shop, tok, brand, page, meta, scope):
+    """Register the page's title, body, search title and search description in each switched-on
+    language, and read them back. Runs after the English body is current, so each translation is
+    tied to the English text it was made from."""
+    langs = [l for l in ENABLED.get(brand, []) if l in meta.get("languages", {})]
+    if not langs:
+        return 0
+    if "write_translations" not in scope:
+        print("%s/%s: the app has no write_translations scope, languages not sent" % (brand, meta["handle"]))
+        return 1
+    bad = 0
+    for lang in langs:
+        lm = meta["languages"][lang]
+        want = {"title": lm["title"], "meta_title": lm["seo_title"], "meta_description": lm["seo_description"],
+                "body_html": open(os.path.join(ROOT, "site", brand, lang, meta["handle"] + ".html"), encoding="utf-8").read()}
+        res = gql(shop, tok, TR_READ, {"id": page["id"], "l": lang})["translatableResource"]
+        dig = {c["key"]: c["digest"] for c in res["translatableContent"]}
+        have = {t["key"]: t for t in res["translations"]}
+        same = lambda k, v: k in have and not have[k]["outdated"] and (canon(have[k]["value"]) == canon(v) if k == "body_html" else have[k]["value"] == v)
+        items, missing = [], [k for k in want if k not in dig]
+        for k, v in want.items():
+            if k in dig and not same(k, v):
+                items.append({"locale": lang, "key": k, "value": v, "translatableContentDigest": dig[k]})
+        if missing:
+            print("%s/%s %s: the store has no %s to translate" % (brand, meta["handle"], lang, ", ".join(missing)))
+            bad += 1
+        if not items:
+            print("%s/%s %s: already current" % (brand, meta["handle"], lang))
+            continue
+        if DRY:
+            print("%s/%s %s: would register %s" % (brand, meta["handle"], lang, ", ".join(i["key"] for i in items)))
+            continue
+        r = gql(shop, tok, TR_SAVE, {"id": page["id"], "t": items})["translationsRegister"]
+        if r["userErrors"]:
+            print("%s/%s %s: NOT registered: %s" % (brand, meta["handle"], lang, json.dumps(r["userErrors"])[:300]))
+            bad += 1
+            continue
+        back = {t["key"]: t for t in gql(shop, tok, TR_READ, {"id": page["id"], "l": lang})["translatableResource"]["translations"]}
+        wrong = [i["key"] for i in items if not (i["key"] in back and not back[i["key"]]["outdated"] and
+                 (canon(back[i["key"]]["value"]) == canon(i["value"]) if i["key"] == "body_html" else back[i["key"]]["value"] == i["value"]))]
+        print("%s/%s %s: registered %s, %s" % (brand, meta["handle"], lang, ", ".join(i["key"] for i in items), "verified" if not wrong else "stored text DIFFERS for " + ", ".join(wrong)))
+        bad += 1 if wrong else 0
+    return bad
 
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
 
@@ -229,9 +286,11 @@ def run(brand, manifest):
         target = canon(want)
         if canon(page["body"]) == target:
             print("%s/%s: already current (%s, %s)" % (brand, handle, state, sha(want)))
+            bad += translate_page(shop, tok, brand, page, meta, scope)
             continue
         if DRY:
             print("%s/%s: would update (%s, %d -> %d bytes)" % (brand, handle, state, len(page["body"].encode()), len(want.encode())))
+            bad += translate_page(shop, tok, brand, page, meta, scope)
             continue
         res = gql(shop, tok, SAVE, {"id": page["id"], "page": {"body": want}})["pageUpdate"]
         if res["userErrors"]:
@@ -242,6 +301,7 @@ def run(brand, manifest):
         have = canon(got)
         if have == target:
             print("%s/%s: updated and verified (%s, %s, %d parts match)" % (brand, handle, state, sha(want), len(target)))
+            bad += translate_page(shop, tok, brand, page, meta, scope)
         else:
             i = 0
             while i < len(have) and i < len(target) and have[i] == target[i]:

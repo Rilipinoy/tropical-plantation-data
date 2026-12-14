@@ -61,3 +61,9 @@ Each page's search title and description are set in `build_pages.py` and written
 ## Wording patches on store content
 
 `site_patch.py` makes exact find-and-replace changes to text already on the two stores (pages, and with wider app scopes also articles, products, collections and their translations). It is separate from the data refresh. Each file in `patches/` lists its rules; a file runs only while `"active"` is true, and changes nothing unless `"apply"` is true. Every run writes a report to `patches/reports/` (each match, what was saved, what was skipped for lack of scope, and what is left afterwards), and the text as it was is kept as a workflow artifact. The workflow is `.github/workflows/site-patch.yml`.
+
+## Other languages
+
+`languages.py` holds the fixed wording of the five pages, and of their enquiry form, in each store's other languages (Kudzu: Filipino, Spanish, Indonesian; Chemiseed: Malay, Indonesian, Spanish). `build_pages.py` builds every page in English, then writes the same page in each language to `site/<store>/<language>/`, changing only the wording: figures, names, citations, links and what the form sends stay as built. If an English sentence changes and its translation no longer matches, the build stops and names the sentence.
+
+`push_shopify.py` sends a language's title, body and search title and description to the store only when the language is listed for that store in `languages.json`. A manual run of the workflow can be a dry run, and can try languages that are not listed yet. `check_languages.py` compares each translated page with its English page (figures, links, form, structured data, script syntax) and lists any English left in the text.
