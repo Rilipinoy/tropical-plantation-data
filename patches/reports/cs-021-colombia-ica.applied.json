@@ -1,0 +1,364 @@
+{
+ "check": [],
+ "errors": [],
+ "left_after": [],
+ "mode": "applied",
+ "patch": "cs-021-colombia-ica",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "under Resolución ICA 3168 de 2015; ICA sets"
+   ],
+   "n": 1,
+   "near": "trong> seed importers register with the Instituto Colombiano Agropecuario (ICA) under Resolución ICA 3168 de 2015; ICA sets phytosanitary requirements species by species and by country of origin.</li>\n<l",
+   "note": false,
+   "rule": "ica-latam-li-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Registro como importador de semilla (procedure under Resolución ICA 3168 de 2015). <a href"
+   ],
+   "n": 1,
+   "near": "ns and Pueraria phaseoloides.</li>\n<li>Instituto Colombiano Agropecuario (ICA). Registro como importador de semilla (procedure under Resolución ICA 3168 de 2015). <a href=\"https://www.ica.gov.co/getattachment/Areas/Agricola/Servicios/Certificacion-de-Semillas/REGISTRO-COMO-IMPORTADOR-DE-SEMILLA.pdf.aspx?lang=es-CO\">ica.gov.co</a>\n</li>\n<li>Brazil. Decreto No. 10.586, de 18 de dezembro de 2020 (regulates Lei ",
+   "note": false,
+   "rule": "ica-ref-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "di bawah Resolución ICA 3168 de 2015; ICA menetapkan"
+   ],
+   "n": 1,
+   "near": "rong> pengimport benih berdaftar dengan Instituto Colombiano Agropecuario (ICA) di bawah Resolución ICA 3168 de 2015; ICA menetapkan keperluan fitosanitari mengikut spesies dan mengikut negara asal.</li><li><stro",
+   "note": false,
+   "rule": "ica-latam-li-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Registro como importador de semilla (procedure under Resolución ICA 3168 de 2015). <a href"
+   ],
+   "n": 1,
+   "near": "ens and Pueraria phaseoloides.</li><li>Instituto Colombiano Agropecuario (ICA). Registro como importador de semilla (procedure under Resolución ICA 3168 de 2015). <a href=\"https://www.ica.gov.co/getattachment/Areas/Agricola/Servicios/Certificacion-de-Semillas/REGISTRO-COMO-IMPORTADOR-DE-SEMILLA.pdf.aspx?lang=es-CO\">ica.gov.co</a></li><li>Brazil. Decreto No. 10.586, de 18 de dezembro de 2020 (regulates Lei No",
+   "note": false,
+   "rule": "ica-ref-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "berdasarkan Resolución ICA 3168 de 2015; ICA menetapkan"
+   ],
+   "n": 1,
+   "near": "a:</strong> importir benih terdaftar di Instituto Colombiano Agropecuario (ICA) berdasarkan Resolución ICA 3168 de 2015; ICA menetapkan persyaratan fitosanitari per spesies dan per negara asal.</li><li><strong>Hondu",
+   "note": false,
+   "rule": "ica-latam-li-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Registro como importador de semilla (procedure under Resolución ICA 3168 de 2015). <a href"
+   ],
+   "n": 1,
+   "near": "ens and Pueraria phaseoloides.</li><li>Instituto Colombiano Agropecuario (ICA). Registro como importador de semilla (procedure under Resolución ICA 3168 de 2015). <a href=\"https://www.ica.gov.co/getattachment/Areas/Agricola/Servicios/Certificacion-de-Semillas/REGISTRO-COMO-IMPORTADOR-DE-SEMILLA.pdf.aspx?lang=es-CO\">ica.gov.co</a></li><li>Brazil. Decreto No. 10.586, de 18 de dezembro de 2020 (regulates Lei No",
+   "note": false,
+   "rule": "ica-ref-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "conforme a la Resolución ICA 3168 de 2015; el ICA fija"
+   ],
+   "n": 1,
+   "near": "adores de semillas se registran ante el Instituto Colombiano Agropecuario (ICA) conforme a la Resolución ICA 3168 de 2015; el ICA fija los requisitos fitosanitarios especie por especie y según el país de origen.</l",
+   "note": false,
+   "rule": "ica-latam-li-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Registro como importador de semilla (trámite conforme a la Resolución ICA 3168 de 2015). <"
+   ],
+   "n": 1,
+   "near": "cens y Pueraria phaseoloides.</li>\n<li>Instituto Colombiano Agropecuario (ICA). Registro como importador de semilla (trámite conforme a la Resolución ICA 3168 de 2015). <a href=\"https://www.ica.gov.co/getattachment/Areas/Agricola/Servicios/Certificacion-de-Semillas/REGISTRO-COMO-IMPORTADOR-DE-SEMILLA.pdf.aspx?lang=es-CO\">ica.gov.co</a>\n</li>\n<li>Agencia de Regulación y Control Fito y Zoosanitario (Agrocalidad). Em",
+   "note": false,
+   "rule": "ica-ref-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "under Resolución ICA 3168 de 2015, and ICA sets"
+   ],
+   "n": 1,
+   "near": "d importers must be registered with the Instituto Colombiano Agropecuario (ICA) under Resolución ICA 3168 de 2015, and ICA sets phytosanitary import requirements species by species and by country of origin (",
+   "note": false,
+   "rule": "ica-col-li-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Registration with ICA as a seed importer (Resolución ICA 3168 de 2015)"
+   ],
+   "n": 1,
+   "near": "details><details><summary>What does a Colombian importer need?</summary><div><p>Registration with ICA as a seed importer (Resolución ICA 3168 de 2015) and the ICA phytosanitary requirements for the species and the country of origi",
+   "note": false,
+   "rule": "ica-col-p-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Registro como importador de semilla (procedure under Resolución ICA 3168 de 2015). <a href"
+   ],
+   "n": 1,
+   "near": "ns and Pueraria phaseoloides.</li>\n<li>Instituto Colombiano Agropecuario (ICA). Registro como importador de semilla (procedure under Resolución ICA 3168 de 2015). <a href=\"https://www.ica.gov.co/getattachment/Areas/Agricola/Servicios/Certificacion-de-Semillas/REGISTRO-COMO-IMPORTADOR-DE-SEMILLA.pdf.aspx?lang=es-CO\">ica.gov.co</a>\n</li>\n<li>Instituto Colombiano Agropecuario (ICA). Resolución No. 00018158 de 2",
+   "note": false,
+   "rule": "ica-ref-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "di bawah Resolución ICA 3168 de 2015, dan ICA menetapkan"
+   ],
+   "n": 1,
+   "near": "pengimport benih mesti berdaftar dengan Instituto Colombiano Agropecuario (ICA) di bawah Resolución ICA 3168 de 2015, dan ICA menetapkan keperluan fitosanitari import mengikut spesies dan mengikut negara asal (contoh",
+   "note": false,
+   "rule": "ica-col-li-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Pendaftaran dengan ICA sebagai pengimport benih (Resolución ICA 3168 de 2015)"
+   ],
+   "n": 1,
+   "near": "s><summary>Apakah yang diperlukan oleh pengimport di Colombia?</summary><div><p>Pendaftaran dengan ICA sebagai pengimport benih (Resolución ICA 3168 de 2015) dan keperluan fitosanitari ICA bagi spesies dan negara asal. Kami membekalkan d",
+   "note": false,
+   "rule": "ica-col-p-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Registro como importador de semilla (procedure under Resolución ICA 3168 de 2015). <a href"
+   ],
+   "n": 1,
+   "near": "ens and Pueraria phaseoloides.</li><li>Instituto Colombiano Agropecuario (ICA). Registro como importador de semilla (procedure under Resolución ICA 3168 de 2015). <a href=\"https://www.ica.gov.co/getattachment/Areas/Agricola/Servicios/Certificacion-de-Semillas/REGISTRO-COMO-IMPORTADOR-DE-SEMILLA.pdf.aspx?lang=es-CO\">ica.gov.co</a></li><li>Instituto Colombiano Agropecuario (ICA). Resolución No. 00018158 de 27 ",
+   "note": false,
+   "rule": "ica-ref-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "berdasarkan Resolución ICA 3168 de 2015, dan ICA menetapkan"
+   ],
+   "n": 1,
+   "near": "rong> importir benih wajib terdaftar di Instituto Colombiano Agropecuario (ICA) berdasarkan Resolución ICA 3168 de 2015, dan ICA menetapkan persyaratan fitosanitari impor per spesies dan per negara asal (misalnya Resolu",
+   "note": false,
+   "rule": "ica-col-li-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Pendaftaran di ICA sebagai importir benih (Resolución ICA 3168 de 2015)"
+   ],
+   "n": 1,
+   "near": "ls><details><summary>Apa yang dibutuhkan importir di Kolombia?</summary><div><p>Pendaftaran di ICA sebagai importir benih (Resolución ICA 3168 de 2015) dan persyaratan fitosanitari ICA untuk spesies dan negara asalnya. Kami menyedi",
+   "note": false,
+   "rule": "ica-col-p-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Registro como importador de semilla (procedure under Resolución ICA 3168 de 2015). <a href"
+   ],
+   "n": 1,
+   "near": "ens and Pueraria phaseoloides.</li><li>Instituto Colombiano Agropecuario (ICA). Registro como importador de semilla (procedure under Resolución ICA 3168 de 2015). <a href=\"https://www.ica.gov.co/getattachment/Areas/Agricola/Servicios/Certificacion-de-Semillas/REGISTRO-COMO-IMPORTADOR-DE-SEMILLA.pdf.aspx?lang=es-CO\">ica.gov.co</a></li><li>Instituto Colombiano Agropecuario (ICA). Resolución No. 00018158 de 27 ",
+   "note": false,
+   "rule": "ica-ref-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "conforme a la Resolución ICA 3168 de 2015, y el ICA fija"
+   ],
+   "n": 1,
+   "near": "emillas deben estar registrados ante el Instituto Colombiano Agropecuario (ICA) conforme a la Resolución ICA 3168 de 2015, y el ICA fija los requisitos fitosanitarios de importación especie por especie y según el paí",
+   "note": false,
+   "rule": "ica-col-li-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "El registro ante el ICA como importador de semillas (Resolución ICA 3168 de 2015)"
+   ],
+   "n": 1,
+   "near": "ails><details><summary>¿Qué necesita un importador colombiano?</summary><div><p>El registro ante el ICA como importador de semillas (Resolución ICA 3168 de 2015) y los requisitos fitosanitarios del ICA para la especie y el país de origen. No",
+   "note": false,
+   "rule": "ica-col-p-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Registro como importador de semilla (trámite conforme a la Resolución ICA 3168 de 2015). <"
+   ],
+   "n": 1,
+   "near": "cens y Pueraria phaseoloides.</li>\n<li>Instituto Colombiano Agropecuario (ICA). Registro como importador de semilla (trámite conforme a la Resolución ICA 3168 de 2015). <a href=\"https://www.ica.gov.co/getattachment/Areas/Agricola/Servicios/Certificacion-de-Semillas/REGISTRO-COMO-IMPORTADOR-DE-SEMILLA.pdf.aspx?lang=es-CO\">ica.gov.co</a>\n</li>\n<li>Instituto Colombiano Agropecuario (ICA). Resolución No. 00018158 de 2",
+   "note": false,
+   "rule": "ica-ref-es",
+   "type": "page"
+  }
+ ],
+ "saved": 8,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "ica-col-li-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "ica-col-li-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "ica-col-li-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "ica-col-li-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "ica-col-p-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "ica-col-p-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "ica-col-p-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "ica-col-p-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "ica-latam-li-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "ica-latam-li-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "ica-latam-li-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "ica-latam-li-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "ica-ref-en | en | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "ica-ref-es | es | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "ica-ref-id | id | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "ica-ref-ms | ms | page | change": {
+   "matches": 2,
+   "records": 2
+  }
+ }
+}

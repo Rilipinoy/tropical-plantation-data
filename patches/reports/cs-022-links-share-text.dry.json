@@ -94,6 +94,20 @@
   },
   {
    "action": "change",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<li><a href=\"/pages/evidence-hub\">Pusat bukti: penelitian lapangan</a></li>"
+   ],
+   "n": 1,
+   "near": "omparison-pj-cm-cp-mb\">Perbandingan lima spesies tanaman penutup tanah</a></li>\n<li><a href=\"/pages/evidence-hub\">Pusat bukti: penelitian lapangan</a></li>\n</ul>\n</div>\n<div class=\"ec-cta\">\n<h2>Rencanakan pengendalian erosi untuk lokas",
+   "note": false,
+   "rule": "link-mine-li-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
    "handle": "humic-acid-for-plantations",
    "key": "body_html",
    "locale": "en",
@@ -350,6 +364,10 @@
    "records": 1
   },
   "link-mine-li-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "link-mine-li-id | id | page | change": {
    "matches": 1,
    "records": 1
   },
