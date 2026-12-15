@@ -161,6 +161,108 @@
    ]
   },
   {
+   "id": "c24-alt-en",
+   "locale": "en",
+   "types": [
+    "page",
+    "article"
+   ],
+   "find": "Sandy,\\ leaching\\-prone\\ tropical\\ soil\\ with\\ resilient\\ plants,\\ where\\ humic\\ acid\\ improves\\ cation\\ exchange\\ capacity",
+   "put": "Sandy, leaching-prone tropical soil with resilient plants"
+  },
+  {
+   "id": "c24-alt-es",
+   "locale": "es",
+   "types": [
+    "page",
+    "article"
+   ],
+   "find": "Suelo\\ tropical\\ arenoso\\ y\\ propenso\\ a\\ la\\ lixiviación\\ con\\ plantas\\ resistentes,\\ donde\\ el\\ ácido\\ húmico\\ mejora\\ la\\ capacidad\\ de\\ intercambio\\ catiónico",
+   "put": "Suelo tropical arenoso y propenso a la lixiviación con plantas resistentes"
+  },
+  {
+   "id": "c24-alt-ms",
+   "locale": "ms",
+   "types": [
+    "page",
+    "article"
+   ],
+   "find": "Tanah\\ tropika\\ berpasir\\ yang\\ mudah\\ larut\\ lesap\\ dengan\\ tumbuhan\\ yang\\ tahan\\ lasak,\\ di\\ mana\\ asid\\ humik\\ meningkatkan\\ kapasiti\\ pertukaran\\ kation",
+   "put": "Tanah tropika berpasir yang mudah larut lesap dengan tumbuhan yang tahan lasak"
+  },
+  {
+   "id": "c24-alt-id",
+   "locale": "id",
+   "types": [
+    "page",
+    "article"
+   ],
+   "find": "Tanah\\ tropis\\ berpasir,\\ rentan\\ pencucian\\ dengan\\ tanaman\\ tangguh,\\ di\\ mana\\ asam\\ humat\\ meningkatkan\\ kapasitas\\ tukar\\ kation",
+   "put": "Tanah tropis berpasir, rentan pencucian dengan tanaman tangguh"
+  },
+  {
+   "id": "c24-dt1-pt",
+   "locale": "pt-BR",
+   "types": [
+    "page"
+   ],
+   "find": "das\\ substâncias\\ húmicas;\\ melhora\\ a\\ estrutura\\ do\\ solo,\\ a\\ capacidade\\ de\\ troca\\ catiônica\\ e\\ a\\ disponibilidade\\ de\\ nutrientes\\.",
+   "put": "das substâncias húmicas; favorece a estrutura do solo e a disponibilidade de nutrientes.",
+   "handles": [
+    "humic-acid-for-soil-guide",
+    "leonardite-humic-acid-soil-conditioner"
+   ]
+  },
+  {
+   "id": "c24-dt2-pt",
+   "locale": "pt-BR",
+   "types": [
+    "page"
+   ],
+   "find": "o ácido húmico eleva a capacidade de troca catiônica efetiva e reduz a lixiviação(?: de nutrientes)?\\.",
+   "put": "solos com maior capacidade de troca catiônica perdem menos nutrientes por lixiviação.",
+   "handles": [
+    "humic-acid-for-soil-guide",
+    "leonardite-humic-acid-soil-conditioner"
+   ]
+  },
+  {
+   "id": "c24-deg-md-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "find": "degradados:\\ CIC,\\ retención\\ de\\ agua\\ y\\ nutrientes,\\ y\\ lo\\ que\\ muestra\\ la\\ investigación\\.",
+   "put": "degradados: estructura del suelo, retención de agua y nutrientes, y lo que muestra la investigación.",
+   "handles": [
+    "humic-acid-soil-conditioners-for-degraded-plantation-soils"
+   ]
+  },
+  {
+   "id": "c24-deg-md-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "find": "terdegradasi:\\ KTK,\\ retensi\\ air,\\ ketersediaan\\ hara,\\ dan\\ apa\\ yang\\ ditunjukkan\\ penelitian\\.",
+   "put": "terdegradasi: struktur tanah, retensi air, ketersediaan hara, dan apa yang ditunjukkan penelitian.",
+   "handles": [
+    "humic-acid-soil-conditioners-for-degraded-plantation-soils"
+   ]
+  },
+  {
+   "id": "c24-deg-md-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "find": "terdegradasi:\\ KPK,\\ penahanan\\ air\\ dan\\ ketersediaan\\ nutrien,\\ serta\\ dapatan\\ penyelidikan\\.",
+   "put": "terdegradasi: struktur tanah, penahanan air dan ketersediaan nutrien, serta dapatan penyelidikan.",
+   "handles": [
+    "humic-acid-soil-conditioners-for-degraded-plantation-soils"
+   ]
+  },
+  {
    "id": "p24-hap-en",
    "locale": "en",
    "types": [
@@ -445,6 +547,33 @@
     "collection"
    ],
    "find": "(?i)(?:เพิ่ม|ปรับปรุง|ช่วย)[^<]{0,30}(?:ความจุในการแลกเปลี่ยนแคตไอออน|CEC)",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "p24-gl-pt2",
+   "locale": "pt-BR",
+   "types": [
+    "page"
+   ],
+   "find": "(?s).{0,160}eleva a capacidade de troca catiônica.{0,160}",
+   "put": "",
+   "handles": [
+    "humic-acid-for-soil-guide",
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "note": true
+  },
+  {
+   "id": "p24-9655",
+   "locale": "*",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "(?s).{0,100}96[.,]55.{0,60}",
    "put": "",
    "note": true
   }
