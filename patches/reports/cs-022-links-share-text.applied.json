@@ -1,0 +1,457 @@
+{
+ "check": [
+  {
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "locale": "ms",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "locale": "es",
+   "type": "page"
+  },
+  {
+   "handle": "humic-acid-for-plantations",
+   "locale": "ms",
+   "type": "page"
+  },
+  {
+   "handle": "humic-acid-for-plantations",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "humic-acid-for-plantations",
+   "locale": "es",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-latin-america-oil-palm",
+   "locale": "ms",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-latin-america-oil-palm",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-latin-america-oil-palm",
+   "locale": "es",
+   "type": "page"
+  },
+  {
+   "handle": "the-science-behind-soil-health-a-beginners-guide-chemiseed",
+   "locale": "es",
+   "type": "article"
+  }
+ ],
+ "errors": [],
+ "left_after": [
+  {
+   "action": "change",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<li><a href=\"/pages/evidence-hub\">Evidence hub: field research</a></li>"
+   ],
+   "n": 1,
+   "near": "/cover-crop-comparison-pj-cm-cp-mb\">Five-species cover crop comparison</a></li>\n<li><a href=\"/pages/evidence-hub\">Evidence hub: field research</a></li>\n<li><a href=\"/pages/mine-rehabilitation-cover-crops-coir-net\">Mine rehabilitati",
+   "note": false,
+   "rule": "link-mine-li-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<li><a href=\"/pages/evidence-hub\">Pusat bukti: penelitian lapangan</a></li>"
+   ],
+   "n": 1,
+   "near": "omparison-pj-cm-cp-mb\">Perbandingan lima spesies tanaman penutup tanah</a></li>\n<li><a href=\"/pages/evidence-hub\">Pusat bukti: penelitian lapangan</a></li>\n<li><a href=\"/id/pages/reklamasi-tambang-tanaman-penutup-cocomesh\">Reklamasi ta",
+   "note": false,
+   "rule": "link-mine-li-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "humic-acid-for-plantations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<strong>Fruit trees:</strong> supports soil structure and retention in the root zone of es"
+   ],
+   "n": 1,
+   "near": "strong> supports soil condition on the acidic soils common in rubber.</li>\n<li>\n<strong>Fruit trees:</strong> supports soil structure and retention in the root zone of established trees.</li>\n<li>\n<strong>Coconut:</strong> see our guide to <a href=\"/pages/humic-acid-for-",
+   "note": false,
+   "rule": "link-coconut-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "confirm the import requirements with the national plant protection organisation before ord"
+   ],
+   "n": 1,
+   "near": " Brazil</a>.</li>\n<li>\n<strong>Ecuador, Guatemala and other countries:</strong> confirm the import requirements with the national plant protection organisation before ordering. For Ecuador, see our guide to <a href=\"/pages/cover-crops-ecuador-oil-palm\">cov",
+   "note": false,
+   "rule": "link-ecuador-en",
+   "type": "page"
+  }
+ ],
+ "mode": "applied",
+ "patch": "cs-022-links-share-text",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "for the net and the seed together.</p>"
+   ],
+   "n": 1,
+   "near": "ite. See the <a href=\"/collections/slope-protection\">slope protection range</a> for the net and the seed together.</p>\n</div>\n<div class=\"ec-sec\">\n<h2>Related resources</h2>\n<ul>\n<li><a href=\"/pages",
+   "note": false,
+   "rule": "link-mine-p-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<li><a href=\"/pages/evidence-hub\">Evidence hub: field research</a></li>"
+   ],
+   "n": 1,
+   "near": "/cover-crop-comparison-pj-cm-cp-mb\">Five-species cover crop comparison</a></li>\n<li><a href=\"/pages/evidence-hub\">Evidence hub: field research</a></li>\n</ul>\n</div>\n<div class=\"ec-cta\">\n<h2>Plan erosion control for your site</h2>\n<",
+   "note": false,
+   "rule": "link-mine-li-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "untuk jaring dan benih sekaligus.</p>"
+   ],
+   "n": 1,
+   "near": "ihat <a href=\"/id/collections/slope-protection\">koleksi perlindungan lereng</a> untuk jaring dan benih sekaligus.</p>\n</div>\n<div class=\"ec-sec\">\n<h2>Sumber daya terkait</h2>\n<ul>\n<li><a href=\"/pag",
+   "note": false,
+   "rule": "link-mine-p-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<li><a href=\"/pages/evidence-hub\">Pusat bukti: penelitian lapangan</a></li>"
+   ],
+   "n": 1,
+   "near": "omparison-pj-cm-cp-mb\">Perbandingan lima spesies tanaman penutup tanah</a></li>\n<li><a href=\"/pages/evidence-hub\">Pusat bukti: penelitian lapangan</a></li>\n</ul>\n</div>\n<div class=\"ec-cta\">\n<h2>Rencanakan pengendalian erosi untuk lokas",
+   "note": false,
+   "rule": "link-mine-li-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "humic-acid-for-plantations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<strong>Fruit trees:</strong> supports soil structure and retention in the root zone of es"
+   ],
+   "n": 1,
+   "near": "strong> supports soil condition on the acidic soils common in rubber.</li>\n<li>\n<strong>Fruit trees:</strong> supports soil structure and retention in the root zone of established trees.</li>\n</ul>\n<p>For the wider Indonesian oil palm context, see our pillar guide on <a ",
+   "note": false,
+   "rule": "link-coconut-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "confirm the import requirements with the national plant protection organisation before ord"
+   ],
+   "n": 1,
+   "near": " Brazil</a>.</li>\n<li>\n<strong>Ecuador, Guatemala and other countries:</strong> confirm the import requirements with the national plant protection organisation before ordering.</li>\n</ul>\n<div class=\"cs-cta-row\">\n<a class=\"cs-btn cs-btn-primary\" href=\"/pag",
+   "note": false,
+   "rule": "link-ecuador-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "from-bare-to-bountiful-the-cover-crop-chemiseed",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Share with fellow farmers!"
+   ],
+   "n": 1,
+   "near": "hare\">\n<!-- SHARING HEADING: Dark blue-gray heading -->\n<h4>Found this helpful? Share with fellow farmers!</h4>\n<!-- SHARE BUTTONS: Flexbox container with platform-colored buttons -->\n<d",
+   "note": false,
+   "rule": "share-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "from-bare-to-bountiful-the-cover-crop-chemiseed",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Kongsikan dengan rakan petani!"
+   ],
+   "n": 1,
+   "near": "re\">\n\n<!-- SHARING HEADING: Dark blue-gray heading -->\n<h4>Adakah ini membantu? Kongsikan dengan rakan petani!</h4>\n\n<!-- SHARE BUTTONS: Flexbox container with platform-colored buttons -->\n<",
+   "note": false,
+   "rule": "share-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "from-bare-to-bountiful-the-cover-crop-chemiseed",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Bagikan dengan sesama petani!"
+   ],
+   "n": 1,
+   "near": " SHARING HEADING: Dark blue-gray heading -->\n<h4>Merasa artikel ini bermanfaat? Bagikan dengan sesama petani!</h4>\n\n<!-- SHARE BUTTONS: Flexbox container with platform-colored buttons -->\n<",
+   "note": false,
+   "rule": "share-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "from-bare-to-bountiful-the-cover-crop-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "¡Compártalo con otros agricultores!"
+   ],
+   "n": 1,
+   "near": "-share\">\n<!-- SHARING HEADING: Dark blue-gray heading -->\n<h4>¿Le resultó útil? ¡Compártalo con otros agricultores!</h4>\n<!-- SHARE BUTTONS: Flexbox container with platform-colored buttons -->\n<d",
+   "note": false,
+   "rule": "share-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "from-crop-loss-to-crop-boss-conquering-acidic-soil-challenges-chemiseed",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Share with fellow farmers!"
+   ],
+   "n": 1,
+   "near": "al-share\">\n<!-- SHARING HEADING: Dark green heading -->\n<h4>Found this helpful? Share with fellow farmers!</h4>\n<!-- SHARE BUTTONS: Flexbox container with platform-colored buttons -->\n<d",
+   "note": false,
+   "rule": "share-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "from-crop-loss-to-crop-boss-conquering-acidic-soil-challenges-chemiseed",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Kongsikan dengan rakan petani!"
+   ],
+   "n": 1,
+   "near": "-share\">\n\n<!-- SHARING HEADING: Dark green heading -->\n<h4>Adakah ini membantu? Kongsikan dengan rakan petani!</h4>\n\n<!-- SHARE BUTTONS: Flexbox container with platform-colored buttons -->\n<",
+   "note": false,
+   "rule": "share-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "from-crop-loss-to-crop-boss-conquering-acidic-soil-challenges-chemiseed",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Bagikan dengan sesama petani!"
+   ],
+   "n": 1,
+   "near": "hare\">\n\n<!-- SHARING HEADING: Dark green heading -->\n<h4>Merasa ini bermanfaat? Bagikan dengan sesama petani!</h4>\n\n<!-- SHARE BUTTONS: Flexbox container with platform-colored buttons -->\n<",
+   "note": false,
+   "rule": "share-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "from-crop-loss-to-crop-boss-conquering-acidic-soil-challenges-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "¡Compártalo con otros agricultores!"
+   ],
+   "n": 1,
+   "near": "cial-share\">\n<!-- SHARING HEADING: Dark green heading -->\n<h4>¿Le resultó útil? ¡Compártalo con otros agricultores!</h4>\n<!-- SHARE BUTTONS: Flexbox container with platform-colored buttons -->\n<d",
+   "note": false,
+   "rule": "share-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "from-wilt-to-wow-why-your-plants-won-t-grow-chemiseed",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Share with fellow farmers!"
+   ],
+   "n": 1,
+   "near": " for farms of all sizes.</p>\n<div class=\"social-share\">\n<h4>Found this helpful? Share with fellow farmers!</h4>\n<div class=\"share-buttons\">\n<a href=\"https://www.facebook.com/sharer/share",
+   "note": false,
+   "rule": "share-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "from-wilt-to-wow-why-your-plants-won-t-grow-chemiseed",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Kongsikan dengan rakan petani!"
+   ],
+   "n": 1,
+   "near": "untuk ladang pelbagai saiz.</p>\n\n<div class=\"social-share\">\n\n<h4>Dapat manfaat? Kongsikan dengan rakan petani!</h4>\n\n<div class=\"share-buttons\">\n\n<a href=\"https://www.facebook.com/sharer/sha",
+   "note": false,
+   "rule": "share-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "from-wilt-to-wow-why-your-plants-won-t-grow-chemiseed",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Bagikan dengan sesama petani!"
+   ],
+   "n": 1,
+   "near": "i segala ukuran.</p>\n\n<div class=\"social-share\">\n\n<h4>Menemukan ini bermanfaat? Bagikan dengan sesama petani!</h4>\n\n<div class=\"share-buttons\">\n\n<a href=\"https://www.facebook.com/sharer/sha",
+   "note": false,
+   "rule": "share-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "from-wilt-to-wow-why-your-plants-won-t-grow-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "¡Compártalo con otros agricultores!"
+   ],
+   "n": 1,
+   "near": "ncas de todos los tamaños.</p>\n<div class=\"social-share\">\n<h4>¿Le resultó útil? ¡Compártalo con otros agricultores!</h4>\n<div class=\"share-buttons\">\n<a href=\"https://www.facebook.com/sharer/share",
+   "note": false,
+   "rule": "share-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "the-science-behind-soil-health-a-beginners-guide-chemiseed",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Share with fellow farmers!"
+   ],
+   "n": 1,
+   "near": "ience for years to come.</p>\n<div class=\"social-share\">\n<h4>Found this helpful? Share with fellow farmers!</h4>\n<div class=\"share-buttons\">\n<a class=\"share-btn share-facebook\" href=\"http",
+   "note": false,
+   "rule": "share-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "the-science-behind-soil-health-a-beginners-guide-chemiseed",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Kongsi dengan rakan petani!"
+   ],
+   "n": 1,
+   "near": "ang akan datang.</p>\n\n<div class=\"social-share\">\n\n<h4>Mendapati ini bermanfaat? Kongsi dengan rakan petani!</h4>\n\n<div class=\"share-buttons\">\n\n<a class=\"share-btn share-facebook\" href=\"ht",
+   "note": false,
+   "rule": "share-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "the-science-behind-soil-health-a-beginners-guide-chemiseed",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Bagikan dengan sesama petani!"
+   ],
+   "n": 1,
+   "near": "un-tahun mendatang.</p>\n\n<div class=\"social-share\">\n\n<h4>Merasa ini bermanfaat? Bagikan dengan sesama petani!</h4>\n\n<div class=\"share-buttons\">\n\n<a class=\"share-btn share-facebook\" href=\"ht",
+   "note": false,
+   "rule": "share-id",
+   "type": "article"
+  }
+ ],
+ "saved": 19,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "link-coconut-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "link-ecuador-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "link-mine-li-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "link-mine-li-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "link-mine-p-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "link-mine-p-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "share-en | en | article | change": {
+   "matches": 4,
+   "records": 4
+  },
+  "share-es | es | article | change": {
+   "matches": 3,
+   "records": 3
+  },
+  "share-id | id | article | change": {
+   "matches": 4,
+   "records": 4
+  },
+  "share-ms | ms | article | change": {
+   "matches": 4,
+   "records": 4
+  }
+ }
+}

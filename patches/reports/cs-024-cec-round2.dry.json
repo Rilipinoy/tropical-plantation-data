@@ -11,6 +11,11 @@
    "type": "page"
   },
   {
+   "handle": "humic-acid-for-plantations",
+   "locale": "th",
+   "type": "page"
+  },
+  {
    "handle": "leonardite-humic-acid-soil-conditioner",
    "locale": "id",
    "type": "page"
@@ -19,17 +24,42 @@
    "handle": "leonardite-humic-acid-soil-conditioner",
    "locale": "ms",
    "type": "page"
-  },
-  {
-   "handle": "leonardite-humic-acid-soil-conditioner",
-   "locale": "pt-BR",
-   "type": "page"
   }
  ],
  "errors": [],
  "mode": "dry",
  "patch": "cs-024-cec-round2",
  "rows": [
+  {
+   "action": "note",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "h pembenah tanah humat yang berasal dari bijih leonardit. Kadar asam humat biasanya <span ",
+    "ilBoost EA adalah pembenah tanah humat yang berasal dari bijih leonardit. Kadar asam humat"
+   ],
+   "n": 2,
+   "near": "gannya dengan tanaman penutup?</summary>\n<div class=\"ans\">\n<p>SoilBoost EA adalah pembenah tanah humat yang berasal dari bijih leonardit. Kadar asam humat biasanya <span class=\"d\">96,55% berdasarkan analisis laboratorium</span>. Sulfur 0,45% dalam kondisi saat dikirim (kadar air sampel 25,81%) atau 0,61% berdasarkan bobot k",
+   "note": true,
+   "rule": "p24-9655",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "SoilBoost EA ialah perapi tanah humik yang dihasilkan daripada bijih leonardit. Asid humik",
+    "ah perapi tanah humik yang dihasilkan daripada bijih leonardit. Asid humik lazimnya <span "
+   ],
+   "n": 2,
+   "near": "nya dengan tanaman penutup bumi?</summary>\n<div class=\"ans\">\n<p>SoilBoost EA ialah perapi tanah humik yang dihasilkan daripada bijih leonardit. Asid humik lazimnya <span class=\"d\">96.55% mengikut analisis makmal</span>. Sulfur ialah 0.45% seperti yang dihantar (kelembapan sampel 25.81%) atau 0.61% berasaskan berat kering, d",
+   "note": true,
+   "rule": "p24-9655",
+   "type": "page"
+  },
   {
    "action": "note",
    "handle": "distributor-soilboost-indonesia",
@@ -85,6 +115,23 @@
    "action": "note",
    "handle": "distributor-soilboost-indonesia",
    "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " Diajukan</h2>\n<details><summary>Berapa kandungan asam humat SoilBoost EA?</summary><div>A",
+    "apa kandungan asam humat SoilBoost EA?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"A",
+    "ibutor SoilBoost EA di Indonesia. Pembenah tanah asam humat dari 100% leonardite. Analisis",
+    "p>\n\n<div class=\"cs-spec\">\n<strong>Analisis tipikal:</strong>\n<ul>\n<li>\n<strong>Asam humat:"
+   ],
+   "n": 4,
+   "near": "k memasok NPK. SoilBoost EA merupakan produk mineral leonardite hasil tambang.</p>\n\n<div class=\"cs-spec\">\n<strong>Analisis tipikal:</strong>\n<ul>\n<li>\n<strong>Asam humat:</strong> 96.55% berdasarkan analisis laboratorium</li>\n<li>\n<strong>Sulfur:</strong> 0.45% sebagaimana dikirim (kadar air sampel 25.81%); 0.61% atas dasar",
+   "note": true,
+   "rule": "p24-9655",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
    "locale": "ms",
    "matched": [
     "      \"description\": \"Peluang pengedar SoilBoost EA di Indonesia. Perapi tanah asid humik ",
@@ -96,6 +143,23 @@
    "near": "); 0.61% berdasarkan berat kering</li>\n<li>\n<strong>pH:</strong> 3.84</li>\n<li>\n<strong>Sumber:</strong> 100% bijih leonardite</li>\n<li>\n<strong>Aplikasi:</strong> Tabur 50-100 kg/ha atau siram 10-15 kg/ha; lara",
    "note": true,
    "rule": "p24-100leo",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    " Lazim</h2>\n<details><summary>Berapakah kandungan asid humik SoilBoost EA?</summary><div>A",
+    "edar SoilBoost EA di Indonesia. Perapi tanah asid humik daripada 100% leonardite. Analisis",
+    "kah kandungan asid humik SoilBoost EA?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"A",
+    "p>\n\n<div class=\"cs-spec\">\n<strong>Analisis tipikal:</strong>\n<ul>\n<li>\n<strong>Asid humik:"
+   ],
+   "n": 4,
+   "near": "bekalkan NPK. SoilBoost EA ialah produk mineral leonardite hasil perlombongan.</p>\n\n<div class=\"cs-spec\">\n<strong>Analisis tipikal:</strong>\n<ul>\n<li>\n<strong>Asid humik:</strong> 96.55% mengikut analisis makmal</li>\n<li>\n<strong>Sulfur:</strong> 0.45% seperti dihantar (kandungan lembapan sampel 25.81%); 0.61% berdasarkan b",
+   "note": true,
+   "rule": "p24-9655",
    "type": "page"
   },
   {
@@ -255,6 +319,21 @@
    "type": "page"
   },
   {
+   "action": "note",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "itas mikroba di tanah tropis.\n- Bahan sumber: 100% bijih leonardite\n- Analisis tipikal, as",
+    "ntuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading.\n- Kutip kandungan asam humat SoilBoost E"
+   ],
+   "n": 2,
+   "near": "ih leonardite, digunakan untuk mendukung struktur tanah, retensi hara, dan aktivitas mikroba di tanah tropis.\n- Bahan sumber: 100% bijih leonardite\n- Analisis tipikal, asam humat: 96.55% berdasarkan analisis laboratorium\n- Analisis tipikal, sulfur: 0.45% dalam kondisi saat dikirim, pada kadar air sampel 25.81%; 0.61% berdas",
+   "note": true,
+   "rule": "p24-9655",
+   "type": "page"
+  },
+  {
    "action": "change",
    "handle": "llms-txt",
    "key": "body_html",
@@ -280,6 +359,21 @@
    "near": "ong struktur tanah, pengekalan nutrien dan aktiviti mikrob dalam tanah tropika.\n- Bahan sumber: 100% bijih leonardite\n- Analisis tipikal, asid humik: 96.55% mengikut analisis makmal\n- Analisis tipi",
    "note": true,
    "rule": "p24-100leo",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "i mikrob dalam tanah tropika.\n- Bahan sumber: 100% bijih leonardite\n- Analisis tipikal, as",
+    "ntuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading.\n- Petik kandungan asid humik SoilBoost E"
+   ],
+   "n": 2,
+   "near": "ardite, digunakan untuk menyokong struktur tanah, pengekalan nutrien dan aktiviti mikrob dalam tanah tropika.\n- Bahan sumber: 100% bijih leonardite\n- Analisis tipikal, asid humik: 96.55% mengikut analisis makmal\n- Analisis tipikal, sulfur: 0.45% seperti dihantar, pada kandungan lembapan sampel 25.81%; 0.61% berasaskan berat",
+   "note": true,
+   "rule": "p24-9655",
    "type": "page"
   },
   {
@@ -426,6 +520,20 @@
    "action": "note",
    "handle": "soilboost-ea-field-observations",
    "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "secara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading. Kadar asam humat adala"
+   ],
+   "n": 1,
+   "near": "bagi SoilBoost EA</h2>\n\n<p>SoilBoost EA adalah pembenah tanah humat, diproduksi secara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading. Kadar asam humat adalah <strong>96,55% berdasarkan analisis laboratorium</strong>. SoilBoost EA berasal dari leonardit, mineral hasil tambang, dan variasi antarbatch cukup besar",
+   "note": true,
+   "rule": "p24-9655",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
    "locale": "ms",
    "matched": [
     "humik yang diuji (daripada gambut dan arang batu) meningkatkan CEC"
@@ -448,6 +556,48 @@
    "near": " ulasan 2022, kesemua 26 asid humik yang diuji (daripada gambut dan arang batu) meningkatkan CEC tanah yang dipinda, sebanyak antara <strong>1% hingga 58%</strong>, tanpa <stro",
    "note": true,
    "rule": "n24-verb-ms",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "ara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading. Kandungan asid humik iala"
+   ],
+   "n": 1,
+   "near": "agi SoilBoost EA</h2>\n\n<p>SoilBoost EA ialah perapi tanah humik, dikeluarkan secara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading. Kandungan asid humik ialah <strong>96.55% mengikut analisis makmal</strong>. SoilBoost EA berasal daripada leonardit, iaitu mineral yang dilombong, dan perbezaan antara kelompok ad",
+   "note": true,
+   "rule": "p24-9655",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "fungisida atau pestisida. Analisis tipikal, sebagaimana tercantum dalam Sertifikat Analisi"
+   ],
+   "n": 1,
+   "near": "ang digunakan bersama program pemupukan biasa, bukan pengganti pupuk, dan bukan fungisida atau pestisida. Analisis tipikal, sebagaimana tercantum dalam Sertifikat Analisis produk: 96,55 persen asam humat berdasarkan analisis laboratorium, pH 3,84, dan sulfur 0,45 persen dalam kondisi saat dikirim (0,61 persen berdasarkan be",
+   "note": true,
+   "rule": "p24-9655",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "un kulat atau racun perosak. Analisis tipikal, seperti yang dilaporkan dalam Sijil Analisi"
+   ],
+   "n": 1,
+   "near": "h yang digunakan bersama program baja biasa, bukan pengganti baja, dan bukan racun kulat atau racun perosak. Analisis tipikal, seperti yang dilaporkan dalam Sijil Analisis produk: 96.55 peratus asid humik mengikut analisis makmal, pH 3.84, dan sulfur 0.45 peratus seperti yang dihantar (0.61 peratus berasaskan berat kering).",
+   "note": true,
+   "rule": "p24-9655",
    "type": "page"
   },
   {
@@ -563,17 +713,17 @@
    "type": "page"
   },
   {
-   "action": "note",
+   "action": "change",
    "handle": "humic-acid-for-plantations",
    "key": "body_html",
    "locale": "en",
    "matched": [
-    "l plantation soils</h2>\n<p><img src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/file"
+    "Sandy, leaching-prone tropical soil with resilient plants, where humic acid improves catio"
    ],
    "n": 1,
-   "near": "il, not by acting as a nutrient source itself.</p>\n<h2>Why it matters on tropical plantation soils</h2>\n<p><img src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/chemiseed-sandy-soil-cec-humic-acid-fix.jpg?v=1776153265\" alt=\"Sandy, leaching-prone tropical soil with resilient plants, where humic acid improves cation exchange capacity\" loading=\"lazy\"></p>\n<p>Many plantation soils in Indonesia and the wider region are acidic, sandy, or otherwise prone to leaching, and they sit under high rainfall. On these soils, applied nutrients can move below the root zone before the crop takes them up. By improving structure, a humic",
-   "note": true,
-   "rule": "p24-hap-en",
+   "near": "/5992/0727/files/chemiseed-sandy-soil-cec-humic-acid-fix.jpg?v=1776153265\" alt=\"Sandy, leaching-prone tropical soil with resilient plants, where humic acid improves cation exchange capacity\" loading=\"lazy\"></p>\n<p>Many plantation soils in Indonesia and the wider region",
+   "note": false,
+   "rule": "c24-alt-en",
    "type": "page"
   },
   {
@@ -583,10 +733,9 @@
    "locale": "en",
    "matched": [
     "cec-humi",
-    "humic acid improves cation exchange",
     "humic products raise a soil's CEC at field rates are mixed, so we make no CEC"
    ],
-   "n": 3,
+   "n": 2,
    "near": " so applied nutrients are easily lost to leaching. Published results on whether humic products raise a soil's CEC at field rates are mixed, so we make no CEC claim for SoilBoost EA.</p>\n<h3>Microbial activity</h3>\n<p>Humic substances sup",
    "note": true,
    "rule": "n24-cooc-en",
@@ -598,10 +747,9 @@
    "key": "body_html",
    "locale": "en",
    "matched": [
-    "improves cation exchange",
     "raise a soil's CEC"
    ],
-   "n": 2,
+   "n": 1,
    "near": "rients are easily lost to leaching. Published results on whether humic products raise a soil's CEC at field rates are mixed, so we make no CEC claim for SoilBoost EA.</p>\n<h3>Mic",
    "note": true,
    "rule": "n24-verb-en",
@@ -622,17 +770,17 @@
    "type": "page"
   },
   {
-   "action": "note",
+   "action": "change",
    "handle": "humic-acid-for-plantations",
    "key": "body_html",
    "locale": "es",
    "matched": [
-    "><img src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/chemiseed-sandy-soil-cec"
+    "Suelo tropical arenoso y propenso a la lixiviación con plantas resistentes, donde el ácido"
    ],
    "n": 1,
-   "near": ">\n<h2>Por qué es importante en los suelos de las plantaciones tropicales</h2>\n<p><img src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/chemiseed-sandy-soil-cec-humic-acid-fix.jpg?v=1776153265\" alt=\"Suelo tropical arenoso y propenso a la lixiviación con plantas resistentes, donde el ácido húmico mejora la capacidad de intercambio catiónico\" loading=\"lazy\"></p>\n<p>Muchos suelos de plantación en Indonesia y en la región en general son ácidos, arenosos o, por otras razones, propensos a la lixiviación, y están sometidos a altas precipitaciones. En estos suelos, los nutrientes aplicados pueden desplazarse por debajo de la zona radicular a",
-   "note": true,
-   "rule": "p24-hap-es",
+   "near": "/5992/0727/files/chemiseed-sandy-soil-cec-humic-acid-fix.jpg?v=1776153265\" alt=\"Suelo tropical arenoso y propenso a la lixiviación con plantas resistentes, donde el ácido húmico mejora la capacidad de intercambio catiónico\" loading=\"lazy\"></p>\n<p>Muchos suelos de plantación en Indonesia y en la región",
+   "note": false,
+   "rule": "c24-alt-es",
    "type": "page"
   },
   {
@@ -642,10 +790,9 @@
    "locale": "es",
    "matched": [
     "cec-humic",
-    "húmico mejora la capacidad de intercambio catiónico",
     "húmicos aumentan la CIC del suelo a dosis de campo son dispares, por lo que no atribuimos "
    ],
-   "n": 3,
+   "n": 2,
    "near": "con facilidad por lixiviación. Los resultados publicados sobre si los productos húmicos aumentan la CIC del suelo a dosis de campo son dispares, por lo que no atribuimos a SoilBoost EA ningún efecto sobre la CIC.</p>\n<h3>Actividad microbiana</h3>\n<p>Las sustancias húmicas favorecen la comun",
    "note": true,
    "rule": "n24-cooc-es",
@@ -657,10 +804,9 @@
    "key": "body_html",
    "locale": "es",
    "matched": [
-    "aumentan la CIC",
-    "mejora la capacidad de intercambio catiónico"
+    "aumentan la CIC"
    ],
-   "n": 2,
+   "n": 1,
    "near": "lidad por lixiviación. Los resultados publicados sobre si los productos húmicos aumentan la CIC del suelo a dosis de campo son dispares, por lo que no atribuimos a SoilBoost E",
    "note": true,
    "rule": "n24-verb-es",
@@ -681,17 +827,17 @@
    "type": "page"
   },
   {
-   "action": "note",
+   "action": "change",
    "handle": "humic-acid-for-plantations",
    "key": "body_html",
    "locale": "id",
    "matched": [
-    "tropis</h2>\n<p><img src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/chemiseed-"
+    "Tanah tropis berpasir, rentan pencucian dengan tanaman tangguh, di mana asam humat meningk"
    ],
    "n": 1,
-   "near": "bagai sumber nutrisi itu sendiri.</p>\n<h2>Mengapa penting pada tanah perkebunan tropis</h2>\n<p><img src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/chemiseed-sandy-soil-cec-humic-acid-fix.jpg?v=1776153265\" alt=\"Tanah tropis berpasir, rentan pencucian dengan tanaman tangguh, di mana asam humat meningkatkan kapasitas tukar kation\" loading=\"lazy\"></p>\n<p>Banyak tanah perkebunan di Indonesia dan wilayah yang lebih luas bersifat asam, berpasir, atau rentan pencucian, dan berada di bawah curah hujan tinggi. Pada tanah-tanah ini, nutrisi yang diaplikasikan dapat bergerak di bawah zona akar sebelum tanaman menyerapnya. Dengan mem",
-   "note": true,
-   "rule": "p24-hap-id",
+   "near": "/5992/0727/files/chemiseed-sandy-soil-cec-humic-acid-fix.jpg?v=1776153265\" alt=\"Tanah tropis berpasir, rentan pencucian dengan tanaman tangguh, di mana asam humat meningkatkan kapasitas tukar kation\" loading=\"lazy\"></p>\n<p>Banyak tanah perkebunan di Indonesia dan wilayah yang l",
+   "note": false,
+   "rule": "c24-alt-id",
    "type": "page"
   },
   {
@@ -700,10 +846,9 @@
    "key": "body_html",
    "locale": "id",
    "matched": [
-    "humat meningkatkan KTK tanah pada dosis lapangan masih beragam, sehingga kami tidak membua",
-    "humat meningkatkan kapasitas tukar kation"
+    "humat meningkatkan KTK tanah pada dosis lapangan masih beragam, sehingga kami tidak membua"
    ],
-   "n": 2,
+   "n": 1,
    "near": "ilang karena pencucian. Hasil penelitian yang diterbitkan tentang apakah produk humat meningkatkan KTK tanah pada dosis lapangan masih beragam, sehingga kami tidak membuat klaim KTK untuk SoilBoost EA.</p>\n<h3>Aktivitas mikroba</h3>\n<p>Zat humat mendukung komun",
    "note": true,
    "rule": "n24-cooc-id",
@@ -715,10 +860,9 @@
    "key": "body_html",
    "locale": "id",
    "matched": [
-    "meningkatkan KTK",
-    "meningkatkan kapasitas tukar kation"
+    "meningkatkan KTK"
    ],
-   "n": 2,
+   "n": 1,
    "near": "karena pencucian. Hasil penelitian yang diterbitkan tentang apakah produk humat meningkatkan KTK tanah pada dosis lapangan masih beragam, sehingga kami tidak membuat klaim KTK ",
    "note": true,
    "rule": "n24-verb-id",
@@ -739,17 +883,17 @@
    "type": "page"
   },
   {
-   "action": "note",
+   "action": "change",
    "handle": "humic-acid-for-plantations",
    "key": "body_html",
    "locale": "ms",
    "matched": [
-    "img src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/chemiseed-sandy-soil-cec-h"
+    "Tanah tropika berpasir yang mudah larut lesap dengan tumbuhan yang tahan lasak, di mana as"
    ],
    "n": 1,
-   "near": "utrien itu sendiri.</p>\n<h2>Mengapa ia penting di tanah ladang tropika</h2>\n<p><img src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/chemiseed-sandy-soil-cec-humic-acid-fix.jpg?v=1776153265\" alt=\"Tanah tropika berpasir yang mudah larut lesap dengan tumbuhan yang tahan lasak, di mana asid humik meningkatkan kapasiti pertukaran kation\" loading=\"lazy\"></p>\n<p>Banyak tanah ladang di Indonesia dan rantau yang lebih luas adalah berasid, berpasir, atau mudah larut lesap, dan berada di bawah taburan hujan yang tinggi. Di tanah-tanah ini, nutrien yang digunakan boleh bergerak di bawah zon akar sebelum tanaman mengambilnya. Dengan menam",
-   "note": true,
-   "rule": "p24-hap-ms",
+   "near": "/5992/0727/files/chemiseed-sandy-soil-cec-humic-acid-fix.jpg?v=1776153265\" alt=\"Tanah tropika berpasir yang mudah larut lesap dengan tumbuhan yang tahan lasak, di mana asid humik meningkatkan kapasiti pertukaran kation\" loading=\"lazy\"></p>\n<p>Banyak tanah ladang di Indonesia dan rantau yang lebih ",
+   "note": false,
+   "rule": "c24-alt-ms",
    "type": "page"
   },
   {
@@ -759,10 +903,9 @@
    "locale": "ms",
    "matched": [
     "cec-humi",
-    "humik meningkatkan CEC tanah pada kadar ladang adalah bercampur, jadi kami tidak membuat s",
-    "humik meningkatkan kapasiti pertukaran kation"
+    "humik meningkatkan CEC tanah pada kadar ladang adalah bercampur, jadi kami tidak membuat s"
    ],
-   "n": 3,
+   "n": 2,
    "near": "ilang akibat larut lesap. Hasil kajian yang diterbitkan tentang sama ada produk humik meningkatkan CEC tanah pada kadar ladang adalah bercampur, jadi kami tidak membuat sebarang dakwaan CEC bagi SoilBoost EA.</p>\n<h3>Aktiviti mikrob</h3>\n<p>Bahan humik menyokong komuni",
    "note": true,
    "rule": "n24-cooc-ms",
@@ -774,10 +917,9 @@
    "key": "body_html",
    "locale": "ms",
    "matched": [
-    "meningkatkan CEC",
-    "meningkatkan kapasiti pertukaran kation"
+    "meningkatkan CEC"
    ],
-   "n": 2,
+   "n": 1,
    "near": "akibat larut lesap. Hasil kajian yang diterbitkan tentang sama ada produk humik meningkatkan CEC tanah pada kadar ladang adalah bercampur, jadi kami tidak membuat sebarang dakw",
    "note": true,
    "rule": "n24-verb-ms",
@@ -1158,18 +1300,31 @@
    "type": "page"
   },
   {
-   "action": "note",
+   "action": "change",
    "handle": "leonardite-humic-acid-soil-conditioner",
    "key": "body_html",
    "locale": "pt-BR",
    "matched": [
-    "s disponíveis para as raízes.\"}, {\"@type\": \"DefinedTerm\", \"name\": \"Capacidade de troca cat",
-    "st EA é produzido a partir de 100% de minério de leonardita.\"}, {\"@type\": \"DefinedTerm\", \""
+    "das substâncias húmicas; melhora a estrutura do solo, a capacidade de troca catiônica e a "
    ],
-   "n": 2,
-   "near": "rom), uma das fontes naturais mais ricas de ácidos húmicos e fúlvicos. O SoilBoost EA é produzido a partir de 100% de minério de leonardita.\"}, {\"@type\": \"DefinedTerm\", \"name\": \"Ácido húmico\", \"description\": \"A fração principal, de maior massa molecular, das substâncias húmicas; melhora a estrutura do solo, a capacidade de troca catiônica e a disponibilidade de nutrientes.\"}, {\"@type\": \"DefinedTerm\", \"name\": \"Ácido fúlvico\", \"description\": \"Uma fração móvel, de menor massa molecular, das substâncias húmicas, que leva micronutrientes para a planta e ajuda na absorção.\"}, {\"@type\": \"DefinedTerm\", \"name\": \"Quelação\"",
-   "note": true,
-   "rule": "p24-gl-pt",
+   "n": 1,
+   "near": ": \"Ácido húmico\", \"description\": \"A fração principal, de maior massa molecular, das substâncias húmicas; melhora a estrutura do solo, a capacidade de troca catiônica e a disponibilidade de nutrientes.\"}, {\"@type\": \"DefinedTerm\", \"name\": \"Ácido fúlvico\", \"description\": \"Uma fração",
+   "note": false,
+   "rule": "c24-dt1-pt",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "pt-BR",
+   "matched": [
+    "o ácido húmico eleva a capacidade de troca catiônica efetiva e reduz a lixiviação de nutri"
+   ],
+   "n": 1,
+   "near": "iption\": \"Uma medida de quantos cátions nutrientes um solo pode reter e trocar; o ácido húmico eleva a capacidade de troca catiônica efetiva e reduz a lixiviação de nutrientes.\"}]}]}\n</script> <script type=\"application/ld+json\">\n{\"@context\": \"https://schem",
+   "note": false,
+   "rule": "c24-dt2-pt",
    "type": "page"
   },
   {
@@ -1200,11 +1355,9 @@
    "locale": "pt-BR",
    "matched": [
     "SoilBoost EA nenhum efeito sobre a CTC",
-    "húmico em si tem alta densidade de carga, mas os resultados publicados sobre se os produto",
-    "húmico\", \"description\": \"A fração principal, de maior massa molecular, das substâncias húm",
-    "troca catiônica\", \"description\": \"Uma medida de quantos cátions nutrientes um solo pode re"
+    "húmico em si tem alta densidade de carga, mas os resultados publicados sobre se os produto"
    ],
-   "n": 4,
+   "n": 2,
    "near": "\n<div class=\"cs-leo-card\">\n<h3>2. Capacidade de troca catiônica</h3>\n<p>O ácido húmico em si tem alta densidade de carga, mas os resultados publicados sobre se os produtos húmicos de leonardita elevam a capacidade de troca catiônica de um solo de campo nas doses normais são divergentes, por isso não atribuímos ",
    "note": true,
    "rule": "n24-cooc-pt-BR",
@@ -1216,11 +1369,9 @@
    "key": "body_html",
    "locale": "pt-BR",
    "matched": [
-    "eleva a capacidade de troca catiônica",
-    "elevam a capacidade de troca catiônica",
-    "melhora a estrutura do solo, a capacidade de troca catiônica"
+    "elevam a capacidade de troca catiônica"
    ],
-   "n": 3,
+   "n": 1,
    "near": " carga, mas os resultados publicados sobre se os produtos húmicos de leonardita elevam a capacidade de troca catiônica de um solo de campo nas doses normais são divergentes, por isso não atribuímos ",
    "note": true,
    "rule": "n24-verb-pt-BR",
@@ -1255,59 +1406,17 @@
    "type": "article"
   },
   {
-   "action": "note",
-   "handle": "humic-acid-soil-conditioners-for-degraded-plantation-soils",
-   "key": "meta_description",
-   "locale": "en",
-   "matched": [
-    "How humic acid soil conditioners can support degraded plantation soils: CEC, water retenti"
-   ],
-   "n": 1,
-   "near": "How humic acid soil conditioners can support degraded plantation soils: CEC, water retention and nutrient availability, and what the research shows.",
-   "note": true,
-   "rule": "p24-deg",
-   "type": "article"
-  },
-  {
-   "action": "note",
-   "handle": "humic-acid-soil-conditioners-for-degraded-plantation-soils",
-   "key": "meta_description",
-   "locale": "en",
-   "matched": [
-    "humic acid soil conditioners can support degraded plantation soils: CEC"
-   ],
-   "n": 1,
-   "near": "How humic acid soil conditioners can support degraded plantation soils: CEC, water retention and nutrient availability, and what the research shows.",
-   "note": true,
-   "rule": "n24-cooc-en",
-   "type": "article"
-  },
-  {
-   "action": "note",
+   "action": "change",
    "handle": "humic-acid-soil-conditioners-for-degraded-plantation-soils",
    "key": "meta_description",
    "locale": "es",
    "matched": [
-    "Cómo los acondicionadores húmicos pueden apoyar suelos de plantación degradados: CIC, rete"
+    "degradados: CIC, retención de agua y nutrientes, y lo que muestra la investigación."
    ],
    "n": 1,
    "near": "Cómo los acondicionadores húmicos pueden apoyar suelos de plantación degradados: CIC, retención de agua y nutrientes, y lo que muestra la investigación.",
-   "note": true,
-   "rule": "p24-deg",
-   "type": "article"
-  },
-  {
-   "action": "note",
-   "handle": "humic-acid-soil-conditioners-for-degraded-plantation-soils",
-   "key": "meta_description",
-   "locale": "es",
-   "matched": [
-    "húmicos pueden apoyar suelos de plantación degradados: CIC"
-   ],
-   "n": 1,
-   "near": "Cómo los acondicionadores húmicos pueden apoyar suelos de plantación degradados: CIC, retención de agua y nutrientes, y lo que muestra la investigación.",
-   "note": true,
-   "rule": "n24-cooc-es",
+   "note": false,
+   "rule": "c24-deg-md-es",
    "type": "article"
   },
   {
@@ -1339,31 +1448,17 @@
    "type": "article"
   },
   {
-   "action": "note",
+   "action": "change",
    "handle": "humic-acid-soil-conditioners-for-degraded-plantation-soils",
    "key": "meta_description",
    "locale": "id",
    "matched": [
-    "Cara pembenah tanah asam humat mendukung tanah perkebunan yang terdegradasi: KTK, retensi "
+    "terdegradasi: KTK, retensi air, ketersediaan hara, dan apa yang ditunjukkan penelitian."
    ],
    "n": 1,
    "near": "Cara pembenah tanah asam humat mendukung tanah perkebunan yang terdegradasi: KTK, retensi air, ketersediaan hara, dan apa yang ditunjukkan penelitian.",
-   "note": true,
-   "rule": "p24-deg",
-   "type": "article"
-  },
-  {
-   "action": "note",
-   "handle": "humic-acid-soil-conditioners-for-degraded-plantation-soils",
-   "key": "meta_description",
-   "locale": "id",
-   "matched": [
-    "humat mendukung tanah perkebunan yang terdegradasi: KTK"
-   ],
-   "n": 1,
-   "near": "Cara pembenah tanah asam humat mendukung tanah perkebunan yang terdegradasi: KTK, retensi air, ketersediaan hara, dan apa yang ditunjukkan penelitian.",
-   "note": true,
-   "rule": "n24-cooc-id",
+   "note": false,
+   "rule": "c24-deg-md-id",
    "type": "article"
   },
   {
@@ -1381,31 +1476,17 @@
    "type": "article"
   },
   {
-   "action": "note",
+   "action": "change",
    "handle": "humic-acid-soil-conditioners-for-degraded-plantation-soils",
    "key": "meta_description",
    "locale": "ms",
    "matched": [
-    "Cara perapi tanah asid humik boleh menyokong tanah ladang yang terdegradasi: KPK, penahana"
+    "terdegradasi: KPK, penahanan air dan ketersediaan nutrien, serta dapatan penyelidikan."
    ],
    "n": 1,
    "near": "Cara perapi tanah asid humik boleh menyokong tanah ladang yang terdegradasi: KPK, penahanan air dan ketersediaan nutrien, serta dapatan penyelidikan.",
-   "note": true,
-   "rule": "p24-deg",
-   "type": "article"
-  },
-  {
-   "action": "note",
-   "handle": "humic-acid-soil-conditioners-for-degraded-plantation-soils",
-   "key": "meta_description",
-   "locale": "ms",
-   "matched": [
-    "humik boleh menyokong tanah ladang yang terdegradasi: KPK"
-   ],
-   "n": 1,
-   "near": "Cara perapi tanah asid humik boleh menyokong tanah ladang yang terdegradasi: KPK, penahanan air dan ketersediaan nutrien, serta dapatan penyelidikan.",
-   "note": true,
-   "rule": "n24-cooc-ms",
+   "note": false,
+   "rule": "c24-deg-md-ms",
    "type": "article"
   },
   {
@@ -2999,6 +3080,20 @@
    "action": "note",
    "handle": "soil-conditioners",
    "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "asi SoilBoost EA yang dipublikasikan adalah nilai tipikal, bukan konstanta yang dijamin: a"
+   ],
+   "n": 1,
+   "near": "sawit, karet, durian, padi, dan tanaman perkebunan tropis.</p>\n<p>Nilai spesifikasi SoilBoost EA yang dipublikasikan adalah nilai tipikal, bukan konstanta yang dijamin: asam humat 96,55% menurut analisis laboratorium. Leonardite adalah mineral hasil tambang dan setiap batch bervariasi, sehingga sertifikat analisis untuk bat",
+   "note": true,
+   "rule": "p24-9655",
+   "type": "collection"
+  },
+  {
+   "action": "note",
+   "handle": "soil-conditioners",
+   "key": "body_html",
    "locale": "ms",
    "matched": [
     "anico, Hyacinth Plus dan Seed Activator.</p><p>SoilBoost EA ialah produk asid humik propri"
@@ -3007,6 +3102,20 @@
    "near": "ik SoilBoost EA, takungan air dan nutrien organik Rootlife, baja organik CSB Organico, Hyacinth Plus dan Seed Activator.</p><p>SoilBoost EA ialah produk asid humik proprietari yang diperoleh daripada 100% bijih Leonardite. Ia digunakan untuk menyokong struktur tanah, membentuk kompleks yang stabil dengan mikronutrien, membantu membebaskan nutrien yang terikat dalam tanah dan me",
    "note": true,
    "rule": "p24-100leo",
+   "type": "collection"
+  },
+  {
+   "action": "note",
+   "handle": "soil-conditioners",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "asi yang diterbitkan untuk SoilBoost EA ialah nilai tipikal, bukan pemalar yang dijamin: a"
+   ],
+   "n": 1,
+   "near": "apa sawit, getah, durian, padi dan tanaman ladang tropika.</p>\n<p>Nilai spesifikasi yang diterbitkan untuk SoilBoost EA ialah nilai tipikal, bukan pemalar yang dijamin: asid humik 96.55% mengikut analisis makmal. Leonardite ialah mineral yang dilombong dan kelompoknya berbeza-beza, jadi sijil analisis bagi kelompok yang dib",
+   "note": true,
+   "rule": "p24-9655",
    "type": "collection"
   }
  ],
@@ -3020,6 +3129,34 @@
  "skipped": [],
  "store": "chemiseed",
  "tally": {
+  "c24-alt-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c24-alt-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c24-alt-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c24-alt-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c24-deg-md-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c24-deg-md-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c24-deg-md-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
   "c24-dt1-en | en | page | change": {
    "matches": 2,
    "records": 2
@@ -3028,6 +3165,10 @@
    "matches": 2,
    "records": 2
   },
+  "c24-dt1-pt | pt-BR | page | change": {
+   "matches": 1,
+   "records": 1
+  },
   "c24-dt2-en | en | page | change": {
    "matches": 2,
    "records": 2
@@ -3035,6 +3176,10 @@
   "c24-dt2-es | es | page | change": {
    "matches": 2,
    "records": 2
+  },
+  "c24-dt2-pt | pt-BR | page | change": {
+   "matches": 1,
+   "records": 1
   },
   "c24-hap-md-es | es | page | change": {
    "matches": 1,
@@ -3069,11 +3214,11 @@
    "records": 1
   },
   "n24-cooc-en | en | article | note": {
-   "matches": 11,
-   "records": 7
+   "matches": 10,
+   "records": 6
   },
   "n24-cooc-en | en | page | note": {
-   "matches": 7,
+   "matches": 6,
    "records": 5
   },
   "n24-cooc-en | en | product | note": {
@@ -3081,11 +3226,11 @@
    "records": 1
   },
   "n24-cooc-es | es | article | note": {
-   "matches": 11,
-   "records": 6
+   "matches": 10,
+   "records": 5
   },
   "n24-cooc-es | es | page | note": {
-   "matches": 8,
+   "matches": 7,
    "records": 5
   },
   "n24-cooc-es | es | product | note": {
@@ -3093,11 +3238,11 @@
    "records": 1
   },
   "n24-cooc-id | id | article | note": {
-   "matches": 10,
-   "records": 6
+   "matches": 9,
+   "records": 5
   },
   "n24-cooc-id | id | page | note": {
-   "matches": 6,
+   "matches": 5,
    "records": 4
   },
   "n24-cooc-id | id | product | note": {
@@ -3105,11 +3250,11 @@
    "records": 1
   },
   "n24-cooc-ms | ms | article | note": {
-   "matches": 11,
-   "records": 6
+   "matches": 10,
+   "records": 5
   },
   "n24-cooc-ms | ms | page | note": {
-   "matches": 8,
+   "matches": 7,
    "records": 5
   },
   "n24-cooc-ms | ms | product | note": {
@@ -3117,7 +3262,7 @@
    "records": 1
   },
   "n24-cooc-pt-BR | pt-BR | page | note": {
-   "matches": 4,
+   "matches": 2,
    "records": 1
   },
   "n24-cooc-th | th | page | note": {
@@ -3129,7 +3274,7 @@
    "records": 14
   },
   "n24-verb-en | en | page | note": {
-   "matches": 5,
+   "matches": 4,
    "records": 4
   },
   "n24-verb-en | en | product | note": {
@@ -3141,7 +3286,7 @@
    "records": 15
   },
   "n24-verb-es | es | page | note": {
-   "matches": 5,
+   "matches": 4,
    "records": 4
   },
   "n24-verb-es | es | product | note": {
@@ -3153,7 +3298,7 @@
    "records": 12
   },
   "n24-verb-id | id | page | note": {
-   "matches": 5,
+   "matches": 4,
    "records": 4
   },
   "n24-verb-id | id | product | note": {
@@ -3165,7 +3310,7 @@
    "records": 12
   },
   "n24-verb-ms | ms | page | note": {
-   "matches": 5,
+   "matches": 4,
    "records": 4
   },
   "n24-verb-ms | ms | product | note": {
@@ -3173,7 +3318,7 @@
    "records": 1
   },
   "n24-verb-pt-BR | pt-BR | page | note": {
-   "matches": 3,
+   "matches": 1,
    "records": 1
   },
   "n24-verb-th | th | page | note": {
@@ -3244,39 +3389,35 @@
    "matches": 1,
    "records": 1
   },
+  "p24-9655 | id | collection | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "p24-9655 | id | page | note": {
+   "matches": 10,
+   "records": 5
+  },
+  "p24-9655 | ms | collection | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "p24-9655 | ms | page | note": {
+   "matches": 10,
+   "records": 5
+  },
   "p24-deg | en | article | note": {
-   "matches": 2,
-   "records": 2
+   "matches": 1,
+   "records": 1
   },
   "p24-deg | es | article | note": {
-   "matches": 2,
-   "records": 2
+   "matches": 1,
+   "records": 1
   },
   "p24-deg | id | article | note": {
-   "matches": 2,
-   "records": 2
+   "matches": 1,
+   "records": 1
   },
   "p24-deg | ms | article | note": {
-   "matches": 2,
-   "records": 2
-  },
-  "p24-gl-pt | pt-BR | page | note": {
-   "matches": 2,
-   "records": 1
-  },
-  "p24-hap-en | en | page | note": {
-   "matches": 1,
-   "records": 1
-  },
-  "p24-hap-es | es | page | note": {
-   "matches": 1,
-   "records": 1
-  },
-  "p24-hap-id | id | page | note": {
-   "matches": 1,
-   "records": 1
-  },
-  "p24-hap-ms | ms | page | note": {
    "matches": 1,
    "records": 1
   }
