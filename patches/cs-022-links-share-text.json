@@ -1,0 +1,145 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es"
+ ],
+ "status": "Links to the four unlinked stage 5 pages and share-box wording without exclamation marks, 16 Dec 2026. Dry run first.",
+ "rules": [
+  {
+   "id": "share-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "from-bare-to-bountiful-the-cover-crop-chemiseed",
+    "from-crop-loss-to-crop-boss-conquering-acidic-soil-challenges-chemiseed",
+    "from-wilt-to-wow-why-your-plants-won-t-grow-chemiseed",
+    "the-science-behind-soil-health-a-beginners-guide-chemiseed"
+   ],
+   "find": "Share\\ with\\ fellow\\ farmers!",
+   "put": "Share it with fellow farmers."
+  },
+  {
+   "id": "share-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "from-bare-to-bountiful-the-cover-crop-chemiseed",
+    "from-crop-loss-to-crop-boss-conquering-acidic-soil-challenges-chemiseed",
+    "from-wilt-to-wow-why-your-plants-won-t-grow-chemiseed",
+    "the-science-behind-soil-health-a-beginners-guide-chemiseed"
+   ],
+   "find": "(Kongsi(?:kan)? dengan rakan petani)!",
+   "put": "\\1."
+  },
+  {
+   "id": "share-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "from-bare-to-bountiful-the-cover-crop-chemiseed",
+    "from-crop-loss-to-crop-boss-conquering-acidic-soil-challenges-chemiseed",
+    "from-wilt-to-wow-why-your-plants-won-t-grow-chemiseed",
+    "the-science-behind-soil-health-a-beginners-guide-chemiseed"
+   ],
+   "find": "(Bagikan dengan sesama petani)!",
+   "put": "\\1."
+  },
+  {
+   "id": "share-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "from-bare-to-bountiful-the-cover-crop-chemiseed",
+    "from-crop-loss-to-crop-boss-conquering-acidic-soil-challenges-chemiseed",
+    "from-wilt-to-wow-why-your-plants-won-t-grow-chemiseed",
+    "the-science-behind-soil-health-a-beginners-guide-chemiseed"
+   ],
+   "find": "¡(Compártalo con otros agricultores)!",
+   "put": "\\1."
+  },
+  {
+   "id": "link-ecuador-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-latin-america-oil-palm"
+   ],
+   "find": "confirm\\ the\\ import\\ requirements\\ with\\ the\\ national\\ plant\\ protection\\ organisation\\ before\\ ordering\\.",
+   "put": "confirm the import requirements with the national plant protection organisation before ordering. For Ecuador, see our guide to <a href=\"/pages/cover-crops-ecuador-oil-palm\">cover crops for oil palm in Ecuador</a>."
+  },
+  {
+   "id": "link-coconut-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "<strong>Fruit\\ trees:</strong>\\ supports\\ soil\\ structure\\ and\\ retention\\ in\\ the\\ root\\ zone\\ of\\ established\\ trees\\.</li>",
+   "put": "<strong>Fruit trees:</strong> supports soil structure and retention in the root zone of established trees.</li>\n<li>\n<strong>Coconut:</strong> see our guide to <a href=\"/pages/humic-acid-for-coconut\">humic acid for coconut trees</a>.</li>"
+  },
+  {
+   "id": "link-mine-p-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-erosion-control-tropical-plantations"
+   ],
+   "find": "for\\ the\\ net\\ and\\ the\\ seed\\ together\\.</p>",
+   "put": "for the net and the seed together. For mine sites, see <a href=\"/pages/mine-rehabilitation-cover-crops-coir-net\">mine rehabilitation with cover crops and coir net</a>.</p>"
+  },
+  {
+   "id": "link-mine-li-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-erosion-control-tropical-plantations"
+   ],
+   "find": "<li><a\\ href=\"/pages/evidence\\-hub\">Evidence\\ hub:\\ field\\ research</a></li>",
+   "put": "<li><a href=\"/pages/evidence-hub\">Evidence hub: field research</a></li>\n<li><a href=\"/pages/mine-rehabilitation-cover-crops-coir-net\">Mine rehabilitation: cover crops and coir net</a></li>"
+  },
+  {
+   "id": "link-mine-p-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-erosion-control-tropical-plantations"
+   ],
+   "find": "untuk\\ jaring\\ dan\\ benih\\ sekaligus\\.</p>",
+   "put": "untuk jaring dan benih sekaligus. Untuk lahan bekas tambang, lihat <a href=\"/id/pages/reklamasi-tambang-tanaman-penutup-cocomesh\">reklamasi tambang dengan tanaman penutup dan cocomesh</a>.</p>"
+  },
+  {
+   "id": "link-mine-li-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-erosion-control-tropical-plantations"
+   ],
+   "find": "<li><a\\ href=\"/id/pages/evidence\\-hub\">Pusat\\ bukti:\\ penelitian\\ lapangan</a></li>",
+   "put": "<li><a href=\"/id/pages/evidence-hub\">Pusat bukti: penelitian lapangan</a></li>\n<li><a href=\"/id/pages/reklamasi-tambang-tanaman-penutup-cocomesh\">Reklamasi tambang: tanaman penutup dan cocomesh</a></li>"
+  }
+ ]
+}

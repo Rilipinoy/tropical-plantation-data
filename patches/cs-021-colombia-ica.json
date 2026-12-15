@@ -1,0 +1,221 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es"
+ ],
+ "status": "Colombia import rule, 16 Dec 2026: Resolución ICA 3168 de 2015 (repealed) to Resolución ICA 15141 de 2024 and SimplifICA; dead ICA PDF link replaced. Dry run first.",
+ "rules": [
+  {
+   "id": "ica-latam-li-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-latin-america-oil-palm",
+    "cover-crops-colombia-oil-palm"
+   ],
+   "find": "under\\ Resolución\\ ICA\\ 3168\\ de\\ 2015;\\ ICA\\ sets",
+   "put": "under Resolución ICA 15141 de 2024, through ICA's SimplifICA platform; ICA sets"
+  },
+  {
+   "id": "ica-col-li-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-latin-america-oil-palm",
+    "cover-crops-colombia-oil-palm"
+   ],
+   "find": "under\\ Resolución\\ ICA\\ 3168\\ de\\ 2015,\\ and\\ ICA\\ sets",
+   "put": "under Resolución ICA 15141 de 2024 (registration through ICA's SimplifICA platform), and ICA sets"
+  },
+  {
+   "id": "ica-col-p-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-latin-america-oil-palm",
+    "cover-crops-colombia-oil-palm"
+   ],
+   "find": "Registration\\ with\\ ICA\\ as\\ a\\ seed\\ importer\\ \\(Resolución\\ ICA\\ 3168\\ de\\ 2015\\)",
+   "put": "Registration with ICA as a seed importer (Resolución ICA 15141 de 2024, through SimplifICA)"
+  },
+  {
+   "id": "ica-latam-li-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-latin-america-oil-palm",
+    "cover-crops-colombia-oil-palm"
+   ],
+   "find": "di\\ bawah\\ Resolución\\ ICA\\ 3168\\ de\\ 2015;\\ ICA\\ menetapkan",
+   "put": "di bawah Resolución ICA 15141 de 2024, melalui platform SimplifICA milik ICA; ICA menetapkan"
+  },
+  {
+   "id": "ica-col-li-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-latin-america-oil-palm",
+    "cover-crops-colombia-oil-palm"
+   ],
+   "find": "di\\ bawah\\ Resolución\\ ICA\\ 3168\\ de\\ 2015,\\ dan\\ ICA\\ menetapkan",
+   "put": "di bawah Resolución ICA 15141 de 2024 (pendaftaran melalui platform SimplifICA milik ICA), dan ICA menetapkan"
+  },
+  {
+   "id": "ica-col-p-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-latin-america-oil-palm",
+    "cover-crops-colombia-oil-palm"
+   ],
+   "find": "Pendaftaran\\ dengan\\ ICA\\ sebagai\\ pengimport\\ benih\\ \\(Resolución\\ ICA\\ 3168\\ de\\ 2015\\)",
+   "put": "Pendaftaran dengan ICA sebagai pengimport benih (Resolución ICA 15141 de 2024, melalui SimplifICA)"
+  },
+  {
+   "id": "ica-latam-li-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-latin-america-oil-palm",
+    "cover-crops-colombia-oil-palm"
+   ],
+   "find": "berdasarkan\\ Resolución\\ ICA\\ 3168\\ de\\ 2015;\\ ICA\\ menetapkan",
+   "put": "berdasarkan Resolución ICA 15141 de 2024, melalui platform SimplifICA milik ICA; ICA menetapkan"
+  },
+  {
+   "id": "ica-col-li-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-latin-america-oil-palm",
+    "cover-crops-colombia-oil-palm"
+   ],
+   "find": "berdasarkan\\ Resolución\\ ICA\\ 3168\\ de\\ 2015,\\ dan\\ ICA\\ menetapkan",
+   "put": "berdasarkan Resolución ICA 15141 de 2024 (pendaftaran melalui platform SimplifICA milik ICA), dan ICA menetapkan"
+  },
+  {
+   "id": "ica-col-p-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-latin-america-oil-palm",
+    "cover-crops-colombia-oil-palm"
+   ],
+   "find": "Pendaftaran\\ di\\ ICA\\ sebagai\\ importir\\ benih\\ \\(Resolución\\ ICA\\ 3168\\ de\\ 2015\\)",
+   "put": "Pendaftaran di ICA sebagai importir benih (Resolución ICA 15141 de 2024, melalui SimplifICA)"
+  },
+  {
+   "id": "ica-latam-li-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-latin-america-oil-palm",
+    "cover-crops-colombia-oil-palm"
+   ],
+   "find": "conforme\\ a\\ la\\ Resolución\\ ICA\\ 3168\\ de\\ 2015;\\ el\\ ICA\\ fija",
+   "put": "conforme a la Resolución ICA 15141 de 2024, a través de la plataforma SimplifICA del ICA; el ICA fija"
+  },
+  {
+   "id": "ica-col-li-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-latin-america-oil-palm",
+    "cover-crops-colombia-oil-palm"
+   ],
+   "find": "conforme\\ a\\ la\\ Resolución\\ ICA\\ 3168\\ de\\ 2015,\\ y\\ el\\ ICA\\ fija",
+   "put": "conforme a la Resolución ICA 15141 de 2024 (el registro se hace en la plataforma SimplifICA del ICA), y el ICA fija"
+  },
+  {
+   "id": "ica-col-p-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-latin-america-oil-palm",
+    "cover-crops-colombia-oil-palm"
+   ],
+   "find": "El\\ registro\\ ante\\ el\\ ICA\\ como\\ importador\\ de\\ semillas\\ \\(Resolución\\ ICA\\ 3168\\ de\\ 2015\\)",
+   "put": "El registro ante el ICA como importador de semillas (Resolución ICA 15141 de 2024, a través de SimplifICA)"
+  },
+  {
+   "id": "ica-ref-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-latin-america-oil-palm",
+    "cover-crops-colombia-oil-palm"
+   ],
+   "find": "Registro como importador de semilla \\((?:procedure under|trámite conforme a la) Resolución ICA 3168 de 2015\\)\\.\\s*<a href=\"https://www\\.ica\\.gov\\.co/getattachment/Areas/Agricola/Servicios/Certificacion-de-Semillas/REGISTRO-COMO-IMPORTADOR-DE-SEMILLA\\.pdf\\.aspx\\?lang=es-CO\">ica\\.gov\\.co</a>",
+   "put": "Resolución ICA 15141 de 2024 (requirements for producing, importing, exporting and storing seed; it replaced Resolución ICA 3168 de 2015). Registration is made through ICA's SimplifICA platform. <a href=\"https://www.ica.gov.co/oferta-institucional/servicios_linea/simplifica\">ica.gov.co (SimplifICA)</a>; text: <a href=\"https://normograma.invima.gov.co/compilacion/docs/resolucion_ica_15141_2024.htm\">normograma.invima.gov.co</a>"
+  },
+  {
+   "id": "ica-ref-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-latin-america-oil-palm",
+    "cover-crops-colombia-oil-palm"
+   ],
+   "find": "Registro como importador de semilla \\((?:procedure under|trámite conforme a la) Resolución ICA 3168 de 2015\\)\\.\\s*<a href=\"https://www\\.ica\\.gov\\.co/getattachment/Areas/Agricola/Servicios/Certificacion-de-Semillas/REGISTRO-COMO-IMPORTADOR-DE-SEMILLA\\.pdf\\.aspx\\?lang=es-CO\">ica\\.gov\\.co</a>",
+   "put": "Resolución ICA 15141 de 2024 (requirements for producing, importing, exporting and storing seed; it replaced Resolución ICA 3168 de 2015). Registration is made through ICA's SimplifICA platform. <a href=\"https://www.ica.gov.co/oferta-institucional/servicios_linea/simplifica\">ica.gov.co (SimplifICA)</a>; text: <a href=\"https://normograma.invima.gov.co/compilacion/docs/resolucion_ica_15141_2024.htm\">normograma.invima.gov.co</a>"
+  },
+  {
+   "id": "ica-ref-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-latin-america-oil-palm",
+    "cover-crops-colombia-oil-palm"
+   ],
+   "find": "Registro como importador de semilla \\((?:procedure under|trámite conforme a la) Resolución ICA 3168 de 2015\\)\\.\\s*<a href=\"https://www\\.ica\\.gov\\.co/getattachment/Areas/Agricola/Servicios/Certificacion-de-Semillas/REGISTRO-COMO-IMPORTADOR-DE-SEMILLA\\.pdf\\.aspx\\?lang=es-CO\">ica\\.gov\\.co</a>",
+   "put": "Resolución ICA 15141 de 2024 (requirements for producing, importing, exporting and storing seed; it replaced Resolución ICA 3168 de 2015). Registration is made through ICA's SimplifICA platform. <a href=\"https://www.ica.gov.co/oferta-institucional/servicios_linea/simplifica\">ica.gov.co (SimplifICA)</a>; text: <a href=\"https://normograma.invima.gov.co/compilacion/docs/resolucion_ica_15141_2024.htm\">normograma.invima.gov.co</a>"
+  },
+  {
+   "id": "ica-ref-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-latin-america-oil-palm",
+    "cover-crops-colombia-oil-palm"
+   ],
+   "find": "Registro como importador de semilla \\((?:procedure under|trámite conforme a la) Resolución ICA 3168 de 2015\\)\\.\\s*<a href=\"https://www\\.ica\\.gov\\.co/getattachment/Areas/Agricola/Servicios/Certificacion-de-Semillas/REGISTRO-COMO-IMPORTADOR-DE-SEMILLA\\.pdf\\.aspx\\?lang=es-CO\">ica\\.gov\\.co</a>",
+   "put": "Resolución ICA 15141 de 2024 (requisitos para la producción, importación, exportación y almacenamiento de semillas; derogó la Resolución ICA 3168 de 2015). El registro se hace en la plataforma SimplifICA del ICA. <a href=\"https://www.ica.gov.co/oferta-institucional/servicios_linea/simplifica\">ica.gov.co (SimplifICA)</a>; texto: <a href=\"https://normograma.invima.gov.co/compilacion/docs/resolucion_ica_15141_2024.htm\">normograma.invima.gov.co</a>"
+  }
+ ]
+}

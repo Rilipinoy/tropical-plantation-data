@@ -1,0 +1,3856 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "es",
+  "fr",
+  "id",
+  "ms",
+  "pt-BR",
+  "th"
+ ],
+ "status": "CEC wording sweep, 16 Dec 2026 (September plan 7.3: do not claim humic acid raises CEC). Dry run first. Rules cec-zz-* only report what is left. Hyacinth Plus and CSB Organico wording is not touched: Shaharil has not decided.",
+ "rules": [
+  {
+   "id": "cec-8-0-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": ",\\ but\\ by\\ improving\\ cation\\ exchange\\ capacity\\ it\\ helps\\ applied\\ potassium\\ stay\\ in\\ the\\ root\\ zone\\ on\\ light\\ soils\\.",
+   "put": "; it is a soil conditioner, used alongside the fertiliser programme.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-8-1-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": ";\\ by\\ improving\\ cation\\ exchange\\ capacity\\ it\\ helps\\ retain\\ applied\\ potassium\\ in\\ the\\ root\\ zone\\ on\\ light\\ soils",
+   "put": "; it is a soil conditioner used alongside the potassium programme, not instead of it",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-8-3-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": "by\\ improving\\ cation\\ exchange\\ capacity,\\ it\\ helps\\ the\\ soil\\ hold\\ more\\ positively\\ charged\\ nutrients,\\ including\\ applied\\ potassium,\\ near\\ the\\ root\\ zone\\.",
+   "put": "it conditions the soil and is used alongside applied potassium, not instead of it.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-8-4-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": ",\\ so\\ a\\ conditioner\\ can\\ help\\ applied\\ potassium\\ stay\\ where\\ the\\ palm\\ can\\ reach\\ it\\.",
+   "put": ", so splitting the potassium applications matters most there.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-8-5-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": "By\\ improving\\ cation\\ exchange\\ capacity\\ it\\ helps\\ applied\\ potassium\\ stay\\ in\\ the\\ root\\ zone\\ on\\ light\\ soils\\.",
+   "put": "It is used alongside potassium fertiliser, not instead of it.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-8-6-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": ",\\ recycle\\ empty\\ fruit\\ bunch\\ and\\ fronds,\\ and\\ improve\\ the\\ soil's\\ retention\\ with\\ a\\ humic\\ acid\\ conditioner\\ on\\ low\\-CEC\\ soils\\.",
+   "put": ", and recycle empty fruit bunch and fronds.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-40-0-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": ",\\ tetapi\\ dengan\\ meningkatkan\\ kapasiti\\ pertukaran\\ kation\\ ia\\ membantu\\ potasium\\ yang\\ diaplikasikan\\ kekal\\ dalam\\ zon\\ akar\\ pada\\ tanah\\ ringan\\.",
+   "put": "; ia ialah perapi tanah yang digunakan bersama program baja.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-40-1-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": ";\\ dengan\\ meningkatkan\\ kapasiti\\ pertukaran\\ kation\\ ia\\ membantu\\ mengekalkan\\ potasium\\ yang\\ diaplikasikan\\ dalam\\ zon\\ akar\\ pada\\ tanah\\ ringan",
+   "put": "; ia ialah perapi tanah yang digunakan bersama program potasium, bukan sebagai gantinya",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-40-3-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": "dengan\\ meningkatkan\\ kapasiti\\ pertukaran\\ kation,\\ ia\\ membantu\\ tanah\\ menahan\\ lebih\\ banyak\\ nutrien\\ bercas\\ positif,\\ termasuk\\ potasium\\ yang\\ diaplikasikan,\\ berhampiran\\ zon\\ akar\\.",
+   "put": "ia merapikan tanah dan digunakan bersama potasium yang diaplikasikan, bukan sebagai gantinya.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-40-4-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": ",\\ jadi\\ perapi\\ dapat\\ membantu\\ potasium\\ yang\\ diaplikasikan\\ kekal\\ di\\ mana\\ kelapa\\ sawit\\ dapat\\ mencapainya\\.",
+   "put": ", jadi pembahagian aplikasi potasium paling penting di sana.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-40-5-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": "Dengan\\ meningkatkan\\ kapasiti\\ pertukaran\\ kation\\ ia\\ membantu\\ potasium\\ yang\\ diaplikasikan\\ kekal\\ dalam\\ zon\\ akar\\ pada\\ tanah\\ ringan\\.",
+   "put": "Ia digunakan bersama baja potasium, bukan sebagai gantinya.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-40-6-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": ",\\ kitar\\ semula\\ tandan\\ buah\\ kosong\\ dan\\ pelepah,\\ dan\\ tingkatkan\\ pengekalan\\ tanah\\ dengan\\ perapi\\ asid\\ humik\\ pada\\ tanah\\ CEC\\ rendah\\.",
+   "put": ", dan kitar semula tandan buah kosong dan pelepah.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-63-0-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": ",\\ tetapi\\ dengan\\ meningkatkan\\ kapasitas\\ tukar\\ kation,\\ SoilBoost\\ EA\\ membantu\\ kalium\\ yang\\ diaplikasikan\\ tetap\\ berada\\ di\\ zona\\ akar\\ pada\\ tanah\\ ringan\\.",
+   "put": "; SoilBoost EA adalah pembenah tanah yang digunakan bersama program pemupukan.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-63-1-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": ";\\ dengan\\ meningkatkan\\ kapasitas\\ tukar\\ kation,\\ SoilBoost\\ EA\\ membantu\\ mempertahankan\\ kalium\\ yang\\ diaplikasikan\\ di\\ zona\\ akar\\ pada\\ tanah\\ ringan",
+   "put": "; SoilBoost EA adalah pembenah tanah yang digunakan bersama program kalium, bukan sebagai penggantinya",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-63-3-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": "dengan\\ meningkatkan\\ kapasitas\\ tukar\\ kation,\\ produk\\ ini\\ membantu\\ tanah\\ menahan\\ lebih\\ banyak\\ nutrisi\\ bermuatan\\ positif,\\ termasuk\\ kalium\\ yang\\ diaplikasikan,\\ di\\ dekat\\ zona\\ akar\\.",
+   "put": "produk ini membenahi tanah dan digunakan bersama kalium yang diaplikasikan, bukan sebagai penggantinya.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-63-4-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": ",\\ sehingga\\ pembenah\\ tanah\\ dapat\\ membantu\\ kalium\\ yang\\ diaplikasikan\\ tetap\\ berada\\ di\\ tempat\\ yang\\ dapat\\ dijangkau\\ kelapa\\ sawit\\.",
+   "put": ", sehingga pembagian aplikasi kalium paling penting di sana.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-63-5-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": "Dengan\\ meningkatkan\\ kapasitas\\ tukar\\ kation,\\ produk\\ ini\\ membantu\\ kalium\\ yang\\ diaplikasikan\\ tetap\\ berada\\ di\\ zona\\ akar\\ pada\\ tanah\\ ringan\\.",
+   "put": "Produk ini digunakan bersama pupuk kalium, bukan sebagai penggantinya.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-63-6-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": ",\\ daur\\ ulang\\ tandan\\ buah\\ kosong\\ dan\\ pelepah,\\ dan\\ tingkatkan\\ retensi\\ tanah\\ dengan\\ pembenah\\ asam\\ humat\\ pada\\ tanah\\ ber\\-KTK\\ rendah\\.",
+   "put": ", dan daur ulang tandan buah kosong dan pelepah.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-82-0-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": ",\\ pero,\\ al\\ mejorar\\ la\\ capacidad\\ de\\ intercambio\\ catiónico,\\ ayuda\\ a\\ que\\ el\\ potasio\\ aplicado\\ permanezca\\ en\\ la\\ zona\\ radicular\\ en\\ los\\ suelos\\ ligeros\\.",
+   "put": "; es un acondicionador de suelo que se usa junto con el programa de fertilización.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-82-1-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": ";\\ al\\ mejorar\\ la\\ capacidad\\ de\\ intercambio\\ catiónico,\\ ayuda\\ a\\ retener\\ el\\ potasio\\ aplicado\\ en\\ la\\ zona\\ radicular\\ en\\ los\\ suelos\\ ligeros",
+   "put": "; es un acondicionador de suelo que se usa junto con el programa de potasio, no en su lugar",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-82-3-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": "al\\ mejorar\\ la\\ capacidad\\ de\\ intercambio\\ catiónico,\\ ayuda\\ a\\ que\\ el\\ suelo\\ retenga\\ más\\ nutrientes\\ con\\ carga\\ positiva,\\ incluido\\ el\\ potasio\\ aplicado,\\ cerca\\ de\\ la\\ zona\\ radicular\\.",
+   "put": "acondiciona el suelo y se usa junto con el potasio aplicado, no en su lugar.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-82-4-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": ",\\ por\\ lo\\ que\\ un\\ acondicionador\\ puede\\ ayudar\\ a\\ que\\ el\\ potasio\\ aplicado\\ permanezca\\ donde\\ la\\ palma\\ puede\\ alcanzarlo\\.",
+   "put": ", por lo que fraccionar las aplicaciones de potasio es lo que más importa allí.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-82-5-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": "Al\\ mejorar\\ la\\ capacidad\\ de\\ intercambio\\ catiónico,\\ ayuda\\ a\\ que\\ el\\ potasio\\ aplicado\\ permanezca\\ en\\ la\\ zona\\ radicular\\ en\\ los\\ suelos\\ ligeros\\.",
+   "put": "Se usa junto con el fertilizante potásico, no en su lugar.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-82-6-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": ",\\ recicle\\ los\\ racimos\\ vacíos\\ y\\ las\\ hojas,\\ y\\ mejore\\ la\\ retención\\ del\\ suelo\\ con\\ un\\ acondicionador\\ a\\ base\\ de\\ ácido\\ húmico\\ en\\ los\\ suelos\\ de\\ baja\\ CIC\\.",
+   "put": " y recicle los racimos vacíos y las hojas.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-0-0-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ],
+   "find": "struktur\\ tanah,\\ kapasitas\\ tukar\\ kation,\\ retensi\\ nutrisi",
+   "put": "struktur tanah, retensi nutrisi",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-0-1-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ],
+   "find": "\\ dengan\\ memperbaiki\\ struktur\\ tanah\\ dan\\ kapasitas\\ tukar\\ kation\\.",
+   "put": " dengan memperbaiki struktur tanah.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-35-0-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ],
+   "find": "struktur\\ tanah,\\ kapasiti\\ pertukaran\\ kation,\\ pengekalan\\ nutrien",
+   "put": "struktur tanah, pengekalan nutrien",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-35-1-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ],
+   "find": "\\ dengan\\ memperbaiki\\ struktur\\ tanah\\ dan\\ kapasiti\\ pertukaran\\ kation\\.",
+   "put": " dengan memperbaiki struktur tanah.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-56-0-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ],
+   "find": "struktur\\ tanah,\\ kapasitas\\ tukar\\ kation,\\ retensi\\ nutrisi",
+   "put": "struktur tanah, retensi nutrisi",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-56-1-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ],
+   "find": "\\ dengan\\ memperbaiki\\ struktur\\ tanah\\ dan\\ kapasitas\\ tukar\\ kation\\.",
+   "put": " dengan memperbaiki struktur tanah.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-76-0-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ],
+   "find": "la\\ estructura\\ del\\ suelo,\\ la\\ capacidad\\ de\\ intercambio\\ catiónico,\\ la\\ retención\\ de\\ nutrientes",
+   "put": "la estructura del suelo, la retención de nutrientes",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-76-1-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ],
+   "find": "\\ al\\ mejorar\\ la\\ estructura\\ del\\ suelo\\ y\\ la\\ capacidad\\ de\\ intercambio\\ catiónico\\.",
+   "put": " al mejorar la estructura del suelo.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-7-a-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "improves\\ soil\\ structure\\ and\\ cation\\ exchange\\ capacity,\\ helping\\ tropical\\ plantation\\ soils\\ hold\\ on\\ to\\ nutrients\\ and\\ water\\.",
+   "put": "improves soil structure in tropical plantation soils.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-7-b-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "improves\\ soil\\ structure\\ and\\ cation\\ exchange\\ capacity\\ \\(CEC\\),\\ so\\ soil\\ retains\\ more\\ nutrients;\\ supports",
+   "put": "improves soil structure; supports",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-7-c-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "Humic\\ acid\\ carries\\ a\\ high\\ charge\\ density\\ and\\ adds\\ exchange\\ sites,\\ so\\ the\\ soil\\ can\\ retain\\ more\\ of\\ these\\ nutrients\\ near\\ the\\ root\\ zone\\ instead\\ of\\ losing\\ them\\ to\\ leaching\\.\\ This\\ is\\ the\\ core\\ benefit\\ on\\ light\\ soils\\.",
+   "put": "Light, sandy soils have a low CEC, so applied nutrients are easily lost to leaching. Published results on whether humic products raise a soil's CEC at field rates are mixed, so we make no CEC claim for SoilBoost EA.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-7-d-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "By\\ raising\\ cation\\ exchange\\ capacity\\ and\\ improving\\ structure,\\ a\\ humic\\ acid\\ conditioner\\ helps\\ the\\ soil\\ hold\\ more\\ of\\ what\\ you\\ apply,\\ which\\ is\\ exactly\\ where\\ it\\ adds\\ the\\ most\\ value\\.",
+   "put": "By improving structure, a humic acid conditioner helps the fertiliser you apply work harder, which is exactly where it adds the most value.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-7-e-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "where\\ improving\\ soil\\ structure\\ and\\ cation\\ exchange\\ capacity\\ has\\ the\\ largest\\ effect\\.",
+   "put": "where improving soil structure has the largest effect.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-7-f-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "because\\ improving\\ cation\\ exchange\\ capacity\\ and\\ structure\\ has\\ the\\ largest\\ effect\\ where\\ nutrients\\ are\\ otherwise\\ easily\\ lost\\.",
+   "put": "because improving structure has the largest effect where nutrients are otherwise easily lost.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-7-g-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "in\\ soil\\ structure,\\ cation\\ exchange\\ capacity,\\ and\\ microbial\\ activity\\ are\\ well\\ established",
+   "put": "in soil structure and microbial activity are well established",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-38-a-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "menambah\\ baik\\ struktur\\ tanah\\ dan\\ kapasiti\\ pertukaran\\ kation,\\ membantu\\ tanah\\ perladangan\\ tropika\\ mengekalkan\\ nutrien\\ dan\\ air\\.",
+   "put": "menambah baik struktur tanah perladangan tropika.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-38-b-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "menambah\\ baik\\ struktur\\ tanah\\ dan\\ kapasiti\\ pertukaran\\ kation\\ \\(CEC\\),\\ supaya\\ tanah\\ mengekalkan\\ lebih\\ banyak\\ nutrien;\\ menyokong",
+   "put": "menambah baik struktur tanah; menyokong",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-38-c-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "Asid\\ humik\\ membawa\\ ketumpatan\\ cas\\ yang\\ tinggi\\ dan\\ menambah\\ tapak\\ pertukaran,\\ supaya\\ tanah\\ dapat\\ mengekalkan\\ lebih\\ banyak\\ nutrien\\ ini\\ berhampiran\\ zon\\ akar\\ dan\\ bukannya\\ kehilangan\\ akibat\\ larut\\ lesap\\.\\ Ini\\ adalah\\ manfaat\\ utama\\ pada\\ tanah\\ ringan\\.",
+   "put": "Tanah ringan dan berpasir mempunyai CEC yang rendah, jadi nutrien yang digunakan mudah hilang akibat larut lesap. Hasil kajian yang diterbitkan tentang sama ada produk humik meningkatkan CEC tanah pada kadar ladang adalah bercampur, jadi kami tidak membuat sebarang dakwaan CEC bagi SoilBoost EA.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-38-d-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "Dengan\\ meningkatkan\\ kapasiti\\ pertukaran\\ kation\\ dan\\ menambah\\ baik\\ struktur,\\ perapi\\ asid\\ humik\\ membantu\\ tanah\\ mengekalkan\\ lebih\\ banyak\\ nutrien\\ yang\\ anda\\ gunakan,\\ dan\\ di\\ sinilah\\ ia\\ menambah\\ nilai\\ yang\\ paling\\ besar\\.",
+   "put": "Dengan menambah baik struktur, perapi asid humik membantu baja yang anda gunakan berfungsi dengan lebih cekap, dan di sinilah ia menambah nilai yang paling besar.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-38-e-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "di\\ mana\\ penambahbaikan\\ struktur\\ tanah\\ dan\\ kapasiti\\ pertukaran\\ kation\\ mempunyai\\ kesan\\ terbesar\\.",
+   "put": "di mana penambahbaikan struktur tanah mempunyai kesan terbesar.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-38-f-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "kerana\\ penambahbaikan\\ kapasiti\\ pertukaran\\ kation\\ dan\\ struktur\\ mempunyai\\ kesan\\ terbesar\\ di\\ mana\\ nutrien\\ mudah\\ hilang\\.",
+   "put": "kerana penambahbaikan struktur mempunyai kesan terbesar di mana nutrien mudah hilang.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-38-g-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "dalam\\ struktur\\ tanah,\\ kapasiti\\ pertukaran\\ kation,\\ dan\\ aktiviti\\ mikrob\\ telah\\ mantap",
+   "put": "dalam struktur tanah dan aktiviti mikrob telah mantap",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-62-a-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "meningkatkan\\ struktur\\ tanah\\ dan\\ kapasitas\\ tukar\\ kation,\\ membantu\\ tanah\\ perkebunan\\ tropis\\ menahan\\ nutrisi\\ dan\\ air\\.",
+   "put": "meningkatkan struktur tanah perkebunan tropis.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-62-b-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "meningkatkan\\ struktur\\ tanah\\ dan\\ kapasitas\\ tukar\\ kation\\ \\(KTK\\),\\ sehingga\\ tanah\\ menahan\\ lebih\\ banyak\\ nutrisi;\\ mendukung",
+   "put": "meningkatkan struktur tanah; mendukung",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-62-c-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "Asam\\ humat\\ membawa\\ kepadatan\\ muatan\\ yang\\ tinggi\\ dan\\ menambah\\ situs\\ pertukaran,\\ sehingga\\ tanah\\ dapat\\ menahan\\ lebih\\ banyak\\ nutrisi\\ ini\\ di\\ dekat\\ zona\\ akar\\ daripada\\ kehilangannya\\ karena\\ pencucian\\.\\ Ini\\ adalah\\ manfaat\\ utama\\ pada\\ tanah\\ ringan\\.",
+   "put": "Tanah ringan dan berpasir memiliki KTK yang rendah, sehingga nutrisi yang diaplikasikan mudah hilang karena pencucian. Hasil penelitian yang diterbitkan tentang apakah produk humat meningkatkan KTK tanah pada dosis lapangan masih beragam, sehingga kami tidak membuat klaim KTK untuk SoilBoost EA.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-62-d-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "Dengan\\ meningkatkan\\ kapasitas\\ tukar\\ kation\\ dan\\ memperbaiki\\ struktur,\\ pembenah\\ asam\\ humat\\ membantu\\ tanah\\ menahan\\ lebih\\ banyak\\ dari\\ apa\\ yang\\ Anda\\ aplikasikan,\\ yang\\ justru\\ di\\ sinilah\\ nilai\\ terbesarnya\\.",
+   "put": "Dengan memperbaiki struktur, pembenah asam humat membantu pupuk yang Anda aplikasikan bekerja lebih keras, yang justru di sinilah nilai terbesarnya.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-62-e-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "di\\ mana\\ peningkatan\\ struktur\\ tanah\\ dan\\ kapasitas\\ tukar\\ kation\\ memiliki\\ efek\\ terbesar\\.",
+   "put": "di mana peningkatan struktur tanah memiliki efek terbesar.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-62-f-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "karena\\ peningkatan\\ kapasitas\\ tukar\\ kation\\ dan\\ struktur\\ memiliki\\ efek\\ terbesar\\ di\\ mana\\ nutrisi\\ mudah\\ hilang\\.",
+   "put": "karena peningkatan struktur memiliki efek terbesar di mana nutrisi mudah hilang.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-62-g-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "dalam\\ struktur\\ tanah,\\ kapasitas\\ tukar\\ kation,\\ dan\\ aktivitas\\ mikroba\\ sudah\\ mapan",
+   "put": "dalam struktur tanah dan aktivitas mikroba sudah mapan",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-81-a-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "mejora\\ la\\ estructura\\ del\\ suelo\\ y\\ la\\ capacidad\\ de\\ intercambio\\ catiónico,\\ y\\ ayuda\\ a\\ que\\ los\\ suelos\\ de\\ las\\ plantaciones\\ tropicales\\ retengan\\ nutrientes\\ y\\ agua\\.",
+   "put": "mejora la estructura del suelo en las plantaciones tropicales.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-81-b-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "mejora\\ la\\ estructura\\ del\\ suelo\\ y\\ la\\ capacidad\\ de\\ intercambio\\ catiónico\\ \\(CIC\\),\\ de\\ modo\\ que\\ el\\ suelo\\ retiene\\ más\\ nutrientes;\\ favorece",
+   "put": "mejora la estructura del suelo; favorece",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-81-c-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "El\\ ácido\\ húmico\\ tiene\\ una\\ alta\\ densidad\\ de\\ carga\\ y\\ aporta\\ sitios\\ de\\ intercambio,\\ de\\ modo\\ que\\ el\\ suelo\\ puede\\ retener\\ más\\ de\\ estos\\ nutrientes\\ cerca\\ de\\ la\\ zona\\ radicular\\ en\\ lugar\\ de\\ perderlos\\ por\\ lixiviación\\.\\ Este\\ es\\ el\\ beneficio\\ principal\\ en\\ los\\ suelos\\ ligeros\\.",
+   "put": "Los suelos ligeros y arenosos tienen una CIC baja, por lo que los nutrientes aplicados se pierden con facilidad por lixiviación. Los resultados publicados sobre si los productos húmicos aumentan la CIC del suelo a dosis de campo son dispares, por lo que no atribuimos a SoilBoost EA ningún efecto sobre la CIC.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-81-d-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "Al\\ aumentar\\ la\\ capacidad\\ de\\ intercambio\\ catiónico\\ y\\ mejorar\\ la\\ estructura,\\ un\\ acondicionador\\ a\\ base\\ de\\ ácido\\ húmico\\ ayuda\\ a\\ que\\ el\\ suelo\\ retenga\\ más\\ de\\ lo\\ que\\ usted\\ aplica,\\ que\\ es\\ precisamente\\ donde\\ aporta\\ más\\ valor\\.",
+   "put": "Al mejorar la estructura, un acondicionador a base de ácido húmico ayuda a que el fertilizante que usted aplica rinda más, que es precisamente donde aporta más valor.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-81-e-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "donde\\ mejorar\\ la\\ estructura\\ del\\ suelo\\ y\\ la\\ capacidad\\ de\\ intercambio\\ catiónico\\ tiene\\ el\\ mayor\\ efecto\\.",
+   "put": "donde mejorar la estructura del suelo tiene el mayor efecto.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-81-f-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "porque\\ mejorar\\ la\\ capacidad\\ de\\ intercambio\\ catiónico\\ y\\ la\\ estructura\\ tiene\\ el\\ mayor\\ efecto\\ donde",
+   "put": "porque mejorar la estructura tiene el mayor efecto donde",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-81-g-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "en\\ la\\ estructura\\ del\\ suelo,\\ la\\ capacidad\\ de\\ intercambio\\ catiónico\\ y\\ la\\ actividad\\ microbiana\\ está\\ bien\\ establecido",
+   "put": "en la estructura del suelo y la actividad microbiana está bien establecido",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-97-a-th",
+   "locale": "th",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "ที่ช่วยปรับปรุงโครงสร้างดินและความจุในการแลกเปลี่ยนแคตไอออน\\ ช่วยให้ดินในสวนเขตร้อนเก็บธาตุอาหารและน้ำไว้ได้",
+   "put": "ที่ช่วยปรับปรุงโครงสร้างดินในสวนเขตร้อน",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-97-b-th",
+   "locale": "th",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "ปรับปรุงโครงสร้างดินและความจุในการแลกเปลี่ยนแคตไอออน\\ \\(CEC\\)\\ ทำให้ดินเก็บธาตุอาหารได้มากขึ้น\\ ส่งเสริม",
+   "put": "ปรับปรุงโครงสร้างดิน ส่งเสริม",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-97-c-th",
+   "locale": "th",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "กรดฮิวมิกมีความหนาแน่นของประจุสูงและเพิ่มตำแหน่งแลกเปลี่ยน\\ ทำให้ดินเก็บธาตุอาหารเหล่านี้ไว้ใกล้เขตรากได้มากขึ้นแทนที่จะสูญเสียไปกับการชะล้าง\\ นี่คือประโยชน์หลักบนดินเนื้อเบา",
+   "put": "ดินเนื้อเบาและดินทรายมี CEC ต่ำ ธาตุอาหารที่ใส่จึงสูญเสียไปกับการชะล้างได้ง่าย ผลการศึกษาที่ตีพิมพ์ว่าผลิตภัณฑ์ฮิวมิกเพิ่ม CEC ของดินในอัตราที่ใช้ในแปลงจริงหรือไม่ยังไม่สอดคล้องกัน เราจึงไม่กล่าวอ้างว่า SoilBoost EA เพิ่ม CEC",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-97-d-th",
+   "locale": "th",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "ด้วยการเพิ่มความจุในการแลกเปลี่ยนแคตไอออนและปรับปรุงโครงสร้าง\\ สารปรับปรุงดินกรดฮิวมิกช่วยให้ดินเก็บสิ่งที่คุณใส่ไว้ได้มากขึ้น",
+   "put": "ด้วยการปรับปรุงโครงสร้างดิน สารปรับปรุงดินกรดฮิวมิกช่วยให้ปุ๋ยที่คุณใส่ทำงานได้ดีขึ้น",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-97-e-th",
+   "locale": "th",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "ซึ่งการปรับปรุงโครงสร้างดินและความจุในการแลกเปลี่ยนแคตไอออนให้ผลมากที่สุด",
+   "put": "ซึ่งการปรับปรุงโครงสร้างดินให้ผลมากที่สุด",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-97-f-th",
+   "locale": "th",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "เพราะการเพิ่มความจุในการแลกเปลี่ยนแคตไอออนและการปรับปรุงโครงสร้างให้ผลมากที่สุด",
+   "put": "เพราะการปรับปรุงโครงสร้างดินให้ผลมากที่สุด",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-97-g-th",
+   "locale": "th",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "บทบาทของสารฮิวมิกต่อโครงสร้างดิน\\ ความจุในการแลกเปลี่ยนแคตไอออน\\ และกิจกรรมของจุลินทรีย์",
+   "put": "บทบาทของสารฮิวมิกต่อโครงสร้างดินและกิจกรรมของจุลินทรีย์",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-11-a-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "The\\ high\\ charge\\ density\\ of\\ humic\\ acid\\ raises\\ the\\ soil\\ cation\\ exchange\\ capacity,\\ so\\ the\\ soil\\ holds\\ and\\ exchanges\\ more\\ potassium,\\ calcium,\\ magnesium,\\ and\\ ammonium\\ and\\ loses\\ fewer\\ of\\ these\\ cations\\ to\\ leaching\\ in\\ heavy\\ rain\\.",
+   "put": "Humic acid itself carries a high charge density, but published results on whether leonardite humic products raise a field soil's cation exchange capacity at normal rates are mixed, so we make no CEC claim for SoilBoost EA.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-11-b-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "By\\ raising\\ cation\\ exchange\\ capacity\\ and\\ chelating\\ micronutrients,\\ a\\ leonardite\\ humic\\ acid\\ helps\\ these\\ soils\\ retain\\ and\\ deliver\\ nutrients\\ between\\ fertiliser\\ applications,\\ which\\ is\\ where\\ the\\ nutrient\\-use\\-efficiency\\ gains\\ reported\\ in\\ the\\ literature\\ tend\\ to\\ come\\ from\\.",
+   "put": "Chelation of micronutrients by humic acid, which helps keep them available to roots between fertiliser applications, is one of the routes proposed for the nutrient-use-efficiency gains reported in the literature.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-41-a-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "Ketumpatan\\ cas\\ yang\\ tinggi\\ bagi\\ asid\\ humik\\ meningkatkan\\ kapasiti\\ pertukaran\\ kation\\ tanah,\\ jadi\\ tanah\\ mengekalkan\\ dan\\ menukar\\ lebih\\ banyak\\ kalium,\\ kalsium,\\ magnesium,\\ dan\\ ammonium\\ serta\\ kehilangan\\ lebih\\ sedikit\\ kation\\ ini\\ akibat\\ larut\\ lesap\\ dalam\\ hujan\\ lebat\\.",
+   "put": "Asid humik sendiri mempunyai ketumpatan cas yang tinggi, tetapi hasil kajian yang diterbitkan tentang sama ada produk humik leonardite meningkatkan kapasiti pertukaran kation tanah ladang pada kadar biasa adalah bercampur, jadi kami tidak membuat sebarang dakwaan CEC bagi SoilBoost EA.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-41-b-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "Dengan\\ meningkatkan\\ kapasiti\\ pertukaran\\ kation\\ dan\\ mengkelat\\ mikronutrien,\\ asid\\ humik\\ leonardite\\ membantu\\ tanah\\ ini\\ mengekalkan\\ dan\\ membekalkan\\ nutrien\\ antara\\ aplikasi\\ baja,\\ di\\ sinilah\\ keuntungan\\ kecekapan\\ penggunaan\\ nutrien\\ yang\\ dilaporkan\\ dalam\\ literatur\\ cenderung\\ berasal\\.",
+   "put": "Pengkelatan mikronutrien oleh asid humik, yang membantu memastikan mikronutrien kekal tersedia kepada akar antara aplikasi baja, ialah salah satu laluan yang dicadangkan bagi keuntungan kecekapan penggunaan nutrien yang dilaporkan dalam literatur.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-65-a-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "Kepadatan\\ muatan\\ asam\\ humat\\ yang\\ tinggi\\ meningkatkan\\ kapasitas\\ tukar\\ kation\\ tanah,\\ sehingga\\ tanah\\ menahan\\ dan\\ menukar\\ lebih\\ banyak\\ kalium,\\ kalsium,\\ magnesium,\\ dan\\ amonium\\ serta\\ kehilangan\\ lebih\\ sedikit\\ kation\\-kation\\ ini\\ karena\\ pencucian\\ pada\\ hujan\\ lebat\\.",
+   "put": "Asam humat sendiri memiliki kepadatan muatan yang tinggi, tetapi hasil penelitian yang diterbitkan tentang apakah produk humat leonardit meningkatkan kapasitas tukar kation tanah lapangan pada dosis normal masih beragam, sehingga kami tidak membuat klaim KTK untuk SoilBoost EA.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-65-b-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "Dengan\\ meningkatkan\\ kapasitas\\ tukar\\ kation\\ dan\\ mengikat\\ mikronutrien,\\ asam\\ humat\\ leonardit\\ membantu\\ tanah\\-tanah\\ ini\\ menahan\\ dan\\ menyalurkan\\ nutrisi\\ di\\ antara\\ aplikasi\\ pupuk,\\ di\\ sinilah\\ keuntungan\\ efisiensi\\ penggunaan\\ nutrisi\\ yang\\ dilaporkan\\ dalam\\ literatur\\ cenderung\\ berasal\\.",
+   "put": "Pengikatan (khelasi) mikronutrien oleh asam humat, yang membantu menjaga mikronutrien tetap tersedia bagi akar di antara aplikasi pupuk, adalah salah satu jalur yang diajukan untuk keuntungan efisiensi penggunaan nutrisi yang dilaporkan dalam literatur.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-85-a-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "La\\ alta\\ densidad\\ de\\ carga\\ del\\ ácido\\ húmico\\ eleva\\ la\\ capacidad\\ de\\ intercambio\\ catiónico\\ del\\ suelo,\\ de\\ modo\\ que\\ el\\ suelo\\ retiene\\ e\\ intercambia\\ más\\ potasio,\\ calcio,\\ magnesio\\ y\\ amonio\\ y\\ pierde\\ menos\\ de\\ estos\\ cationes\\ por\\ lixiviación\\ con\\ lluvias\\ intensas\\.",
+   "put": "El ácido húmico en sí tiene una alta densidad de carga, pero los resultados publicados sobre si los productos húmicos de leonardita aumentan la capacidad de intercambio catiónico de un suelo de campo a dosis normales son dispares, por lo que no atribuimos a SoilBoost EA ningún efecto sobre la CIC.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-85-b-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "Al\\ elevar\\ la\\ capacidad\\ de\\ intercambio\\ catiónico\\ y\\ quelar\\ micronutrientes,\\ un\\ ácido\\ húmico\\ de\\ leonardita\\ ayuda\\ a\\ estos\\ suelos\\ a\\ retener\\ y\\ suministrar\\ nutrientes\\ entre\\ aplicaciones\\ de\\ fertilizante,\\ que\\ es\\ de\\ donde\\ suelen\\ provenir\\ las\\ mejoras\\ en\\ la\\ eficiencia\\ del\\ uso\\ de\\ nutrientes\\ que\\ informa\\ la\\ literatura\\.",
+   "put": "La quelación de micronutrientes por el ácido húmico, que ayuda a mantenerlos disponibles para las raíces entre aplicaciones de fertilizante, es una de las vías propuestas para las mejoras en la eficiencia del uso de nutrientes que informa la literatura.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-107-a-pt",
+   "locale": "pt-BR",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "A\\ alta\\ densidade\\ de\\ carga\\ do\\ ácido\\ húmico\\ eleva\\ a\\ capacidade\\ de\\ troca\\ catiônica\\ do\\ solo,\\ de\\ modo\\ que\\ o\\ solo\\ retém\\ e\\ troca\\ mais\\ potássio,\\ cálcio,\\ magnésio\\ e\\ amônio\\ e\\ perde\\ menos\\ desses\\ cátions\\ por\\ lixiviação\\ nas\\ chuvas\\ fortes\\.",
+   "put": "O ácido húmico em si tem alta densidade de carga, mas os resultados publicados sobre se os produtos húmicos de leonardita elevam a capacidade de troca catiônica de um solo de campo nas doses normais são divergentes, por isso não atribuímos ao SoilBoost EA nenhum efeito sobre a CTC.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-107-b-pt",
+   "locale": "pt-BR",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "Ao\\ elevar\\ a\\ capacidade\\ de\\ troca\\ catiônica\\ e\\ quelar\\ micronutrientes,\\ um\\ ácido\\ húmico\\ de\\ leonardita\\ ajuda\\ esses\\ solos\\ a\\ reter\\ e\\ fornecer\\ nutrientes\\ entre\\ as\\ adubações,\\ que\\ é\\ de\\ onde\\ costumam\\ vir\\ os\\ ganhos\\ de\\ eficiência\\ de\\ uso\\ de\\ nutrientes\\ relatados\\ na\\ literatura\\.",
+   "put": "A quelação de micronutrientes pelo ácido húmico, que ajuda a mantê-los disponíveis para as raízes entre as adubações, é uma das vias propostas para os ganhos de eficiência de uso de nutrientes relatados na literatura.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-2-r-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer-difference"
+   ],
+   "find": "<div class=\"cs-rec-card\">\\s*<h4>Increases cation exchange capacity</h4>\\s*<p>Humic acid increases soil CEC,[^<]*</p>\\s*</div>\\s*",
+   "put": "",
+   "expect_n": 1,
+   "dotall": true
+  },
+  {
+   "id": "cec-2-a-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer-difference"
+   ],
+   "find": "Increases\\ CEC,\\ water\\ retention,\\ microbial\\ activity,\\ soil\\ structure",
+   "put": "Supports water retention, microbial activity and soil structure",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-2-b-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer-difference"
+   ],
+   "find": "Improvements\\ in\\ soil\\ CEC,\\ nutrient\\ retention,\\ and\\ microbial\\ activity\\ develop",
+   "put": "Improvements in soil structure, nutrient retention, and microbial activity develop",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-58-r-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer-difference"
+   ],
+   "find": "<div class=\"cs-rec-card\">\\s*<h4>Meningkatkan kapasitas tukar kation</h4>\\s*<p>Asam humat meningkatkan KTK tanah,[^<]*</p>\\s*</div>\\s*",
+   "put": "",
+   "expect_n": 1,
+   "dotall": true
+  },
+  {
+   "id": "cec-58-a-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer-difference"
+   ],
+   "find": "Meningkatkan\\ KTK,\\ retensi\\ air,\\ aktivitas\\ mikroba,\\ struktur\\ tanah",
+   "put": "Mendukung retensi air, aktivitas mikroba, dan struktur tanah",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-58-b-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer-difference"
+   ],
+   "find": "Peningkatan\\ KTK\\ tanah,\\ retensi\\ nutrisi,\\ dan\\ aktivitas\\ mikroba\\ berkembang",
+   "put": "Peningkatan struktur tanah, retensi nutrisi, dan aktivitas mikroba berkembang",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-77-r-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer-difference"
+   ],
+   "find": "<div class=\"cs-rec-card\">\\s*<h4>Aumenta la capacidad de intercambio catiónico</h4>\\s*<p>El ácido húmico aumenta la CIC del suelo,[^<]*</p>\\s*</div>\\s*",
+   "put": "",
+   "expect_n": 1,
+   "dotall": true
+  },
+  {
+   "id": "cec-77-a-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer-difference"
+   ],
+   "find": "Aumenta\\ la\\ CIC,\\ la\\ retención\\ de\\ agua,\\ la\\ actividad\\ microbiana\\ y\\ la\\ estructura\\ del\\ suelo",
+   "put": "Favorece la retención de agua, la actividad microbiana y la estructura del suelo",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-77-b-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer-difference"
+   ],
+   "find": "Las\\ mejoras\\ en\\ la\\ CIC\\ del\\ suelo,\\ la\\ retención\\ de\\ nutrientes\\ y\\ la\\ actividad\\ microbiana\\ se\\ desarrollan",
+   "put": "Las mejoras en la estructura del suelo, la retención de nutrientes y la actividad microbiana se desarrollan",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-9-a-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "humic\\ acid\\ raises\\ cation\\ exchange\\ capacity,\\ helps\\ hold\\ and\\ deliver\\ nutrients,\\ supports\\ better\\ soil\\ structure,\\ and\\ chelates",
+   "put": "humic acid supports better soil structure and chelates",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-9-b-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "Improves\\ soil\\ structure,\\ CEC,\\ and\\ nutrient\\ retention",
+   "put": "Improves soil structure and nutrient retention",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-9-c-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "raise\\ CEC,\\ improve\\ nutrient\\ use\\ efficiency",
+   "put": "improve nutrient use efficiency",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-9-d-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "improves\\ soil\\ structure\\ and\\ cation\\ exchange\\ capacity\\ \\(CEC\\)\\ and\\ supports",
+   "put": "improves soil structure and supports",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-9-e-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "improves\\ soil\\ structure,\\ cation\\ exchange\\ capacity,\\ and\\ nutrient\\ uptake\\.",
+   "put": "improves soil structure and nutrient uptake.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-39-a-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "asid\\ humik\\ meningkatkan\\ kapasiti\\ pertukaran\\ kation,\\ membantu\\ mengekalkan\\ dan\\ membekalkan\\ nutrien,\\ menyokong\\ struktur\\ tanah\\ yang\\ lebih\\ baik,\\ dan\\ mengkelat",
+   "put": "asid humik menyokong struktur tanah yang lebih baik dan mengkelat",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-39-b-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "Memperbaiki\\ struktur\\ tanah,\\ CEC,\\ dan\\ pengekalan\\ nutrien",
+   "put": "Memperbaiki struktur tanah dan pengekalan nutrien",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-39-c-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "meningkatkan\\ CEC,\\ meningkatkan\\ kecekapan\\ penggunaan\\ nutrien",
+   "put": "meningkatkan kecekapan penggunaan nutrien",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-39-d-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "memperbaiki\\ struktur\\ tanah\\ dan\\ kapasiti\\ pertukaran\\ kation\\ \\(CEC\\)\\ serta\\ menyokong",
+   "put": "memperbaiki struktur tanah serta menyokong",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-39-e-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "memperbaiki\\ struktur\\ tanah,\\ kapasiti\\ pertukaran\\ kation,\\ dan\\ pengambilan\\ nutrien\\.",
+   "put": "memperbaiki struktur tanah dan pengambilan nutrien.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-64-a-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "asam\\ humat\\ meningkatkan\\ kapasitas\\ tukar\\ kation,\\ membantu\\ menahan\\ dan\\ menyalurkan\\ nutrisi,\\ mendukung\\ struktur\\ tanah\\ yang\\ lebih\\ baik,\\ dan\\ mengkelat",
+   "put": "asam humat mendukung struktur tanah yang lebih baik dan mengkelat",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-64-b-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "Meningkatkan\\ struktur\\ tanah,\\ KTK,\\ dan\\ retensi\\ nutrisi",
+   "put": "Meningkatkan struktur tanah dan retensi nutrisi",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-64-c-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "meningkatkan\\ KTK,\\ meningkatkan\\ efisiensi\\ penggunaan\\ nutrisi",
+   "put": "meningkatkan efisiensi penggunaan nutrisi",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-64-d-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "meningkatkan\\ struktur\\ tanah\\ dan\\ kapasitas\\ tukar\\ kation\\ \\(KTK\\)\\ serta\\ mendukung",
+   "put": "meningkatkan struktur tanah serta mendukung",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-64-e-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "meningkatkan\\ struktur\\ tanah,\\ kapasitas\\ tukar\\ kation,\\ dan\\ penyerapan\\ nutrisi\\.",
+   "put": "meningkatkan struktur tanah dan penyerapan nutrisi.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-83-a-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "el\\ ácido\\ húmico\\ aumenta\\ la\\ capacidad\\ de\\ intercambio\\ catiónico,\\ ayuda\\ a\\ retener\\ y\\ suministrar\\ nutrientes,\\ favorece\\ una\\ mejor\\ estructura\\ del\\ suelo\\ y\\ quela",
+   "put": "el ácido húmico favorece una mejor estructura del suelo y quela",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-83-b-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "Mejora\\ la\\ estructura\\ del\\ suelo,\\ la\\ CIC\\ y\\ la\\ retención\\ de\\ nutrientes",
+   "put": "Mejora la estructura del suelo y la retención de nutrientes",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-83-c-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "aumentar\\ la\\ CIC,\\ mejorar\\ la\\ eficiencia\\ en\\ el\\ uso\\ de\\ nutrientes",
+   "put": "mejorar la eficiencia en el uso de nutrientes",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-83-d-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "mejora\\ la\\ estructura\\ del\\ suelo\\ y\\ la\\ capacidad\\ de\\ intercambio\\ catiónico\\ \\(CIC\\)\\ y\\ favorece",
+   "put": "mejora la estructura del suelo y favorece",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-83-e-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "mejora\\ la\\ estructura\\ del\\ suelo,\\ la\\ capacidad\\ de\\ intercambio\\ catiónico\\ y\\ la\\ absorción\\ de\\ nutrientes\\.",
+   "put": "mejora la estructura del suelo y la absorción de nutrientes.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-3-r-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "<tr>\\s*<td><strong>CEC improvement</strong></td>\\s*<td>[^<]*</td>\\s*<td>Direct, humic acid increases CEC per unit applied</td>\\s*<td>[^<]*</td>\\s*</tr>\\s*",
+   "put": "",
+   "expect_n": 1,
+   "dotall": true
+  },
+  {
+   "id": "cec-3-a-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "Concentrated\\ humic\\ acid\\ improves\\ nutrient\\ use\\ efficiency\\ and\\ CEC\\ at\\ much\\ lower\\ application\\ rates\\.",
+   "put": "Concentrated humic acid improves nutrient use efficiency at much lower application rates.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-3-b-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "SoilBoost\\ EA\\ delivers\\ CEC\\ improvement\\ and\\ micronutrient\\ chelation",
+   "put": "SoilBoost EA delivers micronutrient chelation",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-3-c-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "SoilBoost\\ EA\\ provides\\ concentrated\\ CEC\\ enhancement\\ and\\ nutrient\\ chelation\\.",
+   "put": "SoilBoost EA provides concentrated humic acid for nutrient chelation.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-3-d-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "a\\ concentrated\\ soil\\ enhancer\\ that\\ improves\\ CEC\\ and\\ nutrient\\ efficiency\\ at\\ low\\ application\\ rates\\.",
+   "put": "a concentrated soil enhancer that supports nutrient efficiency at low application rates.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-36-r-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "<tr>\\s*<td><strong>Peningkatan CEC</strong></td>\\s*<td>[^<]*</td>\\s*<td>Langsung, asid humik meningkatkan CEC bagi setiap unit yang digunakan</td>\\s*<td>[^<]*</td>\\s*</tr>\\s*",
+   "put": "",
+   "expect_n": 1,
+   "dotall": true
+  },
+  {
+   "id": "cec-36-a-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "meningkatkan\\ kecekapan\\ penggunaan\\ nutrien\\ dan\\ kapasiti\\ pertukaran\\ kation\\ \\(CEC\\)\\ pada\\ kadar",
+   "put": "meningkatkan kecekapan penggunaan nutrien pada kadar",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-36-b-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "SoilBoost\\ EA\\ meningkatkan\\ CEC\\ dan\\ pengkelatan\\ mikronutrien",
+   "put": "SoilBoost EA menyediakan pengkelatan mikronutrien",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-36-c-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "SoilBoost\\ EA\\ membekalkan\\ peningkatan\\ CEC\\ dan\\ pengkelatan\\ nutrien\\ secara\\ pekat\\.",
+   "put": "SoilBoost EA membekalkan asid humik pekat untuk pengkelatan nutrien.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-36-d-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "penambah\\ tanah\\ pekat\\ yang\\ meningkatkan\\ CEC\\ dan\\ kecekapan\\ nutrien\\ pada\\ kadar\\ penggunaan\\ yang\\ rendah\\.",
+   "put": "penambah tanah pekat yang menyokong kecekapan nutrien pada kadar penggunaan yang rendah.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-59-r-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "<tr>\\s*<td><strong>Peningkatan KTK</strong></td>\\s*<td>[^<]*</td>\\s*<td>Langsung, asam humat meningkatkan KTK per unit yang diaplikasikan</td>\\s*<td>[^<]*</td>\\s*</tr>\\s*",
+   "put": "",
+   "expect_n": 1,
+   "dotall": true
+  },
+  {
+   "id": "cec-59-a-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "meningkatkan\\ efisiensi\\ penggunaan\\ hara\\ dan\\ kapasitas\\ tukar\\ kation\\ \\(KTK\\)\\ pada\\ dosis",
+   "put": "meningkatkan efisiensi penggunaan hara pada dosis",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-59-b-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "SoilBoost\\ EA\\ meningkatkan\\ KTK\\ dan\\ khelasi\\ unsur\\ hara\\ mikro",
+   "put": "SoilBoost EA menyediakan khelasi unsur hara mikro",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-59-c-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "SoilBoost\\ EA\\ memberikan\\ peningkatan\\ KTK\\ dan\\ khelasi\\ hara\\ secara\\ pekat\\.",
+   "put": "SoilBoost EA memberikan asam humat pekat untuk khelasi hara.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-59-d-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "pembenah\\ tanah\\ pekat\\ yang\\ meningkatkan\\ KTK\\ dan\\ efisiensi\\ hara\\ pada\\ dosis\\ aplikasi\\ rendah\\.",
+   "put": "pembenah tanah pekat yang mendukung efisiensi hara pada dosis aplikasi rendah.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-1-a-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": "support\\ root\\ development,\\ cation\\ exchange\\ capacity\\ and\\ nutrient\\ availability",
+   "put": "support root development and nutrient availability",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-1-b-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": "add\\ cation\\ exchange\\ capacity\\ \\(CEC\\)\\ to\\ the\\ soil\\ and\\ support\\ soil\\ structure",
+   "put": "support soil structure",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-1-c-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": "Humic\\ substances\\ add\\ cation\\ exchange\\ capacity,\\ which\\ supports\\ water\\ retention\\ and\\ nutrient\\-holding\\ capacity\\.",
+   "put": "Humic substances help bind soil particles into more stable aggregates, which supports water retention.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-57-a-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": "mendukung\\ perkembangan\\ akar,\\ kapasitas\\ tukar\\ kation,\\ dan\\ ketersediaan\\ nutrisi",
+   "put": "mendukung perkembangan akar dan ketersediaan nutrisi",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-57-b-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": "menambah\\ kapasitas\\ tukar\\ kation\\ \\(KTK\\)\\ tanah\\ dan\\ mendukung\\ struktur\\ tanah",
+   "put": "mendukung struktur tanah",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-57-c-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": "Bahan\\ humat\\ menambah\\ kapasitas\\ tukar\\ kation,\\ yang\\ mendukung\\ retensi\\ air\\ dan\\ kemampuan\\ tanah\\ menahan\\ nutrisi\\.",
+   "put": "Bahan humat membantu mengikat partikel tanah menjadi agregat yang lebih stabil, yang mendukung retensi air.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-6-a-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-health-tropical-plantations-guide"
+   ],
+   "find": "\\ improves\\ aggregation\\ and\\ aeration,\\ raises\\ cation\\ exchange\\ capacity\\ so\\ the\\ soil\\ holds\\ more\\ nutrients,\\ and\\ helps\\ retain\\ water\\.",
+   "put": " improves aggregation and aeration and helps retain water.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-6-b-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-health-tropical-plantations-guide"
+   ],
+   "find": "It\\ improves\\ structure,\\ raises\\ cation\\ exchange\\ capacity\\ and\\ nutrient\\ availability,\\ retains\\ water,\\ and\\ supports\\ microbes\\.",
+   "put": "It improves structure and nutrient availability, retains water, and supports microbes.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-80-a-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-health-tropical-plantations-guide"
+   ],
+   "find": "\\ mejora\\ la\\ agregación\\ y\\ la\\ aireación,\\ eleva\\ la\\ capacidad\\ de\\ intercambio\\ catiónico\\ para\\ que\\ el\\ suelo\\ retenga\\ más\\ nutrientes\\ y\\ ayuda\\ a\\ retener\\ el\\ agua\\.",
+   "put": " mejora la agregación y la aireación y ayuda a retener el agua.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-80-b-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-health-tropical-plantations-guide"
+   ],
+   "find": "Mejora\\ la\\ estructura,\\ eleva\\ la\\ capacidad\\ de\\ intercambio\\ catiónico\\ y\\ la\\ disponibilidad\\ de\\ nutrientes,\\ retiene\\ agua\\ y\\ apoya\\ a\\ los\\ microorganismos\\.",
+   "put": "Mejora la estructura y la disponibilidad de nutrientes, retiene agua y apoya a los microorganismos.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-5-r-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "<li[^>]*>\\s*<strong>Nutrient availability:</strong>\\s*raises cation exchange capacity[^<]*</li>\\s*",
+   "put": "",
+   "expect_n": 1,
+   "dotall": true
+  },
+  {
+   "id": "cec-5-a-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "soil\\ structure,\\ cation\\ exchange\\ capacity,\\ nutrient\\ availability",
+   "put": "soil structure, nutrient availability",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-5-b-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "It\\ improves\\ structure\\ and\\ aeration,\\ raises\\ cation\\ exchange\\ capacity\\ and\\ nutrient\\ availability,",
+   "put": "It improves structure, aeration and nutrient availability,",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-37-r-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "<li[^>]*>\\s*<strong>Ketersediaan nutrien:</strong>\\s*meningkatkan kapasiti pertukaran kation[^<]*</li>\\s*",
+   "put": "",
+   "expect_n": 1,
+   "dotall": true
+  },
+  {
+   "id": "cec-37-a-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "struktur\\ tanah,\\ kapasiti\\ pertukaran\\ kation,\\ ketersediaan\\ nutrien",
+   "put": "struktur tanah, ketersediaan nutrien",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-37-b-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "Ia\\ memperbaiki\\ struktur\\ dan\\ pengudaraan,\\ meningkatkan\\ kapasiti\\ pertukaran\\ kation\\ dan\\ ketersediaan\\ nutrien,",
+   "put": "Ia memperbaiki struktur, pengudaraan dan ketersediaan nutrien,",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-61-r-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "<li[^>]*>\\s*<strong>Ketersediaan nutrisi:</strong>\\s*meningkatkan kapasitas tukar kation[^<]*</li>\\s*",
+   "put": "",
+   "expect_n": 1,
+   "dotall": true
+  },
+  {
+   "id": "cec-61-a-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "struktur\\ tanah,\\ kapasitas\\ tukar\\ kation,\\ ketersediaan\\ nutrisi",
+   "put": "struktur tanah, ketersediaan nutrisi",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-61-b-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "Ini\\ meningkatkan\\ struktur\\ dan\\ aerasi,\\ meningkatkan\\ kapasitas\\ tukar\\ kation\\ dan\\ ketersediaan\\ nutrisi,",
+   "put": "Ini meningkatkan struktur, aerasi, dan ketersediaan nutrisi,",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-79-r-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "<li[^>]*>\\s*<strong>Disponibilidad de nutrientes:</strong>\\s*eleva la capacidad de intercambio catiónico[^<]*</li>\\s*",
+   "put": "",
+   "expect_n": 1,
+   "dotall": true
+  },
+  {
+   "id": "cec-79-a-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "estructura\\ del\\ suelo,\\ capacidad\\ de\\ intercambio\\ catiónico,\\ disponibilidad\\ de\\ nutrientes",
+   "put": "estructura del suelo, disponibilidad de nutrientes",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-79-b-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "Mejora\\ la\\ estructura\\ y\\ la\\ aireación,\\ eleva\\ la\\ capacidad\\ de\\ intercambio\\ catiónico\\ y\\ la\\ disponibilidad\\ de\\ nutrientes,",
+   "put": "Mejora la estructura, la aireación y la disponibilidad de nutrientes,",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-10-a-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-soil-glossary"
+   ],
+   "find": "\\ Humic\\ substances\\ can\\ help\\ raise\\ effective\\ CEC\\.",
+   "put": "",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-84-a-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-soil-glossary"
+   ],
+   "find": "\\ Las\\ sustancias\\ húmicas\\ pueden\\ ayudar\\ a\\ elevar\\ la\\ CEC\\ efectiva\\.",
+   "put": "",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-34-a-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "biofertilisers-oil-palm-pgpr-malaysia"
+   ],
+   "find": "may\\ support\\ soil\\ structure\\ and\\ cation\\ exchange\\ capacity,\\ as\\ part\\ of",
+   "put": "may support soil structure, as part of",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-55-a-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "biofertilisers-oil-palm-pgpr-malaysia"
+   ],
+   "find": "boleh\\ membantu\\ menyokong\\ struktur\\ tanah\\ dan\\ kapasiti\\ pertukaran\\ kation,\\ sebagai",
+   "put": "boleh membantu menyokong struktur tanah, sebagai",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-75-a-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "biofertilisers-oil-palm-pgpr-malaysia"
+   ],
+   "find": "dapat\\ membantu\\ mendukung\\ struktur\\ tanah\\ dan\\ kapasitas\\ tukar\\ kation,\\ sebagai",
+   "put": "dapat membantu mendukung struktur tanah, sebagai",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-95-a-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "biofertilisers-oil-palm-pgpr-malaysia"
+   ],
+   "find": "puede\\ apoyar\\ la\\ estructura\\ del\\ suelo\\ y\\ la\\ capacidad\\ de\\ intercambio\\ catiónico,\\ como\\ parte",
+   "put": "puede apoyar la estructura del suelo, como parte",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-26-a-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calcium-boron-tropical-fruit-mango-malaysia"
+   ],
+   "find": "\\ applied\\ at\\ pre\\-flowering\\ improves\\ root\\ zone\\ cation\\ exchange\\ capacity,\\ which\\ supports\\ calcium\\ retention\\ and\\ availability\\ in\\ the\\ soil\\ profile\\.",
+   "put": " applied at pre-flowering conditions the root-zone soil alongside the calcium and boron applications.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-50-a-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calcium-boron-tropical-fruit-mango-malaysia"
+   ],
+   "find": "\\ yang\\ diaplikasikan\\ pada\\ pra\\-pembungaan\\ meningkatkan\\ kapasiti\\ pertukaran\\ kation\\ zon\\ akar,\\ yang\\ menyokong\\ pengekalan\\ dan\\ ketersediaan\\ kalsium\\ dalam\\ profil\\ tanah\\.",
+   "put": " yang diaplikasikan pada pra-pembungaan merapikan tanah zon akar bersama aplikasi kalsium dan boron.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-92-a-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calcium-boron-tropical-fruit-mango-malaysia"
+   ],
+   "find": ",\\ aplicado\\ antes\\ de\\ la\\ floración,\\ mejora\\ la\\ capacidad\\ de\\ intercambio\\ catiónico\\ de\\ la\\ zona\\ radicular,\\ lo\\ que\\ favorece\\ la\\ retención\\ y\\ la\\ disponibilidad\\ del\\ calcio\\ en\\ el\\ perfil\\ del\\ suelo\\.",
+   "put": ", aplicado antes de la floración, acondiciona el suelo de la zona radicular junto con las aplicaciones de calcio y boro.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-20-a-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "disease-suppressive-soil-cacao-biological-approach-black-pod"
+   ],
+   "find": "<strong>Nutrient\\ retention:</strong>\\ Humic\\ substances\\ can\\ raise\\ the\\ soil's\\ capacity\\ to\\ hold\\ nutrients\\ \\(CEC\\),\\ and",
+   "put": "<strong>Nutrient availability:</strong> Humic substances can chelate micronutrients and help keep them available to roots, and",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-21-a-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "durian-below-ph-5-acidic-soil-stem-canker-fix"
+   ],
+   "find": "Cover\\ crops\\ and\\ humic\\ substances\\ add\\ organic\\ matter,\\ which\\ raises\\ CEC",
+   "put": "Cover crops add organic matter over time, which raises CEC",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-21-r-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "durian-below-ph-5-acidic-soil-stem-canker-fix"
+   ],
+   "find": "<li[^>]*>\\s*Adding organic carbon, which can raise CEC and buffering capacity\\.\\s*</li>\\s*",
+   "put": "",
+   "expect_n": 1,
+   "dotall": true
+  },
+  {
+   "id": "cec-33-a-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "durian-phytophthora-integrated-soil"
+   ],
+   "find": "may\\ support\\ soil\\ structure\\ and\\ cation\\ exchange\\ capacity\\ as\\ part\\ of\\ this,\\ helping\\ the\\ soil\\ hold\\ nutrients;\\ it\\ is\\ not\\ a\\ disease\\ treatment\\.",
+   "put": "may support soil structure as part of this; it is not a disease treatment.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-54-a-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "durian-phytophthora-integrated-soil"
+   ],
+   "find": "boleh\\ menyokong\\ struktur\\ tanah\\ dan\\ kapasiti\\ pertukaran\\ kation\\ sebagai\\ sebahagian\\ daripada\\ usaha\\ ini,\\ membantu\\ tanah\\ memegang\\ nutrien;\\ ia\\ bukan\\ rawatan\\ penyakit\\.",
+   "put": "boleh menyokong struktur tanah sebagai sebahagian daripada usaha ini; ia bukan rawatan penyakit.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-74-a-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "durian-phytophthora-integrated-soil"
+   ],
+   "find": "dapat\\ mendukung\\ struktur\\ tanah\\ dan\\ kapasitas\\ tukar\\ kation\\ sebagai\\ bagian\\ dari\\ upaya\\ ini,\\ membantu\\ tanah\\ menahan\\ hara;\\ produk\\ ini\\ bukan\\ pengobatan\\ penyakit\\.",
+   "put": "dapat mendukung struktur tanah sebagai bagian dari upaya ini; produk ini bukan pengobatan penyakit.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-94-a-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "durian-phytophthora-integrated-soil"
+   ],
+   "find": "puede\\ apoyar\\ la\\ estructura\\ del\\ suelo\\ y\\ la\\ capacidad\\ de\\ intercambio\\ catiónico\\ como\\ parte\\ de\\ esto,\\ ayudando\\ al\\ suelo\\ a\\ retener\\ nutrientes;\\ no\\ es\\ un\\ tratamiento\\ contra\\ enfermedades\\.",
+   "put": "puede apoyar la estructura del suelo como parte de esto; no es un tratamiento contra enfermedades.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-gm1-a-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "green-manure-rice-nitrogen-hack-not-fertilizer"
+   ],
+   "find": "\\ Humic\\ substances\\ can\\ add\\ to\\ the\\ soil's\\ cation\\ exchange\\ capacity,\\ which\\ may\\ help\\ hold\\ ammonium\\ in\\ the\\ root\\ zone\\.",
+   "put": "",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-69-a-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "green-manure-rice-nitrogen-hack-not-fertilizer"
+   ],
+   "find": "\\ Zat\\ humat\\ dapat\\ menambah\\ kapasitas\\ tukar\\ kation\\ tanah,\\ yang\\ dapat\\ membantu\\ menahan\\ amonium\\ di\\ zona\\ akar\\.",
+   "put": "",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-89-a-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "green-manure-rice-nitrogen-hack-not-fertilizer"
+   ],
+   "find": "\\ Las\\ sustancias\\ húmicas\\ pueden\\ aumentar\\ la\\ capacidad\\ de\\ intercambio\\ catiónico\\ del\\ suelo,\\ lo\\ que\\ puede\\ ayudar\\ a\\ retener\\ el\\ amonio\\ en\\ la\\ zona\\ radicular\\.",
+   "put": "",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-27-a-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "magnesium-deficiency-oil-palm-orange-frond-malaysia"
+   ],
+   "find": "\\ may\\ help\\ applied\\ Mg\\ stay\\ in\\ the\\ root\\ zone\\ for\\ longer,\\ as\\ part\\ of\\ a\\ programme\\ that\\ also\\ builds\\ soil\\ organic\\ matter\\.",
+   "put": " can be used as a soil conditioner alongside a programme that also builds soil organic matter.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-29-a-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "organic-matter-decomposition-tropical-soil-humic-acid-stability-malaysia"
+   ],
+   "find": "it\\ may\\ support\\ cation\\ exchange\\ capacity,\\ nutrient\\ retention,\\ aggregation\\ and\\ water\\ holding\\.",
+   "put": "it may support nutrient retention, aggregation and water holding.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-29-b-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "organic-matter-decomposition-tropical-soil-humic-acid-stability-malaysia"
+   ],
+   "find": "may\\ support\\ CEC,\\ nutrient\\ retention,\\ and\\ water\\ holding\\ capacity\\ over\\ several\\ seasons\\.",
+   "put": "may support nutrient retention and water holding capacity over several seasons.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-52-a-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "organic-matter-decomposition-tropical-soil-humic-acid-stability-malaysia"
+   ],
+   "find": "ia\\ boleh\\ menyokong\\ kapasiti\\ pertukaran\\ kation,\\ pengekalan\\ nutrien,\\ agregasi\\ dan\\ pegangan\\ air\\.",
+   "put": "ia boleh menyokong pengekalan nutrien, agregasi dan pegangan air.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-52-b-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "organic-matter-decomposition-tropical-soil-humic-acid-stability-malaysia"
+   ],
+   "find": "yang\\ boleh\\ menyokong\\ CEC,\\ pengekalan\\ nutrien,\\ dan\\ kapasiti\\ penahanan\\ air\\ sepanjang\\ beberapa\\ musim\\.",
+   "put": "yang boleh menyokong pengekalan nutrien dan kapasiti penahanan air sepanjang beberapa musim.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-23-a-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pineapple-nutrition-management-site-specific-malaysia"
+   ],
+   "find": "\\ applied\\ at\\ bed\\ preparation\\ may\\ help\\ improve\\ cation\\ exchange\\ capacity\\ and\\ water\\ retention,\\ reducing\\ nutrient\\ losses\\ between\\ applications\\ over\\ the\\ long\\ crop\\ cycle\\.",
+   "put": " applied at bed preparation may help improve water retention over the long crop cycle.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-48-a-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pineapple-nutrition-management-site-specific-malaysia"
+   ],
+   "find": "\\ yang\\ digunakan\\ semasa\\ penyediaan\\ batas\\ boleh\\ membantu\\ meningkatkan\\ kapasiti\\ pertukaran\\ kation\\ dan\\ pengekalan\\ air,\\ mengurangkan\\ kehilangan\\ nutrien\\ antara\\ aplikasi\\ sepanjang\\ kitaran\\ tanaman\\ yang\\ panjang\\.",
+   "put": " yang digunakan semasa penyediaan batas boleh membantu meningkatkan pengekalan air sepanjang kitaran tanaman yang panjang.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-71-a-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pineapple-nutrition-management-site-specific-malaysia"
+   ],
+   "find": "\\ yang\\ diaplikasikan\\ saat\\ persiapan\\ bedeng\\ dapat\\ membantu\\ meningkatkan\\ kapasitas\\ tukar\\ kation\\ dan\\ retensi\\ air,\\ mengurangi\\ kehilangan\\ hara\\ antaraplikasi\\ sepanjang\\ siklus\\ tanam\\ yang\\ panjang\\.",
+   "put": " yang diaplikasikan saat persiapan bedeng dapat membantu meningkatkan retensi air sepanjang siklus tanam yang panjang.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-90-a-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pineapple-nutrition-management-site-specific-malaysia"
+   ],
+   "find": ",\\ aplicado\\ durante\\ la\\ preparación\\ de\\ las\\ camas,\\ puede\\ ayudar\\ a\\ mejorar\\ la\\ capacidad\\ de\\ intercambio\\ catiónico\\ y\\ la\\ retención\\ de\\ agua,\\ lo\\ que\\ reduce\\ las\\ pérdidas\\ de\\ nutrientes\\ entre\\ aplicaciones\\ a\\ lo\\ largo\\ del\\ extenso\\ ciclo\\ del\\ cultivo\\.",
+   "put": ", aplicado durante la preparación de las camas, puede ayudar a mejorar la retención de agua a lo largo del extenso ciclo del cultivo.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-32-a-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "potassium-deficiency-oil-palm-smallholder"
+   ],
+   "find": "may\\ support\\ soil\\ structure\\ and\\ cation\\ exchange\\ capacity\\ as\\ part\\ of\\ a\\ balanced\\ programme\\.",
+   "put": "may support soil structure as part of a balanced programme.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-53-a-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "potassium-deficiency-oil-palm-smallholder"
+   ],
+   "find": "boleh\\ menyokong\\ struktur\\ tanah\\ dan\\ kapasiti\\ pertukaran\\ kation\\ sebagai\\ sebahagian\\ daripada\\ program\\ seimbang\\.",
+   "put": "boleh menyokong struktur tanah sebagai sebahagian daripada program seimbang.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-73-a-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "potassium-deficiency-oil-palm-smallholder"
+   ],
+   "find": "dapat\\ mendukung\\ struktur\\ tanah\\ dan\\ kapasitas\\ tukar\\ kation\\ sebagai\\ bagian\\ dari\\ program\\ yang\\ seimbang\\.",
+   "put": "dapat mendukung struktur tanah sebagai bagian dari program yang seimbang.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-93-a-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "potassium-deficiency-oil-palm-smallholder"
+   ],
+   "find": "puede\\ apoyar\\ la\\ estructura\\ del\\ suelo\\ y\\ la\\ capacidad\\ de\\ intercambio\\ catiónico\\ como\\ parte\\ de\\ un\\ programa\\ equilibrado\\.",
+   "put": "puede apoyar la estructura del suelo como parte de un programa equilibrado.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-14-a-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "How\\ much\\ a\\ particular\\ product\\ changes\\ CEC",
+   "put": "Whether a particular product changes CEC",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-44-a-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "Sejauh\\ mana\\ sesuatu\\ produk\\ mengubah\\ CEC",
+   "put": "Sama ada sesuatu produk mengubah CEC",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-24-a-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-ccru-2024-controlled-release-urea-hevea"
+   ],
+   "find": ",\\ a\\ humic\\ acid\\ soil\\ conditioner,\\ is\\ used\\ to\\ support\\ root\\-zone\\ cation\\ exchange\\ capacity,\\ which\\ helps\\ the\\ soil\\ hold\\ more\\ of\\ the\\ applied\\ nitrogen\\ against\\ leaching\\.",
+   "put": ", a humic acid soil conditioner, is used alongside the nitrogen programme.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-49-a-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-ccru-2024-controlled-release-urea-hevea"
+   ],
+   "find": ",\\ perapi\\ tanah\\ asid\\ humik,\\ digunakan\\ untuk\\ menyokong\\ kapasiti\\ pertukaran\\ kation\\ zon\\ akar,\\ yang\\ membantu\\ tanah\\ menahan\\ lebih\\ banyak\\ nitrogen\\ yang\\ digunakan\\ daripada\\ hilang\\ melalui\\ larut\\ lesap\\.",
+   "put": ", perapi tanah asid humik, digunakan bersama program nitrogen.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-72-a-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-ccru-2024-controlled-release-urea-hevea"
+   ],
+   "find": ",\\ pembenah\\ tanah\\ asam\\ humat,\\ digunakan\\ untuk\\ mendukung\\ kapasitas\\ tukar\\ kation\\ zona\\ akar,\\ yang\\ membantu\\ tanah\\ menahan\\ lebih\\ banyak\\ nitrogen\\ yang\\ diaplikasikan\\ agar\\ tidak\\ hilang\\ karena\\ pencucian\\.",
+   "put": ", pembenah tanah asam humat, digunakan bersama program nitrogen.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-91-a-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-ccru-2024-controlled-release-urea-hevea"
+   ],
+   "find": ",\\ un\\ acondicionador\\ de\\ suelo\\ a\\ base\\ de\\ ácido\\ húmico,\\ se\\ utiliza\\ para\\ favorecer\\ la\\ capacidad\\ de\\ intercambio\\ catiónico\\ en\\ la\\ zona\\ radicular,\\ lo\\ que\\ ayuda\\ a\\ que\\ el\\ suelo\\ retenga\\ una\\ mayor\\ parte\\ del\\ nitrógeno\\ aplicado\\ frente\\ a\\ la\\ lixiviación\\.",
+   "put": ", un acondicionador de suelo a base de ácido húmico, se utiliza junto con el programa de nitrógeno.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-19-a-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "stop-tapping-panel-dryness-potassium-recycling-strategy-rubber"
+   ],
+   "find": "\\ by\\ adding\\ exchange\\ sites\\ \\(cation\\ exchange\\ capacity,\\ CEC\\),\\ which\\ can\\ reduce\\ leaching\\ losses\\.",
+   "put": ", although this has not been tested for potassium in rubber.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-19-r-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "stop-tapping-panel-dryness-potassium-recycling-strategy-rubber"
+   ],
+   "find": "<li[^>]*>support CEC in sandy topsoils over time</li>\\s*<li[^>]*>help reduce K leaching by improving the soil's holding capacity</li>\\s*",
+   "put": "",
+   "expect_n": 1,
+   "dotall": true
+  },
+  {
+   "id": "cec-47-a-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "stop-tapping-panel-dryness-potassium-recycling-strategy-rubber"
+   ],
+   "find": "\\ dengan\\ menambah\\ tapak\\ pertukaran\\ \\(kapasiti\\ pertukaran\\ kation,\\ CEC\\),\\ yang\\ boleh\\ mengurangkan\\ kehilangan\\ akibat\\ larut\\ lesap\\.",
+   "put": ", walaupun perkara ini belum diuji bagi kalium dalam getah.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-47-r-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "stop-tapping-panel-dryness-potassium-recycling-strategy-rubber"
+   ],
+   "find": "<li[^>]*>menyokong CEC di tanah atas berpasir dari masa ke masa</li>\\s*<li[^>]*>membantu mengurangkan larut lesap K dengan memperbaiki keupayaan tanah memegang nutrien</li>\\s*",
+   "put": "",
+   "expect_n": 1,
+   "dotall": true
+  },
+  {
+   "id": "cec-68-a-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "stop-tapping-panel-dryness-potassium-recycling-strategy-rubber"
+   ],
+   "find": "\\ dengan\\ menambah\\ tapak\\ pertukaran\\ \\(kapasitas\\ tukar\\ kation,\\ KTK\\),\\ yang\\ dapat\\ mengurangi\\ kehilangan\\ akibat\\ pencucian\\.",
+   "put": ", meskipun hal ini belum diuji untuk kalium pada karet.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-68-r-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "stop-tapping-panel-dryness-potassium-recycling-strategy-rubber"
+   ],
+   "find": "<li[^>]*>mendukung KTK di lapisan atas tanah berpasir seiring waktu</li>\\s*<li[^>]*>membantu mengurangi pencucian K dengan memperbaiki kemampuan tanah menahan hara</li>\\s*",
+   "put": "",
+   "expect_n": 1,
+   "dotall": true
+  },
+  {
+   "id": "cec-22-a-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "sugarcane-acidic-soil-combination-treatments-yields-philippines"
+   ],
+   "find": "can\\ add\\ to\\ cation\\ exchange\\ capacity,\\ help\\ retain\\ nutrients\\ and\\ bind\\ some\\ aluminium;",
+   "put": "can bind some aluminium;",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-70-a-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "sugarcane-acidic-soil-combination-treatments-yields-philippines"
+   ],
+   "find": "dapat\\ menambah\\ kapasitas\\ tukar\\ kation,\\ membantu\\ menahan\\ hara,\\ dan\\ mengikat\\ sebagian\\ aluminium;",
+   "put": "dapat mengikat sebagian aluminium;",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-88-a-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "sugarcane-acidic-soil-combination-treatments-yields-philippines"
+   ],
+   "find": "puede\\ aumentar\\ la\\ capacidad\\ de\\ intercambio\\ catiónico,\\ ayudar\\ a\\ retener\\ nutrientes\\ y\\ fijar\\ parte\\ del\\ aluminio;",
+   "put": "puede fijar parte del aluminio;",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-13-a-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "organic-vs-chemical-fertilizers-research-based-guide-chemiseed"
+   ],
+   "find": "May\\ support\\ cation\\ exchange\\ capacity\\ and\\ nutrient\\ availability",
+   "put": "May support nutrient availability",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-43-a-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "organic-vs-chemical-fertilizers-research-based-guide-chemiseed"
+   ],
+   "find": "Boleh\\ menyokong\\ kapasiti\\ pertukaran\\ kation\\ dan\\ ketersediaan\\ nutrien",
+   "put": "Boleh menyokong ketersediaan nutrien",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-66-a-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "organic-vs-chemical-fertilizers-research-based-guide-chemiseed"
+   ],
+   "find": "Dapat\\ mendukung\\ kapasitas\\ tukar\\ kation\\ dan\\ ketersediaan\\ nutrisi",
+   "put": "Dapat mendukung ketersediaan nutrisi",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-86-a-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "organic-vs-chemical-fertilizers-research-based-guide-chemiseed"
+   ],
+   "find": "Puede\\ favorecer\\ la\\ capacidad\\ de\\ intercambio\\ catiónico\\ y\\ la\\ disponibilidad\\ de\\ nutrientes",
+   "put": "Puede favorecer la disponibilidad de nutrientes",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-b0-a-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-distributor-borneo"
+   ],
+   "find": "It\\ is\\ used\\ to\\ improve\\ soil\\ structure,\\ cation\\ exchange\\ capacity,\\ nutrient\\ retention\\ and\\ microbial\\ activity",
+   "put": "It is used to support soil structure, nutrient retention and microbial activity",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-b0-b-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-distributor-borneo"
+   ],
+   "find": "It\\ improves\\ soil\\ structure\\ and\\ cation\\ exchange\\ capacity\\ so\\ that\\ the\\ fertiliser\\ already\\ being\\ applied\\ is\\ held\\ in\\ the\\ root\\ zone\\ rather\\ than\\ leaching\\ away\\.",
+   "put": "It supports soil structure and nutrient retention, helping more of the fertiliser already being applied stay in the root zone rather than leach away.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-b0-a-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-distributor-borneo"
+   ],
+   "find": "Ia\\ digunakan\\ untuk\\ memperbaiki\\ struktur\\ tanah,\\ kapasiti\\ pertukaran\\ kation,\\ pengekalan\\ nutrien\\ dan\\ aktiviti\\ mikrob",
+   "put": "Ia digunakan untuk menyokong struktur tanah, pengekalan nutrien dan aktiviti mikrob",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-b0-b-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-distributor-borneo"
+   ],
+   "find": "Ia\\ memperbaiki\\ struktur\\ tanah\\ dan\\ kapasiti\\ pertukaran\\ kation\\ supaya\\ baja\\ yang\\ sedang\\ diaplikasikan\\ ditahan\\ di\\ zon\\ akar\\ dan\\ bukannya\\ hilang\\ melalui\\ larut\\ lesap\\.",
+   "put": "Ia menyokong struktur tanah dan pengekalan nutrien, membantu lebih banyak baja yang sedang diaplikasikan kekal di zon akar dan bukannya hilang melalui larut lesap.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-b0-a-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-distributor-borneo"
+   ],
+   "find": "Produk\\ ini\\ digunakan\\ untuk\\ memperbaiki\\ struktur\\ tanah,\\ kapasitas\\ tukar\\ kation,\\ retensi\\ nutrisi,\\ dan\\ aktivitas\\ mikroba",
+   "put": "Produk ini digunakan untuk mendukung struktur tanah, retensi nutrisi, dan aktivitas mikroba",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-b0-b-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-distributor-borneo"
+   ],
+   "find": "Produk\\ ini\\ memperbaiki\\ struktur\\ tanah\\ dan\\ kapasitas\\ tukar\\ kation\\ sehingga\\ pupuk\\ yang\\ sedang\\ diaplikasikan\\ tertahan\\ di\\ zona\\ akar\\ dan\\ tidak\\ hilang\\ tercuci\\.",
+   "put": "Produk ini mendukung struktur tanah dan retensi nutrisi, membantu lebih banyak pupuk yang sedang diaplikasikan tetap berada di zona akar dan tidak hilang tercuci.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-b0-a-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-distributor-borneo"
+   ],
+   "find": "Se\\ utiliza\\ para\\ mejorar\\ la\\ estructura\\ del\\ suelo,\\ la\\ capacidad\\ de\\ intercambio\\ catiónico,\\ la\\ retención\\ de\\ nutrientes\\ y\\ la\\ actividad\\ microbiana",
+   "put": "Se utiliza para favorecer la estructura del suelo, la retención de nutrientes y la actividad microbiana",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-b0-b-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-distributor-borneo"
+   ],
+   "find": "Mejora\\ la\\ estructura\\ del\\ suelo\\ y\\ la\\ capacidad\\ de\\ intercambio\\ catiónico\\ para\\ que\\ el\\ fertilizante\\ que\\ ya\\ se\\ aplica\\ se\\ retenga\\ en\\ la\\ zona\\ radicular\\ en\\ lugar\\ de\\ perderse\\ por\\ lixiviación\\.",
+   "put": "Favorece la estructura del suelo y la retención de nutrientes, lo que ayuda a que una mayor parte del fertilizante que ya se aplica permanezca en la zona radicular en lugar de perderse por lixiviación.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-c2-a-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "support\\ soil\\ structure,\\ cation\\ exchange,\\ and\\ nutrient\\ uptake",
+   "put": "support soil structure and nutrient uptake",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-c2-a-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "menyokong\\ struktur\\ tanah,\\ pertukaran\\ kation\\ dan\\ pengambilan\\ nutrien",
+   "put": "menyokong struktur tanah dan pengambilan nutrien",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-c2-a-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "mendukung\\ struktur\\ tanah,\\ pertukaran\\ kation,\\ dan\\ penyerapan\\ nutrisi",
+   "put": "mendukung struktur tanah dan penyerapan nutrisi",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-c2-a-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "favorecer\\ la\\ estructura\\ del\\ suelo,\\ el\\ intercambio\\ catiónico\\ y\\ la\\ absorción\\ de\\ nutrientes",
+   "put": "favorecer la estructura del suelo y la absorción de nutrientes",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-t3-a-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "by\\ adding\\ legume\\ cover\\ crops,\\ compost,\\ or\\ a\\ soil\\ conditioner\\ such\\ as\\ SoilBoost\\ EA\\.",
+   "put": "by adding legume cover crops or compost; a soil conditioner such as SoilBoost EA can be used alongside them.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-t3-a-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "dengan\\ menambah\\ tanaman\\ penutup\\ tanah\\ kekacang,\\ kompos,\\ atau\\ perapi\\ tanah\\ seperti\\ SoilBoost\\ EA\\.",
+   "put": "dengan menambah tanaman penutup tanah kekacang atau kompos; perapi tanah seperti SoilBoost EA boleh digunakan bersamanya.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-t3-a-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "dengan\\ menambahkan\\ tanaman\\ penutup\\ tanah\\ legum,\\ kompos,\\ atau\\ pembenah\\ tanah\\ seperti\\ SoilBoost\\ EA\\.",
+   "put": "dengan menambahkan tanaman penutup tanah legum atau kompos; pembenah tanah seperti SoilBoost EA dapat digunakan bersamanya.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-t3-a-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "incorporando\\ leguminosas\\ de\\ cobertura,\\ compost\\ o\\ un\\ acondicionador\\ de\\ suelo\\ como\\ SoilBoost\\ EA\\.",
+   "put": "incorporando leguminosas de cobertura o compost; un acondicionador de suelo como SoilBoost EA puede usarse junto con ellos.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-gm1-a-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "green-manure-rice-nitrogen-hack-not-fertilizer"
+   ],
+   "find": "\\ Bahan\\ humik\\ boleh\\ menambah\\ kapasiti\\ pertukaran\\ kation\\ tanah,\\ yang\\ mungkin\\ membantu\\ menahan\\ ammonium\\ di\\ zon\\ akar\\.",
+   "put": "",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-m17-a-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "humic-acid-tropical-acid-soils-meta-analysis"
+   ],
+   "find": "better\\ aggregate\\ structure,\\ higher\\ cation\\ exchange\\ capacity\\ and\\ better\\ retention\\ of\\ applied\\ nutrients",
+   "put": "better aggregate structure and better retention of applied nutrients",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-m17-a-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "humic-acid-tropical-acid-soils-meta-analysis"
+   ],
+   "find": "struktur\\ agregat\\ yang\\ lebih\\ baik,\\ kapasiti\\ pertukaran\\ kation\\ yang\\ lebih\\ tinggi\\ dan\\ pengekalan\\ nutrien\\ baja\\ yang\\ lebih\\ baik",
+   "put": "struktur agregat yang lebih baik dan pengekalan nutrien baja yang lebih baik",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-m17-a-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "humic-acid-tropical-acid-soils-meta-analysis"
+   ],
+   "find": "struktur\\ agregat\\ yang\\ lebih\\ baik,\\ kapasitas\\ tukar\\ kation\\ yang\\ lebih\\ tinggi,\\ dan\\ retensi\\ hara\\ pupuk\\ yang\\ lebih\\ baik",
+   "put": "struktur agregat yang lebih baik dan retensi hara pupuk yang lebih baik",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-m17-a-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "humic-acid-tropical-acid-soils-meta-analysis"
+   ],
+   "find": "una\\ mejor\\ estructura\\ de\\ agregados,\\ una\\ mayor\\ capacidad\\ de\\ intercambio\\ catiónico\\ y\\ una\\ mejor\\ retención\\ de\\ los\\ nutrientes\\ aplicados",
+   "put": "una mejor estructura de agregados y una mejor retención de los nutrientes aplicados",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-1-a-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": "menyokong\\ perkembangan\\ akar,\\ kapasiti\\ pertukaran\\ kation\\ dan\\ ketersediaan\\ nutrien",
+   "put": "menyokong perkembangan akar dan ketersediaan nutrien",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-1-b-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": "menambah\\ kapasiti\\ pertukaran\\ kation\\ \\(CEC\\)\\ tanah\\ dan\\ menyokong\\ struktur\\ tanah",
+   "put": "menyokong struktur tanah",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-1-c-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": "Bahan\\ humik\\ menambah\\ kapasiti\\ pertukaran\\ kation,\\ yang\\ menyokong\\ pengekalan\\ air\\ dan\\ keupayaan\\ tanah\\ memegang\\ nutrien\\.",
+   "put": "Bahan humik membantu mengikat zarah tanah menjadi agregat yang lebih stabil, yang menyokong pengekalan air.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-1-a-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": "apoyan\\ el\\ desarrollo\\ de\\ las\\ raíces,\\ la\\ capacidad\\ de\\ intercambio\\ catiónico\\ y\\ la\\ disponibilidad\\ de\\ nutrientes",
+   "put": "apoyan el desarrollo de las raíces y la disponibilidad de nutrientes",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-1-b-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": "aportan\\ capacidad\\ de\\ intercambio\\ catiónico\\ \\(CIC\\)\\ al\\ suelo\\ y\\ apoyan\\ la\\ estructura\\ del\\ suelo",
+   "put": "apoyan la estructura del suelo",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-1-c-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": "Las\\ sustancias\\ húmicas\\ aportan\\ capacidad\\ de\\ intercambio\\ catiónico,\\ lo\\ que\\ apoya\\ la\\ retención\\ de\\ agua\\ y\\ la\\ capacidad\\ de\\ retener\\ nutrientes\\.",
+   "put": "Las sustancias húmicas ayudan a unir las partículas del suelo en agregados más estables, lo que apoya la retención de agua.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-2-r-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer-difference"
+   ],
+   "find": "<div class=\"cs-rec-card\">\\s*<h4>Meningkatkan kapasiti pertukaran kation</h4>\\s*<p>Asid humik meningkatkan KTK tanah,[^<]*</p>\\s*</div>\\s*",
+   "put": "",
+   "expect_n": 1,
+   "dotall": true
+  },
+  {
+   "id": "cec-2-a-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer-difference"
+   ],
+   "find": "Meningkatkan\\ KTK,\\ pengekalan\\ air,\\ aktiviti\\ mikrob,\\ struktur\\ tanah",
+   "put": "Menyokong pengekalan air, aktiviti mikrob dan struktur tanah",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-2-b-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer-difference"
+   ],
+   "find": "Peningkatan\\ dalam\\ KTK\\ tanah,\\ pengekalan\\ nutrien,\\ dan\\ aktiviti\\ mikrob\\ berkembang",
+   "put": "Peningkatan dalam struktur tanah, pengekalan nutrien, dan aktiviti mikrob berkembang",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-6-a-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-health-tropical-plantations-guide"
+   ],
+   "find": "meningkatkan\\ pengagregatan\\ dan\\ pengudaraan,\\ meningkatkan\\ kapasiti\\ pertukaran\\ kation\\ supaya\\ tanah\\ menyimpan\\ lebih\\ banyak\\ nutrien,\\ dan\\ membantu\\ mengekalkan\\ air\\.",
+   "put": "meningkatkan pengagregatan dan pengudaraan serta membantu mengekalkan air.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-6-b-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-health-tropical-plantations-guide"
+   ],
+   "find": "Ia\\ memperbaiki\\ struktur,\\ meningkatkan\\ kapasiti\\ pertukaran\\ kation\\ dan\\ ketersediaan\\ nutrien,\\ mengekalkan\\ air,\\ dan\\ menyokong\\ mikrob\\.",
+   "put": "Ia memperbaiki struktur dan ketersediaan nutrien, mengekalkan air, dan menyokong mikrob.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-6-a-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-health-tropical-plantations-guide"
+   ],
+   "find": "meningkatkan\\ agregasi\\ dan\\ aerasi,\\ meningkatkan\\ kapasitas\\ pertukaran\\ kation\\ sehingga\\ tanah\\ menahan\\ lebih\\ banyak\\ nutrisi,\\ dan\\ membantu\\ menahan\\ air\\.",
+   "put": "meningkatkan agregasi dan aerasi serta membantu menahan air.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-6-b-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-health-tropical-plantations-guide"
+   ],
+   "find": "Asam\\ humat\\ meningkatkan\\ struktur,\\ meningkatkan\\ kapasitas\\ pertukaran\\ kation\\ dan\\ ketersediaan\\ nutrisi,\\ menahan\\ air,\\ dan\\ mendukung\\ mikroba\\.",
+   "put": "Asam humat meningkatkan struktur dan ketersediaan nutrisi, menahan air, dan mendukung mikroba.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-10-a-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-soil-glossary"
+   ],
+   "find": "\\ Bahan\\ humik\\ boleh\\ membantu\\ meningkatkan\\ KPK\\ efektif\\.",
+   "put": "",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-10-a-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-soil-glossary"
+   ],
+   "find": "\\ Bahan\\ humat\\ dapat\\ membantu\\ meningkatkan\\ KTK\\ efektif\\.",
+   "put": "",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-a2-m-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-replanting-soil-structure-cec-whc"
+   ],
+   "find": "work\\ on\\ a\\ direct\\ mechanism:\\ humic\\ molecules\\ hold\\ nutrient\\ cations\\ and\\ help\\ the\\ soil\\ retain\\ water\\.",
+   "put": "contain humic molecules that bind nutrient cations, but published results on whether such products raise a field soil's CEC at normal rates are mixed, so we make no CEC claim for SoilBoost EA.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-a2-c-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-replanting-soil-structure-cec-whc"
+   ],
+   "find": "\\ Coupled\\ with\\ humic\\ acid,\\ it\\ supports\\ the\\ rebuilding\\ of\\ CEC\\ in\\ the\\ hole\\.",
+   "put": "",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-a2-m-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-replanting-soil-structure-cec-whc"
+   ],
+   "find": "berfungsi\\ berdasarkan\\ mekanisme\\ langsung:\\ molekul\\ humik\\ memegang\\ kation\\ nutrien\\ dan\\ membantu\\ tanah\\ menyimpan\\ air\\.",
+   "put": "mengandungi molekul humik yang mengikat kation nutrien, tetapi hasil kajian yang diterbitkan tentang sama ada produk sebegini meningkatkan CEC tanah ladang pada kadar biasa adalah bercampur-campur, jadi kami tidak membuat tuntutan CEC bagi SoilBoost EA.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-a2-c-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-replanting-soil-structure-cec-whc"
+   ],
+   "find": "\\ Digabungkan\\ dengan\\ asid\\ humik,\\ ia\\ menyokong\\ pembinaan\\ semula\\ CEC\\ dalam\\ lubang\\.",
+   "put": "",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-a2-m-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-replanting-soil-structure-cec-whc"
+   ],
+   "find": "bekerja\\ pada\\ mekanisme\\ langsung:\\ molekul\\ humat\\ menahan\\ kation\\ nutrisi\\ dan\\ membantu\\ tanah\\ menyimpan\\ air\\.",
+   "put": "mengandung molekul humat yang mengikat kation nutrisi, tetapi hasil penelitian yang dipublikasikan tentang apakah produk semacam ini menaikkan KTK tanah lapangan pada dosis normal masih beragam, sehingga kami tidak membuat klaim KTK untuk SoilBoost EA.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-a2-c-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-replanting-soil-structure-cec-whc"
+   ],
+   "find": "\\ Ditambah\\ dengan\\ asam\\ humat,\\ produk\\ ini\\ mendukung\\ pembangunan\\ kembali\\ KTK\\ di\\ lubang\\ tanam\\.",
+   "put": "",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-a2-m-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-replanting-soil-structure-cec-whc"
+   ],
+   "find": "actúan\\ mediante\\ un\\ mecanismo\\ directo:\\ las\\ moléculas\\ húmicas\\ retienen\\ cationes\\ nutrientes\\ y\\ ayudan\\ al\\ suelo\\ a\\ retener\\ agua\\.",
+   "put": "contienen moléculas húmicas que fijan cationes nutrientes, pero los resultados publicados sobre si estos productos elevan la CIC de un suelo de campo a dosis normales son dispares, por lo que no afirmamos ninguna mejora de la CIC para SoilBoost EA.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-a2-c-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-replanting-soil-structure-cec-whc"
+   ],
+   "find": "\\ Combinado\\ con\\ ácido\\ húmico,\\ apoya\\ la\\ reconstrucción\\ de\\ la\\ CIC\\ en\\ el\\ hoyo\\.",
+   "put": "",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-20-a-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "disease-suppressive-soil-cacao-biological-approach-black-pod"
+   ],
+   "find": "<strong>Pengekalan\\ nutrien:</strong>\\ Bahan\\ humik\\ boleh\\ meningkatkan\\ keupayaan\\ tanah\\ memegang\\ nutrien\\ \\(KPK\\),\\ dan",
+   "put": "<strong>Ketersediaan nutrien:</strong> Bahan humik boleh mengkelat mikronutrien dan membantu memastikannya tersedia kepada akar, dan",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-20-a-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "disease-suppressive-soil-cacao-biological-approach-black-pod"
+   ],
+   "find": "<strong>Retensi\\ hara:</strong>\\ Bahan\\ humat\\ dapat\\ meningkatkan\\ kemampuan\\ tanah\\ menahan\\ hara\\ \\(KTK\\),\\ dan",
+   "put": "<strong>Ketersediaan hara:</strong> Bahan humat dapat mengkhelat unsur hara mikro dan membantu menjaganya tetap tersedia bagi akar, dan",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-20-a-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "disease-suppressive-soil-cacao-biological-approach-black-pod"
+   ],
+   "find": "<strong>Retención\\ de\\ nutrientes:</strong>\\ Las\\ sustancias\\ húmicas\\ pueden\\ aumentar\\ la\\ capacidad\\ del\\ suelo\\ para\\ retener\\ nutrientes\\ \\(CIC\\),\\ y",
+   "put": "<strong>Disponibilidad de nutrientes:</strong> Las sustancias húmicas pueden quelar micronutrientes y ayudar a mantenerlos disponibles para las raíces, y",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-21-a-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "durian-below-ph-5-acidic-soil-stem-canker-fix"
+   ],
+   "find": "Tanaman\\ penutup\\ bumi\\ dan\\ bahan\\ humik\\ menambah\\ bahan\\ organik,\\ yang\\ meningkatkan\\ KPK",
+   "put": "Tanaman penutup bumi menambah bahan organik dari semasa ke semasa, yang meningkatkan KPK",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-21-r-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "durian-below-ph-5-acidic-soil-stem-canker-fix"
+   ],
+   "find": "<li[^>]*>\\s*Menambah karbon organik, yang boleh meningkatkan KPK dan kapasiti penimbalan\\.\\s*</li>\\s*",
+   "put": "",
+   "expect_n": 1,
+   "dotall": true
+  },
+  {
+   "id": "cec-21-a-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "durian-below-ph-5-acidic-soil-stem-canker-fix"
+   ],
+   "find": "Tanaman\\ penutup\\ tanah\\ dan\\ bahan\\ humat\\ menambah\\ bahan\\ organik,\\ yang\\ meningkatkan\\ KTK",
+   "put": "Tanaman penutup tanah menambah bahan organik dari waktu ke waktu, yang meningkatkan KTK",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-21-r-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "durian-below-ph-5-acidic-soil-stem-canker-fix"
+   ],
+   "find": "<li[^>]*>\\s*Menambahkan karbon organik, yang dapat meningkatkan KTK dan kapasitas penyangga\\.\\s*</li>\\s*",
+   "put": "",
+   "expect_n": 1,
+   "dotall": true
+  },
+  {
+   "id": "cec-21-a-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "durian-below-ph-5-acidic-soil-stem-canker-fix"
+   ],
+   "find": "Los\\ cultivos\\ de\\ cobertura\\ y\\ las\\ sustancias\\ húmicas\\ aportan\\ materia\\ orgánica,\\ que\\ eleva\\ la\\ CIC",
+   "put": "Los cultivos de cobertura aportan materia orgánica con el tiempo, que eleva la CIC",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-21-r-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "durian-below-ph-5-acidic-soil-stem-canker-fix"
+   ],
+   "find": "<li[^>]*>\\s*Aportar carbono orgánico, lo que puede elevar la CIC y la capacidad amortiguadora\\.\\s*</li>\\s*",
+   "put": "",
+   "expect_n": 1,
+   "dotall": true
+  },
+  {
+   "id": "cec-22-a-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "sugarcane-acidic-soil-combination-treatments-yields-philippines"
+   ],
+   "find": "boleh\\ menambah\\ kapasiti\\ pertukaran\\ kation,\\ membantu\\ mengekalkan\\ nutrien\\ dan\\ mengikat\\ sebahagian\\ aluminium;",
+   "put": "boleh mengikat sebahagian aluminium;",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-27-a-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "magnesium-deficiency-oil-palm-orange-frond-malaysia"
+   ],
+   "find": "\\ boleh\\ membantu\\ Mg\\ yang\\ dibaja\\ kekal\\ lebih\\ lama\\ di\\ zon\\ akar,\\ sebagai\\ sebahagian\\ daripada\\ program\\ yang\\ turut\\ membina\\ bahan\\ organik\\ tanah\\.",
+   "put": " boleh digunakan sebagai perapi tanah bersama program yang turut membina bahan organik tanah.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-27-a-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "magnesium-deficiency-oil-palm-orange-frond-malaysia"
+   ],
+   "find": "\\ dapat\\ membantu\\ Mg\\ yang\\ diberikan\\ bertahan\\ lebih\\ lama\\ di\\ zona\\ akar,\\ sebagai\\ bagian\\ dari\\ program\\ yang\\ juga\\ membangun\\ bahan\\ organik\\ tanah\\.",
+   "put": " dapat digunakan sebagai pembenah tanah bersama program yang juga membangun bahan organik tanah.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-27-a-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "magnesium-deficiency-oil-palm-orange-frond-malaysia"
+   ],
+   "find": "\\ puede\\ ayudar\\ a\\ que\\ el\\ Mg\\ aplicado\\ permanezca\\ más\\ tiempo\\ en\\ la\\ zona\\ radicular,\\ como\\ parte\\ de\\ un\\ programa\\ que\\ también\\ aumente\\ la\\ materia\\ orgánica\\ del\\ suelo\\.",
+   "put": " puede usarse como mejorador de suelo junto con un programa que también aumente la materia orgánica del suelo.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-14-a-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "Seberapa\\ besar\\ suatu\\ produk\\ mengubah\\ KTK",
+   "put": "Apakah suatu produk mengubah KTK",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-14-a-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "Cuánto\\ cambia\\ un\\ producto\\ concreto\\ la\\ CIC",
+   "put": "Si un producto concreto cambia la CIC",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-a1-f-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "humic-acid-cec-light-soils-malaysia"
+   ],
+   "find": "Field\\ data\\ on\\ how\\ much\\ a\\ given\\ humic\\ product\\ raises\\ CEC",
+   "put": "Field data on whether a given humic product raises CEC",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-a1-f-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "humic-acid-cec-light-soils-malaysia"
+   ],
+   "find": "Data\\ lapangan\\ tentang\\ sejauh\\ mana\\ sesuatu\\ produk\\ humik\\ meningkatkan\\ KPK",
+   "put": "Data lapangan tentang sama ada sesuatu produk humik meningkatkan KPK",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-a1-f-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "humic-acid-cec-light-soils-malaysia"
+   ],
+   "find": "Data\\ lapangan\\ tentang\\ seberapa\\ besar\\ suatu\\ produk\\ humat\\ menaikkan\\ KTK",
+   "put": "Data lapangan tentang apakah suatu produk humat menaikkan KTK",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-a1-f-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "humic-acid-cec-light-soils-malaysia"
+   ],
+   "find": "Los\\ datos\\ de\\ campo\\ sobre\\ cuánto\\ eleva\\ la\\ CIC\\ un\\ producto\\ húmico\\ determinado",
+   "put": "Los datos de campo sobre si un producto húmico determinado eleva la CIC",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-26-a-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calcium-boron-tropical-fruit-mango-malaysia"
+   ],
+   "find": "\\ yang\\ diaplikasikan\\ sebelum\\ pembungaan\\ meningkatkan\\ kapasitas\\ pertukaran\\ kation\\ zona\\ akar,\\ yang\\ mendukung\\ retensi\\ dan\\ ketersediaan\\ kalsium\\ di\\ profil\\ tanah\\.",
+   "put": " yang diaplikasikan sebelum pembungaan mengondisikan tanah di zona akar bersamaan dengan aplikasi kalsium dan boron.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-29-a-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "organic-matter-decomposition-tropical-soil-humic-acid-stability-malaysia"
+   ],
+   "find": "dapat\\ mendukung\\ kapasitas\\ tukar\\ kation,\\ retensi\\ nutrisi,\\ agregasi,\\ dan\\ daya\\ menahan\\ air\\.",
+   "put": "dapat mendukung retensi nutrisi, agregasi, dan daya menahan air.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-29-b-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "organic-matter-decomposition-tropical-soil-humic-acid-stability-malaysia"
+   ],
+   "find": "yang\\ dapat\\ mendukung\\ KTK,\\ retensi\\ nutrisi,\\ dan\\ kapasitas\\ menahan\\ air\\ selama\\ beberapa\\ musim\\.",
+   "put": "yang dapat mendukung retensi nutrisi dan kapasitas menahan air selama beberapa musim.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-29-a-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "organic-matter-decomposition-tropical-soil-humic-acid-stability-malaysia"
+   ],
+   "find": "puede\\ favorecer\\ la\\ capacidad\\ de\\ intercambio\\ catiónico,\\ la\\ retención\\ de\\ nutrientes,\\ la\\ agregación\\ y\\ la\\ retención\\ de\\ agua\\.",
+   "put": "puede favorecer la retención de nutrientes, la agregación y la retención de agua.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-29-b-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "organic-matter-decomposition-tropical-soil-humic-acid-stability-malaysia"
+   ],
+   "find": "que\\ puede\\ favorecer\\ la\\ CIC,\\ la\\ retención\\ de\\ nutrientes\\ y\\ la\\ capacidad\\ de\\ retención\\ de\\ agua\\ a\\ lo\\ largo\\ de\\ varias\\ temporadas\\.",
+   "put": "que puede favorecer la retención de nutrientes y la capacidad de retención de agua a lo largo de varias temporadas.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-3-r-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "<tr>\\s*<td><strong>Mejora de la CIC</strong></td>\\s*<td>[^<]*</td>\\s*<td>Directa: el ácido húmico aumenta la CIC por unidad aplicada</td>\\s*<td>[^<]*</td>\\s*</tr>\\s*",
+   "put": "",
+   "expect_n": 1,
+   "dotall": true
+  },
+  {
+   "id": "cec-3-a-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "El\\ ácido\\ húmico\\ concentrado\\ mejora\\ la\\ eficiencia\\ en\\ el\\ uso\\ de\\ nutrientes\\ y\\ la\\ CIC\\ con\\ dosis\\ de\\ aplicación\\ mucho\\ menores\\.",
+   "put": "El ácido húmico concentrado mejora la eficiencia en el uso de nutrientes con dosis de aplicación mucho menores.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-3-b-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "SoilBoost\\ EA\\ mejora\\ la\\ CIC\\ y\\ quela\\ micronutrientes",
+   "put": "SoilBoost EA quela micronutrientes",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-3-c-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "SoilBoost\\ EA\\ aporta\\ una\\ mejora\\ concentrada\\ de\\ la\\ CIC\\ y\\ la\\ quelación\\ de\\ nutrientes\\.",
+   "put": "SoilBoost EA aporta ácido húmico concentrado para la quelación de nutrientes.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-3-d-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "un\\ mejorador\\ de\\ suelo\\ concentrado\\ que\\ mejora\\ la\\ CIC\\ y\\ la\\ eficiencia\\ de\\ los\\ nutrientes\\ con\\ dosis\\ de\\ aplicación\\ bajas\\.",
+   "put": "un mejorador de suelo concentrado que favorece la eficiencia de los nutrientes con dosis de aplicación bajas.",
+   "expect_n": 1
+  },
+  {
+   "id": "cec-19-a-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "stop-tapping-panel-dryness-potassium-recycling-strategy-rubber"
+   ],
+   "find": "\\ al\\ añadir\\ sitios\\ de\\ intercambio\\ \\(capacidad\\ de\\ intercambio\\ catiónico,\\ CIC\\),\\ lo\\ que\\ puede\\ reducir\\ las\\ pérdidas\\ por\\ lixiviación\\.",
+   "put": ", aunque esto no se ha probado para el potasio en el caucho.",
+   "expect_n": 2
+  },
+  {
+   "id": "cec-19-r-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "stop-tapping-panel-dryness-potassium-recycling-strategy-rubber"
+   ],
+   "find": "<li[^>]*>favorecer la CIC en capas superficiales arenosas con el tiempo</li>\\s*<li[^>]*>ayudar a reducir la lixiviación de K al mejorar la capacidad de retención del suelo</li>\\s*",
+   "put": "",
+   "expect_n": 1,
+   "dotall": true
+  },
+  {
+   "id": "cec-m-p1-li-en",
+   "locale": "en",
+   "types": [
+    "product"
+   ],
+   "find": "<li>\\s*<strong>CEC enhancement</strong>,[^<]*</li>\\s*",
+   "put": "",
+   "handles": [
+    "soilboost-ea-1kg"
+   ],
+   "dotall": true
+  },
+  {
+   "id": "cec-m-p1-li-ms",
+   "locale": "ms",
+   "types": [
+    "product"
+   ],
+   "find": "<li>\\s*<strong>Peningkatan KPK</strong>,[^<]*</li>\\s*",
+   "put": "",
+   "handles": [
+    "soilboost-ea-1kg"
+   ],
+   "dotall": true
+  },
+  {
+   "id": "cec-m-p1-li-id",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "find": "<li>\\s*<strong>Peningkatan KTK</strong>,[^<]*</li>\\s*",
+   "put": "",
+   "handles": [
+    "soilboost-ea-1kg"
+   ],
+   "dotall": true
+  },
+  {
+   "id": "cec-m-p1-li-es",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "find": "<li>\\s*<strong>Aumento de la CIC</strong>:[^<]*</li>\\s*",
+   "put": "",
+   "handles": [
+    "soilboost-ea-1kg"
+   ],
+   "dotall": true
+  },
+  {
+   "id": "cec-m-a1-t-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "find": "Tanah\\ berpasir\\ anda\\ membocorkan\\ baja:\\ bagaimana\\ asid\\ humik\\ membaiki\\ CEC",
+   "put": "Tanah berpasir anda membocorkan baja: maksud CEC rendah dan apa yang perlu dilakukan",
+   "handles": [
+    "humic-acid-cec-light-soils-malaysia"
+   ]
+  },
+  {
+   "id": "cec-m-a1-mt-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "find": "Tanah\\ berpasir\\ bocor\\ baja\\?\\ Asid\\ humik\\ selesaikan",
+   "put": "Tanah berpasir bocor baja? Maksud CEC rendah",
+   "handles": [
+    "humic-acid-cec-light-soils-malaysia"
+   ]
+  },
+  {
+   "id": "cec-m-a1-md-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "find": "Ketahui\\ cara\\ asid\\ humik\\ dan\\ bahan\\ organik\\ boleh\\ meningkatkan\\ KPK\\ dan\\ membantu\\ tanah\\ ringan\\ menahan\\ nutrien\\.",
+   "put": "Ketahui maksud KPK rendah, cara bahan organik membantu tanah ringan menahan nutrien dan cara mengujinya.",
+   "handles": [
+    "humic-acid-cec-light-soils-malaysia"
+   ]
+  },
+  {
+   "id": "cec-m-a1-s-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "find": "Mengapa\\ tanah\\ berpasir\\ kehilangan\\ baja\\ kerana\\ KPK\\ yang\\ rendah,\\ dan\\ bagaimana\\ bahan\\ humik\\ daripada\\ SoilBoost\\ EA\\ serta\\ bahan\\ organik\\ lain\\ boleh\\ membantu\\ tanah\\ ringan[^<]*",
+   "put": "Mengapa tanah berpasir kehilangan baja kerana KPK yang rendah, dan bagaimana membina bahan organik serta membahagikan aplikasi baja membantu tanah ringan menahan nutrien.",
+   "handles": [
+    "humic-acid-cec-light-soils-malaysia"
+   ]
+  },
+  {
+   "id": "cec-m-a1-t-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "find": "Tanah\\ berpasir\\ Anda\\ kehilangan\\ pupuk:\\ bagaimana\\ asam\\ humat\\ memperbaiki\\ KTK",
+   "put": "Tanah berpasir Anda kehilangan pupuk: arti KTK rendah dan apa yang perlu dilakukan",
+   "handles": [
+    "humic-acid-cec-light-soils-malaysia"
+   ]
+  },
+  {
+   "id": "cec-m-a1-mt-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "find": "Tanah\\ berpasir\\ mudah\\ kehilangan\\ pupuk:\\ asam\\ humat\\ dan\\ KTK",
+   "put": "Tanah berpasir mudah kehilangan pupuk: arti KTK rendah",
+   "handles": [
+    "humic-acid-cec-light-soils-malaysia"
+   ]
+  },
+  {
+   "id": "cec-m-a1-md-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "find": "Pelajari\\ cara\\ asam\\ humat\\ dan\\ bahan\\ organik\\ dapat\\ menaikkan\\ KTK\\ dan\\ membantu\\ tanah\\ ringan\\ menahan\\ unsur\\ hara\\.",
+   "put": "Pelajari arti KTK rendah, cara bahan organik membantu tanah ringan menahan unsur hara, dan cara mengujinya.",
+   "handles": [
+    "humic-acid-cec-light-soils-malaysia"
+   ]
+  },
+  {
+   "id": "cec-m-a1-s-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "find": "Mengapa\\ tanah\\ berpasir\\ kehilangan\\ pupuk\\ karena\\ KTK\\ yang\\ rendah,\\ dan\\ bagaimana\\ zat\\ humat\\ dari\\ SoilBoost\\ EA\\ serta\\ bahan\\ organik\\ lainnya\\ dapat\\ membantu\\ tanah\\ ringan[^<]*",
+   "put": "Mengapa tanah berpasir kehilangan pupuk karena KTK yang rendah, dan bagaimana membangun bahan organik serta membagi aplikasi pupuk membantu tanah ringan menahan unsur hara.",
+   "handles": [
+    "humic-acid-cec-light-soils-malaysia"
+   ]
+  },
+  {
+   "id": "cec-m-a1-t-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "find": "Su\\ suelo\\ arenoso\\ pierde\\ fertilizante:\\ cómo\\ el\\ ácido\\ húmico\\ corrige\\ la\\ CIC",
+   "put": "Su suelo arenoso pierde fertilizante: qué significa una CIC baja y qué hacer",
+   "handles": [
+    "humic-acid-cec-light-soils-malaysia"
+   ]
+  },
+  {
+   "id": "cec-m-a1-mt-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "find": "¿Suelo\\ arenoso\\ pierde\\ fertilizante\\?\\ Ácido\\ húmico",
+   "put": "¿Suelo arenoso pierde fertilizante? Qué es una CIC baja",
+   "handles": [
+    "humic-acid-cec-light-soils-malaysia"
+   ]
+  },
+  {
+   "id": "cec-m-a1-md-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "find": "Vea\\ cómo\\ el\\ ácido\\ húmico\\ y\\ la\\ materia\\ orgánica\\ elevan\\ la\\ CIC\\ y\\ ayudan\\ a\\ retener\\ nutrientes\\.",
+   "put": "Vea qué significa una CIC baja, cómo ayuda la materia orgánica a retener nutrientes y cómo medirlo.",
+   "handles": [
+    "humic-acid-cec-light-soils-malaysia"
+   ]
+  },
+  {
+   "id": "cec-m-a1-s-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "find": "Por\\ qué\\ los\\ suelos\\ arenosos\\ pierden\\ fertilizante\\ debido\\ a\\ su\\ baja\\ CIC,\\ y\\ cómo\\ las\\ sustancias\\ húmicas\\ de\\ SoilBoost\\ EA\\ y\\ otra\\ materia\\ orgánica[^<]*",
+   "put": "Por qué los suelos arenosos pierden fertilizante debido a su baja CIC, y cómo aumentar la materia orgánica y fraccionar el abonado ayuda a los suelos ligeros a retener los nutrientes.",
+   "handles": [
+    "humic-acid-cec-light-soils-malaysia"
+   ]
+  },
+  {
+   "id": "cec-m-a2-s-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "find": "Mengapakah\\ KTK\\ dan\\ kapasiti\\ penahanan\\ air\\ lebih\\ penting\\ daripada\\ NPK\\ apabila\\ menanam\\ semula\\ kelapa\\ sawit,\\ dan\\ bagaimana\\ perapi\\ tanah\\ seperti\\ SoilBoost\\ EA\\ boleh\\ menyokong[^<]*",
+   "put": "Mengapakah KTK dan kapasiti penahanan air lebih penting daripada NPK apabila menanam semula kelapa sawit, dan cara membina semula zon akar sebelum sawit baharu ditanam.",
+   "handles": [
+    "oil-palm-replanting-soil-structure-cec-whc"
+   ]
+  },
+  {
+   "id": "cec-m-a2-s-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "find": "Mengapa\\ KTK\\ dan\\ kapasitas\\ menahan\\ air\\ lebih\\ penting\\ daripada\\ NPK\\ saat\\ penanaman\\ kembali\\ kelapa\\ sawit,\\ dan\\ bagaimana\\ pembenah\\ tanah\\ seperti\\ SoilBoost\\ EA\\ dapat\\ mendukung[^<]*",
+   "put": "Mengapa KTK dan kapasitas menahan air lebih penting daripada NPK saat penanaman kembali kelapa sawit, dan cara membangun kembali zona perakaran sebelum sawit baru ditanam.",
+   "handles": [
+    "oil-palm-replanting-soil-structure-cec-whc"
+   ]
+  },
+  {
+   "id": "cec-m-a2-s-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "find": "Por\\ qué\\ la\\ CIC\\ y\\ la\\ capacidad\\ de\\ retención\\ de\\ agua\\ importan\\ más\\ que\\ el\\ NPK\\ al\\ replantar\\ palma\\ de\\ aceite,\\ y\\ cómo\\ un[^<]*",
+   "put": "Por qué la CIC y la capacidad de retención de agua importan más que el NPK al replantar palma de aceite, y cómo reconstruir la zona radicular antes de plantar las nuevas palmas.",
+   "handles": [
+    "oil-palm-replanting-soil-structure-cec-whc"
+   ]
+  },
+  {
+   "id": "cec-zz-left-en",
+   "locale": "en",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "(?i)(humi|soilboost|leonard)[^<.]{0,90}(cation exchange|\\bCEC\\b)|(cation exchange|\\bCEC\\b)[^<.]{0,90}(humi|soilboost|leonard)",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "cec-zz-left-ms",
+   "locale": "ms",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "(?i)(humi|soilboost|leonard)[^<.]{0,90}(pertukaran kation|\\bKPK\\b|\\bKTK\\b|\\bCEC\\b)|(pertukaran kation|\\bKPK\\b|\\bKTK\\b|\\bCEC\\b)[^<.]{0,90}(humi|soilboost|leonard)",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "cec-zz-left-id",
+   "locale": "id",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "(?i)(humat|humik|soilboost|leonard)[^<.]{0,90}(tukar kation|pertukaran kation|\\bKTK\\b|\\bCEC\\b)|(tukar kation|pertukaran kation|\\bKTK\\b|\\bCEC\\b)[^<.]{0,90}(humat|humik|soilboost|leonard)",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "cec-zz-left-es",
+   "locale": "es",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "(?i)(húmic|humic|soilboost|leonard)[^<.]{0,90}(intercambio catiónico|\\bCIC\\b|\\bCEC\\b)|(intercambio catiónico|\\bCIC\\b|\\bCEC\\b)[^<.]{0,90}(húmic|humic|soilboost|leonard)",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "cec-zz-left-fr",
+   "locale": "fr",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "(?i)(humique|soilboost|léonard|leonard)[^<.]{0,90}(échange cationique|\\bCEC\\b)|(échange cationique|\\bCEC\\b)[^<.]{0,90}(humique|soilboost|léonard|leonard)",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "cec-zz-left-pt",
+   "locale": "pt-BR",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "(?i)(húmic|humic|soilboost|leonard)[^<.]{0,90}(troca catiônica|troca de cátions|\\bCTC\\b|\\bCEC\\b)|(troca catiônica|troca de cátions|\\bCTC\\b|\\bCEC\\b)[^<.]{0,90}(húmic|humic|soilboost|leonard)",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "cec-zz-left-th",
+   "locale": "th",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "(?i)(ฮิวมิก|soilboost|ลีโอนาร์ไดต์)[^<]{0,120}(แลกเปลี่ยนแคตไอออน|แลกเปลี่ยนประจุ|\\bCEC\\b)|(แลกเปลี่ยนแคตไอออน|แลกเปลี่ยนประจุ|\\bCEC\\b)[^<]{0,120}(ฮิวมิก|soilboost|ลีโอนาร์ไดต์)",
+   "put": "",
+   "note": true
+  }
+ ]
+}

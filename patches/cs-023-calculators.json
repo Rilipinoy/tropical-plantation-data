@@ -1,0 +1,12 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": ["es", "fr", "id", "ms", "pt-BR", "th"],
+ "status": "Calculators, 16 Dec 2026 (CS audit): the nitrogen, erosion and SoilBoost calculator pages load the new script versions (required Phone or WhatsApp field, no 5 kg SoilBoost bag, area shown to two decimals, French, Portuguese and Thai WhatsApp to Windhi, no CEC claim in the SoilBoost method notes). Dry run first.",
+ "rules": [
+  {"id": "calc-nfc", "locale": "*", "types": ["page", "article", "product", "collection"], "find": "/files/nfc-chemiseed-v6\\.js\"", "put": "/files/nfc-chemiseed-v7.js?v=1797374632\""},
+  {"id": "calc-erc", "locale": "*", "types": ["page", "article", "product", "collection"], "find": "/files/erc-chemiseed-v2\\.js\"", "put": "/files/erc-chemiseed-v3.js?v=1797374632\""},
+  {"id": "calc-sbe", "locale": "*", "types": ["page", "article", "product", "collection"], "find": "/files/sbe-chemiseed-v3\\.js\"", "put": "/files/sbe-chemiseed-v4.js?v=1797374632\""}
+ ]
+}
