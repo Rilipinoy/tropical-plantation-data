@@ -1,0 +1,235 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "patch": "cs-023-calculators",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "/files/nfc-chemiseed-v6.js\""
+   ],
+   "n": 1,
+   "near": "iseed-root\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/nfc-chemiseed-v6.js\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-lab",
+   "note": false,
+   "rule": "calc-nfc",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "/files/nfc-chemiseed-v6.js\""
+   ],
+   "n": 1,
+   "near": "iseed-root\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/nfc-chemiseed-v6.js\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-lab",
+   "note": false,
+   "rule": "calc-nfc",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "/files/nfc-chemiseed-v6.js\""
+   ],
+   "n": 1,
+   "near": "iseed-root\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/nfc-chemiseed-v6.js\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-lab",
+   "note": false,
+   "rule": "calc-nfc",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "/files/nfc-chemiseed-v6.js\""
+   ],
+   "n": 1,
+   "near": "iseed-root\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/nfc-chemiseed-v6.js\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-lab",
+   "note": false,
+   "rule": "calc-nfc",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "/files/erc-chemiseed-v2.js\""
+   ],
+   "n": 1,
+   "near": "iseed-root\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/erc-chemiseed-v2.js\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-lab",
+   "note": false,
+   "rule": "calc-erc",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "/files/erc-chemiseed-v2.js\""
+   ],
+   "n": 1,
+   "near": "iseed-root\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/erc-chemiseed-v2.js\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-lab",
+   "note": false,
+   "rule": "calc-erc",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "/files/erc-chemiseed-v2.js\""
+   ],
+   "n": 1,
+   "near": "iseed-root\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/erc-chemiseed-v2.js\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-lab",
+   "note": false,
+   "rule": "calc-erc",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "/files/erc-chemiseed-v2.js\""
+   ],
+   "n": 1,
+   "near": "iseed-root\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/erc-chemiseed-v2.js\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-lab",
+   "note": false,
+   "rule": "calc-erc",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "/files/sbe-chemiseed-v3.js\""
+   ],
+   "n": 1,
+   "near": "iseed-root\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/sbe-chemiseed-v3.js\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-lab",
+   "note": false,
+   "rule": "calc-sbe",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "/files/sbe-chemiseed-v3.js\""
+   ],
+   "n": 1,
+   "near": "iseed-root\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/sbe-chemiseed-v3.js\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-lab",
+   "note": false,
+   "rule": "calc-sbe",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "/files/sbe-chemiseed-v3.js\""
+   ],
+   "n": 1,
+   "near": "iseed-root\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/sbe-chemiseed-v3.js\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-lab",
+   "note": false,
+   "rule": "calc-sbe",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "/files/sbe-chemiseed-v3.js\""
+   ],
+   "n": 1,
+   "near": "iseed-root\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/sbe-chemiseed-v3.js\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-lab",
+   "note": false,
+   "rule": "calc-sbe",
+   "type": "page"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "calc-erc | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "calc-erc | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "calc-erc | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "calc-erc | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "calc-nfc | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "calc-nfc | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "calc-nfc | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "calc-nfc | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "calc-sbe | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "calc-sbe | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "calc-sbe | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "calc-sbe | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
