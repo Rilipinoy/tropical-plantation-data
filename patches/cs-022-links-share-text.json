@@ -138,8 +138,8 @@
    "handles": [
     "cover-crops-erosion-control-tropical-plantations"
    ],
-   "find": "<li><a\\ href=\"/id/pages/evidence\\-hub\">Pusat\\ bukti:\\ penelitian\\ lapangan</a></li>",
-   "put": "<li><a href=\"/id/pages/evidence-hub\">Pusat bukti: penelitian lapangan</a></li>\n<li><a href=\"/id/pages/reklamasi-tambang-tanaman-penutup-cocomesh\">Reklamasi tambang: tanaman penutup dan cocomesh</a></li>"
+   "find": "(<li><a href=\"(?:/id)?/pages/evidence-hub\">Pusat bukti: penelitian lapangan</a></li>)",
+   "put": "\\1\n<li><a href=\"/id/pages/reklamasi-tambang-tanaman-penutup-cocomesh\">Reklamasi tambang: tanaman penutup dan cocomesh</a></li>"
   }
  ]
 }

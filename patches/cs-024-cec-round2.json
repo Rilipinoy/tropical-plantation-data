@@ -1,0 +1,452 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "es",
+  "fr",
+  "id",
+  "ms",
+  "pt-BR",
+  "th"
+ ],
+ "status": "CEC sweep round 2, 16 Dec 2026 (CS audit): llms.txt page, glossary structured data, translated search descriptions; probes p24-* and n24-* only report. Dry run first. Runs after cs-020 is applied in the same workflow.",
+ "rules": [
+  {
+   "id": "c24-llms-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "find": "used\\ to\\ improve\\ soil\\ structure,\\ cation\\ exchange\\ capacity,\\ nutrient\\ retention\\ and\\ microbial\\ activity\\ in\\ tropical\\ soils\\.",
+   "put": "used to support soil structure, nutrient retention and microbial activity in tropical soils.",
+   "handles": [
+    "llms-txt"
+   ]
+  },
+  {
+   "id": "c24-llms-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "find": "digunakan\\ untuk\\ memperbaiki\\ struktur\\ tanah,\\ kapasiti\\ pertukaran\\ kation,\\ pengekalan\\ nutrien\\ dan\\ aktiviti\\ mikrob\\ dalam\\ tanah\\ tropika\\.",
+   "put": "digunakan untuk menyokong struktur tanah, pengekalan nutrien dan aktiviti mikrob dalam tanah tropika.",
+   "handles": [
+    "llms-txt"
+   ]
+  },
+  {
+   "id": "c24-llms-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "find": "digunakan\\ untuk\\ memperbaiki\\ struktur\\ tanah,\\ kapasitas\\ tukar\\ kation,\\ retensi\\ hara,\\ dan\\ aktivitas\\ mikroba\\ di\\ tanah\\ tropis\\.",
+   "put": "digunakan untuk mendukung struktur tanah, retensi hara, dan aktivitas mikroba di tanah tropis.",
+   "handles": [
+    "llms-txt"
+   ]
+  },
+  {
+   "id": "c24-llms-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "find": "utilizado\\ para\\ mejorar\\ la\\ estructura\\ del\\ suelo,\\ la\\ capacidad\\ de\\ intercambio\\ catiónico,\\ la\\ retención\\ de\\ nutrientes\\ y\\ la\\ actividad\\ microbiana\\ en\\ suelos\\ tropicales\\.",
+   "put": "utilizado para favorecer la estructura del suelo, la retención de nutrientes y la actividad microbiana en suelos tropicales.",
+   "handles": [
+    "llms-txt"
+   ]
+  },
+  {
+   "id": "c24-dt1-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "find": "humic\\ substances;\\ improves\\ soil\\ structure,\\ cation\\ exchange\\ capacity,\\ and\\ nutrient\\ availability\\.",
+   "put": "humic substances; supports soil structure and nutrient availability.",
+   "handles": [
+    "humic-acid-for-soil-guide",
+    "leonardite-humic-acid-soil-conditioner"
+   ]
+  },
+  {
+   "id": "c24-dt2-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "find": "humic acid raises effective cation exchange capacity and reduces (?:nutrient )?leaching\\.",
+   "put": "soils with a higher cation exchange capacity lose fewer nutrients to leaching.",
+   "handles": [
+    "humic-acid-for-soil-guide",
+    "leonardite-humic-acid-soil-conditioner"
+   ]
+  },
+  {
+   "id": "c24-dt1-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "find": ";\\ mejora\\ la\\ estructura\\ del\\ suelo,\\ la\\ capacidad\\ de\\ intercambio\\ catiónico\\ y\\ la\\ disponibilidad\\ de\\ nutrientes\\.",
+   "put": "; favorece la estructura del suelo y la disponibilidad de nutrientes.",
+   "handles": [
+    "humic-acid-for-soil-guide",
+    "leonardite-humic-acid-soil-conditioner"
+   ]
+  },
+  {
+   "id": "c24-dt2-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "find": "el ácido húmico eleva la capacidad de intercambio catiónico efectiva y reduce la lixiviación(?: de nutrientes)?\\.",
+   "put": "los suelos con una mayor capacidad de intercambio catiónico pierden menos nutrientes por lixiviación.",
+   "handles": [
+    "humic-acid-for-soil-guide",
+    "leonardite-humic-acid-soil-conditioner"
+   ]
+  },
+  {
+   "id": "c24-hap-md-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "find": "cara\\ ia\\ memperbaiki\\ struktur\\ tanah\\ dan\\ KPK\\.",
+   "put": "cara ia menyokong struktur tanah dan pengekalan nutrien.",
+   "handles": [
+    "humic-acid-for-plantations"
+   ]
+  },
+  {
+   "id": "c24-hap-md-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "find": "memperbaiki\\ struktur\\ tanah\\ dan\\ KTK\\.\\ SoilBoost\\ EA\\.",
+   "put": "mendukung struktur tanah dan retensi hara. SoilBoost EA.",
+   "handles": [
+    "humic-acid-for-plantations"
+   ]
+  },
+  {
+   "id": "c24-hap-md-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "find": "cómo\\ mejora\\ la\\ estructura\\ del\\ suelo\\ y\\ la\\ CIC\\.",
+   "put": "cómo favorece la estructura del suelo y la retención de nutrientes.",
+   "handles": [
+    "humic-acid-for-plantations"
+   ]
+  },
+  {
+   "id": "c24-hap-md-th",
+   "locale": "th",
+   "types": [
+    "page"
+   ],
+   "find": "ช่วยปรับปรุงโครงสร้างดินและ\\ CEC\\ อย่างไร",
+   "put": "ช่วยปรับปรุงโครงสร้างดินและการเก็บธาตุอาหารอย่างไร",
+   "handles": [
+    "humic-acid-for-plantations"
+   ]
+  },
+  {
+   "id": "p24-hap-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "find": "(?s).{0,220}humic\\ acid\\ improves\\ cation\\ exchange.{0,220}",
+   "put": "",
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "note": true
+  },
+  {
+   "id": "p24-hap-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "find": "(?s).{0,220}húmico\\ mejora\\ la\\ capacidad\\ de\\ intercambio\\ catiónico.{0,220}",
+   "put": "",
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "note": true
+  },
+  {
+   "id": "p24-hap-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "find": "(?s).{0,220}humik\\ meningkatkan\\ kapasiti\\ pertukaran\\ kation.{0,220}",
+   "put": "",
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "note": true
+  },
+  {
+   "id": "p24-hap-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "find": "(?s).{0,220}humat\\ meningkatkan\\ kapasitas\\ tukar\\ kation.{0,220}",
+   "put": "",
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "note": true
+  },
+  {
+   "id": "p24-gl-pt",
+   "locale": "pt-BR",
+   "types": [
+    "page"
+   ],
+   "find": "(?s).{0,200}(?:melhora a estrutura do solo, a capacidade de troca catiônica|eleva a capacidade de troca catiônica).{0,200}",
+   "put": "",
+   "handles": [
+    "humic-acid-for-soil-guide",
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "note": true
+  },
+  {
+   "id": "p24-gl-msid",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "find": "(?s).{0,160}\"description\"\\s*:\\s*\"[^\"]{0,200}(?:KPK|KTK|kapasiti pertukaran kation|kapasitas tukar kation)[^\"]{0,200}\"",
+   "put": "",
+   "handles": [
+    "humic-acid-for-soil-guide",
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "note": true
+  },
+  {
+   "id": "p24-deg",
+   "locale": "*",
+   "types": [
+    "article"
+   ],
+   "find": "(?s).{0,250}(?:\\bCEC\\b|\\bKPK\\b|\\bKTK\\b|\\bCIC\\b).{0,250}",
+   "put": "",
+   "handles": [
+    "humic-acid-soil-conditioners-for-degraded-plantation-soils"
+   ],
+   "note": true
+  },
+  {
+   "id": "p24-100leo",
+   "locale": "*",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "(?i).{0,120}100\\s?%[^<.]{0,30}le[oó]nardit.{0,80}",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "n24-cooc-en",
+   "locale": "en",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "(?i)(?:humi|soilboost|leonard)[^<.]{0,200}(?:cation exchange|\\bCEC\\b)|(?:cation exchange|\\bCEC\\b)[^<.]{0,200}(?:humi|soilboost|leonard)",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "n24-verb-en",
+   "locale": "en",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "(?i)\\b(?:rais|improv|increas|boost|enhanc|build|add|restor|rebuild)\\w*\\s(?:[^<.]{0,30}\\s)?(?:cation exchange|CEC)\\b",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "n24-cooc-ms",
+   "locale": "ms",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "(?i)(?:humi|humat|soilboost|leonard)[^<.]{0,200}(?:pertukaran kation|\\bKPK\\b|\\bKTK\\b|\\bCEC\\b)|(?:pertukaran kation|\\bKPK\\b|\\bKTK\\b|\\bCEC\\b)[^<.]{0,200}(?:humi|humat|soilboost|leonard)",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "n24-verb-ms",
+   "locale": "ms",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "(?i)\\b(?:meningkat|menambah|memperbaik|membaik|membina|memulih)\\w*\\s(?:[^<.]{0,30}\\s)?(?:kapasiti pertukaran kation|KPK|KTK|CEC)\\b",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "n24-cooc-id",
+   "locale": "id",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "(?i)(?:humat|humik|soilboost|leonard)[^<.]{0,200}(?:tukar kation|pertukaran kation|\\bKTK\\b|\\bCEC\\b)|(?:tukar kation|pertukaran kation|\\bKTK\\b|\\bCEC\\b)[^<.]{0,200}(?:humat|humik|soilboost|leonard)",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "n24-verb-id",
+   "locale": "id",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "(?i)\\b(?:meningkat|menaik|menambah|memperbaik|membangun|memulih)\\w*\\s(?:[^<.]{0,30}\\s)?(?:kapasitas tukar kation|kapasitas pertukaran kation|KTK|CEC)\\b",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "n24-cooc-es",
+   "locale": "es",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "(?i)(?:húmic|humic|soilboost|leonard)[^<.]{0,200}(?:intercambio catiónico|\\bCIC\\b|\\bCEC\\b)|(?:intercambio catiónico|\\bCIC\\b|\\bCEC\\b)[^<.]{0,200}(?:húmic|humic|soilboost|leonard)",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "n24-verb-es",
+   "locale": "es",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "(?i)\\b(?:aument|elev|mejor|increment|favorec|apoy|aport|reconstru|restabl)\\w*\\s(?:[^<.]{0,30}\\s)?(?:capacidad de intercambio catiónico|CIC|CEC)\\b",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "n24-cooc-fr",
+   "locale": "fr",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "(?i)(?:humique|soilboost|léonard|leonard)[^<.]{0,200}(?:échange cationique|\\bCEC\\b)|(?:échange cationique|\\bCEC\\b)[^<.]{0,200}(?:humique|soilboost|léonard|leonard)",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "n24-verb-fr",
+   "locale": "fr",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "(?i)\\b(?:augment|amélior|accro|élev|renforc)\\w*\\s(?:[^<.]{0,30}\\s)?(?:capacité d'échange cationique|CEC)\\b",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "n24-cooc-pt-BR",
+   "locale": "pt-BR",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "(?i)(?:húmic|humic|soilboost|leonard)[^<.]{0,200}(?:troca catiônica|troca de cátions|\\bCTC\\b|\\bCEC\\b)|(?:troca catiônica|troca de cátions|\\bCTC\\b|\\bCEC\\b)[^<.]{0,200}(?:húmic|humic|soilboost|leonard)",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "n24-verb-pt-BR",
+   "locale": "pt-BR",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "(?i)\\b(?:aument|elev|melhor|increment|favorec)\\w*\\s(?:[^<.]{0,30}\\s)?(?:capacidade de troca catiônica|CTC|CEC)\\b",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "n24-cooc-th",
+   "locale": "th",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "(?i)(?:ฮิวมิก|soilboost|ลีโอนาร์ไดต์)[^<]{0,200}(?:แลกเปลี่ยนแคตไอออน|แลกเปลี่ยนประจุ|\\bCEC\\b)|(?:แลกเปลี่ยนแคตไอออน|แลกเปลี่ยนประจุ|\\bCEC\\b)[^<]{0,200}(?:ฮิวมิก|soilboost|ลีโอนาร์ไดต์)",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "n24-verb-th",
+   "locale": "th",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "(?i)(?:เพิ่ม|ปรับปรุง|ช่วย)[^<]{0,30}(?:ความจุในการแลกเปลี่ยนแคตไอออน|CEC)",
+   "put": "",
+   "note": true
+  }
+ ]
+}
