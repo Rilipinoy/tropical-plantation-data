@@ -1,0 +1,23 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "es",
+  "fr",
+  "id",
+  "ms",
+  "pt-BR",
+  "th"
+ ],
+ "status": "17 Dec 2026: report every translation the store marks outdated, and register the Spanish Latin America page again unchanged. Its outdated mark came from en-only changes it did not need: the 16px table and reference sizes (cs-030; the Spanish body already had 16px) and the en sentence pointing to the Ecuador guide (cs-022; the Spanish rewrite already links to /es/pages/cultivos-cobertura-palma-africana-ecuador three times). Dry run first.",
+ "report_outdated": true,
+ "refresh": [
+  {
+   "type": "page",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "locale": "es"
+  }
+ ],
+ "rules": []
+}

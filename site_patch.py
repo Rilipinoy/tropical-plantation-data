@@ -9,6 +9,12 @@ Reads each patches/*.json whose "active" is true:
 A rule's "locale" is a language code or "*". "types" (page, article, product, collection,
 metafield) and "handles" (a list of handles the rule is limited to) are optional. A rule with "note": true only reports and never changes text.
 
+"refresh": [{"type": "page", "handle": "<handle>", "locale": "es"}] (optional "key", default body_html)
+registers that translation again, unchanged, against the current default-language text. It clears the
+"outdated" mark that a change to the default-language text leaves on a translation that did not need
+that change. Use it only after checking that the translation is current. "report_outdated": true lists
+every translation the store marks outdated in the report's "outdated" field (17 Dec 2026).
+
 Dry run ("apply": false) changes nothing and writes patches/reports/<file>.dry.json.
 Apply ("apply": true) saves the default-language text with the resource's own update,
 registers the translated text for each other language, keeps the text as it was under
@@ -82,7 +88,7 @@ def work(text, rules, loc, short, handle=None):
 
 def scan(p, name, shop, tok, have, apply):
     rules, langs = p["rules"], p.get("languages", [])
-    rep = {"rows": [], "check": [], "errors": [], "skipped": [], "saved": 0}
+    rep = {"rows": [], "check": [], "errors": [], "skipped": [], "saved": 0, "outdated": []}
     tr_read = bool(have & {"read_translations", "write_translations"})
     tr_write = "write_translations" in have
     if not tr_read:
@@ -124,6 +130,15 @@ def scan(p, name, shop, tok, have, apply):
                     tr_new[(loc, key)] = (val, new)
             if en_new and kv.get("body_html") and (loc, "body_html") not in tr_new:
                 rep["check"].append({"type": short, "handle": handle, "locale": loc})
+        for rf in p.get("refresh", []):
+            if rf.get("type") == short and rf.get("handle") == handle:
+                loc, key = rf.get("locale"), rf.get("key", "body_html")
+                val = trans.get(loc, {}).get(key)
+                if val and (loc, key) not in tr_new:
+                    tr_new[(loc, key)] = (val, val)
+                    rep["rows"].append({"rule": "refresh", "n": 1, "matched": [], "near": "", "note": False,
+                                        "type": short, "handle": handle, "locale": loc, "key": key,
+                                        "action": "refresh" if tr_write else "no scope"})
         if not apply:
             return
         if en_new and can:
@@ -158,13 +173,19 @@ def scan(p, name, shop, tok, have, apply):
                     for n in paged(shop, tok, (q % (plural, field)).replace("first: 100", "first: 25"), plural):
                         one(kind, n["id"], n["handle"], {"body_html": n[field] or ""}, {})
                     continue
-            tr = " ".join('t_%s: translations(locale: "%s") { key value }' % (l.replace("-", "_"), l) for l in langs)
+            tr = " ".join('t_%s: translations(locale: "%s") { key value outdated }' % (l.replace("-", "_"), l) for l in langs)
             q = ("query($c: String) { translatableResources(first: 20, after: $c, resourceType: %s) { nodes { resourceId "
                  "translatableContent { key value } %s } pageInfo { hasNextPage endCursor } } }") % (kind, tr)
             for n in paged(shop, tok, q, "translatableResources"):
                 rid = n["resourceId"]
                 content = {c["key"]: c["value"] for c in n["translatableContent"]}
                 trans = {l: {t["key"]: t["value"] for t in n["t_" + l.replace("-", "_")]} for l in langs}
+                if p.get("report_outdated"):
+                    for l in langs:
+                        for t in n["t_" + l.replace("-", "_")]:
+                            if t.get("outdated"):
+                                rep["outdated"].append({"type": short, "handle": names.get(rid, rid.rsplit("/", 1)[-1]),
+                                                        "locale": l, "key": t["key"]})
                 one(kind, rid, names.get(rid, rid.rsplit("/", 1)[-1]), content, trans)
         except RuntimeError as err:
             rep["skipped"].append("%s: %s" % (short, str(err)[:220]))
@@ -188,7 +209,7 @@ def run(path):
     rep = scan(p, name, shop, tok, have, apply)
     if apply:
         again = scan(p, name, shop, tok, have, False)
-        rep["left_after"] = [r for r in again["rows"] if r["action"] != "note"]
+        rep["left_after"] = [r for r in again["rows"] if r["action"] not in ("note", "refresh")]
     tally = {}
     for r in rep["rows"]:
         k = "%s | %s | %s | %s" % (r["rule"], r["locale"], r["type"], r["action"])
@@ -207,6 +228,8 @@ def run(path):
         for s in rep[k]:
             print("  %s: %s" % (k, s))
     print("  saved %d, to check %d, left after %s" % (rep["saved"], len(rep["check"]), len(rep.get("left_after", [])) if apply else "n/a"))
+    if p.get("report_outdated"):
+        print("  translations marked outdated: %d" % len(rep["outdated"]))
     return 1 if rep["errors"] else 0
 
 if __name__ == "__main__":
