@@ -1,0 +1,278 @@
+{
+ "check": [
+  {
+   "handle": "government-cover-crop-supply-malaysia",
+   "locale": "id",
+   "type": "page"
+  }
+ ],
+ "errors": [],
+ "left_after": [],
+ "mode": "applied",
+ "patch": "cs-028-switch-to-chemiseed",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<a href=\"mailto:zaid@chemiseed.com\">zaid@chemiseed.com</a>"
+   ],
+   "n": 1,
+   "near": "nd the volumes you handle, and we will come back with terms. You can also email <a href=\"mailto:zaid@chemiseed.com\">zaid@chemiseed.com</a> or WhatsApp +60 17-237 4058.</p>\n<a class=\"cs-bo-btn\" href=\"https://wa.me/60172",
+   "note": false,
+   "rule": "s28-bor-mail",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<a href=\"mailto:zaid@chemiseed.com\">zaid@chemiseed.com</a>"
+   ],
+   "n": 1,
+   "near": "es que maneja, y le responderemos con las condiciones. También puede escribir a <a href=\"mailto:zaid@chemiseed.com\">zaid@chemiseed.com</a> o por WhatsApp al +60 17-237 4058.</p>\n<a class=\"cs-bo-btn\" href=\"https://wa.me",
+   "note": false,
+   "rule": "s28-bor-mail",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "o por WhatsApp al +60 17-237 4058."
+   ],
+   "n": 1,
+   "near": "ién puede escribir a <a href=\"mailto:info@chemiseed.com\">info@chemiseed.com</a> o por WhatsApp al +60 17-237 4058.</p>\n<a class=\"cs-bo-btn\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%",
+   "note": false,
+   "rule": "s28-bor-es-wa",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<a href=\"mailto:zaid@chemiseed.com\">zaid@chemiseed.com</a>"
+   ],
+   "n": 1,
+   "near": "ngi Anda kembali dengan ketentuan kerja sama. Anda juga dapat mengirim email ke <a href=\"mailto:zaid@chemiseed.com\">zaid@chemiseed.com</a> atau WhatsApp +60 17-237 4058.</p>\n<a class=\"cs-bo-btn\" href=\"https://wa.me/601",
+   "note": false,
+   "rule": "s28-bor-mail",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<a href=\"mailto:zaid@chemiseed.com\">zaid@chemiseed.com</a>"
+   ],
+   "n": 1,
+   "near": " akan menghubungi anda semula dengan terma. Anda juga boleh menghantar e-mel ke <a href=\"mailto:zaid@chemiseed.com\">zaid@chemiseed.com</a> atau WhatsApp +60 17-237 4058.</p>\n<a class=\"cs-bo-btn\" href=\"https://wa.me/601",
+   "note": false,
+   "rule": "s28-bor-mail",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "use our quotation form or contact our Malaysia team."
+   ],
+   "n": 1,
+   "near": "lture Malaysia (DOA) for export, on request. For a quotation or tender enquiry, use our quotation form or contact our Malaysia team.</p>\n<p style=\"margin: 18px 0 0 0;\"><a href=\"/pages/contact-us?country=Malaysia\"",
+   "note": false,
+   "rule": "s28-gov-en-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "use our quotation form or contact the Chemiseed Malaysia team."
+   ],
+   "n": 1,
+   "near": "ize: 1.05em;\">For a quotation, tender documentation, or a project consultation, use our quotation form or contact the Chemiseed Malaysia team.</p>\n<a href=\"/pages/contact-us?country=Malaysia\" style=\"display: inline-block; ",
+   "note": false,
+   "rule": "s28-gov-en-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "or contact the Chemiseed Malaysia team by WhatsApp on"
+   ],
+   "n": 2,
+   "near": "p style=\"margin: 0; color: #333;\">Request a quotation through our contact form, or contact the Chemiseed Malaysia team by WhatsApp on +60 17-237 4058 or email info@chemiseed.com with your project type, area in hec",
+   "note": false,
+   "rule": "s28-gov-en-3",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "o contacte a nuestro equipo en Malasia."
+   ],
+   "n": 1,
+   "near": "ión o una consulta sobre licitaciones, utilice nuestro formulario de cotización o contacte a nuestro equipo en Malasia.</p>\n<p style=\"margin: 18px 0 0 0;\"><a href=\"/es/pages/contacto?country=Malaysia",
+   "note": false,
+   "rule": "s28-gov-es-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "o contacte al equipo de Chemiseed en Malasia."
+   ],
+   "n": 1,
+   "near": "ción o una consulta sobre un proyecto, utilice nuestro formulario de cotización o contacte al equipo de Chemiseed en Malasia.</p>\n<a href=\"/es/pages/contacto?country=Malaysia\" style=\"display: inline-block;",
+   "note": false,
+   "rule": "s28-gov-es-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "o contacte al equipo de Chemiseed en Malasia por WhatsApp al +60 17-237 4058"
+   ],
+   "n": 2,
+   "near": " color: #333;\">Solicite una cotización mediante nuestro formulario de contacto, o contacte al equipo de Chemiseed en Malasia por WhatsApp al +60 17-237 4058 o por correo electrónico a info@chemiseed.com indicando el tipo de proyecto, la",
+   "note": false,
+   "rule": "s28-gov-es-3",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ang Jaya, Selangor, que suministra desde 2003, con entrega local y un equipo en Malasia pa"
+   ],
+   "n": 1,
+   "near": "5em; color: #333;\">Una empresa registrada localmente (Sdn. Bhd.) con sede en Subang Jaya, Selangor, que suministra desde 2003, con entrega local y un equipo en Malasia para consultas de compras y licitaciones.</p>\n</div>\n<div style=\"background: #ffffff; border: 1px solid #d4e6f0; border-radiu",
+   "note": true,
+   "rule": "n28-left",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "atau hubungi pasukan Chemiseed Malaysia."
+   ],
+   "n": 1,
+   "near": "rga, dokumentasi tender atau konsultasi projek, gunakan borang sebut harga kami atau hubungi pasukan Chemiseed Malaysia.</p>\n<a href=\"/ms/pages/contact-us?country=Malaysia\" style=\"display: inline-bloc",
+   "note": false,
+   "rule": "s28-gov-ms-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "atau hubungi pasukan Chemiseed Malaysia melalui WhatsApp di"
+   ],
+   "n": 2,
+   "near": " style=\"margin: 0; color: #333;\">Minta sebut harga melalui borang hubungi kami, atau hubungi pasukan Chemiseed Malaysia melalui WhatsApp di +60 17-237 4058 atau e-mel info@chemiseed.com dengan jenis projek, keluasan dal",
+   "note": false,
+   "rule": "s28-gov-ms-2",
+   "type": "page"
+  }
+ ],
+ "saved": 7,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "n28-left | es | page | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "s28-bor-es-wa | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s28-bor-mail | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s28-bor-mail | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s28-bor-mail | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s28-bor-mail | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s28-gov-en-1 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s28-gov-en-2 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s28-gov-en-3 | en | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "s28-gov-es-1 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s28-gov-es-2 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s28-gov-es-3 | es | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "s28-gov-ms-1 | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "s28-gov-ms-2 | ms | page | change": {
+   "matches": 2,
+   "records": 1
+  }
+ }
+}
