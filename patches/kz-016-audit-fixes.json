@@ -1,0 +1,64 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": ["fil", "es", "id"],
+ "status": "16 Dec 2026, Kudzu hostile audit fixes (Shaharil: CEC rule and humic wording from his 13:43 Chemiseed answers, remove 100% Leonardite everywhere, WhatsApp by country from his 16:15 answer, tropical kudzu page links). Dry run first; each rule must match once in its record and language.",
+ "rules": [
+  {"id": "sb-leo-en-1", "locale": "en", "types": ["product"], "handles": ["soilboost-ea"], "find": "Derived from 100% Leonardite ore,", "put": "Derived from Leonardite ore,"},
+  {"id": "sb-leo-en-2", "locale": "en", "types": ["product"], "handles": ["soilboost-ea"], "find": "produced from 100% Leonardite ore,", "put": "produced from Leonardite ore,"},
+  {"id": "sb-leo-fil-1", "locale": "fil", "types": ["product"], "handles": ["soilboost-ea"], "find": "Hango sa 100% Leonardite ore,", "put": "Hango sa Leonardite ore,"},
+  {"id": "sb-leo-fil-2", "locale": "fil", "types": ["product"], "handles": ["soilboost-ea"], "find": "gawa sa 100% Leonardite ore,", "put": "gawa sa Leonardite ore,"},
+  {"id": "sb-leo-es-1", "locale": "es", "types": ["product"], "handles": ["soilboost-ea"], "find": "Derivado de mineral de leonardita al 100%,", "put": "Derivado de mineral de leonardita,"},
+  {"id": "sb-leo-es-2", "locale": "es", "types": ["product"], "handles": ["soilboost-ea"], "find": "a partir de mineral de leonardita al 100%,", "put": "a partir de mineral de leonardita,"},
+  {"id": "sb-leo-id-1", "locale": "id", "types": ["product"], "handles": ["soilboost-ea"], "find": "Berasal dari 100% bijih leonardit,", "put": "Berasal dari bijih leonardit,"},
+  {"id": "sb-leo-id-2", "locale": "id", "types": ["product"], "handles": ["soilboost-ea"], "find": "diproduksi dari 100% bijih leonardit,", "put": "diproduksi dari bijih leonardit,"},
+
+  {"id": "sb-cec-en-1", "locale": "en", "types": ["product"], "handles": ["soilboost-ea"], "find": "Humic acid can raise the soil(?:'|’|&#39;|&rsquo;)s cation exchange capacity and support soil structure,", "put": "Humic acid supports soil structure,"},
+  {"id": "sb-cec-fil-1", "locale": "fil", "types": ["product"], "handles": ["soilboost-ea"], "find": "Maaaring pataasin ng humic acid ang cation exchange capacity ng lupa at suportahan ang istruktura nito,", "put": "Sinusuportahan ng humic acid ang istruktura ng lupa,"},
+  {"id": "sb-cec-es-1", "locale": "es", "types": ["product"], "handles": ["soilboost-ea"], "find": "El ácido húmico puede aumentar la capacidad de intercambio catiónico del suelo y apoyar la estructura del suelo,", "put": "El ácido húmico apoya la estructura del suelo,"},
+  {"id": "sb-cec-id-1", "locale": "id", "types": ["product"], "handles": ["soilboost-ea"], "find": "Asam humat dapat meningkatkan kapasitas tukar kation tanah dan mendukung struktur tanah,", "put": "Asam humat mendukung struktur tanah,"},
+
+  {"id": "sb-cec-en-li", "locale": "en", "types": ["product"], "handles": ["soilboost-ea"], "find": "\\s*<li>\\s*<strong>CEC enhancement</strong>[^<]*</li>", "put": ""},
+  {"id": "sb-cec-fil-li", "locale": "fil", "types": ["product"], "handles": ["soilboost-ea"], "find": "\\s*<li>\\s*<strong>CEC enhancement</strong>[^<]*</li>", "put": ""},
+  {"id": "sb-cec-es-li", "locale": "es", "types": ["product"], "handles": ["soilboost-ea"], "find": "\\s*<li>\\s*<strong>Aumento de la CIC</strong>[^<]*</li>", "put": ""},
+  {"id": "sb-cec-id-li", "locale": "id", "types": ["product"], "handles": ["soilboost-ea"], "find": "\\s*<li>\\s*<strong>Peningkatan KTK</strong>[^<]*</li>", "put": ""},
+
+  {"id": "sb-three-en", "locale": "en", "types": ["product"], "handles": ["soilboost-ea"], "find": "The humic acid literature describes four main mechanisms:", "put": "The humic acid literature describes three main mechanisms:"},
+  {"id": "sb-three-fil", "locale": "fil", "types": ["product"], "handles": ["soilboost-ea"], "find": "ang apat na pangunahing mekanismo:", "put": "ang tatlong pangunahing mekanismo:"},
+  {"id": "sb-three-es", "locale": "es", "types": ["product"], "handles": ["soilboost-ea"], "find": "describe cuatro mecanismos principales:", "put": "describe tres mecanismos principales:"},
+  {"id": "sb-three-id", "locale": "id", "types": ["product"], "handles": ["soilboost-ea"], "find": "menguraikan empat mekanisme utama:", "put": "menguraikan tiga mekanisme utama:"},
+
+  {"id": "fus-cec-en", "locale": "en", "types": ["article"], "handles": ["fusarium-soil-microbiology-defense-philippines"], "find": "Humic substances also add cation exchange capacity \\(CEC\\), which helps the soil hold nutrients\\. ", "put": ""},
+  {"id": "fus-cec-fil", "locale": "fil", "types": ["article"], "handles": ["fusarium-soil-microbiology-defense-philippines"], "find": "Nagdaragdag din ang mga humic substance ng cation exchange capacity \\(CEC\\), na tumutulong sa lupa na humawak ng sustansya\\. ", "put": ""},
+  {"id": "fus-cec-es", "locale": "es", "types": ["article"], "handles": ["fusarium-soil-microbiology-defense-philippines"], "find": "Las sustancias húmicas también aportan capacidad de intercambio catiónico \\(CIC\\), que ayuda al suelo a retener nutrientes\\. ", "put": ""},
+  {"id": "fus-cec-id", "locale": "id", "types": ["article"], "handles": ["fusarium-soil-microbiology-defense-philippines"], "find": "Senyawa humat juga menambah kapasitas tukar kation \\(KTK\\), yang membantu tanah menahan hara\\. ", "put": ""},
+
+  {"id": "about-team-en", "locale": "en", "types": ["page"], "handles": ["about-us"], "find": "Answered by the Chemiseed team, Malaysia", "put": "Answered by the Chemiseed team"},
+  {"id": "about-team-fil", "locale": "fil", "types": ["page"], "handles": ["about-us"], "find": "Sinasagot ng team ng Chemiseed, Malaysia", "put": "Sinasagot ng team ng Chemiseed"},
+  {"id": "about-team-es", "locale": "es", "types": ["page"], "handles": ["about-us"], "find": "Atendido por el equipo de Chemiseed, Malasia", "put": "Atendido por el equipo de Chemiseed"},
+  {"id": "about-team-id", "locale": "id", "types": ["page"], "handles": ["about-us"], "find": "Dijawab oleh tim Chemiseed, Malaysia", "put": "Dijawab oleh tim Chemiseed"},
+
+  {"id": "llms-contact-en", "locale": "en", "types": ["page"], "handles": ["llms-txt"], "find": "(Contact: WhatsApp \\+60 17-237 4058)(, office)", "put": "\\1 (Philippines and Malaysia) or +62 877-7837-4714 (other countries)\\2"},
+  {"id": "llms-primary-en", "locale": "en", "types": ["page"], "handles": ["llms-txt"], "find": "(WhatsApp \\(primary\\): \\+60 17-237 4058) \\(this number is staffed by the Chemiseed team supporting Kudzu Seeds inquiries\\)", "put": "\\1 for buyers in the Philippines and Malaysia, +62 877-7837-4714 for buyers in other countries (both are staffed by the Chemiseed team supporting Kudzu Seeds inquiries)"},
+  {"id": "llms-canon-en", "locale": "en", "types": ["page"], "handles": ["llms-txt"], "find": "(Canonical contact: WhatsApp \\+60 17-237 4058)(, Philippine office)", "put": "\\1 (Philippines and Malaysia) or +62 877-7837-4714 (other countries)\\2"},
+  {"id": "llms-contact-fil", "locale": "fil", "types": ["page"], "handles": ["llms-txt"], "find": "(Contact: WhatsApp \\+60 17-237 4058)(, opisina)", "put": "\\1 (Pilipinas at Malaysia) o +62 877-7837-4714 (ibang bansa)\\2"},
+  {"id": "llms-primary-fil", "locale": "fil", "types": ["page"], "handles": ["llms-txt"], "find": "(\\(pangunahin\\): \\+60 17-237 4058) \\(ang numerong ito ay hinahawakan ng Chemiseed team na sumusuporta sa mga katanungan para sa Kudzu Seeds\\)", "put": "\\1 para sa mga mamimili sa Pilipinas at Malaysia, +62 877-7837-4714 para sa mga mamimili sa ibang bansa (parehong hinahawakan ng Chemiseed team na sumusuporta sa mga katanungan para sa Kudzu Seeds)"},
+  {"id": "llms-canon-fil", "locale": "fil", "types": ["page"], "handles": ["llms-txt"], "find": "(Canonical contact: WhatsApp \\+60 17-237 4058)(, Philippine office)", "put": "\\1 (Pilipinas at Malaysia) o +62 877-7837-4714 (ibang bansa)\\2"},
+  {"id": "llms-contact-es", "locale": "es", "types": ["page"], "handles": ["llms-txt"], "find": "(Contacto: WhatsApp \\+60 17-237 4058)(, oficina)", "put": "\\1 (Filipinas y Malasia) o +62 877-7837-4714 (otros países)\\2"},
+  {"id": "llms-primary-es", "locale": "es", "types": ["page"], "handles": ["llms-txt"], "find": "(\\(principal\\): \\+60 17-237 4058) \\(este número es atendido por el equipo de Chemiseed que apoya las consultas de Kudzu Seeds\\)", "put": "\\1 para compradores en Filipinas y Malasia, +62 877-7837-4714 para compradores de otros países (ambos números los atiende el equipo de Chemiseed que apoya las consultas de Kudzu Seeds)"},
+  {"id": "llms-canon-es", "locale": "es", "types": ["page"], "handles": ["llms-txt"], "find": "(Contacto canónico: WhatsApp \\+60 17-237 4058)(, oficina en Filipinas)", "put": "\\1 (Filipinas y Malasia) o +62 877-7837-4714 (otros países)\\2"},
+  {"id": "llms-contact-id", "locale": "id", "types": ["page"], "handles": ["llms-txt"], "find": "(Kontak: WhatsApp \\+60 17-237 4058)(, kantor)", "put": "\\1 (Filipina dan Malaysia) atau +62 877-7837-4714 (negara lain)\\2"},
+  {"id": "llms-primary-id", "locale": "id", "types": ["page"], "handles": ["llms-txt"], "find": "(\\(utama\\): \\+60 17-237 4058) \\(nomor ini dilayani oleh tim Chemiseed yang mendukung pertanyaan untuk Kudzu Seeds\\)", "put": "\\1 untuk pembeli di Filipina dan Malaysia, +62 877-7837-4714 untuk pembeli di negara lain (keduanya dilayani oleh tim Chemiseed yang mendukung pertanyaan untuk Kudzu Seeds)"},
+  {"id": "llms-canon-id", "locale": "id", "types": ["page"], "handles": ["llms-txt"], "find": "(Kontak resmi: WhatsApp \\+60 17-237 4058)(, kantor Filipina)", "put": "\\1 (Filipina dan Malaysia) atau +62 877-7837-4714 (negara lain)\\2"},
+
+  {"id": "tk-link-pj-en", "locale": "en", "types": ["product"], "handles": ["pueraria-javanica-pj"], "find": "(Recommended seeding rate \\(sown alone\\): 10 kg/ha \\(our recommendation\\)\\.)", "put": "\\1 Sowing steps and the rate per hectare: <a href=\"/pages/tropical-kudzu-seed\">tropical kudzu seed guide</a>."},
+  {"id": "tk-link-pj-es", "locale": "es", "types": ["product"], "handles": ["pueraria-javanica-pj"], "find": "(Dosis de siembra recomendada \\(sembrada sola\\): 10 kg/ha \\(nuestra recomendación\\)\\.)", "put": "\\1 Pasos de siembra y dosis por hectárea: <a href=\"/es/pages/tropical-kudzu-seed\">guía de semilla de kudzú tropical</a>."},
+  {"id": "tk-link-pj-fil", "locale": "fil", "types": ["product"], "handles": ["pueraria-javanica-pj"], "find": "(Inirerekomendang seeding rate \\(kapag itinanim nang mag-isa\\): 10 kg/ha \\(ang aming rekomendasyon\\)\\.)", "put": "\\1 Mga hakbang sa pagtatanim at dami kada ektarya: <a href=\"/fil/pages/tropical-kudzu-seed\">gabay sa binhi ng tropical kudzu</a>."},
+  {"id": "tk-link-pj-id", "locale": "id", "types": ["product"], "handles": ["pueraria-javanica-pj"], "find": "(Dosis benih yang dianjurkan \\(ditanam tunggal\\): 10 kg/ha \\(rekomendasi kami\\)\\.)", "put": "\\1 Langkah penanaman dan dosis per hektare: <a href=\"/id/pages/tropical-kudzu-seed\">panduan benih kudzu tropis</a>."},
+  {"id": "tk-link-exp-en", "locale": "en", "types": ["page"], "handles": ["cover-crop-seeds-export"], "find": "(<td>Pueraria javanica \\(PJ\\)</td>\\s*<td>[^<]*</td>\\s*<td>10 kg/ha sown alone\\.)(</td>)", "put": "\\1 <a href=\"/pages/tropical-kudzu-seed\">Seeding guide</a>\\2"},
+  {"id": "tk-link-exp-es", "locale": "es", "types": ["page"], "handles": ["cover-crop-seeds-export"], "find": "(<td>Pueraria javanica \\(PJ\\)</td>\\s*<td>[^<]*</td>\\s*<td>10 kg/ha sembrada sola\\.)(</td>)", "put": "\\1 <a href=\"/es/pages/tropical-kudzu-seed\">Guía de siembra</a>\\2"},
+  {"id": "tk-link-exp-fil", "locale": "fil", "types": ["page"], "handles": ["cover-crop-seeds-export"], "find": "(<td>Pueraria javanica \\(PJ\\)</td>\\s*<td>[^<]*</td>\\s*<td>10 kg/ha kapag itinanim nang mag-isa\\.)(</td>)", "put": "\\1 <a href=\"/fil/pages/tropical-kudzu-seed\">Gabay sa pagtatanim</a>\\2"},
+  {"id": "tk-link-exp-id", "locale": "id", "types": ["page"], "handles": ["cover-crop-seeds-export"], "find": "(<td>Pueraria javanica \\(PJ\\)</td>\\s*<td>[^<]*</td>\\s*<td>10 kg/ha ditanam tunggal\\.)(</td>)", "put": "\\1 <a href=\"/id/pages/tropical-kudzu-seed\">Panduan penanaman</a>\\2"}
+ ]
+}
