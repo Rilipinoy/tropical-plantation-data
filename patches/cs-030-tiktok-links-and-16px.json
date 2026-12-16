@@ -1,6 +1,6 @@
 {
  "store": "chemiseed",
- "active": true,
+ "active": false,
  "apply": true,
  "languages": [
   "es",
@@ -10,7 +10,7 @@
   "pt-BR",
   "th"
  ],
- "status": "16 Dec 2026 (Chemiseed pass, Shaharil 22:53 MYT): TikTok Shop listing links (links Shaharil gave on 16 Dec) on the five product pages TikTok carries, and the 15px table and reference text of the Latin America page raised to 16px (en, ms, id). Dry run 15:42Z: every rule matched once per record (109 rows, incl. the 8 other regional pages, which wait for Shaharil's yes in a separate patch). Apply.",
+ "status": "16 Dec 2026 (Chemiseed pass, Shaharil 22:53 MYT): TikTok Shop listing links (links Shaharil gave on 16 Dec) on the five product pages TikTok carries, and the Latin America page's 15px table and reference text raised to 16px (en, ms, id). Dry run 15:42Z matched every rule once per record. Applied 15:44Z: 28 saves, 0 errors, nothing left to match. The Spanish Latin America body (already 16px) is now marked outdated against the new English digest; its text is current and still served. Switched off.",
  "rules": [
   {
    "id": "tt-cm-wrap",
