@@ -1,9 +1,9 @@
 {
  "store": "kudzu",
- "active": true,
+ "active": false,
  "apply": true,
  "languages": ["fil", "es", "id"],
- "status": "16 Dec 2026, Kudzu hostile audit fixes (Shaharil: CEC rule and humic wording from his 13:43 Chemiseed answers, remove 100% Leonardite everywhere, WhatsApp by country from his 16:15 answer, tropical kudzu page links). Dry run first; each rule must match once in its record and language.",
+ "status": "Applied 16 Dec 2026 about 16:58 MYT: 48 rules, each matched once in the dry run; 24 saves, 0 errors. The four PJ link rules still match after the change because they add text after the matched sentence, so this patch must stay off (running it again would add the link twice). Switched off.",
  "rules": [
   {"id": "sb-leo-en-1", "locale": "en", "types": ["product"], "handles": ["soilboost-ea"], "find": "Derived from 100% Leonardite ore,", "put": "Derived from Leonardite ore,"},
   {"id": "sb-leo-en-2", "locale": "en", "types": ["product"], "handles": ["soilboost-ea"], "find": "produced from 100% Leonardite ore,", "put": "produced from Leonardite ore,"},
