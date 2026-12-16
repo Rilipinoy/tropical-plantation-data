@@ -1,0 +1,37 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "patch": "cs-026-fr-issu-de",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "issu à minerai de léonardite"
+   ],
+   "n": 1,
+   "near": "riqué exclusivement pour Chemiseed Sdn. Bhd. (Malaisie) et Kudzu Seeds Trading, issu à minerai de léonardite, utilisé pour favoriser l'état du sol et l'efficacité d'un programme de fertili",
+   "note": false,
+   "rule": "f26-issu",
+   "type": "product"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "f26-issu | fr | product | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
