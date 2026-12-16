@@ -1,0 +1,828 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "es",
+  "fr",
+  "id",
+  "ms",
+  "pt-BR",
+  "th"
+ ],
+ "status": "16 Dec 2026 (CS audit, Shaharil's answers 13:43): humic acid guaranteed at least 82% in Malay and Indonesian, '100%' removed before leonardite in every language, calculator scripts re-versioned for Spanish WhatsApp to Windhi, Spanish double colon. Probes r25/n25 only report. Dry run first.",
+ "rules": [
+  {
+   "id": "v25-nfc",
+   "locale": "*",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "/files/nfc\\-chemiseed\\-v7\\.js\\?v=1797374632\"",
+   "put": "/files/nfc-chemiseed-v7.js?v=1797400106\""
+  },
+  {
+   "id": "v25-erc",
+   "locale": "*",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "/files/erc\\-chemiseed\\-v3\\.js\\?v=1797374632\"",
+   "put": "/files/erc-chemiseed-v3.js?v=1797400106\""
+  },
+  {
+   "id": "v25-sbe",
+   "locale": "*",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "/files/sbe\\-chemiseed\\-v4\\.js\\?v=1797374632\"",
+   "put": "/files/sbe-chemiseed-v4.js?v=1797400106\""
+  },
+  {
+   "id": "h25-faq-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "find": "Kadar asam humat biasanya (<span class=\"d\">)?96[.,]55% berdasarkan analisis laboratorium",
+   "put": "Kadar asam humat \\1dijamin sedikitnya 82% berdasarkan analisis laboratorium",
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ]
+  },
+  {
+   "id": "h25-faq2-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "find": "sehingga\\ analisis\\ dilakukan\\ per\\ batch,\\ atas\\ permintaan,\\ dan\\ angka\\ di\\ atas\\ adalah\\ nilai\\ tipikal,\\ bukan\\ konstanta\\ yang\\ dijamin",
+   "put": "sehingga analisis dilakukan per batch, atas permintaan, dan angka lain di atas adalah nilai tipikal, bukan konstanta yang dijamin",
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ]
+  },
+  {
+   "id": "h25-dist-spec-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "find": "<strong>Asam\\ humat:</strong>\\ 96[.,]55%\\ berdasarkan\\ analisis\\ laboratorium</li>",
+   "put": "<strong>Asam humat:</strong> dijamin sedikitnya 82% berdasarkan analisis laboratorium</li>",
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ]
+  },
+  {
+   "id": "h25-dist-faq-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "find": "Asam humat 96[.,]55%\\ berdasarkan\\ analisis\\ laboratorium\\.\\ Bahan\\ baku",
+   "put": "Asam humat dijamin sedikitnya 82% berdasarkan analisis laboratorium. Bahan baku",
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ]
+  },
+  {
+   "id": "h25-dist-faq2-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "find": "pH\\ 3\\.84\\.\\ Angka\\-angka\\ ini\\ adalah\\ nilai\\ tipikal,\\ bukan\\ konstanta\\ yang\\ dijamin,\\ dan\\ bervariasi\\ antar\\ batch\\.",
+   "put": "pH 3.84. Selain kadar minimum asam humat yang dijamin, angka-angka ini adalah nilai tipikal, bukan konstanta yang dijamin, dan bervariasi antar batch.",
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ]
+  },
+  {
+   "id": "h25-dist-desc-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "find": "Analisis\\ tipikal:\\ 96[.,]55%\\ asam\\ humat\\ berdasarkan\\ analisis\\ laboratorium,\\ sulfur\\ 0\\.45%\\ sebagaimana\\ dikirim,\\ pH\\ 3\\.84\\.\\ Nilai\\ tipikal,\\ bukan\\ dijamin;",
+   "put": "Asam humat dijamin sedikitnya 82% berdasarkan analisis laboratorium. Analisis tipikal: sulfur 0.45% sebagaimana dikirim, pH 3.84. Nilai sulfur dan pH bersifat tipikal, bukan dijamin;",
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ]
+  },
+  {
+   "id": "h25-llms-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "find": "\\-\\ Analisis\\ tipikal,\\ asam\\ humat:\\ 96[.,]55%\\ berdasarkan\\ analisis\\ laboratorium",
+   "put": "- Analisis tipikal, asam humat: dijamin sedikitnya 82% berdasarkan analisis laboratorium",
+   "handles": [
+    "llms-txt"
+   ]
+  },
+  {
+   "id": "h25-obs-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "find": "Kadar\\ asam\\ humat\\ adalah\\ <strong>96[.,]55%\\ berdasarkan\\ analisis\\ laboratorium</strong>",
+   "put": "Kadar asam humat <strong>dijamin sedikitnya 82% berdasarkan analisis laboratorium</strong>",
+   "handles": [
+    "soilboost-ea-field-observations"
+   ]
+  },
+  {
+   "id": "h25-obs2-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "find": "atas\\ permintaan\\.\\ Ini\\ adalah\\ analisis\\ tipikal,\\ dan\\ Sertifikat\\ Analisis\\ untuk\\ batch\\ yang\\ dipasok",
+   "put": "atas permintaan. Selain kadar minimum asam humat yang dijamin, ini adalah analisis tipikal, dan Sertifikat Analisis untuk batch yang dipasok",
+   "handles": [
+    "soilboost-ea-field-observations"
+   ]
+  },
+  {
+   "id": "h25-calc-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "find": "Analisis\\ tipikal,\\ sebagaimana\\ tercantum\\ dalam\\ Sertifikat\\ Analisis\\ produk:\\ 96[.,]55\\ persen\\ asam\\ humat\\ berdasarkan\\ analisis\\ laboratorium,\\ pH\\ 3,84,\\ dan\\ sulfur",
+   "put": "Asam humat dijamin sedikitnya 82 persen berdasarkan analisis laboratorium. Analisis tipikal, sebagaimana tercantum dalam Sertifikat Analisis produk: pH 3,84 dan sulfur",
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ]
+  },
+  {
+   "id": "h25-coll-id",
+   "locale": "id",
+   "types": [
+    "collection"
+   ],
+   "find": "Nilai\\ spesifikasi\\ SoilBoost\\ EA\\ yang\\ dipublikasikan\\ adalah\\ nilai\\ tipikal,\\ bukan\\ konstanta\\ yang\\ dijamin:\\ asam\\ humat\\ 96[.,]55%\\ menurut\\ analisis\\ laboratorium\\.",
+   "put": "Asam humat dalam SoilBoost EA dijamin sedikitnya 82% menurut analisis laboratorium. Nilai spesifikasi lain yang dipublikasikan adalah nilai tipikal, bukan konstanta yang dijamin.",
+   "handles": [
+    "soil-conditioners"
+   ]
+  },
+  {
+   "id": "h25-faq-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "find": "Asid humik lazimnya (<span class=\"d\">)?96[.,]55% mengikut analisis makmal",
+   "put": "Asid humik \\1dijamin sekurang-kurangnya 82% mengikut analisis makmal",
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ]
+  },
+  {
+   "id": "h25-faq2-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "find": "jadi\\ analisis\\ dijalankan\\ bagi\\ setiap\\ kelompok,\\ atas\\ permintaan,\\ dan\\ angka\\ di\\ atas\\ ialah\\ nilai\\ lazim,\\ bukan\\ pemalar\\ yang\\ dijamin",
+   "put": "jadi analisis dijalankan bagi setiap kelompok, atas permintaan, dan angka lain di atas ialah nilai lazim, bukan pemalar yang dijamin",
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ]
+  },
+  {
+   "id": "h25-dist-spec-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "find": "<strong>Asid\\ humik:</strong>\\ 96[.,]55%\\ mengikut\\ analisis\\ makmal</li>",
+   "put": "<strong>Asid humik:</strong> dijamin sekurang-kurangnya 82% mengikut analisis makmal</li>",
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ]
+  },
+  {
+   "id": "h25-dist-faq-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "find": "Asid humik 96[.,]55%\\ mengikut\\ analisis\\ makmal\\.\\ Bahan\\ mentah",
+   "put": "Asid humik dijamin sekurang-kurangnya 82% mengikut analisis makmal. Bahan mentah",
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ]
+  },
+  {
+   "id": "h25-dist-faq2-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "find": "pH\\ 3\\.84\\.\\ Angka\\ ini\\ ialah\\ nilai\\ tipikal,\\ bukan\\ nilai\\ tetap\\ yang\\ dijamin,\\ dan\\ berbeza\\ antara\\ kelompok\\.",
+   "put": "pH 3.84. Selain kandungan minimum asid humik yang dijamin, angka ini ialah nilai tipikal, bukan nilai tetap yang dijamin, dan berbeza antara kelompok.",
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ]
+  },
+  {
+   "id": "h25-dist-desc-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "find": "Analisis\\ tipikal:\\ 96[.,]55%\\ asid\\ humik\\ mengikut\\ analisis\\ makmal,\\ sulfur\\ 0\\.45%\\ seperti\\ dihantar,\\ pH\\ 3\\.84\\.\\ Nilai\\ tipikal,\\ bukan\\ dijamin;",
+   "put": "Asid humik dijamin sekurang-kurangnya 82% mengikut analisis makmal. Analisis tipikal: sulfur 0.45% seperti dihantar, pH 3.84. Nilai sulfur dan pH ialah nilai tipikal, bukan dijamin;",
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ]
+  },
+  {
+   "id": "h25-llms-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "find": "\\-\\ Analisis\\ tipikal,\\ asid\\ humik:\\ 96[.,]55%\\ mengikut\\ analisis\\ makmal",
+   "put": "- Analisis tipikal, asid humik: dijamin sekurang-kurangnya 82% mengikut analisis makmal",
+   "handles": [
+    "llms-txt"
+   ]
+  },
+  {
+   "id": "h25-obs-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "find": "Kandungan\\ asid\\ humik\\ ialah\\ <strong>96[.,]55%\\ mengikut\\ analisis\\ makmal</strong>",
+   "put": "Kandungan asid humik <strong>dijamin sekurang-kurangnya 82% mengikut analisis makmal</strong>",
+   "handles": [
+    "soilboost-ea-field-observations"
+   ]
+  },
+  {
+   "id": "h25-obs2-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "find": "atas\\ permintaan\\.\\ Ini\\ ialah\\ analisis\\ tipikal,\\ dan\\ Sijil\\ Analisis\\ bagi\\ kelompok\\ yang\\ dibekalkan",
+   "put": "atas permintaan. Selain kandungan minimum asid humik yang dijamin, ini ialah analisis tipikal, dan Sijil Analisis bagi kelompok yang dibekalkan",
+   "handles": [
+    "soilboost-ea-field-observations"
+   ]
+  },
+  {
+   "id": "h25-calc-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "find": "Analisis\\ tipikal,\\ seperti\\ yang\\ dilaporkan\\ dalam\\ Sijil\\ Analisis\\ produk:\\ 96[.,]55\\ peratus\\ asid\\ humik\\ mengikut\\ analisis\\ makmal,\\ pH\\ 3\\.84,\\ dan\\ sulfur",
+   "put": "Asid humik dijamin sekurang-kurangnya 82 peratus mengikut analisis makmal. Analisis tipikal, seperti yang dilaporkan dalam Sijil Analisis produk: pH 3.84 dan sulfur",
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ]
+  },
+  {
+   "id": "h25-coll-ms",
+   "locale": "ms",
+   "types": [
+    "collection"
+   ],
+   "find": "Nilai\\ spesifikasi\\ yang\\ diterbitkan\\ untuk\\ SoilBoost\\ EA\\ ialah\\ nilai\\ tipikal,\\ bukan\\ pemalar\\ yang\\ dijamin:\\ asid\\ humik\\ 96[.,]55%\\ mengikut\\ analisis\\ makmal\\.",
+   "put": "Asid humik dalam SoilBoost EA dijamin sekurang-kurangnya 82% mengikut analisis makmal. Nilai spesifikasi lain yang diterbitkan ialah nilai tipikal, bukan pemalar yang dijamin.",
+   "handles": [
+    "soil-conditioners"
+   ]
+  },
+  {
+   "id": "g25-es",
+   "locale": "es",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "([ÁáAa]cido húmico:(?:</strong>)?) garantizado: al menos 82\\s?% de ácido húmico según",
+   "put": "\\1 garantizado al menos 82% según"
+  },
+  {
+   "id": "l25-en-cell",
+   "locale": "en",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "<(td|dd)>100% leonardite",
+   "put": "<\\1>Leonardite"
+  },
+  {
+   "id": "l25-en",
+   "locale": "en",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "100% ((?:bijih )?[Ll]eonardite)",
+   "put": "\\1"
+  },
+  {
+   "id": "l25-en-rev",
+   "locale": "en",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "([Ll]eonardite(?: ore)?) 100%",
+   "put": "\\1"
+  },
+  {
+   "id": "l25-id-li",
+   "locale": "id",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "<li>100%\\ zat\\ humat\\ dari\\ Leonardite\\.</li>",
+   "put": "<li>Zat humat dari Leonardite.</li>"
+  },
+  {
+   "id": "l25-id-cell",
+   "locale": "id",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "<(td|dd)>100% bijih leonardit",
+   "put": "<\\1>Bijih leonardit"
+  },
+  {
+   "id": "l25-id",
+   "locale": "id",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "100% ((?:bijih )?[Ll]eonardit)",
+   "put": "\\1"
+  },
+  {
+   "id": "l25-id-rev",
+   "locale": "id",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "((?:bijih )?[Ll]eonardite?) 100%",
+   "put": "\\1"
+  },
+  {
+   "id": "l25-ms-li",
+   "locale": "ms",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "<li>100%\\ bahan\\ humik\\ terbitan\\ Leonardite\\.</li>",
+   "put": "<li>Bahan humik terbitan Leonardite.</li>"
+  },
+  {
+   "id": "l25-ms-cell",
+   "locale": "ms",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "<(td|dd)>100% bijih leonardit",
+   "put": "<\\1>Bijih leonardit"
+  },
+  {
+   "id": "l25-ms",
+   "locale": "ms",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "100% ((?:bijih )?[Ll]eonardit)",
+   "put": "\\1"
+  },
+  {
+   "id": "l25-ms-rev",
+   "locale": "ms",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "((?:bijih )?[Ll]eonardite?) 100%",
+   "put": "\\1"
+  },
+  {
+   "id": "l25-es-al",
+   "locale": "es",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "derivadas\\ al\\ 100%\\ de\\ leonardita",
+   "put": "derivadas de leonardita"
+  },
+  {
+   "id": "l25-es-enun",
+   "locale": "es",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "derivado\\ en\\ un\\ 100%\\ de\\ mineral\\ de\\ leonardita",
+   "put": "derivado de mineral de leonardita"
+  },
+  {
+   "id": "l25-es-cell",
+   "locale": "es",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "<(td|dd)>100% mineral de leonardita",
+   "put": "<\\1>Mineral de leonardita"
+  },
+  {
+   "id": "l25-es-meta",
+   "locale": "es",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "\\(100\\s?% leonardita\\)",
+   "put": "(a base de leonardita)"
+  },
+  {
+   "id": "l25-es",
+   "locale": "es",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "100\\s?%\\s(?:de\\s)?((?:mineral de\\s)?[Ll]eonardita)",
+   "put": "\\1"
+  },
+  {
+   "id": "l25-es-rev",
+   "locale": "es",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "([Ll]eonardita) (?:al )?100\\s?%",
+   "put": "\\1"
+  },
+  {
+   "id": "l25-es-en",
+   "locale": "es",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "100% ([Ll]eonardite)",
+   "put": "\\1"
+  },
+  {
+   "id": "l25-pt-cell",
+   "locale": "pt-BR",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "<(td|dd)>100% minério de leonardita",
+   "put": "<\\1>Minério de leonardita"
+  },
+  {
+   "id": "l25-pt-meta",
+   "locale": "pt-BR",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "SoilBoost\\ EA,\\ 100%\\ leonardita\\.",
+   "put": "SoilBoost EA, à base de leonardita."
+  },
+  {
+   "id": "l25-pt",
+   "locale": "pt-BR",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "100\\s?%\\s(?:de\\s)?((?:minério de\\s)?[Ll]eonardita)",
+   "put": "\\1"
+  },
+  {
+   "id": "l25-pt-rev",
+   "locale": "pt-BR",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "([Ll]eonardita) 100\\s?%",
+   "put": "\\1"
+  },
+  {
+   "id": "l25-pt-en",
+   "locale": "pt-BR",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "100% ([Ll]eonardite)",
+   "put": "\\1"
+  },
+  {
+   "id": "l25-fr",
+   "locale": "fr",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "100(?:\\s| | |&nbsp;)?%\\s(?:de\\s)?((?:minerai de\\s)?l[ée]onardite)",
+   "put": "\\1"
+  },
+  {
+   "id": "l25-fr-en",
+   "locale": "fr",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "100% ([Ll]eonardite)",
+   "put": "\\1"
+  },
+  {
+   "id": "l25-th-rev",
+   "locale": "th",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "(ลีโอนาร์ไดต์)\\s?100\\s?%",
+   "put": "\\1"
+  },
+  {
+   "id": "l25-th",
+   "locale": "th",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "100\\s?%\\s?(ลีโอนาร์ไดต์)",
+   "put": "\\1"
+  },
+  {
+   "id": "l25-th-en",
+   "locale": "th",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "100% ([Ll]eonardite)",
+   "put": "\\1"
+  },
+  {
+   "id": "r25-9655",
+   "locale": "*",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ],
+   "find": "(?s).{0,100}96[.,]55.{0,100}",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "r25-leo",
+   "locale": "*",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ],
+   "find": "(?i).{0,40}100(?:\\s| | |&nbsp;)?%[^<.]{0,40}?l[eé][oó]nardit.{0,30}",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "r25-leo-rev",
+   "locale": "*",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ],
+   "find": "(?i).{0,40}l[eé][oó]nardit\\w*(?:\\s(?:ore|bijih))?\\s(?:al\\s)?100(?:\\s| | |&nbsp;)?%.{0,30}",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "r25-leo-th",
+   "locale": "th",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ],
+   "find": ".{0,40}(?:ลีโอนาร์[^<]{0,20}100|100\\s?%[^<]{0,40}ลีโอนาร์).{0,30}",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "n25-cite-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "find": "(?i)[^\\n]{0,40}humic acid content[^\\n]{0,250}",
+   "put": "",
+   "handles": [
+    "llms-txt"
+   ],
+   "note": true
+  },
+  {
+   "id": "n25-cite-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "find": "[^\\n]{0,10}Kutip kandungan asam humat[^\\n]{0,250}",
+   "put": "",
+   "handles": [
+    "llms-txt"
+   ],
+   "note": true
+  },
+  {
+   "id": "n25-cite-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "find": "[^\\n]{0,10}Petik kandungan asid humik[^\\n]{0,250}",
+   "put": "",
+   "handles": [
+    "llms-txt"
+   ],
+   "note": true
+  },
+  {
+   "id": "n25-82",
+   "locale": "*",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": ".{0,60}\\b82(?:\\s| )?%.{0,60}",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "n25-wa-es",
+   "locale": "es",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ],
+   "find": ".{0,60}(?:60172374058|17[\\s .-]?237[\\s .-]?4058).{0,40}",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "n25-wa-fr",
+   "locale": "fr",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ],
+   "find": ".{0,60}(?:60172374058|17[\\s .-]?237[\\s .-]?4058).{0,40}",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "n25-wa-pt-BR",
+   "locale": "pt-BR",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ],
+   "find": ".{0,60}(?:60172374058|17[\\s .-]?237[\\s .-]?4058).{0,40}",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "n25-wa-th",
+   "locale": "th",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ],
+   "find": ".{0,60}(?:60172374058|17[\\s .-]?237[\\s .-]?4058).{0,40}",
+   "put": "",
+   "note": true
+  }
+ ]
+}
