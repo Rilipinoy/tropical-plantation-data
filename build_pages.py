@@ -68,13 +68,13 @@ CSS = """<style>
 .pd h3{font-size:19px;line-height:1.3;color:var(--ink);margin:24px 0 6px}
 .pd a{color:var(--b);text-decoration:underline;text-underline-offset:2px}
 .pd .pd-lead{font-size:clamp(18px,2.4vw,21px);line-height:1.5}
-.pd .pd-meta{font-size:15px;color:var(--mut)}
+.pd .pd-meta{font-size:16px;color:var(--mut)}
 .pd .pd-nav{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0;padding:0;list-style:none}
 .pd .pd-nav a{display:flex;align-items:center;min-height:44px;padding:8px 16px;border:1px solid var(--b);border-radius:999px;text-decoration:none;font-weight:600;font-size:16px}
 .pd .pd-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:20px 0}
 .pd .pd-stat{background:var(--tint);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
 .pd .pd-stat b{display:block;font-size:26px;line-height:1.2;color:var(--b)}
-.pd .pd-stat span{display:block;font-size:15px;color:var(--mut)}
+.pd .pd-stat span{display:block;font-size:16px;color:var(--mut)}
 .pd .pd-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;margin:14px 0}
 .pd table{width:100%%;border-collapse:collapse;font-size:16px;margin:0}
 .pd th{background:var(--b);color:#fff;text-align:left;padding:11px 12px;font-weight:600;white-space:nowrap}
@@ -85,8 +85,8 @@ CSS = """<style>
 .pd .pd-barcell{width:28%%;min-width:90px}
 .pd svg{display:block;width:100%%;height:auto}
 .pd .pd-chart{border:1px solid var(--line);border-radius:12px;padding:14px;margin:14px 0;background:#fff}
-.pd .pd-axis{display:flex;justify-content:space-between;font-size:14px;color:var(--mut);margin-top:4px}
-.pd .pd-key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;margin:0 0 8px;padding:0;list-style:none}
+.pd .pd-axis{display:flex;justify-content:space-between;font-size:16px;color:var(--mut);margin-top:4px}
+.pd .pd-key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:16px;margin:0 0 8px;padding:0;list-style:none}
 .pd .pd-key i{display:inline-block;width:14px;height:4px;border-radius:0;margin-right:6px;vertical-align:middle}
 .pd .pd-pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:12px 0}
 .pd label{display:block;font-weight:600;font-size:16px}
@@ -104,10 +104,10 @@ CSS = """<style>
 .pd .pd-cta p{color:#fff}
 .pd .pd-list{padding:0;margin:8px 0;list-style:none}
 .pd .pd-list li{padding:2px 0 12px;border-top:1px solid var(--line)}
-.pd .pd-list li span{display:block;font-size:15px;color:var(--mut)}
+.pd .pd-list li span{display:block;font-size:16px;color:var(--mut)}
 .pd .pd-list a{display:block;padding:11px 0 9px;font-weight:600}
 @media(max-width:600px){.pd{font-size:16px}.pd th,.pd td{padding:9px 10px}.pd .pd-hide{display:none}.pd .pd-stat b{font-size:22px}}
-.pd p.pd-lead{font-size:clamp(20px,2.6vw,24px)!important}.pd p.pd-meta{font-size:15px!important}.pd p.pd-out{font-size:17px!important}.pd .pd-card p,.pd .pd-box,.pd .pd-box p{font-size:16px!important}
+.pd p.pd-lead{font-size:clamp(20px,2.6vw,24px)!important}.pd p.pd-meta{font-size:16px!important}.pd p.pd-out{font-size:17px!important}.pd .pd-card p,.pd .pd-box,.pd .pd-box p{font-size:16px!important}
 [data-cp-body]:has(>.pd){max-width:none!important}.pd>p{max-width:72ch}.pd.pd .pd-card.pd-card h3{margin-top:0!important}.pd.pd .pd-cta.pd-cta h2{margin:0 0 8px!important;color:#fff!important}.pd.pd .pd-cta.pd-cta p{color:#fff!important}
 .pd.pd.pd table td,.pd.pd.pd table th{min-width:0}@media(max-width:600px){.pd.pd.pd table td,.pd.pd.pd table th{padding:10px 8px!important}}
 .pd .pd-key svg{display:inline-block;width:14px;height:4px;margin-right:6px;vertical-align:middle}
@@ -120,9 +120,9 @@ CSS = """<style>
 .pd .pd-x svg{width:16px;height:16px}
 .pd.pd .pd-lb{position:absolute;z-index:40;left:0;right:0;top:100%%;margin:4px 0 0!important;padding:4px!important;list-style:none;background:#fff;border:1px solid #94a3b8;border-radius:10px;box-shadow:0 8px 24px rgba(15,23,42,.18);max-height:336px;overflow-y:auto}
 .pd.pd .pd-lb li{display:flex;flex-direction:column;justify-content:center;min-height:48px;margin:0!important;padding:6px 12px!important;border-radius:8px;cursor:pointer;font-size:17px;font-weight:600;line-height:1.3}
-.pd .pd-lb li span{font-size:14px;font-weight:400;color:var(--mut)}
+.pd .pd-lb li span{font-size:16px;font-weight:400;color:var(--mut)}
 .pd .pd-lb li[aria-selected=true],.pd .pd-lb li:hover{background:var(--tint);box-shadow:inset 0 0 0 2px var(--b)}
-.pd p.pd-hint{font-size:15px!important;color:var(--mut);margin:8px 0 0;min-height:24px}
+.pd p.pd-hint{font-size:16px!important;color:var(--mut);margin:8px 0 0;min-height:24px}
 .pd .pd-res{border:1px solid var(--line);border-radius:14px;padding:18px;margin:20px 0;background:#fff;scroll-margin-top:96px}
 .pd.pd .pd-res.pd-res h3{margin:0 0 8px!important;color:var(--b);font-size:22px}
 .pd .pd-res .pd-chart,.pd .pd-res .pd-scroll{margin:12px 0}
@@ -135,17 +135,17 @@ CSS = """<style>
 .pd summary::-webkit-details-marker{display:none}
 .pd summary::after{content:'';position:absolute;right:20px;top:50%%;width:10px;height:10px;margin-top:-8px;border-right:2px solid var(--b);border-bottom:2px solid var(--b);transform:rotate(45deg)}
 .pd details[open]>summary::after{transform:rotate(-135deg);margin-top:-2px}
-.pd summary span{font-weight:400;font-size:15px;color:var(--mut)}
+.pd summary span{font-weight:400;font-size:16px;color:var(--mut)}
 .pd details>.pd-scroll{border:0;border-top:1px solid var(--line);border-radius:0 0 12px 12px;margin:0}
 .pd .pd-pt td:nth-child(n+2),.pd .pd-pt th:nth-child(n+2){text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-.pd .pd-pt td span{display:block;font-size:14px;color:var(--mut);white-space:normal}
+.pd .pd-pt td span{display:block;font-size:16px;color:var(--mut);white-space:normal}
 .pd td .pd-n{display:inline-block;min-width:2em;color:var(--mut);font-variant-numeric:tabular-nums}
 .pd th button{all:unset;display:inline-flex;align-items:center;gap:6px;min-height:28px;cursor:pointer}
 .pd th button::after{content:'';border:4px solid transparent;border-top-color:currentColor;margin-top:4px;opacity:.55}
 .pd th[aria-sort=descending] button::after{opacity:1}
 .pd th[aria-sort=ascending] button::after{border-top-color:transparent;border-bottom-color:currentColor;margin-top:-4px;opacity:1}
 .pd th button:focus-visible{outline:2px solid #fff;outline-offset:3px}
-.pd p.pd-swipe{display:none;font-size:14px!important;color:var(--mut);margin:0 0 4px}
+.pd p.pd-swipe{display:none;font-size:16px!important;color:var(--mut);margin:0 0 4px}
 .pd.pd .pd-ctry{columns:4 150px;column-gap:20px;margin:0!important;padding:4px 16px 12px!important;list-style:none}
 .pd.pd .pd-ctry li{margin:0!important;padding:0!important;break-inside:avoid}
 .pd .pd-ctry a{display:flex;align-items:center;min-height:44px}
