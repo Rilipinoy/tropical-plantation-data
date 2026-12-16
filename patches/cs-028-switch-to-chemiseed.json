@@ -1,0 +1,150 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "es",
+  "fr",
+  "id",
+  "ms",
+  "pt-BR",
+  "th"
+ ],
+ "status": "16 Dec 2026 (CS audit). Shaharil 14:51: 'Ok let's switch to Chemiseed. All Malaysian enquiries goes to Zaid, everything else goes to Windhi'. The Borneo distributor and Malaysian government supply pages name Chemiseed instead of Zaid or the Malaysia team; Spanish text shows Windhi's number. Dry run first.",
+ "rules": [
+  {
+   "id": "s28-bor-mail",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "find": "<a\\ href=\"mailto:zaid@chemiseed\\.com\">zaid@chemiseed\\.com</a>",
+   "put": "<a href=\"mailto:info@chemiseed.com\">info@chemiseed.com</a>",
+   "handles": [
+    "soilboost-distributor-borneo"
+   ]
+  },
+  {
+   "id": "s28-bor-es-wa",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "find": "o\\ por\\ WhatsApp\\ al\\ \\+60\\ 17\\-237\\ 4058\\.",
+   "put": "o por WhatsApp al +62 877-7837-4714.",
+   "handles": [
+    "soilboost-distributor-borneo"
+   ]
+  },
+  {
+   "id": "s28-gov-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "find": "use\\ our\\ quotation\\ form\\ or\\ contact\\ our\\ Malaysia\\ team\\.",
+   "put": "use our quotation form or contact Chemiseed.",
+   "handles": [
+    "government-cover-crop-supply-malaysia"
+   ]
+  },
+  {
+   "id": "s28-gov-en-2",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "find": "use\\ our\\ quotation\\ form\\ or\\ contact\\ the\\ Chemiseed\\ Malaysia\\ team\\.",
+   "put": "use our quotation form or contact Chemiseed.",
+   "handles": [
+    "government-cover-crop-supply-malaysia"
+   ]
+  },
+  {
+   "id": "s28-gov-en-3",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "find": "or\\ contact\\ the\\ Chemiseed\\ Malaysia\\ team\\ by\\ WhatsApp\\ on",
+   "put": "or contact Chemiseed by WhatsApp on",
+   "handles": [
+    "government-cover-crop-supply-malaysia"
+   ]
+  },
+  {
+   "id": "s28-gov-ms-1",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "find": "atau\\ hubungi\\ pasukan\\ Chemiseed\\ Malaysia\\.",
+   "put": "atau hubungi Chemiseed.",
+   "handles": [
+    "government-cover-crop-supply-malaysia"
+   ]
+  },
+  {
+   "id": "s28-gov-ms-2",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "find": "atau\\ hubungi\\ pasukan\\ Chemiseed\\ Malaysia\\ melalui\\ WhatsApp\\ di",
+   "put": "atau hubungi Chemiseed melalui WhatsApp di",
+   "handles": [
+    "government-cover-crop-supply-malaysia"
+   ]
+  },
+  {
+   "id": "s28-gov-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "find": "o\\ contacte\\ a\\ nuestro\\ equipo\\ en\\ Malasia\\.",
+   "put": "o contacte a Chemiseed.",
+   "handles": [
+    "government-cover-crop-supply-malaysia"
+   ]
+  },
+  {
+   "id": "s28-gov-es-2",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "find": "o\\ contacte\\ al\\ equipo\\ de\\ Chemiseed\\ en\\ Malasia\\.",
+   "put": "o contacte a Chemiseed.",
+   "handles": [
+    "government-cover-crop-supply-malaysia"
+   ]
+  },
+  {
+   "id": "s28-gov-es-3",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "find": "o\\ contacte\\ al\\ equipo\\ de\\ Chemiseed\\ en\\ Malasia\\ por\\ WhatsApp\\ al\\ \\+60\\ 17\\-237\\ 4058",
+   "put": "o contacte a Chemiseed por WhatsApp al +62 877-7837-4714",
+   "handles": [
+    "government-cover-crop-supply-malaysia"
+   ]
+  },
+  {
+   "id": "n28-left",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "find": "(?i).{0,70}(?:zaid@|Malaysia team|equipo de Chemiseed en Malasia|equipo en Malasia|pasukan Chemiseed (?:di )?Malaysia|tim Chemiseed (?:di )?Malaysia|tim kami di Malaysia).{0,50}",
+   "put": "",
+   "handles": [
+    "soilboost-distributor-borneo",
+    "government-cover-crop-supply-malaysia"
+   ],
+   "note": true
+  }
+ ]
+}

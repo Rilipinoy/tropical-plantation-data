@@ -1,0 +1,52 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "es",
+  "fr",
+  "id",
+  "ms",
+  "pt-BR",
+  "th"
+ ],
+ "status": "16 Dec 2026 (CS audit): calculator scripts that send visitors outside the Malaysia market to Windhi (nfc v8, erc v4, sbe v5). Goes live together with theme CS v63, only after Shaharil's yes. Dry run first.",
+ "rules": [
+  {
+   "id": "v29-nfc",
+   "locale": "*",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "/files/nfc\\-chemiseed\\-v7\\.js\\?v=1797400106\"",
+   "put": "/files/nfc-chemiseed-v8.js?v=1797404789\""
+  },
+  {
+   "id": "v29-erc",
+   "locale": "*",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "/files/erc\\-chemiseed\\-v3\\.js\\?v=1797400106\"",
+   "put": "/files/erc-chemiseed-v4.js?v=1797404790\""
+  },
+  {
+   "id": "v29-sbe",
+   "locale": "*",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "/files/sbe\\-chemiseed\\-v4\\.js\\?v=1797400106\"",
+   "put": "/files/sbe-chemiseed-v5.js?v=1797404790\""
+  }
+ ]
+}
