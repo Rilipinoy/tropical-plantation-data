@@ -1,0 +1,1440 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "patch": "kz-015-audit-probe",
+ "rows": [
+  {
+   "action": "note",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<dd>We export from Davao City. Kudzu Seeds Trading and our sister company, Chemiseed Sdn. "
+   ],
+   "n": 1,
+   "near": "siness day (Philippine time)</dd>\n<dt>Buying from outside the Philippines?</dt>\n<dd>We export from Davao City. Kudzu Seeds Trading and our sister company, Chemiseed Sdn. Bhd. (<a href=\"https://chemiseed.com\" rel=\"noopener\">chemiseed.com</a>), serve the same countries: depending on the import and export requiremen",
+   "note": true,
+   "rule": "p15-team-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "style=\"color:#475569;font-size:.95em;font-weight:400\">Answered by the Chemiseed team, Mala"
+   ],
+   "n": 1,
+   "near": "atsApp</h4>\n<p><a href=\"https://wa.me/60172374058\">+60 17-237 4058</a><br><span style=\"color:#475569;font-size:.95em;font-weight:400\">Answered by the Chemiseed team, Malaysia</span></p>\n</div>\n</div>\n\n<h2>Our story</h2>\n<p class=\"ksab-sub\">Supplying plantations sin",
+   "note": true,
+   "rule": "p15-team-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "style=\"color:#475569;font-size:.95em;font-weight:400\">Atendido por el equipo de Chemiseed,"
+   ],
+   "n": 1,
+   "near": "atsApp</h4>\n<p><a href=\"https://wa.me/60172374058\">+60 17-237 4058</a><br><span style=\"color:#475569;font-size:.95em;font-weight:400\">Atendido por el equipo de Chemiseed, Malasia</span></p>\n</div>\n</div>\n\n<h2>Nuestra historia</h2>\n<p class=\"ksab-sub\">Abastecemos a plan",
+   "note": true,
+   "rule": "p15-team-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "an style=\"color:#475569;font-size:.95em;font-weight:400\">Dijawab oleh tim Chemiseed, Malay"
+   ],
+   "n": 1,
+   "near": ">WhatsApp</h4>\n<p><a href=\"https://wa.me/60172374058\">+60 17-237 4058</a><br><span style=\"color:#475569;font-size:.95em;font-weight:400\">Dijawab oleh tim Chemiseed, Malaysia</span></p>\n</div>\n</div>\n\n<h2>Kisah kami</h2>\n<p class=\"ksab-sub\">Memasok perkebunan sejak",
+   "note": true,
+   "rule": "p15-team-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "terms-of-service",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<li>Buyers outside the Philippines: Windhi Trianugrayati, <a href=\"mailto:windhi@chemiseed",
+    "om\">windhi@chemiseed.com</a>"
+   ],
+   "n": 2,
+   "near": "Philippines: <a href=\"mailto:info@kudzuseeds.com\">info@kudzuseeds.com</a>\n</li>\n<li>Buyers outside the Philippines: Windhi Trianugrayati, <a href=\"mailto:windhi@chemiseed.com\">windhi@chemiseed.com</a>\n</li>\n<li>Phone (calls only): <a href=\"tel:+6391537",
+   "note": true,
+   "rule": "p15-windhi",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "terms-of-service",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "href=\"https://wa.me/60172374058\">+60 17-237 4058</a> (answered by the team at our sister c"
+   ],
+   "n": 1,
+   "near": " only): <a href=\"tel:+639153794846\">+63 915 379 4846</a>\n</li>\n<li>WhatsApp: <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a> (answered by the team at our sister company, Chemiseed Sdn. Bhd.)</li>\n</ul>\n\n<h2>Related</h2>\n<ul>\n<li><a href=\"/policies/shipping-policy\">Shipping P",
+   "note": true,
+   "rule": "p15-team-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "terms-of-service",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<li>Mga mamimili sa labas ng Pilipinas: Windhi Trianugrayati, <a href=\"mailto:windhi@chemi",
+    "om\">windhi@chemiseed.com</a></li>"
+   ],
+   "n": 2,
+   "near": "sa Pilipinas: <a href=\"mailto:info@kudzuseeds.com\">info@kudzuseeds.com</a></li>\n<li>Mga mamimili sa labas ng Pilipinas: Windhi Trianugrayati, <a href=\"mailto:windhi@chemiseed.com\">windhi@chemiseed.com</a></li>\n<li>Telepono (tawag lamang): <a href=\"tel:+639",
+   "note": true,
+   "rule": "p15-windhi",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "terms-of-service",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<li>Compradores fuera de Filipinas: Windhi Trianugrayati, <a href=\"mailto:windhi@chemiseed",
+    "om\">windhi@chemiseed.com</a>"
+   ],
+   "n": 2,
+   "near": "n Filipinas: <a href=\"mailto:info@kudzuseeds.com\">info@kudzuseeds.com</a>\n</li>\n<li>Compradores fuera de Filipinas: Windhi Trianugrayati, <a href=\"mailto:windhi@chemiseed.com\">windhi@chemiseed.com</a>\n</li>\n<li>Teléfono (solo llamadas): <a href=\"tel:+6",
+   "note": true,
+   "rule": "p15-windhi",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "terms-of-service",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<li>Pembeli di luar Filipina: Windhi Trianugrayati, <a href=\"mailto:windhi@chemiseed.com\">"
+   ],
+   "n": 1,
+   "near": "di Filipina: <a href=\"mailto:info@kudzuseeds.com\">info@kudzuseeds.com</a>\n</li>\n<li>Pembeli di luar Filipina: Windhi Trianugrayati, <a href=\"mailto:windhi@chemiseed.com\">windhi@chemiseed.com</a>\n</li>\n<li>Telepon (hanya panggilan): <a href=\"tel:+639153794846\">+63 915 379 48",
+   "note": true,
+   "rule": "p15-windhi",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "em> pooling humic acid fertilizer trials. Across that pooled dataset, humic acid amendment"
+   ],
+   "n": 1,
+   "near": "t</h3>\n<p>Ma, Cheng and Zhang (2024) published a meta-analysis in <em>Agronomy</em> pooling humic acid fertilizer trials. Across that pooled dataset, humic acid amendment was associated with an average 12% increase in crop yield, 27% increase in nitrogen use efficiency and 17% increase in nitrogen uptake.</p>\n<p><strong>Read that car",
+   "note": true,
+   "rule": "p15-humic-pct",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "l ng humic acid fertilizer. Sa buong pinagsamang dataset na iyon, ang humic acid amendment"
+   ],
+   "n": 1,
+   "near": "2024) ng isang meta-analysis sa <em>Agronomy</em> na pinagsama-sama ang mga trial ng humic acid fertilizer. Sa buong pinagsamang dataset na iyon, ang humic acid amendment ay naiugnay sa average na 12% na pagtaas sa ani ng pananim, 27% na pagtaas sa nitrogen use efficiency at 17% na pagtaas sa nitrogen uptake.</p>\n<p><strong>Basa",
+   "note": true,
+   "rule": "p15-humic-pct",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " con ácido húmico. En ese conjunto de datos agrupado, la enmienda con ácido húmico se asoc"
+   ],
+   "n": 1,
+   "near": "licaron en <em>Agronomy</em> un metaanálisis que agrupa ensayos de fertilizantes con ácido húmico. En ese conjunto de datos agrupado, la enmienda con ácido húmico se asoció con un aumento promedio de 12% en el rendimiento de los cultivos, de 27% en la eficiencia de uso del nitrógeno y de 17% en la absorción de nitrógeno.</p>\n<p><st",
+   "note": true,
+   "rule": "p15-humic-pct",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "aan pupuk asam humat. Pada kumpulan data gabungan tersebut, pemberian asam humat dikaitkan"
+   ],
+   "n": 1,
+   "near": "024) menerbitkan meta-analisis dalam <em>Agronomy</em> yang menggabungkan percobaan pupuk asam humat. Pada kumpulan data gabungan tersebut, pemberian asam humat dikaitkan dengan kenaikan rata-rata 12% pada hasil tanaman, kenaikan 27% pada efisiensi penggunaan nitrogen, dan kenaikan 17% pada serapan nitrogen.</p>\n<p><strong>Bacal",
+   "note": true,
+   "rule": "p15-humic-pct",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "- WhatsApp (primary): +60 17-237 4058 (this number is staffed by the Chemiseed team suppor"
+   ],
+   "n": 1,
+   "near": "hilippine time).\n\n## Contact Information\n\n- Website: https://www.kudzuseeds.com\n- WhatsApp (primary): +60 17-237 4058 (this number is staffed by the Chemiseed team supporting Kudzu Seeds inquiries)\n- Philippine office phone: +63 915 379 4846\n- Email: info@kudzuseeds.com\n- Post",
+   "note": true,
+   "rule": "p15-team-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "App (pangunahin): +60 17-237 4058 (ang numerong ito ay hinahawakan ng Chemiseed team na su"
+   ],
+   "n": 1,
+   "near": " Impormasyon sa Pakikipag-ugnayan\n\n- Website: https://www.kudzuseeds.com\n- WhatsApp (pangunahin): +60 17-237 4058 (ang numerong ito ay hinahawakan ng Chemiseed team na sumusuporta sa mga katanungan para sa Kudzu Seeds)\n- Telepono ng opisina sa Pilipinas: +63 915 379 4846\n- Email: info@kudzuseeds.c",
+   "note": true,
+   "rule": "p15-team-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "WhatsApp (principal): +60 17-237 4058 (este número es atendido por el equipo de Chemiseed "
+   ],
+   "n": 1,
+   "near": "ipinas).\n\n## Información de contacto\n\n- Sitio web: https://www.kudzuseeds.com\n- WhatsApp (principal): +60 17-237 4058 (este número es atendido por el equipo de Chemiseed que apoya las consultas de Kudzu Seeds)\n- Teléfono de la oficina en Filipinas: +63 915 379 4846\n- Correo electrónico: i",
+   "note": true,
+   "rule": "p15-team-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "- WhatsApp (utama): +60 17-237 4058 (nomor ini dilayani oleh tim Chemiseed yang mendukung "
+   ],
+   "n": 1,
+   "near": "(waktu Filipina).\n\n## Informasi kontak\n\n- Situs web: https://www.kudzuseeds.com\n- WhatsApp (utama): +60 17-237 4058 (nomor ini dilayani oleh tim Chemiseed yang mendukung pertanyaan untuk Kudzu Seeds)\n- Telepon kantor Filipina: +63 915 379 4846\n- Email: info@kudzuseeds.com\n- Alam",
+   "note": true,
+   "rule": "p15-team-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-seeds-southeast-asia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<p>Leonardite-derived humic acid soil conditioner, guaranteed at least 82% humic acid, wit"
+   ],
+   "n": 1,
+   "near": "iv class=\"ks-product-grid\">\n<div class=\"ks-product-card\">\n<h3>SoilBoost EA</h3>\n<p>Leonardite-derived humic acid soil conditioner, guaranteed at least 82% humic acid, with 0.45 percent sulfur and pH 3.84, used to support root development and nutrient uptake in plantation crops.</p>\n<",
+   "note": true,
+   "rule": "p15-humic-pct",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-seeds-latin-america",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "      \"text\": \"No. SoilBoost EA is a leonardite-derived humic acid soil conditioner guaran",
+    "<p>No. SoilBoost EA is a leonardite-derived humic acid soil conditioner guaranteed at leas"
+   ],
+   "n": 2,
+   "near": "st.</p>\n</div>\n<div class=\"ks-faq-item\">\n<h3>Is SoilBoost EA a fertilizer?</h3>\n<p>No. SoilBoost EA is a leonardite-derived humic acid soil conditioner guaranteed at least 82% humic acid, with 0.45 percent sulfur and pH 3.84. It is not a fertilizer and not a substitute for one, and it is not a fungicide ",
+   "note": true,
+   "rule": "p15-humic-pct",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-seeds-south-asia-india",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<p>Leonardite-derived humic acid soil conditioner, guaranteed at least 82% humic acid, 0.4"
+   ],
+   "n": 1,
+   "near": "Seeds Trading.</p>\n</li>\n<li>\n<a href=\"/products/soilboost-ea\">SoilBoost EA</a>\n<p>Leonardite-derived humic acid soil conditioner, guaranteed at least 82% humic acid, 0.45 percent sulfur, pH 3.84. It is a soil conditioner intended to support soil structure, nutrient availability and ",
+   "note": true,
+   "rule": "p15-humic-pct",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-seeds-south-asia-india",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<p>Leonardite-derived humic acid soil conditioner, garantisadong hindi bababa sa 82% humic"
+   ],
+   "n": 1,
+   "near": "Seeds Trading.</p>\n</li>\n<li>\n<a href=\"/products/soilboost-ea\">SoilBoost EA</a>\n<p>Leonardite-derived humic acid soil conditioner, garantisadong hindi bababa sa 82% humic acid, 0.45 porsiyentong sulfur, pH 3.84. Isa itong soil conditioner na nilalayong suportahan ang istruktura ng lupa, ang av",
+   "note": true,
+   "rule": "p15-humic-pct",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-seeds-africa",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<p>A leonardite-derived humic acid soil conditioner, guaranteed at least 82% humic acid, 0"
+   ],
+   "n": 1,
+   "near": "pj\">View Product</a>\n</div>\n<div class=\"ks-product-card\">\n<h3>SoilBoost EA</h3>\n<p>A leonardite-derived humic acid soil conditioner, guaranteed at least 82% humic acid, 0.45 percent sulfur, pH 3.84. Manufactured exclusively for Chemiseed Sdn. Bhd. and Kudzu Seeds Trading.</p>\n<p>It is ",
+   "note": true,
+   "rule": "p15-humic-pct",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-seeds-africa",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<p>Isang leonardite-derived humic acid soil conditioner, garantisadong hindi bababa sa 82%"
+   ],
+   "n": 1,
+   "near": "nan ang Produkto</a>\n</div>\n<div class=\"ks-product-card\">\n<h3>SoilBoost EA</h3>\n<p>Isang leonardite-derived humic acid soil conditioner, garantisadong hindi bababa sa 82% humic acid, 0.45 porsiyentong sulfur, pH 3.84. Eksklusibong ginawa para sa Chemiseed Sdn. Bhd. at Kudzu Seeds Trading.</p>\n<p>Gin",
+   "note": true,
+   "rule": "p15-humic-pct",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "internal-lead-scoring-map",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "126232;\">HOT (50+)</strong>: respond immediately. Direct to Shaharil, Windhi (internationa",
+    "strong>HOT</strong>: Shaharil for distributor/major plantation/event; Windhi for internati"
+   ],
+   "n": 2,
+   "near": ">Thresholds</h2>\n  <ul style=\"line-height:1.7;\">\n    <li>\n<strong style=\"color:#126232;\">HOT (50+)</strong>: respond immediately. Direct to Shaharil, Windhi (international), or the PH lead. Personalized reply within the same business hour where possible.</li>\n    <li>\n<strong style=\"co",
+   "note": true,
+   "rule": "p15-windhi",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "internal-lead-scoring-map",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "26232;\">HOT (50+)</strong>: kaagad na tumugon. Idirekta kay Shaharil, Windhi (internasyona",
+    "ng>HOT</strong>: Shaharil para sa distributor/major plantation/event; Windhi para sa inter"
+   ],
+   "n": 2,
+   "near": "reshold</h2>\n\n  <ul style=\"line-height:1.7;\">\n\n    <li>\n\n<strong style=\"color:#126232;\">HOT (50+)</strong>: kaagad na tumugon. Idirekta kay Shaharil, Windhi (internasyonal), o sa PH lead. Personal na tugon sa loob ng parehong oras ng trabaho kung posible.</li>\n\n    <li>\n\n<strong style=",
+   "note": true,
+   "rule": "p15-windhi",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "internal-lead-scoring-map",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "#126232;\">PANAS (50+)</strong>: segera tanggapi. Arahkan ke Shaharil, Windhi (internasiona",
+    "ng>PANAS</strong>: Shaharil untuk distributor/perkebunan besar/acara; Windhi untuk interna"
+   ],
+   "n": 2,
+   "near": "ang batas</h2>\n\n  <ul style=\"line-height:1.7;\">\n\n    <li>\n\n<strong style=\"color:#126232;\">PANAS (50+)</strong>: segera tanggapi. Arahkan ke Shaharil, Windhi (internasional), atau pemimpin PH. Balasan personal secepat mungkin dalam jam kerja yang sama.</li>\n\n    <li>\n\n<strong style=\"col",
+   "note": true,
+   "rule": "p15-windhi",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    " positively charged nutrients such as potassium, calcium, magnesium, and ammonium. Higher ",
+    "<dt id=\"cec\">Cation exchange capacity <span class=\"sci\">(CEC)</span>",
+    "kudzuseeds.com/pages/cover-crops-soil-glossary#glossary\"}},{\"@type\":\"DefinedTerm\",\"name\":\"",
+    "l organic matter contributes to CEC; we do not claim that SoilBoost EA raises soil CEC.</d",
+    "rl\":\"https://www.kudzuseeds.com/pages/cover-crops-soil-glossary#cec\",\"inDefinedTermSet\":{\""
+   ],
+   "n": 6,
+   "near": "development, or stress tolerance, without being a fertilizer or pesticide.</dd>\n<dt id=\"cec\">Cation exchange capacity <span class=\"sci\">(CEC)</span>\n</dt>\n<dd>A measure of the soil’s ability to hold and exchange positively charg",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    " ng lupa laban sa leaching. Nag-aambag ang soil organic matter sa CEC; hindi namin sinasab",
+    " positibong charge tulad ng potassium, calcium, magnesium, at ammonium. Ang mas mataas na ",
+    "<dt id=\"cec\">Cation exchange capacity <span class=\"sci\">(CEC)</span>",
+    "laban sa leaching.\",\"url\":\"https://www.kudzuseeds.com/fil/pages/cover-crops-soil-glossary#",
+    "useeds.com/fil/pages/cover-crops-soil-glossary#glossary\"}},{\"@type\":\"DefinedTerm\",\"name\":\""
+   ],
+   "n": 6,
+   "near": ", pag-unlad ng ugat, o pagtitiis sa stress, nang hindi pataba o pesticide.</dd>\n<dt id=\"cec\">Cation exchange capacity <span class=\"sci\">(CEC)</span>\n</dt>\n<dd>Sukatan ng kakayahan ng lupa na humawak at magpalitan ng mga sustansy",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " intercambiar nutrientes con carga positiva, como potasio, calcio, magnesio y amonio. Una ",
+    "<dt id=\"cec\">Capacidad de intercambio catiónico <span class=\"sci\">(CIC)</span>",
+    "e a la lixiviación.\",\"url\":\"https://www.kudzuseeds.com/es/pages/cover-crops-soil-glossary#",
+    "s/pages/cover-crops-soil-glossary#glossary\"}},{\"@type\":\"DefinedTerm\",\"name\":\"Capacidad de ",
+    "te a la lixiviación. La materia orgánica del suelo contribuye a la CIC; no afirmamos que S"
+   ],
+   "n": 6,
+   "near": "cular o la tolerancia al estrés, sin ser un fertilizante ni un plaguicida.</dd>\n<dt id=\"cec\">Capacidad de intercambio catiónico <span class=\"sci\">(CIC)</span>\n</dt>\n<dd>Medida de la capacidad del suelo para retener e intercambiar nutrient",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<dt id=\"cec\">Kapasitas tukar kation <span class=\"sci\">(KTK)</span>",
+    "ara dari pencucian.\",\"url\":\"https://www.kudzuseeds.com/id/pages/cover-crops-soil-glossary#",
+    "hara dari pencucian. Bahan organik tanah berkontribusi pada KTK; kami tidak menyatakan bah",
+    "m/id/pages/cover-crops-soil-glossary#glossary\"}},{\"@type\":\"DefinedTerm\",\"name\":\"Kapasitas ",
+    "pertukarkan unsur hara bermuatan positif seperti kalium, kalsium, magnesium, dan amonium. "
+   ],
+   "n": 6,
+   "near": "akar, atau ketahanan terhadap cekaman, tanpa menjadi pupuk atau pestisida.</dd>\n<dt id=\"cec\">Kapasitas tukar kation <span class=\"sci\">(KTK)</span>\n</dt>\n<dd>Ukuran kemampuan tanah untuk menahan dan mempertukarkan unsur hara be",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<h3>Cation exchange capacity</h3>",
+    "um. Field evidence that humic products at typical application rates measurably raise soil "
+   ],
+   "n": 2,
+   "near": "ble to roots rather than precipitating out.</p>\n</div>\n<div class=\"ksleo-card\">\n<h3>Cation exchange capacity</h3>\n<p>Humic substances carry charged sites that can hold nutrient cations such as ",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<h3>Cation exchange capacity</h3>",
+    "ld na ang mga humic product sa karaniwang application rate ay masusukat na nagpapataas ng "
+   ],
+   "n": 2,
+   "near": "to sa mga ugat sa halip na mag-precipitate.</p>\n</div>\n<div class=\"ksleo-card\">\n<h3>Cation exchange capacity</h3>\n<p>May mga charged site ang humic substances na maaaring humawak ng mga nutrien",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<h3>Capacidad de intercambio catiónico</h3>",
+    "productos húmicos, a dosis de aplicación típicas, eleven de forma medible la capacidad de "
+   ],
+   "n": 2,
+   "near": "para las raíces en lugar de que precipiten.</p>\n</div>\n<div class=\"ksleo-card\">\n<h3>Capacidad de intercambio catiónico</h3>\n<p>Las sustancias húmicas tienen sitios con carga que pueden retener cationes n",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<h3>Kapasitas tukar kation</h3>",
+    "angan bahwa produk humat pada dosis aplikasi yang umum secara terukur menaikkan kapasitas "
+   ],
+   "n": 2,
+   "near": "ara tersebut bagi akar alih-alih mengendap.</p>\n</div>\n<div class=\"ksleo-card\">\n<h3>Kapasitas tukar kation</h3>\n<p>Zat humat memiliki tapak bermuatan yang dapat menahan kation hara seperti ka",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-seeds-export",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<p>Kudzu Seeds Trading and our sister company, Chemiseed Sdn. Bhd. in Malaysia (<a href=\"h"
+   ],
+   "n": 1,
+   "near": "e do not ship where import is not permitted.</p>\n</div>\n<div class=\"ks-sister\">\n<p>Kudzu Seeds Trading and our sister company, Chemiseed Sdn. Bhd. in Malaysia (<a href=\"https://chemiseed.com\" rel=\"noopener\" target=\"_blank\">chemiseed.com</a>), serve the same countries. Depending on the ",
+   "note": true,
+   "rule": "p15-team-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "tropical-kudzu-seed",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<strong>Past shipments:</strong> with our sister company, Chemiseed, we have shipped small",
+    "rted, and obtain the permits it requires. Kudzu Seeds Trading and our sister company, Chem"
+   ],
+   "n": 2,
+   "near": ">\n<li>\n<strong>Origin:</strong> shipped from Davao City, Philippines.</li>\n<li>\n<strong>Past shipments:</strong> with our sister company, Chemiseed, we have shipped small orders to Ecuador, and small and bulk orders to Peru.</li>\n</ul>\n<p>Import permits are the buyer's responsibility. Before you ",
+   "note": true,
+   "rule": "p15-team-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "the-science-behind-soil-health-a-beginners-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ":bold;\">Calopogonium caeruleum (CC)</a> — <a href=\"/products/calopogonium-caerule",
+    "eight:bold;\">Pueraria javanica (PJ)</a> — <a href=\"/products/pueraria-javanica-pj",
+    "weight:bold;\">Mucuna bracteata (MB)</a> — <a href=\"/products/mucuna-bracteata-mb\""
+   ],
+   "n": 3,
+   "near": "\n\n<a href=\"/products/calopogonium-caeruleum-cc\" style=\"color:#1a5276;font-weight:bold;\">Calopogonium caeruleum (CC)</a> — <a href=\"/products/calopogonium-caeruleum-cc\" style=\"color:#1a5276;\">Minta Penawaran</a>\n\n</li>\n\n<li>\n\n<a href=\"/produc",
+   "note": true,
+   "rule": "p15-emdash",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "from-crop-loss-to-crop-boss-conquering-acidic-soil-challenges",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "276;font-weight:bold;\">SoilBoost EA</a> — <a href=\"/products/soilboost-ea\" style=",
+    ":bold;\">Calopogonium caeruleum (CC)</a> — <a href=\"/products/calopogonium-caerule",
+    "eight:bold;\">Pueraria javanica (PJ)</a> — <a href=\"/products/pueraria-javanica-pj",
+    "weight:bold;\">Mucuna bracteata (MB)</a> — <a href=\"/products/mucuna-bracteata-mb\""
+   ],
+   "n": 4,
+   "near": "\n\n<a href=\"/products/calopogonium-caeruleum-cc\" style=\"color:#1a5276;font-weight:bold;\">Calopogonium caeruleum (CC)</a> — <a href=\"/products/calopogonium-caeruleum-cc\" style=\"color:#1a5276;\">Minta Penawaran</a>\n\n</li>\n\n<li>\n\n<a href=\"/produc",
+   "note": true,
+   "rule": "p15-emdash",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "how-humic-acid-works-in-agriculture",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "o absorb. Research by Tan (2003) demonstrates that humic substances significantly enhance "
+   ],
+   "n": 1,
+   "near": "rogen, phosphorus, potassium, calcium, and magnesium more available and easier to absorb. Research by Tan (2003) demonstrates that humic substances significantly enhance cation exchange capacity, improving soil's ability to retain and supply nutrients.</li>\n<li>\n<strong>Enhances Soil Structure:</strong> Humic acid helps bin",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "how-humic-acid-works-in-agriculture",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "tian oleh Tan (2003) menunjukkan bahwa zat humat secara signifikan meningkatkan kapasitas "
+   ],
+   "n": 1,
+   "near": "r, kalium, kalsium, dan magnesium lebih tersedia dan lebih mudah diserap. Penelitian oleh Tan (2003) menunjukkan bahwa zat humat secara signifikan meningkatkan kapasitas pertukaran kation, meningkatkan kemampuan tanah untuk menahan dan memasok nutrisi.</li>\n\n<li>\n\n<strong>Meningkatkan Struktur Tanah:</strong> Asam humat memba",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "how-humic-acid-works-in-agriculture",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "276;font-weight:bold;\">SoilBoost EA</a> — <a href=\"/products/soilboost-ea\" style=",
+    ":bold;\">Calopogonium caeruleum (CC)</a> — <a href=\"/products/calopogonium-caerule",
+    "am humat sebagai kecerdasan alami tanah — asam ini membantu mengatur ketersediaan",
+    "eight:bold;\">Pueraria javanica (PJ)</a> — <a href=\"/products/pueraria-javanica-pj",
+    "weight:bold;\">Mucuna bracteata (MB)</a> — <a href=\"/products/mucuna-bracteata-mb\""
+   ],
+   "n": 5,
+   "near": "s, lapisan gelap kaya nutrisi yang ditemukan di tanah yang sehat. Anggap saja asam humat sebagai kecerdasan alami tanah — asam ini membantu mengatur ketersediaan nutrisi, memperbaiki struktur tanah, dan mendukung pertumbuhan tanaman.</p>\n\n<h",
+   "note": true,
+   "rule": "p15-emdash",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "from-bare-to-bountiful-cover-crops-for-healthy-soil",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ":bold;\">Calopogonium caeruleum (CC)</a> — <a href=\"/products/calopogonium-caerule",
+    "bold;\">Calopogonium mucunoides (CM)</a> — <a href=\"/products/calopogonium-mucunoi",
+    "eight:bold;\">Pueraria javanica (PJ)</a> — <a href=\"/products/pueraria-javanica-pj",
+    "weight:bold;\">Mucuna bracteata (MB)</a> — <a href=\"/products/mucuna-bracteata-mb\""
+   ],
+   "n": 4,
+   "near": "\n\n<a href=\"/products/calopogonium-caeruleum-cc\" style=\"color:#1a5276;font-weight:bold;\">Calopogonium caeruleum (CC)</a> — <a href=\"/products/calopogonium-caeruleum-cc\" style=\"color:#1a5276;\">Minta Penawaran</a>\n\n</li>\n\n<li>\n\n<a href=\"/produc",
+   "note": true,
+   "rule": "p15-emdash",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "the-role-of-leguminous-plants-in-soil-fertility",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "bold;\">Calopogonium mucunoides (CM)</a> — <a href=\"/products/calopogonium-mucunoi",
+    "dan meningkatkan keberlanjutan pertanian—semuanya melalui kekuatan alam. Tanaman ",
+    "eight:bold;\">Pueraria javanica (PJ)</a> — <a href=\"/products/pueraria-javanica-pj",
+    "ht:bold;\">Centrosema pubescens (CP)</a> — <a href=\"/products/centrosema-pubescens",
+    "weight:bold;\">Mucuna bracteata (MB)</a> — <a href=\"/products/mucuna-bracteata-mb\""
+   ],
+   "n": 5,
+   "near": "sempatan untuk membudidayakan tanaman yang lebih sehat, mengurangi biaya pupuk, dan meningkatkan keberlanjutan pertanian—semuanya melalui kekuatan alam. Tanaman luar biasa ini tidak hanya menutupi tanah kosong; mereka secara aktif memperbaik",
+   "note": true,
+   "rule": "p15-emdash",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "typhoon-ready-soil-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "nd can leach, especially on sandy or low-organic-matter soils. Soil organic matter raises "
+   ],
+   "n": 1,
+   "near": "r, some rainfall percolates. Potassium and nitrate are mobile in soil solution and can leach, especially on sandy or low-organic-matter soils. Soil organic matter raises cation exchange capacity, which helps the soil hold cations such as K⁺ and NH₄⁺. <a href=\"/products/soilboost-ea\">SoilBoost EA</a> is a humic acid soil con",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "typhoon-ready-soil-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "buhangin o mababa sa organikong bagay na lupa. Pinatataas ng organikong bagay ng lupa ang "
+   ],
+   "n": 1,
+   "near": " at nitrate ay gumagalaw sa solusyon ng lupa at maaaring ma-leach, lalo na sa mabuhangin o mababa sa organikong bagay na lupa. Pinatataas ng organikong bagay ng lupa ang cation exchange capacity, na tumutulong sa lupa na hawakan ang mga cation tulad ng K⁺ at NH₄⁺. Ang <a href=\"/fil/products/soilboost-ea\">SoilBoost EA</a> ay",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "typhoon-ready-soil-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "arenosos o con poca materia orgánica. La materia orgánica del suelo eleva la capacidad de "
+   ],
+   "n": 1,
+   "near": " son móviles en la solución del suelo y pueden lixiviarse, sobre todo en suelos arenosos o con poca materia orgánica. La materia orgánica del suelo eleva la capacidad de intercambio catiónico, lo que ayuda al suelo a retener cationes como K⁺ y NH₄⁺. <a href=\"/es/products/soilboost-ea\">SoilBoost EA</a> es un acondicionador de suel",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "typhoon-ready-soil-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "rpasir atau tanah dengan bahan organik rendah. Bahan organik tanah meningkatkan kapasitas "
+   ],
+   "n": 1,
+   "near": "rat mudah bergerak dalam larutan tanah dan dapat tercuci, terutama pada tanah berpasir atau tanah dengan bahan organik rendah. Bahan organik tanah meningkatkan kapasitas tukar kation, yang membantu tanah menahan kation seperti K⁺ dan NH₄⁺. <a href=\"/id/products/soilboost-ea\">SoilBoost EA</a> adalah pembenah tanah asam hu",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "annual-soil-program-philippine-farms",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    " K (ppm), exchangeable Ca/Mg (me/100g), and sometimes micronutrients (Zn, Cu, Fe, Mn) and "
+   ],
+   "n": 1,
+   "near": "w weeks. They will send you pH, organic matter (%), available P (ppm), available K (ppm), exchangeable Ca/Mg (me/100g), and sometimes micronutrients (Zn, Cu, Fe, Mn) and CEC. Some labs charge extra for micronutrients or CEC; ask when submitting.</p>\n\n  <p>Do not ignore the report. Write these numbers in your not",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "annual-soil-program-philippine-farms",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "(ppm), exchangeable Ca/Mg (me/100g), at kung minsan ay micronutrients (Zn, Cu, Fe, Mn) at ",
+    "ts o CEC; magtanong kapag nagsumite.</p>"
+   ],
+   "n": 2,
+   "near": "padadala nila sa iyo ang pH, organic matter (%), available P (ppm), available K (ppm), exchangeable Ca/Mg (me/100g), at kung minsan ay micronutrients (Zn, Cu, Fe, Mn) at CEC. Ang ilang lab ay naniningil ng dagdag para sa micronutrients o CEC; magtanong kapag nagsumite.</p>\n\n\n  <p>Huwag balewalain ang ulat. Isula",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "annual-soil-program-philippine-farms",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ble (ppm), Ca/Mg intercambiables (me/100g) y, a veces, micronutrientes (Zn, Cu, Fe, Mn) y ",
+    "cobran aparte los micronutrientes o la CIC; pregunte al entregar la muestra.</p>"
+   ],
+   "n": 2,
+   "near": "cas semanas. Le enviarán pH, materia orgánica (%), P disponible (ppm), K disponible (ppm), Ca/Mg intercambiables (me/100g) y, a veces, micronutrientes (Zn, Cu, Fe, Mn) y CIC (capacidad de intercambio catiónico). Algunos laboratorios cobran aparte los micronutrientes o la CIC; pregunte al entregar la muestra.</p>",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "annual-soil-program-philippine-farms",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "biaya tambahan untuk unsur mikro atau KTK; tanyakan saat menyerahkan sampel.</p>",
+    "ppm), Ca/Mg dapat ditukar (me/100g), dan kadang-kadang unsur mikro (Zn, Cu, Fe, Mn) serta "
+   ],
+   "n": 2,
+   "near": "u. Mereka akan mengirimkan pH, bahan organik (%), P tersedia (ppm), K tersedia (ppm), Ca/Mg dapat ditukar (me/100g), dan kadang-kadang unsur mikro (Zn, Cu, Fe, Mn) serta KTK (kapasitas tukar kation). Beberapa laboratorium mengenakan biaya tambahan untuk unsur mikro atau KTK; tanyakan saat menyerahkan sampel.</p>",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "sugarcane-phosphorus-mobilization-negros",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "  <p>Re-test after the crop cycle and compare pH, available P and CEC on treated and untre",
+    "-seeds\">cover crops</a> between cane plantings or from composted field residue) increases ",
+    "for pH, total P (by acid digestion), available P (for example by Bray-1 or Mehlich-3) and "
+   ],
+   "n": 3,
+   "near": " and Baseline</h3>\n\n  <p>Before changing your phosphorus program, test the soil for pH, total P (by acid digestion), available P (for example by Bray-1 or Mehlich-3) and CEC. A Department of Agriculture regional soils laboratory or another accredited soil laboratory can run these. An acid soil with high total P ",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "sugarcane-phosphorus-mobilization-negros",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "  <p>Muling suriin pagkatapos ng siklo ng pananim at ihambing ang pH, available P at CEC s",
+    "gitan ng acid digestion), available P (halimbawa sa pamamagitan ng Bray-1 o Mehlich-3) at ",
+    "pagitan ng mga pagtatanim ng tubo o mula sa compost ng residu ng bukid) ay nagpapataas ng "
+   ],
+   "n": 3,
+   "near": "ang iyong programa sa phosphorus, suriin ang lupa para sa pH, total P (sa pamamagitan ng acid digestion), available P (halimbawa sa pamamagitan ng Bray-1 o Mehlich-3) at CEC. Maaaring gawin ito ng isang regional soils laboratory ng Department of Agriculture o ng iba pang accredited na laboratoryo ng lupa. Ang ma",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "sugarcane-phosphorus-mobilization-negros",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "  <p>Repita el análisis después del ciclo del cultivo y compare pH, P disponible y CIC en ",
+    "</a> de leguminosas entre siembras de caña o de residuos de campo compostados) aumenta la ",
+    "a pH, P total (por digestión ácida), P disponible (por ejemplo, por Bray-1 o Mehlich-3) y "
+   ],
+   "n": 3,
+   "near": "de base</h3>\n\n  <p>Antes de cambiar su programa de fósforo, analice el suelo para pH, P total (por digestión ácida), P disponible (por ejemplo, por Bray-1 o Mehlich-3) y CIC (capacidad de intercambio catiónico, CEC). Un laboratorio regional de suelos del Department of Agriculture (Departamento de Agricultura de ",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "sugarcane-phosphorus-mobilization-negros",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "  <p>Uji ulang setelah siklus tanam dan bandingkan pH, P tersedia, dan KTK pada blok denga",
+    " P total (dengan destruksi asam), P tersedia (misalnya dengan Bray-1 atau Mehlich-3), dan ",
+    " di antara masa tanam tebu atau dari sisa tanaman lapangan yang dikomposkan) meningkatkan "
+   ],
+   "n": 3,
+   "near": "n data awal</h3>\n\n  <p>Sebelum mengubah program fosfor Anda, uji tanah untuk pH, P total (dengan destruksi asam), P tersedia (misalnya dengan Bray-1 atau Mehlich-3), dan KTK (kapasitas tukar kation, CEC). Laboratorium tanah regional Department of Agriculture (Departemen Pertanian Filipina) atau laboratorium tana",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "banana-potassium-stress-tolerance-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "  <p>Match the K program to the soil: on light, low-CEC soils, split K into smaller, more "
+   ],
+   "n": 1,
+   "near": " SoilBoost EA alongside it to support soil structure and nutrient holding.</p>\n\n  <p>Match the K program to the soil: on light, low-CEC soils, split K into smaller, more frequent applications so less is lost to leaching.</p>\n\n  <h3>Pre-Dry-Season Potassium Program</h3>\n\n  <p",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "banana-potassium-stress-tolerance-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "  <p>Itugma ang programa ng K sa lupa: sa magagaan at mababa ang CEC na lupa, hatiin ang K"
+   ],
+   "n": 1,
+   "near": "upang suportahan ang istruktura ng lupa at ang paghawak nito ng sustansya.</p>\n\n  <p>Itugma ang programa ng K sa lupa: sa magagaan at mababa ang CEC na lupa, hatiin ang K sa mas maliliit at mas madalas na aplikasyon upang mas kaunti ang mawala sa leaching.</p>\n\n  <h3>Programa ng Potassiu",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "banana-potassium-stress-tolerance-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "  <p>Ajuste el programa de K al suelo: en suelos livianos y de baja CIC (capacidad de inte"
+   ],
+   "n": 1,
+   "near": "on él para favorecer la estructura del suelo y la retención de nutrientes.</p>\n\n  <p>Ajuste el programa de K al suelo: en suelos livianos y de baja CIC (capacidad de intercambio catiónico, CEC), fraccione el K en aplicaciones más pequeñas y frecuentes para que se pierda menos por lixiviación.</p>\n\n  <h3>Programa de potasio an",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "banana-potassium-stress-tolerance-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "  <p>Sesuaikan program K dengan tanah: pada tanah ringan dengan KTK (kapasitas tukar katio"
+   ],
+   "n": 1,
+   "near": "ilBoost EA bersamanya untuk mendukung struktur tanah dan daya pegang hara.</p>\n\n  <p>Sesuaikan program K dengan tanah: pada tanah ringan dengan KTK (kapasitas tukar kation, CEC) rendah, bagi K menjadi aplikasi yang lebih kecil dan lebih sering agar lebih sedikit yang hilang karena pencucian.</p>\n\n  <h3>Program",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "fusarium-soil-microbiology-defense-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "  <p>Humic substances also add cation exchange capacity (CEC), which helps the soil hold n"
+   ],
+   "n": 1,
+   "near": "th and soil properties; it did not test Fusarium TR4 or any other disease.</p>\n\n  <p>Humic substances also add cation exchange capacity (CEC), which helps the soil hold nutrients. Manage soil pH separately, according to a soil test: SoilBoost EA is itself acidic (pH 3.84) and is ",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "fusarium-soil-microbiology-defense-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "  <p>Nagdaragdag din ang mga humic substance ng cation exchange capacity (CEC), na tumutul"
+   ],
+   "n": 1,
+   "near": "angian ng lupa; hindi nito sinubok ang Fusarium TR4 o anumang ibang sakit.</p>\n\n  <p>Nagdaragdag din ang mga humic substance ng cation exchange capacity (CEC), na tumutulong sa lupa na humawak ng sustansya. Pamahalaan nang hiwalay ang soil pH ayon sa isang soil test: ang SoilBoost EA mismo ay aci",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "fusarium-soil-microbiology-defense-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "  <p>Las sustancias húmicas también aportan capacidad de intercambio catiónico (CIC), que "
+   ],
+   "n": 1,
+   "near": " propiedades del suelo; no evaluó Fusarium TR4 ni ninguna otra enfermedad.</p>\n\n  <p>Las sustancias húmicas también aportan capacidad de intercambio catiónico (CIC), que ayuda al suelo a retener nutrientes. Maneje el pH del suelo por separado, según un análisis de suelo: SoilBoost EA es en sí ácido (pH",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "fusarium-soil-microbiology-defense-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "  <p>Senyawa humat juga menambah kapasitas tukar kation (KTK), yang membantu tanah menahan"
+   ],
+   "n": 1,
+   "near": "ifat tanah; uji itu tidak menguji Fusarium TR4 atau penyakit lain apa pun.</p>\n\n  <p>Senyawa humat juga menambah kapasitas tukar kation (KTK), yang membantu tanah menahan hara. Kelola pH tanah secara terpisah, sesuai uji tanah: SoilBoost EA sendiri bersifat masam (pH 3,84) dan bu",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "oil-palm-expansion-mindanao-soil-management-success",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "y drops and input costs climb.</p><p>Ultisols in lowland areas tend to be acidic with low "
+   ],
+   "n": 1,
+   "near": "oil biology to cycle phosphorus into plant-available forms, fertilizer efficiency drops and input costs climb.</p><p>Ultisols in lowland areas tend to be acidic with low cation exchange capacity, meaning they hold fewer nutrients and lose applied fertilizer more readily to leaching during heavy rainfall.</p><h3>High Rainfal",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "oil-palm-expansion-mindanao-soil-management-success",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "os sa input.</p><p>Ang mga Ultisol sa mabababang lugar ay kadalasang maasim at mababa ang "
+   ],
+   "n": 1,
+   "near": "yong magagamit ng halaman, bumababa ang kahusayan ng pataba at tumataas ang gastos sa input.</p><p>Ang mga Ultisol sa mabababang lugar ay kadalasang maasim at mababa ang cation exchange capacity, ibig sabihin, mas kaunting sustansya ang kaya nilang hawakan at mas madaling nawawala ang inilapat na pataba dahil sa leaching tu",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "oil-palm-expansion-mindanao-soil-management-success",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "><p>Los Ultisoles de las zonas bajas tienden a ser ácidos y a tener una baja capacidad de "
+   ],
+   "n": 1,
+   "near": "as plantas, la eficiencia del fertilizante cae y los costos de insumos suben.</p><p>Los Ultisoles de las zonas bajas tienden a ser ácidos y a tener una baja capacidad de intercambio catiónico, lo que significa que retienen menos nutrientes y pierden con más facilidad el fertilizante aplicado por lixiviación durante las lluvias in",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "oil-palm-expansion-mindanao-soil-management-success",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "ya sarana produksi naik.</p><p>Ultisol di dataran rendah cenderung masam dengan kapasitas "
+   ],
+   "n": 1,
+   "near": " fosfor menjadi bentuk yang tersedia bagi tanaman, efisiensi pupuk turun dan biaya sarana produksi naik.</p><p>Ultisol di dataran rendah cenderung masam dengan kapasitas tukar kation yang rendah, artinya tanah ini menahan lebih sedikit hara dan lebih mudah kehilangan pupuk yang diberikan akibat pelindian saat hujan lebat",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "hyacinth-plus-water-hyacinth-green-manure-ph",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ".7 percent potassium. Its bigger value is bulk organic matter and potassium plus the high ",
+    "<p>Composted water hyacinth also brings a strong cation exchange capacity, meaning the fin"
+   ],
+   "n": 2,
+   "near": "omparatively rich in K, which is useful in many Philippine soils and crops.</p>\n<p>Composted water hyacinth also brings a strong cation exchange capacity, meaning the finished compost holds nutrients and resists leaching. That holding capacity, plus the bulk organic matter, is much o",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "hyacinth-plus-water-hyacinth-green-manure-ph",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<p>Ang nakompost na water hyacinth ay nagdadala rin ng malakas na cation exchange capacity",
+    "Ang mas malaking halaga nito ay ang bulk organic matter at potassium kasama ang mataas na "
+   ],
+   "n": 2,
+   "near": "ayaman sa K, na kapaki-pakinabang sa maraming lupa at pananim sa Pilipinas.</p>\n<p>Ang nakompost na water hyacinth ay nagdadala rin ng malakas na cation exchange capacity, ibig sabihin, ang natapos na compost ay humahawak ng mga sustansya at nilalabanan ang pagtagas. Ang kapasidad na ito, kasama ang ",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "hyacinth-plus-water-hyacinth-green-manure-ph",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<p>El jacinto de agua compostado aporta además una alta capacidad de intercambio catiónico",
+    "valor está en el volumen de materia orgánica y el potasio, además de la alta capacidad de "
+   ],
+   "n": 2,
+   "near": "tivamente rico en K, lo cual es útil en muchos suelos y cultivos filipinos.</p>\n<p>El jacinto de agua compostado aporta además una alta capacidad de intercambio catiónico, lo que significa que el compost terminado retiene nutrientes y resiste la lixiviación. Esa capacidad de retención, más el volumen de mater",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "hyacinth-plus-water-hyacinth-green-manure-ph",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " Nilai terbesarnya adalah bahan organik dalam jumlah besar dan kalium, ditambah kapasitas ",
+    "<p>Eceng gondok yang dikomposkan juga memiliki kapasitas tukar kation yang tinggi, artinya"
+   ],
+   "n": 2,
+   "near": "g gondok relatif kaya K, yang berguna di banyak tanah dan tanaman Filipina.</p>\n<p>Eceng gondok yang dikomposkan juga memiliki kapasitas tukar kation yang tinggi, artinya kompos yang sudah jadi menahan hara dan tahan terhadap pencucian. Daya tahan hara itu, ditambah bahan organik dalam ju",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-soil-conditioner-evidence-tropical-plantations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "21%</strong>. The consistent theme is not a new nutrient source: humic substances improve "
+   ],
+   "n": 1,
+   "near": ">shoot dry-weight increases of about 22% and root dry-weight increases of about 21%</strong>. The consistent theme is not a new nutrient source: humic substances improve cation exchange capacity, chelate micronutrients, and support root development, so the fertiliser already applied works harder.</p>\n<p>How much a given soi",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-soil-conditioner-evidence-tropical-plantations",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    " tema ay hindi isang bagong pinagmumulan ng sustansya: pinapabuti ng humic substances ang "
+   ],
+   "n": 1,
+   "near": "y weight at humigit-kumulang 21% sa root dry weight</strong>. Ang paulit-ulit na tema ay hindi isang bagong pinagmumulan ng sustansya: pinapabuti ng humic substances ang cation exchange capacity, nagche-chelate ng micronutrients, at sinusuportahan ang paglago ng ugat, kaya mas napapakinabangan ang pataba na nailagay na.</p>",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-soil-conditioner-evidence-tropical-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "rong>. Tema yang konsisten bukanlah sumber nutrisi baru: zat humat meningkatkan kapasitas "
+   ],
+   "n": 1,
+   "near": "berat kering tunas sekitar 22% dan peningkatan berat kering akar sekitar 21%</strong>. Tema yang konsisten bukanlah sumber nutrisi baru: zat humat meningkatkan kapasitas pertukaran kation, mengkelat mikronutrien, dan mendukung perkembangan akar, sehingga pupuk yang sudah diaplikasikan bekerja lebih keras.</p>\n\n<p>Respons pali",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "SoilBoost EA is produced from 100% Leonardite ore, a concentrated natural s",
+    "lated for tropical plantation crops. Derived from 100% Leonardite ore, it supplies humic a"
+   ],
+   "n": 2,
+   "near": "t=\"_blank\" rel=\"noopener\">Chemiseed Sdn. Bhd.</a> and Kudzu Seeds Trading, formulated for tropical plantation crops. Derived from 100% Leonardite ore, it supplies humic and fulvic fractions to the root zone and is used to support nutrient retention, soil ",
+   "note": true,
+   "rule": "p15-leo100",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    " 3.84, plus chelated micronutrients (iron, zinc, copper). Humic acid can raise the soil's ",
+    "<strong>CEC enhancement</strong>, can increase the soil's cation exchange capacity, which "
+   ],
+   "n": 2,
+   "near": "rived from Leonardite, an active fulvic fraction, approximately 0.45% sulfur, pH 3.84, plus chelated micronutrients (iron, zinc, copper). Humic acid can raise the soil's cation exchange capacity and support soil structure, while the more mobile fulvic fraction carries micronutrients to the plant. <a href=\"/pages/leonardite-",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Ang SoilBoost EA ay gawa sa 100% Leonardite ore, isang siksik na natural ",
+    "a mga pananim sa tropikal na plantasyon. Hango sa 100% Leonardite ore, nagbibigay ito ng h"
+   ],
+   "n": 2,
+   "near": "rel=\"noopener\">Chemiseed Sdn. Bhd.</a> at Kudzu Seeds Trading. Ginawa ito para sa mga pananim sa tropikal na plantasyon. Hango sa 100% Leonardite ore, nagbibigay ito ng humic at fulvic fractions sa root zone at ginagamit upang suportahan ang pagpapanatili",
+   "note": true,
+   "rule": "p15-leo100",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    ".84, at chelated micronutrients (iron, zinc, copper). Maaaring pataasin ng humic acid ang ",
+    "<strong>CEC enhancement</strong>, maaaring pataasin ang cation exchange capacity ng lupa, "
+   ],
+   "n": 2,
+   "near": "sa Leonardite, isang active fulvic fraction, humigit-kumulang 0.45% sulfur, pH 3.84, at chelated micronutrients (iron, zinc, copper). Maaaring pataasin ng humic acid ang cation exchange capacity ng lupa at suportahan ang istruktura nito, habang ang mas gumagalaw na fulvic fraction ay nagdadala ng micronutrients sa halaman. ",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " tropicales de plantación. Derivado de mineral de leonardita al 100%, aporta fracciones hú",
+    "SoilBoost EA se produce a partir de mineral de leonardita al 100%, una fuente natural conc"
+   ],
+   "n": 2,
+   "near": "opener\">Chemiseed Sdn. Bhd.</a> y Kudzu Seeds Trading, y formulado para cultivos tropicales de plantación. Derivado de mineral de leonardita al 100%, aporta fracciones húmicas y fúlvicas a la zona radicular y se utiliza para apoyar la retención de nutrientes",
+   "note": true,
+   "rule": "p15-leo100",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<strong>Aumento de la CIC</strong>, puede aumentar la capacidad de intercambio catiónico (",
+    "trientes quelatados (hierro, zinc, cobre). El ácido húmico puede aumentar la capacidad de "
+   ],
+   "n": 2,
+   "near": "ción fúlvica activa, aproximadamente 0,45% de azufre, pH 3,84, además de micronutrientes quelatados (hierro, zinc, cobre). El ácido húmico puede aumentar la capacidad de intercambio catiónico del suelo y apoyar la estructura del suelo, mientras que la fracción fúlvica, más móvil, transporta micronutrientes hacia la planta. <a hre",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "SoilBoost EA diproduksi dari 100% bijih leonardit, sumber alami zat humat yang ",
+    "kan untuk tanaman perkebunan tropis. Berasal dari 100% bijih leonardit, produk ini memasok"
+   ],
+   "n": 2,
+   "near": "el=\"noopener\">Chemiseed Sdn. Bhd.</a> dan Kudzu Seeds Trading, serta diformulasikan untuk tanaman perkebunan tropis. Berasal dari 100% bijih leonardit, produk ini memasok fraksi humat dan fulvat ke zona perakaran dan digunakan untuk mendukung retensi hara, str",
+   "note": true,
+   "rule": "p15-leo100",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " unsur hara mikro terkelat (besi, seng, tembaga). Asam humat dapat meningkatkan kapasitas ",
+    "<strong>Peningkatan KTK</strong>, dapat meningkatkan kapasitas tukar kation (KTK) tanah, y"
+   ],
+   "n": 2,
+   "near": "asal dari leonardit, fraksi fulvat aktif, sekitar 0,45% belerang, pH 3,84, serta unsur hara mikro terkelat (besi, seng, tembaga). Asam humat dapat meningkatkan kapasitas tukar kation tanah dan mendukung struktur tanah, sedangkan fraksi fulvat yang lebih mudah bergerak membawa unsur hara mikro ke tanaman. <a href=\"/id/pag",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "coconet",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "tell us the destination country and port. Kudzu Seeds Trading and our sister company, Chem"
+   ],
+   "n": 1,
+   "near": "p>We quote for delivery in the Philippines and for export. For an export order, tell us the destination country and port. Kudzu Seeds Trading and our sister company, Chemiseed Sdn. Bhd. in Malaysia, serve the same countries: depending on the import and export requirements for your country, your order may be handled by eithe",
+   "note": true,
+   "rule": "p15-team-my",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "52821955215670",
+   "key": "value",
+   "locale": "en",
+   "matched": [
+    "Supports soil CEC, nutrient retention, fertilizer-use efficiency and soil bio"
+   ],
+   "n": 1,
+   "near": "Supports soil CEC, nutrient retention, fertilizer-use efficiency and soil biology",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "metafield"
+  },
+  {
+   "action": "note",
+   "handle": "52821955215670",
+   "key": "value",
+   "locale": "fil",
+   "matched": [
+    "Sinusuportahan ang CEC ng lupa, ang pagpapanatili ng sustansya, ang episyenteng pa"
+   ],
+   "n": 1,
+   "near": "Sinusuportahan ang CEC ng lupa, ang pagpapanatili ng sustansya, ang episyenteng paggamit ng pataba at ang buhay sa lupa",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "metafield"
+  },
+  {
+   "action": "note",
+   "handle": "52821955215670",
+   "key": "value",
+   "locale": "es",
+   "matched": [
+    "Apoya la CIC del suelo, la retención de nutrientes, la eficiencia en el "
+   ],
+   "n": 1,
+   "near": "Apoya la CIC del suelo, la retención de nutrientes, la eficiencia en el uso de fertilizantes y la biología del suelo",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "metafield"
+  },
+  {
+   "action": "note",
+   "handle": "52821955215670",
+   "key": "value",
+   "locale": "id",
+   "matched": [
+    "Mendukung KTK tanah, retensi hara, efisiensi penggunaan pupuk, dan biolog"
+   ],
+   "n": 1,
+   "near": "Mendukung KTK tanah, retensi hara, efisiensi penggunaan pupuk, dan biologi tanah",
+   "note": true,
+   "rule": "p15-cec",
+   "type": "metafield"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "kudzu",
+ "tally": {
+  "p15-cec | en | article | note": {
+   "matches": 12,
+   "records": 9
+  },
+  "p15-cec | en | metafield | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "p15-cec | en | page | note": {
+   "matches": 8,
+   "records": 2
+  },
+  "p15-cec | en | product | note": {
+   "matches": 2,
+   "records": 1
+  },
+  "p15-cec | es | article | note": {
+   "matches": 11,
+   "records": 7
+  },
+  "p15-cec | es | metafield | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "p15-cec | es | page | note": {
+   "matches": 8,
+   "records": 2
+  },
+  "p15-cec | es | product | note": {
+   "matches": 2,
+   "records": 1
+  },
+  "p15-cec | fil | article | note": {
+   "matches": 12,
+   "records": 8
+  },
+  "p15-cec | fil | metafield | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "p15-cec | fil | page | note": {
+   "matches": 8,
+   "records": 2
+  },
+  "p15-cec | fil | product | note": {
+   "matches": 2,
+   "records": 1
+  },
+  "p15-cec | id | article | note": {
+   "matches": 13,
+   "records": 9
+  },
+  "p15-cec | id | metafield | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "p15-cec | id | page | note": {
+   "matches": 8,
+   "records": 2
+  },
+  "p15-cec | id | product | note": {
+   "matches": 2,
+   "records": 1
+  },
+  "p15-emdash | id | article | note": {
+   "matches": 21,
+   "records": 5
+  },
+  "p15-humic-pct | en | page | note": {
+   "matches": 6,
+   "records": 5
+  },
+  "p15-humic-pct | es | page | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "p15-humic-pct | fil | page | note": {
+   "matches": 3,
+   "records": 3
+  },
+  "p15-humic-pct | id | page | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "p15-leo100 | en | product | note": {
+   "matches": 2,
+   "records": 1
+  },
+  "p15-leo100 | es | product | note": {
+   "matches": 2,
+   "records": 1
+  },
+  "p15-leo100 | fil | product | note": {
+   "matches": 2,
+   "records": 1
+  },
+  "p15-leo100 | id | product | note": {
+   "matches": 2,
+   "records": 1
+  },
+  "p15-team-my | en | page | note": {
+   "matches": 7,
+   "records": 6
+  },
+  "p15-team-my | en | product | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "p15-team-my | es | page | note": {
+   "matches": 2,
+   "records": 2
+  },
+  "p15-team-my | fil | page | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "p15-team-my | id | page | note": {
+   "matches": 2,
+   "records": 2
+  },
+  "p15-windhi | en | page | note": {
+   "matches": 4,
+   "records": 2
+  },
+  "p15-windhi | es | page | note": {
+   "matches": 2,
+   "records": 1
+  },
+  "p15-windhi | fil | page | note": {
+   "matches": 4,
+   "records": 2
+  },
+  "p15-windhi | id | page | note": {
+   "matches": 3,
+   "records": 2
+  }
+ }
+}
