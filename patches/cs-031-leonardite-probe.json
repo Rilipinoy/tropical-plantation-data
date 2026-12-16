@@ -1,17 +1,72 @@
 {
-  "store": "chemiseed",
-  "active": true,
-  "apply": false,
-  "languages": ["es", "fr", "id", "ms", "pt-BR", "th"],
-  "status": "16 Dec 2026 (Chemiseed pass): report-only probe before the theme's old display fixes for the humic acid 96.55 figure and the 100% Leonardite wording are removed. Changes nothing.",
-  "rules": [
-    {"id": "probe-9655", "locale": "*", "note": true, "types": ["page", "article", "product", "collection", "metafield"],
-     "find": "96[.,]55", "put": ""},
-    {"id": "probe-100-before", "locale": "*", "note": true, "types": ["page", "article", "product", "collection", "metafield"],
-     "find": "100\\s*%[^<]{0,40}(?:[Ll][eé]onardit|ลีโอนาร์ด)", "put": ""},
-    {"id": "probe-100-after", "locale": "*", "note": true, "types": ["page", "article", "product", "collection", "metafield"],
-     "find": "(?:[Ll][eé]onardit|ลีโอนาร์ด)[^<]{0,40}100\\s*%", "put": ""},
-    {"id": "probe-100-bijih", "locale": "*", "note": true, "types": ["page", "article", "product", "collection", "metafield"],
-     "find": "100\\s*%\\s*bijih", "put": ""}
-  ]
+ "store": "chemiseed",
+ "active": false,
+ "apply": false,
+ "languages": [
+  "es",
+  "fr",
+  "id",
+  "ms",
+  "pt-BR",
+  "th"
+ ],
+ "status": "16 Dec 2026 (Chemiseed pass): report-only probe. Run 15:46Z: no 96.55 or 96,55, no 100% Leonardite, 100% bijih or other 100% Leonardite wording in any stored page, article, product, collection or metafield text in any language. Its 11 hits are image alt text followed by an inline style width:100% (not a claim). Switched off.",
+ "rules": [
+  {
+   "id": "probe-9655",
+   "locale": "*",
+   "note": true,
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ],
+   "find": "96[.,]55",
+   "put": ""
+  },
+  {
+   "id": "probe-100-before",
+   "locale": "*",
+   "note": true,
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ],
+   "find": "100\\s*%[^<]{0,40}(?:[Ll][eé]onardit|ลีโอนาร์ด)",
+   "put": ""
+  },
+  {
+   "id": "probe-100-after",
+   "locale": "*",
+   "note": true,
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ],
+   "find": "(?:[Ll][eé]onardit|ลีโอนาร์ด)[^<]{0,40}100\\s*%",
+   "put": ""
+  },
+  {
+   "id": "probe-100-bijih",
+   "locale": "*",
+   "note": true,
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ],
+   "find": "100\\s*%\\s*bijih",
+   "put": ""
+  }
+ ]
 }
