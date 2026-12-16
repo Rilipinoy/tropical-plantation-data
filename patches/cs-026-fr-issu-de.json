@@ -1,11 +1,14 @@
 {
  "store": "chemiseed",
  "active": true,
- "apply": false,
- "languages": ["fr"],
- "status": "16 Dec 2026 (CS audit): after cs-025 removed '100 % de' the French Plant Boost text read 'issu à minerai de léonardite'; correct French is 'issu de minerai de léonardite'. Dry run first.",
+ "apply": true,
+ "languages": ["es", "fr", "id", "ms", "pt-BR", "th"],
+ "status": "16 Dec 2026 (CS audit): after cs-025 removed '100 % de' the French Plant Boost text read 'issu à minerai de léonardite'; correct French is 'issu de minerai de léonardite'. Dry run 06:19Z matched once; applied. Probes r26-* only report: grammar left after the 100% removal in any language.",
  "rules": [
   {"id": "f26-issu", "locale": "fr", "types": ["product"], "handles": ["plant-boost"], "find": "issu à minerai de léonardite", "put": "issu de minerai de léonardite"},
-  {"id": "r26-fr-a", "locale": "fr", "types": ["page", "article", "product", "collection", "metafield"], "find": "(?i).{0,60}\\bà (?:minerai|l[ée]onardite).{0,40}", "put": "", "note": true}
+  {"id": "r26-fr-a", "locale": "fr", "types": ["page", "article", "product", "collection", "metafield"], "find": "(?i).{0,60}\\bà (?:minerai|l[ée]onardite).{0,40}", "put": "", "note": true},
+  {"id": "r26-dede", "locale": "*", "types": ["page", "article", "product", "collection", "metafield"], "find": "(?i).{0,50}\\b(?:con de|al de|en un de|de de|partir de de|dari dari|daripada daripada|from from)\\s.{0,40}", "put": "", "note": true},
+  {"id": "r26-lc", "locale": "*", "types": ["page", "article", "product", "collection", "metafield"], "find": ".{0,50}(?:[.!?]\\s+|<(?:p|li|td|dd)>\\s*)(?:leonardit|bijih leonardit|mineral de leonardita|minério de leonardita|minerai de léonardite).{0,30}", "put": "", "note": true},
+  {"id": "r26-sp2", "locale": "*", "types": ["page", "article", "product", "collection", "metafield"], "find": ".{0,40}(?:from|dari|daripada|de|con|issu|obtido|obtenido)  (?:[Ll]eonard|bijih|mineral|minério|minerai).{0,30}", "put": "", "note": true}
  ]
 }
