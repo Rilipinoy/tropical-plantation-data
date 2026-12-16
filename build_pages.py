@@ -188,7 +188,9 @@ CSS = """<style>
 .pd .pd-copy:focus-visible{outline:3px solid var(--a);outline-offset:2px}
 @media(max-width:599px){.pd .pd-copy{width:100%%}}
 .pd .pd-emb{margin:8px 0 28px}
-.pd .pd-emb>div{border-top:1px solid var(--line);padding:14px 16px 16px}
+.pd.pd .pd-emb>div{border-top:1px solid var(--line);margin:0 16px;padding:14px 0 16px}
+.pd.pd details>summary{margin:0 44px 0 16px}
+.pd.pd details>summary::after{right:-26px}
 .pd.pd .pd-emb p{margin:0 0 12px}
 .pd .pd-embimg{display:block;width:100%%;max-width:640px;height:auto;margin:0 0 12px;border:1px solid var(--line);border-radius:8px;background:#fff}
 .pd.pd .pd-emb textarea{display:block;width:100%%;max-width:100%%;box-sizing:border-box;min-height:120px;margin:0 0 12px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#0f172a;font:16px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;resize:vertical;overflow-wrap:anywhere;box-shadow:none}
