@@ -1,0 +1,1872 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "outdated": [],
+ "patch": "cs-035-cec-probe",
+ "rows": [
+  {
+   "action": "note",
+   "handle": "soilboost-ea-vs-compost-humic-acid-comparison",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "improve CEC"
+   ],
+   "n": 1,
+   "near": "ar as a soil enhancer?</summary><div>Biochar is another soil amendment that can improve CEC, water retention, and soil structure. Like compost, it provides physical soil i",
+   "note": true,
+   "rule": "n35-verb-en",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea-vs-compost-humic-acid-comparison",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "mejorar la CIC"
+   ],
+   "n": 1,
+   "near": "rador de suelo?</summary><div>El biocarbón es otra enmienda del suelo que puede mejorar la CIC, la retención de agua y la estructura del suelo. Al igual que el compost, aport",
+   "note": true,
+   "rule": "n35-verb-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea-vs-compost-humic-acid-comparison",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "meningkatkan KTK"
+   ],
+   "n": 1,
+   "near": "benah tanah?</summary><div>Biochar adalah bahan amandemen tanah lain yang dapat meningkatkan KTK, retensi air, dan struktur tanah. Seperti kompos, biochar memperbaiki sifat fis",
+   "note": true,
+   "rule": "n35-verb-id",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea-vs-compost-humic-acid-comparison",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "meningkatkan CEC"
+   ],
+   "n": 1,
+   "near": "h tanah?</summary><div>Biochar ialah satu lagi bahan pembaikan tanah yang boleh meningkatkan CEC, pengekalan air dan struktur tanah. Seperti kompos, ia memperbaiki sifat fizika",
+   "note": true,
+   "rule": "n35-verb-ms",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "humic acids tested (from peat and coal) increased the CEC"
+   ],
+   "n": 1,
+   "near": "Cation exchange capacity</h3>\n<p>In a study summarised in a 2022 review, all 26 humic acids tested (from peat and coal) increased the CEC of amended soil, by anywhere from <strong>1% to 58%</strong>, with <strong>no l",
+   "note": true,
+   "rule": "n35-cooc-en",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "increased the CEC"
+   ],
+   "n": 1,
+   "near": "udy summarised in a 2022 review, all 26 humic acids tested (from peat and coal) increased the CEC of amended soil, by anywhere from <strong>1% to 58%</strong>, with <strong>no l",
+   "note": true,
+   "rule": "n35-verb-en",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "húmicos probados (de turba y de carbón) aumentaron la CIC"
+   ],
+   "n": 1,
+   "near": "catiónico</h3>\n<p>En un estudio resumido en una revisión de 2022, los 26 ácidos húmicos probados (de turba y de carbón) aumentaron la CIC del suelo enmendado, entre un <strong>1% y un 58%</strong>, <strong>sin relació",
+   "note": true,
+   "rule": "n35-cooc-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "aumentaron la CIC"
+   ],
+   "n": 1,
+   "near": " en una revisión de 2022, los 26 ácidos húmicos probados (de turba y de carbón) aumentaron la CIC del suelo enmendado, entre un <strong>1% y un 58%</strong>, <strong>sin relació",
+   "note": true,
+   "rule": "n35-verb-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "humat yang diuji (dari gambut dan batu bara) seluruhnya meningkatkan KTK"
+   ],
+   "n": 1,
+   "near": "<p>Dalam sebuah penelitian yang dirangkum dalam tinjauan tahun 2022, ke-26 asam humat yang diuji (dari gambut dan batu bara) seluruhnya meningkatkan KTK tanah yang diberi perlakuan, sebesar antara <strong>1% sampai 58%</strong>, tan",
+   "note": true,
+   "rule": "n35-cooc-id",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "meningkatkan KTK"
+   ],
+   "n": 1,
+   "near": " tahun 2022, ke-26 asam humat yang diuji (dari gambut dan batu bara) seluruhnya meningkatkan KTK tanah yang diberi perlakuan, sebesar antara <strong>1% sampai 58%</strong>, tan",
+   "note": true,
+   "rule": "n35-verb-id",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "humik yang diuji (daripada gambut dan arang batu) meningkatkan CEC"
+   ],
+   "n": 1,
+   "near": "</h3>\n<p>Dalam satu kajian yang diringkaskan dalam ulasan 2022, kesemua 26 asid humik yang diuji (daripada gambut dan arang batu) meningkatkan CEC tanah yang dipinda, sebanyak antara <strong>1% hingga 58%</strong>, tanpa <stro",
+   "note": true,
+   "rule": "n35-cooc-ms",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "meningkatkan CEC"
+   ],
+   "n": 1,
+   "near": " ulasan 2022, kesemua 26 asid humik yang diuji (daripada gambut dan arang batu) meningkatkan CEC tanah yang dipinda, sebanyak antara <strong>1% hingga 58%</strong>, tanpa <stro",
+   "note": true,
+   "rule": "n35-verb-ms",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soil-health-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "cation exchange capacity, and humi"
+   ],
+   "n": 1,
+   "near": "atabase (CSIRO, CIAT, ILRI); general soil-science literature on organic matter, cation exchange capacity, and humic substances. Practices and results depend on site, soil, rainfall, and manageme",
+   "note": true,
+   "rule": "n35-cooc-en",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soil-health-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "intercambio catiónico y sustancias húmic"
+   ],
+   "n": 1,
+   "near": "); literatura general de ciencia del suelo sobre materia orgánica, capacidad de intercambio catiónico y sustancias húmicas. Las prácticas y los resultados dependen del sitio, el suelo, la lluvia y el ",
+   "note": true,
+   "rule": "n35-cooc-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soil-health-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "pertukaran kation, dan zat humat"
+   ],
+   "n": 1,
+   "near": "(CSIRO, CIAT, ILRI); literatur ilmu tanah umum tentang bahan organik, kapasitas pertukaran kation, dan zat humat. Praktik dan hasil tergantung pada lokasi, tanah, curah hujan, dan manajemen. T",
+   "note": true,
+   "rule": "n35-cooc-id",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soil-health-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "pertukaran kation, dan bahan humi"
+   ],
+   "n": 1,
+   "near": " (CSIRO, CIAT, ILRI); literatur sains tanah am mengenai bahan organik, kapasiti pertukaran kation, dan bahan humik. Amalan dan hasil bergantung pada tapak, tanah, hujan, dan pengurusan. Terakhi",
+   "note": true,
+   "rule": "n35-cooc-ms",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-for-plantations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "cec-humi",
+    "humic products raise a soil's CEC at field rates are mixed, so we make no CEC"
+   ],
+   "n": 2,
+   "near": " so applied nutrients are easily lost to leaching. Published results on whether humic products raise a soil's CEC at field rates are mixed, so we make no CEC claim for SoilBoost EA.</p>\n<h3>Microbial activity</h3>\n<p>Humic substances sup",
+   "note": true,
+   "rule": "n35-cooc-en",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-for-plantations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "raise a soil's CEC"
+   ],
+   "n": 1,
+   "near": "rients are easily lost to leaching. Published results on whether humic products raise a soil's CEC at field rates are mixed, so we make no CEC claim for SoilBoost EA.</p>\n<h3>Mic",
+   "note": true,
+   "rule": "n35-verb-en",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-for-plantations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "cec-humic",
+    "húmicos aumentan la CIC del suelo a dosis de campo son dispares, por lo que no atribuimos "
+   ],
+   "n": 2,
+   "near": "con facilidad por lixiviación. Los resultados publicados sobre si los productos húmicos aumentan la CIC del suelo a dosis de campo son dispares, por lo que no atribuimos a SoilBoost EA ningún efecto sobre la CIC.</p>\n<h3>Actividad microbiana</h3>\n<p>Las sustancias húmicas favorecen la comun",
+   "note": true,
+   "rule": "n35-cooc-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-for-plantations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "aumentan la CIC"
+   ],
+   "n": 1,
+   "near": "lidad por lixiviación. Los resultados publicados sobre si los productos húmicos aumentan la CIC del suelo a dosis de campo son dispares, por lo que no atribuimos a SoilBoost E",
+   "note": true,
+   "rule": "n35-verb-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-for-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "humat meningkatkan KTK tanah pada dosis lapangan masih beragam, sehingga kami tidak membua"
+   ],
+   "n": 1,
+   "near": "ilang karena pencucian. Hasil penelitian yang diterbitkan tentang apakah produk humat meningkatkan KTK tanah pada dosis lapangan masih beragam, sehingga kami tidak membuat klaim KTK untuk SoilBoost EA.</p>\n<h3>Aktivitas mikroba</h3>\n<p>Zat humat mendukung komun",
+   "note": true,
+   "rule": "n35-cooc-id",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-for-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "meningkatkan KTK"
+   ],
+   "n": 1,
+   "near": "karena pencucian. Hasil penelitian yang diterbitkan tentang apakah produk humat meningkatkan KTK tanah pada dosis lapangan masih beragam, sehingga kami tidak membuat klaim KTK ",
+   "note": true,
+   "rule": "n35-verb-id",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-for-plantations",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "cec-humi",
+    "humik meningkatkan CEC tanah pada kadar ladang adalah bercampur, jadi kami tidak membuat s"
+   ],
+   "n": 2,
+   "near": "ilang akibat larut lesap. Hasil kajian yang diterbitkan tentang sama ada produk humik meningkatkan CEC tanah pada kadar ladang adalah bercampur, jadi kami tidak membuat sebarang dakwaan CEC bagi SoilBoost EA.</p>\n<h3>Aktiviti mikrob</h3>\n<p>Bahan humik menyokong komuni",
+   "note": true,
+   "rule": "n35-cooc-ms",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-for-plantations",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "meningkatkan CEC"
+   ],
+   "n": 1,
+   "near": "akibat larut lesap. Hasil kajian yang diterbitkan tentang sama ada produk humik meningkatkan CEC tanah pada kadar ladang adalah bercampur, jadi kami tidak membuat sebarang dakw",
+   "note": true,
+   "rule": "n35-verb-ms",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-for-plantations",
+   "key": "body_html",
+   "locale": "th",
+   "matched": [
+    "CEC ต่ำ ธาตุอาหารที่ใส่จึงสูญเสียไปกับการชะล้างได้ง่าย ผลการศึกษาที่ตีพิมพ์ว่าผลิตภัณฑ์ฮิว"
+   ],
+   "n": 1,
+   "near": "หารที่มีประจุบวก เช่น โพแทสเซียม แคลเซียม และแมกนีเซียม ดินเนื้อเบาและดินทรายมี CEC ต่ำ ธาตุอาหารที่ใส่จึงสูญเสียไปกับการชะล้างได้ง่าย ผลการศึกษาที่ตีพิมพ์ว่าผลิตภัณฑ์ฮิวมิกเพิ่ม CEC ของดินในอัตราที่ใช้ในแปลงจริงหรือไม่ยังไม่สอดคล้องกัน เราจึงไม่กล่าวอ้างว่า SoilBoost EA เพิ่ม CEC</p>\n<h3>กิจกรรมของจุลินทรีย์</h3>\n<p>สารฮิวมิกส่งเสริมชุมชนจุลินทร",
+   "note": true,
+   "rule": "n35-cooc-th",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-for-plantations",
+   "key": "body_html",
+   "locale": "th",
+   "matched": [
+    "เพิ่ม CEC"
+   ],
+   "n": 2,
+   "near": "าหารที่ใส่จึงสูญเสียไปกับการชะล้างได้ง่าย ผลการศึกษาที่ตีพิมพ์ว่าผลิตภัณฑ์ฮิวมิกเพิ่ม CEC ของดินในอัตราที่ใช้ในแปลงจริงหรือไม่ยังไม่สอดคล้องกัน เราจึงไม่กล่าวอ้างว่า Soi",
+   "note": true,
+   "rule": "n35-verb-th",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "potassium-for-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "cec-humi"
+   ],
+   "n": 1,
+   "near": "rc=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/chemiseed-sandy-soil-cec-humic-acid-fix.jpg?v=1776153265\" alt=\"Sandy, leaching-prone soil where applied potas",
+   "note": true,
+   "rule": "n35-cooc-en",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "potassium-for-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "cec-humic"
+   ],
+   "n": 1,
+   "near": "rc=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/chemiseed-sandy-soil-cec-humic-acid-fix.jpg?v=1776153265\" alt=\"Suelo arenoso y propenso a la lixiviación, dond",
+   "note": true,
+   "rule": "n35-cooc-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "potassium-for-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "cec-humi"
+   ],
+   "n": 1,
+   "near": "rc=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/chemiseed-sandy-soil-cec-humic-acid-fix.jpg?v=1776153265\" alt=\"Tanah berpasir yang mudah larut lesap, tempat ",
+   "note": true,
+   "rule": "n35-cooc-ms",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Humic acid itself carries a high charge density, but published results on whether leonardi"
+   ],
+   "n": 1,
+   "near": "l.</p>\n</div>\n<div class=\"cs-leo-card\">\n<h3>2. Cation exchange capacity</h3>\n<p>Humic acid itself carries a high charge density, but published results on whether leonardite humic products raise a field soil's cation exchange capacity at normal rates are mixed, so we make no CEC claim for SoilBoost EA.</p>\n</div>\n<div class=\"cs-leo-card\">\n<h3>3. Gene upregu",
+   "note": true,
+   "rule": "n35-cooc-en",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "raise a field soil's cation exchange"
+   ],
+   "n": 1,
+   "near": "high charge density, but published results on whether leonardite humic products raise a field soil's cation exchange capacity at normal rates are mixed, so we make no CEC claim for SoilBoost EA.</",
+   "note": true,
+   "rule": "n35-verb-en",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "SoilBoost EA ningún efecto sobre la CIC",
+    "húmico en sí tiene una alta densidad de carga, pero los resultados publicados sobre si los"
+   ],
+   "n": 2,
+   "near": "class=\"cs-leo-card\">\n<h3>2. Capacidad de intercambio catiónico</h3>\n<p>El ácido húmico en sí tiene una alta densidad de carga, pero los resultados publicados sobre si los productos húmicos de leonardita aumentan la capacidad de intercambio catiónico de un suelo de campo a dosis normales son dispares, por lo que no atribuimos a ",
+   "note": true,
+   "rule": "n35-cooc-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "aumentan la capacidad de intercambio catiónico"
+   ],
+   "n": 1,
+   "near": "ga, pero los resultados publicados sobre si los productos húmicos de leonardita aumentan la capacidad de intercambio catiónico de un suelo de campo a dosis normales son dispares, por lo que no atribuimos a ",
+   "note": true,
+   "rule": "n35-verb-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "KTK untuk SoilBoost",
+    "humat sendiri memiliki kepadatan muatan yang tinggi, tetapi hasil penelitian yang diterbit"
+   ],
+   "n": 2,
+   "near": "\n</div>\n\n<div class=\"cs-leo-card\">\n\n<h3>2. Kapasitas tukar kation</h3>\n\n<p>Asam humat sendiri memiliki kepadatan muatan yang tinggi, tetapi hasil penelitian yang diterbitkan tentang apakah produk humat leonardit meningkatkan kapasitas tukar kation tanah lapangan pada dosis normal masih beragam, sehingga kami tidak membuat kla",
+   "note": true,
+   "rule": "n35-cooc-id",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "meningkatkan kapasitas tukar kation"
+   ],
+   "n": 1,
+   "near": " tetapi hasil penelitian yang diterbitkan tentang apakah produk humat leonardit meningkatkan kapasitas tukar kation tanah lapangan pada dosis normal masih beragam, sehingga kami tidak membuat kla",
+   "note": true,
+   "rule": "n35-verb-id",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "CEC bagi SoilBoost",
+    "humik sendiri mempunyai ketumpatan cas yang tinggi, tetapi hasil kajian yang diterbitkan t"
+   ],
+   "n": 2,
+   "near": "iv>\n\n<div class=\"cs-leo-card\">\n\n<h3>2. Kapasiti pertukaran kation</h3>\n\n<p>Asid humik sendiri mempunyai ketumpatan cas yang tinggi, tetapi hasil kajian yang diterbitkan tentang sama ada produk humik leonardite meningkatkan kapasiti pertukaran kation tanah ladang pada kadar biasa adalah bercampur, jadi kami tidak membuat sebaran",
+   "note": true,
+   "rule": "n35-cooc-ms",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "meningkatkan kapasiti pertukaran kation"
+   ],
+   "n": 1,
+   "near": ", tetapi hasil kajian yang diterbitkan tentang sama ada produk humik leonardite meningkatkan kapasiti pertukaran kation tanah ladang pada kadar biasa adalah bercampur, jadi kami tidak membuat sebaran",
+   "note": true,
+   "rule": "n35-verb-ms",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "pt-BR",
+   "matched": [
+    "SoilBoost EA nenhum efeito sobre a CTC",
+    "húmico em si tem alta densidade de carga, mas os resultados publicados sobre se os produto"
+   ],
+   "n": 2,
+   "near": "\n<div class=\"cs-leo-card\">\n<h3>2. Capacidade de troca catiônica</h3>\n<p>O ácido húmico em si tem alta densidade de carga, mas os resultados publicados sobre se os produtos húmicos de leonardita elevam a capacidade de troca catiônica de um solo de campo nas doses normais são divergentes, por isso não atribuímos ",
+   "note": true,
+   "rule": "n35-cooc-pt-BR",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "pt-BR",
+   "matched": [
+    "elevam a capacidade de troca catiônica"
+   ],
+   "n": 1,
+   "near": " carga, mas os resultados publicados sobre se os produtos húmicos de leonardita elevam a capacidade de troca catiônica de um solo de campo nas doses normais são divergentes, por isso não atribuímos ",
+   "note": true,
+   "rule": "n35-verb-pt-BR",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "CEC or nitrogen leaching in the field depends on the product, the rate and the soil, and w"
+   ],
+   "n": 1,
+   "near": " their movement through the soil solution. Whether a particular product changes CEC or nitrogen leaching in the field depends on the product, the rate and the soil, and we do not claim a measured figure for SoilBoost EA on oil palm.</p>\n\n  <h3>Implementation checklist</h3>\n\n  <p><strong>Legume E",
+   "note": true,
+   "rule": "n35-cooc-en",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "CIC o la lixiviación de nitrógeno en el campo depende del producto, de la dosis y del suel"
+   ],
+   "n": 1,
+   "near": "movimiento a través de la solución del suelo. Si un producto concreto cambia la CIC o la lixiviación de nitrógeno en el campo depende del producto, de la dosis y del suelo, y no afirmamos una cifra medida para SoilBoost EA en palma de aceite.</p>\n\n  <h3>Lista de verificación para la implementación<",
+   "note": true,
+   "rule": "n35-cooc-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "KTK atau pencucian nitrogen di lapangan bergantung pada produk, dosis, dan jenis tanah, da"
+   ],
+   "n": 1,
+   "near": "ri memperlambat pergerakannya dalam larutan tanah. Apakah suatu produk mengubah KTK atau pencucian nitrogen di lapangan bergantung pada produk, dosis, dan jenis tanah, dan kami tidak mengklaim angka terukur untuk SoilBoost EA pada kelapa sawit.</p>\n\n\n  <h3>Daftar periksa implementasi</h3>\n\n\n  <p><stro",
+   "note": true,
+   "rule": "n35-cooc-id",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "CEC atau larut lesap nitrogen di lapangan bergantung pada produk, kadar dan jenis tanah, d"
+   ],
+   "n": 1,
+   "near": "melambatkan pergerakannya dalam larutan tanah. Sama ada sesuatu produk mengubah CEC atau larut lesap nitrogen di lapangan bergantung pada produk, kadar dan jenis tanah, dan kami tidak mendakwa sebarang angka terukur bagi SoilBoost EA pada kelapa sawit.</p>\n\n\n  <h3>Senarai semak pelaksanaan</h3>\n\n\n  <p><strong",
+   "note": true,
+   "rule": "n35-cooc-ms",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "reading-soil-test-reports-malaysia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "increases CEC",
+    "raises CEC"
+   ],
+   "n": 2,
+   "near": " <p>Organic matter (OM, reported as percentage or g/kg) feeds soil microbes and increases CEC. Most Malaysian mineral soils are low in OM. Your laboratory's rating bands sho",
+   "note": true,
+   "rule": "n35-verb-en",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "reading-soil-test-reports-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "aumenta la CIC",
+    "eleva la CIC"
+   ],
+   "n": 2,
+   "near": "(MO, expresada en porcentaje o g/kg) alimenta a los microorganismos del suelo y aumenta la CIC. La mayoría de los suelos minerales de Malasia son pobres en MO. Los rangos de ",
+   "note": true,
+   "rule": "n35-verb-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "reading-soil-test-reports-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "meningkatkan KTK"
+   ],
+   "n": 2,
+   "near": "k (BO, dilaporkan sebagai persentase atau g/kg) memberi makan mikroba tanah dan meningkatkan KTK. Sebagian besar tanah mineral di Malaysia rendah BO. Kelas penilaian laboratori",
+   "note": true,
+   "rule": "n35-verb-id",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "reading-soil-test-reports-malaysia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "meningkatkan CEC"
+   ],
+   "n": 2,
+   "near": ", dilaporkan sebagai peratusan atau g/kg) memberi makan kepada mikrob tanah dan meningkatkan CEC. Kebanyakan tanah mineral Malaysia rendah dalam OM. Julat penarafan makmal anda",
+   "note": true,
+   "rule": "n35-verb-ms",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "oil-palm-replanting-soil-structure-cec-whc",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "CEC declines for the same reason: humi",
+    "humic molecules that bind nutrient cations, but published results on whether such products"
+   ],
+   "n": 2,
+   "near": "because the soil has lost the organic colloids that hold water against gravity. CEC declines for the same reason: humic and fulvic acids (the materials that grab and hold cations) have been mined ou",
+   "note": true,
+   "rule": "n35-cooc-en",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "oil-palm-replanting-soil-structure-cec-whc",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "raise a field soil's CEC",
+    "rebuilding CEC",
+    "restored CEC"
+   ],
+   "n": 3,
+   "near": "alm roots will enter a hostile medium. If you rebuild it as a rooting zone with restored CEC and WHC, you give the palm the nutritional and hydrological buffer it needs.</p",
+   "note": true,
+   "rule": "n35-verb-en",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "oil-palm-replanting-soil-structure-cec-whc",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "CIC disminuye por la misma razón: los ácidos húmic",
+    "CIC para SoilBoost",
+    "húmicas que fijan cationes nutrientes, pero los resultados publicados sobre si estos produ"
+   ],
+   "n": 3,
+   "near": "ha perdido los coloides orgánicos que retienen el agua frente a la gravedad. La CIC disminuye por la misma razón: los ácidos húmicos y fúlvicos (los materiales que captan y retienen los cationes) se han agotado",
+   "note": true,
+   "rule": "n35-cooc-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "oil-palm-replanting-soil-structure-cec-whc",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "elevan la CIC",
+    "mejora de la CIC",
+    "reconstruir la CIC",
+    "reconstruye como una zona radicular con la CIC"
+   ],
+   "n": 5,
+   "near": " de plantación, las raíces de la palma joven entrarán en un medio hostil. Si lo reconstruye como una zona radicular con la CIC y la CRA restablecidas, le da a la palma el respaldo nutricional e hídrico que ",
+   "note": true,
+   "rule": "n35-verb-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "oil-palm-replanting-soil-structure-cec-whc",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "KTK menurun karena alasan yang sama: asam humat",
+    "KTK untuk SoilBoost",
+    "humat yang mengikat kation nutrisi, tetapi hasil penelitian yang dipublikasikan tentang ap"
+   ],
+   "n": 3,
+   "near": "arena tanah telah kehilangan koloid organik yang menahan air melawan gravitasi. KTK menurun karena alasan yang sama: asam humat dan fulvat (bahan yang menangkap dan menahan kation) telah habis. Apa yang Anda",
+   "note": true,
+   "rule": "n35-cooc-id",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "oil-palm-replanting-soil-structure-cec-whc",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "membangun kembali KTK",
+    "menaikkan KTK"
+   ],
+   "n": 2,
+   "near": "ajuk yang lebih lambat.</p>\n\n  <p>Kerugian ekonomi dari penanaman kembali tanpa membangun kembali KTK dan KMA adalah tajuk yang tipis, pertumbuhan yang lambat, dan hasil kumulatif y",
+   "note": true,
+   "rule": "n35-verb-id",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "oil-palm-replanting-soil-structure-cec-whc",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "CEC bagi SoilBoost",
+    "CEC menurun atas sebab yang sama: asid humi",
+    "humik yang mengikat kation nutrien, tetapi hasil kajian yang diterbitkan tentang sama ada "
+   ],
+   "n": 3,
+   "near": "rana tanah telah kehilangan koloid organik yang memegang air menentang graviti. CEC menurun atas sebab yang sama: asid humik dan fulvik (bahan yang menarik dan memegang kation) telah habis. Apa yang anda",
+   "note": true,
+   "rule": "n35-cooc-ms",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "oil-palm-replanting-soil-structure-cec-whc",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "membina semula CEC",
+    "meningkatkan CEC"
+   ],
+   "n": 2,
+   "near": "nopi yang lebih lambat.</p>\n\n  <p>Penalti ekonomi daripada menanam semula tanpa membina semula CEC dan WHC adalah kanopi yang tipis, pertumbuhan perlahan dan hasil kumulatif yang",
+   "note": true,
+   "rule": "n35-verb-ms",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "paddy-iron-deficiency-humic-acid-malaysia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "leonardite humic acid mixed into the soil at a rate equivalent to 975 kg/ha, far above typ"
+   ],
+   "n": 1,
+   "near": "In a greenhouse pot experiment with acidic paddy soil from Khon Kaen, Thailand, leonardite humic acid mixed into the soil at a rate equivalent to 975 kg/ha, far above typical product label rates, increased total soil N, cation exchange capacity, rice yield and nitrogen use efficiency under farmer practice (Hartina",
+   "note": true,
+   "rule": "n35-cooc-en",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "paddy-iron-deficiency-humic-acid-malaysia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "increased total soil N, cation exchange"
+   ],
+   "n": 1,
+   "near": " soil at a rate equivalent to 975 kg/ha, far above typical product label rates, increased total soil N, cation exchange capacity, rice yield and nitrogen use efficiency under farmer practice (Hartina",
+   "note": true,
+   "rule": "n35-verb-en",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "paddy-iron-deficiency-humic-acid-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "húmico de leonardita mezclado con el suelo a una dosis equivalente a 975 kg/ha, muy por en"
+   ],
+   "n": 1,
+   "near": "tas en invernadero con suelo ácido de arrozal de Khon Kaen, Tailandia, el ácido húmico de leonardita mezclado con el suelo a una dosis equivalente a 975 kg/ha, muy por encima de las dosis habituales de etiqueta, aumentó el N total del suelo, la capacidad de intercambio catiónico, el rendimiento del arroz y la eficiencia en el uso del nitrógeno bajo la práct",
+   "note": true,
+   "rule": "n35-cooc-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "paddy-iron-deficiency-humic-acid-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "aumentó el N total del suelo, la capacidad de intercambio catiónico"
+   ],
+   "n": 1,
+   "near": "is equivalente a 975 kg/ha, muy por encima de las dosis habituales de etiqueta, aumentó el N total del suelo, la capacidad de intercambio catiónico, el rendimiento del arroz y la eficiencia en el uso del nitrógeno bajo la práct",
+   "note": true,
+   "rule": "n35-verb-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "paddy-iron-deficiency-humic-acid-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "humat leonardite yang dicampurkan ke dalam tanah dengan dosis setara 975 kg/ha, jauh di at"
+   ],
+   "n": 1,
+   "near": "obaan pot di rumah kaca dengan tanah sawah masam dari Khon Kaen, Thailand, asam humat leonardite yang dicampurkan ke dalam tanah dengan dosis setara 975 kg/ha, jauh di atas dosis label produk pada umumnya, meningkatkan N total tanah, kapasitas tukar kation, hasil padi, dan efisiensi penggunaan nitrogen pada praktik petani (Hartina et ",
+   "note": true,
+   "rule": "n35-cooc-id",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "paddy-iron-deficiency-humic-acid-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "meningkatkan N total tanah, kapasitas tukar kation"
+   ],
+   "n": 1,
+   "near": "ah dengan dosis setara 975 kg/ha, jauh di atas dosis label produk pada umumnya, meningkatkan N total tanah, kapasitas tukar kation, hasil padi, dan efisiensi penggunaan nitrogen pada praktik petani (Hartina et ",
+   "note": true,
+   "rule": "n35-verb-id",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "paddy-iron-deficiency-humic-acid-malaysia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "humik leonardite yang dicampurkan ke dalam tanah pada kadar bersamaan 975 kg/ha, jauh lebi"
+   ],
+   "n": 1,
+   "near": "su di rumah kaca menggunakan tanah sawah berasid dari Khon Kaen, Thailand, asid humik leonardite yang dicampurkan ke dalam tanah pada kadar bersamaan 975 kg/ha, jauh lebih tinggi daripada kadar label produk biasa, meningkatkan jumlah N tanah, kapasiti pertukaran kation, hasil padi dan kecekapan penggunaan nitrogen di bawah amalan petani (Hartina e",
+   "note": true,
+   "rule": "n35-cooc-ms",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "paddy-iron-deficiency-humic-acid-malaysia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "meningkatkan jumlah N tanah, kapasiti pertukaran kation"
+   ],
+   "n": 1,
+   "near": "kadar bersamaan 975 kg/ha, jauh lebih tinggi daripada kadar label produk biasa, meningkatkan jumlah N tanah, kapasiti pertukaran kation, hasil padi dan kecekapan penggunaan nitrogen di bawah amalan petani (Hartina e",
+   "note": true,
+   "rule": "n35-verb-ms",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-cec-light-soils-malaysia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Humic acid and soil CEC",
+    "Humic acids are large organic molecules with carboxyl (COOH) and phenolic (OH) groups that",
+    "cec-humi",
+    "humic product raises CEC"
+   ],
+   "n": 4,
+   "near": "rc=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/chemiseed-sandy-soil-cec-humic-acid-fix.jpg?v=1776153265\">\n  </div>\n  <p>Sandy soils, such as the coastal soi",
+   "note": true,
+   "rule": "n35-cooc-en",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-cec-light-soils-malaysia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "improves not only CEC",
+    "raises CEC"
+   ],
+   "n": 2,
+   "near": "bstances to the root zone.</p>\n  <p>Field data on whether a given humic product raises CEC in Malaysian sandy soils are limited, and published plant responses to humic pr",
+   "note": true,
+   "rule": "n35-verb-en",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-cec-light-soils-malaysia",
+   "key": "handle",
+   "locale": "en",
+   "matched": [
+    "humic-acid-cec"
+   ],
+   "n": 1,
+   "near": "humic-acid-cec-light-soils-malaysia",
+   "note": true,
+   "rule": "n35-cooc-en",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-cec-light-soils-malaysia",
+   "key": "handle",
+   "locale": "es",
+   "matched": [
+    "humico-cic"
+   ],
+   "n": 1,
+   "near": "acido-humico-cic-suelos-ligeros-malasia",
+   "note": true,
+   "rule": "n35-cooc-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-cec-light-soils-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "cec-humic",
+    "húmico determinado eleva la CIC",
+    "húmico y la CIC",
+    "húmicos son moléculas orgánicas grandes con grupos carboxilo (COOH) y fenólicos (OH) que t"
+   ],
+   "n": 4,
+   "near": "rc=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/chemiseed-sandy-soil-cec-humic-acid-fix.jpg?v=1776153265\">\n  </div>\n  <p>Los suelos arenosos, como los suelos ",
+   "note": true,
+   "rule": "n35-cooc-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-cec-light-soils-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "aporta una parte tan grande de la CIC",
+    "eleva la CIC",
+    "mejora la CIC"
+   ],
+   "n": 3,
+   "near": "COOH) y fenólicos (OH) que tienen carga negativa, y por eso la materia orgánica aporta una parte tan grande de la CIC en los suelos arenosos. <a href=\"/es/products/acondicionador-de-suelo-soilboost",
+   "note": true,
+   "rule": "n35-verb-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-cec-light-soils-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "humat adalah molekul organik besar dengan gugus karboksil (COOH) dan fenolik (OH) yang ber",
+    "humat dan KTK",
+    "humat menaikkan KTK"
+   ],
+   "n": 3,
+   "near": "bersamanya, kemampuan tanah menahan unsur hara sepanjang musim.</p>\n\n  <h3>Asam humat dan KTK tanah</h3>\n  <p>Asam humat adalah molekul organik besar dengan gugus karboksil ",
+   "note": true,
+   "rule": "n35-cooc-id",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-cec-light-soils-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "memperbaiki KTK",
+    "menaikkan KTK"
+   ],
+   "n": 2,
+   "near": "at humat ke zona akar.</p>\n  <p>Data lapangan tentang apakah suatu produk humat menaikkan KTK di tanah berpasir Malaysia masih terbatas, dan respons tanaman terhadap produk ",
+   "note": true,
+   "rule": "n35-verb-id",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-cec-light-soils-malaysia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "cec-humi",
+    "humik dan KPK",
+    "humik ialah molekul organik besar dengan kumpulan karboksil (COOH) dan fenolik (OH) yang m",
+    "humik meningkatkan KPK"
+   ],
+   "n": 4,
+   "near": "rc=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/chemiseed-sandy-soil-cec-humic-acid-fix.jpg?v=1776153265\">\n  </div>\n  <p>Tanah berpasir, seperti tanah pantai",
+   "note": true,
+   "rule": "n35-cooc-ms",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-cec-light-soils-malaysia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "memperbaiki KPK",
+    "meningkatkan KPK"
+   ],
+   "n": 2,
+   "near": "humik ke zon akar.</p>\n  <p>Data lapangan tentang sama ada sesuatu produk humik meningkatkan KPK di tanah berpasir Malaysia adalah terhad, dan tindak balas tumbuhan terhadap pr",
+   "note": true,
+   "rule": "n35-verb-ms",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "stop-tapping-panel-dryness-potassium-recycling-strategy-rubber",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "increase soil CEC"
+   ],
+   "n": 1,
+   "near": ">\n<strong>CEC improvement:</strong> Organic matter from cover-crop residues can increase soil CEC over several years, improving K retention capacity.</li>\n<li>\n<strong>Erosion p",
+   "note": true,
+   "rule": "n35-verb-en",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "stop-tapping-panel-dryness-potassium-recycling-strategy-rubber",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Mejora de la CIC",
+    "aumentar la CIC"
+   ],
+   "n": 2,
+   "near": "icial, donde se concentran las raíces absorbentes del caucho.</li>\n<li>\n<strong>Mejora de la CIC:</strong> La materia orgánica de los residuos del cultivo de cobertura puede au",
+   "note": true,
+   "rule": "n35-verb-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "stop-tapping-panel-dryness-potassium-recycling-strategy-rubber",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "meningkatkan KTK"
+   ],
+   "n": 1,
+   "near": "Peningkatan KTK:</strong> Bahan organik dari residu tanaman penutup tanah dapat meningkatkan KTK tanah dalam beberapa tahun, sehingga memperbaiki kemampuan menahan K.</li>\n\n<li",
+   "note": true,
+   "rule": "n35-verb-id",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "stop-tapping-panel-dryness-potassium-recycling-strategy-rubber",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "meningkatkan CEC"
+   ],
+   "n": 1,
+   "near": "eningkatan CEC:</strong> Bahan organik daripada sisa tanaman penutup bumi boleh meningkatkan CEC tanah dalam tempoh beberapa tahun, sekali gus memperbaiki keupayaan mengekalkan",
+   "note": true,
+   "rule": "n35-verb-ms",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "durian-below-ph-5-acidic-soil-stem-canker-fix",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "adds humus that increases CEC",
+    "raises CEC"
+   ],
+   "n": 2,
+   "near": "r helps hold the gain.</strong> Cover crops add organic matter over time, which raises CEC and the soil's pH buffering capacity.</li>\n<li>\n<strong>What we will not claim:",
+   "note": true,
+   "rule": "n35-verb-en",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "durian-below-ph-5-acidic-soil-stem-canker-fix",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "aporta humus, que aumenta la CIC",
+    "eleva la CIC"
+   ],
+   "n": 2,
+   "near": "</strong> Los cultivos de cobertura aportan materia orgánica con el tiempo, que eleva la CIC y la capacidad amortiguadora del pH del suelo.</li>\n<li>\n<strong>Lo que no afir",
+   "note": true,
+   "rule": "n35-verb-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "durian-below-ph-5-acidic-soil-stem-canker-fix",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "menambahkan humus yang meningkatkan KTK",
+    "meningkatkan KTK"
+   ],
+   "n": 2,
+   "near": "/strong> Tanaman penutup tanah menambah bahan organik dari waktu ke waktu, yang meningkatkan KTK dan kapasitas penyangga pH tanah.</li>\n<li>\n<strong>Apa yang tidak akan kami kl",
+   "note": true,
+   "rule": "n35-verb-id",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "durian-below-ph-5-acidic-soil-stem-canker-fix",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "menambah humus yang meningkatkan KPK",
+    "meningkatkan KPK"
+   ],
+   "n": 2,
+   "near": "strong> Tanaman penutup bumi menambah bahan organik dari semasa ke semasa, yang meningkatkan KPK dan kapasiti penimbalan pH tanah.</li>\n<li>\n<strong>Apa yang kami tidak akan da",
+   "note": true,
+   "rule": "n35-verb-ms",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "soil-organic-carbon-sequestration-oil-palm-malaysia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "improved water retention, better CEC"
+   ],
+   "n": 1,
+   "near": "e that sits alongside the direct agronomic benefits of higher SOC, specifically improved water retention, better CEC, and more stable nutrient supply across rainfall fluctuations. Estates that beg",
+   "note": true,
+   "rule": "n35-verb-en",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "soil-organic-carbon-sequestration-oil-palm-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "mejor retención de agua, una mayor CIC"
+   ],
+   "n": 1,
+   "near": " suma a los beneficios agronómicos directos de un COS más alto, en concreto una mejor retención de agua, una mayor CIC y un suministro de nutrientes más estable frente a las fluctuaciones de la lluv",
+   "note": true,
+   "rule": "n35-verb-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "water-hyacinth-green-manure-soil-amendment-malaysia-hyacinth-plus",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "improvement in CEC",
+    "increase in cation exchange"
+   ],
+   "n": 2,
+   "near": "inth Plus</a> are set on the quotation, using your soil test results.</p>\n<p>An increase in cation exchange capacity, like the one measured in the Ethiopian trial, matters on highly weath",
+   "note": true,
+   "rule": "n35-verb-en",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "water-hyacinth-green-manure-soil-amendment-malaysia-hyacinth-plus",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "aumento de la capacidad de intercambio catiónico",
+    "mejora de la CIC"
+   ],
+   "n": 2,
+   "near": "en la cotización, a partir de los resultados de su análisis de suelo.</p>\n<p>Un aumento de la capacidad de intercambio catiónico, como el medido en el ensayo etíope, es importante en los suelos ácidos y muy m",
+   "note": true,
+   "rule": "n35-verb-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "sulfur-nutrition-rubber-tree-hevea-brasiliensis-latex-malaysia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "building CEC"
+   ],
+   "n": 1,
+   "near": "t cation exchange capacity holds cations such as K, Ca and Mg, not sulphate, so building CEC does not by itself stop sulphate leaching. <a href=\"/products/soilboost-ea-1kg\"",
+   "note": true,
+   "rule": "n35-verb-en",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "sulfur-nutrition-rubber-tree-hevea-brasiliensis-latex-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "aumentar la CIC"
+   ],
+   "n": 1,
+   "near": " intercambio catiónico retiene cationes como K, Ca y Mg, no sulfato, por lo que aumentar la CIC no detiene por sí solo la lixiviación de sulfato. <a href=\"/es/products/acondic",
+   "note": true,
+   "rule": "n35-verb-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "sulfur-nutrition-rubber-tree-hevea-brasiliensis-latex-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "meningkatkan KTK"
+   ],
+   "n": 1,
+   "near": "sitas tukar kation menahan kation seperti K, Ca, dan Mg, bukan sulfat, sehingga meningkatkan KTK saja tidak menghentikan pelindian sulfat. <a href=\"/products/soilboost-ea-1kg\" ",
+   "note": true,
+   "rule": "n35-verb-id",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "sulfur-nutrition-rubber-tree-hevea-brasiliensis-latex-malaysia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "meningkatkan CEC"
+   ],
+   "n": 1,
+   "near": "siti pertukaran kation memegang kation seperti K, Ca dan Mg, bukan sulfat, jadi meningkatkan CEC sahaja tidak menghentikan larut lesap sulfat. <a href=\"/products/soilboost-ea-1",
+   "note": true,
+   "rule": "n35-verb-ms",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "potassium-deficiency-oil-palm-malaysia-yield-smallholder",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "humic acid soil conditioner such as SoilBoost EA supports soil structure and cation exchan"
+   ],
+   "n": 1,
+   "near": " property that lets soil retain potassium and other cations against leaching. A humic acid soil conditioner such as SoilBoost EA supports soil structure and cation exchange capacity as part of a balanced programme. It does not supply potassium and does",
+   "note": true,
+   "rule": "n35-cooc-en",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "potassium-deficiency-oil-palm-malaysia-yield-smallholder",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Raising soil organic matter improves cation exchange"
+   ],
+   "n": 1,
+   "near": "light soils.</strong> Applied potassium is only useful if the soil can hold it. Raising soil organic matter improves cation exchange capacity, the property that lets soil retain potassium and other cations agains",
+   "note": true,
+   "rule": "n35-verb-en",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "potassium-deficiency-oil-palm-malaysia-yield-smallholder",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "humat seperti SoilBoost EA mendukung struktur tanah dan kapasitas tukar kation"
+   ],
+   "n": 1,
+   "near": "tanah menahan kalium dan kation lain terhadap pencucian. Kondisioner tanah asam humat seperti SoilBoost EA mendukung struktur tanah dan kapasitas tukar kation sebagai bagian dari program yang seimbang. Ini tidak memasok kalium dan tidak m",
+   "note": true,
+   "rule": "n35-cooc-id",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "potassium-deficiency-oil-palm-malaysia-yield-smallholder",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "meningkatkan kapasitas tukar kation"
+   ],
+   "n": 1,
+   "near": "kan hanya berguna jika tanah dapat menahannya. Meningkatkan bahan organik tanah meningkatkan kapasitas tukar kation, sifat yang memungkinkan tanah menahan kalium dan kation lain terhadap pencucia",
+   "note": true,
+   "rule": "n35-verb-id",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "potassium-deficiency-oil-palm-malaysia-yield-smallholder",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "humik seperti SoilBoost EA menyokong struktur tanah dan kapasiti pertukaran kation"
+   ],
+   "n": 1,
+   "near": "anah mengekalkan kalium dan kation lain daripada larut lesap. Perapi tanah asid humik seperti SoilBoost EA menyokong struktur tanah dan kapasiti pertukaran kation sebagai sebahagian daripada program seimbang. Ia tidak membekalkan kalium dan t",
+   "note": true,
+   "rule": "n35-cooc-ms",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "potassium-deficiency-oil-palm-malaysia-yield-smallholder",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "meningkatkan kapasiti pertukaran kation"
+   ],
+   "n": 1,
+   "near": "kan hanya berguna jika tanah dapat menahannya. Meningkatkan bahan organik tanah meningkatkan kapasiti pertukaran kation, sifat yang membolehkan tanah mengekalkan kalium dan kation lain daripada larut",
+   "note": true,
+   "rule": "n35-verb-ms",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "biochar-oil-palm-biomass-tropical-acid-soil-malaysia-emissions",
+   "key": "summary_html",
+   "locale": "en",
+   "matched": [
+    "raise soil pH, increase CEC"
+   ],
+   "n": 1,
+   "near": "Biochar made from oil palm waste can raise soil pH, increase CEC, reduce nutrient leaching and store carbon in the soil. This article examines t",
+   "note": true,
+   "rule": "n35-verb-en",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "biochar-oil-palm-biomass-tropical-acid-soil-malaysia-emissions",
+   "key": "meta_description",
+   "locale": "en",
+   "matched": [
+    "raise soil pH, increase CEC"
+   ],
+   "n": 1,
+   "near": "Oil palm biochar can raise soil pH, increase CEC, reduce nitrogen leaching and store carbon. How to use biochar with soil condit",
+   "note": true,
+   "rule": "n35-verb-en",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "biochar-oil-palm-biomass-tropical-acid-soil-malaysia-emissions",
+   "key": "summary_html",
+   "locale": "es",
+   "matched": [
+    "elevar el pH del suelo, aumentar la CIC"
+   ],
+   "n": 1,
+   "near": "El biocarbón elaborado con residuos de palma de aceite puede elevar el pH del suelo, aumentar la CIC, reducir la lixiviación de nutrientes y almacenar carbono en el suelo. Este art",
+   "note": true,
+   "rule": "n35-verb-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "biochar-oil-palm-biomass-tropical-acid-soil-malaysia-emissions",
+   "key": "meta_description",
+   "locale": "es",
+   "matched": [
+    "aumentar la CIC"
+   ],
+   "n": 1,
+   "near": "El biocarbón de palma puede subir el pH, aumentar la CIC, reducir la lixiviación de N y almacenar carbono. Cómo usarlo con acondicionado",
+   "note": true,
+   "rule": "n35-verb-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "biochar-oil-palm-biomass-tropical-acid-soil-malaysia-emissions",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "aumentos de la CIC"
+   ],
+   "n": 1,
+   "near": "retener iones K+, Ca2+, Mg2+ y NH4+. Los ensayos en macetas y en campo informan aumentos de la CIC tras la enmienda con biocarbón, sobre todo en suelos arenosos de baja CIC: los ",
+   "note": true,
+   "rule": "n35-verb-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "biochar-oil-palm-biomass-tropical-acid-soil-malaysia-emissions",
+   "key": "summary_html",
+   "locale": "id",
+   "matched": [
+    "meningkatkan pH tanah, meningkatkan KTK"
+   ],
+   "n": 1,
+   "near": "Biochar yang terbuat dari limbah kelapa sawit dapat meningkatkan pH tanah, meningkatkan KTK, mengurangi pencucian hara, dan menyimpan karbon di dalam tanah. Artikel ini me",
+   "note": true,
+   "rule": "n35-verb-id",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "biochar-oil-palm-biomass-tropical-acid-soil-malaysia-emissions",
+   "key": "meta_description",
+   "locale": "id",
+   "matched": [
+    "menaikkan pH tanah, meningkatkan KTK"
+   ],
+   "n": 1,
+   "near": "Biochar kelapa sawit dapat menaikkan pH tanah, meningkatkan KTK, mengurangi pencucian nitrogen dan menyimpan karbon. Cara memakainya bersama pe",
+   "note": true,
+   "rule": "n35-verb-id",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "biochar-oil-palm-biomass-tropical-acid-soil-malaysia-emissions",
+   "key": "summary_html",
+   "locale": "ms",
+   "matched": [
+    "meningkatkan pH tanah, meningkatkan KTK"
+   ],
+   "n": 1,
+   "near": "Biochar yang diperbuat daripada sisa kelapa sawit boleh meningkatkan pH tanah, meningkatkan KTK, mengurangkan larut lesap nutrien dan menyimpan karbon di dalam tanah. Artikel ",
+   "note": true,
+   "rule": "n35-verb-ms",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "biochar-oil-palm-biomass-tropical-acid-soil-malaysia-emissions",
+   "key": "meta_description",
+   "locale": "ms",
+   "matched": [
+    "meningkatkan pH tanah, menambah KTK"
+   ],
+   "n": 1,
+   "near": "Biochar sawit boleh meningkatkan pH tanah, menambah KTK, mengurangkan larut lesap nitrogen dan menyimpan karbon. Cara menggunakan bioch",
+   "note": true,
+   "rule": "n35-verb-ms",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "empty-fruit-bunch-efb-soil-amendment-compost-oil-palm-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "favorece la CIC"
+   ],
+   "n": 1,
+   "near": "eses siguientes, añade carbono orgánico a la capa superficial del suelo, lo que favorece la CIC, la capacidad de retención de agua y la vida del suelo. Las lombrices de tierra",
+   "note": true,
+   "rule": "n35-verb-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "oil-palm-trunk-recycling-replanting-zero-burn-malaysia-soil-organic-matter",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "improve CEC"
+   ],
+   "n": 1,
+   "near": "dues rather than burning them builds soil organic carbon in the topsoil and can improve CEC, water-holding capacity and soil microbial biomass in the new crop cycle.</p>\n\n",
+   "note": true,
+   "rule": "n35-verb-en",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "oil-palm-trunk-recycling-replanting-zero-burn-malaysia-soil-organic-matter",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "mejorar la CIC"
+   ],
+   "n": 1,
+   "near": " quemarlos aumenta el carbono orgánico de la capa superficial del suelo y puede mejorar la CIC, la capacidad de retención de agua y la biomasa microbiana del suelo en el nuev",
+   "note": true,
+   "rule": "n35-verb-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "oil-palm-trunk-recycling-replanting-zero-burn-malaysia-soil-organic-matter",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "memperbaiki KTK"
+   ],
+   "n": 1,
+   "near": " alih-alih membakarnya membangun karbon organik tanah di lapisan atas dan dapat memperbaiki KTK, kapasitas menahan air, dan biomassa mikroba tanah pada siklus tanaman baru.</p",
+   "note": true,
+   "rule": "n35-verb-id",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "oil-palm-trunk-recycling-replanting-zero-burn-malaysia-soil-organic-matter",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "memperbaiki CEC"
+   ],
+   "n": 1,
+   "near": "dan bukannya membakarnya membina karbon organik tanah di lapisan atas dan boleh memperbaiki CEC, kapasiti pegangan air dan biojisim mikrob tanah dalam kitaran tanaman baharu.<",
+   "note": true,
+   "rule": "n35-verb-ms",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "potassium-deficiency-oil-palm-smallholder",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Raising soil organic matter improves cation exchange"
+   ],
+   "n": 1,
+   "near": "n light soils</h3>\n<p>Applied potassium is only useful if the soil can hold it. Raising soil organic matter improves cation exchange capacity, the property that lets soil retain potassium and other cations agains",
+   "note": true,
+   "rule": "n35-verb-en",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "potassium-deficiency-oil-palm-smallholder",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "mejora la capacidad de intercambio catiónico"
+   ],
+   "n": 1,
+   "near": "olo es útil si el suelo puede retenerlo. Aumentar la materia orgánica del suelo mejora la capacidad de intercambio catiónico, la propiedad que permite al suelo retener el potasio y otros cationes frente a",
+   "note": true,
+   "rule": "n35-verb-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "potassium-deficiency-oil-palm-smallholder",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "meningkatkan kapasitas tukar kation"
+   ],
+   "n": 1,
+   "near": "kan hanya berguna jika tanah dapat menahannya. Meningkatkan bahan organik tanah meningkatkan kapasitas tukar kation, sifat yang memungkinkan tanah menahan kalium dan kation lainnya terhadap pencu",
+   "note": true,
+   "rule": "n35-verb-id",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "potassium-deficiency-oil-palm-smallholder",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "meningkatkan kapasiti pertukaran kation"
+   ],
+   "n": 1,
+   "near": "kan hanya berguna jika tanah dapat menahannya. Meningkatkan bahan organik tanah meningkatkan kapasiti pertukaran kation, sifat yang membolehkan tanah mengekalkan kalium dan kation lain daripada pelar",
+   "note": true,
+   "rule": "n35-verb-ms",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "hyacinth-plus",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "humic substances that increase soil cation exchange capacity (CEC"
+   ],
+   "n": 1,
+   "near": "ent Retention</span></h3>\n<ul>\n<li role=\"presentation\" dir=\"ltr\"><span>Contains humic substances that increase soil cation exchange capacity (CEC)</span></li>\n<li role=\"presentation\" dir=\"ltr\"><span>Improves nutrient availabi",
+   "note": true,
+   "rule": "n35-cooc-en",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "hyacinth-plus",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "increase soil cation exchange"
+   ],
+   "n": 1,
+   "near": "h3>\n<ul>\n<li role=\"presentation\" dir=\"ltr\"><span>Contains humic substances that increase soil cation exchange capacity (CEC)</span></li>\n<li role=\"presentation\" dir=\"ltr\"><span>Improves nut",
+   "note": true,
+   "rule": "n35-verb-en",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "hyacinth-plus",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "húmicas que aumentan la capacidad de intercambio catiónico (CIC"
+   ],
+   "n": 1,
+   "near": "es</span></h3>\n<ul>\n<li role=\"presentation\" dir=\"ltr\"><span>Contiene sustancias húmicas que aumentan la capacidad de intercambio catiónico (CIC) del suelo</span></li>\n<li role=\"presentation\" dir=\"ltr\"><span>Mejora la dispon",
+   "note": true,
+   "rule": "n35-cooc-es",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "hyacinth-plus",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "aumentan la capacidad de intercambio catiónico"
+   ],
+   "n": 1,
+   "near": "3>\n<ul>\n<li role=\"presentation\" dir=\"ltr\"><span>Contiene sustancias húmicas que aumentan la capacidad de intercambio catiónico (CIC) del suelo</span></li>\n<li role=\"presentation\" dir=\"ltr\"><span>Mejora la d",
+   "note": true,
+   "rule": "n35-verb-es",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "hyacinth-plus",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "humat yang meningkatkan kapasitas tukar kation (KTK"
+   ],
+   "n": 1,
+   "near": "ara</span></h3>\n<ul>\n<li role=\"presentation\" dir=\"ltr\"><span>Mengandung senyawa humat yang meningkatkan kapasitas tukar kation (KTK) tanah</span></li>\n<li role=\"presentation\" dir=\"ltr\"><span>Memperbaiki ketersed",
+   "note": true,
+   "rule": "n35-cooc-id",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "hyacinth-plus",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "meningkatkan kapasitas tukar kation"
+   ],
+   "n": 1,
+   "near": "/h3>\n<ul>\n<li role=\"presentation\" dir=\"ltr\"><span>Mengandung senyawa humat yang meningkatkan kapasitas tukar kation (KTK) tanah</span></li>\n<li role=\"presentation\" dir=\"ltr\"><span>Memperbaiki ket",
+   "note": true,
+   "rule": "n35-verb-id",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "hyacinth-plus",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "humik yang meningkatkan kapasiti pertukaran kation (KPK"
+   ],
+   "n": 1,
+   "near": "rien</span></h3>\n<ul>\n<li role=\"presentation\" dir=\"ltr\"><span>Mengandungi bahan humik yang meningkatkan kapasiti pertukaran kation (KPK) tanah</span></li>\n<li role=\"presentation\" dir=\"ltr\"><span>Memperbaik ketersedi",
+   "note": true,
+   "rule": "n35-cooc-ms",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "hyacinth-plus",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "meningkatkan kapasiti pertukaran kation"
+   ],
+   "n": 1,
+   "near": "</h3>\n<ul>\n<li role=\"presentation\" dir=\"ltr\"><span>Mengandungi bahan humik yang meningkatkan kapasiti pertukaran kation (KPK) tanah</span></li>\n<li role=\"presentation\" dir=\"ltr\"><span>Memperbaik kete",
+   "note": true,
+   "rule": "n35-verb-ms",
+   "type": "product"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "n35-cooc-en | en | article | note": {
+   "matches": 10,
+   "records": 6
+  },
+  "n35-cooc-en | en | page | note": {
+   "matches": 6,
+   "records": 5
+  },
+  "n35-cooc-en | en | product | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "n35-cooc-es | es | article | note": {
+   "matches": 10,
+   "records": 5
+  },
+  "n35-cooc-es | es | page | note": {
+   "matches": 7,
+   "records": 5
+  },
+  "n35-cooc-es | es | product | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "n35-cooc-id | id | article | note": {
+   "matches": 9,
+   "records": 5
+  },
+  "n35-cooc-id | id | page | note": {
+   "matches": 5,
+   "records": 4
+  },
+  "n35-cooc-id | id | product | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "n35-cooc-ms | ms | article | note": {
+   "matches": 10,
+   "records": 5
+  },
+  "n35-cooc-ms | ms | page | note": {
+   "matches": 7,
+   "records": 5
+  },
+  "n35-cooc-ms | ms | product | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "n35-cooc-pt-BR | pt-BR | page | note": {
+   "matches": 2,
+   "records": 1
+  },
+  "n35-cooc-th | th | page | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "n35-verb-en | en | article | note": {
+   "matches": 20,
+   "records": 14
+  },
+  "n35-verb-en | en | page | note": {
+   "matches": 4,
+   "records": 4
+  },
+  "n35-verb-en | en | product | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "n35-verb-es | es | article | note": {
+   "matches": 25,
+   "records": 15
+  },
+  "n35-verb-es | es | page | note": {
+   "matches": 4,
+   "records": 4
+  },
+  "n35-verb-es | es | product | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "n35-verb-id | id | article | note": {
+   "matches": 16,
+   "records": 12
+  },
+  "n35-verb-id | id | page | note": {
+   "matches": 4,
+   "records": 4
+  },
+  "n35-verb-id | id | product | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "n35-verb-ms | ms | article | note": {
+   "matches": 16,
+   "records": 12
+  },
+  "n35-verb-ms | ms | page | note": {
+   "matches": 4,
+   "records": 4
+  },
+  "n35-verb-ms | ms | product | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "n35-verb-pt-BR | pt-BR | page | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "n35-verb-th | th | page | note": {
+   "matches": 2,
+   "records": 1
+  }
+ }
+}
