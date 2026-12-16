@@ -148,16 +148,29 @@
    "type": "page"
   },
   {
+   "action": "change",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "hubungi pasukan Malaysia kami"
+   ],
+   "n": 1,
+   "near": " Untuk sebut harga atau pertanyaan tender, gunakan borang sebut harga kami atau hubungi pasukan Malaysia kami.</p>\n<p style=\"margin: 18px 0 0 0;\"><a href=\"/ms/pages/contact-us?country=Malay",
+   "note": false,
+   "rule": "gov-ms-team",
+   "type": "page"
+  },
+  {
    "action": "note",
    "handle": "government-cover-crop-supply-malaysia",
    "key": "body_html",
    "locale": "ms",
    "matched": [
-    "anyaan tender, gunakan borang sebut harga kami atau hubungi pasukan Malaysia kami.</p>",
     "ngor, membekal sejak 2003, dengan penghantaran tempatan dan pasukan di Malaysia untuk pert"
    ],
-   "n": 2,
-   "near": "anian Malaysia (DOA) untuk eksport, atas permintaan. Untuk sebut harga atau pertanyaan tender, gunakan borang sebut harga kami atau hubungi pasukan Malaysia kami.</p>\n<p style=\"margin: 18px 0 0 0;\"><a href=\"/ms/pages/contact-us?country=Malaysia\" ",
+   "n": 1,
+   "near": "\">Syarikat tempatan berdaftar (Sdn. Bhd.) yang berpangkalan di Subang Jaya, Selangor, membekal sejak 2003, dengan penghantaran tempatan dan pasukan di Malaysia untuk pertanyaan perolehan dan tender.</p>\n</div>\n<div style=\"background: #ffffff; border: 1px solid #d4e6f0; border-ra",
    "note": true,
    "rule": "gov-id-left",
    "type": "page"
@@ -232,10 +245,14 @@
    "records": 1
   },
   "gov-id-left | ms | page | note": {
-   "matches": 2,
+   "matches": 1,
    "records": 1
   },
   "gov-id-team | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "gov-ms-team | ms | page | change": {
    "matches": 1,
    "records": 1
   },

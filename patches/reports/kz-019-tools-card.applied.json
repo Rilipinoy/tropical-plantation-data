@@ -1,0 +1,118 @@
+{
+ "check": [],
+ "errors": [],
+ "left_after": [
+  {
+   "action": "change",
+   "handle": "tools",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\n\n\n  </div>\n\n\n  <div class=\"cht-help\">"
+   ],
+   "n": 1,
+   "near": "ass=\"cht-open\" href=\"/fil/pages/plantation-data\">Buksan ang datos</a>\n    </div>\n\n\n  </div>\n\n\n  <div class=\"cht-help\">\n\n    <h2>Hindi sigurado kung aling tool ang gagamitin?</h2>\n\n    <p>Maaaring ir",
+   "note": false,
+   "rule": "tools-card-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "tools",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\n\n  </div>\n\n  <div class=\"cht-help\">"
+   ],
+   "n": 1,
+   "near": "class=\"cht-open\" href=\"/es/pages/plantation-data\">Abrir los datos</a>\n    </div>\n\n  </div>\n\n  <div class=\"cht-help\">\n    <h2>¿No sabe qué herramienta usar?</h2>\n    <p>Nuestros agrónomos pueden re",
+   "note": false,
+   "rule": "tools-card-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "tools",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\n\n  </div>\n\n  <div class=\"cht-help\">"
+   ],
+   "n": 1,
+   "near": "   <a class=\"cht-open\" href=\"/id/pages/plantation-data\">Buka data</a>\n    </div>\n\n  </div>\n\n  <div class=\"cht-help\">\n    <h2>Belum yakin alat mana yang perlu digunakan?</h2>\n    <p>Agronom kami da",
+   "note": false,
+   "rule": "tools-card-id",
+   "type": "page"
+  }
+ ],
+ "mode": "applied",
+ "outdated": [],
+ "patch": "kz-019-tools-card",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "tools",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\n\n\n  </div>\n\n\n  <div class=\"cht-help\">"
+   ],
+   "n": 1,
+   "near": "=\"cht-open\" href=\"/fil/pages/unit-converter\">Buksan ang converter</a>\n    </div>\n\n\n  </div>\n\n\n  <div class=\"cht-help\">\n\n    <h2>Hindi sigurado kung aling tool ang gagamitin?</h2>\n\n    <p>Maaaring ir",
+   "note": false,
+   "rule": "tools-card-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "tools",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\n\n  </div>\n\n  <div class=\"cht-help\">"
+   ],
+   "n": 1,
+   "near": " class=\"cht-open\" href=\"/es/pages/unit-converter\">Abrir conversor</a>\n    </div>\n\n  </div>\n\n  <div class=\"cht-help\">\n    <h2>¿No sabe qué herramienta usar?</h2>\n    <p>Nuestros agrónomos pueden re",
+   "note": false,
+   "rule": "tools-card-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "tools",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\n\n  </div>\n\n  <div class=\"cht-help\">"
+   ],
+   "n": 1,
+   "near": "a class=\"cht-open\" href=\"/id/pages/unit-converter\">Buka konverter</a>\n    </div>\n\n  </div>\n\n  <div class=\"cht-help\">\n    <h2>Belum yakin alat mana yang perlu digunakan?</h2>\n    <p>Agronom kami da",
+   "note": false,
+   "rule": "tools-card-id",
+   "type": "page"
+  }
+ ],
+ "saved": 3,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "kudzu",
+ "tally": {
+  "tools-card-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tools-card-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tools-card-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
