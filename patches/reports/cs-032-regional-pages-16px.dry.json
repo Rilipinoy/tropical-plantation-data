@@ -1,0 +1,1047 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "patch": "cs-032-regional-pages-16px",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-cocoa-west-africa",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-cocoa-west-africa",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-cocoa-west-africa",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-cocoa-west-africa",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-cocoa-west-africa",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-cocoa-west-africa",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-cocoa-west-africa",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-cocoa-west-africa",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-cocoa-west-africa",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-cocoa-west-africa",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-nigeria-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-nigeria-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-nigeria-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-nigeria-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-nigeria-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-nigeria-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-nigeria-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-nigeria-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-central-america-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-central-america-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-central-america-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-central-america-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-central-america-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-central-america-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-central-america-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-central-america-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "pt-BR",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "pt-BR",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-africa",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-africa",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-africa",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-africa",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-africa",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-africa",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-africa",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-africa",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-mena",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-mena",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-mena",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-mena",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-mena",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-mena",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-mena",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-mena",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "px16-refs | en | page | change": {
+   "matches": 8,
+   "records": 8
+  },
+  "px16-refs | es | page | change": {
+   "matches": 8,
+   "records": 8
+  },
+  "px16-refs | fr | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "px16-refs | id | page | change": {
+   "matches": 8,
+   "records": 8
+  },
+  "px16-refs | ms | page | change": {
+   "matches": 8,
+   "records": 8
+  },
+  "px16-refs | pt-BR | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "px16-table | en | page | change": {
+   "matches": 8,
+   "records": 8
+  },
+  "px16-table | es | page | change": {
+   "matches": 8,
+   "records": 8
+  },
+  "px16-table | fr | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "px16-table | id | page | change": {
+   "matches": 8,
+   "records": 8
+  },
+  "px16-table | ms | page | change": {
+   "matches": 8,
+   "records": 8
+  },
+  "px16-table | pt-BR | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
