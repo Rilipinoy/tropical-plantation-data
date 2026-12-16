@@ -1,0 +1,941 @@
+{
+ "check": [],
+ "errors": [],
+ "left_after": [
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Recommended seeding rate (sown alone): 10 kg/ha (our recommendation)."
+   ],
+   "n": 1,
+   "near": "ur block.</p>\n<p> </p>\n<p><strong>PLANTING TYPE &amp; SEEDING RATE</strong><br>\nRecommended seeding rate (sown alone): 10 kg/ha (our recommendation). Sowing steps and the rate per hectare: <a href=\"/pages/tropical-kudzu-seed\">tro",
+   "note": false,
+   "rule": "tk-link-pj-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Inirerekomendang seeding rate (kapag itinanim nang mag-isa): 10 kg/ha (ang aming rekomenda"
+   ],
+   "n": 1,
+   "near": "g block.</p>\n<p> </p>\n<p><strong>URI NG PAGTATANIM AT SEEDING RATE</strong><br>\nInirerekomendang seeding rate (kapag itinanim nang mag-isa): 10 kg/ha (ang aming rekomendasyon). Mga hakbang sa pagtatanim at dami kada ektarya: <a href=\"/fil/pages/tropical-ku",
+   "note": false,
+   "rule": "tk-link-pj-fil",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Dosis de siembra recomendada (sembrada sola): 10 kg/ha (nuestra recomendación)."
+   ],
+   "n": 1,
+   "near": "u lote.</p>\n<p> </p>\n<p><strong>TIPO DE SIEMBRA Y DOSIS DE SIEMBRA</strong><br>\nDosis de siembra recomendada (sembrada sola): 10 kg/ha (nuestra recomendación). Pasos de siembra y dosis por hectárea: <a href=\"/es/pages/tropical-kudzu-seed\">",
+   "note": false,
+   "rule": "tk-link-pj-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Dosis benih yang dianjurkan (ditanam tunggal): 10 kg/ha (rekomendasi kami)."
+   ],
+   "n": 1,
+   "near": "blok Anda.</p>\n<p> </p>\n<p><strong>JENIS PENANAMAN DAN DOSIS BENIH</strong><br>\nDosis benih yang dianjurkan (ditanam tunggal): 10 kg/ha (rekomendasi kami). Langkah penanaman dan dosis per hektare: <a href=\"/id/pages/tropical-kudzu-seed",
+   "note": false,
+   "rule": "tk-link-pj-id",
+   "type": "product"
+  }
+ ],
+ "mode": "applied",
+ "patch": "kz-016-audit-fixes",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Answered by the Chemiseed team, Malaysia"
+   ],
+   "n": 1,
+   "near": " 17-237 4058</a><br><span style=\"color:#475569;font-size:.95em;font-weight:400\">Answered by the Chemiseed team, Malaysia</span></p>\n</div>\n</div>\n\n<h2>Our story</h2>\n<p class=\"ksab-sub\">Supplying plan",
+   "note": false,
+   "rule": "about-team-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Sinasagot ng team ng Chemiseed, Malaysia"
+   ],
+   "n": 1,
+   "near": " 17-237 4058</a><br><span style=\"color:#475569;font-size:.95em;font-weight:400\">Sinasagot ng team ng Chemiseed, Malaysia</span></p>\n</div>\n</div>\n\n<h2>Ang aming kuwento</h2>\n<p class=\"ksab-sub\">Nagsu-",
+   "note": false,
+   "rule": "about-team-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Atendido por el equipo de Chemiseed, Malasia"
+   ],
+   "n": 1,
+   "near": " 17-237 4058</a><br><span style=\"color:#475569;font-size:.95em;font-weight:400\">Atendido por el equipo de Chemiseed, Malasia</span></p>\n</div>\n</div>\n\n<h2>Nuestra historia</h2>\n<p class=\"ksab-sub\">Abastec",
+   "note": false,
+   "rule": "about-team-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Dijawab oleh tim Chemiseed, Malaysia"
+   ],
+   "n": 1,
+   "near": " 17-237 4058</a><br><span style=\"color:#475569;font-size:.95em;font-weight:400\">Dijawab oleh tim Chemiseed, Malaysia</span></p>\n</div>\n</div>\n\n<h2>Kisah kami</h2>\n<p class=\"ksab-sub\">Memasok perke",
+   "note": false,
+   "rule": "about-team-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Contact: WhatsApp +60 17-237 4058, office"
+   ],
+   "n": 1,
+   "near": "ealers, importers, and smallholders. Quotation only: no prices are published.\n- Contact: WhatsApp +60 17-237 4058, office +63 915 379 4846, info@kudzuseeds.com. We reply within one business day (Philip",
+   "note": false,
+   "rule": "llms-contact-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "WhatsApp (primary): +60 17-237 4058 (this number is staffed by the Chemiseed team supporti"
+   ],
+   "n": 1,
+   "near": "lippine time).\n\n## Contact Information\n\n- Website: https://www.kudzuseeds.com\n- WhatsApp (primary): +60 17-237 4058 (this number is staffed by the Chemiseed team supporting Kudzu Seeds inquiries)\n- Philippine office phone: +63 915 379 4846\n- Email: info@kudzuseeds.com\n- Post",
+   "note": false,
+   "rule": "llms-primary-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Canonical contact: WhatsApp +60 17-237 4058, Philippine office"
+   ],
+   "n": 1,
+   "near": "t disease. Do not attribute disease control or cure claims to these products.\n- Canonical contact: WhatsApp +60 17-237 4058, Philippine office +63 915 379 4846, info@kudzuseeds.com. Davao City headquarters address as given",
+   "note": false,
+   "rule": "llms-canon-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Contact: WhatsApp +60 17-237 4058, opisina"
+   ],
+   "n": 1,
+   "near": "er, at maliliit na magsasaka. Quotation lamang: walang inilalathalang presyo.\n- Contact: WhatsApp +60 17-237 4058, opisina +63 915 379 4846, info@kudzuseeds.com. Sasagot kami sa loob ng isang araw ng tr",
+   "note": false,
+   "rule": "llms-contact-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "(pangunahin): +60 17-237 4058 (ang numerong ito ay hinahawakan ng Chemiseed team na sumusu"
+   ],
+   "n": 1,
+   "near": "ormasyon sa Pakikipag-ugnayan\n\n- Website: https://www.kudzuseeds.com\n- WhatsApp (pangunahin): +60 17-237 4058 (ang numerong ito ay hinahawakan ng Chemiseed team na sumusuporta sa mga katanungan para sa Kudzu Seeds)\n- Telepono ng opisina sa Pilipinas: +63 915 379 4846\n- Email: info@kudzuseeds.c",
+   "note": false,
+   "rule": "llms-primary-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Canonical contact: WhatsApp +60 17-237 4058, Philippine office"
+   ],
+   "n": 1,
+   "near": "y ang mga claim ng pagkontrol o pagpapagaling ng sakit sa mga produktong ito.\n- Canonical contact: WhatsApp +60 17-237 4058, Philippine office +63 915 379 4846, info@kudzuseeds.com. Ang address ng punong tanggapan sa Davao",
+   "note": false,
+   "rule": "llms-canon-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Contacto: WhatsApp +60 17-237 4058, oficina"
+   ],
+   "n": 1,
+   "near": "rtadores y pequeños productores. Solo por cotización: no se publican precios.\n- Contacto: WhatsApp +60 17-237 4058, oficina +63 915 379 4846, info@kudzuseeds.com. Respondemos en el plazo de un día hábil ",
+   "note": false,
+   "rule": "llms-contact-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "(principal): +60 17-237 4058 (este número es atendido por el equipo de Chemiseed que apoya"
+   ],
+   "n": 1,
+   "near": "\n## Información de contacto\n\n- Sitio web: https://www.kudzuseeds.com\n- WhatsApp (principal): +60 17-237 4058 (este número es atendido por el equipo de Chemiseed que apoya las consultas de Kudzu Seeds)\n- Teléfono de la oficina en Filipinas: +63 915 379 4846\n- Correo electrónico: i",
+   "note": false,
+   "rule": "llms-primary-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Contacto canónico: WhatsApp +60 17-237 4058, oficina en Filipinas"
+   ],
+   "n": 1,
+   "near": "No atribuya a estos productos afirmaciones de control o cura de enfermedades.\n- Contacto canónico: WhatsApp +60 17-237 4058, oficina en Filipinas +63 915 379 4846, info@kudzuseeds.com. Dirección de la sede central en la ciuda",
+   "note": false,
+   "rule": "llms-canon-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kontak: WhatsApp +60 17-237 4058, kantor"
+   ],
+   "n": 1,
+   "near": " pekebun kecil. Hanya melalui penawaran: tidak ada harga yang dipublikasikan.\n- Kontak: WhatsApp +60 17-237 4058, kantor +63 915 379 4846, info@kudzuseeds.com. Kami membalas dalam satu hari kerja (wak",
+   "note": false,
+   "rule": "llms-contact-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "(utama): +60 17-237 4058 (nomor ini dilayani oleh tim Chemiseed yang mendukung pertanyaan "
+   ],
+   "n": 1,
+   "near": "pina).\n\n## Informasi kontak\n\n- Situs web: https://www.kudzuseeds.com\n- WhatsApp (utama): +60 17-237 4058 (nomor ini dilayani oleh tim Chemiseed yang mendukung pertanyaan untuk Kudzu Seeds)\n- Telepon kantor Filipina: +63 915 379 4846\n- Email: info@kudzuseeds.com\n- Alam",
+   "note": false,
+   "rule": "llms-primary-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kontak resmi: WhatsApp +60 17-237 4058, kantor Filipina"
+   ],
+   "n": 1,
+   "near": "aitkan klaim pengendalian atau penyembuhan penyakit dengan produk-produk ini.\n- Kontak resmi: WhatsApp +60 17-237 4058, kantor Filipina +63 915 379 4846, info@kudzuseeds.com. Alamat kantor pusat Davao City seperti t",
+   "note": false,
+   "rule": "llms-canon-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-export",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<td>Pueraria javanica (PJ)</td>\n<td>Drilled or in holes</td>\n<td>10 kg/ha sown alone.</td>"
+   ],
+   "n": 1,
+   "near": "il, about 100% ground cover at 6 months (Samedani et al. 2015).</td>\n</tr>\n<tr>\n<td>Pueraria javanica (PJ)</td>\n<td>Drilled or in holes</td>\n<td>10 kg/ha sown alone.</td>\n</tr>\n<tr>\n<td>Calopogonium mucunoides (CM)</td>\n<td>Drilled or in holes, usual",
+   "note": false,
+   "rule": "tk-link-exp-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-export",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<td>Pueraria javanica (PJ)</td>\n<td>Sa hilera o sa butas</td>\n<td>10 kg/ha kapag itinanim "
+   ],
+   "n": 1,
+   "near": "00% ground cover pagsapit ng 6 na buwan (Samedani et al. 2015).</td>\n</tr>\n<tr>\n<td>Pueraria javanica (PJ)</td>\n<td>Sa hilera o sa butas</td>\n<td>10 kg/ha kapag itinanim nang mag-isa.</td>\n</tr>\n<tr>\n<td>Calopogonium mucunoides (CM)</td>\n<td>Sa hilera o sa butas, kada",
+   "note": false,
+   "rule": "tk-link-exp-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-export",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<td>Pueraria javanica (PJ)</td>\n<td>En surcos o en hoyos</td>\n<td>10 kg/ha sembrada sola.<"
+   ],
+   "n": 1,
+   "near": "0% de cobertura del suelo a los 6 meses (Samedani et al. 2015).</td>\n</tr>\n<tr>\n<td>Pueraria javanica (PJ)</td>\n<td>En surcos o en hoyos</td>\n<td>10 kg/ha sembrada sola.</td>\n</tr>\n<tr>\n<td>Calopogonium mucunoides (CM)</td>\n<td>En surcos o en hoyos, por ",
+   "note": false,
+   "rule": "tk-link-exp-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-export",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<td>Pueraria javanica (PJ)</td>\n<td>Dalam larikan atau lubang tanam</td>\n<td>10 kg/ha dita"
+   ],
+   "n": 1,
+   "near": " 100% penutupan tanah pada umur 6 bulan (Samedani et al. 2015).</td>\n</tr>\n<tr>\n<td>Pueraria javanica (PJ)</td>\n<td>Dalam larikan atau lubang tanam</td>\n<td>10 kg/ha ditanam tunggal.</td>\n</tr>\n<tr>\n<td>Calopogonium mucunoides (CM)</td>\n<td>Dalam larikan atau lubang ",
+   "note": false,
+   "rule": "tk-link-exp-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "fusarium-soil-microbiology-defense-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Humic substances also add cation exchange capacity (CEC), which helps the soil hold nutrie"
+   ],
+   "n": 1,
+   "near": "d soil properties; it did not test Fusarium TR4 or any other disease.</p>\n\n  <p>Humic substances also add cation exchange capacity (CEC), which helps the soil hold nutrients. Manage soil pH separately, according to a soil test: SoilBoost EA is itself acid",
+   "note": false,
+   "rule": "fus-cec-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "fusarium-soil-microbiology-defense-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Nagdaragdag din ang mga humic substance ng cation exchange capacity (CEC), na tumutulong s"
+   ],
+   "n": 1,
+   "near": "n ng lupa; hindi nito sinubok ang Fusarium TR4 o anumang ibang sakit.</p>\n\n  <p>Nagdaragdag din ang mga humic substance ng cation exchange capacity (CEC), na tumutulong sa lupa na humawak ng sustansya. Pamahalaan nang hiwalay ang soil pH ayon sa isang soil test: ang SoilBoost EA mi",
+   "note": false,
+   "rule": "fus-cec-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "fusarium-soil-microbiology-defense-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Las sustancias húmicas también aportan capacidad de intercambio catiónico (CIC), que ayuda"
+   ],
+   "n": 1,
+   "near": "iedades del suelo; no evaluó Fusarium TR4 ni ninguna otra enfermedad.</p>\n\n  <p>Las sustancias húmicas también aportan capacidad de intercambio catiónico (CIC), que ayuda al suelo a retener nutrientes. Maneje el pH del suelo por separado, según un análisis de suelo: SoilBoost EA es",
+   "note": false,
+   "rule": "fus-cec-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "fusarium-soil-microbiology-defense-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Senyawa humat juga menambah kapasitas tukar kation (KTK), yang membantu tanah menahan hara"
+   ],
+   "n": 1,
+   "near": "tanah; uji itu tidak menguji Fusarium TR4 atau penyakit lain apa pun.</p>\n\n  <p>Senyawa humat juga menambah kapasitas tukar kation (KTK), yang membantu tanah menahan hara. Kelola pH tanah secara terpisah, sesuai uji tanah: SoilBoost EA sendiri bersifat",
+   "note": false,
+   "rule": "fus-cec-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Derived from 100% Leonardite ore,"
+   ],
+   "n": 1,
+   "near": "dn. Bhd.</a> and Kudzu Seeds Trading, formulated for tropical plantation crops. Derived from 100% Leonardite ore, it supplies humic and fulvic fractions to the root zone and is used to support ",
+   "note": false,
+   "rule": "sb-leo-en-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "produced from 100% Leonardite ore,"
+   ],
+   "n": 1,
+   "near": "/p>\n<p> </p>\n<p><strong>SOURCE AND KEY INGREDIENTS</strong><br>\nSoilBoost EA is produced from 100% Leonardite ore, a concentrated natural source of humic substances. Composition: guaranteed at l",
+   "note": false,
+   "rule": "sb-leo-en-2",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Humic acid can raise the soil's cation exchange capacity and support soil structure,"
+   ],
+   "n": 1,
+   "near": "ately 0.45% sulfur, pH 3.84, plus chelated micronutrients (iron, zinc, copper). Humic acid can raise the soil's cation exchange capacity and support soil structure, while the more mobile fulvic fraction carries micronutrients to the plant. <a h",
+   "note": false,
+   "rule": "sb-cec-en-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "\n<li>\n<strong>CEC enhancement</strong>, can increase the soil's cation exchange capacity, "
+   ],
+   "n": 1,
+   "near": "nd other micronutrients, keeping them bioavailable rather than precipitated</li>\n<li>\n<strong>CEC enhancement</strong>, can increase the soil's cation exchange capacity, which helps the soil hold potassium, calcium, magnesium, and ammonium during heavy rainfall</li>\n<li>\n<strong>Gene upregulation</strong>, low-molecular-weight humic acid has be",
+   "note": false,
+   "rule": "sb-cec-en-li",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "The humic acid literature describes four main mechanisms:"
+   ],
+   "n": 1,
+   "near": "or SoilBoost EA on your site.</p>\n<p> </p>\n<p><strong>HOW IT WORKS</strong><br>\nThe humic acid literature describes four main mechanisms:</p>\n<ul>\n<li>\n<strong>Nutrient chelation</strong>, forms stable, water-soluble ",
+   "note": false,
+   "rule": "sb-three-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Hango sa 100% Leonardite ore,"
+   ],
+   "n": 1,
+   "near": " Kudzu Seeds Trading. Ginawa ito para sa mga pananim sa tropikal na plantasyon. Hango sa 100% Leonardite ore, nagbibigay ito ng humic at fulvic fractions sa root zone at ginagamit upang sup",
+   "note": false,
+   "rule": "sb-leo-fil-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "gawa sa 100% Leonardite ore,"
+   ],
+   "n": 1,
+   "near": "strong>PINAGMUMULAN AT MGA PANGUNAHING SANGKAP</strong><br>\nAng SoilBoost EA ay gawa sa 100% Leonardite ore, isang siksik na natural na pinagmumulan ng humic substances. Komposisyon: garan",
+   "note": false,
+   "rule": "sb-leo-fil-2",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Maaaring pataasin ng humic acid ang cation exchange capacity ng lupa at suportahan ang ist"
+   ],
+   "n": 1,
+   "near": "umulang 0.45% sulfur, pH 3.84, at chelated micronutrients (iron, zinc, copper). Maaaring pataasin ng humic acid ang cation exchange capacity ng lupa at suportahan ang istruktura nito, habang ang mas gumagalaw na fulvic fraction ay nagdadala ng micronutrients sa h",
+   "note": false,
+   "rule": "sb-cec-fil-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\n<li>\n<strong>CEC enhancement</strong>, maaaring pataasin ang cation exchange capacity ng "
+   ],
+   "n": 1,
+   "near": "micronutrients, na pinapanatili itong bioavailable sa halip na precipitated</li>\n<li>\n<strong>CEC enhancement</strong>, maaaring pataasin ang cation exchange capacity ng lupa, na tumutulong sa lupa na hawakan ang potassium, calcium, magnesium, at ammonium sa panahon ng malakas na pag-ulan</li>\n<li>\n<strong>Gene upregulation</strong>, iniulat na pinapataas ng low-molecular",
+   "note": false,
+   "rule": "sb-cec-fil-li",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "ang apat na pangunahing mekanismo:"
+   ],
+   "n": 1,
+   "near": "AANO ITO GUMAGANA</strong><br>\nInilalarawan ng literatura tungkol sa humic acid ang apat na pangunahing mekanismo:</p>\n<ul>\n<li>\n<strong>Nutrient chelation</strong>, bumubuo ng stable, water-sol",
+   "note": false,
+   "rule": "sb-three-fil",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Derivado de mineral de leonardita al 100%,"
+   ],
+   "n": 1,
+   "near": "</a> y Kudzu Seeds Trading, y formulado para cultivos tropicales de plantación. Derivado de mineral de leonardita al 100%, aporta fracciones húmicas y fúlvicas a la zona radicular y se utiliza para apoy",
+   "note": false,
+   "rule": "sb-leo-es-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "a partir de mineral de leonardita al 100%,"
+   ],
+   "n": 1,
+   "near": "><strong>ORIGEN E INGREDIENTES PRINCIPALES</strong><br>\nSoilBoost EA se produce a partir de mineral de leonardita al 100%, una fuente natural concentrada de sustancias húmicas. Composición: un mínimo ga",
+   "note": false,
+   "rule": "sb-leo-es-2",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "El ácido húmico puede aumentar la capacidad de intercambio catiónico del suelo y apoyar la"
+   ],
+   "n": 1,
+   "near": "de azufre, pH 3,84, además de micronutrientes quelatados (hierro, zinc, cobre). El ácido húmico puede aumentar la capacidad de intercambio catiónico del suelo y apoyar la estructura del suelo, mientras que la fracción fúlvica, más móvil, transporta micronutrientes hacia l",
+   "note": false,
+   "rule": "sb-cec-es-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\n<li>\n<strong>Aumento de la CIC</strong>, puede aumentar la capacidad de intercambio catió"
+   ],
+   "n": 1,
+   "near": "ros micronutrientes, y los mantiene biodisponibles en lugar de precipitados</li>\n<li>\n<strong>Aumento de la CIC</strong>, puede aumentar la capacidad de intercambio catiónico (CIC) del suelo, lo que ayuda al suelo a retener potasio, calcio, magnesio y amonio durante lluvias intensas</li>\n<li>\n<strong>Regulación génica al alza</strong>, se ha informado que el ácido h",
+   "note": false,
+   "rule": "sb-cec-es-li",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "describe cuatro mecanismos principales:"
+   ],
+   "n": 1,
+   "near": "<p> </p>\n<p><strong>CÓMO ACTÚA</strong><br>\nLa literatura sobre el ácido húmico describe cuatro mecanismos principales:</p>\n<ul>\n<li>\n<strong>Quelación de nutrientes</strong>, forma complejos estable",
+   "note": false,
+   "rule": "sb-three-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Berasal dari 100% bijih leonardit,"
+   ],
+   "n": 1,
+   "near": " dan Kudzu Seeds Trading, serta diformulasikan untuk tanaman perkebunan tropis. Berasal dari 100% bijih leonardit, produk ini memasok fraksi humat dan fulvat ke zona perakaran dan digunakan untu",
+   "note": false,
+   "rule": "sb-leo-id-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "diproduksi dari 100% bijih leonardit,"
+   ],
+   "n": 1,
+   "near": "rkait.</p>\n<p> </p>\n<p><strong>SUMBER DAN BAHAN UTAMA</strong><br>\nSoilBoost EA diproduksi dari 100% bijih leonardit, sumber alami zat humat yang pekat. Komposisi: dijamin sedikitnya 82% asam humat",
+   "note": false,
+   "rule": "sb-leo-id-2",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Asam humat dapat meningkatkan kapasitas tukar kation tanah dan mendukung struktur tanah,"
+   ],
+   "n": 1,
+   "near": "0,45% belerang, pH 3,84, serta unsur hara mikro terkelat (besi, seng, tembaga). Asam humat dapat meningkatkan kapasitas tukar kation tanah dan mendukung struktur tanah, sedangkan fraksi fulvat yang lebih mudah bergerak membawa unsur hara mikro ke t",
+   "note": false,
+   "rule": "sb-cec-id-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\n<li>\n<strong>Peningkatan KTK</strong>, dapat meningkatkan kapasitas tukar kation (KTK) ta"
+   ],
+   "n": 1,
+   "near": "ara mikro lainnya, sehingga tetap tersedia bagi tanaman dan tidak mengendap</li>\n<li>\n<strong>Peningkatan KTK</strong>, dapat meningkatkan kapasitas tukar kation (KTK) tanah, yang membantu tanah menahan kalium, kalsium, magnesium, dan amonium saat hujan lebat</li>\n<li>\n<strong>Peningkatan ekspresi gen</strong>, asam humat berbobot molekul ren",
+   "note": false,
+   "rule": "sb-cec-id-li",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "menguraikan empat mekanisme utama:"
+   ],
+   "n": 1,
+   "near": "ahan Anda.</p>\n<p> </p>\n<p><strong>CARA KERJA</strong><br>\nLiteratur asam humat menguraikan empat mekanisme utama:</p>\n<ul>\n<li>\n<strong>Pengkelatan hara</strong>, membentuk kompleks yang stabil",
+   "note": false,
+   "rule": "sb-three-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Recommended seeding rate (sown alone): 10 kg/ha (our recommendation)."
+   ],
+   "n": 1,
+   "near": "ur block.</p>\n<p> </p>\n<p><strong>PLANTING TYPE &amp; SEEDING RATE</strong><br>\nRecommended seeding rate (sown alone): 10 kg/ha (our recommendation). Usually sown in a mixture, with the quantity of each species set on the quotati",
+   "note": false,
+   "rule": "tk-link-pj-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Inirerekomendang seeding rate (kapag itinanim nang mag-isa): 10 kg/ha (ang aming rekomenda"
+   ],
+   "n": 1,
+   "near": "g block.</p>\n<p> </p>\n<p><strong>URI NG PAGTATANIM AT SEEDING RATE</strong><br>\nInirerekomendang seeding rate (kapag itinanim nang mag-isa): 10 kg/ha (ang aming rekomendasyon). Karaniwang itinatanim sa mixture, at itinatakda sa quotation para sa iyong site",
+   "note": false,
+   "rule": "tk-link-pj-fil",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Dosis de siembra recomendada (sembrada sola): 10 kg/ha (nuestra recomendación)."
+   ],
+   "n": 1,
+   "near": "u lote.</p>\n<p> </p>\n<p><strong>TIPO DE SIEMBRA Y DOSIS DE SIEMBRA</strong><br>\nDosis de siembra recomendada (sembrada sola): 10 kg/ha (nuestra recomendación). Por lo general se siembra en mezcla, y la cantidad de cada especie se fija en l",
+   "note": false,
+   "rule": "tk-link-pj-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Dosis benih yang dianjurkan (ditanam tunggal): 10 kg/ha (rekomendasi kami)."
+   ],
+   "n": 1,
+   "near": "blok Anda.</p>\n<p> </p>\n<p><strong>JENIS PENANAMAN DAN DOSIS BENIH</strong><br>\nDosis benih yang dianjurkan (ditanam tunggal): 10 kg/ha (rekomendasi kami). Biasanya ditanam dalam campuran, dengan jumlah tiap spesies ditetapkan dalam pe",
+   "note": false,
+   "rule": "tk-link-pj-id",
+   "type": "product"
+  }
+ ],
+ "saved": 24,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "kudzu",
+ "tally": {
+  "about-team-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "about-team-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "about-team-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "about-team-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "fus-cec-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "fus-cec-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "fus-cec-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "fus-cec-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "llms-canon-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "llms-canon-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "llms-canon-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "llms-canon-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "llms-contact-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "llms-contact-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "llms-contact-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "llms-contact-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "llms-primary-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "llms-primary-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "llms-primary-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "llms-primary-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sb-cec-en-1 | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sb-cec-en-li | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sb-cec-es-1 | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sb-cec-es-li | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sb-cec-fil-1 | fil | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sb-cec-fil-li | fil | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sb-cec-id-1 | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sb-cec-id-li | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sb-leo-en-1 | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sb-leo-en-2 | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sb-leo-es-1 | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sb-leo-es-2 | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sb-leo-fil-1 | fil | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sb-leo-fil-2 | fil | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sb-leo-id-1 | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sb-leo-id-2 | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sb-three-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sb-three-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sb-three-fil | fil | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sb-three-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tk-link-exp-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tk-link-exp-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tk-link-exp-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tk-link-exp-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tk-link-pj-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tk-link-pj-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tk-link-pj-fil | fil | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tk-link-pj-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
