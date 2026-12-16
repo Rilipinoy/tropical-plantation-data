@@ -1,7 +1,7 @@
 {
  "store": "chemiseed",
- "active": false,
- "apply": true,
+ "active": true,
+ "apply": false,
  "languages": [
   "es",
   "fr",
@@ -10,7 +10,7 @@
   "pt-BR",
   "th"
  ],
- "status": "16 Dec 2026 (Chemiseed pass): the same 15px to 16px change as cs-030 for the other eight regional pages (table and reference text). The cs-030 dry run matched these rules once per record: en 8, ms 8, id 8, es 8, fr 2, pt-BR 1. Waiting for Shaharil's yes; switch active on to apply.",
+ "status": "16 Dec 2026 (Chemiseed pass): the same 15px to 16px change as cs-030 for the other eight regional pages (table and reference text). 17 Dec 2026: Shaharil said to fix the open items; fresh dry run first, then apply.",
  "rules": [
   {
    "id": "px16-table",

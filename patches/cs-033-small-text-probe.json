@@ -1,0 +1,18 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": ["es", "fr", "id", "ms", "pt-BR", "th"],
+ "status": "17 Dec 2026 (loose ends after the Chemiseed pass): report-only probe for text set below 16px in stored page, article, product, collection and metafield text, every language. Changes nothing.",
+ "rules": [
+  {"id": "px-css", "locale": "*", "note": true, "find": "[^{}<>]{0,70}\\{[^{}<>]*?font-size\\s*:\\s*(?:[0-9]|1[0-5])(?:\\.\\d+)?px"},
+  {"id": "px-inline", "locale": "*", "note": true, "find": "<[a-zA-Z][a-zA-Z0-9]*\\b[^>]*?style\\s*=\\s*(?:\"[^\"]*?|'[^']*?)font-size\\s*:\\s*(?:[0-9]|1[0-5])(?:\\.\\d+)?px"},
+  {"id": "em-css", "locale": "*", "note": true, "find": "[^{}<>]{0,70}\\{[^{}<>]*?font-size\\s*:\\s*(?:0?\\.\\d+|0)\\s*r?em\\b"},
+  {"id": "em-inline", "locale": "*", "note": true, "find": "<[a-zA-Z][a-zA-Z0-9]*\\b[^>]*?style\\s*=\\s*(?:\"[^\"]*?|'[^']*?)font-size\\s*:\\s*(?:0?\\.\\d+|0)\\s*r?em\\b"},
+  {"id": "pct", "locale": "*", "note": true, "find": "[^{}<>;\"]{0,60}font-size\\s*:\\s*[1-9]\\d?(?:\\.\\d+)?%"},
+  {"id": "kw", "locale": "*", "note": true, "find": "[^{}<>;\"]{0,60}font-size\\s*:\\s*(?:xx?-)?small(?:er)?\\b"},
+  {"id": "fn", "locale": "*", "note": true, "find": "[^{}<>;\"]{0,60}font-size\\s*:\\s*(?:clamp|min|max|calc|var)\\([^;\"}]{0,60}"},
+  {"id": "small-tag", "locale": "*", "note": true, "find": "<small\\b[^>]*>[^<]{0,60}"},
+  {"id": "font-short", "locale": "*", "note": true, "find": "[^{}<>;\"]{0,40}\\bfont\\s*:\\s*[^;\"}]{0,40}?\\b(?:[0-9]|1[0-5])(?:\\.\\d+)?px"}
+ ]
+}
