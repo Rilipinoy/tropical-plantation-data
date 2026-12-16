@@ -1,0 +1,19 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": ["fil", "es", "id"],
+ "status": "16 Dec 2026 (Kudzu hostile audit). Report-only: stored text that the theme may hide when shown (96.55, 100% Leonardite), CEC wording, humic acid percentages, names and team wording for lead routing, SoilBiotics, manufactured-by wording, long dashes. Changes nothing.",
+ "rules": [
+  {"id": "p15-9655", "locale": "*", "types": ["page", "article", "product", "collection", "metafield"], "find": "(?i).{0,60}96[.,]55.{0,40}", "put": "", "note": true},
+  {"id": "p15-leo100", "locale": "*", "types": ["page", "article", "product", "collection", "metafield"], "find": "(?i).{0,50}(?:100\\s*%\\s*(?:de\\s+)?(?:mineral\\s+de\\s+)?(?:bijih\\s+)?(?:ng\\s+)?l[eé]onard\\w*|l[eé]onardi\\w*\\s+(?:al\\s+)?100\\s*%).{0,30}", "put": "", "note": true},
+  {"id": "p15-cec", "locale": "*", "types": ["page", "article", "product", "collection", "metafield"], "find": "(?i).{0,90}(?:cation exchange|pertukaran kation|tukar kation|intercambio cati[oó]nico|\\bCEC\\b|\\bKTK\\b|\\bCIC\\b).{0,60}", "put": "", "note": true},
+  {"id": "p15-humic-pct", "locale": "*", "types": ["page", "article", "product", "collection", "metafield"], "find": "(?i).{0,70}(?:humic acid|asam humat|[aá]cido h[uú]mico|humik)[^.<]{0,50}\\d{2}(?:[.,]\\d+)?\\s*%.{0,50}", "put": "", "note": true},
+  {"id": "p15-soilbiotics", "locale": "*", "types": ["page", "article", "product", "collection", "metafield"], "find": "(?i).{0,40}soil\\s*biotics.{0,40}", "put": "", "note": true},
+  {"id": "p15-madeby", "locale": "*", "types": ["page", "article", "product", "collection", "metafield"], "find": "(?i).{0,40}(?:manufactured|produced|made)\\s+by\\s+(?:kudzu|chemiseed).{0,40}", "put": "", "note": true},
+  {"id": "p15-zaid", "locale": "*", "types": ["page", "article", "product", "collection", "metafield"], "find": "(?i).{0,70}\\bzaid\\b.{0,50}", "put": "", "note": true},
+  {"id": "p15-windhi", "locale": "*", "types": ["page", "article", "product", "collection", "metafield"], "find": "(?i).{0,70}\\bwindhi\\b.{0,50}", "put": "", "note": true},
+  {"id": "p15-team-my", "locale": "*", "types": ["page", "article", "product", "collection", "metafield"], "find": "(?i).{0,70}(?:Chemiseed team|team at our sister company|equipo de Chemiseed|tim Chemiseed|koponan ng Chemiseed|sister company, Chemiseed).{0,70}", "put": "", "note": true},
+  {"id": "p15-emdash", "locale": "*", "types": ["page", "article", "product", "collection", "metafield"], "find": ".{0,40}—.{0,40}", "put": "", "note": true}
+ ]
+}
