@@ -1,7 +1,7 @@
 {
  "store": "chemiseed",
  "active": true,
- "apply": false,
+ "apply": true,
  "languages": [
   "es",
   "fr",
@@ -10,7 +10,7 @@
   "pt-BR",
   "th"
  ],
- "status": "16 Dec 2026 (CS audit, Shaharil's answers 13:43): humic acid guaranteed at least 82% in Malay and Indonesian, '100%' removed before leonardite in every language, calculator scripts re-versioned for Spanish WhatsApp to Windhi, Spanish double colon. Probes r25/n25 only report. Dry run first.",
+ "status": "16 Dec 2026 (CS audit, Shaharil's answers 13:43): humic acid guaranteed at least 82% in Malay and Indonesian, '100%' removed before leonardite in every language, calculator scripts re-versioned for Spanish WhatsApp to Windhi, Spanish double colon. Probes r25/n25 only report. Dry runs 16 Dec 06:07Z and 06:12Z checked; applied.",
  "rules": [
   {
    "id": "v25-nfc",
