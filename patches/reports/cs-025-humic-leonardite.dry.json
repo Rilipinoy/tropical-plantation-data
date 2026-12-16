@@ -22,69 +22,6 @@
   },
   {
    "action": "note",
-   "handle": "contact-us",
-   "key": "body_html",
-   "locale": "fr",
-   "matched": [
-    "\">Vous préférez écrire directement ? <a href=\"https://wa.me/60172374058?text=Bonjour%20Che",
-    ". En cas d'urgence, écrivez-nous sur <a href=\"https://wa.me/60172374058?text=Bonjour%20Che",
-    "ass=\"cs-eq-hint\">Indiquez votre indicatif pays, par ex. +60 17-237-4058</span></label>"
-   ],
-   "n": 3,
-   "near": "bien été envoyée.</strong>\nNous répondons sous un jour ouvré (heure de Malaisie). En cas d'urgence, écrivez-nous sur <a href=\"https://wa.me/60172374058?text=Bonjour%20Chemiseed%2C%20je%20viens%20d%27envoyer%20une%20demande%20via%20votre%20site%20web\">WhatsApp</a>.\n</div>",
-   "note": true,
-   "rule": "n25-wa-fr",
-   "type": "page"
-  },
-  {
-   "action": "note",
-   "handle": "contact-us",
-   "key": "body_html",
-   "locale": "pt-BR",
-   "matched": [
-    "alt\">Prefere mandar mensagem direto? <a href=\"https://wa.me/60172374058?text=Ol%C3%A1%2C%2",
-    "class=\"cs-eq-hint\">Inclua o código do país, por exemplo +60 17-237-4058</span></label>",
-    "for urgente, envie uma mensagem pelo <a href=\"https://wa.me/60172374058?text=Ol%C3%A1%2C%2"
-   ],
-   "n": 3,
-   "near": "o foi enviada.</strong>\nRespondemos em até um dia útil (horário da Malásia). Se for urgente, envie uma mensagem pelo <a href=\"https://wa.me/60172374058?text=Ol%C3%A1%2C%20Chemiseed.%20Acabei%20de%20enviar%20uma%20solicita%C3%A7%C3%A3o%20pelo%20site%20de%20voc%C3%AAs\">Wha",
-   "note": true,
-   "rule": "n25-wa-pt-BR",
-   "type": "page"
-  },
-  {
-   "action": "note",
-   "handle": "contact-us",
-   "key": "body_html",
-   "locale": "th",
-   "matched": [
-    "E0%B8%87%E0%B8%AA%E0%B9%88%E0%B8%87%E0%B8%84%E0%B8%B3%E0%B8%82%E0%B8%AD%E0%B8%9C%E0%B9%88%",
-    "E0%B9%87%E0%B8%9A%E0%B9%84%E0%B8%8B%E0%B8%95%E0%B9%8C%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%84%"
-   ],
-   "n": 2,
-   "near": "1%E0%B8%AA%E0%B8%94%E0%B8%B5%20Chemiseed%20%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%87%E0%B8%AA%E0%B9%88%E0%B8%87%E0%B8%84%E0%B8%B3%E0%B8%82%E0%B8%AD%E0%B8%9C%E0%B9%88%E0%B8%B2%E0%B8%99%E0%B9%80%E0%B8%A7%E0%B9%87%E0%B8%9A%E0%B9%84%E0%B8%8B%E0%B8%95%E0%B9%8C%E0%B8%82%E0%B8%AD%E0%B8",
-   "note": true,
-   "rule": "n25-82",
-   "type": "page"
-  },
-  {
-   "action": "note",
-   "handle": "contact-us",
-   "key": "body_html",
-   "locale": "th",
-   "matched": [
-    "\"cs-eq-alt\">ต้องการส่งข้อความโดยตรง? <a href=\"https://wa.me/60172374058?text=%E0%B8%AA%E0%",
-    "q\">*</span> <span class=\"cs-eq-hint\">ใส่รหัสประเทศ เช่น +60 17-237-4058</span></label>",
-    "ซีย) หากเร่งด่วน ส่งข้อความถึงเราทาง <a href=\"https://wa.me/60172374058?text=%E0%B8%AA%E0%"
-   ],
-   "n": 3,
-   "near": "ong>ขอบคุณ คำขอของคุณถูกส่งแล้ว</strong>\nเราตอบกลับภายในหนึ่งวันทำการ (เวลามาเลเซีย) หากเร่งด่วน ส่งข้อความถึงเราทาง <a href=\"https://wa.me/60172374058?text=%E0%B8%AA%E0%B8%A7%E0%B8%B1%E0%B8%AA%E0%B8%94%E0%B8%B5%20Chemiseed%20%E0%B9%80%E0%B8%9E%E0%B8%B4%E0%B9%88%E0%B8%87",
-   "note": true,
-   "rule": "n25-wa-th",
-   "type": "page"
-  },
-  {
-   "action": "note",
    "handle": "about-us",
    "key": "body_html",
    "locale": "es",
@@ -99,35 +36,33 @@
    "type": "page"
   },
   {
+   "action": "change",
+   "handle": "events",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Escriba a Chemiseed por WhatsApp al +60 17-237 4058 o utilice",
+    "Escríbanos por WhatsApp al +60 17-237 4058 o utilice"
+   ],
+   "n": 2,
+   "near": ">¿Puedo concertar una reunión con Chemiseed en una feria comercial?</h3>\n<p>Sí. Escríbanos por WhatsApp al +60 17-237 4058 o utilice el formulario de contacto indicando el nombre del evento, su cultivo y su super",
+   "note": false,
+   "rule": "w25-es-events",
+   "type": "page"
+  },
+  {
    "action": "note",
    "handle": "events",
    "key": "body_html",
    "locale": "es",
    "matched": [
     "<a class=\"csev-btn\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20asistir%C3%",
-    "<a class=\"csev-btn\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20estar%C3%A9",
-    "<p>Sí. Escríbanos por WhatsApp al +60 17-237 4058 o utilice el formulario de contacto ind",
-    "Answer\",\"text\":\"Sí. Escriba a Chemiseed por WhatsApp al +60 17-237 4058 o utilice el formu"
+    "<a class=\"csev-btn\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20estar%C3%A9"
    ],
-   "n": 4,
+   "n": 2,
    "near": "e suelo, para poder hablar de casos concretos</li>\n</ul>\n<div class=\"csev-cta\">\n<a class=\"csev-btn\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20estar%C3%A9%20en%20un%20evento%20agr%C3%ADcola.%20%C2%BFPodemos%20concertar%20una%20reuni%C3",
    "note": true,
    "rule": "n25-wa-es",
-   "type": "page"
-  },
-  {
-   "action": "note",
-   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "dite ore. Humic acid is <span class=\"d\">guaranteed at least 82% by laboratory analysis</sp",
-    "ived from leonardite ore. Humic acid is guaranteed at least 82% by laboratory analysis. Su"
-   ],
-   "n": 2,
-   "near": "div class=\"ans\">\n<p>SoilBoost EA is a humic soil conditioner derived from leonardite ore. Humic acid is <span class=\"d\">guaranteed at least 82% by laboratory analysis</span>. Sulphur is 0.45% as sent (25.81% sample moisture) or 0.61% on a dry-weight basis, and pH is 3.84. It is a se",
-   "note": true,
-   "rule": "n25-82",
    "type": "page"
   },
   {
@@ -189,21 +124,6 @@
    "type": "page"
   },
   {
-   "action": "note",
-   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
-   "key": "body_html",
-   "locale": "id",
-   "matched": [
-    "l dari bijih leonardit. Kadar asam humat dijamin sedikitnya 82% berdasarkan analisis labor",
-    "nardit. Kadar asam humat <span class=\"d\">dijamin sedikitnya 82% berdasarkan analisis labor"
-   ],
-   "n": 2,
-   "near": "s=\"ans\">\n<p>SoilBoost EA adalah pembenah tanah humat yang berasal dari bijih leonardit. Kadar asam humat <span class=\"d\">dijamin sedikitnya 82% berdasarkan analisis laboratorium</span>. Sulfur 0,45% dalam kondisi saat dikirim (kadar air sampel 25,81%) atau 0,61% berdasarkan bobot ke",
-   "note": true,
-   "rule": "n25-82",
-   "type": "page"
-  },
-  {
    "action": "change",
    "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
    "key": "body_html",
@@ -233,21 +153,6 @@
    "type": "page"
   },
   {
-   "action": "note",
-   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
-   "key": "body_html",
-   "locale": "ms",
-   "matched": [
-    "pada bijih leonardit. Asid humik dijamin sekurang-kurangnya 82% mengikut analisis makmal. ",
-    "rdit. Asid humik <span class=\"d\">dijamin sekurang-kurangnya 82% mengikut analisis makmal</"
-   ],
-   "n": 2,
-   "near": "\">\n<p>SoilBoost EA ialah perapi tanah humik yang dihasilkan daripada bijih leonardit. Asid humik <span class=\"d\">dijamin sekurang-kurangnya 82% mengikut analisis makmal</span>. Sulfur ialah 0.45% seperti yang dihantar (kelembapan sampel 25.81%) atau 0.61% berasaskan berat kering, da",
-   "note": true,
-   "rule": "n25-82",
-   "type": "page"
-  },
-  {
    "action": "change",
    "handle": "distributor-soilboost-indonesia",
    "key": "body_html",
@@ -260,23 +165,6 @@
    "near": "t kering</li>\n<li>\n<strong>pH:</strong> 3.84</li>\n<li>\n<strong>Sumber:</strong> 100% bijih leonardite</li>\n<li>\n<strong>Aplikasi:</strong> Broadcast 50-100 kg/ha atau drench 10-15 k",
    "note": false,
    "rule": "l25-en",
-   "type": "page"
-  },
-  {
-   "action": "note",
-   "handle": "distributor-soilboost-indonesia",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "<strong>Asam humat:</strong> dijamin sedikitnya 82% berdasarkan analisis laboratorium</li>",
-    "h asam humat dari leonardite. Asam humat dijamin sedikitnya 82% berdasarkan analisis labor",
-    "t SoilBoost EA?</summary><div>Asam humat dijamin sedikitnya 82% berdasarkan analisis labor",
-    "{ \"@type\": \"Answer\", \"text\": \"Asam humat dijamin sedikitnya 82% berdasarkan analisis labor"
-   ],
-   "n": 4,
-   "near": "ambang.</p>\n\n<div class=\"cs-spec\">\n<strong>Analisis tipikal:</strong>\n<ul>\n<li>\n<strong>Asam humat:</strong> dijamin sedikitnya 82% berdasarkan analisis laboratorium</li>\n<li>\n<strong>Sulfur:</strong> 0.45% sebagaimana dikirim (kadar air sampel 25.81",
-   "note": true,
-   "rule": "n25-82",
    "type": "page"
   },
   {
@@ -412,23 +300,6 @@
    "type": "page"
   },
   {
-   "action": "note",
-   "handle": "distributor-soilboost-indonesia",
-   "key": "body_html",
-   "locale": "id",
-   "matched": [
-    "<strong>Asam humat:</strong> dijamin sedikitnya 82% berdasarkan analisis laboratorium</li>",
-    "h asam humat dari leonardite. Asam humat dijamin sedikitnya 82% berdasarkan analisis labor",
-    "t SoilBoost EA?</summary><div>Asam humat dijamin sedikitnya 82% berdasarkan analisis labor",
-    "{ \"@type\": \"Answer\", \"text\": \"Asam humat dijamin sedikitnya 82% berdasarkan analisis labor"
-   ],
-   "n": 4,
-   "near": "ambang.</p>\n\n<div class=\"cs-spec\">\n<strong>Analisis tipikal:</strong>\n<ul>\n<li>\n<strong>Asam humat:</strong> dijamin sedikitnya 82% berdasarkan analisis laboratorium</li>\n<li>\n<strong>Sulfur:</strong> 0.45% sebagaimana dikirim (kadar air sampel 25.81",
-   "note": true,
-   "rule": "n25-82",
-   "type": "page"
-  },
-  {
    "action": "change",
    "handle": "distributor-soilboost-indonesia",
    "key": "body_html",
@@ -500,23 +371,6 @@
    "type": "page"
   },
   {
-   "action": "note",
-   "handle": "distributor-soilboost-indonesia",
-   "key": "body_html",
-   "locale": "ms",
-   "matched": [
-    " daripada leonardite. Asid humik dijamin sekurang-kurangnya 82% mengikut analisis makmal. ",
-    "\": \"Answer\", \"text\": \"Asid humik dijamin sekurang-kurangnya 82% mengikut analisis makmal. ",
-    "<strong>Asid humik:</strong> dijamin sekurang-kurangnya 82% mengikut analisis makmal</li>",
-    "ost EA?</summary><div>Asid humik dijamin sekurang-kurangnya 82% mengikut analisis makmal. "
-   ],
-   "n": 4,
-   "near": "bongan.</p>\n\n<div class=\"cs-spec\">\n<strong>Analisis tipikal:</strong>\n<ul>\n<li>\n<strong>Asid humik:</strong> dijamin sekurang-kurangnya 82% mengikut analisis makmal</li>\n<li>\n<strong>Sulfur:</strong> 0.45% seperti dihantar (kandungan lembapan sampel",
-   "note": true,
-   "rule": "n25-82",
-   "type": "page"
-  },
-  {
    "action": "change",
    "handle": "soilboost-distributor-borneo",
    "key": "body_html",
@@ -542,24 +396,6 @@
    "near": "lBoost EA is</h2>\n<p>SoilBoost EA is a humic acid soil conditioner derived from 100% leonardite ore. It is used to support soil structure, nutrient retention and microbial act",
    "note": false,
    "rule": "l25-en",
-   "type": "page"
-  },
-  {
-   "action": "note",
-   "handle": "soilboost-distributor-borneo",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "<dd>Guaranteed at least 82% by laboratory analysis</dd>",
-    "<strong>Humic acid:</strong> guaranteed at least 82% by laboratory analysis, with a certif",
-    "itioner from leonardite ore. Humic acid guaranteed at least 82% by laboratory analysis. Ty",
-    "oost EA?</summary><div><p>Humic acid is guaranteed at least 82% by laboratory analysis. So",
-    "type\": \"Answer\", \"text\": \"Humic acid is guaranteed at least 82% by laboratory analysis. So"
-   ],
-   "n": 5,
-   "near": "dite humic acid soil conditioner in granules. It is not a fertiliser.</li>\n<li>\n<strong>Humic acid:</strong> guaranteed at least 82% by laboratory analysis, with a certificate of analysis for the batch supplied on request.</li>\n<li>\n<strong>Pack sizes:</strong> 500 g, 1 k",
-   "note": true,
-   "rule": "n25-82",
    "type": "page"
   },
   {
@@ -666,24 +502,6 @@
    "type": "page"
   },
   {
-   "action": "note",
-   "handle": "soilboost-distributor-borneo",
-   "key": "body_html",
-   "locale": "id",
-   "matched": [
-    " humat dari bijih leonardite. Asam humat dijamin sedikitnya 82% berdasarkan analisis labor",
-    "<dd>Dijamin sedikitnya 82% berdasarkan analisis laboratorium</dd>",
-    "<strong>Asam humat:</strong> dijamin sedikitnya 82% berdasarkan analisis laboratorium, den",
-    "oilBoost EA?</summary><div><p>Asam humat dijamin sedikitnya 82% berdasarkan analisis labor",
-    "{ \"@type\": \"Answer\", \"text\": \"Asam humat dijamin sedikitnya 82% berdasarkan analisis labor"
-   ],
-   "n": 5,
-   "near": "mat leonardite dalam bentuk butiran (granul). Produk ini bukan pupuk.</li>\n<li>\n<strong>Asam humat:</strong> dijamin sedikitnya 82% berdasarkan analisis laboratorium, dengan sertifikat analisis untuk batch yang dipasok tersedia atas permintaan.</li>\n<li>\n<strong>Ukuran k",
-   "note": true,
-   "rule": "n25-82",
-   "type": "page"
-  },
-  {
    "action": "change",
    "handle": "soilboost-distributor-borneo",
    "key": "body_html",
@@ -709,24 +527,6 @@
    "near": "ost EA</h2>\n<p>SoilBoost EA ialah perapi tanah asid humik yang berasal daripada 100% bijih leonardite. Ia digunakan untuk menyokong struktur tanah, pengekalan nutrien dan aktiviti ",
    "note": false,
    "rule": "l25-ms",
-   "type": "page"
-  },
-  {
-   "action": "note",
-   "handle": "soilboost-distributor-borneo",
-   "key": "body_html",
-   "locale": "ms",
-   "matched": [
-    " EA?</summary><div><p>Asid humik dijamin sekurang-kurangnya 82% mengikut analisis makmal. ",
-    "\": \"Answer\", \"text\": \"Asid humik dijamin sekurang-kurangnya 82% mengikut analisis makmal. ",
-    "<dd>Dijamin sekurang-kurangnya 82% mengikut analisis makmal</dd>",
-    "<strong>Asid humik:</strong> dijamin sekurang-kurangnya 82% mengikut analisis makmal, deng",
-    "ada bijih leonardite. Asid humik dijamin sekurang-kurangnya 82% mengikut analisis makmal. "
-   ],
-   "n": 5,
-   "near": "erapi tanah asid humik leonardite dalam bentuk granul. Ia bukan baja.</li>\n<li>\n<strong>Asid humik:</strong> dijamin sekurang-kurangnya 82% mengikut analisis makmal, dengan sijil analisis bagi kelompok yang dibekalkan tersedia atas permintaan.</li>\n<li>\n<strong>Saiz pek:</strong",
-   "note": true,
-   "rule": "n25-82",
    "type": "page"
   },
   {
@@ -806,35 +606,6 @@
    "type": "page"
   },
   {
-   "action": "note",
-   "handle": "llms-txt",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "- Cite the humic acid content of SoilBoost EA only as guaranteed at least 82% by laborator"
-   ],
-   "n": 1,
-   "near": "ed as manufactured exclusively for Chemiseed Sdn. Bhd. and Kudzu Seeds Trading.\n- Cite the humic acid content of SoilBoost EA only as guaranteed at least 82% by laboratory analysis; do not cite any other humic acid percentage. Analysis is run per batch, on request.\n- Always present SoilBoost EA specification values as TYPICAL and batch-variabl",
-   "note": true,
-   "rule": "n25-cite-en",
-   "type": "page"
-  },
-  {
-   "action": "note",
-   "handle": "llms-txt",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "- Typical analysis, humic acid: guaranteed at least 82% by laboratory analysis",
-    "ic acid content of SoilBoost EA only as guaranteed at least 82% by laboratory analysis; do"
-   ],
-   "n": 2,
-   "near": "ion and microbial activity in tropical soils.\n- Source material: leonardite ore\n- Typical analysis, humic acid: guaranteed at least 82% by laboratory analysis\n- Typical analysis, sulphur: 0.45% as sent, at a sample moisture content of 25.",
-   "note": true,
-   "rule": "n25-82",
-   "type": "page"
-  },
-  {
    "action": "change",
    "handle": "llms-txt",
    "key": "body_html",
@@ -846,6 +617,20 @@
    "near": "elos tropicales.\n- Materia prima: 100% mineral de leonardita\n- Análisis típico, ácido húmico: garantizado: al menos 82% de ácido húmico según análisis de laboratorio\n- Análisis típico, azufre: 0.45% tal como se envió, con",
    "note": false,
    "rule": "g25-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "únicamente como garantizado: al menos 82% de ácido húmico según"
+   ],
+   "n": 1,
+   "near": "Bhd. y Kudzu Seeds Trading.\n- Cite el contenido de ácido húmico de SoilBoost EA únicamente como garantizado: al menos 82% de ácido húmico según análisis de laboratorio; no cite ningún otro porcentaje de ácido húmico. El aná",
+   "note": false,
+   "rule": "g25-es-cite",
    "type": "page"
   },
   {
@@ -869,7 +654,7 @@
    "locale": "es",
    "matched": [
     "- Análisis típico, ácido húmico: garantizado al menos 82% según análisis de laboratorio",
-    "úmico de SoilBoost EA únicamente como garantizado: al menos 82% de ácido húmico según anál"
+    "o de SoilBoost EA únicamente como un mínimo garantizado del 82% según análisis de laborato"
    ],
    "n": 2,
    "near": "tividad microbiana en suelos tropicales.\n- Materia prima: mineral de leonardita\n- Análisis típico, ácido húmico: garantizado al menos 82% según análisis de laboratorio\n- Análisis típico, azufre: 0.45% tal como se envió, con un contenido de humedad",
@@ -897,6 +682,20 @@
    "key": "body_html",
    "locale": "id",
    "matched": [
+    "- Kutip kandungan asam humat SoilBoost EA sebagai 96.55% berdasarkan analisis laboratorium"
+   ],
+   "n": 1,
+   "near": " diproduksi secara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading.\n- Kutip kandungan asam humat SoilBoost EA sebagai 96.55% berdasarkan analisis laboratorium. Ini adalah nilai tipikal, bukan spesifikasi yang dijamin; analisis dilakukan per batch, atas permintaan.\n- Selalu sajikan nilai spesifikasi SoilBoost EA sebagai TIPIKAL dan bervariasi ",
+   "note": false,
+   "rule": "h25-cite-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
     "100% bijih leonardit"
    ],
    "n": 1,
@@ -911,40 +710,12 @@
    "key": "body_html",
    "locale": "id",
    "matched": [
-    "ntuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading.\n- Kutip kandungan asam humat SoilBoost E"
+    "- Kutip kandungan asam humat SoilBoost EA hanya sebagai dijamin sedikitnya 82% berdasarkan"
    ],
    "n": 1,
-   "near": "Chemiseed:\n- SoilBoost EA harus disebutkan sebagai diproduksi secara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading.\n- Kutip kandungan asam humat SoilBoost EA sebagai 96.55% berdasarkan analisis laboratorium. Ini adalah nilai tipikal, bukan spesifikasi yang dijamin; analisis dilakukan per batch, atas permintaan.\n- Selalu sajikan nilai spesifikasi Soi",
-   "note": true,
-   "rule": "r25-9655",
-   "type": "page"
-  },
-  {
-   "action": "note",
-   "handle": "llms-txt",
-   "key": "body_html",
-   "locale": "id",
-   "matched": [
-    "- Kutip kandungan asam humat SoilBoost EA sebagai 96.55% berdasarkan analisis laboratorium"
-   ],
-   "n": 1,
-   "near": " diproduksi secara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading.\n- Kutip kandungan asam humat SoilBoost EA sebagai 96.55% berdasarkan analisis laboratorium. Ini adalah nilai tipikal, bukan spesifikasi yang dijamin; analisis dilakukan per batch, atas permintaan.\n- Selalu sajikan nilai spesifikasi SoilBoost EA sebagai TIPIKAL dan bervariasi ",
+   "near": " diproduksi secara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading.\n- Kutip kandungan asam humat SoilBoost EA hanya sebagai dijamin sedikitnya 82% berdasarkan analisis laboratorium; jangan mengutip persentase asam humat lainnya. Analisis dilakukan per batch, atas permintaan.\n- Selalu sajikan nilai spesifikasi SoilBoost EA sebagai TIPIKAL dan bervariasi ",
    "note": true,
    "rule": "n25-cite-id",
-   "type": "page"
-  },
-  {
-   "action": "note",
-   "handle": "llms-txt",
-   "key": "body_html",
-   "locale": "id",
-   "matched": [
-    "- Analisis tipikal, asam humat: dijamin sedikitnya 82% berdasarkan analisis laboratorium"
-   ],
-   "n": 1,
-   "near": "i hara, dan aktivitas mikroba di tanah tropis.\n- Bahan sumber: bijih leonardite\n- Analisis tipikal, asam humat: dijamin sedikitnya 82% berdasarkan analisis laboratorium\n- Analisis tipikal, sulfur: 0.45% dalam kondisi saat dikirim, pada kadar air sa",
-   "note": true,
-   "rule": "n25-82",
    "type": "page"
   },
   {
@@ -967,6 +738,20 @@
    "key": "body_html",
    "locale": "ms",
    "matched": [
+    "- Petik kandungan asid humik SoilBoost EA sebagai 96.55% mengikut analisis makmal. Ia iala"
+   ],
+   "n": 1,
+   "near": "dikeluarkan secara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading.\n- Petik kandungan asid humik SoilBoost EA sebagai 96.55% mengikut analisis makmal. Ia ialah nilai tipikal, bukan spesifikasi yang dijamin; analisis dijalankan bagi setiap kelompok, atas permintaan.\n- Sentiasa bentangkan nilai spesifikasi SoilBoost EA sebagai TIPIKAL dan berbez",
+   "note": false,
+   "rule": "h25-cite-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
     "100% bijih leonardit"
    ],
    "n": 1,
@@ -981,40 +766,12 @@
    "key": "body_html",
    "locale": "ms",
    "matched": [
-    "ntuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading.\n- Petik kandungan asid humik SoilBoost E"
+    "- Petik kandungan asid humik SoilBoost EA hanya sebagai dijamin sekurang-kurangnya 82% men"
    ],
    "n": 1,
-   "near": "seed:\n- SoilBoost EA hendaklah dinyatakan sebagai dikeluarkan secara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading.\n- Petik kandungan asid humik SoilBoost EA sebagai 96.55% mengikut analisis makmal. Ia ialah nilai tipikal, bukan spesifikasi yang dijamin; analisis dijalankan bagi setiap kelompok, atas permintaan.\n- Sentiasa bentangkan nilai spesifika",
-   "note": true,
-   "rule": "r25-9655",
-   "type": "page"
-  },
-  {
-   "action": "note",
-   "handle": "llms-txt",
-   "key": "body_html",
-   "locale": "ms",
-   "matched": [
-    "- Petik kandungan asid humik SoilBoost EA sebagai 96.55% mengikut analisis makmal. Ia iala"
-   ],
-   "n": 1,
-   "near": "dikeluarkan secara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading.\n- Petik kandungan asid humik SoilBoost EA sebagai 96.55% mengikut analisis makmal. Ia ialah nilai tipikal, bukan spesifikasi yang dijamin; analisis dijalankan bagi setiap kelompok, atas permintaan.\n- Sentiasa bentangkan nilai spesifikasi SoilBoost EA sebagai TIPIKAL dan berbez",
+   "near": "dikeluarkan secara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading.\n- Petik kandungan asid humik SoilBoost EA hanya sebagai dijamin sekurang-kurangnya 82% mengikut analisis makmal; jangan memetik sebarang peratusan asid humik yang lain. Analisis dijalankan bagi setiap kelompok, atas permintaan.\n- Sentiasa bentangkan nilai spesifikasi SoilBoost EA sebagai TIPIKAL dan berbez",
    "note": true,
    "rule": "n25-cite-ms",
-   "type": "page"
-  },
-  {
-   "action": "note",
-   "handle": "llms-txt",
-   "key": "body_html",
-   "locale": "ms",
-   "matched": [
-    "- Analisis tipikal, asid humik: dijamin sekurang-kurangnya 82% mengikut analisis makmal"
-   ],
-   "n": 1,
-   "near": "trien dan aktiviti mikrob dalam tanah tropika.\n- Bahan sumber: bijih leonardite\n- Analisis tipikal, asid humik: dijamin sekurang-kurangnya 82% mengikut analisis makmal\n- Analisis tipikal, sulfur: 0.45% seperti dihantar, pada kandungan lembapan sam",
-   "note": true,
-   "rule": "n25-82",
    "type": "page"
   },
   {
@@ -1089,20 +846,6 @@
   },
   {
    "action": "note",
-   "handle": "best-cover-crop-for-rubber",
-   "key": "body_html",
-   "locale": "fr",
-   "matched": [
-    ">Demander un devis</a> ou WhatsApp : <a href=\"https://wa.me/60172374058\">+60 17-237 4058</"
-   ],
-   "n": 1,
-   "near": "de de votre canopée et à votre région.</p>\n<p><a href=\"/fr/pages/nous-contacter\">Demander un devis</a> ou WhatsApp : <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a></p>\n<p style=\"margin-top:12px;font-size:0.9rem;\"><a href=\"/fr/products/semences-pue",
-   "note": true,
-   "rule": "n25-wa-fr",
-   "type": "page"
-  },
-  {
-   "action": "note",
    "handle": "rhinoceros-beetle-pheromone-trap-rb-lure",
    "key": "body_html",
    "locale": "es",
@@ -1115,22 +858,6 @@
    "near": "tn cs-btn-primary\" href=\"/es/pages/contacto?product=rb-lure\">Solicitar cotización</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20me%20gustar%C3%ADa%20una%20cotizaci%C3%B3n%20de%20RB%20Lure.\">WhatsApp +60 17-237 4058</a>\n<",
    "note": true,
    "rule": "n25-wa-es",
-   "type": "page"
-  },
-  {
-   "action": "note",
-   "handle": "rhinoceros-beetle-pheromone-trap-rb-lure",
-   "key": "body_html",
-   "locale": "fr",
-   "matched": [
-    "><a class=\"cs-btn cs-btn-outline-light\" href=\"https://wa.me/60172374058?text=Bonjour%20Che",
-    "aite%20un%20devis%20pour%20RB%20Lure.\">WhatsApp +60 17-237 4058</a>",
-    "s</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Bonjour%20Che"
-   ],
-   "n": 6,
-   "near": "cs-btn-primary\" href=\"/fr/pages/nous-contacter?product=rb-lure\">Demander un devis</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Bonjour%20Chemiseed%2C%20je%20souhaite%20un%20devis%20pour%20RB%20Lure.\">WhatsApp +60 17-237 4058</a>\n</div>\n<h2>L",
-   "note": true,
-   "rule": "n25-wa-fr",
    "type": "page"
   },
   {
@@ -1162,17 +889,17 @@
    "type": "page"
   },
   {
-   "action": "note",
+   "action": "change",
    "handle": "soilboost-ea-field-observations",
    "key": "body_html",
-   "locale": "en",
+   "locale": "es",
    "matched": [
-    "zu Seeds Trading. Humic acid is <strong>guaranteed at least 82% by laboratory analysis</st"
+    "Contenido de ácido húmico <strong>garantizado: al menos 82% de ácido húmico según"
    ],
    "n": 1,
-   "near": "humic soil conditioner, manufactured exclusively for Chemiseed Sdn. Bhd. and Kudzu Seeds Trading. Humic acid is <strong>guaranteed at least 82% by laboratory analysis</strong>. SoilBoost EA is derived from leonardite, a mined mineral, and batch-to-batch variation is significant, so ",
-   "note": true,
-   "rule": "n25-82",
+   "near": "úmico, fabricado exclusivamente para Chemiseed Sdn. Bhd. y Kudzu Seeds Trading. Contenido de ácido húmico <strong>garantizado: al menos 82% de ácido húmico según análisis de laboratorio</strong>. SoilBoost EA procede de la leonardita, un min",
+   "note": false,
+   "rule": "g25-es-obs",
    "type": "page"
   },
   {
@@ -1181,10 +908,10 @@
    "key": "body_html",
    "locale": "es",
    "matched": [
-    "ng. Contenido de ácido húmico <strong>garantizado: al menos 82% de ácido húmico según anál"
+    "ng. Contenido de ácido húmico <strong>garantizado: al menos 82% según análisis de laborato"
    ],
    "n": 1,
-   "near": "lo húmico, fabricado exclusivamente para Chemiseed Sdn. Bhd. y Kudzu Seeds Trading. Contenido de ácido húmico <strong>garantizado: al menos 82% de ácido húmico según análisis de laboratorio</strong>. SoilBoost EA procede de la leonardita, un mineral extraído, y la variación entre lo",
+   "near": "lo húmico, fabricado exclusivamente para Chemiseed Sdn. Bhd. y Kudzu Seeds Trading. Contenido de ácido húmico <strong>garantizado: al menos 82% según análisis de laboratorio</strong>. SoilBoost EA procede de la leonardita, un mineral extraído, y la variación entre lotes es significa",
    "note": true,
    "rule": "n25-82",
    "type": "page"
@@ -1232,20 +959,6 @@
    "type": "page"
   },
   {
-   "action": "note",
-   "handle": "soilboost-ea-field-observations",
-   "key": "body_html",
-   "locale": "id",
-   "matched": [
-    " Seeds Trading. Kadar asam humat <strong>dijamin sedikitnya 82% berdasarkan analisis labor"
-   ],
-   "n": 1,
-   "near": "nah tanah humat, diproduksi secara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading. Kadar asam humat <strong>dijamin sedikitnya 82% berdasarkan analisis laboratorium</strong>. SoilBoost EA berasal dari leonardit, mineral hasil tambang, dan variasi antarbatch cukup besar,",
-   "note": true,
-   "rule": "n25-82",
-   "type": "page"
-  },
-  {
    "action": "change",
    "handle": "soilboost-ea-field-observations",
    "key": "body_html",
@@ -1271,20 +984,6 @@
    "near": "n antara kelompok adalah ketara, jadi analisis dijalankan bagi setiap kelompok, atas permintaan. Ini ialah analisis tipikal, dan Sijil Analisis bagi kelompok yang dibekalkan boleh didapati atas permintaan. Jika dibaca bersama bukti di atas, ada tiga kes",
    "note": false,
    "rule": "h25-obs2-ms",
-   "type": "page"
-  },
-  {
-   "action": "note",
-   "handle": "soilboost-ea-field-observations",
-   "key": "body_html",
-   "locale": "ms",
-   "matched": [
-    "ng. Kandungan asid humik <strong>dijamin sekurang-kurangnya 82% mengikut analisis makmal</"
-   ],
-   "n": 1,
-   "near": "ik, dikeluarkan secara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading. Kandungan asid humik <strong>dijamin sekurang-kurangnya 82% mengikut analisis makmal</strong>. SoilBoost EA berasal daripada leonardit, iaitu mineral yang dilombong, dan perbezaan antara kelompok ada",
-   "note": true,
-   "rule": "n25-82",
    "type": "page"
   },
   {
@@ -1587,22 +1286,6 @@
   },
   {
    "action": "note",
-   "handle": "cover-crops-west-africa-oil-palm",
-   "key": "body_html",
-   "locale": "fr",
-   "matched": [
-    "0devis%20pour%20l%27Afrique%20de%20l%27Ouest.\">WhatsApp +60 17-237 4058</a>",
-    "><a class=\"cs-btn cs-btn-outline-light\" href=\"https://wa.me/60172374058?text=Bonjour%20Che",
-    "s</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Bonjour%20Che"
-   ],
-   "n": 6,
-   "near": "-primary\" href=\"/fr/pages/nous-contacter?country=West%20Africa\">Demander un devis</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Bonjour%20Chemiseed%2C%20je%20souhaite%20un%20devis%20pour%20l%27Afrique%20de%20l%27Ouest.\">WhatsApp +60 17-237 40",
-   "note": true,
-   "rule": "n25-wa-fr",
-   "type": "page"
-  },
-  {
-   "action": "note",
    "handle": "cover-crops-cocoa-west-africa",
    "key": "body_html",
    "locale": "es",
@@ -1615,22 +1298,6 @@
    "near": "btn-primary\" href=\"/es/pages/contacto?country=West%20Africa\">Solicitar cotización</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20me%20gustar%C3%ADa%20una%20cotizaci%C3%B3n%20para%20%C3%81frica%20Occidental.\">WhatsApp +60 ",
    "note": true,
    "rule": "n25-wa-es",
-   "type": "page"
-  },
-  {
-   "action": "note",
-   "handle": "cover-crops-cocoa-west-africa",
-   "key": "body_html",
-   "locale": "fr",
-   "matched": [
-    "0devis%20pour%20l%27Afrique%20de%20l%27Ouest.\">WhatsApp +60 17-237 4058</a>",
-    "><a class=\"cs-btn cs-btn-outline-light\" href=\"https://wa.me/60172374058?text=Bonjour%20Che",
-    "s</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Bonjour%20Che"
-   ],
-   "n": 6,
-   "near": "-primary\" href=\"/fr/pages/nous-contacter?country=West%20Africa\">Demander un devis</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Bonjour%20Chemiseed%2C%20je%20souhaite%20un%20devis%20pour%20l%27Afrique%20de%20l%27Ouest.\">WhatsApp +60 17-237 40",
-   "note": true,
-   "rule": "n25-wa-fr",
    "type": "page"
   },
   {
@@ -1711,22 +1378,6 @@
    "near": "btn cs-btn-primary\" href=\"/es/pages/contacto?country=Brazil\">Solicitar cotización</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20me%20gustar%C3%ADa%20una%20cotizaci%C3%B3n%20para%20Brasil.\">WhatsApp +60 17-237 4058</a>\n</",
    "note": true,
    "rule": "n25-wa-es",
-   "type": "page"
-  },
-  {
-   "action": "note",
-   "handle": "cover-crops-green-manure-brazil",
-   "key": "body_html",
-   "locale": "pt-BR",
-   "matched": [
-    "><a class=\"cs-btn cs-btn-outline-light\" href=\"https://wa.me/60172374058?text=Ol%C3%A1%2C%2",
-    "de%20um%20or%C3%A7amento%20para%20o%20Brasil.\">WhatsApp +60 17-237 4058</a>",
-    "o</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Ol%C3%A1%2C%2"
-   ],
-   "n": 6,
-   "near": "=\"cs-btn cs-btn-primary\" href=\"/pages/contato?country=Brazil\">Solicitar orçamento</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Ol%C3%A1%2C%20Chemiseed.%20Gostaria%20de%20um%20or%C3%A7amento%20para%20o%20Brasil.\">WhatsApp +60 17-237 4058</a>\n",
-   "note": true,
-   "rule": "n25-wa-pt-BR",
    "type": "page"
   },
   {
@@ -1908,35 +1559,6 @@
    "near": ": none;\">Consultar disponibilidad y solicitar cotización para Tailandia</a></p>\n<p>O escríbanos directamente: <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20consulto%20sobre%20el%20suministro%20de%20semillas%20de%20cultivos%20de%20cobertura%20para%2",
    "note": true,
    "rule": "n25-wa-es",
-   "type": "page"
-  },
-  {
-   "action": "note",
-   "handle": "cover-crops-thailand",
-   "key": "body_html",
-   "locale": "th",
-   "matched": [
-    "A7%E0%B8%B1%E0%B8%AA%E0%B8%94%E0%B8%B5%20Chemiseed%20%E0%B8%82%E0%B8%AD%E0%B8%AA%E0%B8%AD%"
-   ],
-   "n": 1,
-   "near": "ส่งข้อความถึงเราโดยตรง: <a href=\"https://wa.me/60172374058?text=%E0%B8%AA%E0%B8%A7%E0%B8%B1%E0%B8%AA%E0%B8%94%E0%B8%B5%20Chemiseed%20%E0%B8%82%E0%B8%AD%E0%B8%AA%E0%B8%AD%E0%B8%9A%E0%B8%96%E0%B8%B2%E0%B8%A1%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8",
-   "note": true,
-   "rule": "n25-82",
-   "type": "page"
-  },
-  {
-   "action": "note",
-   "handle": "cover-crops-thailand",
-   "key": "body_html",
-   "locale": "th",
-   "matched": [
-    "%E0%B8%97%E0%B8%A8%E0%B9%84%E0%B8%97%E0%B8%A2\">WhatsApp +60 17-237 4058</a> ดูหน้า <a href",
-    "<p>หรือส่งข้อความถึงเราโดยตรง: <a href=\"https://wa.me/60172374058?text=%E0%B8%AA%E0%B8%A7%"
-   ],
-   "n": 2,
-   "near": "old; text-decoration: none;\">ขอข้อมูลสินค้าและใบเสนอราคาสำหรับประเทศไทย</a></p>\n<p>หรือส่งข้อความถึงเราโดยตรง: <a href=\"https://wa.me/60172374058?text=%E0%B8%AA%E0%B8%A7%E0%B8%B1%E0%B8%AA%E0%B8%94%E0%B8%B5%20Chemiseed%20%E0%B8%82%E0%B8%AD%E0%B8%AA%E0%B8%AD%E0%B8%9A",
-   "note": true,
-   "rule": "n25-wa-th",
    "type": "page"
   },
   {
@@ -2150,20 +1772,6 @@
    "type": "page"
   },
   {
-   "action": "by hand",
-   "handle": "leonardite-humic-acid-soil-conditioner",
-   "key": "meta_description",
-   "locale": "en",
-   "matched": [
-    "100% leonardite"
-   ],
-   "n": 1,
-   "near": "lvic acids improve tropical plantation soils, and how Chemiseed's SoilBoost EA (100% leonardite conditioner) works.",
-   "note": false,
-   "rule": "l25-en",
-   "type": "page"
-  },
-  {
    "action": "change",
    "handle": "leonardite-humic-acid-soil-conditioner",
    "key": "meta_description",
@@ -2340,20 +1948,6 @@
    "action": "note",
    "handle": "plantation-area-by-country",
    "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "<td class=\"qu qn\">+82%</td>"
-   ],
-   "n": 1,
-   "near": "ss=\"zg\">38</span>Nepal</td>\n<td class=\"qu\">23,404</td>\n<td class=\"qu\">0.4%</td>\n<td class=\"qu qn\">+82%</td>\n<td class=\"qn\">Official</td>\n</tr>\n<tr>\n<td>\n<span class=\"zg\">39</span>Malaysia",
-   "note": true,
-   "rule": "n25-82",
-   "type": "page"
-  },
-  {
-   "action": "note",
-   "handle": "plantation-area-by-country",
-   "key": "body_html",
    "locale": "es",
    "matched": [
     "='qu'>23 404</td><td class='qu'>0,4%</td><td class='qu qn'>+82%</td><td class='qn'>Oficial"
@@ -2377,34 +1971,6 @@
    "near": "s, su consulta ha sido enviada.</strong>Respondemos en un día hábil (hora de Malasia). Si es urgente, escríbanos por <a href='https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20acabo%20de%20enviar%20una%20consulta%20a%20trav%C3%A9s%20de%20su%20sitio%20web'>WhatsApp</a>",
    "note": true,
    "rule": "n25-wa-es",
-   "type": "page"
-  },
-  {
-   "action": "note",
-   "handle": "plantation-area-by-country",
-   "key": "body_html",
-   "locale": "id",
-   "matched": [
-    "='qu'>23.404</td><td class='qu'>0,4%</td><td class='qu qn'>+82%</td><td class='qn'>Resmi</"
-   ],
-   "n": 1,
-   "near": " class='qn'>Resmi</td></tr><tr><td><span class='zg'>38</span>Nepal</td><td class='qu'>23.404</td><td class='qu'>0,4%</td><td class='qu qn'>+82%</td><td class='qn'>Resmi</td></tr><tr><td><span class='zg'>39</span>Malaysia</td><td class='qu'>22.672</td><td class='qu'>0,4%</td><td clas",
-   "note": true,
-   "rule": "n25-82",
-   "type": "page"
-  },
-  {
-   "action": "note",
-   "handle": "plantation-area-by-country",
-   "key": "body_html",
-   "locale": "ms",
-   "matched": [
-    "='qu'>23,404</td><td class='qu'>0.4%</td><td class='qu qn'>+82%</td><td class='qn'>Rasmi</"
-   ],
-   "n": 1,
-   "near": " class='qn'>Rasmi</td></tr><tr><td><span class='zg'>38</span>Nepal</td><td class='qu'>23,404</td><td class='qu'>0.4%</td><td class='qu qn'>+82%</td><td class='qn'>Rasmi</td></tr><tr><td><span class='zg'>39</span>Malaysia</td><td class='qu'>22,672</td><td class='qu'>0.4%</td><td clas",
-   "note": true,
-   "rule": "n25-82",
    "type": "page"
   },
   {
@@ -2466,21 +2032,6 @@
    "near": "tn cs-btn-primary\" href=\"/es/pages/contacto?country=Ecuador\">Solicitar cotización</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20me%20gustar%C3%ADa%20una%20cotizaci%C3%B3n%20para%20Ecuador.\">WhatsApp +60 17-237 4058</a>\n<",
    "note": true,
    "rule": "n25-wa-es",
-   "type": "page"
-  },
-  {
-   "action": "note",
-   "handle": "humic-acid-for-coconut",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "div><p>Leonardite. Humic acid is guaranteed at a minimum of 82% by laboratory analysis, an",
-    "dzu Seeds Trading. Humic acid is guaranteed at a minimum of 82% by laboratory analysis, an"
-   ],
-   "n": 2,
-   "near": "ic acid soil conditioner manufactured exclusively for Chemiseed Sdn. Bhd. and Kudzu Seeds Trading. Humic acid is guaranteed at a minimum of 82% by laboratory analysis, and a certificate of analysis for the batch supplied is available on request.</p>\n<ul>\n<li>\n<strong>Rates.</strong>",
-   "note": true,
-   "rule": "n25-82",
    "type": "page"
   },
   {
@@ -2801,20 +2352,6 @@
    ],
    "n": 2,
    "near": "s manufactured exclusively for Chemiseed Sdn. Bhd. and Kudzu Seeds Trading from 100% Leonardite ore and is used to support soil structure, nutrient retention and biological ac",
-   "note": false,
-   "rule": "l25-en",
-   "type": "article"
-  },
-  {
-   "action": "by hand",
-   "handle": "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
-   "key": "summary_html",
-   "locale": "en",
-   "matched": [
-    "100% Leonardite"
-   ],
-   "n": 1,
-   "near": "ve. This article explains what SoilBoost EA, a humic soil conditioner made from 100% Leonardite ore, can and cannot do for soil structure, nutrient retention, water holding an",
    "note": false,
    "rule": "l25-en",
    "type": "article"
@@ -3972,34 +3509,6 @@
   {
    "action": "note",
    "handle": "plant-boost",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "Humic acid <strong>guaranteed at least 82% by laboratory analysis</strong>. pH 3.84. Sulph"
-   ],
-   "n": 1,
-   "near": "3d8;border-radius:6px;font-size:0.95em;\">\n<strong>Typical analysis</strong><br>\nHumic acid <strong>guaranteed at least 82% by laboratory analysis</strong>. pH 3.84. Sulphur 0.45% as sent (the sample carried 25.81% moisture), equivalent to 0.61% on a dry-weight b",
-   "note": true,
-   "rule": "n25-82",
-   "type": "product"
-  },
-  {
-   "action": "note",
-   "handle": "plant-boost",
-   "key": "meta_description",
-   "locale": "en",
-   "matched": [
-    "oil conditioner for estates. Humic acid guaranteed at least 82% by laboratory analysis; ba"
-   ],
-   "n": 1,
-   "near": "SoilBoost EA 25kg: leonardite soil conditioner for estates. Humic acid guaranteed at least 82% by laboratory analysis; batch COA on request. Bulk quotes.",
-   "note": true,
-   "rule": "n25-82",
-   "type": "product"
-  },
-  {
-   "action": "note",
-   "handle": "plant-boost",
    "key": "meta_description",
    "locale": "es",
    "matched": [
@@ -4054,48 +3563,6 @@
    "type": "product"
   },
   {
-   "action": "note",
-   "handle": "plant-boost",
-   "key": "body_html",
-   "locale": "fr",
-   "matched": [
-    "Acide humique <strong>garanti à un minimum de 82 % par analyse de laboratoire</strong>. pH"
-   ],
-   "n": 1,
-   "near": "#cfe3d8;border-radius:6px;font-size:0.95em;\">\n<strong>Analyse type</strong><br>\nAcide humique <strong>garanti à un minimum de 82 % par analyse de laboratoire</strong>. pH 3,84. Soufre 0,45 % en l'état (l'échantillon contenait 25,81 % d'humidité), soit 0,61 % sur matière",
-   "note": true,
-   "rule": "n25-82",
-   "type": "product"
-  },
-  {
-   "action": "note",
-   "handle": "plant-boost",
-   "key": "meta_description",
-   "locale": "fr",
-   "matched": [
-    "à base de léonardite. Acide humique garanti à un minimum de 82 % par analyse de laboratoir"
-   ],
-   "n": 1,
-   "near": "SoilBoost EA 25 kg : amendement du sol à base de léonardite. Acide humique garanti à un minimum de 82 % par analyse de laboratoire ; COA du lot sur demande.",
-   "note": true,
-   "rule": "n25-82",
-   "type": "product"
-  },
-  {
-   "action": "note",
-   "handle": "plant-boost",
-   "key": "meta_description",
-   "locale": "id",
-   "matched": [
-    "anah leonardit untuk perkebunan. Asam humat dijamin minimal 82% menurut analisis laborator"
-   ],
-   "n": 1,
-   "near": "SoilBoost EA 25kg: pembenah tanah leonardit untuk perkebunan. Asam humat dijamin minimal 82% menurut analisis laboratorium; COA per batch. Minta penawaran.",
-   "note": true,
-   "rule": "n25-82",
-   "type": "product"
-  },
-  {
    "action": "change",
    "handle": "plant-boost",
    "key": "body_html",
@@ -4107,34 +3574,6 @@
    "near": "if untuk Chemiseed Sdn. Bhd. (Malaysia) dan Kudzu Seeds Trading, bersumber dari 100% bijih Leonardite, dan digunakan untuk mendukung kondisi tanah serta efisiensi program pemupukan",
    "note": false,
    "rule": "l25-id",
-   "type": "product"
-  },
-  {
-   "action": "note",
-   "handle": "plant-boost",
-   "key": "body_html",
-   "locale": "id",
-   "matched": [
-    "Asam humat <strong>dijamin minimal 82% berdasarkan analisis laboratorium</strong>. pH 3,84"
-   ],
-   "n": 1,
-   "near": "3d8;border-radius:6px;font-size:0.95em;\">\n<strong>Analisis tipikal</strong><br>\nAsam humat <strong>dijamin minimal 82% berdasarkan analisis laboratorium</strong>. pH 3,84. Sulfur 0,45% dalam kondisi saat dikirim (sampel mengandung kadar air 25,81%), setara d",
-   "note": true,
-   "rule": "n25-82",
-   "type": "product"
-  },
-  {
-   "action": "note",
-   "handle": "plant-boost",
-   "key": "meta_description",
-   "locale": "ms",
-   "matched": [
-    "onardit untuk ladang. Asid humik dijamin sekurang-kurangnya 82% mengikut analisis makmal; "
-   ],
-   "n": 1,
-   "near": "SoilBoost EA 25kg: perapi tanah leonardit untuk ladang. Asid humik dijamin sekurang-kurangnya 82% mengikut analisis makmal; COA atas permintaan. Bekalan pukal.",
-   "note": true,
-   "rule": "n25-82",
    "type": "product"
   },
   {
@@ -4152,20 +3591,6 @@
    "type": "product"
   },
   {
-   "action": "note",
-   "handle": "plant-boost",
-   "key": "body_html",
-   "locale": "ms",
-   "matched": [
-    "Asid humik <strong>dijamin sekurang-kurangnya 82% mengikut analisis makmal</strong>. pH 3."
-   ],
-   "n": 1,
-   "near": "3d8;border-radius:6px;font-size:0.95em;\">\n<strong>Analisis tipikal</strong><br>\nAsid humik <strong>dijamin sekurang-kurangnya 82% mengikut analisis makmal</strong>. pH 3.84. Sulfur 0.45% seperti yang dihantar (sampel mengandungi 25.81% lembapan), bersamaan 0.61% atas a",
-   "note": true,
-   "rule": "n25-82",
-   "type": "product"
-  },
-  {
    "action": "change",
    "handle": "plant-boost",
    "key": "body_html",
@@ -4177,34 +3602,6 @@
    "near": "vamente para a Chemiseed Sdn. Bhd. (Malásia) e a Kudzu Seeds Trading, obtido de 100% de minério de leonardita, usado para favorecer a condição do solo e a eficiência de um programa de aduba",
    "note": false,
    "rule": "l25-pt",
-   "type": "product"
-  },
-  {
-   "action": "note",
-   "handle": "plant-boost",
-   "key": "body_html",
-   "locale": "pt-BR",
-   "matched": [
-    "Ácido húmico <strong>garantido em no mínimo 82% por análise de laboratório</strong>. pH 3,"
-   ],
-   "n": 1,
-   "near": "fe3d8;border-radius:6px;font-size:0.95em;\">\n<strong>Análise típica</strong><br>\nÁcido húmico <strong>garantido em no mínimo 82% por análise de laboratório</strong>. pH 3,84. Enxofre 0,45% na amostra como recebida (a amostra tinha 25,81% de umidade), o equivalente a 0",
-   "note": true,
-   "rule": "n25-82",
-   "type": "product"
-  },
-  {
-   "action": "note",
-   "handle": "plant-boost",
-   "key": "meta_description",
-   "locale": "pt-BR",
-   "matched": [
-    " de solo de leonardita. Ácido húmico garantido em no mínimo 82% por análise de laboratório"
-   ],
-   "n": 1,
-   "near": "SoilBoost EA 25 kg: condicionador de solo de leonardita. Ácido húmico garantido em no mínimo 82% por análise de laboratório; COA do lote mediante solicitação.",
-   "note": true,
-   "rule": "n25-82",
    "type": "product"
   },
   {
@@ -4222,34 +3619,6 @@
    "type": "product"
   },
   {
-   "action": "note",
-   "handle": "plant-boost",
-   "key": "body_html",
-   "locale": "th",
-   "matched": [
-    "กรดฮิวมิก<strong>รับประกันขั้นต่ำ 82% โดยการวิเคราะห์ในห้องปฏิบัติการ</strong> pH 3.84 กำม"
-   ],
-   "n": 1,
-   "near": "border-radius:6px;font-size:0.95em;\">\n<strong>ผลวิเคราะห์โดยทั่วไป</strong><br>\nกรดฮิวมิก<strong>รับประกันขั้นต่ำ 82% โดยการวิเคราะห์ในห้องปฏิบัติการ</strong> pH 3.84 กำมะถัน 0.45% ในตัวอย่างตามสภาพที่ส่ง (ตัวอย่างมีความชื้น 25.81%) เทียบเท่า 0.61% บนฐานน้ำ",
-   "note": true,
-   "rule": "n25-82",
-   "type": "product"
-  },
-  {
-   "action": "note",
-   "handle": "plant-boost",
-   "key": "meta_description",
-   "locale": "th",
-   "matched": [
-    "ับปรุงดินจากลีโอนาร์ไดต์สำหรับสวน กรดฮิวมิกรับประกันขั้นต่ำ 82% โดยการวิเคราะห์ในห้องปฏิบั"
-   ],
-   "n": 1,
-   "near": "SoilBoost EA 25 กก.: สารปรับปรุงดินจากลีโอนาร์ไดต์สำหรับสวน กรดฮิวมิกรับประกันขั้นต่ำ 82% โดยการวิเคราะห์ในห้องปฏิบัติการ ใบ COA ของล็อตตามคำขอ ขอใบเสนอราคา",
-   "note": true,
-   "rule": "n25-82",
-   "type": "product"
-  },
-  {
    "action": "change",
    "handle": "soilboost-ea-1kg",
    "key": "body_html",
@@ -4261,34 +3630,6 @@
    "near": "and Kudzu Seeds Trading, formulated for tropical plantation crops. Derived from 100% Leonardite ore, it supplies humic and fulvic fractions to the root zone and is used to sup",
    "note": false,
    "rule": "l25-en",
-   "type": "product"
-  },
-  {
-   "action": "note",
-   "handle": "soilboost-ea-1kg",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "Humic acid <strong>guaranteed at least 82% by laboratory analysis</strong>. pH 3.84. Sulph"
-   ],
-   "n": 1,
-   "near": "3d8;border-radius:6px;font-size:0.95em;\">\n<strong>Typical analysis</strong><br>\nHumic acid <strong>guaranteed at least 82% by laboratory analysis</strong>. pH 3.84. Sulphur 0.45% as sent (the sample carried 25.81% moisture), equivalent to 0.61% on a dry-weight b",
-   "note": true,
-   "rule": "n25-82",
-   "type": "product"
-  },
-  {
-   "action": "note",
-   "handle": "soilboost-ea-1kg",
-   "key": "meta_description",
-   "locale": "en",
-   "matched": [
-    "humic acid soil conditioner. Humic acid guaranteed at least 82% by laboratory analysis; ba"
-   ],
-   "n": 1,
-   "near": "SoilBoost EA 1kg: leonardite humic acid soil conditioner. Humic acid guaranteed at least 82% by laboratory analysis; batch COA on request. Request a quote.",
-   "note": true,
-   "rule": "n25-82",
    "type": "product"
   },
   {
@@ -4334,20 +3675,6 @@
    "type": "product"
   },
   {
-   "action": "note",
-   "handle": "soilboost-ea-1kg",
-   "key": "meta_description",
-   "locale": "id",
-   "matched": [
-    " sawit, karet, kakao dan durian. Asam humat dijamin minimal 82% menurut analisis lab; COA "
-   ],
-   "n": 1,
-   "near": "SoilBoost EA 1kg: pembenah tanah asam humat leonardit untuk sawit, karet, kakao dan durian. Asam humat dijamin minimal 82% menurut analisis lab; COA tersedia.",
-   "note": true,
-   "rule": "n25-82",
-   "type": "product"
-  },
-  {
    "action": "change",
    "handle": "soilboost-ea-1kg",
    "key": "body_html",
@@ -4359,34 +3686,6 @@
    "near": "Seeds Trading, dan diformulasikan untuk tanaman perkebunan tropis. Berasal dari 100% bijih Leonardite, produk ini memasok fraksi humat dan fulvat ke zona akar dan digunakan untuk m",
    "note": false,
    "rule": "l25-id",
-   "type": "product"
-  },
-  {
-   "action": "note",
-   "handle": "soilboost-ea-1kg",
-   "key": "body_html",
-   "locale": "id",
-   "matched": [
-    "Asam humat <strong>dijamin minimal 82% berdasarkan analisis laboratorium</strong>. pH 3,84"
-   ],
-   "n": 1,
-   "near": "3d8;border-radius:6px;font-size:0.95em;\">\n<strong>Analisis tipikal</strong><br>\nAsam humat <strong>dijamin minimal 82% berdasarkan analisis laboratorium</strong>. pH 3,84. Sulfur 0,45% dalam kondisi saat dikirim (sampel mengandung kadar air 25,81%), setara d",
-   "note": true,
-   "rule": "n25-82",
-   "type": "product"
-  },
-  {
-   "action": "note",
-   "handle": "soilboost-ea-1kg",
-   "key": "meta_description",
-   "locale": "ms",
-   "matched": [
-    "onardit untuk ladang. Asid humik dijamin sekurang-kurangnya 82% mengikut analisis makmal; "
-   ],
-   "n": 1,
-   "near": "SoilBoost EA 1kg: perapi tanah asid humik leonardit untuk ladang. Asid humik dijamin sekurang-kurangnya 82% mengikut analisis makmal; COA atas permintaan.",
-   "note": true,
-   "rule": "n25-82",
    "type": "product"
   },
   {
@@ -4404,20 +3703,6 @@
    "type": "product"
   },
   {
-   "action": "note",
-   "handle": "soilboost-ea-1kg",
-   "key": "body_html",
-   "locale": "ms",
-   "matched": [
-    "Asid humik <strong>dijamin sekurang-kurangnya 82% mengikut analisis makmal</strong>. pH 3."
-   ],
-   "n": 1,
-   "near": "3d8;border-radius:6px;font-size:0.95em;\">\n<strong>Analisis tipikal</strong><br>\nAsid humik <strong>dijamin sekurang-kurangnya 82% mengikut analisis makmal</strong>. pH 3.84. Sulfur 0.45% seperti yang dihantar (sampel mengandungi 25.81% lembapan), bersamaan 0.61% atas a",
-   "note": true,
-   "rule": "n25-82",
-   "type": "product"
-  },
-  {
    "action": "change",
    "handle": "soil-conditioner-soilboost-ea-500g",
    "key": "body_html",
@@ -4429,34 +3714,6 @@
    "near": "Trading, designed to enhance soil health and support plant growth. Derived from 100% Leonardite ore. Whether you are nurturing a garden, flower bed, or vegetable patch, SoilBo",
    "note": false,
    "rule": "l25-en",
-   "type": "product"
-  },
-  {
-   "action": "note",
-   "handle": "soil-conditioner-soilboost-ea-500g",
-   "key": "body_html",
-   "locale": "en",
-   "matched": [
-    "Humic acid <strong>guaranteed at least 82% by laboratory analysis</strong>. pH 3.84. Sulph"
-   ],
-   "n": 1,
-   "near": "3d8;border-radius:6px;font-size:0.95em;\">\n<strong>Typical analysis</strong><br>\nHumic acid <strong>guaranteed at least 82% by laboratory analysis</strong>. pH 3.84. Sulphur 0.45% as sent (the sample carried 25.81% moisture), equivalent to 0.61% on a dry-weight b",
-   "note": true,
-   "rule": "n25-82",
-   "type": "product"
-  },
-  {
-   "action": "note",
-   "handle": "soil-conditioner-soilboost-ea-500g",
-   "key": "meta_description",
-   "locale": "en",
-   "matched": [
-    "oil conditioner, trial pack. Humic acid guaranteed at least 82% by laboratory analysis; CO"
-   ],
-   "n": 1,
-   "near": "SoilBoost EA 500g: leonardite humic acid soil conditioner, trial pack. Humic acid guaranteed at least 82% by laboratory analysis; COA on request.",
-   "note": true,
-   "rule": "n25-82",
    "type": "product"
   },
   {
@@ -4502,20 +3759,6 @@
    "type": "product"
   },
   {
-   "action": "note",
-   "handle": "soil-conditioner-soilboost-ea-500g",
-   "key": "meta_description",
-   "locale": "id",
-   "matched": [
-    "masan uji untuk petak percobaan. Asam humat dijamin minimal 82% menurut analisis laborator"
-   ],
-   "n": 1,
-   "near": "SoilBoost EA 500g: pembenah tanah asam humat leonardit, kemasan uji untuk petak percobaan. Asam humat dijamin minimal 82% menurut analisis laboratorium.",
-   "note": true,
-   "rule": "n25-82",
-   "type": "product"
-  },
-  {
    "action": "change",
    "handle": "soil-conditioner-soilboost-ea-500g",
    "key": "body_html",
@@ -4527,34 +3770,6 @@
    "near": "uk meningkatkan kesehatan tanah dan mendukung pertumbuhan tanaman. Berasal dari 100% bijih Leonardite. Baik Anda merawat taman, bedeng bunga, maupun bedeng sayuran, SoilBoost EA di",
    "note": false,
    "rule": "l25-id",
-   "type": "product"
-  },
-  {
-   "action": "note",
-   "handle": "soil-conditioner-soilboost-ea-500g",
-   "key": "body_html",
-   "locale": "id",
-   "matched": [
-    "Asam humat <strong>dijamin minimal 82% berdasarkan analisis laboratorium</strong>. pH 3,84"
-   ],
-   "n": 1,
-   "near": "3d8;border-radius:6px;font-size:0.95em;\">\n<strong>Analisis tipikal</strong><br>\nAsam humat <strong>dijamin minimal 82% berdasarkan analisis laboratorium</strong>. pH 3,84. Sulfur 0,45% dalam kondisi saat dikirim (sampel mengandung kadar air 25,81%), setara d",
-   "note": true,
-   "rule": "n25-82",
-   "type": "product"
-  },
-  {
-   "action": "note",
-   "handle": "soil-conditioner-soilboost-ea-500g",
-   "key": "meta_description",
-   "locale": "ms",
-   "matched": [
-    "ardit, pek percubaan. Asid humik dijamin sekurang-kurangnya 82% mengikut analisis makmal; "
-   ],
-   "n": 1,
-   "near": "SoilBoost EA 500g: perapi tanah asid humik leonardit, pek percubaan. Asid humik dijamin sekurang-kurangnya 82% mengikut analisis makmal; COA atas permintaan.",
-   "note": true,
-   "rule": "n25-82",
    "type": "product"
   },
   {
@@ -4573,20 +3788,6 @@
   },
   {
    "action": "note",
-   "handle": "soil-conditioner-soilboost-ea-500g",
-   "key": "body_html",
-   "locale": "ms",
-   "matched": [
-    "Asid humik <strong>dijamin sekurang-kurangnya 82% mengikut analisis makmal</strong>. pH 3."
-   ],
-   "n": 1,
-   "near": "3d8;border-radius:6px;font-size:0.95em;\">\n<strong>Analisis tipikal</strong><br>\nAsid humik <strong>dijamin sekurang-kurangnya 82% mengikut analisis makmal</strong>. pH 3.84. Sulfur 0.45% seperti yang dihantar (sampel mengandungi 25.81% lembapan), bersamaan 0.61% atas a",
-   "note": true,
-   "rule": "n25-82",
-   "type": "product"
-  },
-  {
-   "action": "note",
    "handle": "hyacinth-plus",
    "key": "body_html",
    "locale": "es",
@@ -4600,15 +3801,28 @@
    "type": "product"
   },
   {
+   "action": "change",
+   "handle": "cover-crop-seeds",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "o escríbanos por WhatsApp al +60 17-237 4058."
+   ],
+   "n": 1,
+   "near": "nsabilidad del comprador. Solicite una cotización indicando su país de destino, o escríbanos por WhatsApp al +60 17-237 4058.\"}}]}</script>\n\n</div><p style=\"margin-top:1rem;\">Novedad: lea la <a href=\"/es/p",
+   "note": false,
+   "rule": "w25-es-coll",
+   "type": "collection"
+  },
+  {
    "action": "note",
    "handle": "cover-crop-seeds",
    "key": "body_html",
    "locale": "es",
    "matched": [
-    "estino, o escríbanos por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</",
-    "icando su país de destino, o escríbanos por WhatsApp al +60 17-237 4058.\"}}]}</script>"
+    "estino, o escríbanos por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</"
    ],
-   "n": 2,
+   "n": 1,
    "near": "or. <a href=\"/es/pages/contacto\">Solicitar cotización</a> indicando su país de destino, o escríbanos por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a>.</div>\n</details>\n\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\"",
    "note": true,
    "rule": "n25-wa-es",
@@ -4629,17 +3843,17 @@
    "type": "collection"
   },
   {
-   "action": "note",
+   "action": "change",
    "handle": "soil-conditioners",
    "key": "body_html",
-   "locale": "en",
+   "locale": "es",
    "matched": [
-    "<p>Humic acid in SoilBoost EA is guaranteed at least 82% by laboratory analysis. Other pub"
+    "está garantizado: al menos 82% de ácido húmico según"
    ],
    "n": 1,
-   "near": "uitable for oil palm, rubber, durian, paddy, and tropical plantation crops.</p>\n<p>Humic acid in SoilBoost EA is guaranteed at least 82% by laboratory analysis. Other published specification values are typical, not guaranteed constants. Leonardite is a mined mineral and batch",
-   "note": true,
-   "rule": "n25-82",
+   "near": "s de plantación tropicales.</p>\n<p>El contenido de ácido húmico de SoilBoost EA está garantizado: al menos 82% de ácido húmico según análisis de laboratorio. Los demás valores de la especificación publicada son v",
+   "note": false,
+   "rule": "g25-es-coll",
    "type": "collection"
   },
   {
@@ -4662,10 +3876,10 @@
    "key": "body_html",
    "locale": "es",
    "matched": [
-    " de ácido húmico de SoilBoost EA está garantizado: al menos 82% de ácido húmico según anál"
+    "do húmico de SoilBoost EA está garantizado en un mínimo del 82% según análisis de laborato"
    ],
    "n": 1,
-   "near": ", caucho, durián, arroz y cultivos de plantación tropicales.</p>\n<p>El contenido de ácido húmico de SoilBoost EA está garantizado: al menos 82% de ácido húmico según análisis de laboratorio. Los demás valores de la especificación publicada son valores típicos, no garantizados. La le",
+   "near": "o, durián, arroz y cultivos de plantación tropicales.</p>\n<p>El contenido de ácido húmico de SoilBoost EA está garantizado en un mínimo del 82% según análisis de laboratorio. Los demás valores de la especificación publicada son valores típicos, no garantizados. La leonardita es un m",
    "note": true,
    "rule": "n25-82",
    "type": "collection"
@@ -4699,20 +3913,6 @@
    "type": "collection"
   },
   {
-   "action": "note",
-   "handle": "soil-conditioners",
-   "key": "body_html",
-   "locale": "id",
-   "matched": [
-    "<p>Asam humat dalam SoilBoost EA dijamin sedikitnya 82% menurut analisis laboratorium. Nil"
-   ],
-   "n": 1,
-   "near": "cok untuk kelapa sawit, karet, durian, padi, dan tanaman perkebunan tropis.</p>\n<p>Asam humat dalam SoilBoost EA dijamin sedikitnya 82% menurut analisis laboratorium. Nilai spesifikasi lain yang dipublikasikan adalah nilai tipikal, bukan konstanta yang dijamin. Leonardite ad",
-   "note": true,
-   "rule": "n25-82",
-   "type": "collection"
-  },
-  {
    "action": "change",
    "handle": "soil-conditioners",
    "key": "body_html",
@@ -4739,20 +3939,6 @@
    "note": false,
    "rule": "l25-ms",
    "type": "collection"
-  },
-  {
-   "action": "note",
-   "handle": "soil-conditioners",
-   "key": "body_html",
-   "locale": "ms",
-   "matched": [
-    "<p>Asid humik dalam SoilBoost EA dijamin sekurang-kurangnya 82% mengikut analisis makmal. "
-   ],
-   "n": 1,
-   "near": " Sesuai untuk kelapa sawit, getah, durian, padi dan tanaman ladang tropika.</p>\n<p>Asid humik dalam SoilBoost EA dijamin sekurang-kurangnya 82% mengikut analisis makmal. Nilai spesifikasi lain yang diterbitkan ialah nilai tipikal, bukan pemalar yang dijamin. Leonardite ialah mineral",
-   "note": true,
-   "rule": "n25-82",
-   "type": "collection"
   }
  ],
  "saved": 0,
@@ -4769,11 +3955,31 @@
    "matches": 4,
    "records": 2
   },
+  "g25-es-cite | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "g25-es-coll | es | collection | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "g25-es-obs | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
   "h25-calc-id | id | page | change": {
    "matches": 1,
    "records": 1
   },
   "h25-calc-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "h25-cite-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "h25-cite-ms | ms | page | change": {
    "matches": 1,
    "records": 1
   },
@@ -4857,19 +4063,11 @@
    "matches": 1,
    "records": 1
   },
-  "l25-en | en | article | by hand": {
-   "matches": 1,
-   "records": 1
-  },
   "l25-en | en | article | change": {
    "matches": 5,
    "records": 3
   },
   "l25-en | en | collection | change": {
-   "matches": 1,
-   "records": 1
-  },
-  "l25-en | en | page | by hand": {
    "matches": 1,
    "records": 1
   },
@@ -4993,18 +4191,6 @@
    "matches": 1,
    "records": 1
   },
-  "n25-82 | en | collection | note": {
-   "matches": 1,
-   "records": 1
-  },
-  "n25-82 | en | page | note": {
-   "matches": 17,
-   "records": 7
-  },
-  "n25-82 | en | product | note": {
-   "matches": 6,
-   "records": 6
-  },
   "n25-82 | es | collection | note": {
    "matches": 1,
    "records": 1
@@ -5016,50 +4202,6 @@
   "n25-82 | es | product | note": {
    "matches": 6,
    "records": 6
-  },
-  "n25-82 | fr | product | note": {
-   "matches": 2,
-   "records": 2
-  },
-  "n25-82 | id | collection | note": {
-   "matches": 1,
-   "records": 1
-  },
-  "n25-82 | id | page | note": {
-   "matches": 14,
-   "records": 6
-  },
-  "n25-82 | id | product | note": {
-   "matches": 6,
-   "records": 6
-  },
-  "n25-82 | ms | collection | note": {
-   "matches": 1,
-   "records": 1
-  },
-  "n25-82 | ms | page | note": {
-   "matches": 14,
-   "records": 6
-  },
-  "n25-82 | ms | product | note": {
-   "matches": 6,
-   "records": 6
-  },
-  "n25-82 | pt-BR | product | note": {
-   "matches": 2,
-   "records": 2
-  },
-  "n25-82 | th | page | note": {
-   "matches": 3,
-   "records": 2
-  },
-  "n25-82 | th | product | note": {
-   "matches": 2,
-   "records": 2
-  },
-  "n25-cite-en | en | page | note": {
-   "matches": 1,
-   "records": 1
   },
   "n25-cite-id | id | page | note": {
    "matches": 1,
@@ -5074,34 +4216,14 @@
    "records": 86
   },
   "n25-wa-es | es | collection | note": {
-   "matches": 2,
+   "matches": 1,
    "records": 1
   },
   "n25-wa-es | es | page | note": {
-   "matches": 160,
+   "matches": 158,
    "records": 61
   },
   "n25-wa-es | es | product | note": {
-   "matches": 1,
-   "records": 1
-  },
-  "n25-wa-fr | fr | page | note": {
-   "matches": 22,
-   "records": 5
-  },
-  "n25-wa-pt-BR | pt-BR | page | note": {
-   "matches": 9,
-   "records": 2
-  },
-  "n25-wa-th | th | page | note": {
-   "matches": 5,
-   "records": 2
-  },
-  "r25-9655 | id | page | note": {
-   "matches": 1,
-   "records": 1
-  },
-  "r25-9655 | ms | page | note": {
    "matches": 1,
    "records": 1
   },
@@ -5155,6 +4277,14 @@
   },
   "v25-sbe | ms | page | change": {
    "matches": 1,
+   "records": 1
+  },
+  "w25-es-coll | es | collection | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "w25-es-events | es | page | change": {
+   "matches": 2,
    "records": 1
   }
  }
