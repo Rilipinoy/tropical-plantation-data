@@ -1,0 +1,11 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": ["fr"],
+ "status": "16 Dec 2026 (CS audit): after cs-025 removed '100 % de' the French Plant Boost text read 'issu à minerai de léonardite'; correct French is 'issu de minerai de léonardite'. Dry run first.",
+ "rules": [
+  {"id": "f26-issu", "locale": "fr", "types": ["product"], "handles": ["plant-boost"], "find": "issu à minerai de léonardite", "put": "issu de minerai de léonardite"},
+  {"id": "r26-fr-a", "locale": "fr", "types": ["page", "article", "product", "collection", "metafield"], "find": "(?i).{0,60}\\bà (?:minerai|l[ée]onardite).{0,40}", "put": "", "note": true}
+ ]
+}
