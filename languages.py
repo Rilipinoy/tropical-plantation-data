@@ -259,6 +259,21 @@ R('<strong>Source and licence.</strong> {h} Data pulled on {d} and refreshed on 
   '<strong>Fuente y licencia.</strong> {1} Datos obtenidos el {2} y actualizados periódicamente. <a href="{3}" rel="noopener">Descargue la tabla completa (CSV)</a> o vea <a href="{4}" rel="noopener">cómo se recopilan las cifras</a>.',
   '<strong>Pinagmulan at lisensya.</strong> {1} Kinuha ang datos noong {2} at regular na ina-update. <a href="{3}" rel="noopener">I-download ang buong talahanayan (CSV)</a> o tingnan <a href="{4}" rel="noopener">kung paano kinokolekta ang mga numero</a>.')
 
+# ---------------------------------------------------------------- citation box (every page)
+R('<h2>Cite or reuse this page</h2>', '<h2>Petik atau guna semula halaman ini</h2>', '<h2>Kutip atau gunakan kembali halaman ini</h2>',
+  '<h2>Cite o reutilice esta página</h2>', '<h2>I-cite o gamitin muli ang pahinang ito</h2>')
+R('<p>You may reuse these figures under the source licence named on this page. Please credit the original source and link to this page.</p>',
+  '<p>Anda boleh menggunakan semula angka ini di bawah lesen sumber yang dinyatakan di halaman ini. Sila kreditkan sumber asal dan pautkan ke halaman ini.</p>',
+  '<p>Anda boleh menggunakan kembali angka ini dengan lisensi sumber yang disebutkan di halaman ini. Mohon cantumkan sumber aslinya dan tautkan ke halaman ini.</p>',
+  '<p>Puede reutilizar estas cifras con la licencia de la fuente indicada en esta página. Cite la fuente original y enlace a esta página.</p>',
+  '<p>Maaari mong gamitin muli ang mga numerong ito sa ilalim ng lisensya ng pinagmulan na nakasaad sa pahinang ito. Pakibigyan ng credit ang orihinal na pinagmulan at mag-link sa pahinang ito.</p>')
+R('<p class="pd-meta">Suggested citation</p>', '<p class="pd-meta">Cadangan petikan</p>', '<p class="pd-meta">Contoh kutipan</p>',
+  '<p class="pd-meta">Cita sugerida</p>', '<p class="pd-meta">Mungkahing citation</p>')
+R('. Compiled from {x}. Updated {d}. {x}/pages/', '. Disusun daripada {1}. Dikemas kini {2}. {3}/ms/pages/', '. Dihimpun dari {1}. Diperbarui {2}. {3}/id/pages/',
+  '. Compilado a partir de {1}. Actualizado el {2}. {3}/es/pages/', '. Tinipon mula sa {1}. Na-update noong {2}. {3}/fil/pages/')
+R('data-done="Copied">Copy the citation</button>', 'data-done="Disalin">Salin petikan</button>', 'data-done="Tersalin">Salin kutipan</button>',
+  'data-done="Copiada">Copiar la cita</button>', 'data-done="Nakopya na">Kopyahin ang citation</button>')
+
 def made(why_en, src_en, why, src):
     head = {"ms": "<strong>Cara halaman ini dihasilkan.</strong> {1} menyusunnya %s. Skrip awam mengambil angka terus daripada %s secara berkala dan membina jadualnya, jadi tiada angka di sini yang ditaip dengan tangan. Skrip dan fail-failnya ada di <a href=\"{2}\" rel=\"noopener\">GitHub</a>.",
             "id": "<strong>Cara halaman ini dibuat.</strong> {1} menyusunnya %s. Skrip publik mengambil angka langsung dari %s secara berkala dan menyusun tabelnya, sehingga tidak ada angka di sini yang diketik dengan tangan. Skrip dan berkasnya ada di <a href=\"{2}\" rel=\"noopener\">GitHub</a>.",

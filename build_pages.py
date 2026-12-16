@@ -177,6 +177,14 @@ CSS = """<style>
 .pd .pd-ok{border:1px solid var(--b);border-left:6px solid var(--a);border-radius:8px;background:var(--tint);padding:16px 18px;margin:12px 0 0;font-size:17px}
 .pd .pd-ok strong{display:block;font-size:19px;margin:0 0 4px}
 @media(max-width:599px){.pd .pd-qf{padding:16px}.pd .pd-qf button[type=submit]{width:100%%}}
+.pd .pd-cite{margin:28px 0}
+.pd.pd .pd-cite.pd-cite h2{margin:0 0 8px!important;font-size:clamp(20px,2.6vw,24px)}
+.pd.pd .pd-cite p.pd-ref{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin:8px 0 12px;font-size:16px!important;line-height:1.5;overflow-wrap:anywhere}
+.pd.pd .pd-cite p.pd-cact{margin:0}
+.pd .pd-copy{display:inline-flex;align-items:center;justify-content:center;min-height:48px!important;min-width:44px;margin:0;padding:10px 20px;border:2px solid var(--b);border-radius:8px;background:#fff;color:var(--b);font:inherit;font-size:16px;font-weight:700;line-height:1.2;cursor:pointer}
+.pd .pd-copy:hover{background:var(--tint)}
+.pd .pd-copy:focus-visible{outline:3px solid var(--a);outline-offset:2px}
+@media(max-width:599px){.pd .pd-copy{width:100%%}}
 </style>"""
 
 def jsonld(obj):
@@ -366,6 +374,18 @@ def made(B, source, why):
     return ('<div class="pd-box"><strong>How this page is made.</strong> %s compiles it %s. A public script pulls the figures straight from %s on a schedule and builds the tables, '
             'so no number here is typed by hand. The script and the files are on <a href="%s" rel="noopener">GitHub</a>.</div>' % (e(B["co"]), why, source, GH))
 
+# A ready citation for each page, with a copy button (tracked as data_action cite_copy). Reuse follows the source licence
+# shown in the page's source box; we ask for credit to the source and a link, we do not add terms of our own.
+CITE_SRC = {"hub": "FAOSTAT, World Bank, NASA POWER, OpenAlex", "area": "FAOSTAT", "prices": "World Bank Commodity Price Data", "rain": "NASA POWER", "papers": "OpenAlex"}
+
+def cite(B, H, key, title, pulled, reuse=True):
+    return ('<div class="pd-box pd-cite" id="cite"><h2>Cite or reuse this page</h2>'
+            + ('<p>You may reuse these figures under the source licence named on this page. Please credit the original source and link to this page.</p>' if reuse else '')
+            + '<p class="pd-meta">Suggested citation</p>'
+            '<p class="pd-ref" id="pd-ref">%s. %s. Compiled from %s. Updated %s. %s/pages/%s</p>'
+            '<p class="pd-cact" aria-live="polite"><button type="button" class="pd-copy" data-copy="pd-ref" data-done="Copied">Copy the citation</button></p></div>'
+            % (e(B["co"].rstrip(".")), e(title), CITE_SRC[key], nice_date(pulled), B["base"], H[key]))
+
 # The search box follows the W3C combobox pattern (list autocomplete, manual selection): arrow keys move, Enter picks, Escape closes.
 # Scripts here use single quotes only and no backslashes, because transit() keeps the page body free of both.
 # ga(): on Chemiseed (form marked data-gt=1) page-level gtag events reach Google Ads but not GA4, so each event is also put on the
@@ -396,8 +416,10 @@ lb.addEventListener('click',function(ev){var li=ev.target.closest('li');if(li){p
 x.addEventListener('click',function(){q.value='';x.hidden=true;close();st.textContent=hint;q.focus()});
 return {set:function(a){items=a;ready=1;if(q.value&&st.textContent=='Loading the list.'){find()}},show:function(t){q.value=t;x.hidden=!t},fail:function(){st.textContent='The list could not be loaded. Use the tables below.'}}}
 function track(pg){var R=document.querySelector('.pd');function t(a,l){ga('data_interaction',{data_page:pg,data_action:a,data_label:String(l||'').trim().slice(0,80)})}if(!R){return t}
+function sel(s){var r=document.createRange(),g=window.getSelection();r.selectNodeContents(s);g.removeAllRanges();g.addRange(r)}
+function cp(b){var s=document.getElementById(b.dataset.copy),x=s?s.textContent.trim():'',o=b.textContent;if(!s){return}function ok(){b.textContent=b.dataset.done;setTimeout(function(){b.textContent=o},2500)}if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(x).then(ok,function(){sel(s)})}else{sel(s)}}
 R.addEventListener('click',function(ev){var e=ev.target.closest('a,button');if(!e||!R.contains(e)){return}var x=(e.textContent||'').trim(),k=e.classList;
-if(e.closest('th')){t('sort',x)}else if(k.contains('pd-chip')){t('chip',x)}else if(e.closest('.pd-ctry')){t('browse_country',x)}else if(e.tagName=='BUTTON'){return}
+if(e.closest('th')){t('sort',x)}else if(k.contains('pd-chip')){t('chip',x)}else if(e.closest('.pd-ctry')){t('browse_country',x)}else if(k.contains('pd-copy')){cp(e);t('cite_copy','citation')}else if(e.tagName=='BUTTON'){return}
 else if(e.closest('.pd-cta')){t('cta',x)}else if(k.contains('pd-btn')||k.contains('pd-btn2')){t('button',x)}else if(e.closest('.pd-nav')){t('jump',x)}else if(e.closest('.pd-list')){t('paper',x)}
 else if(/[.]csv([?#]|$)/.test(e.getAttribute('href')||'')){t('csv',e.getAttribute('href').split('/').pop().split('?')[0])}else{t('link',x||e.getAttribute('href'))}});
 R.addEventListener('toggle',function(ev){var d=ev.target,m;if(d.open&&d.tagName=='DETAILS'){m=d.querySelector('summary');t('fold_open',m&&m.firstChild?m.firstChild.nodeValue:'')}},true);return t}
@@ -526,6 +548,7 @@ def page_area(brand):
                        'Licence: CC BY 4.0. "Area harvested" counts land a crop was gathered from in the year, so young plantings that are not yet bearing are not included, '
                        'and FAO flags each figure as official, estimated, imputed by the receiving agency, or taken from an external source.' % d["pulled"][:4], "fao_area.csv", d["pulled"]))
     body.append(made(B, 'FAOSTAT', 'for growers, buyers and students who need plantation crop areas in one place'))
+    body.append(cite(B, H, "area", "Plantation area by country", d["pulled"]))
     qa.append(("How many countries grow these crops?", "In %s FAO recorded harvested area for %s." % (y, ", ".join("%s in %d countries" % (d["crops"][k]["name"].lower(), len(rank(d["crops"][k]))) for k in order))))
     qa.append(("What does area harvested mean?", "It is the land a crop was actually gathered from in that year. Immature plantings that have not started bearing are left out, so the planted area of a tree crop is usually larger."))
     qa.append(("Where do these figures come from?", "From FAOSTAT, the statistics database of the Food and Agriculture Organization of the United Nations, under a CC BY 4.0 licence. %s compiles the tables and refreshes them when FAO publishes a new year." % B["co"]))
@@ -613,6 +636,7 @@ def page_prices(brand):
                 'They are not farm-gate prices and they are not %s prices. Our products are quoted on request.</div>' % e(B["co"]))
     body.append(credit('World Bank Commodity Price Data (The Pink Sheet), <a href="https://www.worldbank.org/en/research/commodity-markets" rel="noopener">worldbank.org/commodities</a>. Licence: CC BY 4.0.', "prices.csv", d["pulled"]))
     body.append(made(B, 'the World Bank', 'for growers who budget inputs against crop prices'))
+    body.append(cite(B, H, "prices", "%s and commodity prices" % B["Fert"], d["pulled"]))
     qa = [("What is the current world price of urea?", "Urea averaged US$%s a tonne in %s, %s on a year earlier, according to World Bank Commodity Price Data." % (n(last["urea"]), mname(last["month"]), pct(last["urea"], yago["urea"]))),
           ("What is the current world price of palm oil?", "Palm oil averaged US$%s a tonne in %s, %s on a year earlier, according to World Bank Commodity Price Data." % (n(last["palm_oil"]), mname(last["month"]), pct(last["palm_oil"], yago["palm_oil"]))),
           ("How often are these prices updated?", "The World Bank publishes the series early each month. This page is refreshed after each release.")]
@@ -696,6 +720,7 @@ def page_rain(brand):
     body.append(credit('NASA Langley Research Center (LaRC) POWER Project, funded through the NASA Earth Science Directorate Applied Science Program, <a href="https://power.larc.nasa.gov/" rel="noopener">power.larc.nasa.gov</a>. Licence: CC BY 4.0. Climatology period: %s. '
                        'Place names and coordinates: <a href="https://www.geonames.org/" rel="noopener">GeoNames</a>, licence CC BY 4.0.' % e(per), "rainfall.csv", d["pulled"]))
     body.append(made(B, 'NASA POWER', 'for growers and planners who ask us when the rains come where they plant'))
+    body.append(cite(B, H, "rain", "Tropical rainfall by region", d["pulled"]))
     qa = [("Which place on this list is the wettest?", "%s in %s, with about %s mm of rain in an average year (NASA POWER, %s)." % (wet["place"], wet["country"], n(wet["annual_mm"]), per)),
           ("Which place on this list is the driest?", "%s in %s, with about %s mm of rain in an average year (NASA POWER, %s)." % (dry["place"], dry["country"], n(dry["annual_mm"]), per)),
           ("Which countries are covered?", "%d countries and territories that have a national or regional capital between the Tropic of Cancer and the Tropic of Capricorn: %s." % (nc, ", ".join("%d in %s" % (ng[g], g if g != "Americas" else "the Americas") for g in GROUPS))),
@@ -781,6 +806,7 @@ def page_papers(brand):
                 'The figures we quote elsewhere on this site are checked against the paper they come from before they are published.</div>')
     body.append(credit('OpenAlex, <a href="https://openalex.org/" rel="noopener">openalex.org</a>, an open index of scholarly works. Licence: CC0. The full file lists up to 60 of the newest selected papers for each species.', "papers.csv", d["pulled"]))
     body.append(made(B, 'OpenAlex', 'for agronomists and students looking for the published evidence on each species'))
+    body.append(cite(B, H, "papers", "Cover crop research index", d["pulled"]))
     mx = max(order, key=lambda k: S[k]["total"])
     qa = [("Which legume cover crop has the most published research?", "%s, with %s journal articles and reviews indexed by OpenAlex that name it in the title or abstract." % (S[mx]["name"], n(S[mx]["total"]))),
           ("How many papers are there on Mucuna bracteata?", "OpenAlex indexes %s journal articles and reviews that name Mucuna bracteata in the title or abstract." % n(S["mb"]["total"])),
@@ -865,6 +891,7 @@ def page_hub(brand):
                 '<tr><td>Rainfall</td><td><a href="https://power.larc.nasa.gov/" rel="noopener">NASA POWER</a>, Langley Research Center. Place names from <a href="https://www.geonames.org/" rel="noopener">GeoNames</a></td><td>CC BY 4.0</td><td class="pd-hide">Yearly</td></tr>'
                 '<tr><td>Research index</td><td><a href="https://openalex.org/" rel="noopener">OpenAlex</a></td><td>CC0</td><td class="pd-hide">Monthly</td></tr></tbody></table></div>')
     body.append('<p>The cleaned tables and the script that collects them are public at <a href="%s" rel="noopener">github.com/%s</a>. You may reuse them under the same licences, with credit to the original source.</p>' % (GH, REPO))
+    body.append(cite(B, H, "hub", "Tropical plantation data", max(a["pulled"], p["pulled"], r["pulled"], s["pulled"]), reuse=False))
     body.append('<h2>Planning tools</h2><p>The data pages sit beside our free calculators: the <a href="%s">Nitrogen Fixation Calculator</a>, the <a href="%s">Soil Erosion Calculator</a> and the <a href="%s">climate suitability tool</a>. <a href="%s">See all tools</a>.</p>' % (B["ncalc"], B["ecalc"], B["climate"], B["tools"]))
     body.append(cta(B, "We supply legume cover crop seed for oil palm, coconut and rubber plantings. Tell us the crop, the area and the country and we will reply with a quotation.", "hub"))
     body.append("</div>")
