@@ -1,0 +1,187 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "patch": "cs-031-leonardite-probe",
+ "rows": [
+  {
+   "action": "note",
+   "handle": "humic-acid-for-soil-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "leonardita\" style=\"width:100%"
+   ],
+   "n": 1,
+   "near": "ost.png\" alt=\"SoilBoost EA, acondicionador de suelo de ácido húmico derivado de leonardita\" style=\"width:100%;height:auto;border-radius:8px;\"></figure>\n<p style=\"font-size:1.05em;\"><strong>",
+   "note": true,
+   "rule": "probe-100-after",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-for-soil-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "leonardit\" style=\"width:100%"
+   ],
+   "n": 1,
+   "near": "27/products/Plantboost.png\" alt=\"Pembenah tanah asam humat SoilBoost EA turunan leonardit\" style=\"width:100%;height:auto;border-radius:8px;\"></figure>\n<p style=\"font-size:1.05em;\"><strong>",
+   "note": true,
+   "rule": "probe-100-after",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-for-soil-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "leonardite\" style=\"width:100%"
+   ],
+   "n": 1,
+   "near": "7/products/Plantboost.png\" alt=\"Perapi tanah asid humik SoilBoost EA berasaskan leonardite\" style=\"width:100%;height:auto;border-radius:8px;\"></figure>\n<p style=\"font-size:1.05em;\"><strong>",
+   "note": true,
+   "rule": "probe-100-after",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "how-humic-acid-works-in-agriculture-chemiseed",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Leonardite ore.\" style=\"max-width: 100%"
+   ],
+   "n": 1,
+   "near": "015/5992/0727/files/HA.jpg?v=1752717710\" alt=\"SoilBoost EA uses humic acid from Leonardite ore.\" style=\"max-width: 100%; height: auto;\">\n<p><em><b>SoilBoost EA uses humic acid from Leonardite ore.</b",
+   "note": true,
+   "rule": "probe-100-after",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "how-humic-acid-works-in-agriculture-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "leonardita.\" style=\"max-width: 100%"
+   ],
+   "n": 1,
+   "near": "files/HA.jpg?v=1752717710\" alt=\"SoilBoost EA utiliza ácido húmico de mineral de leonardita.\" style=\"max-width: 100%; height: auto;\">\n<p><em><b>SoilBoost EA utiliza ácido húmico de mineral de leon",
+   "note": true,
+   "rule": "probe-100-after",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "how-humic-acid-works-in-agriculture-chemiseed",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Leonardite ore.\" style=\"max-width: 100%"
+   ],
+   "n": 1,
+   "near": "015/5992/0727/files/HA.jpg?v=1752717710\" alt=\"SoilBoost EA uses humic acid from Leonardite ore.\" style=\"max-width: 100%; height: auto;\">\n<p><em><b>Asam humat yang berasal dari bijih Leonardite diguna",
+   "note": true,
+   "rule": "probe-100-after",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "how-humic-acid-works-in-agriculture-chemiseed",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Leonardite ore.\" style=\"max-width: 100%"
+   ],
+   "n": 1,
+   "near": "015/5992/0727/files/HA.jpg?v=1752717710\" alt=\"SoilBoost EA uses humic acid from Leonardite ore.\" style=\"max-width: 100%; height: auto;\">\n<p><em><b>Asid humik yang berasal daripada bijih Leonardite te",
+   "note": true,
+   "rule": "probe-100-after",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "leonardita\" style=\"max-width: 100%"
+   ],
+   "n": 1,
+   "near": "727/files/IMG_9457.jpg?v=1752650171\" alt=\"SoilBoost EA de Chemiseed derivado de leonardita\" style=\"max-width: 100%; height: auto;\">\n<p><b><i>SoilBoost EA de Chemiseed derivado de leonardita</i><",
+   "note": true,
+   "rule": "probe-100-after",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Leonardite dari Chemiseed\" style=\"max-width: 100%"
+   ],
+   "n": 1,
+   "near": "015/5992/0727/files/IMG_9457.jpg?v=1752650171\" alt=\"SoilBoost EA berbahan dasar Leonardite dari Chemiseed\" style=\"max-width: 100%; height: auto;\">\n<p><b><i>SoilBoost EA berbahan dasar Leonardite dari Chemiseed",
+   "note": true,
+   "rule": "probe-100-after",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Leonardite Chemiseed\" style=\"max-width: 100%"
+   ],
+   "n": 1,
+   "near": "/1/0015/5992/0727/files/IMG_9457.jpg?v=1752650171\" alt=\"SoilBoost EA berasaskan Leonardite Chemiseed\" style=\"max-width: 100%; height: auto;\">\n<p><b><i>SoilBoost EA berasaskan Leonardite Chemiseed</i></b><",
+   "note": true,
+   "rule": "probe-100-after",
+   "type": "article"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "probe-100-after | en | article | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "probe-100-after | es | article | note": {
+   "matches": 2,
+   "records": 2
+  },
+  "probe-100-after | es | page | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "probe-100-after | id | article | note": {
+   "matches": 2,
+   "records": 2
+  },
+  "probe-100-after | id | page | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "probe-100-after | ms | article | note": {
+   "matches": 2,
+   "records": 2
+  },
+  "probe-100-after | ms | page | note": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
