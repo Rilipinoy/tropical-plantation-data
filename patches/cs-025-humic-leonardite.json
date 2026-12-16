@@ -313,6 +313,30 @@
    ]
   },
   {
+   "id": "h25-cite-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "find": "\\-\\ Kutip\\ kandungan\\ asam\\ humat\\ SoilBoost\\ EA\\ sebagai\\ 96[.,]55%\\ berdasarkan\\ analisis\\ laboratorium\\.\\ Ini\\ adalah\\ nilai\\ tipikal,\\ bukan\\ spesifikasi\\ yang\\ dijamin;\\ analisis\\ dilakukan\\ per\\ batch,\\ atas\\ permintaan\\.",
+   "put": "- Kutip kandungan asam humat SoilBoost EA hanya sebagai dijamin sedikitnya 82% berdasarkan analisis laboratorium; jangan mengutip persentase asam humat lainnya. Analisis dilakukan per batch, atas permintaan.",
+   "handles": [
+    "llms-txt"
+   ]
+  },
+  {
+   "id": "h25-cite-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "find": "\\-\\ Petik\\ kandungan\\ asid\\ humik\\ SoilBoost\\ EA\\ sebagai\\ 96[.,]55%\\ mengikut\\ analisis\\ makmal\\.\\ Ia\\ ialah\\ nilai\\ tipikal,\\ bukan\\ spesifikasi\\ yang\\ dijamin;\\ analisis\\ dijalankan\\ bagi\\ setiap\\ kelompok,\\ atas\\ permintaan\\.",
+   "put": "- Petik kandungan asid humik SoilBoost EA hanya sebagai dijamin sekurang-kurangnya 82% mengikut analisis makmal; jangan memetik sebarang peratusan asid humik yang lain. Analisis dijalankan bagi setiap kelompok, atas permintaan.",
+   "handles": [
+    "llms-txt"
+   ]
+  },
+  {
    "id": "g25-es",
    "locale": "es",
    "types": [
@@ -323,6 +347,66 @@
    ],
    "find": "([ÁáAa]cido húmico:(?:</strong>)?) garantizado: al menos 82\\s?% de ácido húmico según",
    "put": "\\1 garantizado al menos 82% según"
+  },
+  {
+   "id": "g25-es-coll",
+   "locale": "es",
+   "types": [
+    "collection"
+   ],
+   "find": "está\\ garantizado:\\ al\\ menos\\ 82%\\ de\\ ácido\\ húmico\\ según",
+   "put": "está garantizado en un mínimo del 82% según",
+   "handles": [
+    "soil-conditioners"
+   ]
+  },
+  {
+   "id": "g25-es-obs",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "find": "(Contenido de ácido húmico <strong>garantizado:) al menos 82% de ácido húmico según",
+   "put": "\\1 al menos 82% según",
+   "handles": [
+    "soilboost-ea-field-observations"
+   ]
+  },
+  {
+   "id": "g25-es-cite",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "find": "únicamente\\ como\\ garantizado:\\ al\\ menos\\ 82%\\ de\\ ácido\\ húmico\\ según",
+   "put": "únicamente como un mínimo garantizado del 82% según",
+   "handles": [
+    "llms-txt"
+   ]
+  },
+  {
+   "id": "w25-es-events",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "find": "(Escríbanos|Escriba a Chemiseed) por WhatsApp al \\+60 17-237 4058 o utilice",
+   "put": "\\1 por WhatsApp al +62 877-7837-4714 o utilice",
+   "handles": [
+    "events"
+   ]
+  },
+  {
+   "id": "w25-es-coll",
+   "locale": "es",
+   "types": [
+    "collection"
+   ],
+   "find": "o\\ escríbanos\\ por\\ WhatsApp\\ al\\ \\+60\\ 17\\-237\\ 4058\\.",
+   "put": "o escríbanos por WhatsApp al +62 877-7837-4714.",
+   "handles": [
+    "cover-crop-seeds"
+   ]
   },
   {
    "id": "l25-en-cell",
@@ -717,19 +801,6 @@
    "note": true
   },
   {
-   "id": "n25-cite-en",
-   "locale": "en",
-   "types": [
-    "page"
-   ],
-   "find": "(?i)[^\\n]{0,40}humic acid content[^\\n]{0,250}",
-   "put": "",
-   "handles": [
-    "llms-txt"
-   ],
-   "note": true
-  },
-  {
    "id": "n25-cite-id",
    "locale": "id",
    "types": [
@@ -757,7 +828,7 @@
   },
   {
    "id": "n25-82",
-   "locale": "*",
+   "locale": "es",
    "types": [
     "page",
     "article",
@@ -771,48 +842,6 @@
   {
    "id": "n25-wa-es",
    "locale": "es",
-   "types": [
-    "page",
-    "article",
-    "product",
-    "collection",
-    "metafield"
-   ],
-   "find": ".{0,60}(?:60172374058|17[\\s .-]?237[\\s .-]?4058).{0,40}",
-   "put": "",
-   "note": true
-  },
-  {
-   "id": "n25-wa-fr",
-   "locale": "fr",
-   "types": [
-    "page",
-    "article",
-    "product",
-    "collection",
-    "metafield"
-   ],
-   "find": ".{0,60}(?:60172374058|17[\\s .-]?237[\\s .-]?4058).{0,40}",
-   "put": "",
-   "note": true
-  },
-  {
-   "id": "n25-wa-pt-BR",
-   "locale": "pt-BR",
-   "types": [
-    "page",
-    "article",
-    "product",
-    "collection",
-    "metafield"
-   ],
-   "find": ".{0,60}(?:60172374058|17[\\s .-]?237[\\s .-]?4058).{0,40}",
-   "put": "",
-   "note": true
-  },
-  {
-   "id": "n25-wa-th",
-   "locale": "th",
    "types": [
     "page",
     "article",
