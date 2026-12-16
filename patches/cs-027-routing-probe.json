@@ -1,0 +1,13 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": ["es", "fr", "id", "ms", "pt-BR", "th"],
+ "status": "16 Dec 2026 (CS audit, Shaharil 14:51: 'All Malaysian enquiries goes to Zaid, everything else goes to Windhi'). Report-only: where store text names Zaid or the Malaysia team, and where the Malaysian WhatsApp number stands as plain text outside a link.",
+ "rules": [
+  {"id": "n27-zaid-before", "locale": "*", "types": ["page", "article", "product", "collection", "metafield"], "find": "(?i).{0,85}\\bzaid\\b", "put": "", "note": true},
+  {"id": "n27-zaid-after", "locale": "*", "types": ["page", "article", "product", "collection", "metafield"], "find": "(?i)\\bzaid\\b.{0,85}", "put": "", "note": true},
+  {"id": "n27-team-my", "locale": "*", "types": ["page", "article", "product", "collection", "metafield"], "find": "(?i).{0,60}(?:team in Malaysia|Malaysia team|equipo de Chemiseed en Malasia|equipo en Malasia|pasukan Chemiseed di Malaysia|pasukan di Malaysia|tim Chemiseed di Malaysia|tim di Malaysia|équipe en Malaisie|equipe na Malásia).{0,60}", "put": "", "note": true},
+  {"id": "n27-plain-my", "locale": "*", "types": ["page", "article", "product", "collection"], "find": ".{0,70}(?<![/=\\d])\\+?60[\\s-]*17[\\s-]*237[\\s-]*4058(?![^<]{0,40}</a>).{0,25}", "put": "", "note": true}
+ ]
+}
