@@ -1,0 +1,156 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "es",
+  "fr",
+  "id",
+  "ms",
+  "pt-BR",
+  "th"
+ ],
+ "status": "17 Dec 2026 (loose ends): 1) the Plantation Data card that push_shopify.py adds to the English tools page, in Malay, Indonesian and Spanish (missing there; Malay and Indonesian were marked outdated); 2) the Indonesian Malaysian-government page still said 'hubungi tim Malaysia kami', which cs-028 changed to 'contact Chemiseed' in the other languages; 3) a CEC claim for SoilBoost EA left in the potassium article (en, id, ms; September plan 7.3, as cs-020 did for the sibling article); 4) refresh, unchanged, of translations marked outdated only by en-only changes they did not need: erosion page es, fr, ms (mine-page link, cs-022; that page is en and id only), humic acid soil guide id, ms (CEC wording in the English structured data, cs-024; probes found no CEC wording in these), humic acid for plantations th (coconut-page link, cs-022; that page is English only). Dry run first.",
+ "rules": [
+  {
+   "id": "tools-card-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "tools"
+   ],
+   "find": "(\\s*</div>\\s*<div class=\"cht-help\">)",
+   "put": "\n    <div class=\"cht-card\">\n      <div class=\"cht-ico\"><svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 20V10\"></path><path d=\"M10 20V4\"></path><path d=\"M16 20v-7\"></path><path d=\"M22 20H2\"></path></svg></div>\n      <h2>Data Perladangan</h2>\n      <p>Angka terbuka bagi 144 negara tropika: keluasan tanaman, harga baja dan komoditi, hujan bulanan dan indeks kajian tanaman penutup bumi.</p>\n      <a class=\"cht-open\" href=\"/ms/pages/plantation-data\">Buka data</a>\n    </div>\\1"
+  },
+  {
+   "id": "tools-card-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "tools"
+   ],
+   "find": "(\\s*</div>\\s*<div class=\"cht-help\">)",
+   "put": "\n    <div class=\"cht-card\">\n      <div class=\"cht-ico\"><svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 20V10\"></path><path d=\"M10 20V4\"></path><path d=\"M16 20v-7\"></path><path d=\"M22 20H2\"></path></svg></div>\n      <h2>Data Perkebunan</h2>\n      <p>Angka terbuka untuk 144 negara tropis: luas tanaman, harga pupuk dan komoditas, curah hujan bulanan, dan indeks riset tanaman penutup tanah.</p>\n      <a class=\"cht-open\" href=\"/id/pages/plantation-data\">Buka data</a>\n    </div>\\1"
+  },
+  {
+   "id": "tools-card-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "tools"
+   ],
+   "find": "(\\s*</div>\\s*<div class=\"cht-help\">)",
+   "put": "\n    <div class=\"cht-card\">\n      <div class=\"cht-ico\"><svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 20V10\"></path><path d=\"M10 20V4\"></path><path d=\"M16 20v-7\"></path><path d=\"M22 20H2\"></path></svg></div>\n      <h2>Datos de plantaciones</h2>\n      <p>Cifras abiertas de 144 países tropicales: superficie de cultivo, precios de fertilizantes y materias primas, lluvia mensual y un índice de investigación sobre cultivos de cobertura.</p>\n      <a class=\"cht-open\" href=\"/es/pages/plantation-data\">Abrir los datos</a>\n    </div>\\1"
+  },
+  {
+   "id": "gov-id-team",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "government-cover-crop-supply-malaysia"
+   ],
+   "find": "(hubungi )tim (?:Chemiseed )?Malaysia(?: kami)?",
+   "put": "\\1Chemiseed"
+  },
+  {
+   "id": "gov-id-left",
+   "locale": "*",
+   "note": true,
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "government-cover-crop-supply-malaysia"
+   ],
+   "find": ".{0,60}\\b(?:tim|pasukan) (?:Chemiseed )?(?:di )?Malaysia.{0,40}"
+  },
+  {
+   "id": "cec-pot-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "potassium-deficiency-oil-palm-malaysia-yield-smallholder"
+   ],
+   "find": "(such as SoilBoost EA supports soil structure) and cation exchange capacity( as part of a balanced programme\\.)",
+   "put": "\\1\\2"
+  },
+  {
+   "id": "cec-pot-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "potassium-deficiency-oil-palm-malaysia-yield-smallholder"
+   ],
+   "find": "(seperti SoilBoost EA mendukung struktur tanah) dan kapasitas tukar kation( sebagai bagian dari program yang seimbang\\.)",
+   "put": "\\1\\2"
+  },
+  {
+   "id": "cec-pot-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "potassium-deficiency-oil-palm-malaysia-yield-smallholder"
+   ],
+   "find": "(seperti SoilBoost EA menyokong struktur tanah) dan kapasiti pertukaran kation( sebagai sebahagian daripada program seimbang\\.)",
+   "put": "\\1\\2"
+  },
+  {
+   "id": "cec-pot-left",
+   "locale": "*",
+   "note": true,
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "potassium-deficiency-oil-palm-malaysia-yield-smallholder"
+   ],
+   "find": ".{0,80}SoilBoost EA[^.<]{0,80}(?:cation exchange|tukar kation|pertukaran kation|intercambio cati|\\bCEC\\b|\\bKTK\\b|\\bKPK\\b|\\bCIC\\b).{0,40}"
+  }
+ ],
+ "refresh": [
+  {
+   "type": "page",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "locale": "es"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "locale": "fr"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "locale": "ms"
+  },
+  {
+   "type": "page",
+   "handle": "humic-acid-for-soil-guide",
+   "locale": "id"
+  },
+  {
+   "type": "page",
+   "handle": "humic-acid-for-soil-guide",
+   "locale": "ms"
+  },
+  {
+   "type": "page",
+   "handle": "humic-acid-for-plantations",
+   "locale": "th"
+  }
+ ]
+}

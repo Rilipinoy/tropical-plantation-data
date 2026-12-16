@@ -1,6 +1,6 @@
 {
  "store": "chemiseed",
- "active": true,
+ "active": false,
  "apply": false,
  "languages": [
   "es",
@@ -10,7 +10,7 @@
   "pt-BR",
   "th"
  ],
- "status": "17 Dec 2026: report-only re-run of the cs-024 CEC probes (co-occurrence of humic or SoilBoost words with cation exchange wording, and raise/improve verbs before it), every language, to see what is left today. Changes nothing.",
+ "status": "17 Dec 2026: report-only re-run of the cs-024 CEC probes (co-occurrence of humic or SoilBoost words with cation exchange wording, and raise/improve verbs before it), every language, to see what is left today. Changes nothing. Done 17 Dec 00:33 MYT, switched off.",
  "rules": [
   {
    "id": "n35-cooc-en",

@@ -1,0 +1,49 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "fil",
+  "es",
+  "id"
+ ],
+ "status": "17 Dec 2026 (loose ends): the Plantation Data card that push_shopify.py adds to the English tools page, in Filipino, Spanish and Indonesian (missing there; all three marked outdated). Dry run first.",
+ "rules": [
+  {
+   "id": "tools-card-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "tools"
+   ],
+   "find": "(\\s*</div>\\s*<div class=\"cht-help\">)",
+   "put": "\n    <div class=\"cht-card\">\n      <div class=\"cht-ico\"><svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 20V10\"></path><path d=\"M10 20V4\"></path><path d=\"M16 20v-7\"></path><path d=\"M22 20H2\"></path></svg></div>\n      <h2>Datos ng Plantasyon</h2>\n      <p>Bukas na datos para sa 144 na bansang tropikal: lawak ng pananim, presyo ng pataba at mga kalakal, buwanang ulan, at isang index ng pananaliksik sa mga cover crop.</p>\n      <a class=\"cht-open\" href=\"/fil/pages/plantation-data\">Buksan ang datos</a>\n    </div>\\1"
+  },
+  {
+   "id": "tools-card-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "tools"
+   ],
+   "find": "(\\s*</div>\\s*<div class=\"cht-help\">)",
+   "put": "\n    <div class=\"cht-card\">\n      <div class=\"cht-ico\"><svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 20V10\"></path><path d=\"M10 20V4\"></path><path d=\"M16 20v-7\"></path><path d=\"M22 20H2\"></path></svg></div>\n      <h2>Datos de plantaciones</h2>\n      <p>Cifras abiertas de 144 países tropicales: superficie de cultivo, precios de fertilizantes y materias primas, lluvia mensual y un índice de investigación sobre cultivos de cobertura.</p>\n      <a class=\"cht-open\" href=\"/es/pages/plantation-data\">Abrir los datos</a>\n    </div>\\1"
+  },
+  {
+   "id": "tools-card-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "tools"
+   ],
+   "find": "(\\s*</div>\\s*<div class=\"cht-help\">)",
+   "put": "\n    <div class=\"cht-card\">\n      <div class=\"cht-ico\"><svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 20V10\"></path><path d=\"M10 20V4\"></path><path d=\"M16 20v-7\"></path><path d=\"M22 20H2\"></path></svg></div>\n      <h2>Data Perkebunan</h2>\n      <p>Angka terbuka untuk 144 negara tropis: luas tanaman, harga pupuk dan komoditas, curah hujan bulanan, dan indeks riset tanaman penutup tanah.</p>\n      <a class=\"cht-open\" href=\"/id/pages/plantation-data\">Buka data</a>\n    </div>\\1"
+  }
+ ]
+}
