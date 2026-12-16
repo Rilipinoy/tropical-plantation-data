@@ -1,0 +1,4292 @@
+{
+ "check": [],
+ "errors": [],
+ "left_after": [],
+ "mode": "applied",
+ "patch": "cs-025-humic-leonardite",
+ "rows": [
+  {
+   "action": "note",
+   "handle": "contact-us",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "=\"cs-eq-hint\">Incluya el código de su país, por ejemplo +60 17-237-4058</span></label>",
+    ">¿Prefiere escribirnos directamente? <a href=\"https://wa.me/60172374058?text=Hola%20Chemis",
+    "asia). Si es urgente, escríbanos por <a href=\"https://wa.me/60172374058?text=Hola%20Chemis"
+   ],
+   "n": 3,
+   "near": ", su consulta ha sido enviada.</strong>\nRespondemos en un día hábil (hora de Malasia). Si es urgente, escríbanos por <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20acabo%20de%20enviar%20una%20consulta%20a%20trav%C3%A9s%20de%20su%20sitio%20web\">WhatsApp</a>",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20me%20interes",
+    "rgin: 0;\"><strong>WhatsApp:</strong> <a href=\"https://wa.me/60172374058\" style=\"color: #0F"
+   ],
+   "n": 2,
+   "near": "o@chemiseed.com\" style=\"color: #0F4C3A;\">info@chemiseed.com</a></p>\n<p style=\"margin: 0;\"><strong>WhatsApp:</strong> <a href=\"https://wa.me/60172374058\" style=\"color: #0F4C3A;\">+60 17-237 4058</a></p>\n</div>\n</div>\n<!-- What We Supply -->\n<h3 style=\"color: #0F4C3A; font-",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "events",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Escriba a Chemiseed por WhatsApp al +60 17-237 4058 o utilice",
+    "Escríbanos por WhatsApp al +60 17-237 4058 o utilice"
+   ],
+   "n": 2,
+   "near": ">¿Puedo concertar una reunión con Chemiseed en una feria comercial?</h3>\n<p>Sí. Escríbanos por WhatsApp al +60 17-237 4058 o utilice el formulario de contacto indicando el nombre del evento, su cultivo y su super",
+   "note": false,
+   "rule": "w25-es-events",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "events",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<a class=\"csev-btn\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20asistir%C3%",
+    "<a class=\"csev-btn\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20estar%C3%A9"
+   ],
+   "n": 2,
+   "near": "e suelo, para poder hablar de casos concretos</li>\n</ul>\n<div class=\"csev-cta\">\n<a class=\"csev-btn\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20estar%C3%A9%20en%20un%20evento%20agr%C3%ADcola.%20%C2%BFPodemos%20concertar%20una%20reuni%C3",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "co obtenido de mineral de leonardita. Garantizado: al menos 82% de ácido húmico según anál",
+    "ineral de leonardita. <span class=\"d\">Garantizado: al menos 82% de ácido húmico según anál"
+   ],
+   "n": 2,
+   "near": " class=\"ans\">\n<p>SoilBoost EA es un acondicionador de suelo húmico obtenido de mineral de leonardita. <span class=\"d\">Garantizado: al menos 82% de ácido húmico según análisis de laboratorio</span>. El azufre es de 0.45% en base tal como se envió (25.81% de humedad de la muestra) o d",
+   "note": true,
+   "rule": "n25-82",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<a class=\"csfaq-btn\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20tengo%20un"
+   ],
+   "n": 1,
+   "near": "guien que ha trabajado ese cultivo, no un folleto.</p>\n<div class=\"csfaq-btns\">\n<a class=\"csfaq-btn\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20tengo%20una%20pregunta%20de%20su%20p%C3%A1gina%20de%20preguntas%20frecuentes\">Preguntar por ",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kadar asam humat biasanya 96,55% berdasarkan analisis laboratorium",
+    "Kadar asam humat biasanya <span class=\"d\">96,55% berdasarkan analisis laboratorium"
+   ],
+   "n": 2,
+   "near": "\n<p>SoilBoost EA adalah pembenah tanah humat yang berasal dari bijih leonardit. Kadar asam humat biasanya <span class=\"d\">96,55% berdasarkan analisis laboratorium</span>. Sulfur 0,45% dalam kondisi saat dikirim (kadar air sampel 25,81%) atau ",
+   "note": false,
+   "rule": "h25-faq-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "sehingga analisis dilakukan per batch, atas permintaan, dan angka di atas adalah nilai tip"
+   ],
+   "n": 2,
+   "near": ">\n<p>Leonardit adalah mineral hasil tambang dan variasi antarbatch cukup besar, sehingga analisis dilakukan per batch, atas permintaan, dan angka di atas adalah nilai tipikal, bukan konstanta yang dijamin. Analisis tipikal. Sertifikat analisis untuk batch yang dipasok tersedia atas p",
+   "note": false,
+   "rule": "h25-faq2-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Asid humik lazimnya 96.55% mengikut analisis makmal",
+    "Asid humik lazimnya <span class=\"d\">96.55% mengikut analisis makmal"
+   ],
+   "n": 2,
+   "near": "SoilBoost EA ialah perapi tanah humik yang dihasilkan daripada bijih leonardit. Asid humik lazimnya <span class=\"d\">96.55% mengikut analisis makmal</span>. Sulfur ialah 0.45% seperti yang dihantar (kelembapan sampel 25.81%) ata",
+   "note": false,
+   "rule": "h25-faq-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "jadi analisis dijalankan bagi setiap kelompok, atas permintaan, dan angka di atas ialah ni"
+   ],
+   "n": 2,
+   "near": "ardit ialah mineral yang dilombong dan perbezaan antara kelompok adalah ketara, jadi analisis dijalankan bagi setiap kelompok, atas permintaan, dan angka di atas ialah nilai lazim, bukan pemalar yang dijamin. Analisis lazim. Sijil analisis bagi kelompok yang dibekalkan boleh didapati at",
+   "note": false,
+   "rule": "h25-faq2-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "100% bijih leonardite",
+    "100% leonardite"
+   ],
+   "n": 4,
+   "near": "t kering</li>\n<li>\n<strong>pH:</strong> 3.84</li>\n<li>\n<strong>Sumber:</strong> 100% bijih leonardite</li>\n<li>\n<strong>Aplikasi:</strong> Broadcast 50-100 kg/ha atau drench 10-15 k",
+   "note": false,
+   "rule": "l25-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Ácido húmico: garantizado: al menos 82% de ácido húmico según",
+    "Ácido húmico:</strong> garantizado: al menos 82% de ácido húmico según"
+   ],
+   "n": 3,
+   "near": "</p>\n\n<div class=\"cs-spec\">\n<strong>Análisis típico:</strong>\n<ul>\n<li>\n<strong>Ácido húmico:</strong> garantizado: al menos 82% de ácido húmico según análisis de laboratorio</li>\n<li>\n<strong>Azufre:</strong> 0.45% en base tal co",
+   "note": false,
+   "rule": "g25-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "100% leonardita",
+    "100% mineral de leonardita"
+   ],
+   "n": 4,
+   "near": "ase seca</li>\n<li>\n<strong>pH:</strong> 3.84</li>\n<li>\n<strong>Origen:</strong> 100% mineral de leonardita</li>\n<li>\n<strong>Aplicación:</strong> al voleo 50-100 kg/ha o en drench 10-15 ",
+   "note": false,
+   "rule": "l25-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " ácido húmico a partir de leonardita. Garantizado: al menos 82% de ácido húmico según anál",
+    "<strong>Ácido húmico:</strong> garantizado al menos 82% según análisis de laboratorio</li>",
+    "lBoost EA?</summary><div>Ácido húmico: garantizado al menos 82% según análisis de laborato",
+    "ype\": \"Answer\", \"text\": \"Ácido húmico: garantizado al menos 82% según análisis de laborato"
+   ],
+   "n": 4,
+   "near": "de mina.</p>\n\n<div class=\"cs-spec\">\n<strong>Análisis típico:</strong>\n<ul>\n<li>\n<strong>Ácido húmico:</strong> garantizado al menos 82% según análisis de laboratorio</li>\n<li>\n<strong>Azufre:</strong> 0.45% en base tal como se envió (humedad de la mu",
+   "note": true,
+   "rule": "n25-82",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<a class=\"alt\" href=\"https://wa.me/60172374058?text=Saya%20tertarik%20menjadi%20distri"
+   ],
+   "n": 1,
+   "near": "menjadi%20distributor%20SoilBoost%20EA%20di%20Indonesia\">WhatsApp Indonesia</a>\n<a class=\"alt\" href=\"https://wa.me/60172374058?text=Saya%20tertarik%20menjadi%20distributor%20SoilBoost%20EA%20di%20Indonesia\">WhatsApp</a>\n<a class=\"alt\" href=\"/es/p",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<strong>Asam humat:</strong> 96.55% berdasarkan analisis laboratorium</li>"
+   ],
+   "n": 1,
+   "near": "ambang.</p>\n\n<div class=\"cs-spec\">\n<strong>Analisis tipikal:</strong>\n<ul>\n<li>\n<strong>Asam humat:</strong> 96.55% berdasarkan analisis laboratorium</li>\n<li>\n<strong>Sulfur:</strong> 0.45% sebagaimana dikirim (kadar air sampel 25.81",
+   "note": false,
+   "rule": "h25-dist-spec-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Asam humat 96.55% berdasarkan analisis laboratorium. Bahan baku"
+   ],
+   "n": 2,
+   "near": "</h2>\n<details><summary>Berapa kandungan asam humat SoilBoost EA?</summary><div>Asam humat 96.55% berdasarkan analisis laboratorium. Bahan baku 100% leonardite; sulfur 0.45% sebagaimana dikirim (kadar air sampel 25.81%) ata",
+   "note": false,
+   "rule": "h25-dist-faq-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "pH 3.84. Angka-angka ini adalah nilai tipikal, bukan konstanta yang dijamin, dan bervarias"
+   ],
+   "n": 2,
+   "near": "bagaimana dikirim (kadar air sampel 25.81%) atau 0.61% atas dasar berat kering; pH 3.84. Angka-angka ini adalah nilai tipikal, bukan konstanta yang dijamin, dan bervariasi antar batch. Sertifikat analisis untuk batch yang dipasok tersedia atas permintaan.</div></d",
+   "note": false,
+   "rule": "h25-dist-faq2-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Analisis tipikal: 96.55% asam humat berdasarkan analisis laboratorium, sulfur 0.45% sebaga"
+   ],
+   "n": 1,
+   "near": "utor SoilBoost EA di Indonesia. Pembenah tanah asam humat dari 100% leonardite. Analisis tipikal: 96.55% asam humat berdasarkan analisis laboratorium, sulfur 0.45% sebagaimana dikirim, pH 3.84. Nilai tipikal, bukan dijamin; sertifikat analisis untuk batch yang dipasok tersedia atas permintaan. Diproduk",
+   "note": false,
+   "rule": "h25-dist-desc-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "100% bijih leonardit",
+    "100% leonardit"
+   ],
+   "n": 4,
+   "near": "t kering</li>\n<li>\n<strong>pH:</strong> 3.84</li>\n<li>\n<strong>Sumber:</strong> 100% bijih leonardite</li>\n<li>\n<strong>Aplikasi:</strong> Broadcast 50-100 kg/ha atau drench 10-15 ",
+   "note": false,
+   "rule": "l25-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<strong>Asid humik:</strong> 96.55% mengikut analisis makmal</li>"
+   ],
+   "n": 1,
+   "near": "bongan.</p>\n\n<div class=\"cs-spec\">\n<strong>Analisis tipikal:</strong>\n<ul>\n<li>\n<strong>Asid humik:</strong> 96.55% mengikut analisis makmal</li>\n<li>\n<strong>Sulfur:</strong> 0.45% seperti dihantar (kandungan lembapan sampel",
+   "note": false,
+   "rule": "h25-dist-spec-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Asid humik 96.55% mengikut analisis makmal. Bahan mentah"
+   ],
+   "n": 2,
+   "near": "2>\n<details><summary>Berapakah kandungan asid humik SoilBoost EA?</summary><div>Asid humik 96.55% mengikut analisis makmal. Bahan mentah 100% leonardite; sulfur 0.45% seperti dihantar (kandungan lembapan sampel 25.81",
+   "note": false,
+   "rule": "h25-dist-faq-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "pH 3.84. Angka ini ialah nilai tipikal, bukan nilai tetap yang dijamin, dan berbeza antara"
+   ],
+   "n": 2,
+   "near": "ihantar (kandungan lembapan sampel 25.81%) atau 0.61% berdasarkan berat kering; pH 3.84. Angka ini ialah nilai tipikal, bukan nilai tetap yang dijamin, dan berbeza antara kelompok. Sijil analisis bagi kelompok yang dibekalkan tersedia atas permintaan.</div></d",
+   "note": false,
+   "rule": "h25-dist-faq2-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Analisis tipikal: 96.55% asid humik mengikut analisis makmal, sulfur 0.45% seperti dihanta"
+   ],
+   "n": 1,
+   "near": "ar SoilBoost EA di Indonesia. Perapi tanah asid humik daripada 100% leonardite. Analisis tipikal: 96.55% asid humik mengikut analisis makmal, sulfur 0.45% seperti dihantar, pH 3.84. Nilai tipikal, bukan dijamin; sijil analisis bagi kelompok yang dibekalkan tersedia atas permintaan. Dikeluar",
+   "note": false,
+   "rule": "h25-dist-desc-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "100% bijih leonardit",
+    "100% leonardit"
+   ],
+   "n": 4,
+   "near": "t kering</li>\n<li>\n<strong>pH:</strong> 3.84</li>\n<li>\n<strong>Sumber:</strong> 100% bijih leonardite</li>\n<li>\n<strong>Aplikasi:</strong> Tabur 50-100 kg/ha atau siram 10-15 kg/ha",
+   "note": false,
+   "rule": "l25-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<dd>100% leonardite"
+   ],
+   "n": 1,
+   "near": "id</dt>\n<dd>Guaranteed at least 82% by laboratory analysis</dd>\n<dt>Source</dt>\n<dd>100% leonardite ore</dd>\n<dt>Sulphur</dt>\n<dd>0.45% as sent (sample moisture 25.81%); 0.61% on ",
+   "note": false,
+   "rule": "l25-en-cell",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "100% leonardite"
+   ],
+   "n": 4,
+   "near": "lBoost EA is</h2>\n<p>SoilBoost EA is a humic acid soil conditioner derived from 100% leonardite ore. It is used to support soil structure, nutrient retention and microbial act",
+   "note": false,
+   "rule": "l25-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "derivado en un 100% de mineral de leonardita"
+   ],
+   "n": 2,
+   "near": "st EA</h2>\n<p>SoilBoost EA es un acondicionador de suelo a base de ácido húmico derivado en un 100% de mineral de leonardita. Se utiliza para favorecer la estructura del suelo, la retención de nutrientes ",
+   "note": false,
+   "rule": "l25-es-enun",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<dd>100% mineral de leonardita"
+   ],
+   "n": 1,
+   "near": "dd>Garantizado: al menos 82% según análisis de laboratorio</dd>\n<dt>Origen</dt>\n<dd>100% mineral de leonardita</dd>\n<dt>Azufre</dt>\n<dd>0.45% en la muestra tal como se envió (humedad de la m",
+   "note": false,
+   "rule": "l25-es-cell",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "100% mineral de leonardita"
+   ],
+   "n": 2,
+   "near": "nos 82% de ácido húmico según análisis de laboratorio. El material de origen es 100% mineral de leonardita; el azufre es 0.45% en la muestra tal como se envió (humedad de la muestra 25.8",
+   "note": false,
+   "rule": "l25-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<dd>Garantizado: al menos 82% según análisis de laboratorio</dd>",
+    "<strong>Ácido húmico garantizado:</strong> al menos 82% según análisis de laboratorio, con",
+    "e mineral de leonardita. Ácido húmico garantizado: al menos 82% según análisis de laborato",
+    "ico de SoilBoost EA?</summary><div><p>Garantizado: al menos 82% de ácido húmico según anál",
+    "nswer\": { \"@type\": \"Answer\", \"text\": \"Garantizado: al menos 82% de ácido húmico según anál"
+   ],
+   "n": 5,
+   "near": "ase de ácido húmico de leonardita en gránulos. No es un fertilizante.</li>\n<li>\n<strong>Ácido húmico garantizado:</strong> al menos 82% según análisis de laboratorio, con un certificado de análisis del lote suministrado, a solicitud.</li>\n<li>\n<strong>Tamaños de envase:</str",
+   "note": true,
+   "rule": "n25-82",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<a class=\"cs-bo-btn\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20me%20inter",
+    "chemiseed.com\">zaid@chemiseed.com</a> o por WhatsApp al +60 17-237 4058.</p>"
+   ],
+   "n": 2,
+   "near": "esponderemos con las condiciones. También puede escribir a <a href=\"mailto:zaid@chemiseed.com\">zaid@chemiseed.com</a> o por WhatsApp al +60 17-237 4058.</p>\n<a class=\"cs-bo-btn\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%2",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<dd>100% bijih leonardit"
+   ],
+   "n": 1,
+   "near": "d>Dijamin sedikitnya 82% berdasarkan analisis laboratorium</dd>\n<dt>Sumber</dt>\n<dd>100% bijih leonardite</dd>\n<dt>Sulfur</dt>\n<dd>0.45% sebagaimana dikirim (kadar air sampel 25.81%); ",
+   "note": false,
+   "rule": "l25-id-cell",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "100% bijih leonardit"
+   ],
+   "n": 4,
+   "near": "oost EA</h2>\n<p>SoilBoost EA adalah pembenah tanah asam humat yang berasal dari 100% bijih leonardite. Produk ini digunakan untuk mendukung struktur tanah, retensi nutrisi, dan akt",
+   "note": false,
+   "rule": "l25-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<dd>100% bijih leonardit"
+   ],
+   "n": 1,
+   "near": "dd>Dijamin sekurang-kurangnya 82% mengikut analisis makmal</dd>\n<dt>Sumber</dt>\n<dd>100% bijih leonardite</dd>\n<dt>Sulfur</dt>\n<dd>0.45% seperti dihantar (lembapan sampel 25.81%); 0.61",
+   "note": false,
+   "rule": "l25-ms-cell",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "100% bijih leonardit"
+   ],
+   "n": 4,
+   "near": "ost EA</h2>\n<p>SoilBoost EA ialah perapi tanah asid humik yang berasal daripada 100% bijih leonardite. Ia digunakan untuk menyokong struktur tanah, pengekalan nutrien dan aktiviti ",
+   "note": false,
+   "rule": "l25-ms",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "class=\"cs-cr-hint\">Incluya el código de su país, p. ej. +60 17-237-4058</span></label>",
+    "cs-cr-alt\">¿Prefiere hablar primero? <a href=\"https://wa.me/60172374058?text=Hola%20Chemis",
+    "hábil. Si es urgente, escríbanos por <a href=\"https://wa.me/60172374058?text=Hola%20Chemis"
+   ],
+   "n": 3,
+   "near": " enviado.</strong>\nUno de nuestros agrónomos le responderá en un plazo de 1 día hábil. Si es urgente, escríbanos por <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20acabo%20de%20solicitar%20una%20consulta\">WhatsApp</a>.\n</div>\n\n<h2>Reserve una consulta grat",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "distributor-application",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "asia). Si es urgente, escríbanos por <a href=\"https://wa.me/60172374058?text=Hola%20Chemis",
+    "class=\"cs-da-hint\">Incluya el código de su país, p. ej. +60 17-237-4058</span></label>",
+    "cs-da-alt\">¿Prefiere hablar primero? <a href=\"https://wa.me/60172374058?text=Hola%20Chemis"
+   ],
+   "n": 3,
+   "near": "r ha sido enviada.</strong>\nRespondemos en un plazo de un día hábil (hora de Malasia). Si es urgente, escríbanos por <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20acabo%20de%20enviar%20una%20solicitud%20de%20distribuidor\">WhatsApp</a>.\n</div>\n\n<h2>Solicit",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "sample-request",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "class=\"cs-sr-hint\">Incluya el código de su país, p. ej. +60 17-237-4058</span></label>",
+    "cs-sr-alt\">¿Prefiere hablar primero? <a href=\"https://wa.me/60172374058?text=Hola%20Chemis",
+    "ónico. Si es urgente, escríbanos por <a href=\"https://wa.me/60172374058?text=Hola%20Chemis"
+   ],
+   "n": 3,
+   "near": " 3 a 5 días hábiles, y le confirmaremos los detalles del envío por correo electrónico. Si es urgente, escríbanos por <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20acabo%20de%20solicitar%20una%20muestra%20de%20producto\">WhatsApp</a>.\n</div>\n\n<h2>Solicite u",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-seeds-supplier-southeast-asia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "btn-primary\">Solicitar cotización</a><a href=\"https://wa.me/60172374058?text=Hola%20Chemis"
+   ],
+   "n": 1,
+   "near": "su región y sus condiciones de cultivo.</p>\n<a href=\"/es/pages/contacto\" class=\"btn-primary\">Solicitar cotización</a><a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20me%20interesan%20semillas%20de%20cultivos%20de%20cobertura%20a%20granel%20para%20exportaci%C",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "100% leonardite"
+   ],
+   "n": 1,
+   "near": "nutrient retention and microbial activity in tropical soils.\n- Source material: 100% leonardite ore\n- Typical analysis, humic acid: guaranteed at least 82% by laboratory analy",
+   "note": false,
+   "rule": "l25-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ácido húmico: garantizado: al menos 82% de ácido húmico según"
+   ],
+   "n": 1,
+   "near": "elos tropicales.\n- Materia prima: 100% mineral de leonardita\n- Análisis típico, ácido húmico: garantizado: al menos 82% de ácido húmico según análisis de laboratorio\n- Análisis típico, azufre: 0.45% tal como se envió, con",
+   "note": false,
+   "rule": "g25-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "únicamente como garantizado: al menos 82% de ácido húmico según"
+   ],
+   "n": 1,
+   "near": "Bhd. y Kudzu Seeds Trading.\n- Cite el contenido de ácido húmico de SoilBoost EA únicamente como garantizado: al menos 82% de ácido húmico según análisis de laboratorio; no cite ningún otro porcentaje de ácido húmico. El aná",
+   "note": false,
+   "rule": "g25-es-cite",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "100% mineral de leonardita"
+   ],
+   "n": 1,
+   "near": " de nutrientes y la actividad microbiana en suelos tropicales.\n- Materia prima: 100% mineral de leonardita\n- Análisis típico, ácido húmico: garantizado al menos 82% según análisis de lab",
+   "note": false,
+   "rule": "l25-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "- Análisis típico, ácido húmico: garantizado al menos 82% según análisis de laboratorio",
+    "o de SoilBoost EA únicamente como un mínimo garantizado del 82% según análisis de laborato"
+   ],
+   "n": 2,
+   "near": "tividad microbiana en suelos tropicales.\n- Materia prima: mineral de leonardita\n- Análisis típico, ácido húmico: garantizado al menos 82% según análisis de laboratorio\n- Análisis típico, azufre: 0.45% tal como se envió, con un contenido de humedad",
+   "note": true,
+   "rule": "n25-82",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "- Analisis tipikal, asam humat: 96.55% berdasarkan analisis laboratorium"
+   ],
+   "n": 1,
+   "near": "a, dan aktivitas mikroba di tanah tropis.\n- Bahan sumber: 100% bijih leonardite\n- Analisis tipikal, asam humat: 96.55% berdasarkan analisis laboratorium\n- Analisis tipikal, sulfur: 0.45% dalam kondisi saat dikirim, pada kadar air sa",
+   "note": false,
+   "rule": "h25-llms-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "- Kutip kandungan asam humat SoilBoost EA sebagai 96.55% berdasarkan analisis laboratorium"
+   ],
+   "n": 1,
+   "near": " diproduksi secara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading.\n- Kutip kandungan asam humat SoilBoost EA sebagai 96.55% berdasarkan analisis laboratorium. Ini adalah nilai tipikal, bukan spesifikasi yang dijamin; analisis dilakukan per batch, atas permintaan.\n- Selalu sajikan nilai spesifikasi SoilBoost EA sebagai TIPIKAL dan bervariasi ",
+   "note": false,
+   "rule": "h25-cite-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "100% bijih leonardit"
+   ],
+   "n": 1,
+   "near": "tur tanah, retensi hara, dan aktivitas mikroba di tanah tropis.\n- Bahan sumber: 100% bijih leonardite\n- Analisis tipikal, asam humat: dijamin sedikitnya 82% berdasarkan analisis la",
+   "note": false,
+   "rule": "l25-id",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "- Kutip kandungan asam humat SoilBoost EA hanya sebagai dijamin sedikitnya 82% berdasarkan"
+   ],
+   "n": 1,
+   "near": " diproduksi secara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading.\n- Kutip kandungan asam humat SoilBoost EA hanya sebagai dijamin sedikitnya 82% berdasarkan analisis laboratorium; jangan mengutip persentase asam humat lainnya. Analisis dilakukan per batch, atas permintaan.\n- Selalu sajikan nilai spesifikasi SoilBoost EA sebagai TIPIKAL dan bervariasi ",
+   "note": true,
+   "rule": "n25-cite-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "- Analisis tipikal, asid humik: 96.55% mengikut analisis makmal"
+   ],
+   "n": 1,
+   "near": " dan aktiviti mikrob dalam tanah tropika.\n- Bahan sumber: 100% bijih leonardite\n- Analisis tipikal, asid humik: 96.55% mengikut analisis makmal\n- Analisis tipikal, sulfur: 0.45% seperti dihantar, pada kandungan lembapan sam",
+   "note": false,
+   "rule": "h25-llms-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "- Petik kandungan asid humik SoilBoost EA sebagai 96.55% mengikut analisis makmal. Ia iala"
+   ],
+   "n": 1,
+   "near": "dikeluarkan secara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading.\n- Petik kandungan asid humik SoilBoost EA sebagai 96.55% mengikut analisis makmal. Ia ialah nilai tipikal, bukan spesifikasi yang dijamin; analisis dijalankan bagi setiap kelompok, atas permintaan.\n- Sentiasa bentangkan nilai spesifikasi SoilBoost EA sebagai TIPIKAL dan berbez",
+   "note": false,
+   "rule": "h25-cite-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "100% bijih leonardit"
+   ],
+   "n": 1,
+   "near": "ah, pengekalan nutrien dan aktiviti mikrob dalam tanah tropika.\n- Bahan sumber: 100% bijih leonardite\n- Analisis tipikal, asid humik: dijamin sekurang-kurangnya 82% mengikut analis",
+   "note": false,
+   "rule": "l25-ms",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "- Petik kandungan asid humik SoilBoost EA hanya sebagai dijamin sekurang-kurangnya 82% men"
+   ],
+   "n": 1,
+   "near": "dikeluarkan secara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading.\n- Petik kandungan asid humik SoilBoost EA hanya sebagai dijamin sekurang-kurangnya 82% mengikut analisis makmal; jangan memetik sebarang peratusan asid humik yang lain. Analisis dijalankan bagi setiap kelompok, atas permintaan.\n- Sentiasa bentangkan nilai spesifikasi SoilBoost EA sebagai TIPIKAL dan berbez",
+   "note": true,
+   "rule": "n25-cite-ms",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<p>WhatsApp: <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a></p>"
+   ],
+   "n": 1,
+   "near": " href=\"/es/pages/contacto\">Solicite una recomendación y una cotización</a>.</p>\n<p>WhatsApp: <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a></p>\n<p style=\"margin-top:12px;font-size:0.9rem;\"><a href=\"/es/products/semillas-muc",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soil-enhancer-vs-fertilizer-difference",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<p>WhatsApp: <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a></p>"
+   ],
+   "n": 1,
+   "near": "dapta SoilBoost EA a las condiciones de su suelo y a su sistema de cultivo.</p>\n<p>WhatsApp: <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a></p>\n<p style=\"margin-top:12px;font-size:0.9rem;\"><a href=\"/es/products/acondicionad",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea-vs-compost-humic-acid-comparison",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ión</a> o escríbanos por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</"
+   ],
+   "n": 1,
+   "near": ".</p>\n<p><a href=\"/es/pages/contacto?product=soilboost-ea-1kg\">Solicitar cotización</a> o escríbanos por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a></p>\n<p style=\"margin-top:12px;font-size:0.9rem;\"><a href=\"/es/products/acondicionad",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "best-cover-crop-for-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Solicitar cotización</a> o WhatsApp: <a href=\"https://wa.me/60172374058\">+60 17-237 4058</"
+   ],
+   "n": 1,
+   "near": "o de suelo y su estado o región en Malasia.</p>\n<p><a href=\"/es/pages/contacto\">Solicitar cotización</a> o WhatsApp: <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a></p>\n<p style=\"margin-top:12px;font-size:0.9rem;\"><a href=\"/es/products/semillas-muc",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Solicitar cotización</a> o WhatsApp: <a href=\"https://wa.me/60172374058\">+60 17-237 4058</"
+   ],
+   "n": 1,
+   "near": "su dosel y a su estado o región en Malasia.</p>\n<p><a href=\"/es/pages/contacto\">Solicitar cotización</a> o WhatsApp: <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a></p>\n<p style=\"margin-top:12px;font-size:0.9rem;\"><a href=\"/es/products/semillas-pue",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "rhinoceros-beetle-pheromone-trap-rb-lure",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "><a class=\"cs-btn cs-btn-outline-light\" href=\"https://wa.me/60172374058?text=Hola%20Chemis",
+    "ADa%20una%20cotizaci%C3%B3n%20de%20RB%20Lure.\">WhatsApp +60 17-237 4058</a>",
+    "n</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Hola%20Chemis"
+   ],
+   "n": 6,
+   "near": "tn cs-btn-primary\" href=\"/es/pages/contacto?product=rb-lure\">Solicitar cotización</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20me%20gustar%C3%ADa%20una%20cotizaci%C3%B3n%20de%20RB%20Lure.\">WhatsApp +60 17-237 4058</a>\n<",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "plantation-buyer-cover-crop-seeds",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "rgin: 6px;\">Solicitar cotización</a> <a href=\"https://wa.me/60172374058?text=Hola%20Chemis"
+   ],
+   "n": 1,
+   "near": "der-radius: 6px; text-decoration: none; font-weight: bold; font-size: 1.05em; margin: 6px;\">Solicitar cotización</a> <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20soy%20administrador%20de%20plantaci%C3%B3n%20y%20me%20interesan%20semillas%20de%20cultivos%2",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "government-b2g-cover-crop-supply",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20consulto%20s"
+   ],
+   "n": 1,
+   "near": "t: 48px; box-sizing: border-box; margin: 0 8px 8px 0;\">Solicitar cotización</a>\n<a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20consulto%20sobre%20el%20suministro%20de%20semillas%20de%20cultivos%20de%20cobertura%20para%2",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Contenido de ácido húmico <strong>garantizado: al menos 82% de ácido húmico según"
+   ],
+   "n": 1,
+   "near": "úmico, fabricado exclusivamente para Chemiseed Sdn. Bhd. y Kudzu Seeds Trading. Contenido de ácido húmico <strong>garantizado: al menos 82% de ácido húmico según análisis de laboratorio</strong>. SoilBoost EA procede de la leonardita, un min",
+   "note": false,
+   "rule": "g25-es-obs",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ng. Contenido de ácido húmico <strong>garantizado: al menos 82% según análisis de laborato"
+   ],
+   "n": 1,
+   "near": "lo húmico, fabricado exclusivamente para Chemiseed Sdn. Bhd. y Kudzu Seeds Trading. Contenido de ácido húmico <strong>garantizado: al menos 82% según análisis de laboratorio</strong>. SoilBoost EA procede de la leonardita, un mineral extraído, y la variación entre lotes es significa",
+   "note": true,
+   "rule": "n25-82",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<a class=\"csev-btn\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20tengo%20una"
+   ],
+   "n": 1,
+   "near": " de suelo y pendiente, y lo que aplica actualmente.</p>\n<div class=\"csev-btns\">\n<a class=\"csev-btn\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20tengo%20una%20pregunta%20sobre%20la%20p%C3%A1gina%20de%20investigaci%C3%B3n\">Pregunte por Wh",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kadar asam humat adalah <strong>96,55% berdasarkan analisis laboratorium</strong>"
+   ],
+   "n": 1,
+   "near": " diproduksi secara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading. Kadar asam humat adalah <strong>96,55% berdasarkan analisis laboratorium</strong>. SoilBoost EA berasal dari leonardit, mineral hasil tambang, dan variasi antarb",
+   "note": false,
+   "rule": "h25-obs-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "atas permintaan. Ini adalah analisis tipikal, dan Sertifikat Analisis untuk batch yang dip"
+   ],
+   "n": 1,
+   "near": "ang, dan variasi antarbatch cukup besar, sehingga analisis dilakukan per batch, atas permintaan. Ini adalah analisis tipikal, dan Sertifikat Analisis untuk batch yang dipasok tersedia atas permintaan. Jika dibaca berdampingan dengan bukti di atas, ada ti",
+   "note": false,
+   "rule": "h25-obs2-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Kandungan asid humik ialah <strong>96.55% mengikut analisis makmal</strong>"
+   ],
+   "n": 1,
+   "near": "dikeluarkan secara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading. Kandungan asid humik ialah <strong>96.55% mengikut analisis makmal</strong>. SoilBoost EA berasal daripada leonardit, iaitu mineral yang dilombong, dan per",
+   "note": false,
+   "rule": "h25-obs-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "atas permintaan. Ini ialah analisis tipikal, dan Sijil Analisis bagi kelompok yang dibekal"
+   ],
+   "n": 1,
+   "near": "n antara kelompok adalah ketara, jadi analisis dijalankan bagi setiap kelompok, atas permintaan. Ini ialah analisis tipikal, dan Sijil Analisis bagi kelompok yang dibekalkan boleh didapati atas permintaan. Jika dibaca bersama bukti di atas, ada tiga kes",
+   "note": false,
+   "rule": "h25-obs2-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "/files/nfc-chemiseed-v7.js?v=1797374632\""
+   ],
+   "n": 1,
+   "near": "iseed-root\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/nfc-chemiseed-v7.js?v=1797374632\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-lab",
+   "note": false,
+   "rule": "v25-nfc",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "/files/nfc-chemiseed-v7.js?v=1797374632\""
+   ],
+   "n": 1,
+   "near": "iseed-root\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/nfc-chemiseed-v7.js?v=1797374632\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-lab",
+   "note": false,
+   "rule": "v25-nfc",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "/files/nfc-chemiseed-v7.js?v=1797374632\""
+   ],
+   "n": 1,
+   "near": "iseed-root\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/nfc-chemiseed-v7.js?v=1797374632\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-lab",
+   "note": false,
+   "rule": "v25-nfc",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "/files/nfc-chemiseed-v7.js?v=1797374632\""
+   ],
+   "n": 1,
+   "near": "iseed-root\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/nfc-chemiseed-v7.js?v=1797374632\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-lab",
+   "note": false,
+   "rule": "v25-nfc",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "/files/erc-chemiseed-v3.js?v=1797374632\""
+   ],
+   "n": 1,
+   "near": "iseed-root\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/erc-chemiseed-v3.js?v=1797374632\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-lab",
+   "note": false,
+   "rule": "v25-erc",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "/files/erc-chemiseed-v3.js?v=1797374632\""
+   ],
+   "n": 1,
+   "near": "iseed-root\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/erc-chemiseed-v3.js?v=1797374632\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-lab",
+   "note": false,
+   "rule": "v25-erc",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "/files/erc-chemiseed-v3.js?v=1797374632\""
+   ],
+   "n": 1,
+   "near": "iseed-root\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/erc-chemiseed-v3.js?v=1797374632\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-lab",
+   "note": false,
+   "rule": "v25-erc",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "/files/erc-chemiseed-v3.js?v=1797374632\""
+   ],
+   "n": 1,
+   "near": "iseed-root\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/erc-chemiseed-v3.js?v=1797374632\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-lab",
+   "note": false,
+   "rule": "v25-erc",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "/files/sbe-chemiseed-v4.js?v=1797374632\""
+   ],
+   "n": 1,
+   "near": "iseed-root\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/sbe-chemiseed-v4.js?v=1797374632\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-lab",
+   "note": false,
+   "rule": "v25-sbe",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "/files/sbe-chemiseed-v4.js?v=1797374632\""
+   ],
+   "n": 1,
+   "near": "iseed-root\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/sbe-chemiseed-v4.js?v=1797374632\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-lab",
+   "note": false,
+   "rule": "v25-sbe",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "/files/sbe-chemiseed-v4.js?v=1797374632\""
+   ],
+   "n": 1,
+   "near": "iseed-root\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/sbe-chemiseed-v4.js?v=1797374632\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-lab",
+   "note": false,
+   "rule": "v25-sbe",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Analisis tipikal, sebagaimana tercantum dalam Sertifikat Analisis produk: 96,55 persen asa"
+   ],
+   "n": 1,
+   "near": "ram pemupukan biasa, bukan pengganti pupuk, dan bukan fungisida atau pestisida. Analisis tipikal, sebagaimana tercantum dalam Sertifikat Analisis produk: 96,55 persen asam humat berdasarkan analisis laboratorium, pH 3,84, dan sulfur 0,45 persen dalam kondisi saat dikirim (0,61 persen berdasarkan berat kering). ",
+   "note": false,
+   "rule": "h25-calc-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "/files/sbe-chemiseed-v4.js?v=1797374632\""
+   ],
+   "n": 1,
+   "near": "iseed-root\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/sbe-chemiseed-v4.js?v=1797374632\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-lab",
+   "note": false,
+   "rule": "v25-sbe",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Analisis tipikal, seperti yang dilaporkan dalam Sijil Analisis produk: 96.55 peratus asid "
+   ],
+   "n": 1,
+   "near": "ram baja biasa, bukan pengganti baja, dan bukan racun kulat atau racun perosak. Analisis tipikal, seperti yang dilaporkan dalam Sijil Analisis produk: 96.55 peratus asid humik mengikut analisis makmal, pH 3.84, dan sulfur 0.45 peratus seperti yang dihantar (0.61 peratus berasaskan berat kering). Nila",
+   "note": false,
+   "rule": "h25-calc-ms",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-for-plantations",
+   "key": "body_html",
+   "locale": "th",
+   "matched": [
+    "าพที่ส่ง, 0.61% บนฐานน้ำหนักแห้ง; ได้จากลีโอนาร์ไดต์; หว่าน 50 ถึง 100 กก./เฮกตาร์ หรือราด"
+   ],
+   "n": 1,
+   "near": "อมูลผลิตภัณฑ์ SoilBoost EA ของ Chemiseed (pH 3.84; กำมะถัน 0.45% ในตัวอย่างตามสภาพที่ส่ง, 0.61% บนฐานน้ำหนักแห้ง; ได้จากลีโอนาร์ไดต์; หว่าน 50 ถึง 100 กก./เฮกตาร์ หรือราดดิน 10 ถึง 15 กก./เฮกตาร์) ค่าเหล่านี้เป็นค่าโดยทั่วไป ไม่ใช่ค่าคงที่ที่รับประกัน ใบรับรอง",
+   "note": true,
+   "rule": "r25-leo-th",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-sabah-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<p>WhatsApp: <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a> | Correo electrónico:"
+   ],
+   "n": 1,
+   "near": "s: 4px; font-weight: bold; text-decoration: none;\">Solicitar cotización</a></p>\n<p>WhatsApp: <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a> | Correo electrónico: <a href=\"mailto:info@chemiseed.com\">info@chemiseed.com</a></p>\n<p style=\"margin-top: 12px; fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-sarawak-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<p>WhatsApp: <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a> | Correo electrónico:"
+   ],
+   "n": 1,
+   "near": "s: 4px; font-weight: bold; text-decoration: none;\">Solicitar cotización</a></p>\n<p>WhatsApp: <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a> | Correo electrónico: <a href=\"mailto:info@chemiseed.com\">info@chemiseed.com</a></p>\n<p style=\"margin-top: 12px; fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-oil-palm-replanting-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<p>WhatsApp: <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a> | Correo electrónico:"
+   ],
+   "n": 1,
+   "near": "s: 4px; font-weight: bold; text-decoration: none;\">Solicitar cotización</a></p>\n<p>WhatsApp: <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a> | Correo electrónico: <a href=\"mailto:info@chemiseed.com\">info@chemiseed.com</a></p>\n<p style=\"margin-top: 12px; fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-malaysian-smallholders",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<p>WhatsApp: <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a> | Correo electrónico:"
+   ],
+   "n": 1,
+   "near": "s: 4px; font-weight: bold; text-decoration: none;\">Solicitar cotización</a></p>\n<p>WhatsApp: <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a> | Correo electrónico: <a href=\"mailto:info@chemiseed.com\">info@chemiseed.com</a></p>\n<p style=\"margin-top: 12px; fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " none; font-weight: bold; font-size: 1.05em;\">WhatsApp: +60 17-237 4058</a>",
+    "<a href=\"https://wa.me/60172374058?text=Hi%20Chemiseed%2C%20saya%20ingin%2",
+    "tacte al equipo de Chemiseed en Malasia por WhatsApp al +60 17-237 4058 o por correo elect"
+   ],
+   "n": 4,
+   "near": "t: 48px; box-sizing: border-box; margin: 0 8px 8px 0;\">Solicitar cotización</a>\n<a href=\"https://wa.me/60172374058?text=Hi%20Chemiseed%2C%20saya%20ingin%20minta%20sebut%20harga%20untuk%20bekalan%20benih%20kekacang%20penutup%20bagi%20p",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "><a class=\"cs-btn cs-btn-outline-light\" href=\"https://wa.me/60172374058?text=Hola%20Chemis",
+    "aci%C3%B3n%20para%20%C3%81frica%20Occidental.\">WhatsApp +60 17-237 4058</a>",
+    "n</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Hola%20Chemis"
+   ],
+   "n": 6,
+   "near": "btn-primary\" href=\"/es/pages/contacto?country=West%20Africa\">Solicitar cotización</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20me%20gustar%C3%ADa%20una%20cotizaci%C3%B3n%20para%20%C3%81frica%20Occidental.\">WhatsApp +60 ",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-cocoa-west-africa",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "><a class=\"cs-btn cs-btn-outline-light\" href=\"https://wa.me/60172374058?text=Hola%20Chemis",
+    "aci%C3%B3n%20para%20%C3%81frica%20Occidental.\">WhatsApp +60 17-237 4058</a>",
+    "n</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Hola%20Chemis"
+   ],
+   "n": 6,
+   "near": "btn-primary\" href=\"/es/pages/contacto?country=West%20Africa\">Solicitar cotización</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20me%20gustar%C3%ADa%20una%20cotizaci%C3%B3n%20para%20%C3%81frica%20Occidental.\">WhatsApp +60 ",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-nigeria-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "><a class=\"cs-btn cs-btn-outline-light\" href=\"https://wa.me/60172374058?text=Hola%20Chemis",
+    "ADa%20una%20cotizaci%C3%B3n%20para%20Nigeria.\">WhatsApp +60 17-237 4058</a>",
+    "n</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Hola%20Chemis"
+   ],
+   "n": 6,
+   "near": "tn cs-btn-primary\" href=\"/es/pages/contacto?country=Nigeria\">Solicitar cotización</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20me%20gustar%C3%ADa%20una%20cotizaci%C3%B3n%20para%20Nigeria.\">WhatsApp +60 17-237 4058</a>\n<",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "><a class=\"cs-btn cs-btn-outline-light\" href=\"https://wa.me/60172374058?text=Hola%20Chemis",
+    "n</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Hola%20Chemis",
+    "tizaci%C3%B3n%20para%20Am%C3%A9rica%20Latina.\">WhatsApp +60 17-237 4058</a>"
+   ],
+   "n": 6,
+   "near": "n-primary\" href=\"/es/pages/contacto?country=Latin%20America\">Solicitar cotización</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20me%20gustar%C3%ADa%20una%20cotizaci%C3%B3n%20para%20Am%C3%A9rica%20Latina.\">WhatsApp +60 17-",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "><a class=\"cs-btn cs-btn-outline-light\" href=\"https://wa.me/60172374058?text=Hola%20Chemis",
+    "Da%20una%20cotizaci%C3%B3n%20para%20Colombia.\">WhatsApp +60 17-237 4058</a>",
+    "n</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Hola%20Chemis"
+   ],
+   "n": 6,
+   "near": "n cs-btn-primary\" href=\"/es/pages/contacto?country=Colombia\">Solicitar cotización</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20me%20gustar%C3%ADa%20una%20cotizaci%C3%B3n%20para%20Colombia.\">WhatsApp +60 17-237 4058</a>\n",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-central-america-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "0cotizaci%C3%B3n%20para%20Centroam%C3%A9rica.\">WhatsApp +60 17-237 4058</a>",
+    "><a class=\"cs-btn cs-btn-outline-light\" href=\"https://wa.me/60172374058?text=Hola%20Chemis",
+    "n</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Hola%20Chemis"
+   ],
+   "n": 6,
+   "near": "primary\" href=\"/es/pages/contacto?country=Central%20America\">Solicitar cotización</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20me%20gustar%C3%ADa%20una%20cotizaci%C3%B3n%20para%20Centroam%C3%A9rica.\">WhatsApp +60 17-237",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "%ADa%20una%20cotizaci%C3%B3n%20para%20Brasil.\">WhatsApp +60 17-237 4058</a>",
+    "><a class=\"cs-btn cs-btn-outline-light\" href=\"https://wa.me/60172374058?text=Hola%20Chemis",
+    "n</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Hola%20Chemis"
+   ],
+   "n": 6,
+   "near": "btn cs-btn-primary\" href=\"/es/pages/contacto?country=Brazil\">Solicitar cotización</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20me%20gustar%C3%ADa%20una%20cotizaci%C3%B3n%20para%20Brasil.\">WhatsApp +60 17-237 4058</a>\n</",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "how-can-we-help",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ">¿Prefiere escribirnos directamente? <a href=\"https://wa.me/60172374058?text=Hola%20Chemis"
+   ],
+   "n": 1,
+   "near": "ght:bold\">Hágase distribuidor</a>.</p>\n\n<p style=\"font-size:14px;margin-top:8px\">¿Prefiere escribirnos directamente? <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20necesito%20ayuda%20con%20mi%20consulta\" style=\"color:#1B5E20;font-weight:bold\">Escríbanos po",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "vendor-supplier-contact",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ">¿Prefiere escribirnos directamente? <a href=\"https://wa.me/60172374058?text=Hola%20Chemis",
+    "asia). Si es urgente, escríbanos por <a href=\"https://wa.me/60172374058?text=Hola%20Chemis"
+   ],
+   "n": 2,
+   "near": ", su consulta ha sido enviada.</strong>\nRespondemos en un día hábil (hora de Malasia). Si es urgente, escríbanos por <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20acabo%20de%20enviar%20una%20consulta%20a%20trav%C3%A9s%20de%20su%20sitio%20web\" style=\"color",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "request-availability",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ">¿Prefiere escribirnos directamente? <a href=\"https://wa.me/60172374058?text=Hola%20Chemis",
+    "asia). Si es urgente, escríbanos por <a href=\"https://wa.me/60172374058?text=Hola%20Chemis"
+   ],
+   "n": 2,
+   "near": "a ha sido enviada.</strong>\nRespondemos en un plazo de un día hábil (hora de Malasia). Si es urgente, escríbanos por <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20acabo%20de%20enviar%20una%20consulta%20a%20trav%C3%A9s%20de%20su%20sitio%20web\" style=\"color",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "event-meeting-request",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ">¿Prefiere escribirnos directamente? <a href=\"https://wa.me/60172374058?text=Hola%20Chemis",
+    "asia). Si es urgente, escríbanos por <a href=\"https://wa.me/60172374058?text=Hola%20Chemis"
+   ],
+   "n": 2,
+   "near": "a ha sido enviada.</strong>\nRespondemos en un plazo de un día hábil (hora de Malasia). Si es urgente, escríbanos por <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20acabo%20de%20enviar%20una%20consulta%20a%20trav%C3%A9s%20de%20su%20sitio%20web\" style=\"color",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "project-intake",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ">¿Prefiere escribirnos directamente? <a href=\"https://wa.me/60172374058?text=Hola%20Chemis",
+    "asia). Si es urgente, escríbanos por <a href=\"https://wa.me/60172374058?text=Hola%20Chemis"
+   ],
+   "n": 2,
+   "near": "a ha sido enviada.</strong>\nRespondemos en un plazo de un día hábil (hora de Malasia). Si es urgente, escríbanos por <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20acabo%20de%20enviar%20una%20consulta%20a%20trav%C3%A9s%20de%20su%20sitio%20web\" style=\"color",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "field-trial-request",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "asia). Si es urgente, escríbanos por <a href=\"https://wa.me/60172374058?text=Hola%20Chemis",
+    "e conversarlo directamente? WhatsApp <a href=\"https://wa.me/60172374058?text=Hola%20Chemis",
+    "po%20para%20...\" style=\"color:#1B5E20;font-weight:bold\">+60 17-237 4058</a></p>"
+   ],
+   "n": 3,
+   "near": "a ha sido enviada.</strong>\nRespondemos en un plazo de un día hábil (hora de Malasia). Si es urgente, escríbanos por <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20acabo%20de%20enviar%20una%20consulta%20a%20trav%C3%A9s%20de%20su%20sitio%20web\" style=\"color",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ">¿Prefiere escribirnos directamente? <a href=\"https://wa.me/60172374058?text=Hola%20Chemis",
+    "asia). Si es urgente, escríbanos por <a href=\"https://wa.me/60172374058?text=Hola%20Chemis",
+    "or:#1B5E20;font-weight:bold\">Escríbanos por WhatsApp al +60 17-237 4058</a></p>"
+   ],
+   "n": 3,
+   "near": "a ha sido enviada.</strong>\nRespondemos en un plazo de un día hábil (hora de Malasia). Si es urgente, escríbanos por <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20acabo%20de%20enviar%20una%20consulta%20a%20trav%C3%A9s%20de%20su%20sitio%20web\" style=\"color",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "thank-you-project-intake",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ">¿Prefiere escribirnos directamente? <a href=\"https://wa.me/60172374058?text=Hola%20Chemis",
+    "or:#1B5E20;font-weight:bold\">Escríbanos por WhatsApp al +60 17-237 4058</a></p>"
+   ],
+   "n": 2,
+   "near": "-weight:bold\">Ver productos</a>\n</div>\n<p style=\"font-size:15px;line-height:1.6\">¿Prefiere escribirnos directamente? <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20acabo%20de%20enviar%20el%20formulario%20de%20registro%20de%20proyecto\" style=\"color:#1B5E20;",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "thank-you-consultation",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ">¿Prefiere escribirnos directamente? <a href=\"https://wa.me/60172374058?text=Hola%20Chemis",
+    "or:#1B5E20;font-weight:bold\">Escríbanos por WhatsApp al +60 17-237 4058</a></p>"
+   ],
+   "n": 2,
+   "near": " centro de conocimiento</a></li>\n</ul>\n<p style=\"font-size:15px;line-height:1.6\">¿Prefiere escribirnos directamente? <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20acabo%20de%20solicitar%20una%20consulta%20agron%C3%B3mica\" style=\"color:#1B5E20;font-weight:",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "thank-you-event",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ">¿Prefiere escribirnos directamente? <a href=\"https://wa.me/60172374058?text=Hola%20Chemis",
+    "or:#1B5E20;font-weight:bold\">Escríbanos por WhatsApp al +60 17-237 4058</a></p>"
+   ],
+   "n": 2,
+   "near": "o el nombre y la fecha del evento.</p>\n<p style=\"font-size:15px;line-height:1.6\">¿Prefiere escribirnos directamente? <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20acabo%20de%20solicitar%20una%20reuni%C3%B3n%20en%20un%20evento\" style=\"color:#1B5E20;font-we",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "thank-you-distributor",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ">¿Prefiere escribirnos directamente? <a href=\"https://wa.me/60172374058?text=Hola%20Chemis",
+    "or:#1B5E20;font-weight:bold\">Escríbanos por WhatsApp al +60 17-237 4058</a></p>"
+   ],
+   "n": 2,
+   "near": ":bold\">Centro de documentos</a>\n</div>\n<p style=\"font-size:15px;line-height:1.6\">¿Prefiere escribirnos directamente? <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20acabo%20de%20enviar%20una%20solicitud%20de%20distribuidor\" style=\"color:#1B5E20;font-weight:",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-thailand",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "0cultivos%20de%20cobertura%20para%20Tailandia\">WhatsApp +60 17-237 4058</a>. Consulte tamb",
+    "<p>O escríbanos directamente: <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%"
+   ],
+   "n": 2,
+   "near": ": none;\">Consultar disponibilidad y solicitar cotización para Tailandia</a></p>\n<p>O escríbanos directamente: <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20consulto%20sobre%20el%20suministro%20de%20semillas%20de%20cultivos%20de%20cobertura%20para%2",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-vietnam",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "%20cultivos%20de%20cobertura%20para%20Vietnam\">WhatsApp +60 17-237 4058</a>. Consulte tamb",
+    "<p>O escríbanos directamente: <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%"
+   ],
+   "n": 2,
+   "near": "on: none;\">Consultar disponibilidad y solicitar cotización para Vietnam</a></p>\n<p>O escríbanos directamente: <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20consulto%20sobre%20el%20suministro%20de%20semillas%20de%20cultivos%20de%20cobertura%20para%2",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-india",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<p>O escríbanos directamente: <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%",
+    "cultivos%20de%20cobertura%20para%20la%20India\">WhatsApp +60 17-237 4058</a>. Consulte tamb"
+   ],
+   "n": 2,
+   "near": "eight: bold; text-decoration: none;\">Solicitar cotización para la India</a></p>\n<p>O escríbanos directamente: <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20consulto%20sobre%20el%20suministro%20de%20semillas%20de%20cultivos%20de%20cobertura%20para%2",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-png",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<p>O escríbanos directamente: <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%",
+    "obertura%20para%20Pap%C3%BAa%20Nueva%20Guinea\">WhatsApp +60 17-237 4058</a>. Consulte tamb"
+   ],
+   "n": 2,
+   "near": "ont-weight: bold; text-decoration: none;\">Solicitar cotización para PNG</a></p>\n<p>O escríbanos directamente: <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20consulto%20sobre%20el%20suministro%20de%20semillas%20de%20cultivos%20de%20cobertura%20para%2",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-africa",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "20una%20cotizaci%C3%B3n%20para%20%C3%81frica.\">WhatsApp +60 17-237 4058</a>",
+    "><a class=\"cs-btn cs-btn-outline-light\" href=\"https://wa.me/60172374058?text=Hola%20Chemis",
+    "n</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Hola%20Chemis"
+   ],
+   "n": 6,
+   "near": "btn cs-btn-primary\" href=\"/es/pages/contacto?country=Africa\">Solicitar cotización</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20me%20gustar%C3%ADa%20una%20cotizaci%C3%B3n%20para%20%C3%81frica.\">WhatsApp +60 17-237 4058</",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-brunei",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<p>O escríbanos directamente: <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%",
+    "ultivos%20de%20cobertura%20para%20Brun%C3%A9i\">WhatsApp +60 17-237 4058</a>. Consulte tamb"
+   ],
+   "n": 2,
+   "near": "-weight: bold; text-decoration: none;\">Solicitar cotización para Brunéi</a></p>\n<p>O escríbanos directamente: <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20consulto%20sobre%20el%20suministro%20de%20semillas%20de%20cultivos%20de%20cobertura%20para%2",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-cambodia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "%20cultivos%20de%20cobertura%20para%20Camboya\">WhatsApp +60 17-237 4058</a>. Consulte tamb",
+    "<p>O escríbanos directamente: <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%"
+   ],
+   "n": 2,
+   "near": "weight: bold; text-decoration: none;\">Solicitar cotización para Camboya</a></p>\n<p>O escríbanos directamente: <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20consulto%20sobre%20el%20suministro%20de%20semillas%20de%20cultivos%20de%20cobertura%20para%2",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-laos",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "0de%20cultivos%20de%20cobertura%20para%20Laos\">WhatsApp +60 17-237 4058</a>. Consulte tamb",
+    "<p>O escríbanos directamente: <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%"
+   ],
+   "n": 2,
+   "near": "nt-weight: bold; text-decoration: none;\">Solicitar cotización para Laos</a></p>\n<p>O escríbanos directamente: <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20consulto%20sobre%20el%20suministro%20de%20semillas%20de%20cultivos%20de%20cobertura%20para%2",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-myanmar",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "%20cultivos%20de%20cobertura%20para%20Myanmar\">WhatsApp +60 17-237 4058</a>. Consulte tamb",
+    "<p>O escríbanos directamente: <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%"
+   ],
+   "n": 2,
+   "near": "weight: bold; text-decoration: none;\">Solicitar cotización para Myanmar</a></p>\n<p>O escríbanos directamente: <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20consulto%20sobre%20el%20suministro%20de%20semillas%20de%20cultivos%20de%20cobertura%20para%2",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-singapore",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "20cobertura%20a%20trav%C3%A9s%20de%20Singapur\">WhatsApp +60 17-237 4058</a>. Consulte tamb",
+    "<p>O escríbanos directamente: <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%"
+   ],
+   "n": 2,
+   "near": "ext-decoration: none;\">Solicitar cotización para compras desde Singapur</a></p>\n<p>O escríbanos directamente: <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20consulto%20sobre%20el%20suministro%20de%20semillas%20de%20cultivos%20de%20cobertura%20a%20tr",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-taiwan",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<p>O escríbanos directamente: <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%",
+    "ultivos%20de%20cobertura%20para%20Taiw%C3%A1n\">WhatsApp +60 17-237 4058</a>. Consulte tamb"
+   ],
+   "n": 2,
+   "near": "ion: none;\">Consultar disponibilidad y solicitar cotización para Taiwán</a></p>\n<p>O escríbanos directamente: <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20consulto%20sobre%20el%20suministro%20de%20semillas%20de%20cultivos%20de%20cobertura%20para%2",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-sri-lanka",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<p>O escríbanos directamente: <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%",
+    "ultivos%20de%20cobertura%20para%20Sri%20Lanka\">WhatsApp +60 17-237 4058</a>. Consulte tamb"
+   ],
+   "n": 2,
+   "near": ": none;\">Consultar disponibilidad y solicitar cotización para Sri Lanka</a></p>\n<p>O escríbanos directamente: <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20consulto%20sobre%20el%20suministro%20de%20semillas%20de%20cultivos%20de%20cobertura%20para%2",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-mena",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "><a class=\"cs-btn cs-btn-outline-light\" href=\"https://wa.me/60172374058?text=Hola%20Chemis",
+    "iente%20Medio%20y%20Norte%20de%20%C3%81frica.\">WhatsApp +60 17-237 4058</a>",
+    "n</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Hola%20Chemis"
+   ],
+   "n": 6,
+   "near": "s-btn cs-btn-primary\" href=\"/es/pages/contacto?country=MENA\">Solicitar cotización</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20me%20gustar%C3%ADa%20una%20cotizaci%C3%B3n%20para%20Oriente%20Medio%20y%20Norte%20de%20%C3%8",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<td>100% leonardite"
+   ],
+   "n": 1,
+   "near": "iv class=\"cs-tw\"><table>\n<tbody>\n<tr>\n<td><strong>Source material</strong></td>\n<td>100% leonardite ore (oxidised lignite)</td>\n</tr>\n<tr>\n<td><strong>Humic and fulvic acids</stro",
+   "note": false,
+   "rule": "l25-en-cell",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "100% leonardite"
+   ],
+   "n": 8,
+   "near": "s, both humic and fulvic acids. SoilBoost EA is a soil conditioner derived from 100% leonardite ore, manufactured exclusively for Chemiseed Sdn. Bhd. and Kudzu Seeds Trading. ",
+   "note": false,
+   "rule": "l25-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "meta_description",
+   "locale": "es",
+   "matched": [
+    "(100% leonardita)"
+   ],
+   "n": 1,
+   "near": "y fúlvicos mejoran los suelos tropicales y cómo actúa SoilBoost EA de Chemiseed (100% leonardita).",
+   "note": false,
+   "rule": "l25-es-meta",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "leonardita al 100%"
+   ],
+   "n": 9,
+   "near": "omo fúlvicos. SoilBoost EA es un acondicionador de suelo obtenido de mineral de leonardita al 100%, fabricado exclusivamente para Chemiseed Sdn. Bhd. y Kudzu Seeds Trading. Es ri",
+   "note": false,
+   "rule": "l25-es-rev",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "meta_description",
+   "locale": "id",
+   "matched": [
+    "100% leonardit"
+   ],
+   "n": 1,
+   "near": "baiki tanah perkebunan tropis, dan cara kerja SoilBoost EA, pembenah tanah dari 100% leonardit.",
+   "note": false,
+   "rule": "l25-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<td>100% bijih leonardit"
+   ],
+   "n": 1,
+   "near": "v class=\"cs-tw\"><table>\n\n<tbody>\n\n<tr>\n\n<td><strong>Bahan sumber</strong></td>\n\n<td>100% bijih leonardit (lignit teroksidasi)</td>\n\n\n</tr>\n\n<tr>\n\n<td><strong>Asam humat dan fulvat</str",
+   "note": false,
+   "rule": "l25-id-cell",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "100% bijih leonardit",
+    "100% leonardit"
+   ],
+   "n": 8,
+   "near": " asam humat maupun fulvat. SoilBoost EA adalah pembenah tanah yang berasal dari 100% bijih leonardit, diproduksi secara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading.",
+   "note": false,
+   "rule": "l25-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "meta_description",
+   "locale": "ms",
+   "matched": [
+    "100% leonardit"
+   ],
+   "n": 1,
+   "near": "fulviknya memperbaiki tanah ladang tropika, dan cara SoilBoost EA (perapi tanah 100% leonardite) berfungsi.",
+   "note": false,
+   "rule": "l25-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<td>100% bijih leonardit"
+   ],
+   "n": 1,
+   "near": "v class=\"cs-tw\"><table>\n\n<tbody>\n\n<tr>\n\n<td><strong>Bahan sumber</strong></td>\n\n<td>100% bijih leonardite (lignit teroksida)</td>\n\n\n</tr>\n\n<tr>\n\n<td><strong>Asid humik dan fulvik</stro",
+   "note": false,
+   "rule": "l25-ms-cell",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "100% bijih leonardit",
+    "100% leonardit"
+   ],
+   "n": 8,
+   "near": "humik dan asid fulvik. SoilBoost EA ialah perapi tanah yang diperolehi daripada 100% bijih leonardite, dikeluarkan secara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Tradin",
+   "note": false,
+   "rule": "l25-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "pt-BR",
+   "matched": [
+    "<td>100% minério de leonardita"
+   ],
+   "n": 1,
+   "near": "<div class=\"cs-tw\"><table>\n<tbody>\n<tr>\n<td><strong>Matéria-prima</strong></td>\n<td>100% minério de leonardita (linhito oxidado)</td>\n</tr>\n<tr>\n<td><strong>Ácidos húmicos e fúlvicos</strong",
+   "note": false,
+   "rule": "l25-pt-cell",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "pt-BR",
+   "matched": [
+    "100% de minério de leonardita",
+    "100% leonardita",
+    "100% minério de leonardita"
+   ],
+   "n": 8,
+   "near": " húmicos quanto fúlvicos. O SoilBoost EA é um condicionador de solo derivado de 100% de minério de leonardita, fabricado exclusivamente para a Chemiseed Sdn. Bhd. e a Kudzu Seeds Trading. É",
+   "note": false,
+   "rule": "l25-pt",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "meta_description",
+   "locale": "pt-BR",
+   "matched": [
+    "SoilBoost EA, 100% leonardita."
+   ],
+   "n": 1,
+   "near": "os húmicos e fúlvicos melhoram os solos de plantios tropicais e como funciona o SoilBoost EA, 100% leonardita.",
+   "note": false,
+   "rule": "l25-pt-meta",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "plantation-data",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "an class='zq'>Incluya el código de su país, por ejemplo +60 17-237-4058</span></label><inp",
+    "asia). Si es urgente, escríbanos por <a href='https://wa.me/60172374058?text=Hola%20Chemis"
+   ],
+   "n": 2,
+   "near": "s, su consulta ha sido enviada.</strong>Respondemos en un día hábil (hora de Malasia). Si es urgente, escríbanos por <a href='https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20acabo%20de%20enviar%20una%20consulta%20a%20trav%C3%A9s%20de%20su%20sitio%20web'>WhatsApp</a>",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "plantation-area-by-country",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "='qu'>23 404</td><td class='qu'>0,4%</td><td class='qu qn'>+82%</td><td class='qn'>Oficial"
+   ],
+   "n": 1,
+   "near": "lass='qn'>Oficial</td></tr><tr><td><span class='zg'>38</span>Nepal</td><td class='qu'>23 404</td><td class='qu'>0,4%</td><td class='qu qn'>+82%</td><td class='qn'>Oficial</td></tr><tr><td><span class='zg'>39</span>Malaysia</td><td class='qu'>22 672</td><td class='qu'>0,4%</td><td cl",
+   "note": true,
+   "rule": "n25-82",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "plantation-area-by-country",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "an class='zq'>Incluya el código de su país, por ejemplo +60 17-237-4058</span></label><inp",
+    "asia). Si es urgente, escríbanos por <a href='https://wa.me/60172374058?text=Hola%20Chemis"
+   ],
+   "n": 2,
+   "near": "s, su consulta ha sido enviada.</strong>Respondemos en un día hábil (hora de Malasia). Si es urgente, escríbanos por <a href='https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20acabo%20de%20enviar%20una%20consulta%20a%20trav%C3%A9s%20de%20su%20sitio%20web'>WhatsApp</a>",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "fertiliser-and-commodity-prices",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "an class='zq'>Incluya el código de su país, por ejemplo +60 17-237-4058</span></label><inp",
+    "asia). Si es urgente, escríbanos por <a href='https://wa.me/60172374058?text=Hola%20Chemis"
+   ],
+   "n": 2,
+   "near": "s, su consulta ha sido enviada.</strong>Respondemos en un día hábil (hora de Malasia). Si es urgente, escríbanos por <a href='https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20acabo%20de%20enviar%20una%20consulta%20a%20trav%C3%A9s%20de%20su%20sitio%20web'>WhatsApp</a>",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "tropical-rainfall-by-region",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "an class='zq'>Incluya el código de su país, por ejemplo +60 17-237-4058</span></label><inp",
+    "asia). Si es urgente, escríbanos por <a href='https://wa.me/60172374058?text=Hola%20Chemis"
+   ],
+   "n": 2,
+   "near": "s, su consulta ha sido enviada.</strong>Respondemos en un día hábil (hora de Malasia). Si es urgente, escríbanos por <a href='https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20acabo%20de%20enviar%20una%20consulta%20a%20trav%C3%A9s%20de%20su%20sitio%20web'>WhatsApp</a>",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-research-index",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "an class='zq'>Incluya el código de su país, por ejemplo +60 17-237-4058</span></label><inp",
+    "asia). Si es urgente, escríbanos por <a href='https://wa.me/60172374058?text=Hola%20Chemis"
+   ],
+   "n": 2,
+   "near": "s, su consulta ha sido enviada.</strong>Respondemos en un día hábil (hora de Malasia). Si es urgente, escríbanos por <a href='https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20acabo%20de%20enviar%20una%20consulta%20a%20trav%C3%A9s%20de%20su%20sitio%20web'>WhatsApp</a>",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-ecuador-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "><a class=\"cs-btn cs-btn-outline-light\" href=\"https://wa.me/60172374058?text=Hola%20Chemis",
+    "ADa%20una%20cotizaci%C3%B3n%20para%20Ecuador.\">WhatsApp +60 17-237 4058</a>",
+    "n</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Hola%20Chemis"
+   ],
+   "n": 6,
+   "near": "tn cs-btn-primary\" href=\"/es/pages/contacto?country=Ecuador\">Solicitar cotización</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20me%20gustar%C3%ADa%20una%20cotizaci%C3%B3n%20para%20Ecuador.\">WhatsApp +60 17-237 4058</a>\n<",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "from-bare-to-bountiful-the-cover-crop-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ght:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "ding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;margin-right:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "mucuna-bracteata-mb-the-complete-plantation-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ght:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "ding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;margin-right:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-which-cover-crop-suits-your-estate",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ght:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "ding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;margin-right:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ght:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "ding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;margin-right:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "how-to-calculate-cover-crop-seed-rates-for-your-plantation",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ght:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "ding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;margin-right:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "calopogonium-mucunoides-cm-erosion-control-for-young-oil-palm-blocks",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ght:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "ding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;margin-right:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "integrated-weed-management-using-leguminous-ground-cover-in-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ght:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "ding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;margin-right:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-establishment-guide-from-planting-to-80-ground-cover",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ght:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "ding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;margin-right:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-soil-conditioners-for-degraded-plantation-soils",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ght:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "ding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;margin-right:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "organic-vs-chemical-fertilizers-research-based-guide-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ht: 8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display: i"
+   ],
+   "n": 1,
+   "near": "x 24px; border-radius: 4px; text-decoration: none; font-weight: bold; margin-right: 8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display: inline-block; background: #25D366; color: white; padding: 10px 24px; border-radius: 4px; text-decorati",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "from-crop-loss-to-crop-boss-conquering-acidic-soil-challenges-chemiseed",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "100% Leonardite"
+   ],
+   "n": 1,
+   "near": "ay\">\n<p><b><a href=\"/products/soilboost-ea-1kg\">SoilBoost EA</a>:</b> Made from 100% Leonardite, this humic soil conditioner helps the soil hold and supply nutrients. Its humi",
+   "note": false,
+   "rule": "l25-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "from-crop-loss-to-crop-boss-conquering-acidic-soil-challenges-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "100% leonardita"
+   ],
+   "n": 1,
+   "near": "s/acondicionador-de-suelo-soilboost-ea-1kg\">SoilBoost EA</a>:</b> elaborado con 100% leonardita, este acondicionador de suelo húmico ayuda al suelo a retener y suministrar nut",
+   "note": false,
+   "rule": "l25-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "from-crop-loss-to-crop-boss-conquering-acidic-soil-challenges-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ght:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "ding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;margin-right:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "from-crop-loss-to-crop-boss-conquering-acidic-soil-challenges-chemiseed",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "100% Leonardit"
+   ],
+   "n": 1,
+   "near": ">\n\n<p><b><a href=\"/products/soilboost-ea-1kg\">SoilBoost EA</a>:</b> Dibuat dari 100% Leonardite, pembenah tanah humat ini membantu tanah menyimpan dan menyediakan unsur hara.",
+   "note": false,
+   "rule": "l25-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "from-crop-loss-to-crop-boss-conquering-acidic-soil-challenges-chemiseed",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "100% Leonardit"
+   ],
+   "n": 1,
+   "near": "><a href=\"/products/soilboost-ea-1kg\">SoilBoost EA</a>:</b> Dihasilkan daripada 100% Leonardite, perapi tanah humik ini membantu tanah menyimpan dan membekalkan nutrien. Asid",
+   "note": false,
+   "rule": "l25-ms",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "from-wilt-to-wow-why-your-plants-won-t-grow-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ght:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "ding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;margin-right:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "the-role-of-leguminous-plants-nature-s-powerful-soil-fertility-boosters-for-malaysian-farms-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ght:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "ding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;margin-right:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-humic-acid-works-in-agriculture-chemiseed",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "100% Leonardite"
+   ],
+   "n": 2,
+   "near": "on: SoilBoost EA</b></h3>\n<p>SoilBoost EA is a humic soil conditioner made from 100% Leonardite ore and manufactured exclusively for Chemiseed Sdn. Bhd. and Kudzu Seeds Tradin",
+   "note": false,
+   "rule": "l25-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-humic-acid-works-in-agriculture-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "100% mineral de leonardita"
+   ],
+   "n": 2,
+   "near": " EA</b></h3>\n<p>SoilBoost EA es un acondicionador de suelo húmico elaborado con 100% mineral de leonardita y fabricado exclusivamente para Chemiseed Sdn. Bhd. y Kudzu Seeds Trading.</p>\n",
+   "note": false,
+   "rule": "l25-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "how-humic-acid-works-in-agriculture-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ght:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "ding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;margin-right:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-humic-acid-works-in-agriculture-chemiseed",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "100% bijih Leonardit"
+   ],
+   "n": 2,
+   "near": "Boost EA</b></h3>\n\n<p>SoilBoost EA adalah pembenah tanah humat yang dibuat dari 100% bijih Leonardite dan diproduksi secara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trad",
+   "note": false,
+   "rule": "l25-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-humic-acid-works-in-agriculture-chemiseed",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "100% bijih Leonardit"
+   ],
+   "n": 2,
+   "near": " EA</b></h3>\n\n<p>SoilBoost EA ialah perapi tanah humik yang dihasilkan daripada 100% bijih Leonardite dan dikilangkan secara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Tra",
+   "note": false,
+   "rule": "l25-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "100% Leonardite"
+   ],
+   "n": 2,
+   "near": "s manufactured exclusively for Chemiseed Sdn. Bhd. and Kudzu Seeds Trading from 100% Leonardite ore and is used to support soil structure, nutrient retention and biological ac",
+   "note": false,
+   "rule": "l25-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+   "key": "summary_html",
+   "locale": "es",
+   "matched": [
+    "100% mineral de leonardita"
+   ],
+   "n": 1,
+   "near": "lo explica lo que SoilBoost EA, un acondicionador de suelo húmico elaborado con 100% mineral de leonardita, puede y no puede hacer por la estructura del suelo, la retención de nutrientes",
+   "note": false,
+   "rule": "l25-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "derivadas al 100% de leonardita"
+   ],
+   "n": 1,
+   "near": "lass=\"benefits-list\">\n<h4><b>Puntos clave:</b></h4>\n<ul>\n<li>Sustancias húmicas derivadas al 100% de leonardita.</li>\n<li>Sin aditivos sintéticos ni microorganismos añadidos.</li>\n<li>Se sumi",
+   "note": false,
+   "rule": "l25-es-al",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "100% mineral de leonardita"
+   ],
+   "n": 1,
+   "near": "icado exclusivamente para Chemiseed Sdn. Bhd. y Kudzu Seeds Trading a partir de 100% mineral de leonardita y se utiliza para favorecer la estructura del suelo, la retención de nutrientes",
+   "note": false,
+   "rule": "l25-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ht: 8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display: i"
+   ],
+   "n": 1,
+   "near": "x 24px; border-radius: 4px; text-decoration: none; font-weight: bold; margin-right: 8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display: inline-block; background: #25D366; color: white; padding: 10px 24px; border-radius: 4px; text-decorati",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+   "key": "summary_html",
+   "locale": "id",
+   "matched": [
+    "100% bijih Leonardit"
+   ],
+   "n": 1,
+   "near": "pa yang dapat dan tidak dapat dilakukan SoilBoost EA, pembenah tanah humat dari 100% bijih Leonardite, untuk struktur tanah, retensi hara, daya simpan air, dan biologi tanah, menga",
+   "note": false,
+   "rule": "l25-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<li>100% zat humat dari Leonardite.</li>"
+   ],
+   "n": 1,
+   "near": "/i></b></p>\n</div>\n<div class=\"benefits-list\">\n<h4><b>Poin utama:</b></h4>\n<ul>\n<li>100% zat humat dari Leonardite.</li>\n<li>Tanpa tambahan aditif sintetis atau mikroba.</li>\n<li>Dipasok dalam bentuk ",
+   "note": false,
+   "rule": "l25-id-li",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "100% bijih Leonardit"
+   ],
+   "n": 1,
+   "near": "roduksi secara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading dari 100% bijih Leonardite dan digunakan untuk mendukung struktur tanah, retensi hara, dan aktivitas biol",
+   "note": false,
+   "rule": "l25-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+   "key": "summary_html",
+   "locale": "ms",
+   "matched": [
+    "100% bijih Leonardit"
+   ],
+   "n": 1,
+   "near": " boleh dan tidak boleh dilakukan oleh SoilBoost EA, perapi tanah humik daripada 100% bijih Leonardite, untuk struktur tanah, pengekalan nutrien, penahanan air dan biologi tanah, me",
+   "note": false,
+   "rule": "l25-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<li>100% bahan humik terbitan Leonardite.</li>"
+   ],
+   "n": 1,
+   "near": "</b></p>\n</div>\n<div class=\"benefits-list\">\n<h4><b>Perkara utama:</b></h4>\n<ul>\n<li>100% bahan humik terbitan Leonardite.</li>\n<li>Tanpa tambahan bahan sintetik atau mikrob.</li>\n<li>Dibekalkan dalam bentuk",
+   "note": false,
+   "rule": "l25-ms-li",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "100% bijih Leonardit"
+   ],
+   "n": 1,
+   "near": "kan secara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading daripada 100% bijih Leonardite dan digunakan untuk menyokong struktur tanah, pengekalan nutrien dan aktiviti ",
+   "note": false,
+   "rule": "l25-ms",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "the-science-behind-soil-health-a-beginners-guide-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ght:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "ding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;margin-right:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "best-cover-crops-for-tropical-climates-in-malaysia-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ght:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "ding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;margin-right:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "pre-monsoon-soil-preparation-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ght:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "ding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;margin-right:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ght:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "ding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;margin-right:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "durian-fruit-set-humic-acid-drought-resilience",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ght:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:in",
+    "ión</a> o escríbanos por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</"
+   ],
+   "n": 2,
+   "near": "su huerto, <a href=\"/es/pages/contacto?product=plant-boost\">solicite una cotización</a> o escríbanos por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a>.</p>\n  <h3>Recursos relacionados</h3>\n  <ul>\n  <li>\n<a href=\"/es/pages/mejorador-de-",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "soil-biology-malaysian-paddy-systems",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ght:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "ding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;margin-right:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "rubber-replanting-soil-biology",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ght:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "ding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;margin-right:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "reading-soil-test-reports-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ght:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "ding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;margin-right:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "oil-palm-replanting-soil-structure-cec-whc",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ght:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "ding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;margin-right:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "potassium-stress-tolerance-rubber-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ght:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "ding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;margin-right:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "paddy-iron-deficiency-humic-acid-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ght:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "ding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;margin-right:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "durian-phosphorus-root-depth-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ght:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "ding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;margin-right:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-cec-light-soils-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ght:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "ding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;margin-right:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "amino-acid-stress-recovery-drought-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ght:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "ding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;margin-right:8px;\">Ver todos los productos</a><a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ight:8px;\">Ver todas las semillas</a><a href=\"https://wa.me/60172374058\" style=\"display:in",
+    "tacto\">Solicite una cotización</a> o <a href=\"https://wa.me/60172374058\">contacte a nuestr"
+   ],
+   "n": 2,
+   "near": "mico para las condiciones de las plantaciones de Malasia. <a href=\"/es/pages/contacto\">Solicite una cotización</a> o <a href=\"https://wa.me/60172374058\">contacte a nuestro equipo por WhatsApp</a> para analizar los requisitos de sus lotes y recibir una recomendación a su ",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "soil-health-foundations-cover-crops-malaysian-plantations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "idos.</p><p>Contacte a Chemiseed por <a href=\"https://wa.me/60172374058\">WhatsApp</a> o <a"
+   ],
+   "n": 1,
+   "near": "y las condiciones de la zona radicular. No contiene inoculantes microbianos añadidos.</p><p>Contacte a Chemiseed por <a href=\"https://wa.me/60172374058\">WhatsApp</a> o <a href=\"/es/pages/contacto\">solicite una cotización</a> para recibir asesoría sobre la selección de es",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "soil-health-assessment-checklist-resource-guide-estate-managers",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ara sus condiciones. Contáctenos por <a href=\"https://wa.me/60172374058\">WhatsApp</a> o <a"
+   ],
+   "n": 1,
+   "near": "ejora y elegir la combinación adecuada de cultivos de cobertura y SoilBoost EA para sus condiciones. Contáctenos por <a href=\"https://wa.me/60172374058\">WhatsApp</a> o <a href=\"/es/pages/contacto\">solicite una cotización</a> para una consulta.</p><p>Consulte nuestro <a h",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "illas de cultivos de cobertura</a> o <a href=\"https://wa.me/60172374058?text=Quiero%20habl"
+   ],
+   "n": 1,
+   "near": "<a href=\"/es/collections/semillas-de-cultivos-de-cobertura\">gama completa de semillas de cultivos de cobertura</a> o <a href=\"https://wa.me/60172374058?text=Quiero%20hablar%20sobre%20una%20mezcla%20de%20varias%20especies%20de%20cultivos%20de%20cobertura%20para%20mi%20pla",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "why-cover-crop-failed-7-common-mistakes-fix",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "cimiento de un cultivo de cobertura? <a href=\"https://wa.me/60172374058?text=El%20establec"
+   ],
+   "n": 1,
+   "near": "ismos resultados.</p><p>¿Necesita ayuda para diagnosticar un problema de establecimiento de un cultivo de cobertura? <a href=\"https://wa.me/60172374058?text=El%20establecimiento%20de%20mi%20cultivo%20de%20cobertura%20no%20va%20bien.%20%C2%BFPuede%20su%20equipo%20ayudarme",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "eudr-compliance-malaysia-traceability-2026",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "tspks-2-oil-palm-replanting-malaysia-grant",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "tr4-banana-fusarium-wilt-soil-recovery-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "mspo-ghg-reporting-fertiliser-programme-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "indonesia-b40-biodiesel-palm-oil-supply-impact",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "rspo-ish-2024-standard-changes-smallholder-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "iron-toxicity-rice-paddy-soil-management-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "liming-acid-soils-tropical-malaysia-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "kcl-potassium-chloride-oil-palm-fertiliser-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "black-pepper-nutrition-sarawak-malaysia-yield",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "zinc-deficiency-paddy-rice-malaysia-agronomic-solutions",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "pineapple-nutrition-management-site-specific-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "rubber-ccru-2024-controlled-release-urea-hevea",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "oil-palm-planting-density-research-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "vermicompost-tropical-plantation-research-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "calcium-boron-tropical-fruit-mango-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "soil-organic-carbon-sequestration-oil-palm-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "mycorrhizal-fungi-oil-palm-phosphorus-uptake-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "phosphorus-fixation-acid-soils-malaysia-ultisols-management",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "soil-compaction-oil-palm-plantation-heavy-machinery-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "boron-deficiency-oil-palm-unopened-spear-malaysia-management",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "foliar-amino-acid-biostimulant-stress-recovery-oil-palm-rubber-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "water-hyacinth-green-manure-soil-amendment-malaysia-hyacinth-plus",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-mulch-soil-moisture-evapotranspiration-malaysia-water",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "seed-priming-legume-cover-crops-germination-tropical-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "sulfur-nutrition-rubber-tree-hevea-brasiliensis-latex-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "zinc-copper-deficiency-cacao-theobroma-malaysia-sabah-micronutrients",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "organic-matter-decomposition-tropical-soil-humic-acid-stability-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "oil-palm-frond-stacking-nutrient-recycling-decomposition-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ":bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:in"
+   ],
+   "n": 1,
+   "near": "color:white;padding:10px 24px;border-radius:4px;text-decoration:none;font-weight:bold;\">Ver todos los productos</a>  <a href=\"https://wa.me/60172374058\" style=\"display:inline-block;background:#25D366;color:white;padding:10px 24px;border-radius:4px;text-decoration:none;fo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "C)</a>, o escríbanos por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</"
+   ],
+   "n": 1,
+   "near": "href=\"/es/products/semillas-calopogonium-caeruleum-cc\">Calopogonium caeruleum (CC)</a>, o escríbanos por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a>.</p>",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "potassium-deficiency-oil-palm-smallholder",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "grónomo de Chemiseed por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</"
+   ],
+   "n": 1,
+   "near": "/contacto?product=soilboost-ea-1kg\">solicite una cotización</a> o hable con un agrónomo de Chemiseed por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a>.</p>\n<p>Este artículo ofrece información agronómica general. Los programas de nutrie",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "calopogonium-caeruleum-vs-mucunoides",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "grónomo de Chemiseed por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</"
+   ],
+   "n": 1,
+   "near": "?product=calopogonium-caeruleum-cc\">solicite una cotización</a> o hable con un agrónomo de Chemiseed por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a>.</p>\n<h2>Fuentes</h2>\n<ul>\n<li>Tropical Forages, ficha técnica de Calopogonium caeru",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "humic-acid-tropical-acid-soils-meta-analysis",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ble con un agrónomo de Chemiseed por <a href=\"https://wa.me/60172374058\">WhatsApp al +60 1"
+   ],
+   "n": 1,
+   "near": "a href=\"/es/pages/contacto?product=plant-boost\">solicite una cotización</a> o hable con un agrónomo de Chemiseed por <a href=\"https://wa.me/60172374058\">WhatsApp al +60 17-237 4058</a>.</p>\n<h2>Fuentes</h2>\n<ul>\n<li>Ampong, K., Thilakaranthna, M.S. &amp; Gorim, L.Y. (2",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-seed-mix-design-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "grónomo de Chemiseed por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</"
+   ],
+   "n": 1,
+   "near": "oques, <a href=\"/es/pages/contacto\">solicite una cotización</a> o hable con un agrónomo de Chemiseed por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a>. Hay semilla disponible de las tres especies: <a href=\"/es/products/semillas-pueraria-javanica-pj\"",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "oryctes-rhinoceros-lure-management",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "grónomo de Chemiseed por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</"
+   ],
+   "n": 1,
+   "near": "/es/pages/contacto?product=rb-lure\">solicite una cotización</a> o hable con un agrónomo de Chemiseed por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a>.</p>\n<h2>Fuentes</h2>\n<ul>\n<li>Paudel S, Jackson TA, Mansfield S, Ero M, Moore A, Ma",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "sugarcane-weevil-cane-phorus-ipm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ble con un agrónomo de Chemiseed por <a href=\"https://wa.me/60172374058\">WhatsApp al +60 1"
+   ],
+   "n": 1,
+   "near": "rus en sus campos, <a href=\"/es/pages/contacto\">solicite una cotización</a> o hable con un agrónomo de Chemiseed por <a href=\"https://wa.me/60172374058\">WhatsApp al +60 17-237 4058</a>.</p>\n<h2>Fuentes</h2>\n<ul>\n<li>Oehlschlager, A.C., Gonzalez, L., Gomez, M., Rodrigue",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "legume-green-manure-before-rice-rotation",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " una cotización</a> o escríbanos por <a href=\"https://wa.me/60172374058\">WhatsApp al +60 1"
+   ],
+   "n": 1,
+   "near": "tura\">gama de semillas de leguminosas</a>. <a href=\"/es/pages/contacto\">Solicite una cotización</a> o escríbanos por <a href=\"https://wa.me/60172374058\">WhatsApp al +60 17-237 4058</a>.</p>\n<h2>Fuentes</h2>\n<ul>\n<li>Clément, A., Ladha, J.K. &amp; Chalifour, F.P. (1998)",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea-cover-crop-pairing-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " una cotización</a> o escríbanos por <a href=\"https://wa.me/60172374058\">WhatsApp al +60 1"
+   ],
+   "n": 1,
+   "near": "omo de Chemiseed. <a href=\"/es/pages/contacto?product=soilboost-ea-1kg\">Solicite una cotización</a> o escríbanos por <a href=\"https://wa.me/60172374058\">WhatsApp al +60 17-237 4058</a>.</p>\n<h2>Fuentes</h2>\n<ul>\n<li>Ma, Y., Cheng, X. and Zhang, Y. (2024). The impact of",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "durian-phytophthora-integrated-soil",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "grónomo de Chemiseed por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</"
+   ],
+   "n": 1,
+   "near": "pages/contacto?product=plant-boost\">solicite una cotización</a> o hable con un agrónomo de Chemiseed por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a>. Para las decisiones de diagnóstico y tratamiento, trabaje con un fitopatólogo cualificado y siga ",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "stylosanthes-guianensis-manganese-acid-soils",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " una cotización</a> o escríbanos por <a href=\"https://wa.me/60172374058\">WhatsApp al +60 1"
+   ],
+   "n": 1,
+   "near": "a, el inoculante y el diseño de un ensayo. <a href=\"/es/pages/contacto\">Solicite una cotización</a> o escríbanos por <a href=\"https://wa.me/60172374058\">WhatsApp al +60 17-237 4058</a>.</p>\n<p>Para las coberturas habituales de la palma de aceite, consulte <a href=\"/es/",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "boron-cover-crops-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ón</a>, o escríbanos por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</"
+   ],
+   "n": 1,
+   "near": "bertura</a> mediante nuestro <a href=\"/es/pages/contacto\">formulario de cotización</a>, o escríbanos por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a>.</p>\n<h2>Fuentes</h2>\n<ul>\n<li>Pipai, R., McNeill, A., Unkovich, M., Banabas, M. &am",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "cacao-black-pod-husk-compost-shade",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "grónomo de Chemiseed por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</"
+   ],
+   "n": 1,
+   "near": "pages/contacto?product=plant-boost\">solicite una cotización</a> o hable con un agrónomo de Chemiseed por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a>. Para el diagnóstico y el manejo de enfermedades, trabaje con un fitopatólogo calificado y siga el",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "mycorrhizae-nursery-stage-phosphorus-seedling",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ión</a> o escríbanos por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</"
+   ],
+   "n": 1,
+   "near": "vero. <a href=\"/es/pages/contacto?product=soilboost-ea-1kg\">Solicite una cotización</a> o escríbanos por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a>.</p>\n<h2>Fuentes</h2>\n<ul>\n<li>Blal, B., Morel, C., Gianinazzi-Pearson, V., Fardeau,",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "living-mulch-or-irrigation-dry-season",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " una cotización</a> o escríbanos por <a href=\"https://wa.me/60172374058\">WhatsApp al +60 1"
+   ],
+   "n": 1,
+   "near": "e, su suelo y su riesgo de períodos secos. <a href=\"/es/pages/contacto\">Solicite una cotización</a> o escríbanos por <a href=\"https://wa.me/60172374058\">WhatsApp al +60 17-237 4058</a>.</p>\n<h2>Fuentes</h2>\n<ul>\n<li>Tropical Forages (CIAT and ILRI, 2020). <em>Neustanth",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "vetiver-hedgerows-vs-cover-crops-slopes",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ble con un agrónomo de Chemiseed por <a href=\"https://wa.me/60172374058\">WhatsApp al +60 1"
+   ],
+   "n": 1,
+   "near": " de cobertura</a>, <a href=\"/es/pages/contacto\">solicite una cotización</a> o hable con un agrónomo de Chemiseed por <a href=\"https://wa.me/60172374058\">WhatsApp al +60 17-237 4058</a>.</p>\n<h2>Fuentes</h2>\n<ul>\n<li>Aziz, S., &amp; Islam, M. S. (2023). Erosion and runo",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "replant-year-cover-crop-establishment-calendar",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ión</a> o escríbanos por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</"
+   ],
+   "n": 1,
+   "near": ". <a href=\"/es/pages/contacto?product=pueraria-javanica-pj\">Solicite una cotización</a> o escríbanos por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a>.</p>\n<h2>Fuentes</h2>\n<ul>\n<li>Tropical Forages, Pueraria / Neustanthus phaseoloides",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "cost-stack-cover-crop-vs-herbicide-vs-manual",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ión</a> o escríbanos por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</"
+   ],
+   "n": 1,
+   "near": " con un agrónomo de Chemiseed. <a href=\"/es/pages/contacto\">Solicite una cotización</a> o escríbanos por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a>.</p>\n<h2>Fuentes</h2>\n<ul>\n<li>Tropical Forages, Pueraria / Neustanthus phaseoloides",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "biofertilisers-oil-palm-pgpr-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "grónomo de Chemiseed por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</"
+   ],
+   "n": 1,
+   "near": "pages/contacto?product=plant-boost\">solicite una cotización</a> o hable con un agrónomo de Chemiseed por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a>.</p>\n<h2>Fuentes</h2>\n<ul>\n<li>Peng, S.H.T., Chee, K.H., Saud, H.M., Yusop, M.R. &am",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "soil-microbiome-testing-estates",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " una cotización</a> o escríbanos por <a href=\"https://wa.me/60172374058\">WhatsApp al +60 1"
+   ],
+   "n": 1,
+   "near": "bioma, hable con un agrónomo de Chemiseed. <a href=\"/es/pages/contacto\">Solicite una cotización</a> o escríbanos por <a href=\"https://wa.me/60172374058\">WhatsApp al +60 17-237 4058</a>.</p>\n<h2>Fuentes</h2>\n<ul>\n<li>Ding, J.Y.M., Ho, L.S., Ibrahim, J., Teh, C.K. and Go",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "eudr-documentation-toolkit-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ión</a> o escríbanos por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</"
+   ],
+   "n": 1,
+   "near": ". <a href=\"/es/pages/contacto?product=pueraria-javanica-pj\">Solicite una cotización</a> o escríbanos por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a>. Para las obligaciones regulatorias en sí, consulte a un asesor de cumplimiento calificado.</p>\n<h",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "100% Leonardite"
+   ],
+   "n": 1,
+   "near": "sively for Chemiseed Sdn. Bhd. (Malaysia) and Kudzu Seeds Trading, sourced from 100% Leonardite ore, used to support soil condition and the efficiency of an existing fertilise",
+   "note": false,
+   "rule": "l25-en",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "plant-boost",
+   "key": "meta_description",
+   "locale": "es",
+   "matched": [
+    "A 25kg: acondicionador de leonardita. Garantizado: al menos 82% de ácido húmico según anál"
+   ],
+   "n": 1,
+   "near": "SoilBoost EA 25kg: acondicionador de leonardita. Garantizado: al menos 82% de ácido húmico según análisis de laboratorio; COA por lote. Cotización a granel.",
+   "note": true,
+   "rule": "n25-82",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "leonardita al 100%"
+   ],
+   "n": 1,
+   "near": "ara Chemiseed Sdn. Bhd. (Malasia) y Kudzu Seeds Trading, obtenido de mineral de leonardita al 100%, que se utiliza para favorecer la condición del suelo y la eficiencia de un pro",
+   "note": false,
+   "rule": "l25-es-rev",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<strong>Garantizado: al menos 82% de ácido húmico según análisis de laboratorio</strong>. "
+   ],
+   "n": 1,
+   "near": "e3d8;border-radius:6px;font-size:0.95em;\">\n<strong>Análisis típico</strong><br>\n<strong>Garantizado: al menos 82% de ácido húmico según análisis de laboratorio</strong>. pH 3.84. Azufre 0.45% en la muestra tal como se recibió (la muestra tenía 25.81% de",
+   "note": true,
+   "rule": "n25-82",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "100 % de minerai de léonardite"
+   ],
+   "n": 1,
+   "near": "xclusivement pour Chemiseed Sdn. Bhd. (Malaisie) et Kudzu Seeds Trading, issu à 100 % de minerai de léonardite, utilisé pour favoriser l'état du sol et l'efficacité d'un programme de fertili",
+   "note": false,
+   "rule": "l25-fr",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "100% bijih Leonardit"
+   ],
+   "n": 1,
+   "near": "if untuk Chemiseed Sdn. Bhd. (Malaysia) dan Kudzu Seeds Trading, bersumber dari 100% bijih Leonardite, dan digunakan untuk mendukung kondisi tanah serta efisiensi program pemupukan",
+   "note": false,
+   "rule": "l25-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "100% bijih Leonardit"
+   ],
+   "n": 1,
+   "near": "ntuk Chemiseed Sdn. Bhd. (Malaysia) dan Kudzu Seeds Trading, bersumber daripada 100% bijih Leonardite, dan digunakan untuk menyokong keadaan tanah serta kecekapan program baja sedi",
+   "note": false,
+   "rule": "l25-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "pt-BR",
+   "matched": [
+    "100% de minério de leonardita"
+   ],
+   "n": 1,
+   "near": "vamente para a Chemiseed Sdn. Bhd. (Malásia) e a Kudzu Seeds Trading, obtido de 100% de minério de leonardita, usado para favorecer a condição do solo e a eficiência de um programa de aduba",
+   "note": false,
+   "rule": "l25-pt",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "th",
+   "matched": [
+    "ลีโอนาร์ไดต์ 100%"
+   ],
+   "n": 1,
+   "near": "ผลิตเฉพาะสำหรับ Chemiseed Sdn. Bhd. (มาเลเซีย) และ Kudzu Seeds Trading ได้จากแร่ลีโอนาร์ไดต์ 100% ใช้เพื่อส่งเสริมสภาพดินและประสิทธิภาพของโปรแกรมการใส่ปุ๋ยที่มีอยู่ SoilBoost EA",
+   "note": false,
+   "rule": "l25-th-rev",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "100% Leonardite"
+   ],
+   "n": 1,
+   "near": "and Kudzu Seeds Trading, formulated for tropical plantation crops. Derived from 100% Leonardite ore, it supplies humic and fulvic fractions to the root zone and is used to sup",
+   "note": false,
+   "rule": "l25-en",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea-1kg",
+   "key": "meta_description",
+   "locale": "es",
+   "matched": [
+    "EA 1kg: acondicionador de leonardita. Garantizado: al menos 82% de ácido húmico según anál"
+   ],
+   "n": 1,
+   "near": "SoilBoost EA 1kg: acondicionador de leonardita. Garantizado: al menos 82% de ácido húmico según análisis de laboratorio; COA por lote. Solicite una cotización.",
+   "note": true,
+   "rule": "n25-82",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "leonardita al 100%"
+   ],
+   "n": 1,
+   "near": "ading, formulado para cultivos tropicales de plantación. Obtenido de mineral de leonardita al 100%, aporta fracciones húmicas y fúlvicas a la zona radicular y se utiliza para fav",
+   "note": false,
+   "rule": "l25-es-rev",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<strong>Garantizado: al menos 82% de ácido húmico según análisis de laboratorio</strong>. "
+   ],
+   "n": 1,
+   "near": "e3d8;border-radius:6px;font-size:0.95em;\">\n<strong>Análisis típico</strong><br>\n<strong>Garantizado: al menos 82% de ácido húmico según análisis de laboratorio</strong>. pH 3.84. Azufre 0.45% en la muestra tal como se recibió (la muestra tenía 25.81% de",
+   "note": true,
+   "rule": "n25-82",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "100% bijih Leonardit"
+   ],
+   "n": 1,
+   "near": "Seeds Trading, dan diformulasikan untuk tanaman perkebunan tropis. Berasal dari 100% bijih Leonardite, produk ini memasok fraksi humat dan fulvat ke zona akar dan digunakan untuk m",
+   "note": false,
+   "rule": "l25-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "100% bijih Leonardit"
+   ],
+   "n": 1,
+   "near": "Trading, dan diformulasikan untuk tanaman perladangan tropika. Berasal daripada 100% bijih Leonardite, ia membekalkan pecahan humik dan fulvik ke zon akar dan digunakan untuk menyo",
+   "note": false,
+   "rule": "l25-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soil-conditioner-soilboost-ea-500g",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "100% Leonardite"
+   ],
+   "n": 1,
+   "near": "Trading, designed to enhance soil health and support plant growth. Derived from 100% Leonardite ore. Whether you are nurturing a garden, flower bed, or vegetable patch, SoilBo",
+   "note": false,
+   "rule": "l25-en",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "soil-conditioner-soilboost-ea-500g",
+   "key": "meta_description",
+   "locale": "es",
+   "matched": [
+    "dor de leonardita, paquete de prueba. Garantizado: al menos 82% de ácido húmico según anál"
+   ],
+   "n": 1,
+   "near": "SoilBoost EA 500g: acondicionador de leonardita, paquete de prueba. Garantizado: al menos 82% de ácido húmico según análisis de laboratorio; COA a solicitud.",
+   "note": true,
+   "rule": "n25-82",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soil-conditioner-soilboost-ea-500g",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "leonardita al 100%"
+   ],
+   "n": 1,
+   "near": "lud del suelo y favorecer el crecimiento de las plantas. Obtenido de mineral de leonardita al 100%. Ya sea que cuide un jardín, un macizo de flores o un huerto, SoilBoost EA se u",
+   "note": false,
+   "rule": "l25-es-rev",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "soil-conditioner-soilboost-ea-500g",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<strong>Garantizado: al menos 82% de ácido húmico según análisis de laboratorio</strong>. "
+   ],
+   "n": 1,
+   "near": "e3d8;border-radius:6px;font-size:0.95em;\">\n<strong>Análisis típico</strong><br>\n<strong>Garantizado: al menos 82% de ácido húmico según análisis de laboratorio</strong>. pH 3.84. Azufre 0.45% en la muestra tal como se recibió (la muestra tenía 25.81% de",
+   "note": true,
+   "rule": "n25-82",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soil-conditioner-soilboost-ea-500g",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "100% bijih Leonardit"
+   ],
+   "n": 1,
+   "near": "uk meningkatkan kesehatan tanah dan mendukung pertumbuhan tanaman. Berasal dari 100% bijih Leonardite. Baik Anda merawat taman, bedeng bunga, maupun bedeng sayuran, SoilBoost EA di",
+   "note": false,
+   "rule": "l25-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soil-conditioner-soilboost-ea-500g",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "100% bijih Leonardit"
+   ],
+   "n": 1,
+   "near": "eningkatkan kesihatan tanah dan menyokong pertumbuhan tanaman. Berasal daripada 100% bijih Leonardite. Sama ada anda menjaga taman, batas bunga atau batas sayur, SoilBoost EA digun",
+   "note": false,
+   "rule": "l25-ms",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "hyacinth-plus",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "cinth-plus\">envíe una consulta</a> o <a href=\"https://wa.me/60172374058?text=Hola%20Chemis"
+   ],
+   "n": 1,
+   "near": "azo de entrega y la entrega en su sitio: <a href=\"/es/pages/contacto?product=hyacinth-plus\">envíe una consulta</a> o <a href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%20me%20gustar%C3%ADa%20una%20cotizaci%C3%B3n%20de%20Hyacinth%20Plus.\">escríbanos por WhatsApp<",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "o escríbanos por WhatsApp al +60 17-237 4058."
+   ],
+   "n": 1,
+   "near": "nsabilidad del comprador. Solicite una cotización indicando su país de destino, o escríbanos por WhatsApp al +60 17-237 4058.\"}}]}</script>\n\n</div><p style=\"margin-top:1rem;\">Novedad: lea la <a href=\"/es/p",
+   "note": false,
+   "rule": "w25-es-coll",
+   "type": "collection"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-seeds",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "estino, o escríbanos por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</"
+   ],
+   "n": 1,
+   "near": "or. <a href=\"/es/pages/contacto\">Solicitar cotización</a> indicando su país de destino, o escríbanos por WhatsApp al <a href=\"https://wa.me/60172374058\">+60 17-237 4058</a>.</div>\n</details>\n\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\"",
+   "note": true,
+   "rule": "n25-wa-es",
+   "type": "collection"
+  },
+  {
+   "action": "change",
+   "handle": "soil-conditioners",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "100% Leonardite"
+   ],
+   "n": 1,
+   "near": " Activator.</p><p>SoilBoost EA is a proprietary humic acid product sourced from 100% Leonardite ore. It is used to support soil structure, to form stable complexes with micron",
+   "note": false,
+   "rule": "l25-en",
+   "type": "collection"
+  },
+  {
+   "action": "change",
+   "handle": "soil-conditioners",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "está garantizado: al menos 82% de ácido húmico según"
+   ],
+   "n": 1,
+   "near": "s de plantación tropicales.</p>\n<p>El contenido de ácido húmico de SoilBoost EA está garantizado: al menos 82% de ácido húmico según análisis de laboratorio. Los demás valores de la especificación publicada son v",
+   "note": false,
+   "rule": "g25-es-coll",
+   "type": "collection"
+  },
+  {
+   "action": "change",
+   "handle": "soil-conditioners",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "leonardita 100%"
+   ],
+   "n": 1,
+   "near": "lBoost EA es un producto de ácido húmico de marca propia obtenido de mineral de leonardita 100%. Se utiliza para apoyar la estructura del suelo, formar complejos estables con ",
+   "note": false,
+   "rule": "l25-es-rev",
+   "type": "collection"
+  },
+  {
+   "action": "note",
+   "handle": "soil-conditioners",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "do húmico de SoilBoost EA está garantizado en un mínimo del 82% según análisis de laborato"
+   ],
+   "n": 1,
+   "near": "o, durián, arroz y cultivos de plantación tropicales.</p>\n<p>El contenido de ácido húmico de SoilBoost EA está garantizado en un mínimo del 82% según análisis de laboratorio. Los demás valores de la especificación publicada son valores típicos, no garantizados. La leonardita es un m",
+   "note": true,
+   "rule": "n25-82",
+   "type": "collection"
+  },
+  {
+   "action": "change",
+   "handle": "soil-conditioners",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Nilai spesifikasi SoilBoost EA yang dipublikasikan adalah nilai tipikal, bukan konstanta y"
+   ],
+   "n": 1,
+   "near": " untuk kelapa sawit, karet, durian, padi, dan tanaman perkebunan tropis.</p>\n<p>Nilai spesifikasi SoilBoost EA yang dipublikasikan adalah nilai tipikal, bukan konstanta yang dijamin: asam humat 96,55% menurut analisis laboratorium. Leonardite adalah mineral hasil tambang dan setiap batch bervariasi, sehingga s",
+   "note": false,
+   "rule": "h25-coll-id",
+   "type": "collection"
+  },
+  {
+   "action": "change",
+   "handle": "soil-conditioners",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "100% bijih Leonardit"
+   ],
+   "n": 1,
+   "near": "ator.</p><p>SoilBoost EA adalah produk asam humat eksklusif yang bersumber dari 100% bijih Leonardite. Produk ini digunakan untuk mendukung struktur tanah, membentuk kompleks yang ",
+   "note": false,
+   "rule": "l25-id",
+   "type": "collection"
+  },
+  {
+   "action": "change",
+   "handle": "soil-conditioners",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Nilai spesifikasi yang diterbitkan untuk SoilBoost EA ialah nilai tipikal, bukan pemalar y"
+   ],
+   "n": 1,
+   "near": "suai untuk kelapa sawit, getah, durian, padi dan tanaman ladang tropika.</p>\n<p>Nilai spesifikasi yang diterbitkan untuk SoilBoost EA ialah nilai tipikal, bukan pemalar yang dijamin: asid humik 96.55% mengikut analisis makmal. Leonardite ialah mineral yang dilombong dan kelompoknya berbeza-beza, jadi siji",
+   "note": false,
+   "rule": "h25-coll-ms",
+   "type": "collection"
+  },
+  {
+   "action": "change",
+   "handle": "soil-conditioners",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "100% bijih Leonardit"
+   ],
+   "n": 1,
+   "near": "</p><p>SoilBoost EA ialah produk asid humik proprietari yang diperoleh daripada 100% bijih Leonardite. Ia digunakan untuk menyokong struktur tanah, membentuk kompleks yang stabil d",
+   "note": false,
+   "rule": "l25-ms",
+   "type": "collection"
+  }
+ ],
+ "saved": 74,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "g25-es | es | page | change": {
+   "matches": 4,
+   "records": 2
+  },
+  "g25-es-cite | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "g25-es-coll | es | collection | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "g25-es-obs | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "h25-calc-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "h25-calc-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "h25-cite-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "h25-cite-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "h25-coll-id | id | collection | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "h25-coll-ms | ms | collection | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "h25-dist-desc-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "h25-dist-desc-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "h25-dist-faq-id | id | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "h25-dist-faq-ms | ms | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "h25-dist-faq2-id | id | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "h25-dist-faq2-ms | ms | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "h25-dist-spec-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "h25-dist-spec-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "h25-faq-id | id | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "h25-faq-ms | ms | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "h25-faq2-id | id | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "h25-faq2-ms | ms | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "h25-llms-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "h25-llms-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "h25-obs-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "h25-obs-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "h25-obs2-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "h25-obs2-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l25-en | en | article | change": {
+   "matches": 5,
+   "records": 3
+  },
+  "l25-en | en | collection | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l25-en | en | page | change": {
+   "matches": 17,
+   "records": 4
+  },
+  "l25-en | en | product | change": {
+   "matches": 3,
+   "records": 3
+  },
+  "l25-en-cell | en | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "l25-es | es | article | change": {
+   "matches": 5,
+   "records": 4
+  },
+  "l25-es | es | page | change": {
+   "matches": 7,
+   "records": 3
+  },
+  "l25-es-al | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l25-es-cell | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l25-es-enun | es | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "l25-es-meta | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l25-es-rev | es | collection | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l25-es-rev | es | page | change": {
+   "matches": 9,
+   "records": 1
+  },
+  "l25-es-rev | es | product | change": {
+   "matches": 3,
+   "records": 3
+  },
+  "l25-fr | fr | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l25-id | id | article | change": {
+   "matches": 5,
+   "records": 4
+  },
+  "l25-id | id | collection | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l25-id | id | page | change": {
+   "matches": 18,
+   "records": 5
+  },
+  "l25-id | id | product | change": {
+   "matches": 3,
+   "records": 3
+  },
+  "l25-id-cell | id | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "l25-id-li | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l25-ms | ms | article | change": {
+   "matches": 5,
+   "records": 4
+  },
+  "l25-ms | ms | collection | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l25-ms | ms | page | change": {
+   "matches": 18,
+   "records": 5
+  },
+  "l25-ms | ms | product | change": {
+   "matches": 3,
+   "records": 3
+  },
+  "l25-ms-cell | ms | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "l25-ms-li | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l25-pt | pt-BR | page | change": {
+   "matches": 8,
+   "records": 1
+  },
+  "l25-pt | pt-BR | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l25-pt-cell | pt-BR | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l25-pt-meta | pt-BR | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l25-th-rev | th | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "n25-82 | es | collection | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "n25-82 | es | page | note": {
+   "matches": 15,
+   "records": 6
+  },
+  "n25-82 | es | product | note": {
+   "matches": 6,
+   "records": 6
+  },
+  "n25-cite-id | id | page | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "n25-cite-ms | ms | page | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "n25-wa-es | es | article | note": {
+   "matches": 88,
+   "records": 86
+  },
+  "n25-wa-es | es | collection | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "n25-wa-es | es | page | note": {
+   "matches": 158,
+   "records": 61
+  },
+  "n25-wa-es | es | product | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "r25-leo-th | th | page | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "v25-erc | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "v25-erc | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "v25-erc | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "v25-erc | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "v25-nfc | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "v25-nfc | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "v25-nfc | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "v25-nfc | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "v25-sbe | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "v25-sbe | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "v25-sbe | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "v25-sbe | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "w25-es-coll | es | collection | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "w25-es-events | es | page | change": {
+   "matches": 2,
+   "records": 1
+  }
+ }
+}
