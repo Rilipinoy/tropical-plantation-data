@@ -1,7 +1,7 @@
 {
  "store": "chemiseed",
- "active": false,
- "apply": false,
+ "active": true,
+ "apply": true,
  "languages": [
   "es",
   "fr",
@@ -10,7 +10,7 @@
   "pt-BR",
   "th"
  ],
- "status": "16 Dec 2026 (CS audit): calculator scripts that send visitors outside the Malaysia market to Windhi (nfc v8, erc v4, sbe v5). Goes live together with theme CS v63, only after Shaharil's yes. Dry run 07:07Z: 12 records, as expected; waiting for Shaharil.",
+ "status": "16 Dec 2026 (CS audit): calculator scripts that send visitors outside the Malaysia market to Windhi (nfc v8, erc v4, sbe v5). Goes live together with theme CS v63, only after Shaharil's yes. Dry run 07:07Z: 12 records, as expected; Shaharil said yes 16 Dec 15:17; applied with the CS v63 publish.",
  "rules": [
   {
    "id": "v29-nfc",
