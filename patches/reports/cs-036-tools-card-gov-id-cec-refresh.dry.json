@@ -1,0 +1,275 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "outdated": [],
+ "patch": "cs-036-tools-card-gov-id-cec-refresh",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "tools",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\n</div>\n<div class=\"cht-help\">"
+   ],
+   "n": 1,
+   "near": "ass=\"cht-open\" href=\"/es/pages/conversor-de-unidades\">Abrir conversor</a>\n</div>\n</div>\n<div class=\"cht-help\">\n<h2>¿No sabe qué herramienta usar?</h2>\n<p>Nuestros agrónomos pueden recomendar",
+   "note": false,
+   "rule": "tools-card-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "tools",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\n</div>\n<div class=\"cht-help\">"
+   ],
+   "n": 1,
+   "near": "p>\n<a class=\"cht-open\" href=\"/id/pages/unit-converter\">Buka konverter</a>\n</div>\n</div>\n<div class=\"cht-help\">\n<h2>Tidak yakin alat mana yang perlu digunakan?</h2>\n<p>Agronom kami dapat mere",
+   "note": false,
+   "rule": "tools-card-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "tools",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "\n</div>\n<div class=\"cht-help\">"
+   ],
+   "n": 1,
+   "near": "</p>\n<a class=\"cht-open\" href=\"/ms/pages/unit-converter\">Buka penukar</a>\n</div>\n</div>\n<div class=\"cht-help\">\n<h2>Tidak pasti alat mana yang perlu digunakan?</h2>\n<p>Ahli agronomi kami bole",
+   "note": false,
+   "rule": "tools-card-ms",
+   "type": "page"
+  },
+  {
+   "action": "refresh",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [],
+   "n": 1,
+   "near": "",
+   "note": false,
+   "rule": "refresh",
+   "type": "page"
+  },
+  {
+   "action": "refresh",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [],
+   "n": 1,
+   "near": "",
+   "note": false,
+   "rule": "refresh",
+   "type": "page"
+  },
+  {
+   "action": "refresh",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [],
+   "n": 1,
+   "near": "",
+   "note": false,
+   "rule": "refresh",
+   "type": "page"
+  },
+  {
+   "action": "refresh",
+   "handle": "humic-acid-for-soil-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [],
+   "n": 1,
+   "near": "",
+   "note": false,
+   "rule": "refresh",
+   "type": "page"
+  },
+  {
+   "action": "refresh",
+   "handle": "humic-acid-for-soil-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [],
+   "n": 1,
+   "near": "",
+   "note": false,
+   "rule": "refresh",
+   "type": "page"
+  },
+  {
+   "action": "refresh",
+   "handle": "humic-acid-for-plantations",
+   "key": "body_html",
+   "locale": "th",
+   "matched": [],
+   "n": 1,
+   "near": "",
+   "note": false,
+   "rule": "refresh",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "hubungi tim Malaysia kami"
+   ],
+   "n": 1,
+   "near": "uk penawaran harga atau pertanyaan tender, gunakan formulir penawaran kami atau hubungi tim Malaysia kami.</p>\n<p style=\"margin: 18px 0 0 0;\"><a href=\"/id/pages/contact-us?country=Malay",
+   "note": false,
+   "rule": "gov-id-team",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ", Selangor, memasok sejak 2003, dengan pengiriman lokal dan tim di Malaysia untuk pertanya"
+   ],
+   "n": 1,
+   "near": "olor: #333;\">Perusahaan terdaftar lokal (Sdn. Bhd.) yang berbasis di Subang Jaya, Selangor, memasok sejak 2003, dengan pengiriman lokal dan tim di Malaysia untuk pertanyaan pengadaan dan tender.</p>\n</div>\n<div style=\"background: #ffffff; border: 1px solid #d4e6f0; border-ra",
+   "note": true,
+   "rule": "gov-id-left",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "anyaan tender, gunakan borang sebut harga kami atau hubungi pasukan Malaysia kami.</p>",
+    "ngor, membekal sejak 2003, dengan penghantaran tempatan dan pasukan di Malaysia untuk pert"
+   ],
+   "n": 2,
+   "near": "anian Malaysia (DOA) untuk eksport, atas permintaan. Untuk sebut harga atau pertanyaan tender, gunakan borang sebut harga kami atau hubungi pasukan Malaysia kami.</p>\n<p style=\"margin: 18px 0 0 0;\"><a href=\"/ms/pages/contact-us?country=Malaysia\" ",
+   "note": true,
+   "rule": "gov-id-left",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "potassium-deficiency-oil-palm-malaysia-yield-smallholder",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "such as SoilBoost EA supports soil structure and cation exchange capacity as part of a bal"
+   ],
+   "n": 1,
+   "near": "ain potassium and other cations against leaching. A humic acid soil conditioner such as SoilBoost EA supports soil structure and cation exchange capacity as part of a balanced programme. It does not supply potassium and does not replace a potassium fertiliser, but o",
+   "note": false,
+   "rule": "cec-pot-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "potassium-deficiency-oil-palm-malaysia-yield-smallholder",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "seperti SoilBoost EA mendukung struktur tanah dan kapasitas tukar kation sebagai bagian da"
+   ],
+   "n": 1,
+   "near": "menahan kalium dan kation lain terhadap pencucian. Kondisioner tanah asam humat seperti SoilBoost EA mendukung struktur tanah dan kapasitas tukar kation sebagai bagian dari program yang seimbang. Ini tidak memasok kalium dan tidak menggantikan pupuk kalium, tetapi pada blok ",
+   "note": false,
+   "rule": "cec-pot-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "potassium-deficiency-oil-palm-malaysia-yield-smallholder",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "seperti SoilBoost EA menyokong struktur tanah dan kapasiti pertukaran kation sebagai sebah"
+   ],
+   "n": 1,
+   "near": "engekalkan kalium dan kation lain daripada larut lesap. Perapi tanah asid humik seperti SoilBoost EA menyokong struktur tanah dan kapasiti pertukaran kation sebagai sebahagian daripada program seimbang. Ia tidak membekalkan kalium dan tidak menggantikan baja kalium, tetapi pada blo",
+   "note": false,
+   "rule": "cec-pot-ms",
+   "type": "article"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "cec-pot-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "cec-pot-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "cec-pot-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "gov-id-left | id | page | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "gov-id-left | ms | page | note": {
+   "matches": 2,
+   "records": 1
+  },
+  "gov-id-team | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "refresh | es | page | refresh": {
+   "matches": 1,
+   "records": 1
+  },
+  "refresh | fr | page | refresh": {
+   "matches": 1,
+   "records": 1
+  },
+  "refresh | id | page | refresh": {
+   "matches": 1,
+   "records": 1
+  },
+  "refresh | ms | page | refresh": {
+   "matches": 2,
+   "records": 2
+  },
+  "refresh | th | page | refresh": {
+   "matches": 1,
+   "records": 1
+  },
+  "tools-card-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tools-card-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tools-card-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
