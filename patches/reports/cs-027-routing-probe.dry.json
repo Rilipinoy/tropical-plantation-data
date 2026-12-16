@@ -1,0 +1,1233 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "patch": "cs-027-routing-probe",
+ "rows": [
+  {
+   "action": "note",
+   "handle": "contact-us",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "eq\">*</span> <span class=\"cs-eq-hint\">Include your country code, e.g. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "ass=\"cs-eq-row\">\n<label for=\"cs-eq-phone\">Phone or WhatsApp <span class=\"cs-eq-req\">*</span> <span class=\"cs-eq-hint\">Include your country code, e.g. +60 17-237-4058</span></label>\n<input id=\"cs-eq-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\" req",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "contact-us",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "n> <span class=\"cs-eq-hint\">Incluya el código de su país, por ejemplo +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "ow\">\n<label for=\"cs-eq-phone\">Teléfono o WhatsApp <span class=\"cs-eq-req\">*</span> <span class=\"cs-eq-hint\">Incluya el código de su país, por ejemplo +60 17-237-4058</span></label>\n<input id=\"cs-eq-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\" req",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "contact-us",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "span> <span class=\"cs-eq-hint\">Indiquez votre indicatif pays, par ex. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "row\">\n<label for=\"cs-eq-phone\">Téléphone ou WhatsApp <span class=\"cs-eq-req\">*</span> <span class=\"cs-eq-hint\">Indiquez votre indicatif pays, par ex. +60 17-237-4058</span></label>\n<input id=\"cs-eq-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\" req",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "contact-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "eq\">*</span> <span class=\"cs-eq-hint\">Sertakan kode negara Anda, mis. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "\"cs-eq-row\">\n<label for=\"cs-eq-phone\">Telepon atau WhatsApp <span class=\"cs-eq-req\">*</span> <span class=\"cs-eq-hint\">Sertakan kode negara Anda, mis. +60 17-237-4058</span></label>\n<input id=\"cs-eq-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\" req",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "contact-us",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "req\">*</span> <span class=\"cs-eq-hint\">Sertakan kod negara anda, cth. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "=\"cs-eq-row\">\n<label for=\"cs-eq-phone\">Telefon atau WhatsApp <span class=\"cs-eq-req\">*</span> <span class=\"cs-eq-hint\">Sertakan kod negara anda, cth. +60 17-237-4058</span></label>\n<input id=\"cs-eq-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\" req",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "contact-us",
+   "key": "body_html",
+   "locale": "pt-BR",
+   "matched": [
+    "</span> <span class=\"cs-eq-hint\">Inclua o código do país, por exemplo +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "eq-row\">\n<label for=\"cs-eq-phone\">Telefone ou WhatsApp <span class=\"cs-eq-req\">*</span> <span class=\"cs-eq-hint\">Inclua o código do país, por exemplo +60 17-237-4058</span></label>\n<input id=\"cs-eq-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\" req",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "contact-us",
+   "key": "body_html",
+   "locale": "th",
+   "matched": [
+    "lass=\"cs-eq-req\">*</span> <span class=\"cs-eq-hint\">ใส่รหัสประเทศ เช่น +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": ">\n<div class=\"cs-eq-row\">\n<label for=\"cs-eq-phone\">โทรศัพท์หรือ WhatsApp <span class=\"cs-eq-req\">*</span> <span class=\"cs-eq-hint\">ใส่รหัสประเทศ เช่น +60 17-237-4058</span></label>\n<input id=\"cs-eq-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\" req",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "events",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<p>Yes. Message us on WhatsApp at +60 17-237 4058 or use the contact form ",
+    "swer\":{\"@type\":\"Answer\",\"text\":\"Yes. Message Chemiseed on WhatsApp at +60 17-237 4058 or u"
+   ],
+   "n": 2,
+   "near": "ss=\"csev-faq\">\n<h3>Can I arrange a meeting with Chemiseed at a trade show?</h3>\n<p>Yes. Message us on WhatsApp at +60 17-237 4058 or use the contact form with the event name, your crop and your planted or planned hectarage. We will co",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "events",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<p>Ya. Hantar mesej kepada kami di WhatsApp di +60 17-237 4058 atau gunakan borang hubu",
+    "pe\":\"Answer\",\"text\":\"Ya. Hantar mesej kepada Chemiseed di WhatsApp di +60 17-237 4058 atau"
+   ],
+   "n": 2,
+   "near": ">Bolehkah saya mengatur pertemuan dengan Chemiseed di pameran perdagangan?</h3>\n<p>Ya. Hantar mesej kepada kami di WhatsApp di +60 17-237 4058 atau gunakan borang hubungi dengan nama acara, tanaman anda dan keluasan hektar yang ditanam atau diranc",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "terms-of-service",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<li>Buyers in Malaysia: Zaid Jamaludin, <a href=\"mailto:zaid@chemiseed.com\">zaid",
+    "<li>Pembeli di Malaysia: Zaid Jamaludin, <a href=\"mailto:zaid@chemiseed.com\">zaid"
+   ],
+   "n": 2,
+   "near": ", Sungai Penaga Industrial Park, 47500 Subang Jaya, Selangor, Malaysia</p>\n<ul>\n<li>Buyers in Malaysia: Zaid Jamaludin, <a href=\"mailto:zaid@chemiseed.com\">zaid@chemiseed.com</a>\n</li>\n<li>Buyers outside Malaysia: Windhi Trianugrayati, <a h",
+   "note": true,
+   "rule": "n27-zaid-before",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "terms-of-service",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Zaid Jamaludin, <a href=\"mailto:zaid@chemiseed.com\">zaid@chemiseed.com</a>"
+   ],
+   "n": 2,
+   "near": "al Park, 47500 Subang Jaya, Selangor, Malaysia</p>\n<ul>\n<li>Buyers in Malaysia: Zaid Jamaludin, <a href=\"mailto:zaid@chemiseed.com\">zaid@chemiseed.com</a>\n</li>\n<li>Buyers outside Malaysia: Windhi Trianugrayati, <a href=\"mailto:windhi",
+   "note": true,
+   "rule": "n27-zaid-after",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "@chemiseed.com\">zaid",
+    "mes you handle, and we will come back with terms. You can also email <a href=\"mailto:zaid"
+   ],
+   "n": 2,
+   "near": "erritory</h2>\n<p>Tell us your state or province, your customer base and the volumes you handle, and we will come back with terms. You can also email <a href=\"mailto:zaid@chemiseed.com\">zaid@chemiseed.com</a> or WhatsApp +60 17-237 4058.</p>\n<a class",
+   "note": true,
+   "rule": "n27-zaid-before",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "zaid@chemiseed.com\">zaid@chemiseed.com</a> or WhatsApp +60 17-237 4058.</p>"
+   ],
+   "n": 1,
+   "near": "ou handle, and we will come back with terms. You can also email <a href=\"mailto:zaid@chemiseed.com\">zaid@chemiseed.com</a> or WhatsApp +60 17-237 4058.</p>\n<a class=\"cs-bo-btn\" href=\"https://wa.me/60172374058?text=Hi%20Chemiseed%2C%20I",
+   "note": true,
+   "rule": "n27-zaid-after",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "a href=\"mailto:zaid@chemiseed.com\">zaid@chemiseed.com</a> or WhatsApp +60 17-237 4058.</p>"
+   ],
+   "n": 1,
+   "near": "d the volumes you handle, and we will come back with terms. You can also email <a href=\"mailto:zaid@chemiseed.com\">zaid@chemiseed.com</a> or WhatsApp +60 17-237 4058.</p>\n<a class=\"cs-bo-btn\" href=\"https://wa.me/60172374058?text=Hi%20Chemiseed%2C%20I",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "@chemiseed.com\">zaid",
+    "ja, y le responderemos con las condiciones. También puede escribir a <a href=\"mailto:zaid"
+   ],
+   "n": 2,
+   "near": "p>Indíquenos su estado o provincia, su base de clientes y los volúmenes que maneja, y le responderemos con las condiciones. También puede escribir a <a href=\"mailto:zaid@chemiseed.com\">zaid@chemiseed.com</a> o por WhatsApp al +60 17-237 4058.</p>\n<a",
+   "note": true,
+   "rule": "n27-zaid-before",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "zaid@chemiseed.com\">zaid@chemiseed.com</a> o por WhatsApp al +60 17-237 4058.</p>"
+   ],
+   "n": 1,
+   "near": " le responderemos con las condiciones. También puede escribir a <a href=\"mailto:zaid@chemiseed.com\">zaid@chemiseed.com</a> o por WhatsApp al +60 17-237 4058.</p>\n<a class=\"cs-bo-btn\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%2",
+   "note": true,
+   "rule": "n27-zaid-after",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "=\"mailto:zaid@chemiseed.com\">zaid@chemiseed.com</a> o por WhatsApp al +60 17-237 4058.</p>"
+   ],
+   "n": 1,
+   "near": "maneja, y le responderemos con las condiciones. También puede escribir a <a href=\"mailto:zaid@chemiseed.com\">zaid@chemiseed.com</a> o por WhatsApp al +60 17-237 4058.</p>\n<a class=\"cs-bo-btn\" href=\"https://wa.me/60172374058?text=Hola%20Chemiseed%2C%2",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "@chemiseed.com\">zaid",
+    "mbali dengan ketentuan kerja sama. Anda juga dapat mengirim email ke <a href=\"mailto:zaid"
+   ],
+   "n": 2,
+   "near": " pelanggan Anda, dan volume yang Anda tangani, dan kami akan menghubungi Anda kembali dengan ketentuan kerja sama. Anda juga dapat mengirim email ke <a href=\"mailto:zaid@chemiseed.com\">zaid@chemiseed.com</a> atau WhatsApp +60 17-237 4058.</p>\n<a cla",
+   "note": true,
+   "rule": "n27-zaid-before",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "zaid@chemiseed.com\">zaid@chemiseed.com</a> atau WhatsApp +60 17-237 4058.</p>"
+   ],
+   "n": 1,
+   "near": " dengan ketentuan kerja sama. Anda juga dapat mengirim email ke <a href=\"mailto:zaid@chemiseed.com\">zaid@chemiseed.com</a> atau WhatsApp +60 17-237 4058.</p>\n<a class=\"cs-bo-btn\" href=\"https://wa.me/60172374058?text=Halo%20Chemiseed%2C%2",
+   "note": true,
+   "rule": "n27-zaid-after",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "href=\"mailto:zaid@chemiseed.com\">zaid@chemiseed.com</a> atau WhatsApp +60 17-237 4058.</p>"
+   ],
+   "n": 1,
+   "near": " Anda kembali dengan ketentuan kerja sama. Anda juga dapat mengirim email ke <a href=\"mailto:zaid@chemiseed.com\">zaid@chemiseed.com</a> atau WhatsApp +60 17-237 4058.</p>\n<a class=\"cs-bo-btn\" href=\"https://wa.me/60172374058?text=Halo%20Chemiseed%2C%2",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "@chemiseed.com\">zaid",
+    "ubungi anda semula dengan terma. Anda juga boleh menghantar e-mel ke <a href=\"mailto:zaid"
+   ],
+   "n": 2,
+   "near": "da, pangkalan pelanggan anda dan volum yang anda kendalikan, dan kami akan menghubungi anda semula dengan terma. Anda juga boleh menghantar e-mel ke <a href=\"mailto:zaid@chemiseed.com\">zaid@chemiseed.com</a> atau WhatsApp +60 17-237 4058.</p>\n<a cla",
+   "note": true,
+   "rule": "n27-zaid-before",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "zaid@chemiseed.com\">zaid@chemiseed.com</a> atau WhatsApp +60 17-237 4058.</p>"
+   ],
+   "n": 1,
+   "near": "i anda semula dengan terma. Anda juga boleh menghantar e-mel ke <a href=\"mailto:zaid@chemiseed.com\">zaid@chemiseed.com</a> atau WhatsApp +60 17-237 4058.</p>\n<a class=\"cs-bo-btn\" href=\"https://wa.me/60172374058?text=Helo%20Chemiseed%2C%2",
+   "note": true,
+   "rule": "n27-zaid-after",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "href=\"mailto:zaid@chemiseed.com\">zaid@chemiseed.com</a> atau WhatsApp +60 17-237 4058.</p>"
+   ],
+   "n": 1,
+   "near": "an menghubungi anda semula dengan terma. Anda juga boleh menghantar e-mel ke <a href=\"mailto:zaid@chemiseed.com\">zaid@chemiseed.com</a> atau WhatsApp +60 17-237 4058.</p>\n<a class=\"cs-bo-btn\" href=\"https://wa.me/60172374058?text=Helo%20Chemiseed%2C%2",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "eq\">*</span> <span class=\"cs-cr-hint\">Include your country code, e.g. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "ass=\"cs-cr-row\">\n<label for=\"cs-cr-phone\">Phone or WhatsApp <span class=\"cs-cr-req\">*</span> <span class=\"cs-cr-hint\">Include your country code, e.g. +60 17-237-4058</span></label>\n<input id=\"cs-cr-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\" req",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "</span> <span class=\"cs-cr-hint\">Incluya el código de su país, p. ej. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "-cr-row\">\n<label for=\"cs-cr-phone\">Teléfono o WhatsApp <span class=\"cs-cr-req\">*</span> <span class=\"cs-cr-hint\">Incluya el código de su país, p. ej. +60 17-237-4058</span></label>\n<input id=\"cs-cr-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\" req",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "eq\">*</span> <span class=\"cs-cr-hint\">Sertakan kode negara Anda, mis. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "\"cs-cr-row\">\n<label for=\"cs-cr-phone\">Telepon atau WhatsApp <span class=\"cs-cr-req\">*</span> <span class=\"cs-cr-hint\">Sertakan kode negara Anda, mis. +60 17-237-4058</span></label>\n<input id=\"cs-cr-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\" req",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "req\">*</span> <span class=\"cs-cr-hint\">Sertakan kod negara anda, cth. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "=\"cs-cr-row\">\n<label for=\"cs-cr-phone\">Telefon atau WhatsApp <span class=\"cs-cr-req\">*</span> <span class=\"cs-cr-hint\">Sertakan kod negara anda, cth. +60 17-237-4058</span></label>\n<input id=\"cs-cr-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\" req",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "distributor-application",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "eq\">*</span> <span class=\"cs-da-hint\">Include your country code, e.g. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "ass=\"cs-da-row\">\n<label for=\"cs-da-phone\">Phone or WhatsApp <span class=\"cs-da-req\">*</span> <span class=\"cs-da-hint\">Include your country code, e.g. +60 17-237-4058</span></label>\n<input id=\"cs-da-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\" req",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "distributor-application",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "</span> <span class=\"cs-da-hint\">Incluya el código de su país, p. ej. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "-da-row\">\n<label for=\"cs-da-phone\">Teléfono o WhatsApp <span class=\"cs-da-req\">*</span> <span class=\"cs-da-hint\">Incluya el código de su país, p. ej. +60 17-237-4058</span></label>\n<input id=\"cs-da-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\" req",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "distributor-application",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "eq\">*</span> <span class=\"cs-da-hint\">Sertakan kode negara Anda, mis. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "\"cs-da-row\">\n<label for=\"cs-da-phone\">Telepon atau WhatsApp <span class=\"cs-da-req\">*</span> <span class=\"cs-da-hint\">Sertakan kode negara Anda, mis. +60 17-237-4058</span></label>\n<input id=\"cs-da-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\" req",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "distributor-application",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "req\">*</span> <span class=\"cs-da-hint\">Sertakan kod negara anda, cth. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "=\"cs-da-row\">\n<label for=\"cs-da-phone\">Telefon atau WhatsApp <span class=\"cs-da-req\">*</span> <span class=\"cs-da-hint\">Sertakan kod negara anda, cth. +60 17-237-4058</span></label>\n<input id=\"cs-da-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\" req",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "sample-request",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "eq\">*</span> <span class=\"cs-sr-hint\">Include your country code, e.g. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "ass=\"cs-sr-row\">\n<label for=\"cs-sr-phone\">Phone or WhatsApp <span class=\"cs-sr-req\">*</span> <span class=\"cs-sr-hint\">Include your country code, e.g. +60 17-237-4058</span></label>\n<input id=\"cs-sr-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\" req",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "sample-request",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "</span> <span class=\"cs-sr-hint\">Incluya el código de su país, p. ej. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "-sr-row\">\n<label for=\"cs-sr-phone\">Teléfono o WhatsApp <span class=\"cs-sr-req\">*</span> <span class=\"cs-sr-hint\">Incluya el código de su país, p. ej. +60 17-237-4058</span></label>\n<input id=\"cs-sr-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\" req",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "sample-request",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "eq\">*</span> <span class=\"cs-sr-hint\">Sertakan kode negara Anda, mis. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "\"cs-sr-row\">\n<label for=\"cs-sr-phone\">Telepon atau WhatsApp <span class=\"cs-sr-req\">*</span> <span class=\"cs-sr-hint\">Sertakan kode negara Anda, mis. +60 17-237-4058</span></label>\n<input id=\"cs-sr-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\" req",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "sample-request",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "req\">*</span> <span class=\"cs-sr-hint\">Sertakan kod negara anda, cth. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "=\"cs-sr-row\">\n<label for=\"cs-sr-phone\">Telefon atau WhatsApp <span class=\"cs-sr-req\">*</span> <span class=\"cs-sr-hint\">Sertakan kod negara anda, cth. +60 17-237-4058</span></label>\n<input id=\"cs-sr-phone\" type=\"tel\" name=\"contact[phone]\" autocomplete=\"tel\" req",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-sabah-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<p>Contact the Chemiseed team in Malaysia for cover crop seed and SoilBoost EA matched to ",
+    "ds species by block. Request a quotation from the Chemiseed team in Malaysia.</div>",
+    "ountry=Malaysia\">Request a quotation</a> from the Chemiseed team in Malaysia; delivery to ",
+    "tched to your block. Request a quotation from the Chemiseed team in Malaysia; delivery to "
+   ],
+   "n": 4,
+   "near": "d structure. Chemiseed supplies seed and SoilBoost EA from Malaysia and recommends species by block. Request a quotation from the Chemiseed team in Malaysia.</div>\n<div class=\"cs-glance\">\n<strong>At a glance</strong>\n<ul>\n<li>\n<strong>State co",
+   "note": true,
+   "rule": "n27-team-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-sabah-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " recomienda especies por bloque. Solicite una cotización al equipo de Chemiseed en Malasia",
+    "<p>Contacte al equipo de Chemiseed en Malasia para obtener semillas de cultivos de cobertu",
+    "antidades adaptadas a su bloque. Solicite una cotización al equipo de Chemiseed en Malasia",
+    "s/contacto?country=Malaysia\">Solicite una cotización</a> al equipo de Chemiseed en Malasia"
+   ],
+   "n": 4,
+   "near": "tructura del suelo. Chemiseed suministra semillas y SoilBoost EA desde Malasia y recomienda especies por bloque. Solicite una cotización al equipo de Chemiseed en Malasia.</div>\n<div class=\"cs-glance\">\n<strong>Resumen</strong>\n<ul>\n<li>\n<strong>Contexto del",
+   "note": true,
+   "rule": "n27-team-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-sabah-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "dan merekomendasikan spesies per blok. Minta penawaran dari tim Chemiseed di Malaysia.</di",
+    "lah yang disesuaikan dengan blok Anda. Minta penawaran dari tim Chemiseed di Malaysia; pen",
+    "pages/contact-us?country=Malaysia\">Minta penawaran</a> dari tim Chemiseed di Malaysia; pen"
+   ],
+   "n": 3,
+   "near": "disi dan struktur tanah. Chemiseed memasok benih dan SoilBoost EA dari Malaysia dan merekomendasikan spesies per blok. Minta penawaran dari tim Chemiseed di Malaysia.</div>\n<div class=\"cs-glance\">\n<strong>Sekilas</strong>\n<ul>\n<li>\n<strong>Konteks nega",
+   "note": true,
+   "rule": "n27-team-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-sabah-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<p>Hubungi pasukan Chemiseed di Malaysia untuk benih tanaman penutup bumi dan SoilBoost EA",
+    "ang dipadankan dengan blok anda. Minta sebut harga daripada pasukan Chemiseed di Malaysia;",
+    "contact-us?country=Malaysia\">Minta sebut harga</a> daripada pasukan Chemiseed di Malaysia;",
+    "gesyorkan spesies mengikut blok. Minta sebut harga daripada pasukan Chemiseed di Malaysia."
+   ],
+   "n": 4,
+   "near": "ruktur tanah. Chemiseed membekalkan benih dan SoilBoost EA dari Malaysia dan mengesyorkan spesies mengikut blok. Minta sebut harga daripada pasukan Chemiseed di Malaysia.</div>\n<div class=\"cs-glance\">\n<strong>Sepintas lalu</strong>\n<ul>\n<li>\n<strong>Kontek",
+   "note": true,
+   "rule": "n27-team-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-sarawak-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    " and planting stage. Request a quotation from the Chemiseed team in Malaysia; delivery to ",
+    "<p>Contact the Chemiseed team in Malaysia for cover crop seed and SoilBoost EA matched to ",
+    "ountry=Malaysia\">Request a quotation</a> from the Chemiseed team in Malaysia; delivery to ",
+    "st EA from Malaysia. Request a quotation from the Chemiseed team in Malaysia.</div>"
+   ],
+   "n": 4,
+   "near": "ded to support soil condition and structure. Chemiseed supplies seed and SoilBoost EA from Malaysia. Request a quotation from the Chemiseed team in Malaysia.</div>\n<div class=\"cs-glance\">\n<strong>At a glance</strong>\n<ul>\n<li>\n<strong>State co",
+   "note": true,
+   "rule": "n27-team-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-sarawak-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<p>Contacte al equipo de Chemiseed en Malasia para obtener semillas de cultivos de cobertu",
+    "as y SoilBoost EA desde Malasia. Solicite una cotización al equipo de Chemiseed en Malasia",
+    "e terreno y etapa de plantación. Solicite una cotización al equipo de Chemiseed en Malasia",
+    "s/contacto?country=Malaysia\">Solicite una cotización</a> al equipo de Chemiseed en Malasia"
+   ],
+   "n": 4,
+   "near": "ra favorecer la condición y la estructura del suelo. Chemiseed suministra semillas y SoilBoost EA desde Malasia. Solicite una cotización al equipo de Chemiseed en Malasia.</div>\n<div class=\"cs-glance\">\n<strong>Resumen</strong>\n<ul>\n<li>\n<strong>Contexto del",
+   "note": true,
+   "rule": "n27-team-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-sarawak-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " benih dan SoilBoost EA dari Malaysia. Minta penawaran dari tim Chemiseed di Malaysia.</di",
+    "an jenis lahan dan tahap tanaman Anda. Minta penawaran dari tim Chemiseed di Malaysia; pen",
+    "pages/contact-us?country=Malaysia\">Minta penawaran</a> dari tim Chemiseed di Malaysia; pen"
+   ],
+   "n": 3,
+   "near": " dapat ditambahkan untuk mendukung kondisi dan struktur tanah. Chemiseed memasok benih dan SoilBoost EA dari Malaysia. Minta penawaran dari tim Chemiseed di Malaysia.</div>\n<div class=\"cs-glance\">\n<strong>Sekilas</strong>\n<ul>\n<li>\n<strong>Konteks nega",
+   "note": true,
+   "rule": "n27-team-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-sarawak-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    " dan SoilBoost EA dari Malaysia. Minta sebut harga daripada pasukan Chemiseed di Malaysia.",
+    "<p>Hubungi pasukan Chemiseed di Malaysia untuk benih tanaman penutup bumi dan SoilBoost EA",
+    "anah dan peringkat tanaman anda. Minta sebut harga daripada pasukan Chemiseed di Malaysia;",
+    "contact-us?country=Malaysia\">Minta sebut harga</a> daripada pasukan Chemiseed di Malaysia;"
+   ],
+   "n": 4,
+   "near": "ditambah untuk menyokong keadaan dan struktur tanah. Chemiseed membekalkan benih dan SoilBoost EA dari Malaysia. Minta sebut harga daripada pasukan Chemiseed di Malaysia.</div>\n<div class=\"cs-glance\">\n<strong>Sepintas lalu</strong>\n<ul>\n<li>\n<strong>Kontek",
+   "note": true,
+   "rule": "n27-team-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-oil-palm-replanting-malaysia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<p>Talk to the Chemiseed team in Malaysia for a cover crop mix and seeding plan matched to"
+   ],
+   "n": 1,
+   "near": "pt>\n<div class=\"cs-cta\">\n<h3>Planning a replant? Request a quotation early</h3>\n<p>Talk to the Chemiseed team in Malaysia for a cover crop mix and seeding plan matched to your replanting programme, soil, and slope. Trial and estate quantities available.</p>\n<p>",
+   "note": true,
+   "rule": "n27-team-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-oil-palm-replanting-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<p>Hable con el equipo de Chemiseed en Malasia para obtener una mezcla de cultivos de cobe"
+   ],
+   "n": 1,
+   "near": "ta\">\n<h3>¿Planifica una renovación? Solicite una cotización con antelación</h3>\n<p>Hable con el equipo de Chemiseed en Malasia para obtener una mezcla de cultivos de cobertura y un plan de siembra adaptados a su programa de renovación, su suelo y su pendiente. Dispo",
+   "note": true,
+   "rule": "n27-team-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-oil-palm-replanting-malaysia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<p>Hubungi pasukan Chemiseed di Malaysia untuk campuran tanaman penutup bumi dan pelan sem"
+   ],
+   "n": 1,
+   "near": "ass=\"cs-cta\">\n<h3>Merancang penanaman semula? Minta sebut harga lebih awal</h3>\n<p>Hubungi pasukan Chemiseed di Malaysia untuk campuran tanaman penutup bumi dan pelan semaian yang sepadan dengan program tanam semula, tanah dan cerun anda. Kuantiti percubaan da",
+   "note": true,
+   "rule": "n27-team-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-malaysian-smallholders",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    " as well as estate quantities. Request a quotation from our team in Malaysia for sizing.\"}",
+    "<p>Talk to the Chemiseed team in Malaysia for advice on species, seeding rate, and quantit",
+    "ntact-us?country=Malaysia\">Request a quotation</a> from our team in Malaysia for sizing.</"
+   ],
+   "n": 3,
+   "near": "a species on part of your plot, as well as estate quantities. <a href=\"/pages/contact-us?country=Malaysia\">Request a quotation</a> from our team in Malaysia for sizing.</div>\n</details>\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",",
+   "note": true,
+   "rule": "n27-team-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-malaysian-smallholders",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<p>Hable con el equipo de Chemiseed en Malasia para recibir asesoramiento sobre especies, ",
+    "cto?country=Malaysia\">Solicite una cotización</a> a nuestro equipo en Malasia para dimensi",
+    "idades para plantaciones. Solicite una cotización a nuestro equipo en Malasia para dimensi"
+   ],
+   "n": 3,
+   "near": "e de su parcela, así como cantidades para plantaciones. <a href=\"/es/pages/contacto?country=Malaysia\">Solicite una cotización</a> a nuestro equipo en Malasia para dimensionar su pedido.</div>\n</details>\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",",
+   "note": true,
+   "rule": "n27-team-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-malaysian-smallholders",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<p>Hubungi pasukan Chemiseed di Malaysia untuk nasihat tentang spesies, kadar semaian dan "
+   ],
+   "n": 1,
+   "near": ".\"}}]}</script>\n<div class=\"cs-cta\">\n<h3>Minta sebut harga untuk plot anda</h3>\n<p>Hubungi pasukan Chemiseed di Malaysia untuk nasihat tentang spesies, kadar semaian dan kuantiti bagi plot kelapa sawit atau getah anda. Kuantiti percubaan dan kuantiti ladang te",
+   "note": true,
+   "rule": "n27-team-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "nsultation, use our quotation form or contact the Chemiseed Malaysia team.</p>",
+    "on or tender enquiry, use our quotation form or contact our Malaysia team.</p>",
+    "uotation through our contact form, or contact the Chemiseed Malaysia team by WhatsApp on +"
+   ],
+   "n": 4,
+   "near": "e Department of Agriculture Malaysia (DOA) for export, on request. For a quotation or tender enquiry, use our quotation form or contact our Malaysia team.</p>\n<p style=\"margin: 18px 0 0 0;\"><a href=\"/pages/contact-us?country=Malaysia\" sty",
+   "note": true,
+   "rule": "n27-team-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "r contact form, or contact the Chemiseed Malaysia team by WhatsApp on +60 17-237 4058 or e"
+   ],
+   "n": 2,
+   "near": " Malaysia?</p>\n<p style=\"margin: 0; color: #333;\">Request a quotation through our contact form, or contact the Chemiseed Malaysia team by WhatsApp on +60 17-237 4058 or email info@chemiseed.com with your project type, area in hectares, and location. Lead time is confirm",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Selangor, que suministra desde 2003, con entrega local y un equipo en Malasia para consult",
+    "ción mediante nuestro formulario de contacto, o contacte al equipo de Chemiseed en Malasia",
+    "cto, utilice nuestro formulario de cotización o contacte al equipo de Chemiseed en Malasia",
+    "ilice nuestro formulario de cotización o contacte a nuestro equipo en Malasia.</p>"
+   ],
+   "n": 5,
+   "near": "ia (DOA), a solicitud. Para una cotización o una consulta sobre licitaciones, utilice nuestro formulario de cotización o contacte a nuestro equipo en Malasia.</p>\n<p style=\"margin: 18px 0 0 0;\"><a href=\"/es/pages/contacto?country=Malaysia\" st",
+   "note": true,
+   "rule": "n27-team-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ontacto, o contacte al equipo de Chemiseed en Malasia por WhatsApp al +60 17-237 4058 o po"
+   ],
+   "n": 2,
+   "near": "argin: 0; color: #333;\">Solicite una cotización mediante nuestro formulario de contacto, o contacte al equipo de Chemiseed en Malasia por WhatsApp al +60 17-237 4058 o por correo electrónico a info@chemiseed.com indicando el tipo de proyecto, la superficie en hectáreas ",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ", Selangor, memasok sejak 2003, dengan pengiriman lokal dan tim di Malaysia untuk pertanya"
+   ],
+   "n": 1,
+   "near": "olor: #333;\">Perusahaan terdaftar lokal (Sdn. Bhd.) yang berbasis di Subang Jaya, Selangor, memasok sejak 2003, dengan pengiriman lokal dan tim di Malaysia untuk pertanyaan pengadaan dan tender.</p>\n</div>\n<div style=\"background: #ffffff; border: 1px solid #d4e6f0; border-radiu",
+   "note": true,
+   "rule": "n27-team-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "ngor, membekal sejak 2003, dengan penghantaran tempatan dan pasukan di Malaysia untuk pert"
+   ],
+   "n": 1,
+   "near": "\">Syarikat tempatan berdaftar (Sdn. Bhd.) yang berpangkalan di Subang Jaya, Selangor, membekal sejak 2003, dengan penghantaran tempatan dan pasukan di Malaysia untuk pertanyaan perolehan dan tender.</p>\n</div>\n<div style=\"background: #ffffff; border: 1px solid #d4e6f0; border-radiu",
+   "note": true,
+   "rule": "n27-team-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "ngi kami, atau hubungi pasukan Chemiseed Malaysia melalui WhatsApp di +60 17-237 4058 atau"
+   ],
+   "n": 2,
+   "near": "ia?</p>\n<p style=\"margin: 0; color: #333;\">Minta sebut harga melalui borang hubungi kami, atau hubungi pasukan Chemiseed Malaysia melalui WhatsApp di +60 17-237 4058 atau e-mel info@chemiseed.com dengan jenis projek, keluasan dalam hektar dan lokasi anda. Tempoh penghan",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "plantation-data",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "dden=\"true\">*</span> <span class=\"zq\">Include your country code, e.g. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "iv class=\"zp\">\n<label for=\"pdq-phone\">Phone or WhatsApp <span class=\"zr\" aria-hidden=\"true\">*</span> <span class=\"zq\">Include your country code, e.g. +60 17-237-4058</span></label><input type=\"tel\" id=\"pdq-phone\" name=\"contact[phone]\" autocomplete=\"tel\" required>\n</div>",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "plantation-data",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "'>*</span> <span class='zq'>Incluya el código de su país, por ejemplo +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "p'><label for='pdq-phone'>Teléfono o WhatsApp <span class='zr' aria-hidden='true'>*</span> <span class='zq'>Incluya el código de su país, por ejemplo +60 17-237-4058</span></label><input type='tel' id='pdq-phone' name='contact[phone]' autocomplete='tel' required></div><",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "plantation-data",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "dden='true'>*</span> <span class='zq'>Sertakan kode negara Anda, mis. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "class='zp'><label for='pdq-phone'>Telepon atau WhatsApp <span class='zr' aria-hidden='true'>*</span> <span class='zq'>Sertakan kode negara Anda, mis. +60 17-237-4058</span></label><input type='tel' id='pdq-phone' name='contact[phone]' autocomplete='tel' required></div><",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "plantation-data",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "idden='true'>*</span> <span class='zq'>Sertakan kod negara anda, cth. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": " class='zp'><label for='pdq-phone'>Telefon atau WhatsApp <span class='zr' aria-hidden='true'>*</span> <span class='zq'>Sertakan kod negara anda, cth. +60 17-237-4058</span></label><input type='tel' id='pdq-phone' name='contact[phone]' autocomplete='tel' required></div><",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "plantation-area-by-country",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "dden=\"true\">*</span> <span class=\"zq\">Include your country code, e.g. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "iv class=\"zp\">\n<label for=\"pdq-phone\">Phone or WhatsApp <span class=\"zr\" aria-hidden=\"true\">*</span> <span class=\"zq\">Include your country code, e.g. +60 17-237-4058</span></label><input type=\"tel\" id=\"pdq-phone\" name=\"contact[phone]\" autocomplete=\"tel\" required>\n</div>",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "plantation-area-by-country",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "'>*</span> <span class='zq'>Incluya el código de su país, por ejemplo +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "p'><label for='pdq-phone'>Teléfono o WhatsApp <span class='zr' aria-hidden='true'>*</span> <span class='zq'>Incluya el código de su país, por ejemplo +60 17-237-4058</span></label><input type='tel' id='pdq-phone' name='contact[phone]' autocomplete='tel' required></div><",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "plantation-area-by-country",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "dden='true'>*</span> <span class='zq'>Sertakan kode negara Anda, mis. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "class='zp'><label for='pdq-phone'>Telepon atau WhatsApp <span class='zr' aria-hidden='true'>*</span> <span class='zq'>Sertakan kode negara Anda, mis. +60 17-237-4058</span></label><input type='tel' id='pdq-phone' name='contact[phone]' autocomplete='tel' required></div><",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "plantation-area-by-country",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "idden='true'>*</span> <span class='zq'>Sertakan kod negara anda, cth. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": " class='zp'><label for='pdq-phone'>Telefon atau WhatsApp <span class='zr' aria-hidden='true'>*</span> <span class='zq'>Sertakan kod negara anda, cth. +60 17-237-4058</span></label><input type='tel' id='pdq-phone' name='contact[phone]' autocomplete='tel' required></div><",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "fertiliser-and-commodity-prices",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "dden=\"true\">*</span> <span class=\"zq\">Include your country code, e.g. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "iv class=\"zp\">\n<label for=\"pdq-phone\">Phone or WhatsApp <span class=\"zr\" aria-hidden=\"true\">*</span> <span class=\"zq\">Include your country code, e.g. +60 17-237-4058</span></label><input type=\"tel\" id=\"pdq-phone\" name=\"contact[phone]\" autocomplete=\"tel\" required>\n</div>",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "fertiliser-and-commodity-prices",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "'>*</span> <span class='zq'>Incluya el código de su país, por ejemplo +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "p'><label for='pdq-phone'>Teléfono o WhatsApp <span class='zr' aria-hidden='true'>*</span> <span class='zq'>Incluya el código de su país, por ejemplo +60 17-237-4058</span></label><input type='tel' id='pdq-phone' name='contact[phone]' autocomplete='tel' required></div><",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "fertiliser-and-commodity-prices",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "dden='true'>*</span> <span class='zq'>Sertakan kode negara Anda, mis. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "class='zp'><label for='pdq-phone'>Telepon atau WhatsApp <span class='zr' aria-hidden='true'>*</span> <span class='zq'>Sertakan kode negara Anda, mis. +60 17-237-4058</span></label><input type='tel' id='pdq-phone' name='contact[phone]' autocomplete='tel' required></div><",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "fertiliser-and-commodity-prices",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "idden='true'>*</span> <span class='zq'>Sertakan kod negara anda, cth. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": " class='zp'><label for='pdq-phone'>Telefon atau WhatsApp <span class='zr' aria-hidden='true'>*</span> <span class='zq'>Sertakan kod negara anda, cth. +60 17-237-4058</span></label><input type='tel' id='pdq-phone' name='contact[phone]' autocomplete='tel' required></div><",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "tropical-rainfall-by-region",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "dden=\"true\">*</span> <span class=\"zq\">Include your country code, e.g. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "iv class=\"zp\">\n<label for=\"pdq-phone\">Phone or WhatsApp <span class=\"zr\" aria-hidden=\"true\">*</span> <span class=\"zq\">Include your country code, e.g. +60 17-237-4058</span></label><input type=\"tel\" id=\"pdq-phone\" name=\"contact[phone]\" autocomplete=\"tel\" required>\n</div>",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "tropical-rainfall-by-region",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "'>*</span> <span class='zq'>Incluya el código de su país, por ejemplo +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "p'><label for='pdq-phone'>Teléfono o WhatsApp <span class='zr' aria-hidden='true'>*</span> <span class='zq'>Incluya el código de su país, por ejemplo +60 17-237-4058</span></label><input type='tel' id='pdq-phone' name='contact[phone]' autocomplete='tel' required></div><",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "tropical-rainfall-by-region",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "dden='true'>*</span> <span class='zq'>Sertakan kode negara Anda, mis. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "class='zp'><label for='pdq-phone'>Telepon atau WhatsApp <span class='zr' aria-hidden='true'>*</span> <span class='zq'>Sertakan kode negara Anda, mis. +60 17-237-4058</span></label><input type='tel' id='pdq-phone' name='contact[phone]' autocomplete='tel' required></div><",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "tropical-rainfall-by-region",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "idden='true'>*</span> <span class='zq'>Sertakan kod negara anda, cth. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": " class='zp'><label for='pdq-phone'>Telefon atau WhatsApp <span class='zr' aria-hidden='true'>*</span> <span class='zq'>Sertakan kod negara anda, cth. +60 17-237-4058</span></label><input type='tel' id='pdq-phone' name='contact[phone]' autocomplete='tel' required></div><",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-research-index",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "dden=\"true\">*</span> <span class=\"zq\">Include your country code, e.g. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "iv class=\"zp\">\n<label for=\"pdq-phone\">Phone or WhatsApp <span class=\"zr\" aria-hidden=\"true\">*</span> <span class=\"zq\">Include your country code, e.g. +60 17-237-4058</span></label><input type=\"tel\" id=\"pdq-phone\" name=\"contact[phone]\" autocomplete=\"tel\" required>\n</div>",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-research-index",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "'>*</span> <span class='zq'>Incluya el código de su país, por ejemplo +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "p'><label for='pdq-phone'>Teléfono o WhatsApp <span class='zr' aria-hidden='true'>*</span> <span class='zq'>Incluya el código de su país, por ejemplo +60 17-237-4058</span></label><input type='tel' id='pdq-phone' name='contact[phone]' autocomplete='tel' required></div><",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-research-index",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "dden='true'>*</span> <span class='zq'>Sertakan kode negara Anda, mis. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": "class='zp'><label for='pdq-phone'>Telepon atau WhatsApp <span class='zr' aria-hidden='true'>*</span> <span class='zq'>Sertakan kode negara Anda, mis. +60 17-237-4058</span></label><input type='tel' id='pdq-phone' name='contact[phone]' autocomplete='tel' required></div><",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-research-index",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "idden='true'>*</span> <span class='zq'>Sertakan kod negara anda, cth. +60 17-237-4058</spa"
+   ],
+   "n": 1,
+   "near": " class='zp'><label for='pdq-phone'>Telefon atau WhatsApp <span class='zr' aria-hidden='true'>*</span> <span class='zq'>Sertakan kod negara anda, cth. +60 17-237-4058</span></label><input type='tel' id='pdq-phone' name='contact[phone]' autocomplete='tel' required></div><",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-seeds",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "quotation with your destination country, or message us on WhatsApp at +60 17-237 4058.\"}}]"
+   ],
+   "n": 1,
+   "near": "ort. Import permits and admissibility are the buyer's responsibility. Request a quotation with your destination country, or message us on WhatsApp at +60 17-237 4058.\"}}]}</script>\n\n</div><p style=\"margin-top:1rem;\">New: read the <a href=\"/pages/cover-crops-gu",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "collection"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-seeds",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "ara destinasi anda, atau hantar mesej kepada kami melalui WhatsApp di +60 17-237 4058.\"}}]"
+   ],
+   "n": 1,
+   "near": "ehterimaan adalah tanggungjawab pembeli. Minta sebut harga dengan menyatakan negara destinasi anda, atau hantar mesej kepada kami melalui WhatsApp di +60 17-237 4058.\"}}]}</script>\n\n</div><p style=\"margin-top:1rem;\">Baharu: baca <a href=\"/ms/pages/cover-crops-",
+   "note": true,
+   "rule": "n27-plain-my",
+   "type": "collection"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "n27-plain-my | en | collection | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "n27-plain-my | en | page | note": {
+   "matches": 14,
+   "records": 12
+  },
+  "n27-plain-my | es | page | note": {
+   "matches": 12,
+   "records": 11
+  },
+  "n27-plain-my | fr | page | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "n27-plain-my | id | page | note": {
+   "matches": 10,
+   "records": 10
+  },
+  "n27-plain-my | ms | collection | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "n27-plain-my | ms | page | note": {
+   "matches": 14,
+   "records": 12
+  },
+  "n27-plain-my | pt-BR | page | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "n27-plain-my | th | page | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "n27-team-my | en | page | note": {
+   "matches": 16,
+   "records": 5
+  },
+  "n27-team-my | es | page | note": {
+   "matches": 17,
+   "records": 5
+  },
+  "n27-team-my | id | page | note": {
+   "matches": 7,
+   "records": 3
+  },
+  "n27-team-my | ms | page | note": {
+   "matches": 11,
+   "records": 5
+  },
+  "n27-zaid-after | en | page | note": {
+   "matches": 3,
+   "records": 2
+  },
+  "n27-zaid-after | es | page | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "n27-zaid-after | id | page | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "n27-zaid-after | ms | page | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "n27-zaid-before | en | page | note": {
+   "matches": 4,
+   "records": 2
+  },
+  "n27-zaid-before | es | page | note": {
+   "matches": 2,
+   "records": 1
+  },
+  "n27-zaid-before | id | page | note": {
+   "matches": 2,
+   "records": 1
+  },
+  "n27-zaid-before | ms | page | note": {
+   "matches": 2,
+   "records": 1
+  }
+ }
+}
