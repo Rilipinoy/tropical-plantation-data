@@ -274,6 +274,47 @@ R('. Compiled from {x}. Updated {d}. {x}/pages/', '. Disusun daripada {1}. Dikem
 R('data-done="Copied">Copy the citation</button>', 'data-done="Disalin">Salin petikan</button>', 'data-done="Tersalin">Salin kutipan</button>',
   'data-done="Copiada">Copiar la cita</button>', 'data-done="Nakopya na">Kopyahin ang citation</button>')
 
+# ---------------------------------------------------------------- chart embeds: the fold on the prices and area pages, the code to paste, the chart files
+def RA(en, ms, id, es, fil):
+    """Alt text of an embeddable chart: once on the page preview, once inside the code to paste."""
+    R('alt="%s"' % en, 'alt="%s"' % ms, 'alt="%s"' % id, 'alt="%s"' % es, 'alt="%s"' % fil)
+    R('alt=&quot;%s&quot;' % en, 'alt=&quot;%s&quot;' % ms, 'alt=&quot;%s&quot;' % id, 'alt=&quot;%s&quot;' % es, 'alt=&quot;%s&quot;' % fil)
+
+R('<summary>Embed this chart</summary>', '<summary>Benamkan carta ini</summary>', '<summary>Sematkan grafik ini</summary>', '<summary>Insertar este gráfico</summary>', '<summary>I-embed ang chart na ito</summary>')
+R('<p>Show this chart on your own website: copy the code below into your page. The chart is redrawn when the source publishes new figures, and its caption links to this page.</p>',
+  '<p>Paparkan carta ini di laman web anda sendiri: salin kod di bawah ke dalam halaman anda. Carta ini dilukis semula apabila sumbernya menerbitkan angka baharu, dan kapsyennya memaut ke halaman ini.</p>',
+  '<p>Tampilkan grafik ini di situs web Anda sendiri: salin kode di bawah ke halaman Anda. Grafik digambar ulang setiap kali sumbernya menerbitkan angka baru, dan keterangannya menautkan ke halaman ini.</p>',
+  '<p>Muestre este gráfico en su propio sitio web: copie el código de abajo en su página. El gráfico se actualiza cuando la fuente publica nuevas cifras, y su leyenda enlaza a esta página.</p>',
+  '<p>Ipakita ang chart na ito sa sarili mong website: kopyahin ang code sa ibaba papunta sa iyong pahina. Ginagawang muli ang chart kapag naglathala ang source ng bagong datos, at may link ang caption nito pabalik sa pahinang ito.</p>')
+R('aria-label="Embed code"', 'aria-label="Kod benam"', 'aria-label="Kode sematan"', 'aria-label="Código para insertar"', 'aria-label="Code para sa embed"')
+R('data-done="Copied" data-act="embed_copy" data-lab="{x}">Copy the embed code</button>',
+  'data-done="Disalin" data-act="embed_copy" data-lab="{1}">Salin kod benam</button>', 'data-done="Tersalin" data-act="embed_copy" data-lab="{1}">Salin kode sematan</button>',
+  'data-done="Copiado" data-act="embed_copy" data-lab="{1}">Copiar el código</button>', 'data-done="Nakopya na" data-act="embed_copy" data-lab="{1}">Kopyahin ang embed code</button>')
+R('&lt;figcaption&gt;Chart: &lt;a href=', '&lt;figcaption&gt;Carta: &lt;a href=', '&lt;figcaption&gt;Grafik: &lt;a href=', '&lt;figcaption&gt;Gráfico: &lt;a href=', '&lt;figcaption&gt;Chart: &lt;a href=')
+R('&lt;/a&gt;. Data: {x}.&lt;/figcaption&gt;', '&lt;/a&gt;. Data: {1}.&lt;/figcaption&gt;', '&lt;/a&gt;. Data: {1}.&lt;/figcaption&gt;', '&lt;/a&gt;. Datos: {1}.&lt;/figcaption&gt;', '&lt;/a&gt;. Datos: {1}.&lt;/figcaption&gt;')
+RA('[[Fert]] prices over ten years: urea, DAP and potash in US dollars a tonne', 'Harga baja dalam sepuluh tahun: urea, DAP dan potas dalam dolar AS setan',
+   'Harga pupuk selama sepuluh tahun: urea, DAP, dan kalium dalam dolar AS per ton', 'Precios de fertilizantes en diez años: urea, DAP y potasa en dólares estadounidenses por tonelada',
+   'Presyo ng pataba sa loob ng sampung taon: urea, DAP at potash sa US dollar bawat tonelada')
+RA('Palm oil and coconut oil prices over ten years in US dollars a tonne', 'Harga minyak sawit dan minyak kelapa dalam sepuluh tahun dalam dolar AS setan',
+   'Harga minyak sawit dan minyak kelapa selama sepuluh tahun dalam dolar AS per ton', 'Precios del aceite de palma y del aceite de coco en diez años, en dólares estadounidenses por tonelada',
+   'Presyo ng palm oil at langis ng niyog sa loob ng sampung taon sa US dollar bawat tonelada')
+RA('{C} area harvested: the ten largest countries in {n}', 'Keluasan {1l} dituai: sepuluh negara terbesar pada {2}', 'Luas panen {1l}: sepuluh negara terbesar pada {2}',
+   'Superficie cosechada de {1l}: los diez países con mayor superficie en {2}', 'Lawak na inanihan ng {1l}: ang sampung pinakamalaking bansa noong {2}')
+# inside the chart files (</t closes both the title and the heading text)
+R('>[[Fert]] prices over ten years</t', '>Harga baja dalam sepuluh tahun</t', '>Harga pupuk selama sepuluh tahun</t', '>Precios de fertilizantes en diez años</t', '>Presyo ng pataba sa loob ng sampung taon</t')
+R('>Urea, DAP and potash in US dollars a tonne</text>', '>Urea, DAP dan potas dalam dolar AS setan</text>', '>Urea, DAP, dan kalium dalam dolar AS per ton</text>',
+  '>Urea, DAP y potasa en dólares estadounidenses por tonelada</text>', '>Urea, DAP at potash sa US dollar bawat tonelada</text>')
+R('>Palm oil and coconut oil prices over ten years</t', '>Harga minyak sawit dan minyak kelapa dalam sepuluh tahun</t', '>Harga minyak sawit dan minyak kelapa selama sepuluh tahun</t',
+  '>Precios del aceite de palma y del aceite de coco en diez años</t', '>Presyo ng palm oil at langis ng niyog sa loob ng sampung taon</t')
+R('>US dollars a tonne</text>', '>Dolar AS setan</text>', '>Dolar AS per ton</text>', '>Dólares estadounidenses por tonelada</text>', '>US dollar bawat tonelada</text>')
+R('<tspan>{m}</tspan>', '<tspan>{1}</tspan>', '<tspan>{1}</tspan>', '<tspan>{1}</tspan>', '<tspan>{1}</tspan>')
+R('>{C} area harvested: top ten countries, {n}</t', '>Keluasan {1l} dituai: sepuluh negara teratas, {2}</t', '>Luas panen {1l}: sepuluh negara teratas, {2}</t',
+  '>Superficie cosechada de {1l}: los diez primeros países, {2}</t', '>Lawak na inanihan ng {1l}: nangungunang sampung bansa, {2}</t')
+R('>Hectares, and share of the world total of {n} hectares</text>', '>Hektar, dan bahagian daripada jumlah dunia sebanyak {1} hektar</text>', '>Hektare, dan pangsa dari total dunia sebesar {1} hektare</text>',
+  '>Hectáreas y porcentaje del total mundial de {1} hectáreas</text>', '>Ektarya, at bahagi sa kabuuang {1} ektarya ng buong mundo</text>')
+R('>Source: {x}.</text>', '>Sumber: {1}.</text>', '>Sumber: {1}.</text>', '>Fuente: {1}.</text>', '>Pinagmulan: {1}.</text>')
+R('>Chart: {x}</text>', '>Carta: {1}</text>', '>Grafik: {1}</text>', '>Gráfico: {1}</text>', '>Chart: {1}</text>')
+
 def made(why_en, src_en, why, src):
     head = {"ms": "<strong>Cara halaman ini dihasilkan.</strong> {1} menyusunnya %s. Skrip awam mengambil angka terus daripada %s secara berkala dan membina jadualnya, jadi tiada angka di sini yang ditaip dengan tangan. Skrip dan fail-failnya ada di <a href=\"{2}\" rel=\"noopener\">GitHub</a>.",
             "id": "<strong>Cara halaman ini dibuat.</strong> {1} menyusunnya %s. Skrip publik mengambil angka langsung dari %s secara berkala dan menyusun tabelnya, sehingga tidak ada angka di sini yang diketik dengan tangan. Skrip dan berkasnya ada di <a href=\"{2}\" rel=\"noopener\">GitHub</a>.",

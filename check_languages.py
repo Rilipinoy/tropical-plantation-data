@@ -124,6 +124,7 @@ for brand, pages in man.items():
                 b = block(v, s, e)
                 if b:
                     v = v.replace(b, " ")
+            v = re.sub(r"<textarea.*?</textarea>", " ", v, flags=re.S)
             v = re.sub(r"<ul class='qm'>.*?</ul>|<ul class=\"qm\">.*?</ul>", " ", v, flags=re.S)
             ennodes = {html.unescape(x).strip() for x in re.findall(r">([^<>]+)<", visible(en))}
             for node in re.findall(r">([^<>]+)<", v):
@@ -143,6 +144,27 @@ for brand, pages in man.items():
             # 6. no long dash, no emoji
             if re.search("[–—\U0001F300-\U0001FAFF]", tr):
                 hard.append("%s: dash or emoji" % tag)
+
+# the chart files: each parses, and each translation carries the same figures as the English chart
+import xml.etree.ElementTree as ET
+for brand in man:
+    top = os.path.join(HERE, "site", "embed", brand)
+    if not os.path.isdir(top):
+        hard.append("%s: no chart files" % brand)
+        continue
+    for fn in sorted(f for f in os.listdir(top) if f.endswith(".svg")):
+        en = load("embed", brand, fn)
+        for lang in L.LANGS[brand]:
+            for tag, txt in (("en", en), (lang, load("embed", brand, lang, fn))):
+                try:
+                    ET.fromstring(txt)
+                except ET.ParseError as x:
+                    hard.append("chart %s %s %s does not parse: %s" % (brand, tag, fn, x))
+            tr = load("embed", brand, lang, fn)
+            if nums(en, "en") != nums(tr, lang):
+                hard.append("chart %s %s %s: figures differ" % (brand, lang, fn))
+            if tr == en:
+                hard.append("chart %s %s %s: not translated" % (brand, lang, fn))
 
 print("hard failures: %d" % len(hard))
 for x in hard:

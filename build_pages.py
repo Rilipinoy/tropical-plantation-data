@@ -4,7 +4,7 @@
 Each body is plain HTML with its own scoped CSS, so search engines and AI crawlers
 read the figures without running scripts. Scripts only add the pickers.
 """
-import datetime, functools, html, json, os, re, unicodedata
+import datetime, functools, html, json, math, os, re, unicodedata
 import languages
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -12,6 +12,8 @@ REPO = "Rilipinoy/tropical-plantation-data"
 RAW = "https://raw.githubusercontent.com/%s/main/data/" % REPO
 CDN = "https://cdn.jsdelivr.net/gh/%s@main/data/" % REPO
 GH = "https://github.com/%s" % REPO
+EMB = "https://cdn.jsdelivr.net/gh/%s@main/site/embed/" % REPO
+EMBEDS = []  # (brand, page key, file name, English SVG) filled by the page builders, written by main
 
 BRANDS = {
     "kudzu": dict(co="Kudzu Seeds Trading", base="https://www.kudzuseeds.com", b="#1b4332", a="#f59e0b", at="#0f172a", fb="#f59e0b", ft="#0f172a", name="kudzu",
@@ -185,6 +187,12 @@ CSS = """<style>
 .pd .pd-copy:hover{background:var(--tint)}
 .pd .pd-copy:focus-visible{outline:3px solid var(--a);outline-offset:2px}
 @media(max-width:599px){.pd .pd-copy{width:100%%}}
+.pd .pd-emb{margin:8px 0 28px}
+.pd .pd-emb>div{border-top:1px solid var(--line);padding:14px 16px 16px}
+.pd.pd .pd-emb p{margin:0 0 12px}
+.pd .pd-embimg{display:block;width:100%%;max-width:640px;height:auto;margin:0 0 12px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.pd.pd .pd-emb textarea{display:block;width:100%%;max-width:100%%;box-sizing:border-box;min-height:120px;margin:0 0 12px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#0f172a;font:16px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;resize:vertical;overflow-wrap:anywhere;box-shadow:none}
+.pd.pd .pd-emb textarea:focus-visible{outline:3px solid var(--a);outline-offset:2px}
 </style>"""
 
 def jsonld(obj):
@@ -390,6 +398,104 @@ def cite(B, H, key, title, pulled, reuse=True):
 # Scripts here use single quotes only and no backslashes, because transit() keeps the page body free of both.
 # ga(): on Chemiseed (form marked data-gt=1) page-level gtag events reach Google Ads but not GA4, so each event is also put on the
 # data layer as pd_event for Tag Manager to forward. On Kudzu the gtag call reaches GA4 directly.
+# ------------------------------------------------------------------ charts other sites can show (embed)
+SVGFONT = {"kudzu": "Atkinson Hyperlegible, Arial, Helvetica, sans-serif", "chemiseed": "Public Sans, Arial, Helvetica, sans-serif"}
+
+def month_name(m):
+    return "%s %s" % (FULLM[int(m[5:]) - 1], m[:4])
+
+def nicetop(v):
+    mag = 10 ** math.floor(math.log10(v))
+    for m in (1, 1.2, 1.6, 2, 2.4, 3.2, 4, 4.8, 6, 8, 10):
+        if m * mag >= v:
+            return m * mag
+    return 10 * mag
+
+def svg_doc(B, title, sub, inner, src, h):
+    """A standalone chart: white card, brand bar, title, the drawing, then the source and the credit.
+    svg_fit() wraps a long title or subtitle once the wording is final (after translation)."""
+    site = B["base"].split("//")[1].replace("www.", "")
+    return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 %d" width="640" height="%d" font-family="%s">'
+            '<title>%s</title><rect width="100%%" height="100%%" fill="#ffffff"/><rect width="640" height="6" fill="%s"/>'
+            '<text x="24" y="42" font-size="20" font-weight="700" fill="%s">%s</text>'
+            '<g transform="translate(0,0)"><text x="24" y="68" font-size="15" fill="#334155">%s</text><g transform="translate(0,0)">%s'
+            '<text x="24" y="%d" font-size="13" fill="#475569">Source: %s.</text>'
+            '<text x="24" y="%d" font-size="13" font-weight="700" fill="%s">Chart: %s, %s</text></g></g></svg>'
+            % (h, h, SVGFONT[B["name"]], e(title), B["b"], B["b"], e(title), e(sub), inner, h - 34, e(src), h - 14, B["b"], e(B["co"]), site))
+
+def svg_fit(svg):
+    """Wrap the title (20 px bold, about 48 characters a line) and the subtitle (15 px, about 72) and move
+    everything below down, so no language runs off the card."""
+    def lines(s, width):
+        out, cur = [], ""
+        for w in s.split(" "):
+            if cur and len(cur) + 1 + len(w) > width:
+                out.append(cur)
+                cur = w
+            else:
+                cur = (cur + " " + w).strip()
+        return out + [cur]
+    extra = 0
+    for size, width, step in (("20", 48, 24, ), ("15", 72, 19)):
+        m = re.search(r'(<text x="24" y="\d+" font-size="%s"[^>]*>)([^<]*)(</text>)' % size, svg)
+        ls = lines(m.group(2), width)
+        add = step * (len(ls) - 1)
+        if add:
+            body = "".join('<tspan x="24" dy="%d">%s</tspan>' % (0 if i == 0 else step, x) for i, x in enumerate(ls))
+            svg = svg[:m.start()] + m.group(1) + body + m.group(3) + svg[m.end():]
+            k = svg.index('<g transform="translate(0,0)">', m.start())
+            svg = svg[:k] + '<g transform="translate(0,%d)">' % add + svg[k + len('<g transform="translate(0,0)">'):]
+            extra += add
+    if extra:
+        h = int(re.search(r'viewBox="0 0 640 (\d+)"', svg).group(1))
+        svg = svg.replace('viewBox="0 0 640 %d" width="640" height="%d"' % (h, h), 'viewBox="0 0 640 %d" width="640" height="%d"' % (h + extra, h + extra), 1)
+    return svg
+
+def svg_lines(B, title, sub, rows, keys, labels, colors, src):
+    W, X0, Y0, PH = 552, 64, 116, 220
+    top = nicetop(max(r[k] for r in rows for k in keys if r[k] is not None))
+    g = ""
+    for i in range(5):
+        y = Y0 + PH - PH * i / 4
+        g += '<line x1="%d" x2="%d" y1="%.1f" y2="%.1f" stroke="%s" stroke-width="1"/>' % (X0, X0 + W, y, y, "#94a3b8" if i == 0 else "#e2e8f0")
+        g += '<text x="%d" y="%.1f" font-size="12" fill="#64748b" text-anchor="end">%s</text>' % (X0 - 8, y + 4, n(top * i / 4))
+    leg = ""
+    for i, (lab, c) in enumerate(zip(labels, colors)):
+        x = 24 + i * 160
+        leg += '<rect x="%d" y="88" width="18" height="4" fill="%s"/><text x="%d" y="95" font-size="14" fill="#0f172a">%s</text>' % (x, c, x + 26, e(lab))
+    ln = ""
+    for k, c in zip(keys, colors):
+        pts = ["%.1f,%.1f" % (X0 + i * W / (len(rows) - 1), Y0 + PH - r[k] / top * PH) for i, r in enumerate(rows) if r[k] is not None]
+        ln += '<polyline points="%s" fill="none" stroke="%s" stroke-width="2.5" stroke-linejoin="round"/>' % (" ".join(pts), c)
+    ax = ('<text x="%d" y="%d" font-size="13" fill="#475569"><tspan>%s</tspan></text><text x="%d" y="%d" font-size="13" fill="#475569" text-anchor="end"><tspan>%s</tspan></text>'
+          % (X0, Y0 + PH + 22, month_name(rows[0]["month"]), X0 + W, Y0 + PH + 22, month_name(rows[-1]["month"])))
+    return svg_doc(B, title, sub, leg + g + ln + ax, src, 420)
+
+def svg_bars(B, title, sub, r, w, src):
+    top = r[0][0]
+    inner = ""
+    for i, (v, name) in enumerate(r[:10]):
+        y = 104 + i * 40
+        inner += ('<text x="24" y="%d" font-size="14" fill="#0f172a">%s</text><text x="616" y="%d" font-size="14" fill="#0f172a" text-anchor="end">%s ha (%.1f%%)</text>'
+                  '<rect x="24" y="%d" width="592" height="12" rx="2" fill="%s"/><rect x="24" y="%d" width="%.1f" height="12" rx="2" fill="%s"/>'
+                  % (y, e(name.replace(", mainland", " (mainland)")), y, n(v), v / w * 100, y + 8, B["tint"], y + 8, max(2, v / top * 592), B["b"]))
+    return svg_doc(B, title, sub, inner, src, 560)
+
+def embed(B, H, key, anchor, fname, alt, src, h, lab):
+    """The "Embed this chart" fold: a preview, the code to paste, a copy button (embed_copy).
+    @@LP@@ and @@EL@@ become the language path and chart folder when the page is written."""
+    page = "%s@@LP@@/pages/%s#%s" % (B["base"], H[key], anchor)
+    img = "%s%s/@@EL@@%s" % (EMB, B["name"], fname)
+    code = ('<figure style="margin:0"><img src="%s" alt="%s" width="640" height="%d" style="max-width:100%%;height:auto">'
+            '<figcaption>Chart: <a href="%s">%s</a>. Data: %s.</figcaption></figure>' % (img, alt, h, page, B["co"].rstrip("."), src))
+    i = "pd-emb-" + anchor
+    return ('<details class="pd-emb"><summary>Embed this chart</summary><div>'
+            '<p>Show this chart on your own website: copy the code below into your page. The chart is redrawn when the source publishes new figures, and its caption links to this page.</p>'
+            '<img class="pd-embimg" src="%s" alt="%s" width="640" height="%d" loading="lazy">'
+            '<textarea id="%s" readonly rows="4" aria-label="Embed code" translate="no">%s</textarea>'
+            '<p class="pd-cact" aria-live="polite"><button type="button" class="pd-copy" data-copy="%s" data-done="Copied" data-act="embed_copy" data-lab="%s">Copy the embed code</button></p></div></details>'
+            % (img, e(alt), h, i, e(code), i, lab))
+
 LIB = """function fold(s){return String(s||'').normalize('NFD').split('').filter(function(c){var k=c.charCodeAt(0);return k<768||k>879}).join('').toLowerCase().replace(/đ/g,'d').replace(/[^a-z0-9]+/g,' ').trim()}
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
 function ga(n,p){var t=0,u=0,ce='pd_'+(n=='data_interaction'?(p.data_action||'action'):n),f=document.getElementById('contact_form');if(f&&f.dataset.gt=='1'&&n!='generate_lead'){(window.dataLayer=window.dataLayer||[]).push({event:'pd_event',pd_name:n,data_page:p.data_page||'',data_action:p.data_action||'',data_label:p.data_label||'',search_term:p.search_term||''})}(function w(){if(window.gtag){window.gtag('event',n,p)}else if(t++<40){setTimeout(w,500)}})();(function c(){if(window.clarity){window.clarity('event',ce);if(p.data_page){window.clarity('set','data_page',String(p.data_page))}if(n=='country_view'&&p.data_label){window.clarity('set','data_country',String(p.data_label))}}else if(u++<40){setTimeout(c,500)}})()}
@@ -416,10 +522,10 @@ lb.addEventListener('click',function(ev){var li=ev.target.closest('li');if(li){p
 x.addEventListener('click',function(){q.value='';x.hidden=true;close();st.textContent=hint;q.focus()});
 return {set:function(a){items=a;ready=1;if(q.value&&st.textContent=='Loading the list.'){find()}},show:function(t){q.value=t;x.hidden=!t},fail:function(){st.textContent='The list could not be loaded. Use the tables below.'}}}
 function track(pg){var R=document.querySelector('.pd');function t(a,l){ga('data_interaction',{data_page:pg,data_action:a,data_label:String(l||'').trim().slice(0,80)})}if(!R){return t}
-function sel(s){var r=document.createRange(),g=window.getSelection();r.selectNodeContents(s);g.removeAllRanges();g.addRange(r)}
-function cp(b){var s=document.getElementById(b.dataset.copy),x=s?s.textContent.trim():'',o=b.textContent;if(!s){return}function ok(){b.textContent=b.dataset.done;setTimeout(function(){b.textContent=o},2500)}if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(x).then(ok,function(){sel(s)})}else{sel(s)}}
+function sel(s){if(s.select){s.focus();s.select();return}var r=document.createRange(),g=window.getSelection();r.selectNodeContents(s);g.removeAllRanges();g.addRange(r)}
+function cp(b){var s=document.getElementById(b.dataset.copy),x=s?(s.value||s.textContent).trim():'',o=b.textContent;if(!s){return}function ok(){b.textContent=b.dataset.done;setTimeout(function(){b.textContent=o},2500)}if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(x).then(ok,function(){sel(s)})}else{sel(s)}}
 R.addEventListener('click',function(ev){var e=ev.target.closest('a,button');if(!e||!R.contains(e)){return}var x=(e.textContent||'').trim(),k=e.classList;
-if(e.closest('th')){t('sort',x)}else if(k.contains('pd-chip')){t('chip',x)}else if(e.closest('.pd-ctry')){t('browse_country',x)}else if(k.contains('pd-copy')){cp(e);t('cite_copy','citation')}else if(e.tagName=='BUTTON'){return}
+if(e.closest('th')){t('sort',x)}else if(k.contains('pd-chip')){t('chip',x)}else if(e.closest('.pd-ctry')){t('browse_country',x)}else if(k.contains('pd-copy')){cp(e);t(e.dataset.act||'cite_copy',e.dataset.lab||'citation')}else if(e.tagName=='BUTTON'){return}
 else if(e.closest('.pd-cta')){t('cta',x)}else if(k.contains('pd-btn')||k.contains('pd-btn2')){t('button',x)}else if(e.closest('.pd-nav')){t('jump',x)}else if(e.closest('.pd-list')){t('paper',x)}
 else if(/[.]csv([?#]|$)/.test(e.getAttribute('href')||'')){t('csv',e.getAttribute('href').split('/').pop().split('?')[0])}else{t('link',x||e.getAttribute('href'))}});
 R.addEventListener('toggle',function(ev){var d=ev.target,m;if(d.open&&d.tagName=='DETAILS'){m=d.querySelector('summary');t('fold_open',m&&m.firstChild?m.firstChild.nodeValue:'')}},true);return t}
@@ -542,6 +648,9 @@ def page_area(brand):
         body.append('<p class="pd-meta">FAO flags on the %s figures. %s.</p>' % (y, e(basis(c, [x[1] for x in r[:10]]))))
         body.append('<details id="all-%s"><summary>All %d countries<span>%s area harvested, %s. Tap a heading to sort.</span></summary>'
                     '<div class="pd-scroll"><table class="pd-sort"><thead><tr>%s</tr></thead><tbody>%s</tbody></table></div></details>' % (k, len(r), e(nm), y, head, allrows))
+        fname = "%s-area-top-ten.svg" % k
+        EMBEDS.append((B["name"], "area", fname, svg_bars(B, "%s area harvested: top ten countries, %s" % (nm, y), "Hectares, and share of the world total of %s hectares" % n(w), r, w, "FAOSTAT, CC BY 4.0")))
+        body.append(embed(B, H, "area", k, fname, "%s area harvested: the ten largest countries in %s" % (nm, y), "FAOSTAT, CC BY 4.0", 560, "area_" + k))
         qa.append(("Which country has the largest %s area?" % nm.lower(),
                    "%s, with %s hectares harvested in %s, %.0f%% of the world total (FAOSTAT)." % (r[0][1], n(r[0][0]), y, r[0][0] / w * 100) + flag_note(c, r[0][1])))
     body.append(credit('FAO. %s. FAOSTAT: Crops and livestock products. <a href="https://www.fao.org/faostat/en/#data/QCL" rel="noopener">fao.org/faostat</a>. '
@@ -619,12 +728,20 @@ def page_prices(brand):
     svg, top = lines(ten, ["urea", "dap", "potash"], [B["b"], "#d97706", "#64748b"])
     body.append('<h2 id="%s">%s prices over ten years</h2><p>Urea, DAP and potash in US dollars a tonne. The top of the chart is US$%s.</p>' % (B["fert"], B["Fert"], n(top)))
     body.append('<div class="pd-chart"><ul class="pd-key"><li><svg viewBox="0 0 14 4" width="14" height="4" aria-hidden="true"><rect width="14" height="4" fill="%s"/></svg>Urea</li><li><svg viewBox="0 0 14 4" width="14" height="4" aria-hidden="true"><rect width="14" height="4" fill="#d97706"/></svg>DAP</li><li><svg viewBox="0 0 14 4" width="14" height="4" aria-hidden="true"><rect width="14" height="4" fill="#64748b"/></svg>Potash (MOP)</li></ul>%s%s</div>' % (B["b"], svg, axis))
+    fname = "%s-prices.svg" % B["fert"]
+    EMBEDS.append((B["name"], "prices", fname, svg_lines(B, "%s prices over ten years" % B["Fert"], "Urea, DAP and potash in US dollars a tonne",
+                                                       ten, ["urea", "dap", "potash"], ["Urea", "DAP", "Potash (MOP)"], [B["b"], "#d97706", "#64748b"], "World Bank Commodity Price Data, CC BY 4.0")))
+    body.append(embed(B, H, "prices", B["fert"], fname, "%s prices over ten years: urea, DAP and potash in US dollars a tonne" % B["Fert"], "World Bank Commodity Price Data, CC BY 4.0", 420, "fertilizer_prices"))
     hi = max(ten, key=lambda r: r["urea"])
     body.append('<p>Over these ten years urea peaked at US$%s a tonne in %s. A legume cover crop supplies part of a young planting\'s nitrogen from the air, which is why growers watch this line. '
                 'The <a href="%s">Nitrogen Fixation Calculator</a> lets you enter the current urea price and see what that nitrogen is worth.</p>' % (n(hi["urea"]), mname(hi["month"]), B["ncalc"]))
     svg, top = lines(ten, ["palm_oil", "coconut_oil"], [B["b"], "#d97706"])
     body.append('<h2 id="crops">Palm oil and coconut oil prices over ten years</h2><p>US dollars a tonne. The top of the chart is US$%s.</p>' % n(top))
     body.append('<div class="pd-chart"><ul class="pd-key"><li><svg viewBox="0 0 14 4" width="14" height="4" aria-hidden="true"><rect width="14" height="4" fill="%s"/></svg>Palm oil</li><li><svg viewBox="0 0 14 4" width="14" height="4" aria-hidden="true"><rect width="14" height="4" fill="#d97706"/></svg>Coconut oil</li></ul>%s%s</div>' % (B["b"], svg, axis))
+    fname = "palm-and-coconut-oil-prices.svg"
+    EMBEDS.append((B["name"], "prices", fname, svg_lines(B, "Palm oil and coconut oil prices over ten years", "US dollars a tonne",
+                                                       ten, ["palm_oil", "coconut_oil"], ["Palm oil", "Coconut oil"], [B["b"], "#d97706"], "World Bank Commodity Price Data, CC BY 4.0")))
+    body.append(embed(B, H, "prices", "crops", fname, "Palm oil and coconut oil prices over ten years in US dollars a tonne", "World Bank Commodity Price Data, CC BY 4.0", 420, "oil_prices"))
     trs = ""
     for r in reversed(rows[-12:]):
         trs += "<tr><td>%s&nbsp;%s</td>%s</tr>" % (MONTHS[int(r["month"][5:]) - 1], r["month"][:4],
@@ -1010,6 +1127,7 @@ if __name__ == "__main__":
         for key, fn in (("hub", page_hub), ("area", page_area), ("prices", page_prices), ("rain", page_rain), ("papers", page_papers)):
             handle, body = fn(brand)
             raw = body
+            body = body.replace("@@LP@@", "").replace("@@EL@@", "")
             body = shrink(themefit(body))
             if brand == "kudzu":
                 body = american(body)
@@ -1023,7 +1141,7 @@ if __name__ == "__main__":
             # The same page in the store's other languages (languages.py): only the fixed wording changes.
             manifest[brand][key]["languages"] = {}
             for lang in languages.LANGS[brand]:
-                tb = transit(shrink(themefit(languages.translate(raw, brand, key, lang, hits.setdefault((brand, lang), {})))))
+                tb = transit(shrink(themefit(languages.translate(raw.replace("@@LP@@", "/" + lang).replace("@@EL@@", lang + "/"), brand, key, lang, hits.setdefault((brand, lang), {})))))
                 bad = [c for c in ("—", "–") if c in tb]
                 assert not bad, "dash found in %s %s %s" % (brand, lang, key)
                 os.makedirs(os.path.join(out, lang), exist_ok=True)
@@ -1032,6 +1150,21 @@ if __name__ == "__main__":
                 lt, lst, lsd = languages.META[key][lang]
                 assert len(lst) <= 60 and len(lsd) <= 160, "search title or description too long: %s %s %s" % (brand, lang, key)
                 manifest[brand][key]["languages"][lang] = {"title": lt, "seo_title": lst, "seo_description": lsd, "bytes": len(tb.encode("utf-8"))}
+        # the chart files other sites embed: site/embed/<brand>/<file>.svg and site/embed/<brand>/<lang>/<file>.svg
+        emb = os.path.join(HERE, "site", "embed", brand)
+        for b2, ekey, fname, svg in EMBEDS:
+            if b2 != brand:
+                continue
+            os.makedirs(emb, exist_ok=True)
+            assert not any(c in svg for c in ("—", "–")), "dash in chart " + fname
+            with open(os.path.join(emb, fname), "w", encoding="utf-8") as f:
+                f.write(svg_fit(svg))
+            for lang in languages.LANGS[brand]:
+                ts = languages.translate(svg, brand, ekey, lang, hits.setdefault((brand, lang), {}))
+                assert not any(c in ts for c in ("—", "–")), "dash in chart %s %s" % (lang, fname)
+                os.makedirs(os.path.join(emb, lang), exist_ok=True)
+                with open(os.path.join(emb, lang, fname), "w", encoding="utf-8") as f:
+                    f.write(svg_fit(ts))
         missing = languages.unused(hits, brand)
         assert not missing, "wording not found, update languages.py:\n" + "\n".join(missing)
     with open(os.path.join(HERE, "site", "manifest.json"), "w", encoding="utf-8") as f:
