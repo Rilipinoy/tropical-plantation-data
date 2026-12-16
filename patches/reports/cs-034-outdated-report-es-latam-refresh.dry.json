@@ -1,0 +1,205 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "outdated": [
+  {
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "ms",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-supplier-southeast-asia",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-supplier-southeast-asia",
+   "key": "body_html",
+   "locale": "ms",
+   "type": "page"
+  },
+  {
+   "handle": "rhinoceros-beetle-pheromone-trap-rb-lure",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "rhinoceros-beetle-pheromone-trap-rb-lure",
+   "key": "body_html",
+   "locale": "ms",
+   "type": "page"
+  },
+  {
+   "handle": "tools",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "tools",
+   "key": "body_html",
+   "locale": "ms",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "es",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "fr",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "ms",
+   "type": "page"
+  },
+  {
+   "handle": "humic-acid-for-soil-guide",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "humic-acid-for-soil-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "type": "page"
+  },
+  {
+   "handle": "humic-acid-for-plantations",
+   "key": "body_html",
+   "locale": "th",
+   "type": "page"
+  },
+  {
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "type": "page"
+  },
+  {
+   "handle": "the-science-behind-soil-health-a-beginners-guide-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "summary_html",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_title",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_description",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "summary_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_title",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "summary_html",
+   "locale": "ms",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_title",
+   "locale": "ms",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_description",
+   "locale": "ms",
+   "type": "article"
+  },
+  {
+   "handle": "33212058632279",
+   "key": "value",
+   "locale": "id",
+   "type": "metafield"
+  },
+  {
+   "handle": "33212058632279",
+   "key": "value",
+   "locale": "ms",
+   "type": "metafield"
+  }
+ ],
+ "patch": "cs-034-outdated-report-es-latam-refresh",
+ "rows": [
+  {
+   "action": "refresh",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [],
+   "n": 1,
+   "near": "",
+   "note": false,
+   "rule": "refresh",
+   "type": "page"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "refresh | es | page | refresh": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
