@@ -1,0 +1,712 @@
+{
+ "check": [
+  {
+   "handle": "cover-crops-latin-america-oil-palm",
+   "locale": "es",
+   "type": "page"
+  }
+ ],
+ "errors": [],
+ "left_after": [],
+ "mode": "applied",
+ "patch": "cs-030-tiktok-links-and-16px",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    ".cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}"
+   ],
+   "n": 1,
+   "near": "rflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;verti",
+   "note": false,
+   "rule": "px16-table",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    ".cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}"
+   ],
+   "n": 1,
+   "near": ";font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:15px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;mar",
+   "note": false,
+   "rule": "px16-refs",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysi"
+   ],
+   "n": 1,
+   "near": "p>\n<p style=\"margin:0;\"><strong>Marketplace:</strong> Retail packs available on <a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysia</a> and TikTok Shop.</p>\n</div>\n<div style=\"margin-top:1.5rem;padding:1.25rem;background:#f0f7f4;bo",
+   "note": false,
+   "rule": "tt-cm-wrap",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malasia"
+   ],
+   "n": 1,
+   "near": "rgin:0;\"><strong>Mercados en línea:</strong> Paquetes minoristas disponibles en <a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malasia</a> y TikTok Shop.</p>\n</div>\n<div style=\"margin-top:1.5rem;padding:1.25rem;background:#f0f7f4;bo",
+   "note": false,
+   "rule": "tt-cm-wrap",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cm",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "<a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysi"
+   ],
+   "n": 1,
+   "near": "argin:0;\"><strong>Places de marché :</strong> sachets au détail disponibles sur <a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysia</a> et TikTok Shop.</p>\n</div>\n<div style=\"margin-top:1.5rem;padding:1.25rem;background:#f0f7f4;bo",
+   "note": false,
+   "rule": "tt-cm-wrap",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysi"
+   ],
+   "n": 1,
+   "near": ">\n<p style=\"margin:0;\"><strong>Marketplace:</strong> Kemasan eceran tersedia di <a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysia</a> dan TikTok Shop.</p>\n</div>\n<div style=\"margin-top:1.5rem;padding:1.25rem;background:#f0f7f4;bo",
+   "note": false,
+   "rule": "tt-cm-wrap",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysi"
+   ],
+   "n": 1,
+   "near": "\"margin:0;\"><strong>Pasaran dalam talian:</strong> Pek runcit boleh didapati di <a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysia</a> dan TikTok Shop.</p>\n</div>\n<div style=\"margin-top:1.5rem;padding:1.25rem;background:#f0f7f4;bo",
+   "note": false,
+   "rule": "tt-cm-wrap",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cm",
+   "key": "body_html",
+   "locale": "pt-BR",
+   "matched": [
+    "<a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysi"
+   ],
+   "n": 1,
+   "near": "tyle=\"margin:0;\"><strong>Marketplace:</strong> pacotes de varejo disponíveis na <a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysia</a> e no TikTok Shop.</p>\n</div>\n<div style=\"margin-top:1.5rem;padding:1.25rem;background:#f0f7f4;bo",
+   "note": false,
+   "rule": "tt-cm-wrap",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-mb",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysi"
+   ],
+   "n": 1,
+   "near": "p>\n<p style=\"margin:0;\"><strong>Marketplace:</strong> Retail packs available on <a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysia</a> and TikTok Shop.</p>\n</div>\n<div style=\"margin-top:1.5rem;padding:1.25rem;background:#f0f7f4;bo",
+   "note": false,
+   "rule": "tt-mb-wrap",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-mb",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malasia"
+   ],
+   "n": 1,
+   "near": "rgin:0;\"><strong>Mercados en línea:</strong> Paquetes minoristas disponibles en <a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malasia</a> y TikTok Shop.</p>\n</div>\n<div style=\"margin-top:1.5rem;padding:1.25rem;background:#f0f7f4;bo",
+   "note": false,
+   "rule": "tt-mb-wrap",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-mb",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "<a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysi"
+   ],
+   "n": 1,
+   "near": "argin:0;\"><strong>Places de marché :</strong> sachets au détail disponibles sur <a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysia</a> et TikTok Shop.</p>\n</div>\n<div style=\"margin-top:1.5rem;padding:1.25rem;background:#f0f7f4;bo",
+   "note": false,
+   "rule": "tt-mb-wrap",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-mb",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysi"
+   ],
+   "n": 1,
+   "near": ">\n<p style=\"margin:0;\"><strong>Marketplace:</strong> Kemasan eceran tersedia di <a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysia</a> dan TikTok Shop.</p>\n</div>\n<div style=\"margin-top:1.5rem;padding:1.25rem;background:#f0f7f4;bo",
+   "note": false,
+   "rule": "tt-mb-wrap",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-mb",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysi"
+   ],
+   "n": 1,
+   "near": "\"margin:0;\"><strong>Pasaran dalam talian:</strong> Pek runcit boleh didapati di <a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysia</a> dan TikTok Shop.</p>\n</div>\n<div style=\"margin-top:1.5rem;padding:1.25rem;background:#f0f7f4;bo",
+   "note": false,
+   "rule": "tt-mb-wrap",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-mb",
+   "key": "body_html",
+   "locale": "pt-BR",
+   "matched": [
+    "<a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysi"
+   ],
+   "n": 1,
+   "near": "tyle=\"margin:0;\"><strong>Marketplace:</strong> pacotes de varejo disponíveis na <a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysia</a> e no TikTok Shop.</p>\n</div>\n<div style=\"margin-top:1.5rem;padding:1.25rem;background:#f0f7f4;bo",
+   "note": false,
+   "rule": "tt-mb-wrap",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-mb",
+   "key": "body_html",
+   "locale": "th",
+   "matched": [
+    "<a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysi"
+   ],
+   "n": 1,
+   "near": "</p>\n<p style=\"margin:0;\"><strong>มาร์เก็ตเพลส:</strong> แพ็กขายปลีกมีจำหน่ายบน <a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysia</a> และ TikTok Shop</p>\n</div>\n<div style=\"margin-top:1.5rem;padding:1.25rem;background:#f0f7f4;bor",
+   "note": false,
+   "rule": "tt-mb-wrap",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "csb-organico-the-organic-fertilizer",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysi"
+   ],
+   "n": 1,
+   "near": "ation.</p>\n<p style=\"margin:0;\"><strong>Marketplace:</strong> Also available on <a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysia</a>.</p>\n</div>",
+   "note": false,
+   "rule": "tt-csb-mkt-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "csb-organico-the-organic-fertilizer",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "small retail packs are also sold on Shopee Malaysia.</p>"
+   ],
+   "n": 1,
+   "near": "ontact-us?product=csb-organico-the-organic-fertilizer\">request a quotation</a>; small retail packs are also sold on Shopee Malaysia.</p>\n<p style=\"margin:0 0 0.5rem;\"><strong>Bulk / Estate:</strong> For plantation-sc",
+   "note": false,
+   "rule": "tt-retail-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "csb-organico-the-organic-fertilizer",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malasia"
+   ],
+   "n": 1,
+   "near": "\n<p style=\"margin:0;\"><strong>Mercados en línea:</strong> También disponible en <a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malasia</a>.</p>\n</div>",
+   "note": false,
+   "rule": "tt-csb-mkt-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "csb-organico-the-organic-fertilizer",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "paquetes minoristas pequeños en Shopee Malasia.</p>"
+   ],
+   "n": 1,
+   "near": "organico-the-organic-fertilizer\">solicite una cotización</a>; también se venden paquetes minoristas pequeños en Shopee Malasia.</p>\n<p style=\"margin:0 0 0.5rem;\"><strong>A granel / Plantación:</strong> Para pedi",
+   "note": false,
+   "rule": "tt-retail-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "csb-organico-the-organic-fertilizer",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysi"
+   ],
+   "n": 1,
+   "near": "ekspor.</p>\n<p style=\"margin:0;\"><strong>Marketplace:</strong> Juga tersedia di <a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysia</a>.</p>\n</div>",
+   "note": false,
+   "rule": "tt-csb-mkt-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "csb-organico-the-organic-fertilizer",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "kemasan eceran kecil juga dijual di Shopee Malaysia.</p>"
+   ],
+   "n": 1,
+   "near": "es/contact-us?product=csb-organico-the-organic-fertilizer\">minta penawaran</a>; kemasan eceran kecil juga dijual di Shopee Malaysia.</p>\n<p style=\"margin:0 0 0.5rem;\"><strong>Partai besar / Perkebunan:</strong> Untuk",
+   "note": false,
+   "rule": "tt-retail-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "csb-organico-the-organic-fertilizer",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysi"
+   ],
+   "n": 1,
+   "near": "style=\"margin:0;\"><strong>Pasaran dalam talian:</strong> Juga boleh didapati di <a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysia</a>.</p>\n</div>",
+   "note": false,
+   "rule": "tt-csb-mkt-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "csb-organico-the-organic-fertilizer",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "pek runcit kecil juga dijual di Shopee Malaysia.</p>"
+   ],
+   "n": 1,
+   "near": "/contact-us?product=csb-organico-the-organic-fertilizer\">minta sebut harga</a>; pek runcit kecil juga dijual di Shopee Malaysia.</p>\n<p style=\"margin:0 0 0.5rem;\"><strong>Pukal / Ladang:</strong> Untuk pesanan be",
+   "note": false,
+   "rule": "tt-retail-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysi"
+   ],
+   "n": 1,
+   "near": "p>\n<p style=\"margin:0;\"><strong>Marketplace:</strong> Retail packs available on <a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysia</a> and TikTok Shop.</p>\n</div>\n<div style=\"margin-top:1.5rem;padding:1.25rem;background:#f0f7f4;bo",
+   "note": false,
+   "rule": "tt-sb1-wrap",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malasia"
+   ],
+   "n": 1,
+   "near": "rgin:0;\"><strong>Mercados en línea:</strong> Paquetes minoristas disponibles en <a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malasia</a> y TikTok Shop.</p>\n</div>\n<div style=\"margin-top:1.5rem;padding:1.25rem;background:#f0f7f4;bo",
+   "note": false,
+   "rule": "tt-sb1-wrap",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysi"
+   ],
+   "n": 1,
+   "near": ">\n<p style=\"margin:0;\"><strong>Marketplace:</strong> Kemasan eceran tersedia di <a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysia</a> dan TikTok Shop.</p>\n</div>\n<div style=\"margin-top:1.5rem;padding:1.25rem;background:#f0f7f4;bo",
+   "note": false,
+   "rule": "tt-sb1-wrap",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysi"
+   ],
+   "n": 1,
+   "near": "\"margin:0;\"><strong>Pasaran dalam talian:</strong> Pek runcit boleh didapati di <a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysia</a> dan TikTok Shop.</p>\n</div>\n<div style=\"margin-top:1.5rem;padding:1.25rem;background:#f0f7f4;bo",
+   "note": false,
+   "rule": "tt-sb1-wrap",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "rootlife-sachet-the-organic-water-nutrient-reservoir-for-plants",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysi"
+   ],
+   "n": 1,
+   "near": "ation.</p>\n<p style=\"margin:0;\"><strong>Marketplace:</strong> Also available on <a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysia</a>.</p>\n</div>",
+   "note": false,
+   "rule": "tt-rl-mkt-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "rootlife-sachet-the-organic-water-nutrient-reservoir-for-plants",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "small retail packs are also sold on Shopee Malaysia.</p>"
+   ],
+   "n": 1,
+   "near": "achet-the-organic-water-nutrient-reservoir-for-plants\">request a quotation</a>; small retail packs are also sold on Shopee Malaysia.</p>\n<p style=\"margin:0 0 0.5rem;\"><strong>Bulk / Estate:</strong> For plantation-sc",
+   "note": false,
+   "rule": "tt-retail-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "rootlife-sachet-the-organic-water-nutrient-reservoir-for-plants",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malasia"
+   ],
+   "n": 1,
+   "near": "\n<p style=\"margin:0;\"><strong>Mercados en línea:</strong> También disponible en <a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malasia</a>.</p>\n</div>",
+   "note": false,
+   "rule": "tt-rl-mkt-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "rootlife-sachet-the-organic-water-nutrient-reservoir-for-plants",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "paquetes minoristas pequeños en Shopee Malasia.</p>"
+   ],
+   "n": 1,
+   "near": "r-nutrient-reservoir-for-plants\">solicite una cotización</a>; también se venden paquetes minoristas pequeños en Shopee Malasia.</p>\n<p style=\"margin:0 0 0.5rem;\"><strong>A granel / Plantación:</strong> Para pedi",
+   "note": false,
+   "rule": "tt-retail-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "rootlife-sachet-the-organic-water-nutrient-reservoir-for-plants",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysi"
+   ],
+   "n": 1,
+   "near": "ekspor.</p>\n<p style=\"margin:0;\"><strong>Marketplace:</strong> Juga tersedia di <a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysia</a>.</p>\n</div>",
+   "note": false,
+   "rule": "tt-rl-mkt-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "rootlife-sachet-the-organic-water-nutrient-reservoir-for-plants",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "kemasan eceran kecil juga dijual di Shopee Malaysia.</p>"
+   ],
+   "n": 1,
+   "near": "fe-sachet-the-organic-water-nutrient-reservoir-for-plants\">minta penawaran</a>; kemasan eceran kecil juga dijual di Shopee Malaysia.</p>\n<p style=\"margin:0 0 0.5rem;\"><strong>Partai besar / Perkebunan:</strong> Untuk",
+   "note": false,
+   "rule": "tt-retail-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "rootlife-sachet-the-organic-water-nutrient-reservoir-for-plants",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysi"
+   ],
+   "n": 1,
+   "near": "style=\"margin:0;\"><strong>Pasaran dalam talian:</strong> Juga boleh didapati di <a href=\"https://shopee.com.my/chemiseed_my\" target=\"_blank\" rel=\"noopener\">Shopee Malaysia</a>.</p>\n</div>",
+   "note": false,
+   "rule": "tt-rl-mkt-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "rootlife-sachet-the-organic-water-nutrient-reservoir-for-plants",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "pek runcit kecil juga dijual di Shopee Malaysia.</p>"
+   ],
+   "n": 1,
+   "near": "-sachet-the-organic-water-nutrient-reservoir-for-plants\">minta sebut harga</a>; pek runcit kecil juga dijual di Shopee Malaysia.</p>\n<p style=\"margin:0 0 0.5rem;\"><strong>Pukal / Ladang:</strong> Untuk pesanan be",
+   "note": false,
+   "rule": "tt-retail-ms",
+   "type": "product"
+  }
+ ],
+ "saved": 28,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "px16-refs | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "px16-refs | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "px16-refs | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "px16-table | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "px16-table | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "px16-table | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tt-cm-wrap | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tt-cm-wrap | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tt-cm-wrap | fr | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tt-cm-wrap | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tt-cm-wrap | ms | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tt-cm-wrap | pt-BR | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tt-csb-mkt-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tt-csb-mkt-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tt-csb-mkt-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tt-csb-mkt-ms | ms | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tt-mb-wrap | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tt-mb-wrap | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tt-mb-wrap | fr | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tt-mb-wrap | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tt-mb-wrap | ms | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tt-mb-wrap | pt-BR | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tt-mb-wrap | th | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tt-retail-en | en | product | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "tt-retail-es | es | product | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "tt-retail-id | id | product | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "tt-retail-ms | ms | product | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "tt-rl-mkt-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tt-rl-mkt-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tt-rl-mkt-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tt-rl-mkt-ms | ms | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tt-sb1-wrap | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tt-sb1-wrap | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tt-sb1-wrap | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tt-sb1-wrap | ms | product | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
