@@ -1,6 +1,6 @@
 {
  "store": "chemiseed",
- "active": true,
+ "active": false,
  "apply": true,
  "languages": ["es", "fr", "id", "ms", "pt-BR", "th"],
  "status": "16 Dec 2026 (CS audit): after cs-025 removed '100 % de' the French Plant Boost text read 'issu à minerai de léonardite'; correct French is 'issu de minerai de léonardite'. Dry run 06:19Z matched once; applied. Probes r26-* only report: grammar left after the 100% removal in any language.",
