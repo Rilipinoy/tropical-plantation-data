@@ -382,7 +382,7 @@ def cite(B, H, key, title, pulled, reuse=True):
     return ('<div class="pd-box pd-cite" id="cite"><h2>Cite or reuse this page</h2>'
             + ('<p>You may reuse these figures under the source licence named on this page. Please credit the original source and link to this page.</p>' if reuse else '')
             + '<p class="pd-meta">Suggested citation</p>'
-            '<p class="pd-ref" id="pd-ref">%s. %s. Compiled from %s. Updated %s. %s/pages/%s</p>'
+            '<p class="pd-ref" id="pd-ref" translate="no">%s. %s. Compiled from %s. Updated %s. %s/pages/%s</p>'
             '<p class="pd-cact" aria-live="polite"><button type="button" class="pd-copy" data-copy="pd-ref" data-done="Copied">Copy the citation</button></p></div>'
             % (e(B["co"].rstrip(".")), e(title), CITE_SRC[key], nice_date(pulled), B["base"], H[key]))
 
