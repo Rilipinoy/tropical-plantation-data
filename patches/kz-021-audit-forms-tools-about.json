@@ -1,0 +1,1020 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "fil",
+  "es",
+  "id"
+ ],
+ "rules": [
+  {
+   "id": "contact-nomark-en",
+   "locale": "en",
+   "find": "ta\\.value\\ =\\ msg\\ \\+\\ MARK\\ \\+\\ lines\\.join\\('\\\\n'\\);",
+   "put": "ta.value = msg;",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ]
+  },
+  {
+   "id": "contact-trap-en",
+   "locale": "en",
+   "find": "name=\"contact\\[website\\]\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ]
+  },
+  {
+   "id": "contact-trapid-en",
+   "locale": "en",
+   "find": "kzc\\-website",
+   "put": "kzc-trap",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ]
+  },
+  {
+   "id": "bulk-order-trap-en",
+   "locale": "en",
+   "find": "name=\"website_url\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "bulk-order"
+   ]
+  },
+  {
+   "id": "consultation-request-trap-en",
+   "locale": "en",
+   "find": "name=\"website_url\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "consultation-request"
+   ]
+  },
+  {
+   "id": "distributor-application-trap-en",
+   "locale": "en",
+   "find": "name=\"website_url\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-application"
+   ]
+  },
+  {
+   "id": "sample-request-trap-en",
+   "locale": "en",
+   "find": "name=\"website_url\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "sample-request"
+   ]
+  },
+  {
+   "id": "field-trial-request-trap-en",
+   "locale": "en",
+   "find": "name=\"website_url\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "field-trial-request"
+   ]
+  },
+  {
+   "id": "institutional-buyer-intake-trap-en",
+   "locale": "en",
+   "find": "name=\"website_url\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "institutional-buyer-intake"
+   ]
+  },
+  {
+   "id": "ibi-skip-en",
+   "locale": "en",
+   "find": "website_url:1,",
+   "put": "website_url:1,'contact[hp_url]':1,",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "institutional-buyer-intake"
+   ]
+  },
+  {
+   "id": "csc-trap-en",
+   "locale": "en",
+   "find": "name=\"contact\\[website\\]\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ]
+  },
+  {
+   "id": "csc-trapid-en",
+   "locale": "en",
+   "find": "csc\\-website",
+   "put": "csc-trap",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ]
+  },
+  {
+   "id": "csc-view-en",
+   "locale": "en",
+   "find": "list\\ =\\ document\\.getElementById\\('csc\\-list'\\),\\ cta\\ =\\ document\\.getElementById\\('csc\\-cta'\\),\\ interacted\\ =\\ false;",
+   "put": "list = document.getElementById('csc-list'), cta = document.getElementById('csc-cta'), interacted = false;\n    try { (window.dataLayer = window.dataLayer || []).push({event: 'tool_view', tool_name: 'climate_suitability_checker', region: 'PH'}); } catch (e) {}",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ]
+  },
+  {
+   "id": "csc-calc-en",
+   "locale": "en",
+   "find": "\\ \\ \\ \\ \\ \\ fireGA4\\('climate_check_result',\\ \\{tool:'standalone',\\ region:region,\\ elevation:elev,\\ top:rows\\[0\\]\\.sp,\\ top_rating:rows\\[0\\]\\.r\\}\\);",
+   "put": "      fireGA4('climate_check_result', {tool:'standalone', region:region, elevation:elev, top:rows[0].sp, top_rating:rows[0].r});\n      try { (window.dataLayer = window.dataLayer || []).push({event: 'tool_calculate', tool_name: 'climate_suitability_checker', region: 'PH', location_area: region, elevation: elev}); } catch (e) {}",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ]
+  },
+  {
+   "id": "sbe-area-en",
+   "locale": "en",
+   "find": "nf\\(state\\.amount\\)",
+   "put": "nf(state.amount,2)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ]
+  },
+  {
+   "id": "about-facts-en",
+   "locale": "en",
+   "find": "<div class=\"ksab-fact\">\\n<h4>([^<]*)</h4>",
+   "put": "<div class=\"ksab-fact\">\\n<p class=\"ksab-fact__label\">\\1</p>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ]
+  },
+  {
+   "id": "about-h4open-en",
+   "locale": "en",
+   "find": "<h4>",
+   "put": "<h3>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ]
+  },
+  {
+   "id": "about-h4close-en",
+   "locale": "en",
+   "find": "</h4>",
+   "put": "</h3>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ]
+  },
+  {
+   "id": "about-css-fact-en",
+   "locale": "en",
+   "find": "\\.ksab\\-fact\\ h4\\{margin:0\\ 0\\ 4px;color:var\\(\\-\\-g\\);font\\-size:\\.8em;letter\\-spacing:\\.08em;text\\-transform:uppercase\\}",
+   "put": ".ks-cp [data-cp-body] .ksab-fact .ksab-fact__label{margin:1.2em 0 .35em!important;font-weight:600;color:var(--cp-ink);font-size:17px;line-height:1.35!important}",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ]
+  },
+  {
+   "id": "about-css-card-en",
+   "locale": "en",
+   "find": "\\.ksab\\-card\\ h4\\{",
+   "put": ".ksab-card h3{",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ]
+  },
+  {
+   "id": "about-css-why-en",
+   "locale": "en",
+   "find": "\\.ksab\\-why\\ h4\\{",
+   "put": ".ksab-why h3{",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ]
+  },
+  {
+   "id": "contact-nomark-fil",
+   "locale": "fil",
+   "find": "ta\\.value\\ =\\ msg\\ \\+\\ MARK\\ \\+\\ lines\\.join\\('\\\\n'\\);",
+   "put": "ta.value = msg;",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ]
+  },
+  {
+   "id": "contact-trap-fil",
+   "locale": "fil",
+   "find": "name=\"contact\\[website\\]\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ]
+  },
+  {
+   "id": "contact-trapid-fil",
+   "locale": "fil",
+   "find": "kzc\\-website",
+   "put": "kzc-trap",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ]
+  },
+  {
+   "id": "bulk-order-trap-fil",
+   "locale": "fil",
+   "find": "name=\"website_url\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "bulk-order"
+   ]
+  },
+  {
+   "id": "consultation-request-trap-fil",
+   "locale": "fil",
+   "find": "name=\"website_url\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "consultation-request"
+   ]
+  },
+  {
+   "id": "distributor-application-trap-fil",
+   "locale": "fil",
+   "find": "name=\"website_url\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-application"
+   ]
+  },
+  {
+   "id": "sample-request-trap-fil",
+   "locale": "fil",
+   "find": "name=\"website_url\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "sample-request"
+   ]
+  },
+  {
+   "id": "field-trial-request-trap-fil",
+   "locale": "fil",
+   "find": "name=\"website_url\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "field-trial-request"
+   ]
+  },
+  {
+   "id": "institutional-buyer-intake-trap-fil",
+   "locale": "fil",
+   "find": "name=\"website_url\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "institutional-buyer-intake"
+   ]
+  },
+  {
+   "id": "ibi-skip-fil",
+   "locale": "fil",
+   "find": "website_url:1,",
+   "put": "website_url:1,'contact[hp_url]':1,",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "institutional-buyer-intake"
+   ]
+  },
+  {
+   "id": "csc-trap-fil",
+   "locale": "fil",
+   "find": "name=\"contact\\[website\\]\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ]
+  },
+  {
+   "id": "csc-trapid-fil",
+   "locale": "fil",
+   "find": "csc\\-website",
+   "put": "csc-trap",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ]
+  },
+  {
+   "id": "csc-view-fil",
+   "locale": "fil",
+   "find": "list\\ =\\ document\\.getElementById\\('csc\\-list'\\),\\ cta\\ =\\ document\\.getElementById\\('csc\\-cta'\\),\\ interacted\\ =\\ false;",
+   "put": "list = document.getElementById('csc-list'), cta = document.getElementById('csc-cta'), interacted = false;\n    try { (window.dataLayer = window.dataLayer || []).push({event: 'tool_view', tool_name: 'climate_suitability_checker', region: 'PH'}); } catch (e) {}",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ]
+  },
+  {
+   "id": "csc-calc-fil",
+   "locale": "fil",
+   "find": "\\ \\ \\ \\ \\ \\ fireGA4\\('climate_check_result',\\ \\{tool:'standalone',\\ region:region,\\ elevation:elev,\\ top:rows\\[0\\]\\.sp,\\ top_rating:rows\\[0\\]\\.r\\}\\);",
+   "put": "      fireGA4('climate_check_result', {tool:'standalone', region:region, elevation:elev, top:rows[0].sp, top_rating:rows[0].r});\n      try { (window.dataLayer = window.dataLayer || []).push({event: 'tool_calculate', tool_name: 'climate_suitability_checker', region: 'PH', location_area: region, elevation: elev}); } catch (e) {}",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ]
+  },
+  {
+   "id": "sbe-area-fil",
+   "locale": "fil",
+   "find": "nf\\(state\\.amount\\)",
+   "put": "nf(state.amount,2)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ]
+  },
+  {
+   "id": "about-facts-fil",
+   "locale": "fil",
+   "find": "<div class=\"ksab-fact\">\\n<h4>([^<]*)</h4>",
+   "put": "<div class=\"ksab-fact\">\\n<p class=\"ksab-fact__label\">\\1</p>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ]
+  },
+  {
+   "id": "about-h4open-fil",
+   "locale": "fil",
+   "find": "<h4>",
+   "put": "<h3>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ]
+  },
+  {
+   "id": "about-h4close-fil",
+   "locale": "fil",
+   "find": "</h4>",
+   "put": "</h3>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ]
+  },
+  {
+   "id": "about-css-fact-fil",
+   "locale": "fil",
+   "find": "\\.ksab\\-fact\\ h4\\{margin:0\\ 0\\ 4px;color:var\\(\\-\\-g\\);font\\-size:\\.8em;letter\\-spacing:\\.08em;text\\-transform:uppercase\\}",
+   "put": ".ks-cp [data-cp-body] .ksab-fact .ksab-fact__label{margin:1.2em 0 .35em!important;font-weight:600;color:var(--cp-ink);font-size:17px;line-height:1.35!important}",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ]
+  },
+  {
+   "id": "about-css-card-fil",
+   "locale": "fil",
+   "find": "\\.ksab\\-card\\ h4\\{",
+   "put": ".ksab-card h3{",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ]
+  },
+  {
+   "id": "about-css-why-fil",
+   "locale": "fil",
+   "find": "\\.ksab\\-why\\ h4\\{",
+   "put": ".ksab-why h3{",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ]
+  },
+  {
+   "id": "contact-nomark-es",
+   "locale": "es",
+   "find": "ta\\.value\\ =\\ msg\\ \\+\\ MARK\\ \\+\\ lines\\.join\\('\\\\n'\\);",
+   "put": "ta.value = msg;",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ]
+  },
+  {
+   "id": "contact-trap-es",
+   "locale": "es",
+   "find": "name=\"contact\\[website\\]\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ]
+  },
+  {
+   "id": "contact-trapid-es",
+   "locale": "es",
+   "find": "kzc\\-website",
+   "put": "kzc-trap",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ]
+  },
+  {
+   "id": "bulk-order-trap-es",
+   "locale": "es",
+   "find": "name=\"website_url\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "bulk-order"
+   ]
+  },
+  {
+   "id": "consultation-request-trap-es",
+   "locale": "es",
+   "find": "name=\"website_url\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "consultation-request"
+   ]
+  },
+  {
+   "id": "distributor-application-trap-es",
+   "locale": "es",
+   "find": "name=\"website_url\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-application"
+   ]
+  },
+  {
+   "id": "sample-request-trap-es",
+   "locale": "es",
+   "find": "name=\"website_url\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "sample-request"
+   ]
+  },
+  {
+   "id": "field-trial-request-trap-es",
+   "locale": "es",
+   "find": "name=\"website_url\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "field-trial-request"
+   ]
+  },
+  {
+   "id": "institutional-buyer-intake-trap-es",
+   "locale": "es",
+   "find": "name=\"website_url\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "institutional-buyer-intake"
+   ]
+  },
+  {
+   "id": "ibi-skip-es",
+   "locale": "es",
+   "find": "website_url:1,",
+   "put": "website_url:1,'contact[hp_url]':1,",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "institutional-buyer-intake"
+   ]
+  },
+  {
+   "id": "csc-trap-es",
+   "locale": "es",
+   "find": "name=\"contact\\[website\\]\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ]
+  },
+  {
+   "id": "csc-trapid-es",
+   "locale": "es",
+   "find": "csc\\-website",
+   "put": "csc-trap",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ]
+  },
+  {
+   "id": "csc-view-es",
+   "locale": "es",
+   "find": "list\\ =\\ document\\.getElementById\\('csc\\-list'\\),\\ cta\\ =\\ document\\.getElementById\\('csc\\-cta'\\),\\ interacted\\ =\\ false;",
+   "put": "list = document.getElementById('csc-list'), cta = document.getElementById('csc-cta'), interacted = false;\n    try { (window.dataLayer = window.dataLayer || []).push({event: 'tool_view', tool_name: 'climate_suitability_checker', region: 'PH'}); } catch (e) {}",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ]
+  },
+  {
+   "id": "csc-calc-es",
+   "locale": "es",
+   "find": "\\ \\ \\ \\ \\ \\ fireGA4\\('climate_check_result',\\ \\{tool:'standalone',\\ region:region,\\ elevation:elev,\\ top:rows\\[0\\]\\.sp,\\ top_rating:rows\\[0\\]\\.r\\}\\);",
+   "put": "      fireGA4('climate_check_result', {tool:'standalone', region:region, elevation:elev, top:rows[0].sp, top_rating:rows[0].r});\n      try { (window.dataLayer = window.dataLayer || []).push({event: 'tool_calculate', tool_name: 'climate_suitability_checker', region: 'PH', location_area: region, elevation: elev}); } catch (e) {}",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ]
+  },
+  {
+   "id": "sbe-area-es",
+   "locale": "es",
+   "find": "nf\\(state\\.amount\\)",
+   "put": "nf(state.amount,2)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ]
+  },
+  {
+   "id": "about-facts-es",
+   "locale": "es",
+   "find": "<div class=\"ksab-fact\">\\n<h4>([^<]*)</h4>",
+   "put": "<div class=\"ksab-fact\">\\n<p class=\"ksab-fact__label\">\\1</p>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ]
+  },
+  {
+   "id": "about-h4open-es",
+   "locale": "es",
+   "find": "<h4>",
+   "put": "<h3>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ]
+  },
+  {
+   "id": "about-h4close-es",
+   "locale": "es",
+   "find": "</h4>",
+   "put": "</h3>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ]
+  },
+  {
+   "id": "about-css-fact-es",
+   "locale": "es",
+   "find": "\\.ksab\\-fact\\ h4\\{margin:0\\ 0\\ 4px;color:var\\(\\-\\-g\\);font\\-size:\\.8em;letter\\-spacing:\\.08em;text\\-transform:uppercase\\}",
+   "put": ".ks-cp [data-cp-body] .ksab-fact .ksab-fact__label{margin:1.2em 0 .35em!important;font-weight:600;color:var(--cp-ink);font-size:17px;line-height:1.35!important}",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ]
+  },
+  {
+   "id": "about-css-card-es",
+   "locale": "es",
+   "find": "\\.ksab\\-card\\ h4\\{",
+   "put": ".ksab-card h3{",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ]
+  },
+  {
+   "id": "about-css-why-es",
+   "locale": "es",
+   "find": "\\.ksab\\-why\\ h4\\{",
+   "put": ".ksab-why h3{",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ]
+  },
+  {
+   "id": "contact-nomark-id",
+   "locale": "id",
+   "find": "ta\\.value\\ =\\ msg\\ \\+\\ MARK\\ \\+\\ lines\\.join\\('\\\\n'\\);",
+   "put": "ta.value = msg;",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ]
+  },
+  {
+   "id": "contact-trap-id",
+   "locale": "id",
+   "find": "name=\"contact\\[website\\]\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ]
+  },
+  {
+   "id": "contact-trapid-id",
+   "locale": "id",
+   "find": "kzc\\-website",
+   "put": "kzc-trap",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ]
+  },
+  {
+   "id": "bulk-order-trap-id",
+   "locale": "id",
+   "find": "name=\"website_url\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "bulk-order"
+   ]
+  },
+  {
+   "id": "consultation-request-trap-id",
+   "locale": "id",
+   "find": "name=\"website_url\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "consultation-request"
+   ]
+  },
+  {
+   "id": "distributor-application-trap-id",
+   "locale": "id",
+   "find": "name=\"website_url\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-application"
+   ]
+  },
+  {
+   "id": "sample-request-trap-id",
+   "locale": "id",
+   "find": "name=\"website_url\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "sample-request"
+   ]
+  },
+  {
+   "id": "field-trial-request-trap-id",
+   "locale": "id",
+   "find": "name=\"website_url\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "field-trial-request"
+   ]
+  },
+  {
+   "id": "institutional-buyer-intake-trap-id",
+   "locale": "id",
+   "find": "name=\"website_url\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "institutional-buyer-intake"
+   ]
+  },
+  {
+   "id": "ibi-skip-id",
+   "locale": "id",
+   "find": "website_url:1,",
+   "put": "website_url:1,'contact[hp_url]':1,",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "institutional-buyer-intake"
+   ]
+  },
+  {
+   "id": "csc-trap-id",
+   "locale": "id",
+   "find": "name=\"contact\\[website\\]\"",
+   "put": "name=\"contact[hp_url]\"",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ]
+  },
+  {
+   "id": "csc-trapid-id",
+   "locale": "id",
+   "find": "csc\\-website",
+   "put": "csc-trap",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ]
+  },
+  {
+   "id": "csc-view-id",
+   "locale": "id",
+   "find": "list\\ =\\ document\\.getElementById\\('csc\\-list'\\),\\ cta\\ =\\ document\\.getElementById\\('csc\\-cta'\\),\\ interacted\\ =\\ false;",
+   "put": "list = document.getElementById('csc-list'), cta = document.getElementById('csc-cta'), interacted = false;\n    try { (window.dataLayer = window.dataLayer || []).push({event: 'tool_view', tool_name: 'climate_suitability_checker', region: 'PH'}); } catch (e) {}",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ]
+  },
+  {
+   "id": "csc-calc-id",
+   "locale": "id",
+   "find": "\\ \\ \\ \\ \\ \\ fireGA4\\('climate_check_result',\\ \\{tool:'standalone',\\ region:region,\\ elevation:elev,\\ top:rows\\[0\\]\\.sp,\\ top_rating:rows\\[0\\]\\.r\\}\\);",
+   "put": "      fireGA4('climate_check_result', {tool:'standalone', region:region, elevation:elev, top:rows[0].sp, top_rating:rows[0].r});\n      try { (window.dataLayer = window.dataLayer || []).push({event: 'tool_calculate', tool_name: 'climate_suitability_checker', region: 'PH', location_area: region, elevation: elev}); } catch (e) {}",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ]
+  },
+  {
+   "id": "sbe-area-id",
+   "locale": "id",
+   "find": "nf\\(state\\.amount\\)",
+   "put": "nf(state.amount,2)",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ]
+  },
+  {
+   "id": "about-facts-id",
+   "locale": "id",
+   "find": "<div class=\"ksab-fact\">\\n<h4>([^<]*)</h4>",
+   "put": "<div class=\"ksab-fact\">\\n<p class=\"ksab-fact__label\">\\1</p>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ]
+  },
+  {
+   "id": "about-h4open-id",
+   "locale": "id",
+   "find": "<h4>",
+   "put": "<h3>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ]
+  },
+  {
+   "id": "about-h4close-id",
+   "locale": "id",
+   "find": "</h4>",
+   "put": "</h3>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ]
+  },
+  {
+   "id": "about-css-fact-id",
+   "locale": "id",
+   "find": "\\.ksab\\-fact\\ h4\\{margin:0\\ 0\\ 4px;color:var\\(\\-\\-g\\);font\\-size:\\.8em;letter\\-spacing:\\.08em;text\\-transform:uppercase\\}",
+   "put": ".ks-cp [data-cp-body] .ksab-fact .ksab-fact__label{margin:1.2em 0 .35em!important;font-weight:600;color:var(--cp-ink);font-size:17px;line-height:1.35!important}",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ]
+  },
+  {
+   "id": "about-css-card-id",
+   "locale": "id",
+   "find": "\\.ksab\\-card\\ h4\\{",
+   "put": ".ksab-card h3{",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ]
+  },
+  {
+   "id": "about-css-why-id",
+   "locale": "id",
+   "find": "\\.ksab\\-why\\ h4\\{",
+   "put": ".ksab-why h3{",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ]
+  }
+ ]
+}
