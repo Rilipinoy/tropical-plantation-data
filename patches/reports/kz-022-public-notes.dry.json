@@ -1,0 +1,1100 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "outdated": [],
+ "patch": "kz-022-public-notes",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "/* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */"
+   ],
+   "n": 1,
+   "near": " window.dataLayer = window.dataLayer || [];\n    window.dataLayer.push(payload); /* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */\n  }\n  if (document.readyState !== 'loading') run(); else document.addEventListe",
+   "note": false,
+   "rule": "l7-contact-0-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "/* kz-attribution-fields (16 Sept 2026): first-touch and last-touch cookies, gclid, GA4 cl"
+   ],
+   "n": 1,
+   "near": "tps://www.kudzuseeds.com/pages/contact\"}]}]}\n</script>\n\n<script>\n(function(){\n  /* kz-attribution-fields (16 Sept 2026): first-touch and last-touch cookies, gclid, GA4 client id, referrer, page path */\n  function ready(fn){ if(document.readyState!=='loading'){fn();} else {document",
+   "note": false,
+   "rule": "l7-contact-2-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "/* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */"
+   ],
+   "n": 1,
+   "near": " window.dataLayer = window.dataLayer || [];\n    window.dataLayer.push(payload); /* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */\n  }\n  if (document.readyState !== 'loading') run(); else document.addEventListe",
+   "note": false,
+   "rule": "l7-contact-0-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "/* kz-attribution-fields (16 Sept 2026): first-touch and last-touch cookies, gclid, GA4 cl"
+   ],
+   "n": 1,
+   "near": "//www.kudzuseeds.com/fil/pages/contact\"}]}]}\n</script>\n\n<script>\n(function(){\n  /* kz-attribution-fields (16 Sept 2026): first-touch and last-touch cookies, gclid, GA4 client id, referrer, page path */\n  function ready(fn){ if(document.readyState!=='loading'){fn();} else {document",
+   "note": false,
+   "rule": "l7-contact-2-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "/* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */"
+   ],
+   "n": 1,
+   "near": " window.dataLayer = window.dataLayer || [];\n    window.dataLayer.push(payload); /* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */\n  }\n  if (document.readyState !== 'loading') run(); else document.addEventListe",
+   "note": false,
+   "rule": "l7-contact-0-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "/* kz-attribution-fields (16 Sept 2026): first-touch and last-touch cookies, gclid, GA4 cl"
+   ],
+   "n": 1,
+   "near": "://www.kudzuseeds.com/es/pages/contact\"}]}]}\n</script>\n\n<script>\n(function(){\n  /* kz-attribution-fields (16 Sept 2026): first-touch and last-touch cookies, gclid, GA4 client id, referrer, page path */\n  function ready(fn){ if(document.readyState!=='loading'){fn();} else {document",
+   "note": false,
+   "rule": "l7-contact-2-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "/* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */"
+   ],
+   "n": 1,
+   "near": " window.dataLayer = window.dataLayer || [];\n    window.dataLayer.push(payload); /* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */\n  }\n  if (document.readyState !== 'loading') run(); else document.addEventListe",
+   "note": false,
+   "rule": "l7-contact-0-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "/* kz-attribution-fields (16 Sept 2026): first-touch and last-touch cookies, gclid, GA4 cl"
+   ],
+   "n": 1,
+   "near": "://www.kudzuseeds.com/id/pages/contact\"}]}]}\n</script>\n\n<script>\n(function(){\n  /* kz-attribution-fields (16 Sept 2026): first-touch and last-touch cookies, gclid, GA4 client id, referrer, page path */\n  function ready(fn){ if(document.readyState!=='loading'){fn();} else {document",
+   "note": false,
+   "rule": "l7-contact-2-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "/* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */"
+   ],
+   "n": 1,
+   "near": " window.dataLayer = window.dataLayer || [];\n    window.dataLayer.push(payload); /* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */\n  }\n  if (document.readyState !== 'loading') run(); else document.addEventListe",
+   "note": false,
+   "rule": "l7-consultation-request-0-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "/* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and l"
+   ],
+   "n": 1,
+   "near": "ventListener('DOMContentLoaded', run);\n})();\n</script>\n\n<script>\n(function(){\n  /* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and last-touch cookies, gclid, GA4 client id, referrer, page path */\n  function ready(fn){ if(document.readyState!=='loading'){fn();} else {document",
+   "note": false,
+   "rule": "l7-consultation-request-1-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "/* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */"
+   ],
+   "n": 1,
+   "near": " window.dataLayer = window.dataLayer || [];\n    window.dataLayer.push(payload); /* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */\n  }\n  if (document.readyState !== 'loading') run(); else document.addEventListe",
+   "note": false,
+   "rule": "l7-consultation-request-0-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "/* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and l"
+   ],
+   "n": 1,
+   "near": "ventListener('DOMContentLoaded', run);\n})();\n</script>\n\n<script>\n(function(){\n  /* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and last-touch cookies, gclid, GA4 client id, referrer, page path */\n  function ready(fn){ if(document.readyState!=='loading'){fn();} else {document",
+   "note": false,
+   "rule": "l7-consultation-request-1-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "/* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */"
+   ],
+   "n": 1,
+   "near": " window.dataLayer = window.dataLayer || [];\n    window.dataLayer.push(payload); /* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */\n  }\n  if (document.readyState !== 'loading') run(); else document.addEventListe",
+   "note": false,
+   "rule": "l7-consultation-request-0-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "/* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and l"
+   ],
+   "n": 1,
+   "near": "ventListener('DOMContentLoaded', run);\n})();\n</script>\n\n<script>\n(function(){\n  /* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and last-touch cookies, gclid, GA4 client id, referrer, page path */\n  function ready(fn){ if(document.readyState!=='loading'){fn();} else {document",
+   "note": false,
+   "rule": "l7-consultation-request-1-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "/* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */"
+   ],
+   "n": 1,
+   "near": " window.dataLayer = window.dataLayer || [];\n    window.dataLayer.push(payload); /* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */\n  }\n  if (document.readyState !== 'loading') run(); else document.addEventListe",
+   "note": false,
+   "rule": "l7-consultation-request-0-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "/* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and l"
+   ],
+   "n": 1,
+   "near": "ventListener('DOMContentLoaded', run);\n})();\n</script>\n\n<script>\n(function(){\n  /* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and last-touch cookies, gclid, GA4 client id, referrer, page path */\n  function ready(fn){ if(document.readyState!=='loading'){fn();} else {document",
+   "note": false,
+   "rule": "l7-consultation-request-1-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-application",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "/* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */"
+   ],
+   "n": 1,
+   "near": " window.dataLayer = window.dataLayer || [];\n    window.dataLayer.push(payload); /* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */\n  }\n  if (document.readyState !== 'loading') run(); else document.addEventListe",
+   "note": false,
+   "rule": "l7-distributor-applicat-0-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-application",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "/* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and l"
+   ],
+   "n": 1,
+   "near": "ventListener('DOMContentLoaded', run);\n})();\n</script>\n\n<script>\n(function(){\n  /* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and last-touch cookies, gclid, GA4 client id, referrer, page path */\n  function ready(fn){ if(document.readyState!=='loading'){fn();} else {document",
+   "note": false,
+   "rule": "l7-distributor-applicat-1-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-application",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "/* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */"
+   ],
+   "n": 1,
+   "near": " window.dataLayer = window.dataLayer || [];\n    window.dataLayer.push(payload); /* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */\n  }\n  if (document.readyState !== 'loading') run(); else document.addEventListe",
+   "note": false,
+   "rule": "l7-distributor-applicat-0-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-application",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "/* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and l"
+   ],
+   "n": 1,
+   "near": "ventListener('DOMContentLoaded', run);\n})();\n</script>\n\n<script>\n(function(){\n  /* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and last-touch cookies, gclid, GA4 client id, referrer, page path */\n  function ready(fn){ if(document.readyState!=='loading'){fn();} else {document",
+   "note": false,
+   "rule": "l7-distributor-applicat-1-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-application",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "/* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */"
+   ],
+   "n": 1,
+   "near": " window.dataLayer = window.dataLayer || [];\n    window.dataLayer.push(payload); /* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */\n  }\n  if (document.readyState !== 'loading') run(); else document.addEventListe",
+   "note": false,
+   "rule": "l7-distributor-applicat-0-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-application",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "/* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and l"
+   ],
+   "n": 1,
+   "near": "ventListener('DOMContentLoaded', run);\n})();\n</script>\n\n<script>\n(function(){\n  /* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and last-touch cookies, gclid, GA4 client id, referrer, page path */\n  function ready(fn){ if(document.readyState!=='loading'){fn();} else {document",
+   "note": false,
+   "rule": "l7-distributor-applicat-1-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-application",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "/* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */"
+   ],
+   "n": 1,
+   "near": " window.dataLayer = window.dataLayer || [];\n    window.dataLayer.push(payload); /* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */\n  }\n  if (document.readyState !== 'loading') run(); else document.addEventListe",
+   "note": false,
+   "rule": "l7-distributor-applicat-0-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-application",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "/* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and l"
+   ],
+   "n": 1,
+   "near": "ventListener('DOMContentLoaded', run);\n})();\n</script>\n\n<script>\n(function(){\n  /* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and last-touch cookies, gclid, GA4 client id, referrer, page path */\n  function ready(fn){ if(document.readyState!=='loading'){fn();} else {document",
+   "note": false,
+   "rule": "l7-distributor-applicat-1-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "sample-request",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "/* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */"
+   ],
+   "n": 1,
+   "near": " window.dataLayer = window.dataLayer || [];\n    window.dataLayer.push(payload); /* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */\n  }\n  if (document.readyState !== 'loading') run(); else document.addEventListe",
+   "note": false,
+   "rule": "l7-sample-request-0-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "sample-request",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "/* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and l"
+   ],
+   "n": 1,
+   "near": "ventListener('DOMContentLoaded', run);\n})();\n</script>\n\n<script>\n(function(){\n  /* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and last-touch cookies, gclid, GA4 client id, referrer, page path */\n  function ready(fn){ if(document.readyState!=='loading'){fn();} else {document",
+   "note": false,
+   "rule": "l7-sample-request-1-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "sample-request",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "/* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */"
+   ],
+   "n": 1,
+   "near": " window.dataLayer = window.dataLayer || [];\n    window.dataLayer.push(payload); /* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */\n  }\n  if (document.readyState !== 'loading') run(); else document.addEventListe",
+   "note": false,
+   "rule": "l7-sample-request-0-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "sample-request",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "/* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and l"
+   ],
+   "n": 1,
+   "near": "ventListener('DOMContentLoaded', run);\n})();\n</script>\n\n<script>\n(function(){\n  /* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and last-touch cookies, gclid, GA4 client id, referrer, page path */\n  function ready(fn){ if(document.readyState!=='loading'){fn();} else {document",
+   "note": false,
+   "rule": "l7-sample-request-1-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "sample-request",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "/* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */"
+   ],
+   "n": 1,
+   "near": " window.dataLayer = window.dataLayer || [];\n    window.dataLayer.push(payload); /* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */\n  }\n  if (document.readyState !== 'loading') run(); else document.addEventListe",
+   "note": false,
+   "rule": "l7-sample-request-0-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "sample-request",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "/* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and l"
+   ],
+   "n": 1,
+   "near": "ventListener('DOMContentLoaded', run);\n})();\n</script>\n\n<script>\n(function(){\n  /* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and last-touch cookies, gclid, GA4 client id, referrer, page path */\n  function ready(fn){ if(document.readyState!=='loading'){fn();} else {document",
+   "note": false,
+   "rule": "l7-sample-request-1-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "sample-request",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "/* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */"
+   ],
+   "n": 1,
+   "near": " window.dataLayer = window.dataLayer || [];\n    window.dataLayer.push(payload); /* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */\n  }\n  if (document.readyState !== 'loading') run(); else document.addEventListe",
+   "note": false,
+   "rule": "l7-sample-request-0-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "sample-request",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "/* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and l"
+   ],
+   "n": 1,
+   "near": "ventListener('DOMContentLoaded', run);\n})();\n</script>\n\n<script>\n(function(){\n  /* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and last-touch cookies, gclid, GA4 client id, referrer, page path */\n  function ready(fn){ if(document.readyState!=='loading'){fn();} else {document",
+   "note": false,
+   "rule": "l7-sample-request-1-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "bulk-order",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "/* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */"
+   ],
+   "n": 1,
+   "near": " window.dataLayer = window.dataLayer || [];\n    window.dataLayer.push(payload); /* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */\n  }\n  if (document.readyState !== 'loading') run(); else document.addEventListe",
+   "note": false,
+   "rule": "l7-bulk-order-0-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "bulk-order",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "/* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and l"
+   ],
+   "n": 1,
+   "near": "ventListener('DOMContentLoaded', run);\n})();\n</script>\n\n<script>\n(function(){\n  /* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and last-touch cookies, gclid, GA4 client id, referrer, page path */\n  function ready(fn){ if(document.readyState!=='loading'){fn();} else {document",
+   "note": false,
+   "rule": "l7-bulk-order-1-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "bulk-order",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "/* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */"
+   ],
+   "n": 1,
+   "near": " window.dataLayer = window.dataLayer || [];\n    window.dataLayer.push(payload); /* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */\n  }\n  if (document.readyState !== 'loading') run(); else document.addEventListe",
+   "note": false,
+   "rule": "l7-bulk-order-0-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "bulk-order",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "/* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and l"
+   ],
+   "n": 1,
+   "near": "ventListener('DOMContentLoaded', run);\n})();\n</script>\n\n<script>\n(function(){\n  /* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and last-touch cookies, gclid, GA4 client id, referrer, page path */\n  function ready(fn){ if(document.readyState!=='loading'){fn();} else {document",
+   "note": false,
+   "rule": "l7-bulk-order-1-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "bulk-order",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "/* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */"
+   ],
+   "n": 1,
+   "near": " window.dataLayer = window.dataLayer || [];\n    window.dataLayer.push(payload); /* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */\n  }\n  if (document.readyState !== 'loading') run(); else document.addEventListe",
+   "note": false,
+   "rule": "l7-bulk-order-0-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "bulk-order",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "/* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and l"
+   ],
+   "n": 1,
+   "near": "ventListener('DOMContentLoaded', run);\n})();\n</script>\n\n<script>\n(function(){\n  /* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and last-touch cookies, gclid, GA4 client id, referrer, page path */\n  function ready(fn){ if(document.readyState!=='loading'){fn();} else {document",
+   "note": false,
+   "rule": "l7-bulk-order-1-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "bulk-order",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "/* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */"
+   ],
+   "n": 1,
+   "near": " window.dataLayer = window.dataLayer || [];\n    window.dataLayer.push(payload); /* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */\n  }\n  if (document.readyState !== 'loading') run(); else document.addEventListe",
+   "note": false,
+   "rule": "l7-bulk-order-0-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "bulk-order",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "/* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and l"
+   ],
+   "n": 1,
+   "near": "ventListener('DOMContentLoaded', run);\n})();\n</script>\n\n<script>\n(function(){\n  /* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and last-touch cookies, gclid, GA4 client id, referrer, page path */\n  function ready(fn){ if(document.readyState!=='loading'){fn();} else {document",
+   "note": false,
+   "rule": "l7-bulk-order-1-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "/* Kudzu climate suitability checker, inline v3 (10 Oct 2026). Replaces the external v2 sc"
+   ],
+   "n": 1,
+   "near": "iv>\n<!-- kz-climate-checker inline v3 (10 Oct 2026) -->\n<script>\n(function(){\n  /* Kudzu climate suitability checker, inline v3 (10 Oct 2026). Replaces the external v2 script file:\n     withdrawn figures removed, request form posts like the other lead forms (privacy line, attribution and route fields,\n     honeypot), 16 px text and 44 px targets, locale-aware links. GA4 events and element ids are unchanged. */\n  var T = {\"locale\":\"en\",\"eyebrow\":\"Planting conditions tool\",\"title\":\"Climate ",
+   "note": false,
+   "rule": "l7-climate-suitability--3-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "/* Kudzu climate suitability checker, inline v3 (10 Oct 2026). Replaces the external v2 sc"
+   ],
+   "n": 1,
+   "near": "iv>\n<!-- kz-climate-checker inline v3 (10 Oct 2026) -->\n<script>\n(function(){\n  /* Kudzu climate suitability checker, inline v3 (10 Oct 2026). Replaces the external v2 script file:\n     withdrawn figures removed, request form posts like the other lead forms (privacy line, attribution and route fields,\n     honeypot), 16 px text and 44 px targets, locale-aware links. GA4 events and element ids are unchanged. */\n  var T = {\"locale\":\"fil\",\"eyebrow\":\"Tool para sa kondisyon ng pagtatanim\",\"tit",
+   "note": false,
+   "rule": "l7-climate-suitability--3-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "/* Kudzu climate suitability checker, inline v3 (10 Oct 2026). Replaces the external v2 sc"
+   ],
+   "n": 1,
+   "near": "iv>\n<!-- kz-climate-checker inline v3 (10 Oct 2026) -->\n<script>\n(function(){\n  /* Kudzu climate suitability checker, inline v3 (10 Oct 2026). Replaces the external v2 script file:\n     withdrawn figures removed, request form posts like the other lead forms (privacy line, attribution and route fields,\n     honeypot), 16 px text and 44 px targets, locale-aware links. GA4 events and element ids are unchanged. */\n  var T = {\"locale\":\"es\",\"eyebrow\":\"Herramienta de condiciones de siembra\",\"tit",
+   "note": false,
+   "rule": "l7-climate-suitability--3-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "/* Kudzu climate suitability checker, inline v3 (10 Oct 2026). Replaces the external v2 sc"
+   ],
+   "n": 1,
+   "near": "iv>\n<!-- kz-climate-checker inline v3 (10 Oct 2026) -->\n<script>\n(function(){\n  /* Kudzu climate suitability checker, inline v3 (10 Oct 2026). Replaces the external v2 script file:\n     withdrawn figures removed, request form posts like the other lead forms (privacy line, attribution and route fields,\n     honeypot), 16 px text and 44 px targets, locale-aware links. GA4 events and element ids are unchanged. */\n  var T = {\"locale\":\"id\",\"eyebrow\":\"Alat kondisi tanam\",\"title\":\"Pemeriksa kese",
+   "note": false,
+   "rule": "l7-climate-suitability--3-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "field-trial-request",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "/* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */"
+   ],
+   "n": 1,
+   "near": " window.dataLayer = window.dataLayer || [];\n    window.dataLayer.push(payload); /* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */\n  }\n  if (document.readyState !== 'loading') run(); else document.addEventListe",
+   "note": false,
+   "rule": "l7-field-trial-request-0-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "field-trial-request",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "/* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and l"
+   ],
+   "n": 1,
+   "near": "ventListener('DOMContentLoaded', run);\n})();\n</script>\n\n<script>\n(function(){\n  /* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and last-touch cookies, gclid, GA4 client id, referrer, page path */\n  function ready(fn){ if(document.readyState!=='loading'){fn();} else {document",
+   "note": false,
+   "rule": "l7-field-trial-request-1-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "field-trial-request",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "/* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */"
+   ],
+   "n": 1,
+   "near": " window.dataLayer = window.dataLayer || [];\n    window.dataLayer.push(payload); /* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */\n  }\n  if (document.readyState !== 'loading') run(); else document.addEventListe",
+   "note": false,
+   "rule": "l7-field-trial-request-0-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "field-trial-request",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "/* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and l"
+   ],
+   "n": 1,
+   "near": "ventListener('DOMContentLoaded', run);\n})();\n</script>\n\n<script>\n(function(){\n  /* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and last-touch cookies, gclid, GA4 client id, referrer, page path */\n  function ready(fn){ if(document.readyState!=='loading'){fn();} else {document",
+   "note": false,
+   "rule": "l7-field-trial-request-1-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "field-trial-request",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "/* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */"
+   ],
+   "n": 1,
+   "near": " window.dataLayer = window.dataLayer || [];\n    window.dataLayer.push(payload); /* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */\n  }\n  if (document.readyState !== 'loading') run(); else document.addEventListe",
+   "note": false,
+   "rule": "l7-field-trial-request-0-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "field-trial-request",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "/* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and l"
+   ],
+   "n": 1,
+   "near": "ventListener('DOMContentLoaded', run);\n})();\n</script>\n\n<script>\n(function(){\n  /* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and last-touch cookies, gclid, GA4 client id, referrer, page path */\n  function ready(fn){ if(document.readyState!=='loading'){fn();} else {document",
+   "note": false,
+   "rule": "l7-field-trial-request-1-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "field-trial-request",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "/* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */"
+   ],
+   "n": 1,
+   "near": " window.dataLayer = window.dataLayer || [];\n    window.dataLayer.push(payload); /* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */\n  }\n  if (document.readyState !== 'loading') run(); else document.addEventListe",
+   "note": false,
+   "rule": "l7-field-trial-request-0-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "field-trial-request",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "/* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and l"
+   ],
+   "n": 1,
+   "near": "ventListener('DOMContentLoaded', run);\n})();\n</script>\n\n<script>\n(function(){\n  /* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and last-touch cookies, gclid, GA4 client id, referrer, page path */\n  function ready(fn){ if(document.readyState!=='loading'){fn();} else {document",
+   "note": false,
+   "rule": "l7-field-trial-request-1-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "/* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */"
+   ],
+   "n": 1,
+   "near": " window.dataLayer = window.dataLayer || [];\n    window.dataLayer.push(payload); /* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */\n  }\n  if (document.readyState !== 'loading') run(); else document.addEventListe",
+   "note": false,
+   "rule": "l7-institutional-buyer--0-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "/* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and l"
+   ],
+   "n": 1,
+   "near": "(tE) tE.value=tg;\n   }catch(e){}\n  });\n})();\n</script>\n\n<script>\n(function(){\n  /* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and last-touch cookies, gclid, GA4 client id, referrer, page path */\n  function ready(fn){ if(document.readyState!=='loading'){fn();} else {document",
+   "note": false,
+   "rule": "l7-institutional-buyer--1-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "/* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */"
+   ],
+   "n": 1,
+   "near": " window.dataLayer = window.dataLayer || [];\n    window.dataLayer.push(payload); /* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */\n  }\n  if (document.readyState !== 'loading') run(); else document.addEventListe",
+   "note": false,
+   "rule": "l7-institutional-buyer--0-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "/* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and l"
+   ],
+   "n": 1,
+   "near": "(tE) tE.value=tg;\n   }catch(e){}\n  });\n})();\n</script>\n\n<script>\n(function(){\n  /* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and last-touch cookies, gclid, GA4 client id, referrer, page path */\n  function ready(fn){ if(document.readyState!=='loading'){fn();} else {document",
+   "note": false,
+   "rule": "l7-institutional-buyer--1-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "/* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */"
+   ],
+   "n": 1,
+   "near": " window.dataLayer = window.dataLayer || [];\n    window.dataLayer.push(payload); /* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */\n  }\n  if (document.readyState !== 'loading') run(); else document.addEventListe",
+   "note": false,
+   "rule": "l7-institutional-buyer--0-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "/* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and l"
+   ],
+   "n": 1,
+   "near": "(tE) tE.value=tg;\n   }catch(e){}\n  });\n})();\n</script>\n\n<script>\n(function(){\n  /* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and last-touch cookies, gclid, GA4 client id, referrer, page path */\n  function ready(fn){ if(document.readyState!=='loading'){fn();} else {document",
+   "note": false,
+   "rule": "l7-institutional-buyer--1-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "/* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */"
+   ],
+   "n": 1,
+   "near": " window.dataLayer = window.dataLayer || [];\n    window.dataLayer.push(payload); /* one push; Tag Manager forwards it to GA4 with the page context (16 Sept 2026) */\n  }\n  if (document.readyState !== 'loading') run(); else document.addEventListe",
+   "note": false,
+   "rule": "l7-institutional-buyer--0-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "/* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and l"
+   ],
+   "n": 1,
+   "near": "(tE) tE.value=tg;\n   }catch(e){}\n  });\n})();\n</script>\n\n<script>\n(function(){\n  /* kz-attribution-fields (16 Sept 2026; refilled at submit 10 Oct 2026): first-touch and last-touch cookies, gclid, GA4 client id, referrer, page path */\n  function ready(fn){ if(document.readyState!=='loading'){fn();} else {document",
+   "note": false,
+   "rule": "l7-institutional-buyer--1-id",
+   "type": "page"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "kudzu",
+ "tally": {
+  "l7-bulk-order-0-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-bulk-order-0-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-bulk-order-0-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-bulk-order-0-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-bulk-order-1-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-bulk-order-1-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-bulk-order-1-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-bulk-order-1-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-climate-suitability--3-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-climate-suitability--3-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-climate-suitability--3-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-climate-suitability--3-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-consultation-request-0-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-consultation-request-0-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-consultation-request-0-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-consultation-request-0-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-consultation-request-1-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-consultation-request-1-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-consultation-request-1-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-consultation-request-1-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-contact-0-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-contact-0-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-contact-0-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-contact-0-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-contact-2-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-contact-2-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-contact-2-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-contact-2-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-distributor-applicat-0-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-distributor-applicat-0-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-distributor-applicat-0-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-distributor-applicat-0-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-distributor-applicat-1-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-distributor-applicat-1-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-distributor-applicat-1-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-distributor-applicat-1-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-field-trial-request-0-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-field-trial-request-0-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-field-trial-request-0-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-field-trial-request-0-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-field-trial-request-1-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-field-trial-request-1-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-field-trial-request-1-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-field-trial-request-1-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-institutional-buyer--0-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-institutional-buyer--0-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-institutional-buyer--0-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-institutional-buyer--0-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-institutional-buyer--1-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-institutional-buyer--1-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-institutional-buyer--1-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-institutional-buyer--1-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-sample-request-0-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-sample-request-0-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-sample-request-0-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-sample-request-0-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-sample-request-1-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-sample-request-1-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-sample-request-1-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "l7-sample-request-1-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
