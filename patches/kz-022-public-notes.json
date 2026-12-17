@@ -1,0 +1,732 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "fil",
+  "es",
+  "id"
+ ],
+ "rules": [
+  {
+   "id": "l7-bulk-order-0-en",
+   "locale": "en",
+   "find": "/\\*\\ one\\ push;\\ Tag\\ Manager\\ forwards\\ it\\ to\\ GA4\\ with\\ the\\ page\\ context\\ \\(16\\ Sept\\ 2026\\)\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "bulk-order"
+   ]
+  },
+  {
+   "id": "l7-bulk-order-1-en",
+   "locale": "en",
+   "find": "/\\*\\ kz\\-attribution\\-fields\\ \\(16\\ Sept\\ 2026;\\ refilled\\ at\\ submit\\ 10\\ Oct\\ 2026\\):\\ first\\-touch\\ and\\ last\\-touch\\ cookies,\\ gclid,\\ GA4\\ client\\ id,\\ referrer,\\ page\\ path\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "bulk-order"
+   ]
+  },
+  {
+   "id": "l7-bulk-order-0-fil",
+   "locale": "fil",
+   "find": "/\\*\\ one\\ push;\\ Tag\\ Manager\\ forwards\\ it\\ to\\ GA4\\ with\\ the\\ page\\ context\\ \\(16\\ Sept\\ 2026\\)\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "bulk-order"
+   ]
+  },
+  {
+   "id": "l7-bulk-order-1-fil",
+   "locale": "fil",
+   "find": "/\\*\\ kz\\-attribution\\-fields\\ \\(16\\ Sept\\ 2026;\\ refilled\\ at\\ submit\\ 10\\ Oct\\ 2026\\):\\ first\\-touch\\ and\\ last\\-touch\\ cookies,\\ gclid,\\ GA4\\ client\\ id,\\ referrer,\\ page\\ path\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "bulk-order"
+   ]
+  },
+  {
+   "id": "l7-bulk-order-0-es",
+   "locale": "es",
+   "find": "/\\*\\ one\\ push;\\ Tag\\ Manager\\ forwards\\ it\\ to\\ GA4\\ with\\ the\\ page\\ context\\ \\(16\\ Sept\\ 2026\\)\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "bulk-order"
+   ]
+  },
+  {
+   "id": "l7-bulk-order-1-es",
+   "locale": "es",
+   "find": "/\\*\\ kz\\-attribution\\-fields\\ \\(16\\ Sept\\ 2026;\\ refilled\\ at\\ submit\\ 10\\ Oct\\ 2026\\):\\ first\\-touch\\ and\\ last\\-touch\\ cookies,\\ gclid,\\ GA4\\ client\\ id,\\ referrer,\\ page\\ path\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "bulk-order"
+   ]
+  },
+  {
+   "id": "l7-bulk-order-0-id",
+   "locale": "id",
+   "find": "/\\*\\ one\\ push;\\ Tag\\ Manager\\ forwards\\ it\\ to\\ GA4\\ with\\ the\\ page\\ context\\ \\(16\\ Sept\\ 2026\\)\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "bulk-order"
+   ]
+  },
+  {
+   "id": "l7-bulk-order-1-id",
+   "locale": "id",
+   "find": "/\\*\\ kz\\-attribution\\-fields\\ \\(16\\ Sept\\ 2026;\\ refilled\\ at\\ submit\\ 10\\ Oct\\ 2026\\):\\ first\\-touch\\ and\\ last\\-touch\\ cookies,\\ gclid,\\ GA4\\ client\\ id,\\ referrer,\\ page\\ path\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "bulk-order"
+   ]
+  },
+  {
+   "id": "l7-consultation-request-0-en",
+   "locale": "en",
+   "find": "/\\*\\ one\\ push;\\ Tag\\ Manager\\ forwards\\ it\\ to\\ GA4\\ with\\ the\\ page\\ context\\ \\(16\\ Sept\\ 2026\\)\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "consultation-request"
+   ]
+  },
+  {
+   "id": "l7-consultation-request-1-en",
+   "locale": "en",
+   "find": "/\\*\\ kz\\-attribution\\-fields\\ \\(16\\ Sept\\ 2026;\\ refilled\\ at\\ submit\\ 10\\ Oct\\ 2026\\):\\ first\\-touch\\ and\\ last\\-touch\\ cookies,\\ gclid,\\ GA4\\ client\\ id,\\ referrer,\\ page\\ path\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "consultation-request"
+   ]
+  },
+  {
+   "id": "l7-consultation-request-0-fil",
+   "locale": "fil",
+   "find": "/\\*\\ one\\ push;\\ Tag\\ Manager\\ forwards\\ it\\ to\\ GA4\\ with\\ the\\ page\\ context\\ \\(16\\ Sept\\ 2026\\)\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "consultation-request"
+   ]
+  },
+  {
+   "id": "l7-consultation-request-1-fil",
+   "locale": "fil",
+   "find": "/\\*\\ kz\\-attribution\\-fields\\ \\(16\\ Sept\\ 2026;\\ refilled\\ at\\ submit\\ 10\\ Oct\\ 2026\\):\\ first\\-touch\\ and\\ last\\-touch\\ cookies,\\ gclid,\\ GA4\\ client\\ id,\\ referrer,\\ page\\ path\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "consultation-request"
+   ]
+  },
+  {
+   "id": "l7-consultation-request-0-es",
+   "locale": "es",
+   "find": "/\\*\\ one\\ push;\\ Tag\\ Manager\\ forwards\\ it\\ to\\ GA4\\ with\\ the\\ page\\ context\\ \\(16\\ Sept\\ 2026\\)\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "consultation-request"
+   ]
+  },
+  {
+   "id": "l7-consultation-request-1-es",
+   "locale": "es",
+   "find": "/\\*\\ kz\\-attribution\\-fields\\ \\(16\\ Sept\\ 2026;\\ refilled\\ at\\ submit\\ 10\\ Oct\\ 2026\\):\\ first\\-touch\\ and\\ last\\-touch\\ cookies,\\ gclid,\\ GA4\\ client\\ id,\\ referrer,\\ page\\ path\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "consultation-request"
+   ]
+  },
+  {
+   "id": "l7-consultation-request-0-id",
+   "locale": "id",
+   "find": "/\\*\\ one\\ push;\\ Tag\\ Manager\\ forwards\\ it\\ to\\ GA4\\ with\\ the\\ page\\ context\\ \\(16\\ Sept\\ 2026\\)\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "consultation-request"
+   ]
+  },
+  {
+   "id": "l7-consultation-request-1-id",
+   "locale": "id",
+   "find": "/\\*\\ kz\\-attribution\\-fields\\ \\(16\\ Sept\\ 2026;\\ refilled\\ at\\ submit\\ 10\\ Oct\\ 2026\\):\\ first\\-touch\\ and\\ last\\-touch\\ cookies,\\ gclid,\\ GA4\\ client\\ id,\\ referrer,\\ page\\ path\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "consultation-request"
+   ]
+  },
+  {
+   "id": "l7-contact-0-en",
+   "locale": "en",
+   "find": "/\\*\\ one\\ push;\\ Tag\\ Manager\\ forwards\\ it\\ to\\ GA4\\ with\\ the\\ page\\ context\\ \\(16\\ Sept\\ 2026\\)\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ]
+  },
+  {
+   "id": "l7-contact-2-en",
+   "locale": "en",
+   "find": "/\\*\\ kz\\-attribution\\-fields\\ \\(16\\ Sept\\ 2026\\):\\ first\\-touch\\ and\\ last\\-touch\\ cookies,\\ gclid,\\ GA4\\ client\\ id,\\ referrer,\\ page\\ path\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ]
+  },
+  {
+   "id": "l7-contact-0-fil",
+   "locale": "fil",
+   "find": "/\\*\\ one\\ push;\\ Tag\\ Manager\\ forwards\\ it\\ to\\ GA4\\ with\\ the\\ page\\ context\\ \\(16\\ Sept\\ 2026\\)\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ]
+  },
+  {
+   "id": "l7-contact-2-fil",
+   "locale": "fil",
+   "find": "/\\*\\ kz\\-attribution\\-fields\\ \\(16\\ Sept\\ 2026\\):\\ first\\-touch\\ and\\ last\\-touch\\ cookies,\\ gclid,\\ GA4\\ client\\ id,\\ referrer,\\ page\\ path\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ]
+  },
+  {
+   "id": "l7-contact-0-es",
+   "locale": "es",
+   "find": "/\\*\\ one\\ push;\\ Tag\\ Manager\\ forwards\\ it\\ to\\ GA4\\ with\\ the\\ page\\ context\\ \\(16\\ Sept\\ 2026\\)\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ]
+  },
+  {
+   "id": "l7-contact-2-es",
+   "locale": "es",
+   "find": "/\\*\\ kz\\-attribution\\-fields\\ \\(16\\ Sept\\ 2026\\):\\ first\\-touch\\ and\\ last\\-touch\\ cookies,\\ gclid,\\ GA4\\ client\\ id,\\ referrer,\\ page\\ path\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ]
+  },
+  {
+   "id": "l7-contact-0-id",
+   "locale": "id",
+   "find": "/\\*\\ one\\ push;\\ Tag\\ Manager\\ forwards\\ it\\ to\\ GA4\\ with\\ the\\ page\\ context\\ \\(16\\ Sept\\ 2026\\)\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ]
+  },
+  {
+   "id": "l7-contact-2-id",
+   "locale": "id",
+   "find": "/\\*\\ kz\\-attribution\\-fields\\ \\(16\\ Sept\\ 2026\\):\\ first\\-touch\\ and\\ last\\-touch\\ cookies,\\ gclid,\\ GA4\\ client\\ id,\\ referrer,\\ page\\ path\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ]
+  },
+  {
+   "id": "l7-distributor-applicat-0-en",
+   "locale": "en",
+   "find": "/\\*\\ one\\ push;\\ Tag\\ Manager\\ forwards\\ it\\ to\\ GA4\\ with\\ the\\ page\\ context\\ \\(16\\ Sept\\ 2026\\)\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-application"
+   ]
+  },
+  {
+   "id": "l7-distributor-applicat-1-en",
+   "locale": "en",
+   "find": "/\\*\\ kz\\-attribution\\-fields\\ \\(16\\ Sept\\ 2026;\\ refilled\\ at\\ submit\\ 10\\ Oct\\ 2026\\):\\ first\\-touch\\ and\\ last\\-touch\\ cookies,\\ gclid,\\ GA4\\ client\\ id,\\ referrer,\\ page\\ path\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-application"
+   ]
+  },
+  {
+   "id": "l7-distributor-applicat-0-fil",
+   "locale": "fil",
+   "find": "/\\*\\ one\\ push;\\ Tag\\ Manager\\ forwards\\ it\\ to\\ GA4\\ with\\ the\\ page\\ context\\ \\(16\\ Sept\\ 2026\\)\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-application"
+   ]
+  },
+  {
+   "id": "l7-distributor-applicat-1-fil",
+   "locale": "fil",
+   "find": "/\\*\\ kz\\-attribution\\-fields\\ \\(16\\ Sept\\ 2026;\\ refilled\\ at\\ submit\\ 10\\ Oct\\ 2026\\):\\ first\\-touch\\ and\\ last\\-touch\\ cookies,\\ gclid,\\ GA4\\ client\\ id,\\ referrer,\\ page\\ path\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-application"
+   ]
+  },
+  {
+   "id": "l7-distributor-applicat-0-es",
+   "locale": "es",
+   "find": "/\\*\\ one\\ push;\\ Tag\\ Manager\\ forwards\\ it\\ to\\ GA4\\ with\\ the\\ page\\ context\\ \\(16\\ Sept\\ 2026\\)\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-application"
+   ]
+  },
+  {
+   "id": "l7-distributor-applicat-1-es",
+   "locale": "es",
+   "find": "/\\*\\ kz\\-attribution\\-fields\\ \\(16\\ Sept\\ 2026;\\ refilled\\ at\\ submit\\ 10\\ Oct\\ 2026\\):\\ first\\-touch\\ and\\ last\\-touch\\ cookies,\\ gclid,\\ GA4\\ client\\ id,\\ referrer,\\ page\\ path\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-application"
+   ]
+  },
+  {
+   "id": "l7-distributor-applicat-0-id",
+   "locale": "id",
+   "find": "/\\*\\ one\\ push;\\ Tag\\ Manager\\ forwards\\ it\\ to\\ GA4\\ with\\ the\\ page\\ context\\ \\(16\\ Sept\\ 2026\\)\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-application"
+   ]
+  },
+  {
+   "id": "l7-distributor-applicat-1-id",
+   "locale": "id",
+   "find": "/\\*\\ kz\\-attribution\\-fields\\ \\(16\\ Sept\\ 2026;\\ refilled\\ at\\ submit\\ 10\\ Oct\\ 2026\\):\\ first\\-touch\\ and\\ last\\-touch\\ cookies,\\ gclid,\\ GA4\\ client\\ id,\\ referrer,\\ page\\ path\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-application"
+   ]
+  },
+  {
+   "id": "l7-field-trial-request-0-en",
+   "locale": "en",
+   "find": "/\\*\\ one\\ push;\\ Tag\\ Manager\\ forwards\\ it\\ to\\ GA4\\ with\\ the\\ page\\ context\\ \\(16\\ Sept\\ 2026\\)\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "field-trial-request"
+   ]
+  },
+  {
+   "id": "l7-field-trial-request-1-en",
+   "locale": "en",
+   "find": "/\\*\\ kz\\-attribution\\-fields\\ \\(16\\ Sept\\ 2026;\\ refilled\\ at\\ submit\\ 10\\ Oct\\ 2026\\):\\ first\\-touch\\ and\\ last\\-touch\\ cookies,\\ gclid,\\ GA4\\ client\\ id,\\ referrer,\\ page\\ path\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "field-trial-request"
+   ]
+  },
+  {
+   "id": "l7-field-trial-request-0-fil",
+   "locale": "fil",
+   "find": "/\\*\\ one\\ push;\\ Tag\\ Manager\\ forwards\\ it\\ to\\ GA4\\ with\\ the\\ page\\ context\\ \\(16\\ Sept\\ 2026\\)\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "field-trial-request"
+   ]
+  },
+  {
+   "id": "l7-field-trial-request-1-fil",
+   "locale": "fil",
+   "find": "/\\*\\ kz\\-attribution\\-fields\\ \\(16\\ Sept\\ 2026;\\ refilled\\ at\\ submit\\ 10\\ Oct\\ 2026\\):\\ first\\-touch\\ and\\ last\\-touch\\ cookies,\\ gclid,\\ GA4\\ client\\ id,\\ referrer,\\ page\\ path\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "field-trial-request"
+   ]
+  },
+  {
+   "id": "l7-field-trial-request-0-es",
+   "locale": "es",
+   "find": "/\\*\\ one\\ push;\\ Tag\\ Manager\\ forwards\\ it\\ to\\ GA4\\ with\\ the\\ page\\ context\\ \\(16\\ Sept\\ 2026\\)\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "field-trial-request"
+   ]
+  },
+  {
+   "id": "l7-field-trial-request-1-es",
+   "locale": "es",
+   "find": "/\\*\\ kz\\-attribution\\-fields\\ \\(16\\ Sept\\ 2026;\\ refilled\\ at\\ submit\\ 10\\ Oct\\ 2026\\):\\ first\\-touch\\ and\\ last\\-touch\\ cookies,\\ gclid,\\ GA4\\ client\\ id,\\ referrer,\\ page\\ path\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "field-trial-request"
+   ]
+  },
+  {
+   "id": "l7-field-trial-request-0-id",
+   "locale": "id",
+   "find": "/\\*\\ one\\ push;\\ Tag\\ Manager\\ forwards\\ it\\ to\\ GA4\\ with\\ the\\ page\\ context\\ \\(16\\ Sept\\ 2026\\)\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "field-trial-request"
+   ]
+  },
+  {
+   "id": "l7-field-trial-request-1-id",
+   "locale": "id",
+   "find": "/\\*\\ kz\\-attribution\\-fields\\ \\(16\\ Sept\\ 2026;\\ refilled\\ at\\ submit\\ 10\\ Oct\\ 2026\\):\\ first\\-touch\\ and\\ last\\-touch\\ cookies,\\ gclid,\\ GA4\\ client\\ id,\\ referrer,\\ page\\ path\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "field-trial-request"
+   ]
+  },
+  {
+   "id": "l7-institutional-buyer--0-en",
+   "locale": "en",
+   "find": "/\\*\\ one\\ push;\\ Tag\\ Manager\\ forwards\\ it\\ to\\ GA4\\ with\\ the\\ page\\ context\\ \\(16\\ Sept\\ 2026\\)\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "institutional-buyer-intake"
+   ]
+  },
+  {
+   "id": "l7-institutional-buyer--1-en",
+   "locale": "en",
+   "find": "/\\*\\ kz\\-attribution\\-fields\\ \\(16\\ Sept\\ 2026;\\ refilled\\ at\\ submit\\ 10\\ Oct\\ 2026\\):\\ first\\-touch\\ and\\ last\\-touch\\ cookies,\\ gclid,\\ GA4\\ client\\ id,\\ referrer,\\ page\\ path\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "institutional-buyer-intake"
+   ]
+  },
+  {
+   "id": "l7-institutional-buyer--0-fil",
+   "locale": "fil",
+   "find": "/\\*\\ one\\ push;\\ Tag\\ Manager\\ forwards\\ it\\ to\\ GA4\\ with\\ the\\ page\\ context\\ \\(16\\ Sept\\ 2026\\)\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "institutional-buyer-intake"
+   ]
+  },
+  {
+   "id": "l7-institutional-buyer--1-fil",
+   "locale": "fil",
+   "find": "/\\*\\ kz\\-attribution\\-fields\\ \\(16\\ Sept\\ 2026;\\ refilled\\ at\\ submit\\ 10\\ Oct\\ 2026\\):\\ first\\-touch\\ and\\ last\\-touch\\ cookies,\\ gclid,\\ GA4\\ client\\ id,\\ referrer,\\ page\\ path\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "institutional-buyer-intake"
+   ]
+  },
+  {
+   "id": "l7-institutional-buyer--0-es",
+   "locale": "es",
+   "find": "/\\*\\ one\\ push;\\ Tag\\ Manager\\ forwards\\ it\\ to\\ GA4\\ with\\ the\\ page\\ context\\ \\(16\\ Sept\\ 2026\\)\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "institutional-buyer-intake"
+   ]
+  },
+  {
+   "id": "l7-institutional-buyer--1-es",
+   "locale": "es",
+   "find": "/\\*\\ kz\\-attribution\\-fields\\ \\(16\\ Sept\\ 2026;\\ refilled\\ at\\ submit\\ 10\\ Oct\\ 2026\\):\\ first\\-touch\\ and\\ last\\-touch\\ cookies,\\ gclid,\\ GA4\\ client\\ id,\\ referrer,\\ page\\ path\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "institutional-buyer-intake"
+   ]
+  },
+  {
+   "id": "l7-institutional-buyer--0-id",
+   "locale": "id",
+   "find": "/\\*\\ one\\ push;\\ Tag\\ Manager\\ forwards\\ it\\ to\\ GA4\\ with\\ the\\ page\\ context\\ \\(16\\ Sept\\ 2026\\)\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "institutional-buyer-intake"
+   ]
+  },
+  {
+   "id": "l7-institutional-buyer--1-id",
+   "locale": "id",
+   "find": "/\\*\\ kz\\-attribution\\-fields\\ \\(16\\ Sept\\ 2026;\\ refilled\\ at\\ submit\\ 10\\ Oct\\ 2026\\):\\ first\\-touch\\ and\\ last\\-touch\\ cookies,\\ gclid,\\ GA4\\ client\\ id,\\ referrer,\\ page\\ path\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "institutional-buyer-intake"
+   ]
+  },
+  {
+   "id": "l7-sample-request-0-en",
+   "locale": "en",
+   "find": "/\\*\\ one\\ push;\\ Tag\\ Manager\\ forwards\\ it\\ to\\ GA4\\ with\\ the\\ page\\ context\\ \\(16\\ Sept\\ 2026\\)\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "sample-request"
+   ]
+  },
+  {
+   "id": "l7-sample-request-1-en",
+   "locale": "en",
+   "find": "/\\*\\ kz\\-attribution\\-fields\\ \\(16\\ Sept\\ 2026;\\ refilled\\ at\\ submit\\ 10\\ Oct\\ 2026\\):\\ first\\-touch\\ and\\ last\\-touch\\ cookies,\\ gclid,\\ GA4\\ client\\ id,\\ referrer,\\ page\\ path\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "sample-request"
+   ]
+  },
+  {
+   "id": "l7-sample-request-0-fil",
+   "locale": "fil",
+   "find": "/\\*\\ one\\ push;\\ Tag\\ Manager\\ forwards\\ it\\ to\\ GA4\\ with\\ the\\ page\\ context\\ \\(16\\ Sept\\ 2026\\)\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "sample-request"
+   ]
+  },
+  {
+   "id": "l7-sample-request-1-fil",
+   "locale": "fil",
+   "find": "/\\*\\ kz\\-attribution\\-fields\\ \\(16\\ Sept\\ 2026;\\ refilled\\ at\\ submit\\ 10\\ Oct\\ 2026\\):\\ first\\-touch\\ and\\ last\\-touch\\ cookies,\\ gclid,\\ GA4\\ client\\ id,\\ referrer,\\ page\\ path\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "sample-request"
+   ]
+  },
+  {
+   "id": "l7-sample-request-0-es",
+   "locale": "es",
+   "find": "/\\*\\ one\\ push;\\ Tag\\ Manager\\ forwards\\ it\\ to\\ GA4\\ with\\ the\\ page\\ context\\ \\(16\\ Sept\\ 2026\\)\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "sample-request"
+   ]
+  },
+  {
+   "id": "l7-sample-request-1-es",
+   "locale": "es",
+   "find": "/\\*\\ kz\\-attribution\\-fields\\ \\(16\\ Sept\\ 2026;\\ refilled\\ at\\ submit\\ 10\\ Oct\\ 2026\\):\\ first\\-touch\\ and\\ last\\-touch\\ cookies,\\ gclid,\\ GA4\\ client\\ id,\\ referrer,\\ page\\ path\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "sample-request"
+   ]
+  },
+  {
+   "id": "l7-sample-request-0-id",
+   "locale": "id",
+   "find": "/\\*\\ one\\ push;\\ Tag\\ Manager\\ forwards\\ it\\ to\\ GA4\\ with\\ the\\ page\\ context\\ \\(16\\ Sept\\ 2026\\)\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "sample-request"
+   ]
+  },
+  {
+   "id": "l7-sample-request-1-id",
+   "locale": "id",
+   "find": "/\\*\\ kz\\-attribution\\-fields\\ \\(16\\ Sept\\ 2026;\\ refilled\\ at\\ submit\\ 10\\ Oct\\ 2026\\):\\ first\\-touch\\ and\\ last\\-touch\\ cookies,\\ gclid,\\ GA4\\ client\\ id,\\ referrer,\\ page\\ path\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "sample-request"
+   ]
+  },
+  {
+   "id": "l7-climate-suitability--3-en",
+   "locale": "en",
+   "find": "/\\*\\ Kudzu\\ climate\\ suitability\\ checker,\\ inline\\ v3\\ \\(10\\ Oct\\ 2026\\)\\.\\ Replaces\\ the\\ external\\ v2\\ script\\ file:\\\n\\ \\ \\ \\ \\ withdrawn\\ figures\\ removed,\\ request\\ form\\ posts\\ like\\ the\\ other\\ lead\\ forms\\ \\(privacy\\ line,\\ attribution\\ and\\ route\\ fields,\\\n\\ \\ \\ \\ \\ honeypot\\),\\ 16\\ px\\ text\\ and\\ 44\\ px\\ targets,\\ locale\\-aware\\ links\\.\\ GA4\\ events\\ and\\ element\\ ids\\ are\\ unchanged\\.\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ]
+  },
+  {
+   "id": "l7-climate-suitability--3-fil",
+   "locale": "fil",
+   "find": "/\\*\\ Kudzu\\ climate\\ suitability\\ checker,\\ inline\\ v3\\ \\(10\\ Oct\\ 2026\\)\\.\\ Replaces\\ the\\ external\\ v2\\ script\\ file:\\\n\\ \\ \\ \\ \\ withdrawn\\ figures\\ removed,\\ request\\ form\\ posts\\ like\\ the\\ other\\ lead\\ forms\\ \\(privacy\\ line,\\ attribution\\ and\\ route\\ fields,\\\n\\ \\ \\ \\ \\ honeypot\\),\\ 16\\ px\\ text\\ and\\ 44\\ px\\ targets,\\ locale\\-aware\\ links\\.\\ GA4\\ events\\ and\\ element\\ ids\\ are\\ unchanged\\.\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ]
+  },
+  {
+   "id": "l7-climate-suitability--3-es",
+   "locale": "es",
+   "find": "/\\*\\ Kudzu\\ climate\\ suitability\\ checker,\\ inline\\ v3\\ \\(10\\ Oct\\ 2026\\)\\.\\ Replaces\\ the\\ external\\ v2\\ script\\ file:\\\n\\ \\ \\ \\ \\ withdrawn\\ figures\\ removed,\\ request\\ form\\ posts\\ like\\ the\\ other\\ lead\\ forms\\ \\(privacy\\ line,\\ attribution\\ and\\ route\\ fields,\\\n\\ \\ \\ \\ \\ honeypot\\),\\ 16\\ px\\ text\\ and\\ 44\\ px\\ targets,\\ locale\\-aware\\ links\\.\\ GA4\\ events\\ and\\ element\\ ids\\ are\\ unchanged\\.\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ]
+  },
+  {
+   "id": "l7-climate-suitability--3-id",
+   "locale": "id",
+   "find": "/\\*\\ Kudzu\\ climate\\ suitability\\ checker,\\ inline\\ v3\\ \\(10\\ Oct\\ 2026\\)\\.\\ Replaces\\ the\\ external\\ v2\\ script\\ file:\\\n\\ \\ \\ \\ \\ withdrawn\\ figures\\ removed,\\ request\\ form\\ posts\\ like\\ the\\ other\\ lead\\ forms\\ \\(privacy\\ line,\\ attribution\\ and\\ route\\ fields,\\\n\\ \\ \\ \\ \\ honeypot\\),\\ 16\\ px\\ text\\ and\\ 44\\ px\\ targets,\\ locale\\-aware\\ links\\.\\ GA4\\ events\\ and\\ element\\ ids\\ are\\ unchanged\\.\\ \\*/",
+   "put": "",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ]
+  }
+ ]
+}
