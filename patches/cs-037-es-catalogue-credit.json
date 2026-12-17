@@ -3,39 +3,2589 @@
  "active": true,
  "apply": false,
  "languages": [
-  "es",
-  "fr",
-  "pt-BR",
-  "th"
+  "es"
  ],
- "status": "17 Dec 2026: Shaharil, 16:2x MYT, chose to remove the 'catálogo 2026' seeding-rate credit from the stored Spanish text now (the downloadable Product Range 2026 PDF gives other rates; en, ms and id are already hidden by the theme's cs-text-fixes rules). Step 1: report-only probe of every Spanish match, and French, Portuguese and Thai for completeness. Changes nothing.",
+ "status": "17 Dec 2026: Shaharil, 16:2x MYT, chose 'Remove it now' for the 'catálogo 2026' seeding-rate credit in the stored Spanish text (the downloadable Product Range 2026 PDF gives other rates; en, ms and id are already hidden by the theme's cs-text-fixes rules). Probe (first run of this file, 08:19Z): 218 matches in 75 Spanish records (54 pages, 16 articles, 4 products, 1 collection), none in fr, pt-BR or th. 4 stay because they name the catalogue document itself, not the rates (link text on the Indonesia and Borneo distributor pages, the e-catalogue cover image alt text, the document center heading). The other 214 are removed: 206 parenthetical credits ('(catálogo 2026)' and ', catálogo 2026)'), and 8 sentence forms reworded without the catalogue (llms-txt; replanting Malaysia FAQ and its structured data; West Africa, cocoa and Nigeria pages; reducing urea article; reference list entry in the CC vs CM article). One rule per occurrence, each limited to its record, with enough of the text before it to match exactly once, in reverse order within each record. The last rule only reports what is left. Rates unchanged.",
  "rules": [
   {
-   "id": "n37-es",
+   "id": "c37-p-001",
    "locale": "es",
-   "types": ["page", "article", "product", "collection", "metafield"],
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "ecomendadas\\ por\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ecomendadas por Chemiseed"
+  },
+  {
+   "id": "c37-p-002",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-003",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "advanced-cover-crop-calculator"
+   ],
+   "find": "text\":\\ \"Las\\ dosis\\ de\\ siembra\\ recomendadas\\ por\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "text\": \"Las dosis de siembra recomendadas por Chemiseed"
+  },
+  {
+   "id": "c37-p-004",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "advanced-cover-crop-calculator"
+   ],
+   "find": "/h3>\\\n<p>Las\\ dosis\\ de\\ siembra\\ recomendadas\\ por\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "/h3>\n<p>Las dosis de siembra recomendadas por Chemiseed"
+  },
+  {
+   "id": "c37-p-005",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "advanced-cover-crop-calculator"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-006",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "advanced-cover-crop-calculator"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-007",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "advanced-cover-crop-calculator"
+   ],
+   "find": "ada\\ especie\\ sembrada\\ sola\\ \\(catálogo\\ 2026\\)",
+   "put": "ada especie sembrada sola"
+  },
+  {
+   "id": "c37-p-008",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-oil-palm-southeast-asia"
+   ],
+   "find": "n\\ hoyos\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "n hoyos (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-009",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-oil-palm-southeast-asia"
+   ],
+   "find": "0\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "0 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-010",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-oil-palm-southeast-asia"
+   ],
+   "find": "cie\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "cie sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-011",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-oil-palm-southeast-asia"
+   ],
+   "find": ">\\\n<td>1\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": ">\n<td>1 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-012",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-oil-palm-southeast-asia"
+   ],
+   "find": "s\\ \\(CP\\)</strong></td>\\\n<td>10\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "s (CP)</strong></td>\n<td>10 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-013",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-oil-palm-southeast-asia"
+   ],
+   "find": "s\\ \\(CM\\)</strong></td>\\\n<td>10\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "s (CM)</strong></td>\n<td>10 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-014",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-oil-palm-southeast-asia"
+   ],
+   "find": "a\\ \\(PJ\\)</strong></td>\\\n<td>10\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "a (PJ)</strong></td>\n<td>10 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-015",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-oil-palm-southeast-asia"
+   ],
+   "find": "a\\ de\\ 10\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "a de 10 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-016",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-017",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-tropical-plantations-guide"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-018",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-supplier-southeast-asia"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-019",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "n\\ hoyos\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "n hoyos (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-020",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": ">\\\n<td>5\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": ">\n<td>5 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-021",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "\\ \\(CP\\)</td>\\\n<td>10\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": " (CP)</td>\n<td>10 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-022",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "\\ \\(CM\\)</td>\\\n<td>10\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": " (CM)</td>\n<td>10 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-023",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "\\ \\(PJ\\)</td>\\\n<td>10\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": " (PJ)</td>\n<td>10 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-024",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "son\\ las\\ dosis\\ del\\ catálogo\\ 2026\\ que\\ figuran",
+   "put": "son las que figuran"
+  },
+  {
+   "id": "c37-p-025",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "eriores\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "eriores (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-026",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "5\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "5 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-027",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "n\\ hoyos\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "n hoyos (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-028",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "to\\ voluble\\\n\\-\\ Dosis\\ de\\ siembra\\ recomendada\\ \\(sembrada\\ sola\\):\\ 10\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "to voluble\n- Dosis de siembra recomendada (sembrada sola): 10 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-029",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "los\\ ácidos\\\n\\-\\ Dosis\\ de\\ siembra\\ recomendada\\ \\(sembrada\\ sola\\):\\ 10\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "los ácidos\n- Dosis de siembra recomendada (sembrada sola): 10 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-030",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "\\ se\\ cierra\\\n\\-\\ Dosis\\ de\\ siembra\\ recomendada\\ \\(sembrada\\ sola\\):\\ 10\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": " se cierra\n- Dosis de siembra recomendada (sembrada sola): 10 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-031",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-032",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ],
+   "find": "da\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "da sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-033",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ],
+   "find": "n\\ hoyos\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "n hoyos (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-034",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-035",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-036",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "plantation-buyer-cover-crop-seeds"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-037",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-guide"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-038",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-guide"
+   ],
+   "find": "ra\\ MB,\\ en\\ surcos\\ o\\ en\\ hoyos\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "ra MB, en surcos o en hoyos (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-039",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-guide"
+   ],
+   "find": "\"2\">1\\ kg/ha\\ sembrada\\ sola,\\ en\\ surcos\\ o\\ en\\ hoyos\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "\"2\">1 kg/ha sembrada sola, en surcos o en hoyos (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-040",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-guide"
+   ],
+   "find": "8e0;\">5\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "8e0;\">5 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-041",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-guide"
+   ],
+   "find": "P\\)</td>\\\n<td\\ style=\"padding:8px;border\\-bottom:1px\\ solid\\ \\#e0e8e0;\">10\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "P)</td>\n<td style=\"padding:8px;border-bottom:1px solid #e0e8e0;\">10 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-042",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-guide"
+   ],
+   "find": "M\\)</td>\\\n<td\\ style=\"padding:8px;border\\-bottom:1px\\ solid\\ \\#e0e8e0;\">10\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "M)</td>\n<td style=\"padding:8px;border-bottom:1px solid #e0e8e0;\">10 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-043",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-guide"
+   ],
+   "find": "J\\)</td>\\\n<td\\ style=\"padding:8px;border\\-bottom:1px\\ solid\\ \\#e0e8e0;\">10\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "J)</td>\n<td style=\"padding:8px;border-bottom:1px solid #e0e8e0;\">10 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-044",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-guide"
+   ],
+   "find": "da:\\ 1\\ kg/ha\\ sembrada\\ sola,\\ en\\ surcos\\ o\\ en\\ hoyos\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "da: 1 kg/ha sembrada sola, en surcos o en hoyos (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-045",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-046",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide"
+   ],
+   "find": ">Dosis\\ de\\ siembra\\ recomendada\\ \\(sembrada\\ sola\\):\\ 10\\ kg/ha,\\ en\\ surcos\\ o\\ en\\ hoyos\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": ">Dosis de siembra recomendada (sembrada sola): 10 kg/ha, en surcos o en hoyos (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-047",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide"
+   ],
+   "find": "\\ Dosis\\ de\\ siembra\\ recomendada\\ \\(sembrada\\ sola\\):\\ 10\\ kg/ha,\\ en\\ surcos\\ o\\ en\\ hoyos\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": " Dosis de siembra recomendada (sembrada sola): 10 kg/ha, en surcos o en hoyos (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-048",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide"
+   ],
+   "find": "da\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "da sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-049",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cover-crop-guide"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-050",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-051",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide"
+   ],
+   "find": "5\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "5 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-052",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide"
+   ],
+   "find": "da\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "da sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-053",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "green-manure-guide"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-054",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "green-manure-guide"
+   ],
+   "find": "dada:\\ 5\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "dada: 5 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-055",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "green-manure-guide"
+   ],
+   "find": "bra\\.\\ Dosis\\ de\\ siembra\\ recomendada:\\ 10\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "bra. Dosis de siembra recomendada: 10 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-056",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "green-manure-guide"
+   ],
+   "find": "iza\\.\\ Dosis\\ de\\ siembra\\ recomendada:\\ 10\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "iza. Dosis de siembra recomendada: 10 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-057",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "green-manure-guide"
+   ],
+   "find": "sel\\.\\ Dosis\\ de\\ siembra\\ recomendada:\\ 10\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "sel. Dosis de siembra recomendada: 10 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-058",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "green-manure-guide"
+   ],
+   "find": "n\\ hoyos\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "n hoyos (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-059",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-to-order-from-indonesia"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-060",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-to-order-from-indonesia"
+   ],
+   "find": "ecomendadas\\ por\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ecomendadas por Chemiseed"
+  },
+  {
+   "id": "c37-p-061",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-indonesian-oil-palm"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-062",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sumatra-oil-palm"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-063",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sumatra-oil-palm"
+   ],
+   "find": "\\\n<p>Dosis\\ de\\ siembra\\ recomendada:\\ 1\\ kg/ha\\ sembrada\\ sola,\\ en\\ surcos\\ o\\ en\\ hoyos\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "\n<p>Dosis de siembra recomendada: 1 kg/ha sembrada sola, en surcos o en hoyos (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-064",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sumatra-oil-palm"
+   ],
+   "find": "5\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "5 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-065",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sumatra-oil-palm"
+   ],
+   "find": "te\\.\\ Dosis\\ de\\ siembra\\ recomendada:\\ 1\\ kg/ha\\ sembrada\\ sola,\\ en\\ surcos\\ o\\ en\\ hoyos\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "te. Dosis de siembra recomendada: 1 kg/ha sembrada sola, en surcos o en hoyos (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-066",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sumatra-oil-palm"
+   ],
+   "find": "0\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "0 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-067",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sumatra-oil-palm"
+   ],
+   "find": "s\\ de\\ 10\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "s de 10 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-068",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sumatra-oil-palm"
+   ],
+   "find": "\\ \\(CC\\)\\ 5\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": " (CC) 5 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-069",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sumatra-oil-palm"
+   ],
+   "find": "B\\),\\ 1\\ kg/ha\\ sembrada\\ sola,\\ en\\ surcos\\ o\\ en\\ hoyos\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "B), 1 kg/ha sembrada sola, en surcos o en hoyos (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-070",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-kalimantan-oil-palm"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-071",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-kalimantan-oil-palm"
+   ],
+   "find": "e\\ CC:\\ 5\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "e CC: 5 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-072",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-kalimantan-oil-palm"
+   ],
+   "find": "0\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "0 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-073",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-kalimantan-oil-palm"
+   ],
+   "find": "\\ \\(CC\\)\\ 5\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": " (CC) 5 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-074",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-kalimantan-oil-palm"
+   ],
+   "find": "\\(PJ\\)\\ 10\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "(PJ) 10 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-075",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-indonesian-rubber"
+   ],
+   "find": "omendaciones\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "omendaciones de Chemiseed"
+  },
+  {
+   "id": "c37-p-076",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-indonesian-rubber"
+   ],
+   "find": "t\":\"La\\ dosis\\ de\\ siembra\\ recomendada\\ para\\ Pueraria\\ javanica\\ es\\ de\\ 10\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "t\":\"La dosis de siembra recomendada para Pueraria javanica es de 10 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-077",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-indonesian-rubber"
+   ],
+   "find": "div>La\\ dosis\\ de\\ siembra\\ recomendada\\ para\\ Pueraria\\ javanica\\ es\\ de\\ 10\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "div>La dosis de siembra recomendada para Pueraria javanica es de 10 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-078",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-indonesian-rubber"
+   ],
+   "find": ">\\\n<td>5\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": ">\n<td>5 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-079",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-indonesian-rubber"
+   ],
+   "find": "reada</td>\\\n<td>10\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "reada</td>\n<td>10 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-080",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-indonesian-rubber"
+   ],
+   "find": "n\\ hoyos\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "n hoyos (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-081",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-indonesian-rubber"
+   ],
+   "find": "tados</td>\\\n<td>10\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "tados</td>\n<td>10 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-082",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-indonesian-rubber"
+   ],
+   "find": "osel\\.</td>\\\n<td>10\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "osel.</td>\n<td>10 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-083",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-indonesian-rubber"
+   ],
+   "find": "a\\ de\\ 10\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "a de 10 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-084",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sabah-oil-palm"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-085",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sarawak-oil-palm"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-086",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sarawak-oil-palm"
+   ],
+   "find": "a;\\ CC\\ 5\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "a; CC 5 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-087",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sarawak-oil-palm"
+   ],
+   "find": "n\\ hoyos\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "n hoyos (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-088",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sarawak-oil-palm"
+   ],
+   "find": "\\.\\ PJ\\ 10\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": ". PJ 10 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-089",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sarawak-oil-palm"
+   ],
+   "find": "cla\\.\\ 10\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "cla. 10 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-090",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-oil-palm-replanting-malaysia"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-091",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-oil-palm-replanting-malaysia"
+   ],
+   "find": "\"text\":\"Dosis\\ de\\ siembra\\ recomendadas\\ \\(sembrada\\ sola\\),\\ según\\ el\\ catálogo\\ 2026\\ de\\ Chemiseed:",
+   "put": "\"text\":\"Dosis de siembra recomendadas por Chemiseed (sembrada sola):"
+  },
+  {
+   "id": "c37-p-092",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-oil-palm-replanting-malaysia"
+   ],
+   "find": "<div>Dosis\\ de\\ siembra\\ recomendadas\\ \\(sembrada\\ sola\\),\\ según\\ el\\ catálogo\\ 2026\\ de\\ Chemiseed:",
+   "put": "<div>Dosis de siembra recomendadas por Chemiseed (sembrada sola):"
+  },
+  {
+   "id": "c37-p-093",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-malaysian-smallholders"
+   ],
+   "find": "omendaciones\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "omendaciones de Chemiseed"
+  },
+  {
+   "id": "c37-p-094",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-malaysian-smallholders"
+   ],
+   "find": ",\"text\":\"Nuestras\\ dosis\\ de\\ siembra\\ recomendadas,\\ cada\\ una\\ para\\ una\\ sola\\ especie\\ sembrada\\ sola\\ y\\ en\\ surcos\\ o\\ en\\ hoyos,\\ son\\ PJ,\\ CM\\ y\\ CP\\ 10\\ kg\\ por\\ hectárea,\\ CC\\ 5\\ kg\\ por\\ hectárea\\ y\\ MB\\ 1\\ kg\\ por\\ hectárea\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": ",\"text\":\"Nuestras dosis de siembra recomendadas, cada una para una sola especie sembrada sola y en surcos o en hoyos, son PJ, CM y CP 10 kg por hectárea, CC 5 kg por hectárea y MB 1 kg por hectárea (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-095",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-malaysian-smallholders"
+   ],
+   "find": "ry>\\\n<div>Nuestras\\ dosis\\ de\\ siembra\\ recomendadas,\\ cada\\ una\\ para\\ una\\ sola\\ especie\\ sembrada\\ sola\\ y\\ en\\ surcos\\ o\\ en\\ hoyos,\\ son\\ PJ,\\ CM\\ y\\ CP\\ 10\\ kg\\ por\\ hectárea,\\ CC\\ 5\\ kg\\ por\\ hectárea\\ y\\ MB\\ 1\\ kg\\ por\\ hectárea\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "ry>\n<div>Nuestras dosis de siembra recomendadas, cada una para una sola especie sembrada sola y en surcos o en hoyos, son PJ, CM y CP 10 kg por hectárea, CC 5 kg por hectárea y MB 1 kg por hectárea (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-096",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-malaysian-smallholders"
+   ],
+   "find": "um\\ \\(CC\\)\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "um (CC) (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-097",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "government-cover-crop-supply-malaysia"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-098",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-oil-palm-replanting-indonesia"
+   ],
+   "find": "omendaciones\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "omendaciones de Chemiseed"
+  },
+  {
+   "id": "c37-p-099",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-oil-palm-replanting-indonesia"
+   ],
+   "find": "5\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "5 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-100",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-oil-palm-replanting-indonesia"
+   ],
+   "find": "0\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "0 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-101",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-oil-palm-replanting-indonesia"
+   ],
+   "find": "\\ \\(CC\\)\\ 5\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": " (CC) 5 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-102",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-oil-palm-replanting-indonesia"
+   ],
+   "find": "\\(PJ\\)\\ 10\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "(PJ) 10 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-103",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-indonesian-smallholders"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-104",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-indonesian-smallholders"
+   ],
+   "find": "da\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "da sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-105",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-indonesian-smallholders"
+   ],
+   "find": "lantada\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "lantada (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-106",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "government-cover-crop-supply-indonesia"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-107",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-west-africa-oil-palm"
+   ],
+   "find": "n\\ hoyos;\\ recomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "n hoyos; recomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-108",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-west-africa-oil-palm"
+   ],
+   "find": ">\\\n<td>5\\ kg/ha\\ sembrada\\ sola;\\ recomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": ">\n<td>5 kg/ha sembrada sola; recomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-109",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-west-africa-oil-palm"
+   ],
+   "find": "\\ 4\\ a\\ 8\\ meses\\ \\(PROSEA\\ 11\\)\\.</td>\\\n<td>10\\ kg/ha\\ sembrada\\ sola;\\ recomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": " 4 a 8 meses (PROSEA 11).</td>\n<td>10 kg/ha sembrada sola; recomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-110",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-west-africa-oil-palm"
+   ],
+   "find": "ra\\ \\(PROSEA\\ 11\\)\\.</td>\\\n<td>10\\ kg/ha\\ sembrada\\ sola;\\ recomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ra (PROSEA 11).</td>\n<td>10 kg/ha sembrada sola; recomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-111",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-west-africa-oil-palm"
+   ],
+   "find": "\\ los\\ 8\\ meses\\ \\(PROSEA\\ 11\\)\\.</td>\\\n<td>10\\ kg/ha\\ sembrada\\ sola;\\ recomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": " los 8 meses (PROSEA 11).</td>\n<td>10 kg/ha sembrada sola; recomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-112",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-west-africa-oil-palm"
+   ],
+   "find": "recomendaciones\\ de\\ Chemiseed\\ de\\ nuestro\\ catálogo\\ 2026,\\ en\\ surcos",
+   "put": "recomendaciones de Chemiseed, en surcos"
+  },
+  {
+   "id": "c37-p-113",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-cocoa-west-africa"
+   ],
+   "find": ">\\\n<td>5\\ kg/ha\\ sembrada\\ sola;\\ recomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": ">\n<td>5 kg/ha sembrada sola; recomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-114",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-cocoa-west-africa"
+   ],
+   "find": "\\ 4\\ a\\ 8\\ meses\\ \\(PROSEA\\ 11\\)\\.</td>\\\n<td>10\\ kg/ha\\ sembrada\\ sola;\\ recomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": " 4 a 8 meses (PROSEA 11).</td>\n<td>10 kg/ha sembrada sola; recomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-115",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-cocoa-west-africa"
+   ],
+   "find": "ra\\ \\(PROSEA\\ 11\\)\\.</td>\\\n<td>10\\ kg/ha\\ sembrada\\ sola;\\ recomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ra (PROSEA 11).</td>\n<td>10 kg/ha sembrada sola; recomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-116",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-cocoa-west-africa"
+   ],
+   "find": "\\ los\\ 8\\ meses\\ \\(PROSEA\\ 11\\)\\.</td>\\\n<td>10\\ kg/ha\\ sembrada\\ sola;\\ recomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": " los 8 meses (PROSEA 11).</td>\n<td>10 kg/ha sembrada sola; recomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-117",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-cocoa-west-africa"
+   ],
+   "find": "recomendadas\\ por\\ Chemiseed\\ en\\ el\\ catálogo\\ 2026\\.\\ Estas\\ dosis",
+   "put": "recomendadas por Chemiseed. Estas dosis"
+  },
+  {
+   "id": "c37-p-118",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-nigeria-oil-palm"
+   ],
+   "find": "n\\ hoyos;\\ recomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "n hoyos; recomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-119",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-nigeria-oil-palm"
+   ],
+   "find": ">\\\n<td>5\\ kg/ha\\ sembrada\\ sola;\\ recomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": ">\n<td>5 kg/ha sembrada sola; recomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-120",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-nigeria-oil-palm"
+   ],
+   "find": "\\ 4\\ a\\ 8\\ meses\\ \\(PROSEA\\ 11\\)\\.</td>\\\n<td>10\\ kg/ha\\ sembrada\\ sola;\\ recomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": " 4 a 8 meses (PROSEA 11).</td>\n<td>10 kg/ha sembrada sola; recomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-121",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-nigeria-oil-palm"
+   ],
+   "find": "ra\\ \\(PROSEA\\ 11\\)\\.</td>\\\n<td>10\\ kg/ha\\ sembrada\\ sola;\\ recomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ra (PROSEA 11).</td>\n<td>10 kg/ha sembrada sola; recomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-122",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-nigeria-oil-palm"
+   ],
+   "find": "\\ los\\ 8\\ meses\\ \\(PROSEA\\ 11\\)\\.</td>\\\n<td>10\\ kg/ha\\ sembrada\\ sola;\\ recomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": " los 8 meses (PROSEA 11).</td>\n<td>10 kg/ha sembrada sola; recomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-123",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-nigeria-oil-palm"
+   ],
+   "find": "recomendadas\\ por\\ Chemiseed\\ en\\ el\\ catálogo\\ 2026\\.\\ Estas\\ dosis",
+   "put": "recomendadas por Chemiseed. Estas dosis"
+  },
+  {
+   "id": "c37-p-124",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-latin-america-oil-palm"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-125",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-colombia-oil-palm"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-126",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-central-america-oil-palm"
+   ],
+   "find": "n\\ hoyos;\\ recomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "n hoyos; recomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-127",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-central-america-oil-palm"
+   ],
+   "find": ">\\\n<td>5\\ kg/ha\\ sembrada\\ sola;\\ recomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": ">\n<td>5 kg/ha sembrada sola; recomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-128",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-central-america-oil-palm"
+   ],
+   "find": "\\ 4\\ a\\ 8\\ meses\\ \\(PROSEA\\ 11\\)\\.</td>\\\n<td>10\\ kg/ha\\ sembrada\\ sola;\\ recomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": " 4 a 8 meses (PROSEA 11).</td>\n<td>10 kg/ha sembrada sola; recomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-129",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-central-america-oil-palm"
+   ],
+   "find": "ra\\ \\(PROSEA\\ 11\\)\\.</td>\\\n<td>10\\ kg/ha\\ sembrada\\ sola;\\ recomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ra (PROSEA 11).</td>\n<td>10 kg/ha sembrada sola; recomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-130",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-central-america-oil-palm"
+   ],
+   "find": "\\ los\\ 8\\ meses\\ \\(PROSEA\\ 11\\)\\.</td>\\\n<td>10\\ kg/ha\\ sembrada\\ sola;\\ recomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": " los 8 meses (PROSEA 11).</td>\n<td>10 kg/ha sembrada sola; recomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-131",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-central-america-oil-palm"
+   ],
+   "find": "n\\ hoyos:\\ recomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "n hoyos: recomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-132",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-green-manure-brazil"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-133",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-thailand"
+   ],
+   "find": "5\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "5 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-134",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-thailand"
+   ],
+   "find": "da\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "da sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-135",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-vietnam"
+   ],
+   "find": "5\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "5 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-136",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-vietnam"
+   ],
+   "find": "\\)\\.\\ Dosis\\ de\\ siembra\\ recomendada\\ \\(sembrada\\ sola\\):\\ 10\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "). Dosis de siembra recomendada (sembrada sola): 10 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-137",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-vietnam"
+   ],
+   "find": "o\\.\\ Dosis\\ de\\ siembra\\ recomendada\\ \\(sembrada\\ sola\\):\\ 10\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "o. Dosis de siembra recomendada (sembrada sola): 10 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-138",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-vietnam"
+   ],
+   "find": "é\\.\\ Dosis\\ de\\ siembra\\ recomendada\\ \\(sembrada\\ sola\\):\\ 10\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "é. Dosis de siembra recomendada (sembrada sola): 10 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-139",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-india"
+   ],
+   "find": "da\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "da sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-140",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-india"
+   ],
+   "find": "0\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "0 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-141",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-png"
+   ],
+   "find": "a\\ la\\ CC;\\ recomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "a la CC; recomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-142",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-png"
+   ],
+   "find": "0\\ kg/ha,\\ recomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "0 kg/ha, recomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-143",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-africa"
+   ],
+   "find": "n\\ hoyos;\\ recomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "n hoyos; recomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-144",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-africa"
+   ],
+   "find": ">\\\n<td>5\\ kg/ha\\ sembrada\\ sola;\\ recomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": ">\n<td>5 kg/ha sembrada sola; recomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-145",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-africa"
+   ],
+   "find": "\\ 4\\ a\\ 8\\ meses\\ \\(PROSEA\\ 11\\)\\.</td>\\\n<td>10\\ kg/ha\\ sembrada\\ sola;\\ recomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": " 4 a 8 meses (PROSEA 11).</td>\n<td>10 kg/ha sembrada sola; recomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-146",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-africa"
+   ],
+   "find": "da\\ \\(PROSEA\\ 11\\)\\.</td>\\\n<td>10\\ kg/ha\\ sembrada\\ sola;\\ recomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "da (PROSEA 11).</td>\n<td>10 kg/ha sembrada sola; recomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-147",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-africa"
+   ],
+   "find": "\\ los\\ 8\\ meses\\ \\(PROSEA\\ 11\\)\\.</td>\\\n<td>10\\ kg/ha\\ sembrada\\ sola;\\ recomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": " los 8 meses (PROSEA 11).</td>\n<td>10 kg/ha sembrada sola; recomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-148",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-brunei"
+   ],
+   "find": "da\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "da sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-149",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-brunei"
+   ],
+   "find": "5\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "5 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-150",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-brunei"
+   ],
+   "find": "n\\ hoyos\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "n hoyos (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-151",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-brunei"
+   ],
+   "find": "r\\.\\ Dosis\\ de\\ siembra\\ recomendada\\ \\(sembrada\\ sola\\):\\ 10\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "r. Dosis de siembra recomendada (sembrada sola): 10 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-152",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-brunei"
+   ],
+   "find": "o\\.\\ Dosis\\ de\\ siembra\\ recomendada\\ \\(sembrada\\ sola\\):\\ 10\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "o. Dosis de siembra recomendada (sembrada sola): 10 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-153",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-cambodia"
+   ],
+   "find": "n\\ hoyos\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "n hoyos (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-154",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-cambodia"
+   ],
+   "find": "o\\.\\ Dosis\\ de\\ siembra\\ recomendada\\ \\(sembrada\\ sola\\):\\ 10\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "o. Dosis de siembra recomendada (sembrada sola): 10 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-155",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-cambodia"
+   ],
+   "find": "a\\.\\ Dosis\\ de\\ siembra\\ recomendada\\ \\(sembrada\\ sola\\):\\ 10\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "a. Dosis de siembra recomendada (sembrada sola): 10 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-156",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-laos"
+   ],
+   "find": "a\\ del\\ suelo\\.\\ Dosis\\ de\\ siembra\\ recomendada\\ \\(sembrada\\ sola\\):\\ 10\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "a del suelo. Dosis de siembra recomendada (sembrada sola): 10 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-157",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-laos"
+   ],
+   "find": "\\ del\\ caucho\\.\\ Dosis\\ de\\ siembra\\ recomendada\\ \\(sembrada\\ sola\\):\\ 10\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": " del caucho. Dosis de siembra recomendada (sembrada sola): 10 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-158",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-laos"
+   ],
+   "find": "s\\.\\ Dosis\\ de\\ siembra\\ recomendada\\ \\(sembrada\\ sola\\):\\ 10\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "s. Dosis de siembra recomendada (sembrada sola): 10 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-159",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-singapore"
+   ],
+   "find": "5\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "5 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-160",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-singapore"
+   ],
+   "find": "o\\.\\ Dosis\\ de\\ siembra\\ recomendada\\ \\(sembrada\\ sola\\):\\ 10\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "o. Dosis de siembra recomendada (sembrada sola): 10 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-161",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-singapore"
+   ],
+   "find": "n\\ hoyos\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "n hoyos (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-162",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-singapore"
+   ],
+   "find": "N\\.\\ Dosis\\ de\\ siembra\\ recomendada\\ \\(sembrada\\ sola\\):\\ 10\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "N. Dosis de siembra recomendada (sembrada sola): 10 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-163",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-taiwan"
+   ],
+   "find": "n\\ hoyos\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "n hoyos (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-164",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-taiwan"
+   ],
+   "find": "5\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "5 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-165",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-taiwan"
+   ],
+   "find": "0\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "0 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-166",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sri-lanka"
+   ],
+   "find": "n\\ hoyos\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "n hoyos (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-167",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sri-lanka"
+   ],
+   "find": "5\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "5 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-168",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sri-lanka"
+   ],
+   "find": "da\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "da sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-169",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-soil-glossary"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-170",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-soil-glossary"
+   ],
+   "find": "5\\ kg/ha,\\ recomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "5 kg/ha, recomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-171",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-soil-glossary"
+   ],
+   "find": "P\\.\\ Dosis\\ de\\ siembra\\ recomendada\\ \\(sembrada\\ sola\\):\\ 10\\ kg/ha,\\ recomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "P. Dosis de siembra recomendada (sembrada sola): 10 kg/ha, recomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-172",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-soil-glossary"
+   ],
+   "find": "l\\.\\ Dosis\\ de\\ siembra\\ recomendada\\ \\(sembrada\\ sola\\):\\ 10\\ kg/ha,\\ recomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "l. Dosis de siembra recomendada (sembrada sola): 10 kg/ha, recomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-173",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica"
+   ],
+   "find": "an\\ 10\\ kg/ha\\ sembrada\\ sola,\\ en\\ surcos\\ o\\ en\\ hoyos\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "an 10 kg/ha sembrada sola, en surcos o en hoyos (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-174",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica"
+   ],
+   "find": "nda\\ 1\\ kg/ha\\ sembrada\\ sola,\\ en\\ surcos\\ o\\ en\\ hoyos\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "nda 1 kg/ha sembrada sola, en surcos o en hoyos (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-175",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica"
+   ],
+   "find": "da\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "da sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-176",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-ecuador-oil-palm"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed"
+  },
+  {
+   "id": "c37-c-177",
+   "locale": "es",
+   "types": [
+    "collection"
+   ],
+   "handles": [
+    "cover-crop-seeds"
+   ],
+   "find": ":\"Dosis\\ de\\ siembra\\ recomendadas,\\ cada\\ una\\ para\\ la\\ especie\\ sembrada\\ sola,\\ en\\ surcos\\ o\\ en\\ hoyos:\\ PJ\\ 10\\ kg/ha,\\ CM\\ 10\\ kg/ha,\\ CP\\ 10\\ kg/ha,\\ CC\\ 5\\ kg/ha\\ y\\ MB\\ 1\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": ":\"Dosis de siembra recomendadas, cada una para la especie sembrada sola, en surcos o en hoyos: PJ 10 kg/ha, CM 10 kg/ha, CP 10 kg/ha, CC 5 kg/ha y MB 1 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-c-178",
+   "locale": "es",
+   "types": [
+    "collection"
+   ],
+   "handles": [
+    "cover-crop-seeds"
+   ],
+   "find": "\">Dosis\\ de\\ siembra\\ recomendadas,\\ cada\\ una\\ para\\ la\\ especie\\ sembrada\\ sola,\\ en\\ surcos\\ o\\ en\\ hoyos:\\ PJ\\ 10\\ kg/ha,\\ CM\\ 10\\ kg/ha,\\ CP\\ 10\\ kg/ha,\\ CC\\ 5\\ kg/ha\\ y\\ MB\\ 1\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "\">Dosis de siembra recomendadas, cada una para la especie sembrada sola, en surcos o en hoyos: PJ 10 kg/ha, CM 10 kg/ha, CP 10 kg/ha, CC 5 kg/ha y MB 1 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-a-179",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-which-cover-crop-suits-your-estate"
+   ],
+   "find": "la:\\ 1\\ kg/ha\\ sembrada\\ sola,\\ en\\ surcos\\ o\\ en\\ hoyos\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "la: 1 kg/ha sembrada sola, en surcos o en hoyos (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-a-180",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-which-cover-crop-suits-your-estate"
+   ],
+   "find": "a:\\ 10\\ kg/ha\\ sembrada\\ sola,\\ en\\ surcos\\ o\\ en\\ hoyos\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "a: 10 kg/ha sembrada sola, en surcos o en hoyos (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-a-181",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-calculate-cover-crop-seed-rates-for-your-plantation"
+   ],
+   "find": "da\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "da sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-a-182",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-calculate-cover-crop-seed-rates-for-your-plantation"
+   ],
+   "find": "mendada\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "mendada (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-a-183",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-calculate-cover-crop-seed-rates-for-your-plantation"
+   ],
+   "find": "ecomendadas\\ por\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ecomendadas por Chemiseed"
+  },
+  {
+   "id": "c37-a-184",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cm-erosion-control-for-young-oil-palm-blocks"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-a-185",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-a-186",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "\\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026;\\ la\\ cantidad",
+   "put": "(recomendación de Chemiseed; la cantidad"
+  },
+  {
+   "id": "c37-a-187",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-replanting-soil-biology"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-a-188",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-a-189",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "omendaciones\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "omendaciones de Chemiseed"
+  },
+  {
+   "id": "c37-a-190",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": ">\\\n<td>5\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": ">\n<td>5 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-a-191",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "scens</td>\\\n<td>10\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "scens</td>\n<td>10 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-a-192",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "oides</td>\\\n<td>10\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "oides</td>\n<td>10 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-a-193",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "anica</td>\\\n<td>10\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "anica</td>\n<td>10 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-a-194",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": ">\\\n<td>1\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": ">\n<td>1 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-a-195",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "endan\\ 5\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "endan 5 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-a-196",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "verificada</li>\\\n\\ \\ <li>Dosis\\ de\\ siembra:\\ se\\ recomiendan\\ 10\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "verificada</li>\n  <li>Dosis de siembra: se recomiendan 10 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-a-197",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "\\ 12\\ semanas\\ \\(Tropical\\ Forages\\)</li>\\\n\\ \\ <li>Dosis\\ de\\ siembra:\\ se\\ recomiendan\\ 10\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": " 12 semanas (Tropical Forages)</li>\n  <li>Dosis de siembra: se recomiendan 10 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-a-198",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "dales\\ puros\\ \\(Tropical\\ Forages\\)</li>\\\n\\ \\ <li>Dosis\\ de\\ siembra:\\ se\\ recomiendan\\ 10\\ kg/ha\\ sembrada\\ sola\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "dales puros (Tropical Forages)</li>\n  <li>Dosis de siembra: se recomiendan 10 kg/ha sembrada sola (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-a-199",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "n\\ hoyos\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "n hoyos (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-a-200",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-a-201",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-a-202",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-a-203",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-a-204",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-shade-tolerant-cover-crop-malaysia-oil-palm-canopy"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-a-205",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed"
+  },
+  {
+   "id": "c37-a-206",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-vs-mucunoides"
+   ],
+   "find": "Chemiseed\\ Sdn\\.\\ Bhd\\.\\ \\(2026\\)\\.\\ Catálogo\\ de\\ productos\\ 2026:\\ dosis\\ de\\ siembra\\ recomendadas",
+   "put": "Chemiseed Sdn. Bhd. (2026). Dosis de siembra recomendadas"
+  },
+  {
+   "id": "c37-a-207",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-vs-mucunoides"
+   ],
+   "find": "5\\ kg/ha\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "5 kg/ha (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-a-208",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-vs-mucunoides"
+   ],
+   "find": "unoides\\ \\(recomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "unoides (recomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-a-209",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-mix-design-oil-palm"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-a-210",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "replant-year-cover-crop-establishment-calendar"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-211",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cm"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-212",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed\\ \\(catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed"
+  },
+  {
+   "id": "c37-p-213",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed)"
+  },
+  {
+   "id": "c37-p-214",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cc"
+   ],
+   "find": "ecomendación\\ de\\ Chemiseed,\\ catálogo\\ 2026\\)",
+   "put": "ecomendación de Chemiseed)"
+  },
+  {
+   "id": "n37-left-es",
+   "locale": "es",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ],
    "find": "(?i)cat[aá]logo[^<.]{0,40}2026|2026[^<.]{0,25}cat[aá]logo",
-   "note": true
-  },
-  {
-   "id": "n37-fr",
-   "locale": "fr",
-   "types": ["page", "article", "product", "collection", "metafield"],
-   "find": "(?i)catalogue[^<.]{0,40}2026|2026[^<.]{0,25}catalogue",
-   "note": true
-  },
-  {
-   "id": "n37-pt",
-   "locale": "pt-BR",
-   "types": ["page", "article", "product", "collection", "metafield"],
-   "find": "(?i)cat[aá]logo[^<.]{0,40}2026|2026[^<.]{0,25}cat[aá]logo",
-   "note": true
-  },
-  {
-   "id": "n37-th",
-   "locale": "th",
-   "types": ["page", "article", "product", "collection", "metafield"],
-   "find": "แคตตาล็อก[^<]{0,40}2026|2026[^<]{0,25}แคตตาล็อก",
    "note": true
   }
  ]
