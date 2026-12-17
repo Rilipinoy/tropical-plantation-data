@@ -1,0 +1,1722 @@
+{
+ "check": [],
+ "errors": [],
+ "left_after": [
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "list = document.getElementById('csc-list'), cta = document.getElementById('csc-cta'), inte"
+   ],
+   "n": 1,
+   "near": "tById('csc-results'), summary = document.getElementById('csc-summary'),\n        list = document.getElementById('csc-list'), cta = document.getElementById('csc-cta'), interacted = false;\n    try { (window.dataLayer = window.dataLayer || []).push({event: 'tool_view',",
+   "note": false,
+   "rule": "csc-view-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "      fireGA4('climate_check_result', {tool:'standalone', region:region, elevation:elev, t"
+   ],
+   "n": 1,
+   "near": "rollIntoView) { results.scrollIntoView({behavior:'smooth', block:'nearest'}); }\n      fireGA4('climate_check_result', {tool:'standalone', region:region, elevation:elev, top:rows[0].sp, top_rating:rows[0].r});\n      try { (window.dataLayer = window.dataLayer || []).push({event: 'tool_calc",
+   "note": false,
+   "rule": "csc-calc-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "list = document.getElementById('csc-list'), cta = document.getElementById('csc-cta'), inte"
+   ],
+   "n": 1,
+   "near": "tById('csc-results'), summary = document.getElementById('csc-summary'),\n        list = document.getElementById('csc-list'), cta = document.getElementById('csc-cta'), interacted = false;\n    try { (window.dataLayer = window.dataLayer || []).push({event: 'tool_view',",
+   "note": false,
+   "rule": "csc-view-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "      fireGA4('climate_check_result', {tool:'standalone', region:region, elevation:elev, t"
+   ],
+   "n": 1,
+   "near": "rollIntoView) { results.scrollIntoView({behavior:'smooth', block:'nearest'}); }\n      fireGA4('climate_check_result', {tool:'standalone', region:region, elevation:elev, top:rows[0].sp, top_rating:rows[0].r});\n      try { (window.dataLayer = window.dataLayer || []).push({event: 'tool_calc",
+   "note": false,
+   "rule": "csc-calc-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "list = document.getElementById('csc-list'), cta = document.getElementById('csc-cta'), inte"
+   ],
+   "n": 1,
+   "near": "tById('csc-results'), summary = document.getElementById('csc-summary'),\n        list = document.getElementById('csc-list'), cta = document.getElementById('csc-cta'), interacted = false;\n    try { (window.dataLayer = window.dataLayer || []).push({event: 'tool_view',",
+   "note": false,
+   "rule": "csc-view-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "      fireGA4('climate_check_result', {tool:'standalone', region:region, elevation:elev, t"
+   ],
+   "n": 1,
+   "near": "rollIntoView) { results.scrollIntoView({behavior:'smooth', block:'nearest'}); }\n      fireGA4('climate_check_result', {tool:'standalone', region:region, elevation:elev, top:rows[0].sp, top_rating:rows[0].r});\n      try { (window.dataLayer = window.dataLayer || []).push({event: 'tool_calc",
+   "note": false,
+   "rule": "csc-calc-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "list = document.getElementById('csc-list'), cta = document.getElementById('csc-cta'), inte"
+   ],
+   "n": 1,
+   "near": "tById('csc-results'), summary = document.getElementById('csc-summary'),\n        list = document.getElementById('csc-list'), cta = document.getElementById('csc-cta'), interacted = false;\n    try { (window.dataLayer = window.dataLayer || []).push({event: 'tool_view',",
+   "note": false,
+   "rule": "csc-view-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "      fireGA4('climate_check_result', {tool:'standalone', region:region, elevation:elev, t"
+   ],
+   "n": 1,
+   "near": "rollIntoView) { results.scrollIntoView({behavior:'smooth', block:'nearest'}); }\n      fireGA4('climate_check_result', {tool:'standalone', region:region, elevation:elev, top:rows[0].sp, top_rating:rows[0].r});\n      try { (window.dataLayer = window.dataLayer || []).push({event: 'tool_calc",
+   "note": false,
+   "rule": "csc-calc-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "website_url:1,"
+   ],
+   "n": 1,
+   "near": "e']; if(br) L.push('Segment: '+(map[br]||br));\n    var skip={form_type:1,utf8:1,website_url:1,'contact[hp_url]':1,ibi_branch:1}; skip['contact[note]']=1; skip['contact[tags]'",
+   "note": false,
+   "rule": "ibi-skip-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "website_url:1,"
+   ],
+   "n": 1,
+   "near": "e']; if(br) L.push('Segment: '+(map[br]||br));\n    var skip={form_type:1,utf8:1,website_url:1,'contact[hp_url]':1,ibi_branch:1}; skip['contact[note]']=1; skip['contact[tags]'",
+   "note": false,
+   "rule": "ibi-skip-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "website_url:1,"
+   ],
+   "n": 1,
+   "near": "e']; if(br) L.push('Segment: '+(map[br]||br));\n    var skip={form_type:1,utf8:1,website_url:1,'contact[hp_url]':1,ibi_branch:1}; skip['contact[note]']=1; skip['contact[tags]'",
+   "note": false,
+   "rule": "ibi-skip-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "website_url:1,"
+   ],
+   "n": 1,
+   "near": "e']; if(br) L.push('Segment: '+(map[br]||br));\n    var skip={form_type:1,utf8:1,website_url:1,'contact[hp_url]':1,ibi_branch:1}; skip['contact[note]']=1; skip['contact[tags]'",
+   "note": false,
+   "rule": "ibi-skip-id",
+   "type": "page"
+  }
+ ],
+ "mode": "applied",
+ "outdated": [],
+ "patch": "kz-021-audit-forms-tools-about",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "ta.value = msg + MARK + lines.join('\\n');"
+   ],
+   "n": 1,
+   "near": "(rows[i][0] + ': ' + (rows[i][1] === '' ? '(not given)' : rows[i][1])); }\n      ta.value = msg + MARK + lines.join('\\n');\n    });\n  });\n})();\n</script>\n\n<script type=\"application/ld+json\">\n{\"@context\":",
+   "note": false,
+   "rule": "contact-nomark-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "name=\"contact[website]\""
+   ],
+   "n": 1,
+   "near": "\"kzc-website\">Leave this field empty</label><input type=\"text\" id=\"kzc-website\" name=\"contact[website]\" tabindex=\"-1\" autocomplete=\"off\">\n</div>\n<div class=\"kzc-row\">\n<div class=\"kzc-",
+   "note": false,
+   "rule": "contact-trap-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "kzc-website"
+   ],
+   "n": 3,
+   "near": "ontact-page-quote-request\">\n<div class=\"kzc-hp\" aria-hidden=\"true\">\n<label for=\"kzc-website\">Leave this field empty</label><input type=\"text\" id=\"kzc-website\" name=\"contac",
+   "note": false,
+   "rule": "contact-trapid-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "ta.value = msg + MARK + lines.join('\\n');"
+   ],
+   "n": 1,
+   "near": "(rows[i][0] + ': ' + (rows[i][1] === '' ? '(not given)' : rows[i][1])); }\n      ta.value = msg + MARK + lines.join('\\n');\n    });\n  });\n})();\n</script>\n\n<script type=\"application/ld+json\">\n{\"@context\":",
+   "note": false,
+   "rule": "contact-nomark-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "name=\"contact[website]\""
+   ],
+   "n": 1,
+   "near": "te\">Iwanang blangko ang field na ito</label><input type=\"text\" id=\"kzc-website\" name=\"contact[website]\" tabindex=\"-1\" autocomplete=\"off\">\n</div>\n<div class=\"kzc-row\">\n<div class=\"kzc-",
+   "note": false,
+   "rule": "contact-trap-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "kzc-website"
+   ],
+   "n": 3,
+   "near": "ontact-page-quote-request\">\n<div class=\"kzc-hp\" aria-hidden=\"true\">\n<label for=\"kzc-website\">Iwanang blangko ang field na ito</label><input type=\"text\" id=\"kzc-website\" na",
+   "note": false,
+   "rule": "contact-trapid-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ta.value = msg + MARK + lines.join('\\n');"
+   ],
+   "n": 1,
+   "near": "(rows[i][0] + ': ' + (rows[i][1] === '' ? '(not given)' : rows[i][1])); }\n      ta.value = msg + MARK + lines.join('\\n');\n    });\n  });\n})();\n</script>\n\n<script type=\"application/ld+json\">\n{\"@context\":",
+   "note": false,
+   "rule": "contact-nomark-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "name=\"contact[website]\""
+   ],
+   "n": 1,
+   "near": "=\"kzc-website\">Deje este campo vacío</label><input type=\"text\" id=\"kzc-website\" name=\"contact[website]\" tabindex=\"-1\" autocomplete=\"off\">\n</div>\n<div class=\"kzc-row\">\n<div class=\"kzc-",
+   "note": false,
+   "rule": "contact-trap-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "kzc-website"
+   ],
+   "n": 3,
+   "near": "ontact-page-quote-request\">\n<div class=\"kzc-hp\" aria-hidden=\"true\">\n<label for=\"kzc-website\">Deje este campo vacío</label><input type=\"text\" id=\"kzc-website\" name=\"contact",
+   "note": false,
+   "rule": "contact-trapid-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "ta.value = msg + MARK + lines.join('\\n');"
+   ],
+   "n": 1,
+   "near": "(rows[i][0] + ': ' + (rows[i][1] === '' ? '(not given)' : rows[i][1])); }\n      ta.value = msg + MARK + lines.join('\\n');\n    });\n  });\n})();\n</script>\n\n<script type=\"application/ld+json\">\n{\"@context\":",
+   "note": false,
+   "rule": "contact-nomark-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "name=\"contact[website]\""
+   ],
+   "n": 1,
+   "near": "zc-website\">Biarkan kolom ini kosong</label><input type=\"text\" id=\"kzc-website\" name=\"contact[website]\" tabindex=\"-1\" autocomplete=\"off\">\n</div>\n<div class=\"kzc-row\">\n<div class=\"kzc-",
+   "note": false,
+   "rule": "contact-trap-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "kzc-website"
+   ],
+   "n": 3,
+   "near": "ontact-page-quote-request\">\n<div class=\"kzc-hp\" aria-hidden=\"true\">\n<label for=\"kzc-website\">Biarkan kolom ini kosong</label><input type=\"text\" id=\"kzc-website\" name=\"cont",
+   "note": false,
+   "rule": "contact-trapid-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<div class=\"ksab-fact\">\n<h4>Coverage</h4>",
+    "<div class=\"ksab-fact\">\n<h4>Founded</h4>",
+    "<div class=\"ksab-fact\">\n<h4>Headquarters</h4>",
+    "<div class=\"ksab-fact\">\n<h4>Philippines</h4>",
+    "<div class=\"ksab-fact\">\n<h4>Sister company</h4>",
+    "<div class=\"ksab-fact\">\n<h4>WhatsApp</h4>"
+   ],
+   "n": 6,
+   "near": "-seeds\">Browse cover crop seeds</a>\n  </div>\n</div>\n\n<div class=\"ksab-facts\">\n  <div class=\"ksab-fact\">\n<h4>Founded</h4>\n<p>25 April 2002</p>\n</div>\n  <div class=\"ksab-fact\">\n<h4>Headquarters</h4>\n<p>",
+   "note": false,
+   "rule": "about-facts-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<h4>"
+   ],
+   "n": 14,
+   "near": "and plantation tools.</p>\n<div class=\"ksab-grid\">\n  <div class=\"ksab-card\">\n    <h4>Tropical cover crop seeds</h4>\n    <p>Five leguminous species for oil palm, rubb",
+   "note": false,
+   "rule": "about-h4open-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "</h4>"
+   ],
+   "n": 14,
+   "near": "v class=\"ksab-grid\">\n  <div class=\"ksab-card\">\n    <h3>Tropical cover crop seeds</h4>\n    <p>Five leguminous species for oil palm, rubber, coconut and cacao: Mucuna ",
+   "note": false,
+   "rule": "about-h4close-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ".ksab-fact h4{margin:0 0 4px;color:var(--g);font-size:.8em;letter-spacing:.08em;text-trans"
+   ],
+   "n": 1,
+   "near": "ar(--line);border-top:3px solid var(--am);border-radius:12px;padding:18px 20px}\n.ksab-fact h4{margin:0 0 4px;color:var(--g);font-size:.8em;letter-spacing:.08em;text-transform:uppercase}\n.ksab-fact p{margin:0;font-size:1em}\n.ksab h2{color:var(--gd);font-size:1.5em;m",
+   "note": false,
+   "rule": "about-css-fact-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ".ksab-card h4{"
+   ],
+   "n": 1,
+   "near": "round:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}\n.ksab-card h4{color:var(--g);margin:0 0 8px;font-size:1.1em}\n.ksab-card p{margin:0 0 12px;colo",
+   "note": false,
+   "rule": "about-css-card-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ".ksab-why h4{"
+   ],
+   "n": 1,
+   "near": "at(auto-fit,minmax(min(100%,240px),1fr));gap:16px}\n.ksab-why div{padding:4px 0}\n.ksab-why h4{color:var(--g);margin:0 0 4px;font-size:1.02em}\n.ksab-why p{margin:0;color:var(-",
+   "note": false,
+   "rule": "about-css-why-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<div class=\"ksab-fact\">\n<h4>Headquarters</h4>",
+    "<div class=\"ksab-fact\">\n<h4>Itinatag</h4>",
+    "<div class=\"ksab-fact\">\n<h4>Kapatid na kumpanya</h4>",
+    "<div class=\"ksab-fact\">\n<h4>Pilipinas</h4>",
+    "<div class=\"ksab-fact\">\n<h4>Saklaw</h4>",
+    "<div class=\"ksab-fact\">\n<h4>WhatsApp</h4>"
+   ],
+   "n": 6,
+   "near": "Tingnan ang binhi ng cover crop</a>\n  </div>\n</div>\n\n<div class=\"ksab-facts\">\n  <div class=\"ksab-fact\">\n<h4>Itinatag</h4>\n<p>25 Abril 2002</p>\n</div>\n  <div class=\"ksab-fact\">\n<h4>Headquarters</h4>\n<p>",
+   "note": false,
+   "rule": "about-facts-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<h4>"
+   ],
+   "n": 14,
+   "near": "amitan sa plantasyon.</p>\n<div class=\"ksab-grid\">\n  <div class=\"ksab-card\">\n    <h4>Binhi ng tropical cover crop</h4>\n    <p>Limang leguminous species para sa oil p",
+   "note": false,
+   "rule": "about-h4open-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "</h4>"
+   ],
+   "n": 14,
+   "near": "lass=\"ksab-grid\">\n  <div class=\"ksab-card\">\n    <h3>Binhi ng tropical cover crop</h4>\n    <p>Limang leguminous species para sa oil palm, goma, niyog at cacao: Mucuna",
+   "note": false,
+   "rule": "about-h4close-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    ".ksab-fact h4{margin:0 0 4px;color:var(--g);font-size:.8em;letter-spacing:.08em;text-trans"
+   ],
+   "n": 1,
+   "near": "ar(--line);border-top:3px solid var(--am);border-radius:12px;padding:18px 20px}\n.ksab-fact h4{margin:0 0 4px;color:var(--g);font-size:.8em;letter-spacing:.08em;text-transform:uppercase}\n.ksab-fact p{margin:0;font-size:1em}\n.ksab h2{color:var(--gd);font-size:1.5em;m",
+   "note": false,
+   "rule": "about-css-fact-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    ".ksab-card h4{"
+   ],
+   "n": 1,
+   "near": "round:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}\n.ksab-card h4{color:var(--g);margin:0 0 8px;font-size:1.1em}\n.ksab-card p{margin:0 0 12px;colo",
+   "note": false,
+   "rule": "about-css-card-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    ".ksab-why h4{"
+   ],
+   "n": 1,
+   "near": "at(auto-fit,minmax(min(100%,240px),1fr));gap:16px}\n.ksab-why div{padding:4px 0}\n.ksab-why h4{color:var(--g);margin:0 0 4px;font-size:1.02em}\n.ksab-why p{margin:0;color:var(-",
+   "note": false,
+   "rule": "about-css-why-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<div class=\"ksab-fact\">\n<h4>Alcance</h4>",
+    "<div class=\"ksab-fact\">\n<h4>Empresa hermana</h4>",
+    "<div class=\"ksab-fact\">\n<h4>Filipinas</h4>",
+    "<div class=\"ksab-fact\">\n<h4>Fundación</h4>",
+    "<div class=\"ksab-fact\">\n<h4>Sede</h4>",
+    "<div class=\"ksab-fact\">\n<h4>WhatsApp</h4>"
+   ],
+   "n": 6,
+   "near": "millas de cultivos de cobertura</a>\n  </div>\n</div>\n\n<div class=\"ksab-facts\">\n  <div class=\"ksab-fact\">\n<h4>Fundación</h4>\n<p>25 de abril de 2002</p>\n</div>\n  <div class=\"ksab-fact\">\n<h4>Sede</h4>\n<p>Ci",
+   "note": false,
+   "rule": "about-facts-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<h4>"
+   ],
+   "n": 14,
+   "near": "ientas de plantación.</p>\n<div class=\"ksab-grid\">\n  <div class=\"ksab-card\">\n    <h4>Semillas de cultivos de cobertura tropicales</h4>\n    <p>Cinco especies de legum",
+   "note": false,
+   "rule": "about-h4open-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "</h4>"
+   ],
+   "n": 14,
+   "near": ">\n  <div class=\"ksab-card\">\n    <h3>Semillas de cultivos de cobertura tropicales</h4>\n    <p>Cinco especies de leguminosas para palma de aceite, caucho, cocotero y c",
+   "note": false,
+   "rule": "about-h4close-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ".ksab-fact h4{margin:0 0 4px;color:var(--g);font-size:.8em;letter-spacing:.08em;text-trans"
+   ],
+   "n": 1,
+   "near": "ar(--line);border-top:3px solid var(--am);border-radius:12px;padding:18px 20px}\n.ksab-fact h4{margin:0 0 4px;color:var(--g);font-size:.8em;letter-spacing:.08em;text-transform:uppercase}\n.ksab-fact p{margin:0;font-size:1em}\n.ksab h2{color:var(--gd);font-size:1.5em;m",
+   "note": false,
+   "rule": "about-css-fact-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ".ksab-card h4{"
+   ],
+   "n": 1,
+   "near": "round:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}\n.ksab-card h4{color:var(--g);margin:0 0 8px;font-size:1.1em}\n.ksab-card p{margin:0 0 12px;colo",
+   "note": false,
+   "rule": "about-css-card-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ".ksab-why h4{"
+   ],
+   "n": 1,
+   "near": "at(auto-fit,minmax(min(100%,240px),1fr));gap:16px}\n.ksab-why div{padding:4px 0}\n.ksab-why h4{color:var(--g);margin:0 0 4px;font-size:1.02em}\n.ksab-why p{margin:0;color:var(-",
+   "note": false,
+   "rule": "about-css-why-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<div class=\"ksab-fact\">\n<h4>Didirikan</h4>",
+    "<div class=\"ksab-fact\">\n<h4>Filipina</h4>",
+    "<div class=\"ksab-fact\">\n<h4>Jangkauan</h4>",
+    "<div class=\"ksab-fact\">\n<h4>Kantor pusat</h4>",
+    "<div class=\"ksab-fact\">\n<h4>Perusahaan saudara</h4>",
+    "<div class=\"ksab-fact\">\n<h4>WhatsApp</h4>"
+   ],
+   "n": 6,
+   "near": "hat benih tanaman penutup tanah</a>\n  </div>\n</div>\n\n<div class=\"ksab-facts\">\n  <div class=\"ksab-fact\">\n<h4>Didirikan</h4>\n<p>25 April 2002</p>\n</div>\n  <div class=\"ksab-fact\">\n<h4>Kantor pusat</h4>\n<p>",
+   "note": false,
+   "rule": "about-facts-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<h4>"
+   ],
+   "n": 14,
+   "near": "peralatan perkebunan.</p>\n<div class=\"ksab-grid\">\n  <div class=\"ksab-card\">\n    <h4>Benih tanaman penutup tanah tropis</h4>\n    <p>Lima spesies kacangan untuk kelap",
+   "note": false,
+   "rule": "about-h4open-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "</h4>"
+   ],
+   "n": 14,
+   "near": "ksab-grid\">\n  <div class=\"ksab-card\">\n    <h3>Benih tanaman penutup tanah tropis</h4>\n    <p>Lima spesies kacangan untuk kelapa sawit, karet, kelapa, dan kakao: Mucu",
+   "note": false,
+   "rule": "about-h4close-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ".ksab-fact h4{margin:0 0 4px;color:var(--g);font-size:.8em;letter-spacing:.08em;text-trans"
+   ],
+   "n": 1,
+   "near": "ar(--line);border-top:3px solid var(--am);border-radius:12px;padding:18px 20px}\n.ksab-fact h4{margin:0 0 4px;color:var(--g);font-size:.8em;letter-spacing:.08em;text-transform:uppercase}\n.ksab-fact p{margin:0;font-size:1em}\n.ksab h2{color:var(--gd);font-size:1.5em;m",
+   "note": false,
+   "rule": "about-css-fact-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ".ksab-card h4{"
+   ],
+   "n": 1,
+   "near": "round:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}\n.ksab-card h4{color:var(--g);margin:0 0 8px;font-size:1.1em}\n.ksab-card p{margin:0 0 12px;colo",
+   "note": false,
+   "rule": "about-css-card-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ".ksab-why h4{"
+   ],
+   "n": 1,
+   "near": "at(auto-fit,minmax(min(100%,240px),1fr));gap:16px}\n.ksab-why div{padding:4px 0}\n.ksab-why h4{color:var(--g);margin:0 0 4px;font-size:1.02em}\n.ksab-why p{margin:0;color:var(-",
+   "note": false,
+   "rule": "about-css-why-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "name=\"website_url\""
+   ],
+   "n": 1,
+   "near": "-hidden=\"true\">\n<label for=\"kzq-f12\">Leave this empty</label><input type=\"text\" name=\"website_url\" tabindex=\"-1\" autocomplete=\"off\" id=\"kzq-f12\">\n</div>\n<div style=\"display:flex;",
+   "note": false,
+   "rule": "consultation-request-trap-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "name=\"website_url\""
+   ],
+   "n": 1,
+   "near": "true\">\n<label for=\"kzq-f12\">Iwanan itong walang laman</label><input type=\"text\" name=\"website_url\" tabindex=\"-1\" autocomplete=\"off\" id=\"kzq-f12\">\n</div>\n<div style=\"display:flex;",
+   "note": false,
+   "rule": "consultation-request-trap-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "name=\"website_url\""
+   ],
+   "n": 1,
+   "near": "en=\"true\">\n<label for=\"kzq-f12\">Deje este campo vacío</label><input type=\"text\" name=\"website_url\" tabindex=\"-1\" autocomplete=\"off\" id=\"kzq-f12\">\n</div>\n<div style=\"display:flex;",
+   "note": false,
+   "rule": "consultation-request-trap-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "name=\"website_url\""
+   ],
+   "n": 1,
+   "near": "ia-hidden=\"true\">\n<label for=\"kzq-f12\">Biarkan kosong</label><input type=\"text\" name=\"website_url\" tabindex=\"-1\" autocomplete=\"off\" id=\"kzq-f12\">\n</div>\n<div style=\"display:flex;",
+   "note": false,
+   "rule": "consultation-request-trap-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-application",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "name=\"website_url\""
+   ],
+   "n": 1,
+   "near": "-hidden=\"true\">\n<label for=\"kzd-f12\">Leave this empty</label><input type=\"text\" name=\"website_url\" tabindex=\"-1\" autocomplete=\"off\" id=\"kzd-f12\">\n</div>\n<div style=\"display:flex;",
+   "note": false,
+   "rule": "distributor-application-trap-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-application",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "name=\"website_url\""
+   ],
+   "n": 1,
+   "near": "\"true\">\n<label for=\"kzd-f12\">Iwanang walang laman ito</label><input type=\"text\" name=\"website_url\" tabindex=\"-1\" autocomplete=\"off\" id=\"kzd-f12\">\n</div>\n<div style=\"display:flex;",
+   "note": false,
+   "rule": "distributor-application-trap-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-application",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "name=\"website_url\""
+   ],
+   "n": 1,
+   "near": "en=\"true\">\n<label for=\"kzd-f12\">Deje este campo vacío</label><input type=\"text\" name=\"website_url\" tabindex=\"-1\" autocomplete=\"off\" id=\"kzd-f12\">\n</div>\n<div style=\"display:flex;",
+   "note": false,
+   "rule": "distributor-application-trap-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-application",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "name=\"website_url\""
+   ],
+   "n": 1,
+   "near": "ia-hidden=\"true\">\n<label for=\"kzd-f12\">Biarkan kosong</label><input type=\"text\" name=\"website_url\" tabindex=\"-1\" autocomplete=\"off\" id=\"kzd-f12\">\n</div>\n<div style=\"display:flex;",
+   "note": false,
+   "rule": "distributor-application-trap-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "sample-request",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "name=\"website_url\""
+   ],
+   "n": 1,
+   "near": "-hidden=\"true\">\n<label for=\"kzs-f11\">Leave this empty</label><input type=\"text\" name=\"website_url\" tabindex=\"-1\" autocomplete=\"off\" id=\"kzs-f11\">\n</div>\n<div style=\"display:flex;",
+   "note": false,
+   "rule": "sample-request-trap-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "sample-request",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "name=\"website_url\""
+   ],
+   "n": 1,
+   "near": "dden=\"true\">\n<label for=\"kzs-f11\">Iwanang blangko ito</label><input type=\"text\" name=\"website_url\" tabindex=\"-1\" autocomplete=\"off\" id=\"kzs-f11\">\n</div>\n<div style=\"display:flex;",
+   "note": false,
+   "rule": "sample-request-trap-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "sample-request",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "name=\"website_url\""
+   ],
+   "n": 1,
+   "near": "en=\"true\">\n<label for=\"kzs-f11\">Deje este campo vacío</label><input type=\"text\" name=\"website_url\" tabindex=\"-1\" autocomplete=\"off\" id=\"kzs-f11\">\n</div>\n<div style=\"display:flex;",
+   "note": false,
+   "rule": "sample-request-trap-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "sample-request",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "name=\"website_url\""
+   ],
+   "n": 1,
+   "near": "ia-hidden=\"true\">\n<label for=\"kzs-f11\">Biarkan kosong</label><input type=\"text\" name=\"website_url\" tabindex=\"-1\" autocomplete=\"off\" id=\"kzs-f11\">\n</div>\n<div style=\"display:flex;",
+   "note": false,
+   "rule": "sample-request-trap-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "bulk-order",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "name=\"website_url\""
+   ],
+   "n": 1,
+   "near": "-hidden=\"true\">\n<label for=\"kzb-f13\">Leave this empty</label><input type=\"text\" name=\"website_url\" tabindex=\"-1\" autocomplete=\"off\" id=\"kzb-f13\">\n</div>\n<div style=\"display:flex;",
+   "note": false,
+   "rule": "bulk-order-trap-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "bulk-order",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "name=\"website_url\""
+   ],
+   "n": 1,
+   "near": "\"true\">\n<label for=\"kzb-f13\">Iwanang walang laman ito</label><input type=\"text\" name=\"website_url\" tabindex=\"-1\" autocomplete=\"off\" id=\"kzb-f13\">\n</div>\n<div style=\"display:flex;",
+   "note": false,
+   "rule": "bulk-order-trap-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "bulk-order",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "name=\"website_url\""
+   ],
+   "n": 1,
+   "near": "en=\"true\">\n<label for=\"kzb-f13\">Deje este campo vacío</label><input type=\"text\" name=\"website_url\" tabindex=\"-1\" autocomplete=\"off\" id=\"kzb-f13\">\n</div>\n<div style=\"display:flex;",
+   "note": false,
+   "rule": "bulk-order-trap-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "bulk-order",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "name=\"website_url\""
+   ],
+   "n": 1,
+   "near": "ia-hidden=\"true\">\n<label for=\"kzb-f13\">Biarkan kosong</label><input type=\"text\" name=\"website_url\" tabindex=\"-1\" autocomplete=\"off\" id=\"kzb-f13\">\n</div>\n<div style=\"display:flex;",
+   "note": false,
+   "rule": "bulk-order-trap-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "nf(state.amount)"
+   ],
+   "n": 6,
+   "near": ",rangeEl.textContent=\"Range \"+fmtMass(o.lowKg)+\" to \"+fmtMass(o.highKg)+\" for \"+nf(state.amount)+\" L of spray\",methodEl.innerHTML=\"<strong>Method:</strong> \"+o.methodText+\". Ab",
+   "note": false,
+   "rule": "sbe-area-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "nf(state.amount)"
+   ],
+   "n": 6,
+   "near": "ontent=\"Saklaw na \"+fmtMass(o.lowKg)+\" hanggang \"+fmtMass(o.highKg)+\" para sa \"+nf(state.amount)+\" L ng spray\",methodEl.innerHTML=\"<strong>Pamamaraan:</strong> \"+o.methodText+\"",
+   "note": false,
+   "rule": "sbe-area-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "nf(state.amount)"
+   ],
+   "n": 6,
+   "near": "ngeEl.textContent=\"Rango de \"+fmtMass(o.lowKg)+\" a \"+fmtMass(o.highKg)+\" para \"+nf(state.amount)+\" L de aspersión\",methodEl.innerHTML=\"<strong>Método:</strong> \"+o.methodText+\"",
+   "note": false,
+   "rule": "sbe-area-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "nf(state.amount)"
+   ],
+   "n": 6,
+   "near": ".textContent=\"Rentang \"+fmtMass(o.lowKg)+\" hingga \"+fmtMass(o.highKg)+\" untuk \"+nf(state.amount)+\" L larutan semprot\",methodEl.innerHTML=\"<strong>Cara aplikasi:</strong> \"+o.me",
+   "note": false,
+   "rule": "sbe-area-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "name=\"contact[website]\""
+   ],
+   "n": 1,
+   "near": " for=\"csc-website\">' + T.hpLabel + '</label><input type=\"text\" id=\"csc-website\" name=\"contact[website]\" tabindex=\"-1\" autocomplete=\"off\"></div>'\n      + '<div class=\"csc__leadgrid\"><d",
+   "note": false,
+   "rule": "csc-trap-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "csc-website"
+   ],
+   "n": 3,
+   "near": "\">'\n      + hidden\n      + '<div class=\"csc__hp\" aria-hidden=\"true\"><label for=\"csc-website\">' + T.hpLabel + '</label><input type=\"text\" id=\"csc-website\" name=\"contact[hp_",
+   "note": false,
+   "rule": "csc-trapid-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "list = document.getElementById('csc-list'), cta = document.getElementById('csc-cta'), inte"
+   ],
+   "n": 1,
+   "near": "tById('csc-results'), summary = document.getElementById('csc-summary'),\n        list = document.getElementById('csc-list'), cta = document.getElementById('csc-cta'), interacted = false;\n    function onInteract(){ if (!interacted) { interacted = true; fireGA4('clima",
+   "note": false,
+   "rule": "csc-view-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "      fireGA4('climate_check_result', {tool:'standalone', region:region, elevation:elev, t"
+   ],
+   "n": 1,
+   "near": "rollIntoView) { results.scrollIntoView({behavior:'smooth', block:'nearest'}); }\n      fireGA4('climate_check_result', {tool:'standalone', region:region, elevation:elev, top:rows[0].sp, top_rating:rows[0].r});\n    });\n    if (cta) { cta.addEventListener('click', function(){ fireGA4('clima",
+   "note": false,
+   "rule": "csc-calc-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "name=\"contact[website]\""
+   ],
+   "n": 1,
+   "near": " for=\"csc-website\">' + T.hpLabel + '</label><input type=\"text\" id=\"csc-website\" name=\"contact[website]\" tabindex=\"-1\" autocomplete=\"off\"></div>'\n      + '<div class=\"csc__leadgrid\"><d",
+   "note": false,
+   "rule": "csc-trap-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "csc-website"
+   ],
+   "n": 3,
+   "near": "\">'\n      + hidden\n      + '<div class=\"csc__hp\" aria-hidden=\"true\"><label for=\"csc-website\">' + T.hpLabel + '</label><input type=\"text\" id=\"csc-website\" name=\"contact[hp_",
+   "note": false,
+   "rule": "csc-trapid-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "list = document.getElementById('csc-list'), cta = document.getElementById('csc-cta'), inte"
+   ],
+   "n": 1,
+   "near": "tById('csc-results'), summary = document.getElementById('csc-summary'),\n        list = document.getElementById('csc-list'), cta = document.getElementById('csc-cta'), interacted = false;\n    function onInteract(){ if (!interacted) { interacted = true; fireGA4('clima",
+   "note": false,
+   "rule": "csc-view-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "      fireGA4('climate_check_result', {tool:'standalone', region:region, elevation:elev, t"
+   ],
+   "n": 1,
+   "near": "rollIntoView) { results.scrollIntoView({behavior:'smooth', block:'nearest'}); }\n      fireGA4('climate_check_result', {tool:'standalone', region:region, elevation:elev, top:rows[0].sp, top_rating:rows[0].r});\n    });\n    if (cta) { cta.addEventListener('click', function(){ fireGA4('clima",
+   "note": false,
+   "rule": "csc-calc-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "name=\"contact[website]\""
+   ],
+   "n": 1,
+   "near": " for=\"csc-website\">' + T.hpLabel + '</label><input type=\"text\" id=\"csc-website\" name=\"contact[website]\" tabindex=\"-1\" autocomplete=\"off\"></div>'\n      + '<div class=\"csc__leadgrid\"><d",
+   "note": false,
+   "rule": "csc-trap-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "csc-website"
+   ],
+   "n": 3,
+   "near": "\">'\n      + hidden\n      + '<div class=\"csc__hp\" aria-hidden=\"true\"><label for=\"csc-website\">' + T.hpLabel + '</label><input type=\"text\" id=\"csc-website\" name=\"contact[hp_",
+   "note": false,
+   "rule": "csc-trapid-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "list = document.getElementById('csc-list'), cta = document.getElementById('csc-cta'), inte"
+   ],
+   "n": 1,
+   "near": "tById('csc-results'), summary = document.getElementById('csc-summary'),\n        list = document.getElementById('csc-list'), cta = document.getElementById('csc-cta'), interacted = false;\n    function onInteract(){ if (!interacted) { interacted = true; fireGA4('clima",
+   "note": false,
+   "rule": "csc-view-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "      fireGA4('climate_check_result', {tool:'standalone', region:region, elevation:elev, t"
+   ],
+   "n": 1,
+   "near": "rollIntoView) { results.scrollIntoView({behavior:'smooth', block:'nearest'}); }\n      fireGA4('climate_check_result', {tool:'standalone', region:region, elevation:elev, top:rows[0].sp, top_rating:rows[0].r});\n    });\n    if (cta) { cta.addEventListener('click', function(){ fireGA4('clima",
+   "note": false,
+   "rule": "csc-calc-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "name=\"contact[website]\""
+   ],
+   "n": 1,
+   "near": " for=\"csc-website\">' + T.hpLabel + '</label><input type=\"text\" id=\"csc-website\" name=\"contact[website]\" tabindex=\"-1\" autocomplete=\"off\"></div>'\n      + '<div class=\"csc__leadgrid\"><d",
+   "note": false,
+   "rule": "csc-trap-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "csc-website"
+   ],
+   "n": 3,
+   "near": "\">'\n      + hidden\n      + '<div class=\"csc__hp\" aria-hidden=\"true\"><label for=\"csc-website\">' + T.hpLabel + '</label><input type=\"text\" id=\"csc-website\" name=\"contact[hp_",
+   "note": false,
+   "rule": "csc-trapid-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "list = document.getElementById('csc-list'), cta = document.getElementById('csc-cta'), inte"
+   ],
+   "n": 1,
+   "near": "tById('csc-results'), summary = document.getElementById('csc-summary'),\n        list = document.getElementById('csc-list'), cta = document.getElementById('csc-cta'), interacted = false;\n    function onInteract(){ if (!interacted) { interacted = true; fireGA4('clima",
+   "note": false,
+   "rule": "csc-view-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "      fireGA4('climate_check_result', {tool:'standalone', region:region, elevation:elev, t"
+   ],
+   "n": 1,
+   "near": "rollIntoView) { results.scrollIntoView({behavior:'smooth', block:'nearest'}); }\n      fireGA4('climate_check_result', {tool:'standalone', region:region, elevation:elev, top:rows[0].sp, top_rating:rows[0].r});\n    });\n    if (cta) { cta.addEventListener('click', function(){ fireGA4('clima",
+   "note": false,
+   "rule": "csc-calc-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "field-trial-request",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "name=\"website_url\""
+   ],
+   "n": 1,
+   "near": "en=\"true\">\n  <label for=\"kzt-f15\">Leave this empty</label>\n  <input type=\"text\" name=\"website_url\" tabindex=\"-1\" autocomplete=\"off\" id=\"kzt-f15\">\n</div>\n\n<div style=\"display:flex",
+   "note": false,
+   "rule": "field-trial-request-trap-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "field-trial-request",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "name=\"website_url\""
+   ],
+   "n": 1,
+   "near": ">\n  <label for=\"kzt-f15\">Iwanan itong walang laman</label>\n  <input type=\"text\" name=\"website_url\" tabindex=\"-1\" autocomplete=\"off\" id=\"kzt-f15\">\n</div>\n\n<div style=\"display:flex",
+   "note": false,
+   "rule": "field-trial-request-trap-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "field-trial-request",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "name=\"website_url\""
+   ],
+   "n": 1,
+   "near": "rue\">\n  <label for=\"kzt-f15\">Deje este campo vacío</label>\n  <input type=\"text\" name=\"website_url\" tabindex=\"-1\" autocomplete=\"off\" id=\"kzt-f15\">\n</div>\n\n<div style=\"display:flex",
+   "note": false,
+   "rule": "field-trial-request-trap-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "field-trial-request",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "name=\"website_url\""
+   ],
+   "n": 1,
+   "near": "dden=\"true\">\n  <label for=\"kzt-f15\">Biarkan kosong</label>\n  <input type=\"text\" name=\"website_url\" tabindex=\"-1\" autocomplete=\"off\" id=\"kzt-f15\">\n</div>\n\n<div style=\"display:flex",
+   "note": false,
+   "rule": "field-trial-request-trap-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "name=\"website_url\""
+   ],
+   "n": 1,
+   "near": "a-hidden=\"true\">\n<label for=\"kzi-f1\">Leave this empty</label><input type=\"text\" name=\"website_url\" tabindex=\"-1\" autocomplete=\"off\" id=\"kzi-f1\">\n</div>\n  <div style=\"display:flex",
+   "note": false,
+   "rule": "institutional-buyer-intake-trap-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "website_url:1,"
+   ],
+   "n": 1,
+   "near": "e']; if(br) L.push('Segment: '+(map[br]||br));\n    var skip={form_type:1,utf8:1,website_url:1,ibi_branch:1}; skip['contact[note]']=1; skip['contact[tags]']=1; skip['contact[i",
+   "note": false,
+   "rule": "ibi-skip-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "name=\"website_url\""
+   ],
+   "n": 1,
+   "near": "\"true\">\n<label for=\"kzi-f1\">Iwanan itong walang laman</label><input type=\"text\" name=\"website_url\" tabindex=\"-1\" autocomplete=\"off\" id=\"kzi-f1\">\n</div>\n  <div style=\"display:flex",
+   "note": false,
+   "rule": "institutional-buyer-intake-trap-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "website_url:1,"
+   ],
+   "n": 1,
+   "near": "e']; if(br) L.push('Segment: '+(map[br]||br));\n    var skip={form_type:1,utf8:1,website_url:1,ibi_branch:1}; skip['contact[note]']=1; skip['contact[tags]']=1; skip['contact[i",
+   "note": false,
+   "rule": "ibi-skip-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "name=\"website_url\""
+   ],
+   "n": 1,
+   "near": "den=\"true\">\n<label for=\"kzi-f1\">Deje este campo vacío</label><input type=\"text\" name=\"website_url\" tabindex=\"-1\" autocomplete=\"off\" id=\"kzi-f1\">\n</div>\n  <div style=\"display:flex",
+   "note": false,
+   "rule": "institutional-buyer-intake-trap-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "website_url:1,"
+   ],
+   "n": 1,
+   "near": "e']; if(br) L.push('Segment: '+(map[br]||br));\n    var skip={form_type:1,utf8:1,website_url:1,ibi_branch:1}; skip['contact[note]']=1; skip['contact[tags]']=1; skip['contact[i",
+   "note": false,
+   "rule": "ibi-skip-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "name=\"website_url\""
+   ],
+   "n": 1,
+   "near": "ria-hidden=\"true\">\n<label for=\"kzi-f1\">Biarkan kosong</label><input type=\"text\" name=\"website_url\" tabindex=\"-1\" autocomplete=\"off\" id=\"kzi-f1\">\n</div>\n  <div style=\"display:flex",
+   "note": false,
+   "rule": "institutional-buyer-intake-trap-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "website_url:1,"
+   ],
+   "n": 1,
+   "near": "e']; if(br) L.push('Segment: '+(map[br]||br));\n    var skip={form_type:1,utf8:1,website_url:1,ibi_branch:1}; skip['contact[note]']=1; skip['contact[tags]']=1; skip['contact[i",
+   "note": false,
+   "rule": "ibi-skip-id",
+   "type": "page"
+  }
+ ],
+ "saved": 40,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "kudzu",
+ "tally": {
+  "about-css-card-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "about-css-card-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "about-css-card-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "about-css-card-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "about-css-fact-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "about-css-fact-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "about-css-fact-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "about-css-fact-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "about-css-why-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "about-css-why-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "about-css-why-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "about-css-why-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "about-facts-en | en | page | change": {
+   "matches": 6,
+   "records": 1
+  },
+  "about-facts-es | es | page | change": {
+   "matches": 6,
+   "records": 1
+  },
+  "about-facts-fil | fil | page | change": {
+   "matches": 6,
+   "records": 1
+  },
+  "about-facts-id | id | page | change": {
+   "matches": 6,
+   "records": 1
+  },
+  "about-h4close-en | en | page | change": {
+   "matches": 14,
+   "records": 1
+  },
+  "about-h4close-es | es | page | change": {
+   "matches": 14,
+   "records": 1
+  },
+  "about-h4close-fil | fil | page | change": {
+   "matches": 14,
+   "records": 1
+  },
+  "about-h4close-id | id | page | change": {
+   "matches": 14,
+   "records": 1
+  },
+  "about-h4open-en | en | page | change": {
+   "matches": 14,
+   "records": 1
+  },
+  "about-h4open-es | es | page | change": {
+   "matches": 14,
+   "records": 1
+  },
+  "about-h4open-fil | fil | page | change": {
+   "matches": 14,
+   "records": 1
+  },
+  "about-h4open-id | id | page | change": {
+   "matches": 14,
+   "records": 1
+  },
+  "bulk-order-trap-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "bulk-order-trap-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "bulk-order-trap-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "bulk-order-trap-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "consultation-request-trap-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "consultation-request-trap-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "consultation-request-trap-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "consultation-request-trap-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "contact-nomark-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "contact-nomark-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "contact-nomark-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "contact-nomark-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "contact-trap-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "contact-trap-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "contact-trap-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "contact-trap-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "contact-trapid-en | en | page | change": {
+   "matches": 3,
+   "records": 1
+  },
+  "contact-trapid-es | es | page | change": {
+   "matches": 3,
+   "records": 1
+  },
+  "contact-trapid-fil | fil | page | change": {
+   "matches": 3,
+   "records": 1
+  },
+  "contact-trapid-id | id | page | change": {
+   "matches": 3,
+   "records": 1
+  },
+  "csc-calc-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "csc-calc-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "csc-calc-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "csc-calc-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "csc-trap-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "csc-trap-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "csc-trap-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "csc-trap-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "csc-trapid-en | en | page | change": {
+   "matches": 3,
+   "records": 1
+  },
+  "csc-trapid-es | es | page | change": {
+   "matches": 3,
+   "records": 1
+  },
+  "csc-trapid-fil | fil | page | change": {
+   "matches": 3,
+   "records": 1
+  },
+  "csc-trapid-id | id | page | change": {
+   "matches": 3,
+   "records": 1
+  },
+  "csc-view-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "csc-view-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "csc-view-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "csc-view-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "distributor-application-trap-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "distributor-application-trap-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "distributor-application-trap-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "distributor-application-trap-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "field-trial-request-trap-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "field-trial-request-trap-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "field-trial-request-trap-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "field-trial-request-trap-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "ibi-skip-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "ibi-skip-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "ibi-skip-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "ibi-skip-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "institutional-buyer-intake-trap-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "institutional-buyer-intake-trap-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "institutional-buyer-intake-trap-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "institutional-buyer-intake-trap-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sample-request-trap-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sample-request-trap-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sample-request-trap-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sample-request-trap-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sbe-area-en | en | page | change": {
+   "matches": 6,
+   "records": 1
+  },
+  "sbe-area-es | es | page | change": {
+   "matches": 6,
+   "records": 1
+  },
+  "sbe-area-fil | fil | page | change": {
+   "matches": 6,
+   "records": 1
+  },
+  "sbe-area-id | id | page | change": {
+   "matches": 6,
+   "records": 1
+  }
+ }
+}
