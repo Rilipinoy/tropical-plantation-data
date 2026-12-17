@@ -1,0 +1,42 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "es",
+  "fr",
+  "pt-BR",
+  "th"
+ ],
+ "status": "17 Dec 2026: Shaharil, 16:2x MYT, chose to remove the 'catálogo 2026' seeding-rate credit from the stored Spanish text now (the downloadable Product Range 2026 PDF gives other rates; en, ms and id are already hidden by the theme's cs-text-fixes rules). Step 1: report-only probe of every Spanish match, and French, Portuguese and Thai for completeness. Changes nothing.",
+ "rules": [
+  {
+   "id": "n37-es",
+   "locale": "es",
+   "types": ["page", "article", "product", "collection", "metafield"],
+   "find": "(?i)cat[aá]logo[^<.]{0,40}2026|2026[^<.]{0,25}cat[aá]logo",
+   "note": true
+  },
+  {
+   "id": "n37-fr",
+   "locale": "fr",
+   "types": ["page", "article", "product", "collection", "metafield"],
+   "find": "(?i)catalogue[^<.]{0,40}2026|2026[^<.]{0,25}catalogue",
+   "note": true
+  },
+  {
+   "id": "n37-pt",
+   "locale": "pt-BR",
+   "types": ["page", "article", "product", "collection", "metafield"],
+   "find": "(?i)cat[aá]logo[^<.]{0,40}2026|2026[^<.]{0,25}cat[aá]logo",
+   "note": true
+  },
+  {
+   "id": "n37-th",
+   "locale": "th",
+   "types": ["page", "article", "product", "collection", "metafield"],
+   "find": "แคตตาล็อก[^<]{0,40}2026|2026[^<]{0,25}แคตตาล็อก",
+   "note": true
+  }
+ ]
+}
