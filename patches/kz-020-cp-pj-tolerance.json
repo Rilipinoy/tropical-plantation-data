@@ -1,0 +1,1260 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "fil",
+  "es",
+  "id"
+ ],
+ "rules": [
+  {
+   "id": "tol-best-cover-crop-seeds-coconu-en-1",
+   "locale": "en",
+   "find": "<td>Low\\ to\\ moderate\\.\\ First\\ to\\ be\\ shaded\\ out\\ in\\ a\\ mixture</td>\\\n<td>Moderate\\ to\\ high</td>",
+   "put": "<td>Low to moderate. First to be shaded out in a mixture</td>\n<td>High</td>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ]
+  },
+  {
+   "id": "tol-best-cover-crop-seeds-coconu-en-2",
+   "locale": "en",
+   "find": "<td>Drought\\ tolerance</td>\\\n<td>Low\\ to\\ moderate</td>\\\n<td>Moderate</td>\\\n<td>Moderate</td>",
+   "put": "<td>Drought tolerance</td>\n<td>Low to moderate</td>\n<td>Low</td>\n<td>High</td>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ]
+  },
+  {
+   "id": "tol-best-cover-crop-seeds-coconu-fil-1",
+   "locale": "fil",
+   "find": "<td>Katamtaman\\ hanggang\\ mataas</td>",
+   "put": "<td>Mataas</td>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ]
+  },
+  {
+   "id": "tol-best-cover-crop-seeds-coconu-fil-2",
+   "locale": "fil",
+   "find": "<td>Toleransiya\\ sa\\ tagtuyot</td>\\\n<td>Mababa\\ hanggang\\ katamtaman</td>\\\n<td>Katamtaman</td>\\\n<td>Katamtaman</td>",
+   "put": "<td>Toleransiya sa tagtuyot</td>\n<td>Mababa hanggang katamtaman</td>\n<td>Mababa</td>\n<td>Mataas</td>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ]
+  },
+  {
+   "id": "tol-best-cover-crop-seeds-coconu-es-1",
+   "locale": "es",
+   "find": "<td>De\\ moderada\\ a\\ alta</td>",
+   "put": "<td>Alta</td>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ]
+  },
+  {
+   "id": "tol-best-cover-crop-seeds-coconu-es-2",
+   "locale": "es",
+   "find": "<td>Tolerancia\\ a\\ la\\ sequía</td>\\\n<td>De\\ baja\\ a\\ moderada</td>\\\n<td>Moderada</td>\\\n<td>Moderada</td>",
+   "put": "<td>Tolerancia a la sequía</td>\n<td>De baja a moderada</td>\n<td>Baja</td>\n<td>Alta</td>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ]
+  },
+  {
+   "id": "tol-best-cover-crop-seeds-coconu-id-1",
+   "locale": "id",
+   "find": "<td>Sedang\\ hingga\\ tinggi</td>",
+   "put": "<td>Tinggi</td>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ]
+  },
+  {
+   "id": "tol-best-cover-crop-seeds-coconu-id-2",
+   "locale": "id",
+   "find": "<td>Toleransi\\ kekeringan</td>\\\n<td>Rendah\\ hingga\\ sedang</td>\\\n<td>Sedang</td>\\\n<td>Sedang</td>",
+   "put": "<td>Toleransi kekeringan</td>\n<td>Rendah hingga sedang</td>\n<td>Rendah</td>\n<td>Tinggi</td>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ]
+  },
+  {
+   "id": "tol-cover-crop-comparison-mb-pj--en-1",
+   "locale": "en",
+   "find": "<td>Low</td>\\\n<td>Moderate</td>\\\n<td>Moderate</td>\\\n</tr>",
+   "put": "<td>Low</td>\n<td>High</td>\n<td>Moderate</td>\n</tr>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-mb-pj-cm-cp-cc"
+   ]
+  },
+  {
+   "id": "tol-cover-crop-comparison-mb-pj--en-2",
+   "locale": "en",
+   "find": "<td>Acid\\ soils;\\ tolerates\\ temporary\\ waterlogging</td>",
+   "put": "<td>High tolerance of extreme soil acidity and waterlogging</td>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-mb-pj-cm-cp-cc"
+   ]
+  },
+  {
+   "id": "tol-cover-crop-comparison-mb-pj--fil-1",
+   "locale": "fil",
+   "find": "<td>Mababa</td>\\\n<td>Katamtaman</td>\\\n<td>Katamtaman</td>\\\n</tr>",
+   "put": "<td>Mababa</td>\n<td>Mataas</td>\n<td>Katamtaman</td>\n</tr>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-mb-pj-cm-cp-cc"
+   ]
+  },
+  {
+   "id": "tol-cover-crop-comparison-mb-pj--fil-2",
+   "locale": "fil",
+   "find": "<td>Maasim\\ na\\ lupa;\\ nakatitiis\\ ng\\ pansamantalang\\ waterlogging</td>",
+   "put": "<td>Mataas na tolerance sa matinding pagkaasim ng lupa at sa waterlogging</td>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-mb-pj-cm-cp-cc"
+   ]
+  },
+  {
+   "id": "tol-cover-crop-comparison-mb-pj--es-1",
+   "locale": "es",
+   "find": "<td>Baja</td>\\\n<td>Moderada</td>\\\n<td>Moderada</td>\\\n</tr>",
+   "put": "<td>Baja</td>\n<td>Alta</td>\n<td>Moderada</td>\n</tr>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-mb-pj-cm-cp-cc"
+   ]
+  },
+  {
+   "id": "tol-cover-crop-comparison-mb-pj--es-2",
+   "locale": "es",
+   "find": "<td>Suelos\\ ácidos;\\ tolera\\ el\\ anegamiento\\ temporal</td>",
+   "put": "<td>Alta tolerancia a la acidez extrema del suelo y al anegamiento</td>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-mb-pj-cm-cp-cc"
+   ]
+  },
+  {
+   "id": "tol-cover-crop-comparison-mb-pj--id-1",
+   "locale": "id",
+   "find": "<td>Rendah</td>\\\n<td>Sedang</td>\\\n<td>Sedang</td>\\\n</tr>",
+   "put": "<td>Rendah</td>\n<td>Tinggi</td>\n<td>Sedang</td>\n</tr>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-mb-pj-cm-cp-cc"
+   ]
+  },
+  {
+   "id": "tol-cover-crop-comparison-mb-pj--id-2",
+   "locale": "id",
+   "find": "<td>Tanah\\ masam;\\ toleran\\ terhadap\\ genangan\\ sementara</td>",
+   "put": "<td>Toleransi tinggi terhadap kemasaman tanah ekstrem dan genangan</td>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-mb-pj-cm-cp-cc"
+   ]
+  },
+  {
+   "id": "tol-centrosema-pubescens-cp-en-1",
+   "locale": "en",
+   "find": "with\\ good\\ shade\\ tolerance\\ and\\ a\\ deep\\ taproot",
+   "put": "with high shade tolerance and a deep taproot",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ]
+  },
+  {
+   "id": "tol-centrosema-pubescens-cp-en-2",
+   "locale": "en",
+   "find": "PROSEA\\ 11\\),\\ though\\ all\\ cover\\ legumes\\ thin\\ under\\ heavy\\ shade\\.",
+   "put": "PROSEA 11) and has high tolerance of heavy shade, drought and heavy grazing.",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ]
+  },
+  {
+   "id": "tol-centrosema-pubescens-cp-fil-1",
+   "locale": "fil",
+   "find": "na\\ may\\ mahusay\\ na\\ shade\\ tolerance",
+   "put": "na may mataas na shade tolerance",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ]
+  },
+  {
+   "id": "tol-centrosema-pubescens-cp-fil-2",
+   "locale": "fil",
+   "find": "PROSEA\\ 11\\),\\ bagaman\\ numinipis\\ ang\\ lahat\\ ng\\ cover\\ legume\\ sa\\ ilalim\\ ng\\ mabigat\\ na\\ lilim\\.",
+   "put": "PROSEA 11), at mataas ang tolerance nito sa mabigat na lilim, tagtuyot at mabigat na pagpapastol.",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ]
+  },
+  {
+   "id": "tol-centrosema-pubescens-cp-es-1",
+   "locale": "es",
+   "find": "con\\ buena\\ tolerancia\\ a\\ la\\ sombra\\ y\\ una\\ raíz\\ pivotante\\ profunda",
+   "put": "con alta tolerancia a la sombra y una raíz pivotante profunda",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ]
+  },
+  {
+   "id": "tol-centrosema-pubescens-cp-es-2",
+   "locale": "es",
+   "find": "PROSEA\\ 11\\),\\ aunque\\ todas\\ las\\ leguminosas\\ de\\ cobertura\\ ralean\\ bajo\\ sombra\\ intensa\\.",
+   "put": "PROSEA 11) y tiene alta tolerancia a la sombra intensa, la sequía y el pastoreo intenso.",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ]
+  },
+  {
+   "id": "tol-centrosema-pubescens-cp-id-1",
+   "locale": "id",
+   "find": "dengan\\ ketahanan\\ naungan\\ yang\\ baik\\ dan\\ akar\\ tunggang",
+   "put": "dengan ketahanan naungan yang tinggi dan akar tunggang",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ]
+  },
+  {
+   "id": "tol-centrosema-pubescens-cp-id-2",
+   "locale": "id",
+   "find": "PROSEA\\ 11\\),\\ meskipun\\ semua\\ kacangan\\ penutup\\ tanah\\ menipis\\ di\\ bawah\\ naungan\\ berat\\.",
+   "put": "PROSEA 11) dan memiliki toleransi tinggi terhadap naungan berat, kekeringan, dan penggembalaan berat.",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ]
+  },
+  {
+   "id": "tol-pueraria-javanica-pj-en-1",
+   "locale": "en",
+   "find": "nutrient\\ cycling\\ across\\ tropical\\ plantation\\ conditions\\.</p>",
+   "put": "nutrient cycling across tropical plantation conditions. It has high tolerance of extreme soil acidity and waterlogging.</p>",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "tol-pueraria-javanica-pj-fil-1",
+   "locale": "fil",
+   "find": "sa\\ nutrient\\ cycling\\ sa\\ mga\\ kondisyon\\ ng\\ tropikal\\ na\\ plantasyon\\.</p>",
+   "put": "sa nutrient cycling sa mga kondisyon ng tropikal na plantasyon. Mataas ang tolerance nito sa matinding pagkaasim ng lupa at sa pagkababad sa tubig.</p>",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "tol-pueraria-javanica-pj-es-1",
+   "locale": "es",
+   "find": "al\\ ciclo\\ de\\ nutrientes\\ en\\ las\\ condiciones\\ de\\ las\\ plantaciones\\ tropicales\\.</p>",
+   "put": "al ciclo de nutrientes en las condiciones de las plantaciones tropicales. Tiene alta tolerancia a la acidez extrema del suelo y al anegamiento.</p>",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "tol-pueraria-javanica-pj-id-1",
+   "locale": "id",
+   "find": "dan\\ daur\\ hara\\ pada\\ berbagai\\ kondisi\\ perkebunan\\ tropis\\.</p>",
+   "put": "dan daur hara pada berbagai kondisi perkebunan tropis. Toleransinya tinggi terhadap kemasaman tanah ekstrem dan genangan.</p>",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ]
+  },
+  {
+   "id": "tol-oil-palm-harvesting-pole-en-1",
+   "locale": "en",
+   "find": "Anti\\-slip\\ insulating\\ material",
+   "put": "Anti-slip material",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "oil-palm-harvesting-pole"
+   ]
+  },
+  {
+   "id": "tol-oil-palm-harvesting-pole-fil-1",
+   "locale": "fil",
+   "find": "Anti\\-slip\\ insulating\\ material",
+   "put": "Anti-slip material",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "oil-palm-harvesting-pole"
+   ]
+  },
+  {
+   "id": "tol-oil-palm-harvesting-pole-es-1",
+   "locale": "es",
+   "find": "Material\\ aislante\\ antideslizante",
+   "put": "Material antideslizante",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "oil-palm-harvesting-pole"
+   ]
+  },
+  {
+   "id": "tol-oil-palm-harvesting-pole-id-1",
+   "locale": "id",
+   "find": "Bahan\\ isolasi\\ antiselip",
+   "put": "Bahan antiselip",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "oil-palm-harvesting-pole"
+   ]
+  },
+  {
+   "id": "tol-e-catalogue-en-1",
+   "locale": "en",
+   "find": "anti\\-slip\\ insulating\\ material\\ on\\ the\\ grip",
+   "put": "anti-slip material on the grip",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "e-catalogue"
+   ]
+  },
+  {
+   "id": "tol-e-catalogue-en-2",
+   "locale": "en",
+   "find": "Persistent,\\ shade\\-tolerant\\ cover\\ for\\ mixtures\\ and\\ partial\\ shade",
+   "put": "Persistent, shade-tolerant cover for mixtures and heavy shade",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "e-catalogue"
+   ]
+  },
+  {
+   "id": "tol-e-catalogue-fil-1",
+   "locale": "fil",
+   "find": "anti\\-slip\\ insulating\\ material\\ sa\\ hawakan",
+   "put": "anti-slip material sa hawakan",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "e-catalogue"
+   ]
+  },
+  {
+   "id": "tol-e-catalogue-fil-2",
+   "locale": "fil",
+   "find": "para\\ sa\\ mga\\ halo\\ at\\ bahagyang\\ lilim",
+   "put": "para sa mga halo at mabigat na lilim",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "e-catalogue"
+   ]
+  },
+  {
+   "id": "tol-e-catalogue-es-1",
+   "locale": "es",
+   "find": "material\\ aislante\\ antideslizante\\ en\\ la\\ empuñadura",
+   "put": "material antideslizante en la empuñadura",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "e-catalogue"
+   ]
+  },
+  {
+   "id": "tol-e-catalogue-es-2",
+   "locale": "es",
+   "find": "para\\ mezclas\\ y\\ sombra\\ parcial",
+   "put": "para mezclas y sombra intensa",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "e-catalogue"
+   ]
+  },
+  {
+   "id": "tol-e-catalogue-id-1",
+   "locale": "id",
+   "find": "bahan\\ isolasi\\ antiselip\\ pada\\ pegangan",
+   "put": "bahan antiselip pada pegangan",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "e-catalogue"
+   ]
+  },
+  {
+   "id": "tol-e-catalogue-id-2",
+   "locale": "id",
+   "find": "untuk\\ campuran\\ dan\\ naungan\\ sebagian",
+   "put": "untuk campuran dan naungan berat",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "e-catalogue"
+   ]
+  },
+  {
+   "id": "tol-best-cover-crop-for-oil-palm-en-1",
+   "locale": "en",
+   "find": "PJ\\ tolerates\\ acid\\ soils\\ and\\ temporary\\ waterlogging\\.",
+   "put": "PJ has high tolerance of extreme soil acidity and waterlogging.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ]
+  },
+  {
+   "id": "tol-best-cover-crop-for-oil-palm-en-2",
+   "locale": "en",
+   "find": "Centrosema\\ pubescens\\ \\(CP\\)\\ also\\ performs\\ in\\ partial\\ shade\\.",
+   "put": "Centrosema pubescens (CP) also tolerates heavy shade.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ]
+  },
+  {
+   "id": "tol-best-cover-crop-for-oil-palm-fil-1",
+   "locale": "fil",
+   "find": "nakatitiis\\ ang\\ PJ\\ sa\\ acidic\\ na\\ lupa\\ at\\ sa\\ pansamantalang\\ pagkababad\\ sa\\ tubig\\.",
+   "put": "mataas ang tolerance ng PJ sa matinding pagkaasim ng lupa at sa pagkababad sa tubig.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ]
+  },
+  {
+   "id": "tol-best-cover-crop-for-oil-palm-fil-2",
+   "locale": "fil",
+   "find": "Mahusay\\ din\\ ang\\ Centrosema\\ pubescens\\ \\(CP\\)\\ sa\\ bahagyang\\ lilim\\.",
+   "put": "Nakatitiis din ang Centrosema pubescens (CP) sa mabigat na lilim.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ]
+  },
+  {
+   "id": "tol-best-cover-crop-for-oil-palm-es-1",
+   "locale": "es",
+   "find": "PJ\\ tolera\\ suelos\\ ácidos\\ y\\ el\\ anegamiento\\ temporal\\.",
+   "put": "PJ tiene alta tolerancia a la acidez extrema del suelo y al anegamiento.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ]
+  },
+  {
+   "id": "tol-best-cover-crop-for-oil-palm-es-2",
+   "locale": "es",
+   "find": "Centrosema\\ pubescens\\ \\(CP\\)\\ también\\ se\\ desempeña\\ bien\\ en\\ sombra\\ parcial\\.",
+   "put": "Centrosema pubescens (CP) también tolera la sombra intensa.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ]
+  },
+  {
+   "id": "tol-best-cover-crop-for-oil-palm-id-1",
+   "locale": "id",
+   "find": "PJ\\ toleran\\ terhadap\\ tanah\\ masam\\ dan\\ genangan\\ sementara\\.",
+   "put": "PJ memiliki toleransi tinggi terhadap kemasaman tanah ekstrem dan genangan.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ]
+  },
+  {
+   "id": "tol-best-cover-crop-for-oil-palm-id-2",
+   "locale": "id",
+   "find": "Centrosema\\ pubescens\\ \\(CP\\)\\ juga\\ tumbuh\\ baik\\ di\\ bawah\\ naungan\\ sebagian\\.",
+   "put": "Centrosema pubescens (CP) juga tahan terhadap naungan berat.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ]
+  },
+  {
+   "id": "tol-best-cover-crop-for-rubber-en-1",
+   "locale": "en",
+   "find": "CP\\ performs\\ well\\ in\\ humid,\\ well\\-drained,\\ partial\\-shade\\ tropical\\ sites\\.",
+   "put": "CP performs well in humid, well-drained tropical sites, from partial to heavy shade.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ]
+  },
+  {
+   "id": "tol-best-cover-crop-for-rubber-en-2",
+   "locale": "en",
+   "find": "CP\\ can\\ survive\\ partial\\ shade\\ with\\ appropriate\\ germplasm\\ selection,\\ bridging\\ the\\ transition\\ period\\.",
+   "put": "CP has high tolerance of heavy shade, so it bridges the transition period and holds the cover as the canopy closes.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ]
+  },
+  {
+   "id": "tol-best-cover-crop-for-rubber-en-3",
+   "locale": "en",
+   "find": "<tr>\\\n<td>Mature\\ \\(heavy\\ shade\\)</td>\\\n<td>CC</td>\\\n<td>Limited\\ options</td>\\\n<td>PROSEA\\ 4;\\ Tropical\\ Forages</td>\\\n</tr>",
+   "put": "<tr>\n<td>Mature (heavy shade)</td>\n<td>CC or CP</td>\n<td>CP + CC mix</td>\n<td>PROSEA 4; PROSEA 11; Tropical Forages</td>\n</tr>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ]
+  },
+  {
+   "id": "tol-best-cover-crop-for-rubber-fil-1",
+   "locale": "fil",
+   "find": "Mahusay\\ ang\\ CP\\ sa\\ mahalumigmig,\\ maayos\\ ang\\ drainage,\\ at\\ bahagyang\\ nalililimang\\ mga\\ lugar\\ sa\\ tropiko\\.",
+   "put": "Mahusay ang CP sa mahalumigmig at maayos ang drainage na mga lugar sa tropiko, mula sa bahagyang lilim hanggang sa mabigat na lilim.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ]
+  },
+  {
+   "id": "tol-best-cover-crop-for-rubber-fil-2",
+   "locale": "fil",
+   "find": "Kayang\\ mabuhay\\ ng\\ CP\\ sa\\ bahagyang\\ lilim\\ kapag\\ tama\\ ang\\ pagpili\\ ng\\ germplasm,\\ kaya\\ natatawid\\ nito\\ ang\\ panahon\\ ng\\ transisyon\\.",
+   "put": "Mataas ang tolerance ng CP sa mabigat na lilim, kaya natatawid nito ang panahon ng transisyon at napapanatili ang takip habang nagsasara ang canopy.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ]
+  },
+  {
+   "id": "tol-best-cover-crop-for-rubber-fil-3",
+   "locale": "fil",
+   "find": "<tr>\\\n<td>Gulang\\ \\(makapal\\ na\\ lilim\\)</td>\\\n<td>CC</td>\\\n<td>Limitado\\ ang\\ pagpipilian</td>\\\n<td>PROSEA\\ 4;\\ Tropical\\ Forages</td>\\\n</tr>",
+   "put": "<tr>\n<td>Gulang (makapal na lilim)</td>\n<td>CC o CP</td>\n<td>Halo ng CP + CC</td>\n<td>PROSEA 4; PROSEA 11; Tropical Forages</td>\n</tr>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ]
+  },
+  {
+   "id": "tol-best-cover-crop-for-rubber-es-1",
+   "locale": "es",
+   "find": "CP\\ se\\ desempeña\\ bien\\ en\\ sitios\\ tropicales\\ húmedos,\\ bien\\ drenados\\ y\\ de\\ sombra\\ parcial\\.",
+   "put": "CP se desempeña bien en sitios tropicales húmedos y bien drenados, desde sombra parcial hasta sombra intensa.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ]
+  },
+  {
+   "id": "tol-best-cover-crop-for-rubber-es-2",
+   "locale": "es",
+   "find": "CP\\ puede\\ sobrevivir\\ a\\ la\\ sombra\\ parcial\\ con\\ una\\ selección\\ adecuada\\ del\\ germoplasma,\\ y\\ cubre\\ así\\ el\\ período\\ de\\ transición\\.",
+   "put": "CP tiene alta tolerancia a la sombra intensa, de modo que cubre el período de transición y mantiene la cobertura a medida que se cierra el dosel.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ]
+  },
+  {
+   "id": "tol-best-cover-crop-for-rubber-es-3",
+   "locale": "es",
+   "find": "<tr>\\\n<td>Madura\\ \\(sombra\\ intensa\\)</td>\\\n<td>CC</td>\\\n<td>Opciones\\ limitadas</td>\\\n<td>PROSEA\\ 4;\\ Tropical\\ Forages</td>\\\n</tr>",
+   "put": "<tr>\n<td>Madura (sombra intensa)</td>\n<td>CC o CP</td>\n<td>Mezcla de CP + CC</td>\n<td>PROSEA 4; PROSEA 11; Tropical Forages</td>\n</tr>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ]
+  },
+  {
+   "id": "tol-best-cover-crop-for-rubber-id-1",
+   "locale": "id",
+   "find": "CP\\ tumbuh\\ baik\\ di\\ lokasi\\ tropis\\ yang\\ lembap,\\ berdrainase\\ baik,\\ dan\\ bernaungan\\ sebagian\\.",
+   "put": "CP tumbuh baik di lokasi tropis yang lembap dan berdrainase baik, dari naungan sebagian hingga naungan berat.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ]
+  },
+  {
+   "id": "tol-best-cover-crop-for-rubber-id-2",
+   "locale": "id",
+   "find": "CP\\ dapat\\ bertahan\\ di\\ bawah\\ naungan\\ sebagian\\ dengan\\ pemilihan\\ plasma\\ nutfah\\ yang\\ tepat,\\ sehingga\\ menjembatani\\ masa\\ peralihan\\.",
+   "put": "CP memiliki toleransi tinggi terhadap naungan berat, sehingga menjembatani masa peralihan dan mempertahankan penutupan saat tajuk menutup.",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ]
+  },
+  {
+   "id": "tol-best-cover-crop-for-rubber-id-3",
+   "locale": "id",
+   "find": "<tr>\\\n<td>Dewasa\\ \\(naungan\\ berat\\)</td>\\\n<td>CC</td>\\\n<td>Pilihan\\ terbatas</td>\\\n<td>PROSEA\\ 4;\\ Tropical\\ Forages</td>\\\n</tr>",
+   "put": "<tr>\n<td>Dewasa (naungan berat)</td>\n<td>CC atau CP</td>\n<td>Campuran CP + CC</td>\n<td>PROSEA 4; PROSEA 11; Tropical Forages</td>\n</tr>",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ]
+  },
+  {
+   "id": "tol-cover-crops-erosion-control--en-1",
+   "locale": "en",
+   "find": "CP\\ for\\ partial\\-shade\\ persistence",
+   "put": "CP for persistence under heavy shade",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-erosion-control-tropical-plantations"
+   ]
+  },
+  {
+   "id": "tol-cover-crops-erosion-control--fil-1",
+   "locale": "fil",
+   "find": "CP\\ para\\ sa\\ pananatili\\ sa\\ bahagyang\\ lilim",
+   "put": "CP para sa pananatili sa mabigat na lilim",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-erosion-control-tropical-plantations"
+   ]
+  },
+  {
+   "id": "tol-cover-crops-erosion-control--es-1",
+   "locale": "es",
+   "find": "CP\\ para\\ persistir\\ en\\ sombra\\ parcial",
+   "put": "CP para persistir en sombra intensa",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-erosion-control-tropical-plantations"
+   ]
+  },
+  {
+   "id": "tol-cover-crops-erosion-control--id-1",
+   "locale": "id",
+   "find": "CP\\ untuk\\ ketahanan\\ di\\ naungan\\ sebagian",
+   "put": "CP untuk ketahanan di naungan berat",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-erosion-control-tropical-plantations"
+   ]
+  },
+  {
+   "id": "tol-cover-crop-seeds-mindanao-en-1",
+   "locale": "en",
+   "find": "tolerates\\ partial\\ shade\\ and\\ supplies\\ steady\\ organic\\ matter",
+   "put": "tolerates heavy shade and supplies steady organic matter",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-mindanao"
+   ]
+  },
+  {
+   "id": "tol-cover-crop-seeds-mindanao-fil-1",
+   "locale": "fil",
+   "find": "ay\\ nakatatagal\\ sa\\ bahagyang\\ lilim\\ at\\ nagbibigay",
+   "put": "ay nakatatagal sa mabigat na lilim at nagbibigay",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-mindanao"
+   ]
+  },
+  {
+   "id": "tol-cover-crop-seeds-mindanao-es-1",
+   "locale": "es",
+   "find": "tolera\\ la\\ sombra\\ parcial\\ y\\ aporta\\ materia\\ orgánica",
+   "put": "tolera la sombra intensa y aporta materia orgánica",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-mindanao"
+   ]
+  },
+  {
+   "id": "tol-cover-crop-seeds-mindanao-id-1",
+   "locale": "id",
+   "find": "toleran\\ terhadap\\ naungan\\ sebagian\\ dan\\ memasok\\ bahan\\ organik",
+   "put": "toleran terhadap naungan berat dan memasok bahan organik",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-mindanao"
+   ]
+  },
+  {
+   "id": "tol-cover-crops-for-philippine-o-en-1",
+   "locale": "en",
+   "find": "persist\\ far\\ better\\ under\\ partial\\ shade",
+   "put": "persist far better under heavy shade",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-oil-palm"
+   ]
+  },
+  {
+   "id": "tol-cover-crops-for-philippine-o-fil-1",
+   "locale": "fil",
+   "find": "ay\\ lubhang\\ mas\\ tumatagal\\ sa\\ ilalim\\ ng\\ bahagyang\\ lilim",
+   "put": "ay lubhang mas tumatagal sa ilalim ng mabigat na lilim",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-oil-palm"
+   ]
+  },
+  {
+   "id": "tol-cover-crops-for-philippine-o-es-1",
+   "locale": "es",
+   "find": "persisten\\ mucho\\ mejor\\ bajo\\ sombra\\ parcial",
+   "put": "persisten mucho mejor bajo sombra intensa",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-oil-palm"
+   ]
+  },
+  {
+   "id": "tol-cover-crops-for-philippine-o-id-1",
+   "locale": "id",
+   "find": "bertahan\\ jauh\\ lebih\\ baik\\ di\\ bawah\\ naungan\\ sebagian",
+   "put": "bertahan jauh lebih baik di bawah naungan berat",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-oil-palm"
+   ]
+  },
+  {
+   "id": "tol-cover-crops-for-philippine-c-en-1",
+   "locale": "en",
+   "find": "complements\\ CP\\ under\\ partial\\ shade\\ and\\ continues\\ nitrogen\\ input\\ into\\ the\\ established\\ phase",
+   "put": "complements CP under heavy shade and continues nitrogen input into the established phase",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-cacao"
+   ]
+  },
+  {
+   "id": "tol-cover-crops-for-philippine-c-en-2",
+   "locale": "en",
+   "find": "are\\ shade\\-tolerant\\ and\\ persist\\ under\\ partial\\ shade,\\ continuing\\ nitrogen\\ input\\ into\\ the\\ established\\ phase",
+   "put": "are shade-tolerant and persist under heavy shade, continuing nitrogen input into the established phase",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-cacao"
+   ]
+  },
+  {
+   "id": "tol-cover-crops-for-philippine-c-fil-1",
+   "locale": "fil",
+   "find": "kumukumpleto\\ sa\\ CP\\ sa\\ ilalim\\ ng\\ bahagyang\\ lilim\\ at\\ nagpapatuloy\\ sa\\ pagdagdag\\ ng\\ nitrogen\\ hanggang\\ sa\\ established\\ phase",
+   "put": "kumukumpleto sa CP sa ilalim ng mabigat na lilim at nagpapatuloy sa pagdagdag ng nitrogen hanggang sa established phase",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-cacao"
+   ]
+  },
+  {
+   "id": "tol-cover-crops-for-philippine-c-fil-2",
+   "locale": "fil",
+   "find": "ay\\ shade\\-tolerant\\ at\\ nananatili\\ sa\\ ilalim\\ ng\\ bahagyang\\ lilim,\\ kaya",
+   "put": "ay shade-tolerant at nananatili sa ilalim ng mabigat na lilim, kaya",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-cacao"
+   ]
+  },
+  {
+   "id": "tol-cover-crops-for-philippine-c-es-1",
+   "locale": "es",
+   "find": "complementa\\ a\\ CP\\ bajo\\ sombra\\ parcial\\ y\\ mantiene\\ el\\ aporte\\ de\\ nitrógeno\\ en\\ la\\ fase\\ establecida",
+   "put": "complementa a CP bajo sombra intensa y mantiene el aporte de nitrógeno en la fase establecida",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-cacao"
+   ]
+  },
+  {
+   "id": "tol-cover-crops-for-philippine-c-es-2",
+   "locale": "es",
+   "find": "son\\ tolerantes\\ a\\ la\\ sombra\\ y\\ persisten\\ bajo\\ sombra\\ parcial,\\ manteniendo",
+   "put": "son tolerantes a la sombra y persisten bajo sombra intensa, manteniendo",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-cacao"
+   ]
+  },
+  {
+   "id": "tol-cover-crops-for-philippine-c-id-1",
+   "locale": "id",
+   "find": "melengkapi\\ CP\\ di\\ bawah\\ naungan\\ parsial\\ dan\\ melanjutkan\\ masukan\\ nitrogen\\ hingga\\ fase\\ mapan",
+   "put": "melengkapi CP di bawah naungan berat dan melanjutkan masukan nitrogen hingga fase mapan",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-cacao"
+   ]
+  },
+  {
+   "id": "tol-cover-crops-for-philippine-c-id-2",
+   "locale": "id",
+   "find": "tahan\\ naungan\\ dan\\ bertahan\\ di\\ bawah\\ naungan\\ parsial,\\ sehingga",
+   "put": "tahan naungan dan bertahan di bawah naungan berat, sehingga",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-cacao"
+   ]
+  },
+  {
+   "id": "tol-cover-crops-for-philippine-r-en-1",
+   "locale": "en",
+   "find": "complements\\ CP\\ under\\ partial\\ shade\\ and\\ continues\\ nitrogen\\ input\\ as\\ canopy\\ closes",
+   "put": "complements CP under heavy shade and continues nitrogen input as canopy closes",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rubber"
+   ]
+  },
+  {
+   "id": "tol-cover-crops-for-philippine-r-en-2",
+   "locale": "en",
+   "find": "are\\ shade\\-tolerant\\ and\\ persist\\ under\\ partial\\ shade,\\ continuing\\ nitrogen\\ input\\ into\\ the\\ later\\ phase",
+   "put": "are shade-tolerant and persist under heavy shade, continuing nitrogen input into the later phase",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rubber"
+   ]
+  },
+  {
+   "id": "tol-cover-crops-for-philippine-r-fil-1",
+   "locale": "fil",
+   "find": "kumukumpleto\\ sa\\ CP\\ sa\\ ilalim\\ ng\\ bahagyang\\ lilim\\ at\\ nagpapatuloy\\ sa\\ pagdagdag\\ ng\\ nitrogen\\ habang\\ nagsasara\\ ang\\ canopy",
+   "put": "kumukumpleto sa CP sa ilalim ng mabigat na lilim at nagpapatuloy sa pagdagdag ng nitrogen habang nagsasara ang canopy",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rubber"
+   ]
+  },
+  {
+   "id": "tol-cover-crops-for-philippine-r-fil-2",
+   "locale": "fil",
+   "find": "ay\\ shade\\-tolerant\\ at\\ nananatili\\ sa\\ ilalim\\ ng\\ bahagyang\\ lilim,\\ kaya",
+   "put": "ay shade-tolerant at nananatili sa ilalim ng mabigat na lilim, kaya",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rubber"
+   ]
+  },
+  {
+   "id": "tol-cover-crops-for-philippine-r-es-1",
+   "locale": "es",
+   "find": "complementa\\ a\\ CP\\ bajo\\ sombra\\ parcial\\ y\\ mantiene\\ el\\ aporte\\ de\\ nitrógeno\\ a\\ medida\\ que\\ el\\ dosel\\ se\\ cierra",
+   "put": "complementa a CP bajo sombra intensa y mantiene el aporte de nitrógeno a medida que el dosel se cierra",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rubber"
+   ]
+  },
+  {
+   "id": "tol-cover-crops-for-philippine-r-es-2",
+   "locale": "es",
+   "find": "persisten\\ bajo\\ sombra\\ parcial,\\ manteniendo\\ el\\ aporte\\ de\\ nitrógeno\\ en\\ la\\ fase\\ posterior",
+   "put": "persisten bajo sombra intensa, manteniendo el aporte de nitrógeno en la fase posterior",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rubber"
+   ]
+  },
+  {
+   "id": "tol-cover-crops-for-philippine-r-id-1",
+   "locale": "id",
+   "find": "melengkapi\\ CP\\ di\\ bawah\\ naungan\\ parsial\\ dan\\ melanjutkan\\ masukan\\ nitrogen\\ seiring\\ tajuk\\ menutup",
+   "put": "melengkapi CP di bawah naungan berat dan melanjutkan masukan nitrogen seiring tajuk menutup",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rubber"
+   ]
+  },
+  {
+   "id": "tol-cover-crops-for-philippine-r-id-2",
+   "locale": "id",
+   "find": "bertahan\\ di\\ bawah\\ naungan\\ parsial,\\ sehingga\\ melanjutkan\\ masukan\\ nitrogen\\ hingga\\ fase\\ lanjut",
+   "put": "bertahan di bawah naungan berat, sehingga melanjutkan masukan nitrogen hingga fase lanjut",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rubber"
+   ]
+  },
+  {
+   "id": "tol-centrosema-pubescens-shade-t-en-1",
+   "locale": "en",
+   "find": "Centro\\ has\\ good\\ shade\\ tolerance\\ and\\ persists",
+   "put": "Centro has high shade tolerance, heavy shade included, and persists",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-shade-tolerant-ph"
+   ]
+  },
+  {
+   "id": "tol-centrosema-pubescens-shade-t-fil-1",
+   "locale": "fil",
+   "find": "Ang\\ Centro\\ ay\\ may\\ mahusay\\ na\\ pagpapaubaya\\ sa\\ lilim\\ at\\ nananatili",
+   "put": "Ang Centro ay may mataas na pagpapaubaya sa lilim, kasama ang mabigat na lilim, at nananatili",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-shade-tolerant-ph"
+   ]
+  },
+  {
+   "id": "tol-centrosema-pubescens-shade-t-es-1",
+   "locale": "es",
+   "find": "El\\ centro\\ tiene\\ buena\\ tolerancia\\ a\\ la\\ sombra\\ y\\ persiste",
+   "put": "El centro tiene alta tolerancia a la sombra, incluida la sombra intensa, y persiste",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-shade-tolerant-ph"
+   ]
+  },
+  {
+   "id": "tol-centrosema-pubescens-shade-t-id-1",
+   "locale": "id",
+   "find": "Sentro\\ memiliki\\ ketahanan\\ naungan\\ yang\\ baik\\ dan\\ bertahan",
+   "put": "Sentro memiliki ketahanan naungan yang tinggi, termasuk naungan berat, dan bertahan",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-shade-tolerant-ph"
+   ]
+  },
+  {
+   "id": "tol-complete-guide-tropical-cove-en-1",
+   "locale": "en",
+   "find": "<strong>Strengths:</strong>\\ Partial\\ shade\\ tolerance,\\ performs\\ in\\ humid\\ well\\-drained\\ sites,\\ commonly\\ used\\ in\\ multi\\-species\\ mixes",
+   "put": "<strong>Strengths:</strong> High tolerance of heavy shade, drought and heavy grazing; performs in humid well-drained sites; commonly used in multi-species mixes",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "complete-guide-tropical-cover-crop-seeds"
+   ]
+  },
+  {
+   "id": "tol-complete-guide-tropical-cove-en-2",
+   "locale": "en",
+   "find": "<strong>Best\\ for:</strong>\\ Partial\\-shade\\ plantation\\ systems,\\ cacao\\ understory,\\ mixed\\ legume\\ covers",
+   "put": "<strong>Best for:</strong> Shaded plantation systems, from partial to heavy shade, cacao understory, mixed legume covers",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "complete-guide-tropical-cover-crop-seeds"
+   ]
+  },
+  {
+   "id": "tol-complete-guide-tropical-cove-fil-1",
+   "locale": "fil",
+   "find": "Bahagyang\\ shade\\ tolerance,\\ mahusay\\ sa\\ mahalumigmig\\ at\\ well\\-drained\\ na\\ lugar,\\ karaniwang\\ ginagamit\\ sa\\ mga\\ multi\\-species\\ mix",
+   "put": "Mataas na tolerance sa mabigat na lilim, tagtuyot at mabigat na pagpapastol; mahusay sa mahalumigmig at well-drained na lugar; karaniwang ginagamit sa mga multi-species mix",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "complete-guide-tropical-cover-crop-seeds"
+   ]
+  },
+  {
+   "id": "tol-complete-guide-tropical-cove-fil-2",
+   "locale": "fil",
+   "find": "Mga\\ plantation\\ system\\ na\\ may\\ bahagyang\\ lilim,\\ cacao\\ understory,\\ mixed\\ legume\\ cover",
+   "put": "Mga plantation system na may lilim, mula bahagya hanggang mabigat, cacao understory, mixed legume cover",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "complete-guide-tropical-cover-crop-seeds"
+   ]
+  },
+  {
+   "id": "tol-complete-guide-tropical-cove-es-1",
+   "locale": "es",
+   "find": "Tolerancia\\ a\\ la\\ sombra\\ parcial,\\ buen\\ desempeño\\ en\\ sitios\\ húmedos\\ y\\ bien\\ drenados,\\ de\\ uso\\ común\\ en\\ mezclas\\ de\\ varias\\ especies",
+   "put": "Alta tolerancia a la sombra intensa, la sequía y el pastoreo intenso; buen desempeño en sitios húmedos y bien drenados; de uso común en mezclas de varias especies",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "complete-guide-tropical-cover-crop-seeds"
+   ]
+  },
+  {
+   "id": "tol-complete-guide-tropical-cove-es-2",
+   "locale": "es",
+   "find": "Sistemas\\ de\\ plantación\\ con\\ sombra\\ parcial,\\ sotobosque\\ de\\ cacao,\\ coberturas\\ mixtas\\ de\\ leguminosas",
+   "put": "Sistemas de plantación con sombra, de parcial a intensa, sotobosque de cacao, coberturas mixtas de leguminosas",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "complete-guide-tropical-cover-crop-seeds"
+   ]
+  },
+  {
+   "id": "tol-complete-guide-tropical-cove-id-1",
+   "locale": "id",
+   "find": "Tahan\\ naungan\\ sebagian,\\ tumbuh\\ baik\\ di\\ lokasi\\ lembap\\ berdrainase\\ baik,\\ umum\\ digunakan\\ dalam\\ campuran\\ beberapa\\ spesies",
+   "put": "Toleransi tinggi terhadap naungan berat, kekeringan, dan penggembalaan berat; tumbuh baik di lokasi lembap berdrainase baik; umum digunakan dalam campuran beberapa spesies",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "complete-guide-tropical-cover-crop-seeds"
+   ]
+  },
+  {
+   "id": "tol-complete-guide-tropical-cove-id-2",
+   "locale": "id",
+   "find": "Sistem\\ perkebunan\\ dengan\\ naungan\\ sebagian,\\ tanaman\\ bawah\\ tegakan\\ kakao,\\ penutup\\ kacangan\\ campuran",
+   "put": "Sistem perkebunan ternaungi, dari naungan sebagian hingga berat, tanaman bawah tegakan kakao, penutup kacangan campuran",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "complete-guide-tropical-cover-crop-seeds"
+   ]
+  },
+  {
+   "id": "tol-cover-crops-for-philippine-c-en-1",
+   "locale": "en",
+   "find": "Persistent\\ under\\ partial\\ shade,\\ suited\\ to\\ older\\ closed\\-canopy\\ coconut\\ stands",
+   "put": "Persistent under heavy shade, suited to older closed-canopy coconut stands",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-coconut"
+   ]
+  },
+  {
+   "id": "tol-cover-crops-for-philippine-c-fil-1",
+   "locale": "fil",
+   "find": "Tumatagal\\ sa\\ ilalim\\ ng\\ bahagyang\\ lilim,\\ kaya\\ angkop",
+   "put": "Tumatagal sa ilalim ng mabigat na lilim, kaya angkop",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-coconut"
+   ]
+  },
+  {
+   "id": "tol-cover-crops-for-philippine-c-es-1",
+   "locale": "es",
+   "find": "Persistente\\ bajo\\ sombra\\ parcial,\\ adecuada",
+   "put": "Persistente bajo sombra intensa, adecuada",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-coconut"
+   ]
+  },
+  {
+   "id": "tol-cover-crops-for-philippine-c-id-1",
+   "locale": "id",
+   "find": "Bertahan\\ di\\ bawah\\ naungan\\ sebagian,\\ cocok\\ untuk\\ tegakan\\ kelapa",
+   "put": "Bertahan di bawah naungan berat, cocok untuk tegakan kelapa",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-coconut"
+   ]
+  }
+ ]
+}
