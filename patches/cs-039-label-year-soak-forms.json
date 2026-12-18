@@ -1,7 +1,7 @@
 {
  "store": "chemiseed",
  "active": true,
- "apply": false,
+ "apply": true,
  "report_outdated": true,
  "languages": [
   "ms",
@@ -11,7 +11,7 @@
   "pt-BR",
   "th"
  ],
- "status": "cs-039, 18 Dec 2026, second dry run. Rootlife soaking (decision 12: 1 hour in water at normal temperature, or 10 to 30 minutes in lukewarm water); the rate credit's year (decision 22) on the four seed products, the cover crop collection and the records with the sentence form; Seed Activator to its pack label (Shaharil, 18 Dec: whatever the pack label says, we follow that for the website and the catalog): product text, seed product lines, sample form, llms page body, About, supplier page, distributor page, nine articles. About (ms, id) and the supplier page (ms, id) were already marked outdated: brought level with English here (sister-company wording, palette pass on About). L14 phone hint example; A2 point 3 one trap per form named contact[hp_url]; L7 developer notes removed from the ten form pages. Spanish and French pages that never carried the year are registered again unchanged (refresh). Notes n39-* run last and only report.",
+ "status": "cs-039, 18 Dec 2026, apply after the second dry run (11:09Z: 446 changes as simulated, 7 refresh, no errors; the only writes to translations marked outdated are About and the supplier page in ms and id, brought level on purpose). Rootlife soaking (decision 12: 1 hour in water at normal temperature, or 10 to 30 minutes in lukewarm water); the rate credit's year (decision 22) on the four seed products, the cover crop collection and the records with the sentence form; Seed Activator to its pack label (Shaharil, 18 Dec: whatever the pack label says, we follow that for the website and the catalog): product text, seed product lines, sample form, llms page body, About, supplier page, distributor page, nine articles. About (ms, id) and the supplier page (ms, id) were already marked outdated: brought level with English here (sister-company wording, palette pass on About). L14 phone hint example; A2 point 3 one trap per form named contact[hp_url]; L7 developer notes removed from the ten form pages. Spanish and French pages that never carried the year are registered again unchanged (refresh). Notes n39-* run last and only report.",
  "refresh": [
   {
    "type": "page",
