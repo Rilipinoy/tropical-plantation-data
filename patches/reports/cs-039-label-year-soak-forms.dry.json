@@ -1,26 +1,6 @@
 {
  "check": [
   {
-   "handle": "about-us",
-   "locale": "ms",
-   "type": "page"
-  },
-  {
-   "handle": "about-us",
-   "locale": "id",
-   "type": "page"
-  },
-  {
-   "handle": "cover-crop-seeds-supplier-southeast-asia",
-   "locale": "ms",
-   "type": "page"
-  },
-  {
-   "handle": "cover-crop-seeds-supplier-southeast-asia",
-   "locale": "id",
-   "type": "page"
-  },
-  {
    "handle": "cover-crops-oil-palm-replanting-malaysia",
    "locale": "es",
    "type": "page"
@@ -58,7 +38,104 @@
  ],
  "errors": [],
  "mode": "dry",
- "outdated": [],
+ "outdated": [
+  {
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "ms",
+   "type": "page"
+  },
+  {
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-supplier-southeast-asia",
+   "key": "body_html",
+   "locale": "ms",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-supplier-southeast-asia",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "the-science-behind-soil-health-a-beginners-guide-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "summary_html",
+   "locale": "ms",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_title",
+   "locale": "ms",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_description",
+   "locale": "ms",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "summary_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_title",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "summary_html",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_title",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_description",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "33212058632279",
+   "key": "value",
+   "locale": "ms",
+   "type": "metafield"
+  },
+  {
+   "handle": "33212058632279",
+   "key": "value",
+   "locale": "id",
+   "type": "metafield"
+  }
+ ],
  "patch": "cs-039-label-year-soak-forms",
  "rows": [
   {
@@ -1157,6 +1234,258 @@
    "action": "change",
    "handle": "about-us",
    "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<strong>Seed Activator</strong>: peningkat percambahan dengan bakteria rizobium untuk penu"
+   ],
+   "n": 1,
+   "near": "px 0;\">Produk Tambahan (Dikeluarkan oleh Chemiseed)</h4>\n\n<p style=\"margin: 0;\"><strong>Seed Activator</strong>: peningkat percambahan dengan bakteria rizobium untuk penubuhan tanaman yang lebih baik. <strong>CSB Organico</strong>: baja organik lepas perlahan untuk nutrisi tanama",
+   "note": false,
+   "rule": "c39-sa-about-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Pembeli di Filipina dilayan oleh syarikat saudara kami, Kudzu Seeds Trading."
+   ],
+   "n": 1,
+   "near": "p>Kami membekal kepada pembeli di seluruh dunia atas permintaan, dari Malaysia. Pembeli di Filipina dilayan oleh syarikat saudara kami, Kudzu Seeds Trading.</p>\n<p style=\"font-size: 0.95em; color: #555;\">Apabila negara destinasi memerlu",
+   "note": false,
+   "rule": "c39-about-sister-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<div class=\"cs-about\" "
+   ],
+   "n": 1,
+   "near": "<div class=\"cs-about\" style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-",
+   "note": false,
+   "rule": "c39-about-wrap-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "</p>\n\n\n</div>"
+   ],
+   "n": 1,
+   "near": "k 2003 | Membekal kepada pembeli di seluruh dunia atas permintaan, dari Malaysia</p>\n\n\n</div>",
+   "note": false,
+   "rule": "c39-about-tail-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "#1a3a4a"
+   ],
+   "n": 26,
+   "near": "ound: linear-gradient(135deg, #f0f7fb 0%, #e3eef5 100%); border-left: 4px solid #1a3a4a; padding: 28px 32px; border-radius: 0 8px 8px 0; margin-bottom: 32px;\">\n\n<h2 st",
+   "note": false,
+   "rule": "c39-about-c1-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "color: #2e75b6;"
+   ],
+   "n": 8,
+   "near": "\"margin: 0;\"><strong>Laman Web:</strong> <a href=\"https://chemiseed.com\" style=\"color: #2e75b6;\">chemiseed.com</a></p>\n\n\n</div>\n\n<div style=\"background: #f0f7fb; border-radius",
+   "note": false,
+   "rule": "c39-about-c2-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "color: #777;"
+   ],
+   "n": 1,
+   "near": "order: 2px solid #ffffff;\">E-mel Kami</a>\n\n</div>\n\n<p style=\"font-size: 0.85em; color: #777; text-align: center; margin-top: 32px; padding-top: 16px; border-top: 1px solid ",
+   "note": false,
+   "rule": "c39-about-c3-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<div style=\"background: #f0f7fb; border-radius: 8px; padding: 20px;\">"
+   ],
+   "n": 2,
+   "near": "lumns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-bottom: 32px;\">\n\n<div style=\"background: #f0f7fb; border-radius: 8px; padding: 20px;\">\n\n<p style=\"margin: 0 0 8px 0;\"><strong>Nama Syarikat:</strong> Chemiseed Sdn. B",
+   "note": false,
+   "rule": "c39-about-c4-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "border-radius: 8px; padding: 20px; text-align: center;\">"
+   ],
+   "n": 4,
+   "near": "in-bottom: 32px;\">\n\n<div style=\"background: #ffffff; border: 1px solid #d4e6f0; border-radius: 8px; padding: 20px; text-align: center;\">\n\n<p style=\"font-weight: bold; color: #0F4C3A; font-size: 1.05em; margin: 0 0 6p",
+   "note": false,
+   "rule": "c39-about-c5-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<strong>Seed Activator</strong>: peningkat perkecambahan dengan bakteri rhizobium untuk pe"
+   ],
+   "n": 1,
+   "near": "8px 0;\">Produk Tambahan (Diproduksi oleh Chemiseed)</h4>\n\n<p style=\"margin: 0;\"><strong>Seed Activator</strong>: peningkat perkecambahan dengan bakteri rhizobium untuk peningkatan penanaman tanaman. <strong>CSB Organico</strong>: pupuk organik lepas lambat untuk nutrisi tanaman",
+   "note": false,
+   "rule": "c39-sa-about-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Pembeli di Filipina dilayani oleh perusahaan saudari kami, Kudzu Seeds Trading."
+   ],
+   "n": 1,
+   "near": "/h3>\n<p>Kami memasok pembeli di seluruh dunia sesuai permintaan, dari Malaysia. Pembeli di Filipina dilayani oleh perusahaan saudari kami, Kudzu Seeds Trading.</p>\n<p style=\"font-size: 0.95em; color: #555;\">Apabila negara tujuan mensyaratk",
+   "note": false,
+   "rule": "c39-about-sister-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<div class=\"cs-about\" "
+   ],
+   "n": 1,
+   "near": "<div class=\"cs-about\" style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-",
+   "note": false,
+   "rule": "c39-about-wrap-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "</p>\n\n\n</div>"
+   ],
+   "n": 1,
+   "near": "n sejak 2003 | Memasok pembeli di seluruh dunia sesuai permintaan, dari Malaysia</p>\n\n\n</div>",
+   "note": false,
+   "rule": "c39-about-tail-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "#1a3a4a"
+   ],
+   "n": 26,
+   "near": "ound: linear-gradient(135deg, #f0f7fb 0%, #e3eef5 100%); border-left: 4px solid #1a3a4a; padding: 28px 32px; border-radius: 0 8px 8px 0; margin-bottom: 32px;\">\n\n<h2 st",
+   "note": false,
+   "rule": "c39-about-c1-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "color: #2e75b6;"
+   ],
+   "n": 8,
+   "near": "\"margin: 0;\"><strong>Situs web:</strong> <a href=\"https://chemiseed.com\" style=\"color: #2e75b6;\">chemiseed.com</a></p>\n\n\n</div>\n\n<div style=\"background: #f0f7fb; border-radius",
+   "note": false,
+   "rule": "c39-about-c2-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "color: #777;"
+   ],
+   "n": 1,
+   "near": "order: 2px solid #ffffff;\">Email Kami</a>\n\n</div>\n\n<p style=\"font-size: 0.85em; color: #777; text-align: center; margin-top: 32px; padding-top: 16px; border-top: 1px solid ",
+   "note": false,
+   "rule": "c39-about-c3-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<div style=\"background: #f0f7fb; border-radius: 8px; padding: 20px;\">"
+   ],
+   "n": 2,
+   "near": "lumns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-bottom: 32px;\">\n\n<div style=\"background: #f0f7fb; border-radius: 8px; padding: 20px;\">\n\n<p style=\"margin: 0 0 8px 0;\"><strong>Nama Perusahaan:</strong> Chemiseed Sdn.",
+   "note": false,
+   "rule": "c39-about-c4-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "border-radius: 8px; padding: 20px; text-align: center;\">"
+   ],
+   "n": 4,
+   "near": "in-bottom: 32px;\">\n\n<div style=\"background: #ffffff; border: 1px solid #d4e6f0; border-radius: 8px; padding: 20px; text-align: center;\">\n\n<p style=\"font-weight: bold; color: #0F4C3A; font-size: 1.05em; margin: 0 0 6p",
+   "note": false,
+   "rule": "c39-about-c5-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
    "locale": "es",
    "matched": [
     "<strong>Seed Activator</strong>: un potenciador de la germinación con bacterias rizobios p"
@@ -1165,6 +1494,104 @@
    "near": "0 8px 0;\">Otros productos (fabricados por Chemiseed)</h4>\n<p style=\"margin: 0;\"><strong>Seed Activator</strong>: un potenciador de la germinación con bacterias rizobios para mejorar el establecimiento de los cultivos. <strong>CSB Organico</strong>: un fertilizante orgánico de liberación lenta par",
    "note": false,
    "rule": "c39-sa-about-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 2,
+   "near": "n>Recommended seeding rates, each species sown alone (Chemiseed recommendation, 2026 catalogue). Read the note below the table before ordering Mucuna.</caption>\n<thead><tr>\n<",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 2,
+   "near": "enyemaian yang disyorkan, setiap spesies ditanam sendirian (Cadangan Chemiseed, katalog 2026). Baca nota di bawah jadual sebelum membuat pesanan Mucuna.</caption>\n<thead><t",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 2,
+   "near": "ian yang direkomendasikan, tiap spesies ditanam tunggal (Rekomendasi Chemiseed, katalog 2026). Baca catatan di bawah tabel sebelum memesan Mucuna.</caption>\n<thead><tr>\n<th",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 1,
+   "near": "d fruit trees</a></li>\n<li><a href=\"/pages/e-catalogue\">Chemiseed product range 2026 catalogue</a></li>\n</ul>\n\n</div>\n\n<script type=\"application/ld+json\">\n{\n  \"@context\": \"ht",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "advanced-cover-crop-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 5,
+   "near": "ate calculations use Chemiseed's recommended rates for each species sown alone (2026 catalogue). When multiple species are selected, enter your own rate; mixture quantities a",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "advanced-cover-crop-calculator",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 5,
+   "near": "maian yang disyorkan oleh Chemiseed bagi setiap spesies yang ditanam sendirian (katalog 2026). Apabila lebih daripada satu spesies dipilih, masukkan kadar anda sendiri; kua",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "advanced-cover-crop-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 5,
+   "near": " benih yang direkomendasikan Chemiseed untuk tiap spesies yang ditanam tunggal (katalog 2026). Bila lebih dari satu spesies dipilih, masukkan dosis Anda sendiri; jumlah cam",
+   "note": true,
+   "rule": "n39-year",
    "type": "page"
   },
   {
@@ -2624,6 +3051,146 @@
    "type": "page"
   },
   {
+   "action": "note",
+   "handle": "e-catalogue",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 1,
+   "near": "ct_Range_2026_cover.jpg?v=1787682531\" alt=\"Cover of the Chemiseed product range 2026 catalogue\" loading=\"lazy\" width=\"900\" height=\"1165\"></div>\n</div>\n\n<div class=\"ec-grid\">\n",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "best-cover-crop-oil-palm-southeast-asia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 8,
+   "near": "th a recommended seeding rate of 10 kg/ha sown alone (Chemiseed recommendation, 2026 catalogue), is the standard cover on open and immature ground, with Calopogonium mucunoid",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "best-cover-crop-oil-palm-southeast-asia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 8,
+   "near": "dar semaian yang disyorkan 10 kg/ha jika ditanam sendirian (Cadangan Chemiseed, katalog 2026), ialah penutup standard di tanah terbuka dan belum matang, dengan Calopogonium",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "best-cover-crop-oil-palm-southeast-asia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 8,
+   "near": "nih yang direkomendasikan 10 kg/ha bila ditanam tunggal (Rekomendasi Chemiseed, katalog 2026), adalah penutup standar di lahan terbuka dan areal tanaman belum menghasilkan ",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 1,
+   "near": "px\"><strong>Source of the recommended rates:</strong> Chemiseed recommendation (2026 catalogue), each for one species sown alone.</p>\n<p style=\"margin-top:12px\"><strong>Three",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "gin-top:12px\"><strong>Sumber kadar yang disyorkan:</strong> Cadangan Chemiseed (katalog 2026), setiap satu untuk satu spesies yang ditanam sendirian.</p>\n<p style=\"margin-t",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "\"><strong>Sumber takaran yang direkomendasikan:</strong> Rekomendasi Chemiseed (katalog 2026), masing-masing untuk satu spesies yang ditanam tunggal.</p>\n<p style=\"margin-t",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "pueraria-javanica-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 1,
+   "near": "Recommended seeding rate</h4>\n<p>10 kg/ha sown alone (Chemiseed recommendation, 2026 catalogue). Seed count is 60,000 to 90,000 seeds per kilogram (Tropical Forages, where th",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "pueraria-javanica-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "ih yang disyorkan</h4>\n\n<p>10 kg/ha jika ditanam sendirian (Cadangan Chemiseed, katalog 2026). Bilangan biji ialah 60,000 hingga 90,000 biji sekilogram (Tropical Forages, y",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "pueraria-javanica-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "direkomendasikan</h4>\n\n<p>10 kg/ha bila ditanam tunggal (Rekomendasi Chemiseed, katalog 2026). Jumlah biji 60.000 hingga 90.000 per kilogram (Tropical Forages, yang mencant",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
    "action": "change",
    "handle": "cover-crop-seeds-supplier-southeast-asia",
    "key": "body_html",
@@ -2638,6 +3205,104 @@
    "type": "page"
   },
   {
+   "action": "note",
+   "handle": "cover-crop-seeds-supplier-southeast-asia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 1,
+   "near": "or:#555;font-size:.95em;\">Seeding rates shown are the Chemiseed recommendation (2026 catalogue). These rates are for one species sown alone. For a mixture, the quantity of ea",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-supplier-southeast-asia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<td>Penggalak percambahan dengan rizobium (dikeluarkan oleh Chemiseed)</td>\n<td>Rawatan be"
+   ],
+   "n": 1,
+   "near": "nahanan air</td>\n</tr>\n<tr>\n<td><strong>Seed Activator</strong></td>\n<td>-</td>\n<td>Penggalak percambahan dengan rizobium (dikeluarkan oleh Chemiseed)</td>\n<td>Rawatan benih, penubuhan tanaman</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p style=\"color:#555;font-size:.95em;\">Kadar sem",
+   "note": false,
+   "rule": "c39-sa-sea-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-supplier-southeast-asia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Pembeli di Filipina juga boleh berurusan dengan syarikat saudara kami di Filipina, Kudzu S"
+   ],
+   "n": 1,
+   "near": "umen yang diperlukan.</p>\n</div>\n<div class=\"service-box\">\n<h3>Filipina</h3>\n<p>Pembeli di Filipina juga boleh berurusan dengan syarikat saudara kami di Filipina, Kudzu Seeds Trading.</p>\n</div>\n</div>\n<h2 class=\"section-title\">Dokumentasi eksport, dinyatakan den",
+   "note": false,
+   "rule": "c39-sea-ph-ms",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-seeds-supplier-southeast-asia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "#555;font-size:.95em;\">Kadar semaian yang ditunjukkan ialah Cadangan Chemiseed (katalog 2026). Kadar ini adalah untuk satu spesies yang ditanam sendirian. Bagi campuran, ku",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-supplier-southeast-asia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<td>Peningkat perkecambahan dengan rizobium (diproduksi oleh Chemiseed)</td>\n<td>Perlakuan"
+   ],
+   "n": 1,
+   "near": "retensi air</td>\n</tr>\n<tr>\n<td><strong>Seed Activator</strong></td>\n<td>-</td>\n<td>Peningkat perkecambahan dengan rizobium (diproduksi oleh Chemiseed)</td>\n<td>Perlakuan benih, pertumbuhan awal tanaman</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p style=\"color:#555;font-size:.95em;\">Takaran b",
+   "note": false,
+   "rule": "c39-sa-sea-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-supplier-southeast-asia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Pembeli di Filipina juga dapat berhubungan dengan perusahaan saudari kami di Filipina, Kud"
+   ],
+   "n": 1,
+   "near": " yang dipersyaratkan.</p>\n</div>\n<div class=\"service-box\">\n<h3>Filipina</h3>\n<p>Pembeli di Filipina juga dapat berhubungan dengan perusahaan saudari kami di Filipina, Kudzu Seeds Trading.</p>\n</div>\n</div>\n<h2 class=\"section-title\">Dokumen ekspor, dinyatakan secara a",
+   "note": false,
+   "rule": "c39-sea-ph-id",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-seeds-supplier-southeast-asia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": ";font-size:.95em;\">Takaran benih yang ditampilkan adalah Rekomendasi Chemiseed (katalog 2026). Takaran ini untuk satu spesies yang ditanam tunggal. Untuk campuran, jumlah t",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
    "action": "change",
    "handle": "cover-crop-seeds-supplier-southeast-asia",
    "key": "body_html",
@@ -2649,6 +3314,48 @@
    "near": "ión de agua</td>\n</tr>\n<tr>\n<td><strong>Seed Activator</strong></td>\n<td>-</td>\n<td>Potenciador de la germinación con rizobios (fabricado por Chemiseed)</td>\n<td>Tratamiento de semillas, establecimiento del cultivo</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p style=\"color:#555;font-size:.95em;\">Las dosis",
    "note": false,
    "rule": "c39-sa-sea-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 5,
+   "near": ">Pueraria javanica (PJ)</td>\n<td>10 kg/ha sown alone (Chemiseed recommendation, 2026 catalogue)</td>\n<td>Set on the quotation</td>\n</tr>\n<tr>\n<td>Calopogonium mucunoides (CM)",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 5,
+   "near": "ria javanica (PJ)</td>\n<td>10 kg/ha jika ditanam sendirian (Cadangan Chemiseed, katalog 2026)</td>\n<td>Ditetapkan dalam sebut harga</td>\n</tr>\n<tr>\n<td>Calopogonium mucunoi",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 5,
+   "near": "ia javanica (PJ)</td>\n<td>10 kg/ha bila ditanam tunggal (Rekomendasi Chemiseed, katalog 2026)</td>\n<td>Ditetapkan dalam penawaran</td>\n</tr>\n<tr>\n<td>Calopogonium mucunoide",
+   "note": true,
+   "rule": "n39-year",
    "type": "page"
   },
   {
@@ -2736,6 +3443,20 @@
    "type": "page"
   },
   {
+   "action": "note",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 6,
+   "near": "es\n- Recommended seeding rate (sown alone): 10 kg/ha (Chemiseed recommendation, 2026 catalogue)\n- More information: https://chemiseed.com/products/pueraria-javanica-pj\n\n### C",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
    "action": "change",
    "handle": "llms-txt",
    "key": "body_html",
@@ -2761,6 +3482,20 @@
    "near": "ts\n\n### Seed Activator (Eksklusif untuk Chemiseed)\n- Nama penuh: Seed Activator\n- Kategori: Rawatan benih\n- Pengilang: Chemiseed Sdn. Bhd.\n- Penerangan: Produk rawatan benih yang bertujuan menyokong percambahan dan kecergasan awal anak benih bagi benih tanaman penutup bumi dan benih tropika lain. Tiada peratusan percambahan yang dijamin diterbitkan.\n- Kegunaan sasaran: Rawatan benih sebelum menyemai\n- Maklumat lanjut: https://chemiseed.com/products/seed-activator\n\n### CSB Organ",
    "note": false,
    "rule": "c39-sa-llms-ms",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 6,
+   "near": "Kadar semaian yang disyorkan (ditanam sendirian): 10 kg/ha (Cadangan Chemiseed, katalog 2026)\n- Maklumat lanjut: https://chemiseed.com/products/pueraria-javanica-pj\n\n### Ca",
+   "note": true,
+   "rule": "n39-year",
    "type": "page"
   },
   {
@@ -2792,6 +3527,20 @@
    "type": "page"
   },
   {
+   "action": "note",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 6,
+   "near": "benih yang direkomendasikan (ditanam tunggal): 10 kg/ha (Rekomendasi Chemiseed, katalog 2026)\n- Informasi lebih lanjut: https://chemiseed.com/products/pueraria-javanica-pj\n",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
    "action": "change",
    "handle": "llms-txt",
    "key": "body_html",
@@ -2803,6 +3552,678 @@
    "near": "\n\n### Seed Activator (exclusivo de Chemiseed)\n- Nombre completo: Seed Activator\n- Categoría: Tratamiento de semillas\n- Fabricante: Chemiseed Sdn. Bhd.\n- Descripción: Producto para el tratamiento de semillas destinado a apoyar la germinación y el vigor temprano de las plántulas en semillas de cultivos de cobertura y otras semillas tropicales. No se publica un porcentaje de germinación garantizado.\n- Uso previsto: Tratamiento de semillas antes de la siembra\n- Más información: https://chemiseed.com/products/seed-activator\n\n### CSB Organ",
    "note": false,
    "rule": "c39-sa-llms-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 3,
+   "near": "ate: 1 kg/ha sown alone, drilled or planted in holes (Chemiseed recommendation, 2026 catalogue); not broadcast. MB can also be raised in a nursery and transplanted: in MPOB's",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 3,
+   "near": "an: 1 kg/ha jika ditanam sendirian, dalam alur atau lubang (Cadangan Chemiseed, katalog 2026); tidak ditabur. MB juga boleh disemai di tapak semaian dan dipindah tanam: dal",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 3,
+   "near": "g/ha bila ditanam tunggal, dalam alur atau lubang tanam (Rekomendasi Chemiseed, katalog 2026); tidak disebar. MB juga dapat disemai di pembibitan lalu dipindahtanamkan: dal",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 2,
+   "near": " MB. Recommended seeding rate (sown alone): 10 kg/ha (Chemiseed recommendation, 2026 catalogue).</p>\n<p><strong>Supporting: Calopogonium mucunoides (CM)</strong></p>\n<p>Toler",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 2,
+   "near": "Kadar semaian yang disyorkan (ditanam sendirian): 10 kg/ha (Cadangan Chemiseed, katalog 2026).</p>\n<p><strong>Sokongan: Calopogonium mucunoides (CM)</strong></p>\n<p>Tahan t",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 2,
+   "near": "benih yang direkomendasikan (ditanam tunggal): 10 kg/ha (Rekomendasi Chemiseed, katalog 2026).</p>\n<p><strong>Pendukung: Calopogonium mucunoides (CM)</strong></p>\n<p>Tahan ",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "plantation-buyer-cover-crop-seeds",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 1,
+   "near": " a recommended seeding rate (sown alone) of 10 kg/ha (Chemiseed recommendation, 2026 catalogue). Best on open and immature ground; PJ thins as the canopy closes, so plan a sh",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "plantation-buyer-cover-crop-seeds",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": " kadar semaian yang disyorkan (ditanam sendirian) 10 kg/ha (Cadangan Chemiseed, katalog 2026). Paling sesuai di kawasan terbuka dan tanaman belum matang; PJ menipis apabila",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "plantation-buyer-cover-crop-seeds",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": " benih yang direkomendasikan (ditanam tunggal) 10 kg/ha (Rekomendasi Chemiseed, katalog 2026). Paling cocok di lahan terbuka dan tanaman belum menghasilkan; PJ menipis saat",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "document-center",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Product catalogue 2026"
+   ],
+   "n": 1,
+   "near": "ss=\"dc-grid\">\n<div class=\"dc-card\">\n<span class=\"dc-tag\">Download now</span><h2>Product catalogue 2026</h2>\n<p>The full Chemiseed range in one PDF: nine product lines with specificat",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "document-center",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Katalog produk 2026"
+   ],
+   "n": 1,
+   "near": "grid\">\n<div class=\"dc-card\">\n<span class=\"dc-tag\">Muat turun sekarang</span><h2>Katalog produk 2026</h2>\n<p>Rangkaian penuh Chemiseed dalam satu PDF: sembilan barisan produk denga",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "document-center",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Katalog produk 2026"
+   ],
+   "n": 1,
+   "near": "=\"dc-grid\">\n<div class=\"dc-card\">\n<span class=\"dc-tag\">Unduh sekarang</span><h2>Katalog produk 2026</h2>\n<p>Rangkaian lengkap Chemiseed dalam satu PDF: sembilan lini produk dengan",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 8,
+   "near": "ate: 1 kg/ha sown alone, drilled or planted in holes (Chemiseed recommendation, 2026 catalogue); it can also be raised in a nursery and transplanted, and it is not broadcast.",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 8,
+   "near": "an: 1 kg/ha jika ditanam sendirian, dalam alur atau lubang (Cadangan Chemiseed, katalog 2026); MB juga boleh disemai di tapak semaian dan dipindahkan, dan tidak ditabur. Li",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 8,
+   "near": "g/ha bila ditanam tunggal, dalam alur atau lubang tanam (Rekomendasi Chemiseed, katalog 2026); MB juga dapat dibibitkan di persemaian lalu dipindahkan, dan tidak disebar. L",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 4,
+   "near": "strong> recommended seeding rate 10 kg/ha sown alone (Chemiseed recommendation, 2026 catalogue); in a mixture, the quantity of each species is set on the quotation. Soak the ",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 4,
+   "near": "dar semaian yang disyorkan 10 kg/ha jika ditanam sendirian (Cadangan Chemiseed, katalog 2026); dalam campuran, kuantiti setiap spesies ditetapkan dalam sebut harga. Rendam ",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "centrosema-pubescens-cover-crop-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 4,
+   "near": "nih yang direkomendasikan 10 kg/ha bila ditanam tunggal (Rekomendasi Chemiseed, katalog 2026); dalam campuran, jumlah tiap spesies ditetapkan dalam penawaran. Rendam benih ",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "calopogonium-mucunoides-cover-crop-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 1,
+   "near": "strong> recommended seeding rate 10 kg/ha sown alone (Chemiseed recommendation, 2026 catalogue); for a mixture, the quantity of each species is set on the quotation for your ",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "calopogonium-mucunoides-cover-crop-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "dar semaian yang disyorkan 10 kg/ha jika ditanam sendirian (Cadangan Chemiseed, katalog 2026); bagi campuran, kuantiti setiap spesies ditetapkan dalam sebut harga untuk tap",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "calopogonium-mucunoides-cover-crop-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "nih yang direkomendasikan 10 kg/ha bila ditanam tunggal (Rekomendasi Chemiseed, katalog 2026); untuk campuran, jumlah tiap spesies ditetapkan dalam penawaran untuk lokasi A",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 3,
+   "near": "ong>Seeding:</strong> recommended 5 kg/ha sown alone (Chemiseed recommendation, 2026 catalogue); soak the seed in warm water before sowing. In a mixture, the quantity is set ",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 3,
+   "near": "adar semaian yang disyorkan 5 kg/ha jika ditanam sendirian (Cadangan Chemiseed, katalog 2026); rendam biji benih dalam air suam sebelum menyemai. Bagi campuran, kuantiti di",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "calopogonium-caeruleum-cover-crop-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 3,
+   "near": "enih yang direkomendasikan 5 kg/ha bila ditanam tunggal (Rekomendasi Chemiseed, katalog 2026); rendam benih dalam air hangat sebelum ditanam. Untuk campuran, jumlahnya dite",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "green-manure-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 6,
+   "near": "rate 1 kg/ha sown alone, drilled or planted in holes (Chemiseed recommendation, 2026 catalogue); MB is not broadcast. MB can also be raised in a nursery and transplanted; in ",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "green-manure-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 6,
+   "near": "kan 1 kg/ha jika ditanam sendirian, dalam alur atau lubang (Cadangan Chemiseed, katalog 2026); MB tidak ditabur. MB juga boleh disemai di tapak semaian dan dipindahkan; dal",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "green-manure-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 6,
+   "near": "g/ha bila ditanam tunggal, dalam alur atau lubang tanam (Rekomendasi Chemiseed, katalog 2026); MB tidak disebar. MB juga dapat dibibitkan di persemaian lalu dipindahkan; da",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "how-to-order-from-indonesia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 2,
+   "near": "will scope the quote accordingly.</p>\n<p>Chemiseed's recommended seeding rates (2026 catalogue), each for the species sown alone, drilled or planted in holes, are: Pueraria j",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "how-to-order-from-indonesia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 2,
+   "near": "iakan sebut harga sewajarnya.</p>\n<p>Kadar benih yang disyorkan oleh Chemiseed (katalog 2026), setiap satu untuk spesies yang ditanam sendirian, dalam alur atau lubang, ial",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "how-to-order-from-indonesia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 2,
+   "near": "nawaran sesuai kebutuhan.</p>\n<p>Takaran benih yang direkomendasikan Chemiseed (katalog 2026), masing-masing untuk spesies yang ditanam tunggal, dalam alur atau lubang tana",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-indonesian-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 1,
+   "near": "soil conditioner</a></li>\n</ul>\n<p><small>References: Chemiseed recommendation (2026 catalogue) for the PJ, CM, CP, CC and MB seeding rates, each sown alone; MPOB TT No. 501 ",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-indonesian-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "pi tanah SoilBoost EA 1kg</a></li>\n</ul>\n<p><small>Rujukan: Cadangan Chemiseed (katalog 2026) untuk kadar benih PJ, CM, CP, CC dan MB, setiap satu ditanam sendirian; MPOB T",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-indonesian-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "nah SoilBoost EA 1kg</a></li>\n</ul>\n<p><small>Referensi: Rekomendasi Chemiseed (katalog 2026) untuk takaran penyemaian PJ, CM, CP, CC, dan MB, masing-masing ditanam tunggal",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-sumatra-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 8,
+   "near": "MB), 1 kg/ha sown alone, drilled or planted in holes (Chemiseed recommendation, 2026 catalogue); MB can also be raised in a nursery and transplanted (320 seedlings/ha in MPOB",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-sumatra-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 8,
+   "near": "B), 1 kg/ha jika ditanam sendirian, dalam alur atau lubang (Cadangan Chemiseed, katalog 2026); MB juga boleh disemai di nurseri dan dipindahkan (320 anak pokok/ha dalam uji",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-sumatra-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 8,
+   "near": "g/ha bila ditanam tunggal, dalam alur atau lubang tanam (Rekomendasi Chemiseed, katalog 2026); MB juga dapat dibibitkan di persemaian lalu dipindahkan (320 bibit/ha dalam u",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-kalimantan-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 5,
+   "near": "</strong> Pueraria javanica (PJ) 10 kg/ha sown alone (Chemiseed recommendation, 2026 catalogue); Mucuna bracteata (MB) 1 kg/ha sown alone, drilled or planted in holes, or rai",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-kalimantan-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 5,
+   "near": "ng> Pueraria javanica (PJ) 10 kg/ha jika ditanam sendirian (Cadangan Chemiseed, katalog 2026); Mucuna bracteata (MB) 1 kg/ha jika ditanam sendirian, dalam alur atau lubang,",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-kalimantan-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 5,
+   "near": "g> Pueraria javanica (PJ) 10 kg/ha bila ditanam tunggal (Rekomendasi Chemiseed, katalog 2026); Mucuna bracteata (MB) 1 kg/ha bila ditanam tunggal, dalam alur atau lubang ta",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-indonesian-rubber",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 9,
+   "near": "a (PJ), recommended seeding rate 10 kg/ha sown alone (Chemiseed recommendation, 2026 catalogue).</li>\n<li>\n<strong>Nitrogen reference point (PJ):</strong> approximately 250 k",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-indonesian-rubber",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 9,
+   "near": "kadar benih yang disyorkan 10 kg/ha jika ditanam sendirian (Cadangan Chemiseed, katalog 2026).</li>\n<li>\n<strong>Titik rujukan nitrogen (PJ):</strong> kira-kira 250 kg N se",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-indonesian-rubber",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 9,
+   "near": "ian yang direkomendasikan 10 kg/ha bila ditanam tunggal (Rekomendasi Chemiseed, katalog 2026).</li>\n<li>\n<strong>Titik acuan nitrogen (PJ):</strong> sekitar 250 kg N per he",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-sabah-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 1,
+   "near": ", CC 5 kg/ha and MB 1 kg/ha, each sown alone, are the Chemiseed recommendation (2026 catalogue); mixture quantities are set on the quotation. The MB nursery planting of 320 s",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-sabah-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": " kg/ha dan MB 1 kg/ha, setiap satu ditanam sendirian, ialah Cadangan Chemiseed (katalog 2026); kuantiti campuran ditetapkan dalam sebut harga. Penanaman MB dari tapak semai",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-sabah-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "a, dan MB 1 kg/ha, masing-masing ditanam tunggal, adalah Rekomendasi Chemiseed (katalog 2026); jumlah campuran ditetapkan dalam penawaran. Penanaman MB dari pembibitan seba",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-sarawak-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 5,
+   "near": "neer. Usually sown in a mixture. 10 kg/ha sown alone (Chemiseed recommendation, 2026 catalogue); in a mixture, the quantity is set on the quotation.</td>\n</tr>\n<tr>\n<td>Immat",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-sarawak-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 5,
+   "near": "ya ditanam dalam campuran. 10 kg/ha jika ditanam sendirian (Cadangan Chemiseed, katalog 2026); bagi campuran, kuantiti ditetapkan dalam sebut harga.</td>\n</tr>\n<tr>\n<td>Ant",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-sarawak-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 5,
+   "near": "a ditanam dalam campuran. 10 kg/ha bila ditanam tunggal (Rekomendasi Chemiseed, katalog 2026); untuk campuran, jumlahnya ditetapkan dalam penawaran.</td>\n</tr>\n<tr>\n<td>Gaw",
+   "note": true,
+   "rule": "n39-year",
    "type": "page"
   },
   {
@@ -2820,6 +4241,20 @@
    "type": "page"
   },
   {
+   "action": "note",
+   "handle": "cover-crops-oil-palm-replanting-malaysia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 1,
+   "near": "s for PJ, CM, CP, CC and MB, each sown alone, are the Chemiseed recommendation (2026 catalogue); mixture quantities are set on the quotation. The mixture figures quoted are t",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
    "action": "change",
    "handle": "cover-crops-oil-palm-replanting-malaysia",
    "key": "body_html",
@@ -2831,6 +4266,20 @@
    "near": "ukan sehektar?</summary>\n<div>Kadar semaian yang disyorkan (ditanam sendirian), daripada katalog Chemiseed 2026: PJ 10 kg/ha, CM 10 kg/ha, CP 10 kg/ha, CC 5 kg/ha dan MB 1 kg/ha, dalam alur at",
    "note": false,
    "rule": "c39-cat-rep-ms",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-oil-palm-replanting-malaysia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "PJ, CM, CP, CC dan MB, setiap satu ditanam sendirian, ialah Cadangan Chemiseed (katalog 2026); kuantiti campuran ditetapkan dalam sebut harga. Angka campuran yang disebut i",
+   "note": true,
+   "rule": "n39-year",
    "type": "page"
   },
   {
@@ -2848,6 +4297,242 @@
    "type": "page"
   },
   {
+   "action": "note",
+   "handle": "cover-crops-oil-palm-replanting-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "M, CP, CC, dan MB, masing-masing ditanam tunggal, adalah Rekomendasi Chemiseed (katalog 2026); jumlah campuran ditetapkan dalam penawaran. Angka campuran yang disebut adala",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "refresh",
+   "handle": "cover-crops-oil-palm-replanting-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [],
+   "n": 1,
+   "near": "",
+   "note": false,
+   "rule": "refresh",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-malaysian-smallholders",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 4,
+   "near": "d 5 kg/ha sown alone for Calopogonium caeruleum (CC) (Chemiseed recommendation, 2026 catalogue). For Mucuna bracteata (MB), the recommended seeding rate is 1 kg/ha sown alone",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-malaysian-smallholders",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 4,
+   "near": "ha jika ditanam sendirian bagi Calopogonium caeruleum (CC) (Cadangan Chemiseed, katalog 2026). Bagi Mucuna bracteata (MB), kadar semaian yang disyorkan ialah 1 kg/ha jika d",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-malaysian-smallholders",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 4,
+   "near": " bila ditanam tunggal untuk Calopogonium caeruleum (CC) (Rekomendasi Chemiseed, katalog 2026). Untuk Mucuna bracteata (MB), takaran benih yang direkomendasikan adalah 1 kg/",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 1,
+   "near": "mitations:</strong> Recommended seeding rates are the Chemiseed recommendation (2026 catalogue), for one species sown alone; Mucuna bracteata seedling plantings are from MPOB",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": ">Rujukan dan had:</strong> Kadar benih yang disyorkan ialah Cadangan Chemiseed (katalog 2026), untuk satu spesies yang ditanam sendirian; penanaman anak benih Mucuna bracte",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "government-cover-crop-supply-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "san:</strong> Takaran benih yang direkomendasikan adalah Rekomendasi Chemiseed (katalog 2026), untuk satu spesies yang ditanam tunggal; penanaman bibit Mucuna bracteata dar",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-oil-palm-replanting-indonesia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 5,
+   "near": "</strong> Pueraria javanica (PJ) 10 kg/ha sown alone (Chemiseed recommendation, 2026 catalogue); Mucuna bracteata (MB) 1 kg/ha sown alone, drilled or planted in holes, or rai",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-oil-palm-replanting-indonesia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 5,
+   "near": "ng> Pueraria javanica (PJ) 10 kg/ha jika ditanam sendirian (Cadangan Chemiseed, katalog 2026); Mucuna bracteata (MB) 1 kg/ha jika ditanam sendirian, dalam alur atau lubang,",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-oil-palm-replanting-indonesia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 5,
+   "near": "g> Pueraria javanica (PJ) 10 kg/ha bila ditanam tunggal (Rekomendasi Chemiseed, katalog 2026); Mucuna bracteata (MB) 1 kg/ha bila ditanam tunggal, dalam alur atau lubang ta",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-indonesian-smallholders",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 3,
+   "near": "ed in holes, or raised in a nursery and transplanted (Chemiseed recommendation, 2026 catalogue)</li>\n<li>\n<strong>Shade-persistent for canopy closure:</strong> Centrosema pub",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-indonesian-smallholders",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 3,
+   "near": "atau lubang, atau disemai di tapak semaian dan dipindahkan (Cadangan Chemiseed, katalog 2026)</li>\n<li>\n<strong>Toleran naungan untuk penutupan kanopi:</strong> Centrosema ",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-indonesian-smallholders",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 3,
+   "near": "g tanam, atau dibibitkan di pembibitan lalu dipindahkan (Rekomendasi Chemiseed, katalog 2026)</li>\n<li>\n<strong>Tahan naungan untuk penutupan kanopi:</strong> Centrosema pu",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "government-cover-crop-supply-indonesia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 1,
+   "near": "mitations:</strong> Recommended seeding rates are the Chemiseed recommendation (2026 catalogue), for each species sown alone; Mucuna bracteata nursery plantings are from MPOB",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "government-cover-crop-supply-indonesia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": ">Rujukan dan had:</strong> Kadar benih yang disyorkan ialah Cadangan Chemiseed (katalog 2026), bagi setiap spesies yang ditanam sendirian; penanaman anak pokok Mucuna bract",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "government-cover-crop-supply-indonesia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "san:</strong> Takaran benih yang direkomendasikan adalah Rekomendasi Chemiseed (katalog 2026), untuk tiap spesies yang ditanam tunggal; penanaman bibit Mucuna bracteata dar",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
    "action": "change",
    "handle": "cover-crops-west-africa-oil-palm",
    "key": "body_html",
@@ -2859,6 +4544,20 @@
    "near": "etle.</p>\n<h2>Species and recommended seeding rates</h2>\n<p>The rates below are Chemiseed recommendations from our 2026 catalogue, drilled or planted in holes. These rates are for one species sown alone. For a ",
    "note": false,
    "rule": "c39-cat-wa-en",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 5,
+   "near": "t 8 months (PROSEA 11).</td>\n<td>10 kg/ha sown alone; Chemiseed recommendation (2026 catalogue)</td>\n</tr>\n<tr>\n<td><a href=\"/products/calopogonium-mucunoides-cm\">Calopogoniu",
+   "note": true,
+   "rule": "n39-year",
    "type": "page"
   },
   {
@@ -2876,6 +4575,20 @@
    "type": "page"
   },
   {
+   "action": "note",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 5,
+   "near": "da 8 bulan (PROSEA 11).</td><td>10 kg/ha ditanam sendirian; Cadangan Chemiseed (katalog 2026)</td></tr><tr><td><a href=\"/ms/products/calopogonium-mucunoides-cm\">Calopogoniu",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
    "action": "change",
    "handle": "cover-crops-west-africa-oil-palm",
    "key": "body_html",
@@ -2887,6 +4600,44 @@
    "near": ">Spesies dan dosis benih yang direkomendasikan</h2><p>Dosis di bawah ini adalah rekomendasi Chemiseed dari katalog 2026 kami, dalam alur atau lubang tanam. Dosis ini untuk satu spesies yang ditanam tunggal",
    "note": false,
    "rule": "c39-cat-wa-id",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 5,
+   "near": "a 8 bulan (PROSEA 11).</td><td>10 kg/ha ditanam tunggal; Rekomendasi Chemiseed (katalog 2026)</td></tr><tr><td><a href=\"/id/products/calopogonium-mucunoides-cm\">Calopogoniu",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "refresh",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [],
+   "n": 1,
+   "near": "",
+   "note": false,
+   "rule": "refresh",
+   "type": "page"
+  },
+  {
+   "action": "refresh",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [],
+   "n": 1,
+   "near": "",
+   "note": false,
+   "rule": "refresh",
    "type": "page"
   },
   {
@@ -2904,6 +4655,20 @@
    "type": "page"
   },
   {
+   "action": "note",
+   "handle": "cover-crops-cocoa-west-africa",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 4,
+   "near": "t 8 months (PROSEA 11).</td>\n<td>10 kg/ha sown alone; Chemiseed recommendation (2026 catalogue)</td>\n</tr>\n<tr>\n<td><a href=\"/products/calopogonium-mucunoides-cm\">Calopogoniu",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
    "action": "change",
    "handle": "cover-crops-cocoa-west-africa",
    "key": "body_html",
@@ -2918,6 +4683,20 @@
    "type": "page"
   },
   {
+   "action": "note",
+   "handle": "cover-crops-cocoa-west-africa",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 4,
+   "near": "da 8 bulan (PROSEA 11).</td><td>10 kg/ha ditanam sendirian; Cadangan Chemiseed (katalog 2026)</td></tr><tr><td><a href=\"/ms/products/calopogonium-mucunoides-cm\">Calopogoniu",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
    "action": "change",
    "handle": "cover-crops-cocoa-west-africa",
    "key": "body_html",
@@ -2929,6 +4708,44 @@
    "near": "s benih yang direkomendasikan</h2><p>Dosis di bawah ini adalah dosis benih yang direkomendasikan Chemiseed dari katalog 2026. Dosis ini untuk satu spesies yang ditanam tunggal. Untuk campuran, jumlah tiap ",
    "note": false,
    "rule": "c39-cat-cn-id",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-cocoa-west-africa",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 4,
+   "near": "a 8 bulan (PROSEA 11).</td><td>10 kg/ha ditanam tunggal; Rekomendasi Chemiseed (katalog 2026)</td></tr><tr><td><a href=\"/id/products/calopogonium-mucunoides-cm\">Calopogoniu",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "refresh",
+   "handle": "cover-crops-cocoa-west-africa",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [],
+   "n": 1,
+   "near": "",
+   "note": false,
+   "rule": "refresh",
+   "type": "page"
+  },
+  {
+   "action": "refresh",
+   "handle": "cover-crops-cocoa-west-africa",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [],
+   "n": 1,
+   "near": "",
+   "note": false,
+   "rule": "refresh",
    "type": "page"
   },
   {
@@ -2946,6 +4763,20 @@
    "type": "page"
   },
   {
+   "action": "note",
+   "handle": "cover-crops-nigeria-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 5,
+   "near": "t 8 months (PROSEA 11).</td>\n<td>10 kg/ha sown alone; Chemiseed recommendation (2026 catalogue)</td>\n</tr>\n<tr>\n<td><a href=\"/products/calopogonium-mucunoides-cm\">Calopogoniu",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
    "action": "change",
    "handle": "cover-crops-nigeria-oil-palm",
    "key": "body_html",
@@ -2960,6 +4791,20 @@
    "type": "page"
   },
   {
+   "action": "note",
+   "handle": "cover-crops-nigeria-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 5,
+   "near": "da 8 bulan (PROSEA 11).</td><td>10 kg/ha ditanam sendirian; Cadangan Chemiseed (katalog 2026)</td></tr><tr><td><a href=\"/ms/products/calopogonium-mucunoides-cm\">Calopogoniu",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
    "action": "change",
    "handle": "cover-crops-nigeria-oil-palm",
    "key": "body_html",
@@ -2971,6 +4816,200 @@
    "near": "s benih yang direkomendasikan</h2><p>Dosis di bawah ini adalah dosis benih yang direkomendasikan Chemiseed dari katalog 2026. Dosis ini untuk satu spesies yang ditanam tunggal. Untuk campuran, jumlah tiap ",
    "note": false,
    "rule": "c39-cat-cn-id",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-nigeria-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 5,
+   "near": "a 8 bulan (PROSEA 11).</td><td>10 kg/ha ditanam tunggal; Rekomendasi Chemiseed (katalog 2026)</td></tr><tr><td><a href=\"/id/products/calopogonium-mucunoides-cm\">Calopogoniu",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "refresh",
+   "handle": "cover-crops-nigeria-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [],
+   "n": 1,
+   "near": "",
+   "note": false,
+   "rule": "refresh",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 1,
+   "near": "mmended seeding rates</h2>\n<p>Every rate below is the Chemiseed recommendation (2026 catalogue). These rates are for one species sown alone. For a mixture, the quantity of ea",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "r semaian yang disyorkan</h2><p>Setiap kadar di bawah ialah Cadangan Chemiseed (katalog 2026). Kadar ini adalah untuk satu spesies yang ditanam sendirian. Bagi campuran, ku",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "direkomendasikan</h2><p>Setiap dosis di bawah ini adalah Rekomendasi Chemiseed (katalog 2026). Dosis ini untuk satu spesies yang ditanam tunggal. Untuk campuran, jumlah tia",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 1,
+   "near": "mmended seeding rates</h2>\n<p>Every rate below is the Chemiseed recommendation (2026 catalogue). These rates are for one species sown alone. For a mixture, the quantity of ea",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "r semaian yang disyorkan</h2><p>Setiap kadar di bawah ialah Cadangan Chemiseed (katalog 2026). Kadar ini adalah untuk satu spesies yang ditanam sendirian. Bagi campuran, ku",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "direkomendasikan</h2><p>Setiap dosis di bawah ini adalah Rekomendasi Chemiseed (katalog 2026). Dosis ini untuk satu spesies yang ditanam tunggal. Untuk campuran, jumlah tia",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-central-america-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 6,
+   "near": "ecommended seeding rate, drilled or planted in holes: Chemiseed recommendation (2026 catalogue). These rates are for one species sown alone. For a mixture, the quantity of ea",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-central-america-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 6,
+   "near": "ah kadar semaian yang kami syorkan, dalam alur atau lubang: Cadangan Chemiseed (katalog 2026). Kadar ini adalah untuk satu spesies yang ditanam sendirian. Bagi campuran, ku",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-central-america-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 6,
+   "near": " yang kami rekomendasikan, dalam alur atau lubang tanam: Rekomendasi Chemiseed (katalog 2026). Dosis ini untuk satu spesies yang ditanam tunggal. Untuk campuran, jumlah tia",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 1,
+   "near": "recommended seeding rate for each species sown alone (Chemiseed recommendation, 2026 catalogue).</p>\n<div class=\"cs-tw\"><table>\n<thead><tr>\n<th>Species</th>\n<th>Use and estab",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": " yang disyorkan bagi setiap spesies yang ditanam sendirian (Cadangan Chemiseed, katalog 2026).</p><div class=\"cs-tw\"><table><thead><tr><th>Spesies</th><th>Kegunaan dan penu",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "irekomendasikan untuk tiap spesies yang ditanam tunggal (Rekomendasi Chemiseed, katalog 2026).</p><div class=\"cs-tw\"><table><thead><tr><th>Spesies</th><th>Kegunaan dan pert",
+   "note": true,
+   "rule": "n39-year",
    "type": "page"
   },
   {
@@ -3646,6 +5685,552 @@
    "type": "page"
   },
   {
+   "action": "note",
+   "handle": "cover-crops-thailand",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 2,
+   "near": "ibution. The recommended rate is 10 kg/ha sown alone (Chemiseed recommendation, 2026 catalogue); the quantity for your site is confirmed on the quotation. The most defensible",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-thailand",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 2,
+   "near": "maian yang disyorkan ialah 10 kg/ha jika ditanam sendirian (Cadangan Chemiseed, katalog 2026); kuantiti untuk tapak anda disahkan dalam sebut harga. Angka nitrogen yang dit",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-thailand",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 2,
+   "near": "g direkomendasikan adalah 10 kg/ha bila ditanam tunggal (Rekomendasi Chemiseed, katalog 2026); jumlah untuk lokasi Anda dikonfirmasi dalam penawaran harga. Angka nitrogen t",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-vietnam",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 4,
+   "near": "ems. Recommended seeding rate (sown alone): 10 kg/ha (Chemiseed recommendation, 2026 catalogue); the quantity for your site is confirmed on the quotation. The most defensible",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-vietnam",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 4,
+   "near": "Kadar semaian yang disyorkan (ditanam sendirian): 10 kg/ha (Cadangan Chemiseed, katalog 2026); kuantiti untuk tapak anda disahkan dalam sebut harga. Angka nitrogen yang dit",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-vietnam",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 4,
+   "near": "benih yang direkomendasikan (ditanam tunggal): 10 kg/ha (Rekomendasi Chemiseed, katalog 2026); jumlah untuk lokasi Anda dikonfirmasi dalam penawaran harga. Angka nitrogen t",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-india",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 2,
+   "near": "tes. Recommended seeding rate (sown alone): 10 kg/ha (Chemiseed recommendation, 2026 catalogue). The most defensible published nitrogen figure for this species comes from a s",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-india",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 2,
+   "near": "Kadar semaian yang disyorkan (ditanam sendirian): 10 kg/ha (Cadangan Chemiseed, katalog 2026). Angka nitrogen terbitan yang paling kukuh bagi spesies ini datang daripada sa",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-india",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 2,
+   "near": "benih yang direkomendasikan (ditanam tunggal): 10 kg/ha (Rekomendasi Chemiseed, katalog 2026). Angka nitrogen terpublikasi yang paling dapat dipertanggungjawabkan untuk spe",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-png",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 2,
+   "near": "n. Recommended seeding rate (sown alone): 10 kg/ha, a Chemiseed recommendation (2026 catalogue). The most defensible published nitrogen figure for this species comes from a s",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-png",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 2,
+   "near": "semaian yang disyorkan (ditanam sendirian): 10 kg/ha, iaitu Cadangan Chemiseed (katalog 2026). Angka nitrogen terbitan yang paling kukuh bagi spesies ini datang daripada sa",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-png",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 2,
+   "near": "yang direkomendasikan (ditanam tunggal): 10 kg/ha, yaitu Rekomendasi Chemiseed (katalog 2026). Angka nitrogen terpublikasi yang paling dapat dipertanggungjawabkan untuk spe",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-africa",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 5,
+   "near": "t 8 months (PROSEA 11).</td>\n<td>10 kg/ha sown alone; Chemiseed recommendation (2026 catalogue)</td>\n</tr>\n<tr>\n<td><a href=\"/products/calopogonium-mucunoides-cm\">Calopogoniu",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-africa",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 5,
+   "near": "da 8 bulan (PROSEA 11).</td><td>10 kg/ha ditanam sendirian; Cadangan Chemiseed (katalog 2026)</td></tr><tr><td><a href=\"/ms/products/calopogonium-mucunoides-cm\">Calopogoniu",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-africa",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 5,
+   "near": "a 8 bulan (PROSEA 11).</td><td>10 kg/ha ditanam tunggal; Rekomendasi Chemiseed (katalog 2026)</td></tr><tr><td><a href=\"/id/products/calopogonium-mucunoides-cm\">Calopogoniu",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-brunei",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 5,
+   "near": "ems. Recommended seeding rate (sown alone): 10 kg/ha (Chemiseed recommendation, 2026 catalogue). The most defensible published nitrogen figure for this species comes from a s",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-brunei",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 5,
+   "near": "Kadar semaian yang disyorkan (ditanam sendirian): 10 kg/ha (Cadangan Chemiseed, katalog 2026). Angka nitrogen terbitan yang paling kukuh bagi spesies ini datang daripada sa",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-brunei",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 5,
+   "near": "maian yang direkomendasikan (ditanam tunggal): 10 kg/ha (Rekomendasi Chemiseed, katalog 2026). Angka nitrogen terpublikasi yang paling dapat dipertanggungjawabkan untuk spe",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-cambodia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 3,
+   "near": "ate. Recommended seeding rate (sown alone): 10 kg/ha (Chemiseed recommendation, 2026 catalogue). The most defensible published nitrogen figure for this species comes from a s",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-cambodia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 3,
+   "near": "Kadar semaian yang disyorkan (ditanam sendirian): 10 kg/ha (Cadangan Chemiseed, katalog 2026). Angka nitrogen terbitan yang paling kukuh bagi spesies ini datang daripada sa",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-cambodia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 3,
+   "near": "maian yang direkomendasikan (ditanam tunggal): 10 kg/ha (Rekomendasi Chemiseed, katalog 2026). Angka nitrogen terpublikasi yang paling dapat dipertanggungjawabkan untuk spe",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-laos",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 3,
+   "near": "tes. Recommended seeding rate (sown alone): 10 kg/ha (Chemiseed recommendation, 2026 catalogue). The most defensible published nitrogen figure for this species comes from a s",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-laos",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 3,
+   "near": "Kadar semaian yang disyorkan (ditanam sendirian): 10 kg/ha (Cadangan Chemiseed, katalog 2026). Angka nitrogen terbitan yang paling kukuh bagi spesies ini datang daripada sa",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-laos",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 3,
+   "near": "maian yang direkomendasikan (ditanam tunggal): 10 kg/ha (Rekomendasi Chemiseed, katalog 2026). Angka nitrogen terpublikasi yang paling dapat dipertanggungjawabkan untuk spe",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-singapore",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 4,
+   "near": "ber. Recommended seeding rate (sown alone): 10 kg/ha (Chemiseed recommendation, 2026 catalogue). The most defensible published nitrogen figure for this species comes from a s",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-singapore",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 4,
+   "near": "Kadar semaian yang disyorkan (ditanam sendirian): 10 kg/ha (Cadangan Chemiseed, katalog 2026). Angka nitrogen terbitan yang paling kukuh bagi spesies ini datang daripada sa",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-singapore",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 4,
+   "near": "benih yang direkomendasikan (ditanam tunggal): 10 kg/ha (Rekomendasi Chemiseed, katalog 2026). Angka nitrogen terpublikasi yang paling dapat dipertanggungjawabkan untuk spe",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-taiwan",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 3,
+   "near": "ems. Recommended seeding rate (sown alone): 10 kg/ha (Chemiseed recommendation, 2026 catalogue). It is suited to orchard inter-rows and tea blocks where light at ground level",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-taiwan",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 3,
+   "near": "Kadar semaian yang disyorkan (ditanam sendirian): 10 kg/ha (Cadangan Chemiseed, katalog 2026). Ia sesuai untuk barisan antara kebun dan blok teh di mana cahaya di paras tan",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-taiwan",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 3,
+   "near": "benih yang direkomendasikan (ditanam tunggal): 10 kg/ha (Rekomendasi Chemiseed, katalog 2026). Cocok untuk barisan antar-kebun dan blok teh di mana cahaya di permukaan tana",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-sri-lanka",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 3,
+   "near": "ng rate for Pueraria javanica is 10 kg/ha sown alone (Chemiseed recommendation, 2026 catalogue); the quantity for your site is confirmed on the quotation. The most defensible",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-sri-lanka",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 3,
+   "near": "gi Pueraria javanica ialah 10 kg/ha jika ditanam sendirian (Cadangan Chemiseed, katalog 2026); kuantiti untuk tapak anda disahkan dalam sebut harga. Angka nitrogen yang dit",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-sri-lanka",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 3,
+   "near": " Pueraria javanica adalah 10 kg/ha bila ditanam tunggal (Rekomendasi Chemiseed, katalog 2026); jumlah untuk lokasi Anda dikonfirmasi dalam penawaran harga. Angka nitrogen t",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 4,
+   "near": "s. Recommended seeding rate (sown alone): 10 kg/ha, a Chemiseed recommendation (2026 catalogue). <a href=\"/products/pueraria-javanica-pj\">View PJ</a>.</dd>\n<dt id=\"calopogoni",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 4,
+   "near": "semaian yang disyorkan (ditanam sendirian): 10 kg/ha, iaitu Cadangan Chemiseed (katalog 2026). <a href=\"/products/pueraria-javanica-pj\">Lihat PJ</a>.</dd>\n<dt id=\"calopogon",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 4,
+   "near": "yang direkomendasikan (ditanam tunggal): 10 kg/ha, yaitu Rekomendasi Chemiseed (katalog 2026). <a href=\"/products/pueraria-javanica-pj\">Lihat PJ</a>.</dd>\n<dt id=\"calopogon",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 3,
+   "near": " dependable all-rounder: 10 kg/ha of seed sown alone (Chemiseed recommendation, 2026 catalogue), and approximately 250 kg N/ha/yr accumulated in above-ground biomass in one t",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 3,
+   "near": "oleh yang boleh diharap: 10 kg/ha benih jika ditanam sendirian (syor Chemiseed, katalog 2026), dan kira-kira 250 kg N/ha/tahun terkumpul dalam biojisim atas tanah dalam sat",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 3,
+   "near": "g dapat diandalkan: 10 kg/ha benih bila ditanam tunggal (rekomendasi Chemiseed, katalog 2026), dan sekitar 250 kg N/ha/tahun terakumulasi dalam biomassa di atas tanah dalam",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
    "action": "change",
    "handle": "plantation-data",
    "key": "body_html",
@@ -3924,6 +6509,418 @@
    "note": false,
    "rule": "c39-phone-hint",
    "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-ecuador-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 1,
+   "near": "mmended seeding rates</h2>\n<p>Every rate below is the Chemiseed recommendation (2026 catalogue), for seed as sold and one species sown alone, drilled or planted in holes. For",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "mine-rehabilitation-cover-crops-coir-net",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 1,
+   "near": "</td>\n</tr>\n</tbody>\n</table></div>\n<p>These are Chemiseed's recommended rates (2026 catalogue) for seed as sold and one species sown alone, drilled or planted in holes. For ",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "mine-rehabilitation-cover-crops-coir-net",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "ha</td></tr>\n</tbody>\n</table></div>\n<p>Dosis di atas adalah anjuran Chemiseed (katalog 2026) untuk benih sebagaimana dijual dan satu spesies yang ditanam tunggal, dalam al",
+   "note": true,
+   "rule": "n39-year",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-which-cover-crop-suits-your-estate",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 2,
+   "near": "ed: 10 kg/ha sown alone, drilled or planted in holes (Chemiseed recommendation, 2026 catalogue)</td>\n<td>Sown from seed: 1 kg/ha sown alone, drilled or planted in holes (Chem",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-which-cover-crop-suits-your-estate",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 2,
+   "near": "h: 10 kg/ha jika ditanam sendirian, dalam alur atau lubang (Cadangan Chemiseed, katalog 2026)</td>\n<td>Disemai daripada benih: 1 kg/ha jika ditanam sendirian, dalam alur at",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-which-cover-crop-suits-your-estate",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 2,
+   "near": "g/ha bila ditanam tunggal, dalam alur atau lubang tanam (Rekomendasi Chemiseed, katalog 2026)</td>\n<td>Ditanam dari benih: 1 kg/ha bila ditanam tunggal, dalam alur atau lub",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "how-to-calculate-cover-crop-seed-rates-for-your-plantation",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue",
+    "Product catalogue 2026"
+   ],
+   "n": 4,
+   "near": "eed rates by species</h3>\n<p>The rates below are Chemiseed's recommended rates (2026 catalogue), each for one species sown alone, drilled or planted in holes. For a mixture, ",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "how-to-calculate-cover-crop-seed-rates-for-your-plantation",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Katalog produk 2026",
+    "katalog 2026"
+   ],
+   "n": 4,
+   "near": "gikut spesies</h3>\n<p>Kadar di bawah ialah kadar yang disyorkan oleh Chemiseed (katalog 2026), setiap satu untuk satu spesies yang ditanam sendirian, dalam alur atau lubang",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "how-to-calculate-cover-crop-seed-rates-for-your-plantation",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Katalog produk 2026",
+    "katalog 2026"
+   ],
+   "n": 4,
+   "near": "pesies</h3>\n<p>Dosis di bawah ini adalah dosis yang direkomendasikan Chemiseed (katalog 2026), masing-masing untuk satu spesies yang ditanam tunggal, dalam alur atau lubang",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "how-to-calculate-cover-crop-seed-rates-for-your-plantation",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Product catalogue 2026"
+   ],
+   "n": 1,
+   "near": "calforages.info (species fact sheets).</li>\n<li>Chemiseed Sdn. Bhd. (2026). <em>Product catalogue 2026</em>: recommended seeding rates, each species sown alone (Chemiseed recommendat",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "calopogonium-mucunoides-cm-erosion-control-for-young-oil-palm-blocks",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 1,
+   "near": "strong> recommended seeding rate 10 kg/ha sown alone (Chemiseed recommendation, 2026 catalogue); CM is usually sown in a legume mixture, and for a mixture, the quantity of ea",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "calopogonium-mucunoides-cm-erosion-control-for-young-oil-palm-blocks",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "dar semaian yang disyorkan 10 kg/ha jika ditanam sendirian (Cadangan Chemiseed, katalog 2026); CM biasanya disemai dalam campuran kekacang, dan bagi campuran, kuantiti seti",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "calopogonium-mucunoides-cm-erosion-control-for-young-oil-palm-blocks",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "nih yang direkomendasikan 10 kg/ha bila ditanam tunggal (Rekomendasi Chemiseed, katalog 2026); CM biasanya ditanam dalam campuran legum, dan untuk campuran, jumlah tiap spe",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue",
+    "Product catalogue 2026"
+   ],
+   "n": 3,
+   "near": " the recommended seeding rate of 10 kg/ha sown alone (Chemiseed recommendation, 2026 catalogue; the quantity for your site is confirmed on the quotation). Apply SoilBoost EA ",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Katalog 2026",
+    "katalog 2026"
+   ],
+   "n": 3,
+   "near": "emaian yang disyorkan, 10 kg/hektar jika ditanam sendirian (Cadangan Chemiseed, katalog 2026; kuantiti untuk tapak anda disahkan dalam sebut harga). Gunakan SoilBoost EA pa",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Katalog 2026",
+    "katalog 2026"
+   ],
+   "n": 3,
+   "near": "ih yang direkomendasikan, 10 kg/ha bila ditanam tunggal (Rekomendasi Chemiseed, katalog 2026; jumlah untuk lokasi Anda dikonfirmasi dalam penawaran). Aplikasikan SoilBoost ",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Product catalogue 2026"
+   ],
+   "n": 1,
+   "near": "ture, Ecosystems &amp; Environment, 217, 79-88. <br>Chemiseed Sdn. Bhd. (2026). Product catalogue 2026: recommended seeding rates, each species sown alone.</p>\n\n  <h3>Recursos relaci",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "rubber-replanting-soil-biology",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 1,
+   "near": " the recommended seeding rate is 10 kg/ha sown alone (Chemiseed recommendation, 2026 catalogue), and the quantity for your site is confirmed on the quotation.<br>\n  • <a href",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "rubber-replanting-soil-biology",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "maian yang disyorkan ialah 10 kg/ha jika ditanam sendirian (Cadangan Chemiseed, katalog 2026), dan kuantiti untuk tapak anda disahkan dalam sebut harga.<br>\n  • <a href=\"/p",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "rubber-replanting-soil-biology",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "g direkomendasikan adalah 10 kg/ha bila ditanam tunggal (Rekomendasi Chemiseed, katalog 2026), dan jumlah untuk lokasi Anda dikonfirmasi dalam penawaran.<br>\n  • <a href=\"/",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "reading-soil-test-reports-malaysia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 1,
+   "near": "eraria-javanica-pj\">PJ</a> (10 kg seed/ha sown alone; Chemiseed recommendation, 2026 catalogue) or <a href=\"/products/mucuna-bracteata-mb\">MB</a> (1 kg seed/ha sown alone, dr",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "reading-soil-test-reports-malaysia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "javanica-pj\">PJ</a> (10 kg benih/ha jika ditanam sendirian; Cadangan Chemiseed, katalog 2026) atau <a href=\"/products/mucuna-bracteata-mb\">MB</a> (1 kg benih/ha jika ditana",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "reading-soil-test-reports-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "avanica-pj\">PJ</a> (10 kg benih/ha bila ditanam tunggal; Rekomendasi Chemiseed, katalog 2026) atau <a href=\"/products/mucuna-bracteata-mb\">MB</a> (1 kg benih/ha bila ditana",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 11,
+   "near": "nded 1 kg/ha sown alone, drilled or planted in holes (Chemiseed recommendation, 2026 catalogue); MB can also be raised in a nursery and transplanted: in MPOB's trial on deep ",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 11,
+   "near": "kan 1 kg/ha jika ditanam sendirian, dalam alur atau lubang (Cadangan Chemiseed, katalog 2026); MB juga boleh disemai di tapak semaian dan dipindahkan: dalam ujian MPOB di t",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 11,
+   "near": "g/ha bila ditanam tunggal, dalam alur atau lubang tanam (Rekomendasi Chemiseed, katalog 2026); MB juga dapat dibibitkan di persemaian lalu dipindahkan: dalam uji MPOB di ga",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 1,
+   "near": "s) 10 kg/ha, CC 5 kg/ha and Mucuna bracteata 1 kg/ha (Chemiseed recommendation, 2026 catalogue).</li>\n<li>\n<strong>Mixtures:</strong> These rates are for one species sown alo",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "bescens) 10 kg/ha, CC 5 kg/ha dan Mucuna bracteata 1 kg/ha (Cadangan Chemiseed, katalog 2026).</li>\n<li><strong>Campuran:</strong> Kadar ini adalah untuk satu spesies yang ",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "multi-species-cover-crop-mixes-pj-cm-cc-blend-advantages",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "ens) 10 kg/ha, CC 5 kg/ha, dan Mucuna bracteata 1 kg/ha (Rekomendasi Chemiseed, katalog 2026).</li>\n<li><strong>Campuran:</strong> Dosis ini untuk satu spesies yang ditanam",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
   },
   {
    "action": "change",
@@ -4066,6 +7063,20 @@
    "type": "article"
   },
   {
+   "action": "note",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 1,
+   "near": "rrow zone and covered lightly by harrowing or raking (Chemiseed recommendation, 2026 catalogue). This rate is for centro sown alone; for a mixture, the quantity of each speci",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
    "action": "change",
    "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
    "key": "body_html",
@@ -4094,6 +7105,20 @@
    "type": "article"
   },
   {
+   "action": "note",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "ang di zon antara baris dan ditutup ringan dengan menggaru (Cadangan Chemiseed, katalog 2026). Kadar ini adalah untuk centro yang ditanam sendirian; bagi campuran, kuantiti",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
    "action": "change",
    "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
    "key": "body_html",
@@ -4119,6 +7144,20 @@
    "near": "kasi pada benih yang kami pasok; rendam benih dalam air hangat sebelum ditanam. Aplikasikan <a href=\"/products/seed-activator\" style=\"color:#1a5276;\">Seed Activator</a> pada dosis yang direkomendasikan dan biarkan benih terhidrasi sesuai waktu yang tertera pada label produk sebelum penanaman. Langkah ini saja secara signifikan meningkatkan keseragaman penanaman tegakan dalam kondisi tropis.</p>\n<p>Dosis benih yang direkomendasikan (ditanam tunggal): 10 kg/ha untuk cent",
    "note": false,
    "rule": "c39-sa-cp2-id",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": " zona sela barisan lalu ditutup tipis dengan penggaruan (Rekomendasi Chemiseed, katalog 2026). Dosis ini untuk centro yang ditanam tunggal; untuk campuran, jumlah tiap spes",
+   "note": true,
+   "rule": "n39-year",
    "type": "article"
   },
   {
@@ -4189,6 +7228,20 @@
    "near": "ct the Chemiseed agronomy team for species-specific guidance on priming duration and Seed Activator application rates for your target species and establishment conditions.</p>\n<p>For large-scale sowing operations covering",
    "note": false,
    "rule": "c39-sa-pr3-en",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "seed-priming-legume-cover-crops-germination-tropical-malaysia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Seed Activator</a> is not a priming"
+   ],
+   "n": 1,
+   "near": "eeds</strong></h3>\n<p><a href=\"/products/seed-activator\" style=\"color:#1a5276;\">Seed Activator</a> is not a priming agent. It is a rhizobium active substrate: super-nodulating strains of nitrogen",
+   "note": true,
+   "rule": "n39-sa-claim",
    "type": "article"
   },
   {
@@ -4273,6 +7326,20 @@
    "near": "ngi tim agronomi Chemiseed untuk panduan spesifik spesies tentang durasi priming dan tingkat aplikasi Seed Activator untuk spesies target Anda dan kondisi pembentukan.</p>\n\n<p>Untuk operasi penanaman skala besar yang menca",
    "note": false,
    "rule": "c39-sa-pr3-id",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "seed-priming-legume-cover-crops-germination-tropical-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Seed Activator</a> bukan bahan priming"
+   ],
+   "n": 1,
+   "near": "eed</strong></h3>\n\n<p><a href=\"/products/seed-activator\" style=\"color:#1a5276;\">Seed Activator</a> bukan bahan priming. Produk ini adalah substrat aktif rhizobium: strain bakteri penambat nitrogen y",
+   "note": true,
+   "rule": "n39-sa-claim",
    "type": "article"
   },
   {
@@ -4461,6 +7528,34 @@
    "action": "change",
    "handle": "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
    "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "timed planting, Seed Activator use, inoculation and circle management"
+   ],
+   "n": 1,
+   "near": "\n<p>Correctly established immature-phase cover crops (proper species selection, timed planting, Seed Activator use, inoculation and circle management) go on delivering weed suppression, nitrogen fixation, erosion control and soil",
+   "note": false,
+   "rule": "c39-sa-imx-en",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 1,
+   "near": "10 kg/ha and MB 1 kg/ha, drilled or planted in holes (Chemiseed recommendation, 2026 catalogue). These rates are for one species sown alone. For a mixture, the quantity of ea",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+   "key": "body_html",
    "locale": "ms",
    "matched": [
     "Penggunaan <a href=\"/products/seed-activator\">Seed Activator</a> (rawatan benih yang mengg"
@@ -4483,6 +7578,34 @@
    "near": "kan 5 g Rhizobium bagi setiap kg benih untuk campuran kekacang penutup buminya. <a href=\"/products/seed-activator\">Seed Activator</a> sudah mengandungi inokulan rizobium bersama nutrien daripada kompos, jadi benih yang dirawat membawa kedua-dua bakteria dan nutrien awal ke dalam tanah, sebagai asas biologi yang kukuh untuk sistem tanaman penutup bumi yang produktif dari hari pertama.</p>\n<p>Tanaman penutup bumi fasa belum matang yang ditanam dengan betul (pemili",
    "note": false,
    "rule": "c39-sa-im2-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "penanaman tepat pada masanya, penggunaan Seed Activator, inokulasi dan pengurusan bulatan"
+   ],
+   "n": 1,
+   "near": "bumi fasa belum matang yang ditanam dengan betul (pemilihan spesies yang betul, penanaman tepat pada masanya, penggunaan Seed Activator, inokulasi dan pengurusan bulatan) terus memberikan penindasan rumpai, pengikatan nitrogen, kawalan hakisan dan p",
+   "note": false,
+   "rule": "c39-sa-imx-ms",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "irian): PJ 10 kg/ha dan MB 1 kg/ha, dalam alur atau lubang (Cadangan Chemiseed, katalog 2026). Kadar ini adalah untuk satu spesies yang ditanam sendirian. Bagi campuran, ku",
+   "note": true,
+   "rule": "n39-year",
    "type": "article"
   },
   {
@@ -4517,6 +7640,34 @@
    "action": "change",
    "handle": "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
    "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "penanaman tepat waktu, penggunaan Seed Activator, inokulasi, dan pengelolaan piringan"
+   ],
+   "n": 1,
+   "near": "tup tanah fase imatur yang dibangun dengan benar (pemilihan spesies yang tepat, penanaman tepat waktu, penggunaan Seed Activator, inokulasi, dan pengelolaan piringan) terus memberikan penekanan gulma, fiksasi nitrogen, pengendalian erosi, dan pe",
+   "note": false,
+   "rule": "c39-sa-imx-id",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "J 10 kg/ha dan MB 1 kg/ha, dalam alur atau lubang tanam (Rekomendasi Chemiseed, katalog 2026). Dosis ini untuk satu spesies yang ditanam tunggal. Untuk campuran, jumlah tia",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+   "key": "body_html",
    "locale": "es",
    "matched": [
     "Usar <a href=\"/es/products/seed-activator-activador-de-semillas\">Seed Activator</a> (un tr"
@@ -4539,6 +7690,62 @@
    "near": " 5 g de Rhizobium por kg de semilla para su mezcla de leguminosas de cobertura. <a href=\"/es/products/seed-activator-activador-de-semillas\">Seed Activator</a> ya contiene un inoculante de rizobios junto con nutrientes derivados de compost, por lo que la semilla tratada lleva al suelo tanto las bacterias como una nutrición temprana, lo que ofrece una base biológica sólida para un sistema de cultivo de cobertura productivo desde el primer día.</p>\n\n<p>Los cultivos de cobertura de la fase inmadura correctamente establecido",
    "note": false,
    "rule": "c39-sa-im2-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "siembra en el momento oportuno, uso de Seed Activator, inoculación y manejo de los platos"
+   ],
+   "n": 1,
+   "near": "de la fase inmadura correctamente establecidos (selección adecuada de especies, siembra en el momento oportuno, uso de Seed Activator, inoculación y manejo de los platos) siguen aportando supresión de malezas, fijación de nitrógeno, control de la er",
+   "note": false,
+   "rule": "c39-sa-imx-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 1,
+   "near": "led or planted in holes): MB 1 kg/ha and PJ 10 kg/ha (Chemiseed recommendation, 2026 catalogue). MB can also be raised in a nursery and transplanted; in MPOB's trial on deep ",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "irian, dalam alur atau lubang): MB 1 kg/ha dan PJ 10 kg/ha (Cadangan Chemiseed, katalog 2026). MB juga boleh disemai di tapak semaian dan dipindahkan; dalam percubaan MPOB ",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "lam alur atau lubang tanam): MB 1 kg/ha dan PJ 10 kg/ha (Rekomendasi Chemiseed, katalog 2026). MB juga dapat dibibitkan di pembibitan lalu dipindahkan; dalam uji coba MPOB ",
+   "note": true,
+   "rule": "n39-year",
    "type": "article"
   },
   {
@@ -4570,6 +7777,20 @@
    "type": "article"
   },
   {
+   "action": "note",
+   "handle": "calopogonium-caeruleum-shade-tolerant-cover-crop-malaysia-oil-palm-canopy",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 1,
+   "near": "e (sown alone): 5 kg/ha, drilled or planted in holes (Chemiseed recommendation, 2026 catalogue). This rate is for CC sown alone; for a mixture, the quantity of each species i",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
    "action": "change",
    "handle": "calopogonium-caeruleum-shade-tolerant-cover-crop-malaysia-oil-palm-canopy",
    "key": "body_html",
@@ -4598,6 +7819,20 @@
    "type": "article"
   },
   {
+   "action": "note",
+   "handle": "calopogonium-caeruleum-shade-tolerant-cover-crop-malaysia-oil-palm-canopy",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "orkan (ditanam sendirian): 5 kg/ha, dalam alur atau lubang (Cadangan Chemiseed, katalog 2026). Kadar ini adalah untuk CC yang ditanam sendirian; bagi campuran, kuantiti set",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
    "action": "change",
    "handle": "calopogonium-caeruleum-shade-tolerant-cover-crop-malaysia-oil-palm-canopy",
    "key": "body_html",
@@ -4623,6 +7858,20 @@
    "near": "itektur akar berbeda yang melengkapi kebiasaan CC yang merayap di tanah.</p>\n<p><a href=\"/products/calopogonium-caeruleum-cc\">Benih Calopogonium caeruleum</a> yang diperlakukan dengan <a href=\"/products/seed-activator\">Seed Activator</a> dan inokulan Bradyrhizobium yang sesuai memberikan hasil terbaik pada tanah masam Malaysia. Kontribusi fiksasi nitrogen CC di bawah kanopi tertutup, meskipun lebih rendah ",
    "note": false,
    "rule": "c39-sa-cc2-id",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "calopogonium-caeruleum-shade-tolerant-cover-crop-malaysia-oil-palm-canopy",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "ditanam tunggal): 5 kg/ha, dalam alur atau lubang tanam (Rekomendasi Chemiseed, katalog 2026). Dosis ini untuk CC yang ditanam tunggal; untuk campuran, jumlah tiap spesies ",
+   "note": true,
+   "rule": "n39-year",
    "type": "article"
   },
   {
@@ -4724,6 +7973,20 @@
    "type": "article"
   },
   {
+   "action": "note",
+   "handle": "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 1,
+   "near": "mmended seeding rate for PJ is 10 kg/ha sown alone, a Chemiseed recommendation (2026 catalogue). Coat the seed with <a href=\"/products/seed-activator\">Seed Activator</a>, a r",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
    "action": "change",
    "handle": "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management",
    "key": "body_html",
@@ -4735,6 +7998,20 @@
    "near": "ialah 10 kg/ha jika ditanam sendirian, iaitu Cadangan Chemiseed (katalog 2026). Di tanah getah berasid, penubuhan lebih terjamin dengan rawatan <a href=\"/products/seed-activator\">Seed Activator</a> dan inokulan Bradyrhizobium.</p>\n\n<p><a href=\"/products/calopogonium-caeruleum-cc\">Calopogonium caeruleum</a",
    "note": false,
    "rule": "c39-sa-rt-ms",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "yorkan bagi PJ ialah 10 kg/ha jika ditanam sendirian, iaitu Cadangan Chemiseed (katalog 2026). Salut biji benih dengan <a href=\"/products/seed-activator\">Seed Activator</a>",
+   "note": true,
+   "rule": "n39-year",
    "type": "article"
   },
   {
@@ -4752,6 +8029,20 @@
    "type": "article"
   },
   {
+   "action": "note",
+   "handle": "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "kan untuk PJ adalah 10 kg/ha bila ditanam tunggal, yaitu Rekomendasi Chemiseed (katalog 2026). Lapisi benih dengan <a href=\"/products/seed-activator\">Seed Activator</a>, ya",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
    "action": "change",
    "handle": "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management",
    "key": "body_html",
@@ -4763,6 +8054,135 @@
    "near": "comendada para PJ es de 10 kg/ha sembrada sola, una recomendación de Chemiseed. En los suelos ácidos de caucho, el establecimiento es más fiable con el tratamiento con <a href=\"/es/products/seed-activator-activador-de-semillas\">Seed Activator</a> y un inoculante de Bradyrhizobium.</p>\n\n<p><a href=\"/es/products/semillas-calopogonium-caeruleum-cc\">Calopogonium ",
    "note": false,
    "rule": "c39-sa-rt-es",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "calopogonium-caeruleum-vs-mucunoides",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue",
+    "Product catalogue 2026"
+   ],
+   "n": 3,
+   "near": "is 5 kg/ha for caeruleum and 10 kg/ha for mucunoides (Chemiseed recommendation, 2026 catalogue). For a mixture, the quantity of each species is set on the quotation for your ",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "calopogonium-caeruleum-vs-mucunoides",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Katalog 2026",
+    "katalog 2026"
+   ],
+   "n": 3,
+   "near": " ialah 5 kg/ha bagi caeruleum dan 10 kg/ha bagi mucunoides (Cadangan Chemiseed, katalog 2026). Bagi campuran, kuantiti setiap spesies ditetapkan dalam sebut harga untuk tap",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "calopogonium-caeruleum-vs-mucunoides",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Katalog 2026",
+    "katalog 2026"
+   ],
+   "n": 3,
+   "near": "h 5 kg/ha untuk caeruleum dan 10 kg/ha untuk mucunoides (Rekomendasi Chemiseed, katalog 2026). Untuk campuran, jumlah tiap spesies ditetapkan dalam penawaran untuk lokasi A",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-seed-mix-design-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 1,
+   "near": "each species sown alone, drilled or planted in holes (Chemiseed recommendation, 2026 catalogue):</p>\n<ul>\n<li>Pueraria javanica: 10 kg/ha sown alone</li>\n<li>Calopogonium cae",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-seed-mix-design-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "iap spesies yang ditanam sendirian, dalam alur atau lubang (Cadangan Chemiseed, katalog 2026):</p>\n<ul>\n<li>Pueraria javanica: 10 kg/ha jika ditanam sendirian</li>\n<li>Calo",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crop-seed-mix-design-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "sies yang ditanam tunggal, dalam alur atau lubang tanam (Rekomendasi Chemiseed, katalog 2026):</p>\n<ul>\n<li>Pueraria javanica: 10 kg/ha bila ditanam tunggal</li>\n<li>Calopo",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "replant-year-cover-crop-establishment-calendar",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "2026 catalogue"
+   ],
+   "n": 1,
+   "near": " kg/ha for PJ and 5 kg/ha for Calopogonium caeruleum (Chemiseed recommendation, 2026 catalogue). These rates are for one species sown alone. Where the two are sown together, ",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "replant-year-cover-crop-establishment-calendar",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": ": 10 kg/ha bagi PJ dan 5 kg/ha bagi Calopogonium caeruleum (Cadangan Chemiseed, katalog 2026). Kadar ini adalah untuk satu spesies yang ditanam sendirian. Apabila kedua-dua",
+   "note": true,
+   "rule": "n39-year",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "replant-year-cover-crop-establishment-calendar",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "katalog 2026"
+   ],
+   "n": 1,
+   "near": "kg/ha untuk PJ dan 5 kg/ha untuk Calopogonium caeruleum (Rekomendasi Chemiseed, katalog 2026). Dosis ini untuk satu spesies yang ditanam tunggal. Jika keduanya ditanam bers",
+   "note": true,
+   "rule": "n39-year",
    "type": "article"
   },
   {
@@ -5802,6 +9222,20 @@
    "type": "product"
   },
   {
+   "action": "note",
+   "handle": "seed-activator",
+   "key": "meta_title",
+   "locale": "en",
+   "matched": [
+    "Germination Booster"
+   ],
+   "n": 1,
+   "near": "Seed Activator: Germination Booster | Chemiseed",
+   "note": true,
+   "rule": "n39-sa-words",
+   "type": "product"
+  },
+  {
    "action": "change",
    "handle": "seed-activator",
    "key": "body_html",
@@ -5816,6 +9250,20 @@
    "type": "product"
   },
   {
+   "action": "note",
+   "handle": "seed-activator",
+   "key": "meta_title",
+   "locale": "ms",
+   "matched": [
+    "Penggalak Percambahan"
+   ],
+   "n": 1,
+   "near": "Seed Activator: Penggalak Percambahan | Chemiseed",
+   "note": true,
+   "rule": "n39-sa-words",
+   "type": "product"
+  },
+  {
    "action": "change",
    "handle": "seed-activator",
    "key": "body_html",
@@ -5827,6 +9275,62 @@
    "near": "<p>Seed Activator adalah produk milik Chemiseed yang diproduksi oleh Chemiseed Sdn. Bhd. (Malaysia), dirancang untuk meningkatkan perkecambahan benih, memulihkan benih yang sudah berkecambah dalam kondisi kurang baik, dan memasok hara penting bagi bibit yang sedang tumbuh. Produk ini mendukung perkembangan akar yang cepat dan nutrisi awal agar bibit tumbuh lebih kuat sejak awal. Seed Activator cocok untuk petani dan pekebun yang mencari cara alami untuk meningkatkan kesehatan benih dan mendukung pertumbuhan awal tanaman. Produk ini sangat efektif bila digunakan bersama <a href=\"/pages/cover-crop-comparison-pj-cm-cp-mb\">benih tanaman penutup tanah kacang-kacangan</a> seperti PJ, CM, CP, dan MB.</p>\n<p dir=\"ltr\"><strong>Manfaat Utama:</strong></p>\n<ul>\n<li role=\"presentation\" dir=\"ltr\">\n<strong>Perkecambahan Lebih Cepat:</strong><span> Seed Activator membantu proses perkecambahan dengan memasok hara penting dan mendukung aktivitas mikroba, sehingga benih berkecambah lebih cepat dan sehat.</span>\n</li>\n<li role=\"presentation\" dir=\"ltr\">\n<span><strong>Memulihkan Benih yang Tertekan</strong>:</span><span> Memulihkan benih yang sudah berkecambah dan terpapar kondisi berat, membantunya pulih dan tumbuh dengan lebih baik.</span>\n</li>\n<li role=\"presentation\" dir=\"ltr\">\n<strong>Dukungan Rhizobium:</strong><span> Bakteri rhizobium membantu menambat nitrogen dari udara, memasok hara penting bagi bibit dan memperbaiki kesuburan tanah secara keseluruhan.</span>\n</li>\n<li role=\"presentation\" dir=\"ltr\">\n<strong>Mendukung Perkembangan Awal Akar:</strong><span> Mendukung pertumbuhan awal akar yang vigor. Seed Activator bukan fungisida, pestisida, atau produk perlindungan tanaman untuk perlakuan benih, dan bukan pengobatan atau pencegah untuk penyakit tanaman apa pun.</span>\n</li>\n<li role=\"presentation\" dir=\"ltr\">\n<strong>Kaya Hara:</strong><span> Memasok unsur hara makro dan mikro organik untuk menutrisi tanaman muda pada tahap awal pertumbuhan yang kritis.</span>\n</li>\n</ul>\n<p dir=\"ltr\"> </p>\n<p dir=\"ltr\"><strong>Keunggulan Ekonomi dan Lingkungan:</strong></p>\n<ul>\n<li>\n<span>Pertumbuhan awal lebih kuat:</span><span> Kombinasi inokulan rhizobium dan hara dari kompos digunakan untuk mendukung vigor awal bibit. Kami tidak membuat klaim hasil panen untuk Seed Activator.</span>\n</li>\n<li>\n<span>Mendukung penambatan nitrogen biologis:</span><span> Inokulasi rhizobium mendukung pembentukan bintil akar yang efektif pada tanaman penutup tanah kacang-kacangan. Kami tidak mencantumkan persentase penggantian pupuk; verifikasi setiap kontribusi hara dengan analisis tanah dan daun Anda sendiri.</span>\n</li>\n<li>\n<span>Pertumbuhan Awal Tanaman Lebih Baik:</span><span> Dengan mendorong perkembangan awal akar dan kesehatan bibit, Seed Activator mendukung ketahanan tanaman selama tahap awal.</span>\n</li>\n</ul>\n<p dir=\"ltr\"><strong>Cara Penggunaan:</strong></p>\n<ul>\n<li role=\"presentation\" dir=\"ltr\">\n<span>Perlakuan Benih:</span><span> Campurkan 200 g Seed Activator untuk setiap 10 kg benih hingga merata. Keringanginkan benih di tempat teduh selama 30 menit sebelum ditanam.</span>\n</li>\n</ul>\n<p> </p>\n<p><strong>DIPRODUKSI OLEH CHEMISEED SDN. BHD.</strong><br>\nSeed Activa",
    "note": false,
    "rule": "c39-sa-body-id",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "seed-activator",
+   "key": "meta_title",
+   "locale": "id",
+   "matched": [
+    "Peningkat Perkecambahan"
+   ],
+   "n": 1,
+   "near": "Seed Activator: Peningkat Perkecambahan | Chemiseed",
+   "note": true,
+   "rule": "n39-sa-words",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "seed-activator",
+   "key": "meta_description",
+   "locale": "id",
+   "matched": [
+    "Seed Activator dari Chemiseed mendukung perkecambahan"
+   ],
+   "n": 1,
+   "near": "Seed Activator dari Chemiseed mendukung perkecambahan yang lebih cepat dan seragam untuk benih tanaman penutup tanah dan tanaman lain",
+   "note": true,
+   "rule": "n39-sa-claim",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "seed-activator",
+   "key": "meta_title",
+   "locale": "es",
+   "matched": [
+    "Seed Activator: impulsor de germinaci"
+   ],
+   "n": 1,
+   "near": "Seed Activator: impulsor de germinación | Chemiseed",
+   "note": true,
+   "rule": "n39-sa-claim",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "seed-activator",
+   "key": "meta_title",
+   "locale": "es",
+   "matched": [
+    "impulsor de germinación"
+   ],
+   "n": 1,
+   "near": "Seed Activator: impulsor de germinación | Chemiseed",
+   "note": true,
+   "rule": "n39-sa-words",
    "type": "product"
   },
   {
@@ -5940,6 +9444,18 @@
    "note": false,
    "rule": "c39-cat-p1-id",
    "type": "collection"
+  },
+  {
+   "action": "refresh",
+   "handle": "cover-crop-seeds",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [],
+   "n": 1,
+   "near": "",
+   "note": false,
+   "rule": "refresh",
+   "type": "collection"
   }
  ],
  "saved": 0,
@@ -5952,6 +9468,70 @@
  "skipped": [],
  "store": "chemiseed",
  "tally": {
+  "c39-about-c1-id | id | page | change": {
+   "matches": 26,
+   "records": 1
+  },
+  "c39-about-c1-ms | ms | page | change": {
+   "matches": 26,
+   "records": 1
+  },
+  "c39-about-c2-id | id | page | change": {
+   "matches": 8,
+   "records": 1
+  },
+  "c39-about-c2-ms | ms | page | change": {
+   "matches": 8,
+   "records": 1
+  },
+  "c39-about-c3-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c39-about-c3-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c39-about-c4-id | id | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "c39-about-c4-ms | ms | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "c39-about-c5-id | id | page | change": {
+   "matches": 4,
+   "records": 1
+  },
+  "c39-about-c5-ms | ms | page | change": {
+   "matches": 4,
+   "records": 1
+  },
+  "c39-about-sister-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c39-about-sister-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c39-about-tail-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c39-about-tail-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c39-about-wrap-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c39-about-wrap-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
   "c39-cat-cn-en | en | page | change": {
    "matches": 2,
    "records": 2
@@ -6372,6 +9952,14 @@
    "matches": 1,
    "records": 1
   },
+  "c39-sa-about-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c39-sa-about-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
   "c39-sa-bad-en | en | page | change": {
    "matches": 1,
    "records": 1
@@ -6548,6 +10136,22 @@
    "matches": 1,
    "records": 1
   },
+  "c39-sa-imx-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c39-sa-imx-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c39-sa-imx-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c39-sa-imx-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
   "c39-sa-link-en | en | product | change": {
    "matches": 5,
    "records": 5
@@ -6696,6 +10300,14 @@
    "matches": 1,
    "records": 1
   },
+  "c39-sa-sea-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c39-sa-sea-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
   "c39-sa-seed-en | en | product | change": {
    "matches": 4,
    "records": 4
@@ -6740,6 +10352,14 @@
    "matches": 1,
    "records": 1
   },
+  "c39-sea-ph-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c39-sea-ph-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
   "c39-trap-name | en | page | change": {
    "matches": 10,
    "records": 10
@@ -6767,6 +10387,78 @@
   "c39-trap-name | th | page | change": {
    "matches": 1,
    "records": 1
+  },
+  "n39-sa-claim | en | article | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "n39-sa-claim | es | product | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "n39-sa-claim | id | article | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "n39-sa-claim | id | product | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "n39-sa-words | en | product | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "n39-sa-words | es | product | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "n39-sa-words | id | product | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "n39-sa-words | ms | product | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "n39-year | en | article | note": {
+   "matches": 34,
+   "records": 16
+  },
+  "n39-year | en | page | note": {
+   "matches": 174,
+   "records": 54
+  },
+  "n39-year | es | article | note": {
+   "matches": 2,
+   "records": 2
+  },
+  "n39-year | id | article | note": {
+   "matches": 34,
+   "records": 16
+  },
+  "n39-year | id | page | note": {
+   "matches": 171,
+   "records": 51
+  },
+  "n39-year | ms | article | note": {
+   "matches": 34,
+   "records": 16
+  },
+  "n39-year | ms | page | note": {
+   "matches": 170,
+   "records": 50
+  },
+  "refresh | es | collection | refresh": {
+   "matches": 1,
+   "records": 1
+  },
+  "refresh | es | page | refresh": {
+   "matches": 4,
+   "records": 4
+  },
+  "refresh | fr | page | refresh": {
+   "matches": 2,
+   "records": 2
   }
  }
 }
