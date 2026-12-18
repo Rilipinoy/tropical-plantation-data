@@ -1,0 +1,46 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es",
+  "fr",
+  "pt-BR",
+  "th"
+ ],
+ "status": "cs-040, 19 Dec 2026: the two calculator scripts in Shopify Files were replaced in place on 19 Dec (04:57 MYT, Shaharil's yes at 04:24 to swapping the two calculator files and adding Spanish: nitrogen calculator nfc-chemiseed-v8.js and SoilBoost calculator sbe-chemiseed-v5.js, both now ?v=1797627456). Shopify's CDN keeps serving the old file for the old ?v (cached copies, age about 2.5 days, not cleared by the replacement), so the page bodies must name the new ?v. Only the version number in the script address changes, on the two calculator pages, in English and every translation. The note rule reports any other place that still names the old versions. Dry run first.",
+ "rules": [
+  {
+   "id": "c40-nfc",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "nitrogen-fixation-calculator"
+   ],
+   "find": "nfc-chemiseed-v8\\.js\\?v=1797404789",
+   "put": "nfc-chemiseed-v8.js?v=1797627456"
+  },
+  {
+   "id": "c40-sbe",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "sbe-chemiseed-v5\\.js\\?v=1797404790",
+   "put": "sbe-chemiseed-v5.js?v=1797627456"
+  },
+  {
+   "id": "c40-note-old-version-elsewhere",
+   "locale": "*",
+   "note": true,
+   "find": "(nfc-chemiseed-v8|sbe-chemiseed-v5)\\.js\\?v=17974047(89|90)"
+  }
+ ]
+}
