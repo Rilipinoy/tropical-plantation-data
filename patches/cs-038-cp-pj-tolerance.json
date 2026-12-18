@@ -1,7 +1,7 @@
 {
  "store": "chemiseed",
  "active": true,
- "apply": false,
+ "apply": true,
  "languages": [
   "ms",
   "id",
@@ -10,7 +10,7 @@
   "pt-BR",
   "th"
  ],
- "status": "18 Dec 2026: CP and PJ tolerance on chemiseed.com, per Shaharil's ruling of 17 Dec 2026 (catalogue handoff decision 10: \"Cp high tolerance to heavy shading, drought and heavy grazing While Pj is high tolerance in extreme soil acidity and waterlogging\") and his 18 Dec instruction \"follow the new tolerance i gave you for both websites. fix all\". Same approach as Kudzu kz-020: lines that undersold CP's shade tolerance now say heavy shade (lines where partial shade describes the setting stay); PJ gets the acidity and waterlogging line; the five-species drought row follows the agreed ratings (CM low, CP high, CC moderate; PJ low to moderate as before); CP and CC are no longer offered for wetter patches on the Sabah and Sarawak pages. Rules built from a crawl of the live site on 18 Dec (all English records, translations of the affected records), each checked offline to match its record. English rules use locale * so untranslated copies follow. Dry run first.",
+ "status": "18 Dec 2026: CP and PJ tolerance on chemiseed.com, per Shaharil's ruling of 17 Dec 2026 (catalogue handoff decision 10: \"Cp high tolerance to heavy shading, drought and heavy grazing While Pj is high tolerance in extreme soil acidity and waterlogging\") and his 18 Dec instruction \"follow the new tolerance i gave you for both websites. fix all\". Same approach as Kudzu kz-020: lines that undersold CP's shade tolerance now say heavy shade (lines where partial shade describes the setting stay); PJ gets the acidity and waterlogging line; the five-species drought row follows the agreed ratings (CM low, CP high, CC moderate; PJ low to moderate as before); CP and CC are no longer offered for wetter patches on the Sabah and Sarawak pages. Rules built from a crawl of the live site on 18 Dec (all English records, translations of the affected records), each checked offline to match its record. English rules use locale * so untranslated copies follow. Dry run first. Dry run 10:19Z: every change rule matched once in its record and language (127 changes: 2 products, 10 pages, 5 articles; en, ms, id, es, fr, pt-BR, th), no errors, nothing skipped, no translation left to check; the note rule shows only lines kept on purpose (the setting sentence 'frequent short waterlogging events' in the MB field guide, 'acidic or wetter patches' now given to CM on the Sabah page) and one metafield, which is changed separately. Applying.",
  "rules": [
   {
    "id": "c38-cp-intro-en",
