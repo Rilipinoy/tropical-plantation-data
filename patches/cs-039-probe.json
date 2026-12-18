@@ -1,6 +1,6 @@
 {
  "store": "chemiseed",
- "active": true,
+ "active": false,
  "apply": false,
  "languages": [
   "ms",
@@ -10,7 +10,7 @@
   "pt-BR",
   "th"
  ],
- "status": "Probe only (note rules, nothing changes): where the catalogue year, Rootlife soaking, Seed Activator claims and mentions, phone hints, the old trap names, code comments and internal-traffic notes sit in store text, all languages. 18 Dec 2026.",
+ "status": "Probe only (note rules, nothing changes): where the catalogue year, Rootlife soaking, Seed Activator claims and mentions, phone hints, the old trap names, code comments and internal-traffic notes sit in store text, all languages. 18 Dec 2026. Ran 10:42Z; switched off.",
  "rules": [
   {
    "id": "p-cat",
