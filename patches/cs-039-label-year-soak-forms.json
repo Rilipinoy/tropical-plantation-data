@@ -2,6 +2,7 @@
  "store": "chemiseed",
  "active": true,
  "apply": false,
+ "report_outdated": true,
  "languages": [
   "ms",
   "id",
@@ -10,7 +11,44 @@
   "pt-BR",
   "th"
  ],
- "status": "cs-039, 18 Dec 2026. Rootlife soaking (decision 12: 1 hour in water at normal temperature, or 10 to 30 minutes in lukewarm water); the rate credit's year (decision 22) on the four seed products, the cover crop collection and the seven records with the sentence form; Seed Activator to its pack label (Shaharil, 18 Dec: whatever the pack label says, we follow that for the website and the catalog): product text, seed product lines, sample form, llms page body, About (en, es), supplier page (en, es), distributor page, nine articles; About and supplier page in ms and id were already marked outdated and are left for a full refresh; L14 phone hint example; A2 point 3 one trap per form named contact[hp_url]; L7 developer notes removed from the ten form pages. Offline simulation: every rule matched in its own language, 174 record-language texts change. Dry run first.",
+ "status": "cs-039, 18 Dec 2026, second dry run. Rootlife soaking (decision 12: 1 hour in water at normal temperature, or 10 to 30 minutes in lukewarm water); the rate credit's year (decision 22) on the four seed products, the cover crop collection and the records with the sentence form; Seed Activator to its pack label (Shaharil, 18 Dec: whatever the pack label says, we follow that for the website and the catalog): product text, seed product lines, sample form, llms page body, About, supplier page, distributor page, nine articles. About (ms, id) and the supplier page (ms, id) were already marked outdated: brought level with English here (sister-company wording, palette pass on About). L14 phone hint example; A2 point 3 one trap per form named contact[hp_url]; L7 developer notes removed from the ten form pages. Spanish and French pages that never carried the year are registered again unchanged (refresh). Notes n39-* run last and only report.",
+ "refresh": [
+  {
+   "type": "page",
+   "handle": "cover-crops-oil-palm-replanting-malaysia",
+   "locale": "es"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "locale": "es"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "locale": "fr"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-cocoa-west-africa",
+   "locale": "es"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-cocoa-west-africa",
+   "locale": "fr"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-nigeria-oil-palm",
+   "locale": "es"
+  },
+  {
+   "type": "collection",
+   "handle": "cover-crop-seeds",
+   "locale": "es"
+  }
+ ],
  "rules": [
   {
    "id": "c39-rl1-en",
@@ -920,7 +958,7 @@
     "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
    ],
    "find": "(<a href=\"/products/seed-activator\" style=\"color:#1a5276;\">Seed Activator</a>)\\ applied\\ before\\ sowing\\ improves\\ germination\\ synchrony\\ and\\ early\\ seedling\\ vigour\\ in\\ tropical\\ legume\\ species,\\ which\\ is\\ particularly\\ important\\ with\\ Centrosema\\ pubescens\\ because\\ its\\ hard\\ seed\\ coat\\ can\\ produce\\ uneven\\ emergence\\ without\\ prior\\ treatment\\.",
-   "put": "Centrosema pubescens has a hard seed coat that can produce uneven emergence without prior treatment, so soak the seed in warm water before sowing. \\g<1>, a rhizobium inoculant, is then coated on the seed just before sowing to stimulate nodulation."
+   "put": "Centrosema pubescens has a hard seed coat that can produce uneven emergence without prior treatment; the seed steps are in the establishment protocol below."
   },
   {
    "id": "c39-sa-cp1-ms",
@@ -932,7 +970,7 @@
     "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
    ],
    "find": "(<a href=\"/products/seed-activator\" style=\"color:#1a5276;\">Seed Activator</a>)\\ yang\\ digunakan\\ sebelum\\ menyemai\\ meningkatkan\\ penyegerakan\\ percambahan\\ dan\\ kekuatan\\ anak\\ benih\\ awal\\ dalam\\ spesies\\ kekacang\\ tropika,\\ yang\\ sangat\\ penting\\ dengan\\ Centrosema\\ pubescens\\ kerana\\ kulit\\ biji\\ kerasnya\\ boleh\\ menghasilkan\\ percambahan\\ yang\\ tidak\\ sekata\\ tanpa\\ rawatan\\ awal\\.",
-   "put": "Kulit biji Centrosema pubescens yang keras boleh menghasilkan percambahan yang tidak sekata tanpa rawatan awal, jadi rendam biji benih dalam air suam sebelum menyemai. \\g<1>, iaitu inokulan rizobium, kemudian disalut pada biji benih sejurus sebelum menyemai untuk merangsang pembentukan nodul."
+   "put": "Kulit biji Centrosema pubescens yang keras boleh menghasilkan percambahan yang tidak sekata tanpa rawatan awal; langkah-langkah untuk biji benih ada dalam protokol penubuhan di bawah."
   },
   {
    "id": "c39-sa-cp1-id",
@@ -944,7 +982,7 @@
     "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
    ],
    "find": "(<a href=\"/products/seed-activator\" style=\"color:#1a5276;\">Seed Activator</a>)\\ yang\\ diaplikasikan\\ sebelum\\ penanaman\\ meningkatkan\\ sinkronisasi\\ perkecambahan\\ dan\\ vigor\\ bibit\\ awal\\ pada\\ spesies\\ legum\\ tropis,\\ yang\\ sangat\\ penting\\ dengan\\ Centrosema\\ pubescens\\ karena\\ kulit\\ bijinya\\ yang\\ keras\\ dapat\\ menghasilkan\\ kemunculan\\ yang\\ tidak\\ merata\\ tanpa\\ perlakuan\\ sebelumnya\\.",
-   "put": "Kulit biji Centrosema pubescens yang keras dapat menghasilkan kemunculan yang tidak merata tanpa perlakuan sebelumnya, jadi rendam benih dalam air hangat sebelum ditanam. \\g<1>, yaitu inokulan rhizobium, kemudian dilapiskan pada benih menjelang tanam untuk merangsang pembentukan bintil akar."
+   "put": "Kulit biji Centrosema pubescens yang keras dapat menghasilkan kemunculan yang tidak merata tanpa perlakuan sebelumnya; langkah untuk benih ada dalam protokol penanaman di bawah."
   },
   {
    "id": "c39-sa-cp1-es",
@@ -956,7 +994,7 @@
     "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
    ],
    "find": "(<a href=\"/es/products/seed-activator-activador-de-semillas\" style=\"color:#1a5276;\">Seed Activator</a>)\\ aplicado\\ antes\\ de\\ la\\ siembra\\ mejora\\ la\\ sincronía\\ de\\ germinación\\ y\\ el\\ vigor\\ inicial\\ de\\ las\\ plántulas\\ en\\ especies\\ de\\ leguminosas\\ tropicales,\\ lo\\ que\\ es\\ especialmente\\ importante\\ con\\ Centrosema\\ pubescens,\\ porque\\ su\\ cubierta\\ seminal\\ dura\\ puede\\ producir\\ una\\ emergencia\\ desigual\\ sin\\ un\\ tratamiento\\ previo\\.",
-   "put": "La cubierta seminal dura de Centrosema pubescens puede producir una emergencia desigual sin un tratamiento previo, así que remoje la semilla en agua tibia antes de sembrar. \\g<1>, un inoculante de rizobio, se aplica después como recubrimiento justo antes de la siembra para estimular la nodulación."
+   "put": "La cubierta seminal dura de Centrosema pubescens puede producir una emergencia desigual sin un tratamiento previo; los pasos para la semilla están en el protocolo de establecimiento más abajo."
   },
   {
    "id": "c39-sa-cp2-en",
@@ -968,7 +1006,7 @@
     "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
    ],
    "find": "Apply\\ (<a href=\"/products/seed-activator\" style=\"color:#1a5276;\">Seed Activator</a>)\\ at\\ the\\ recommended\\ rate\\ and\\ allow\\ seeds\\ to\\ hydrate\\ for\\ the\\ time\\ given\\ on\\ the\\ product\\ label\\ before\\ sowing\\.\\ This\\ step\\ alone\\ meaningfully\\ improves\\ stand\\ establishment\\ uniformity\\ in\\ tropical\\ conditions\\.",
-   "put": "Then coat the seed with \\g<1>: as the pack label gives it, mix 50 g with 200 to 500 ml of water for every 10 kg of CP seed, stir until every seed is coated, and sow within 2 hours."
+   "put": "Just before sowing, coat the seed with \\g<1>, following its pack label: mix 50 g with 200 to 500 ml of water for every 10 kg of CP seed, stir until every seed is coated, and sow within 2 hours."
   },
   {
    "id": "c39-sa-cp2-ms",
@@ -980,7 +1018,7 @@
     "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
    ],
    "find": "Sapukan\\ (<a href=\"/products/seed-activator\" style=\"color:#1a5276;\">Seed Activator</a>)\\ pada\\ kadar\\ yang\\ disyorkan\\ dan\\ biarkan\\ biji\\ menghidrat\\ mengikut\\ tempoh\\ yang\\ dinyatakan\\ pada\\ label\\ produk\\ sebelum\\ menyemai\\.\\ Langkah\\ ini\\ sahaja\\ meningkatkan\\ keseragaman\\ penubuhan\\ tanaman\\ di\\ kawasan\\ tropika\\ dengan\\ ketara\\.",
-   "put": "Kemudian salut biji benih dengan \\g<1>: seperti yang dinyatakan pada label pek, campurkan 50 g dengan 200 hingga 500 ml air bagi setiap 10 kg biji benih CP, kacau sehingga semua biji benih disalut, dan semai dalam masa 2 jam."
+   "put": "Sejurus sebelum menyemai, salut biji benih dengan \\g<1> mengikut label peknya: campurkan 50 g dengan 200 hingga 500 ml air bagi setiap 10 kg biji benih CP, kacau sehingga semua biji benih disalut, dan semai dalam masa 2 jam."
   },
   {
    "id": "c39-sa-cp2-id",
@@ -992,7 +1030,7 @@
     "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
    ],
    "find": "Aplikasikan\\ (<a href=\"/products/seed-activator\" style=\"color:#1a5276;\">Seed Activator</a>)\\ pada\\ dosis\\ yang\\ direkomendasikan\\ dan\\ biarkan\\ benih\\ terhidrasi\\ sesuai\\ waktu\\ yang\\ tertera\\ pada\\ label\\ produk\\ sebelum\\ penanaman\\.\\ Langkah\\ ini\\ saja\\ secara\\ signifikan\\ meningkatkan\\ keseragaman\\ penanaman\\ tegakan\\ dalam\\ kondisi\\ tropis\\.",
-   "put": "Kemudian lapisi benih dengan \\g<1>: sesuai label kemasan, campur 50 g dengan 200 sampai 500 ml air untuk setiap 10 kg benih CP, aduk sampai semua benih terlapisi, lalu tanam dalam 2 jam."
+   "put": "Menjelang tanam, lapisi benih dengan \\g<1> sesuai label kemasannya: campur 50 g dengan 200 sampai 500 ml air untuk setiap 10 kg benih CP, aduk sampai semua benih terlapisi, lalu tanam dalam 2 jam."
   },
   {
    "id": "c39-sa-cp2-es",
@@ -1004,7 +1042,7 @@
     "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
    ],
    "find": "Aplique\\ (<a href=\"/es/products/seed-activator-activador-de-semillas\" style=\"color:#1a5276;\">Seed Activator</a>)\\ a\\ la\\ dosis\\ recomendada\\ y\\ deje\\ que\\ las\\ semillas\\ se\\ hidraten\\ durante\\ el\\ tiempo\\ indicado\\ en\\ la\\ etiqueta\\ del\\ producto\\ antes\\ de\\ sembrar\\.\\ Este\\ paso\\ por\\ sí\\ solo\\ mejora\\ de\\ forma\\ apreciable\\ la\\ uniformidad\\ del\\ establecimiento\\ del\\ rodal\\ en\\ condiciones\\ tropicales\\.",
-   "put": "Después recubra la semilla con \\g<1>: según la etiqueta del envase, mezcle 50 g con 200 a 500 ml de agua por cada 10 kg de semilla de CP, revuelva hasta que todas las semillas queden recubiertas y siembre dentro de las 2 horas."
+   "put": "Justo antes de la siembra, recubra la semilla con \\g<1> según la etiqueta del envase: mezcle 50 g con 200 a 500 ml de agua por cada 10 kg de semilla de CP, revuelva hasta que todas las semillas queden recubiertas y siembre dentro de las 2 horas."
   },
   {
    "id": "c39-sa-ero-en",
@@ -1112,7 +1150,7 @@
     "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting"
    ],
    "find": "Using\\ (<a href=\"/products/seed-activator\">Seed Activator</a>)\\ \\(a\\ seed\\ treatment\\ that\\ combines\\ a\\ rhizobium\\ inoculant\\ with\\ compost\\-derived\\ nutrients\\)\\ is\\ particularly\\ valuable\\ for\\ legume\\ cover\\ crops\\ planted\\ on\\ acid,\\ nutrient\\-poor\\ replanting\\ sites\\ where\\ the\\ soil\\ environment\\ is\\ challenging\\ for\\ germination\\.\\ It\\ is\\ intended\\ to\\ support\\ even\\ germination\\ and\\ early\\ root\\ growth,\\ so\\ that\\ fewer\\ gaps\\ open\\ in\\ the\\ establishing\\ stand\\.",
-   "put": "\\g<1> is a rhizobium inoculant: super-nodulating strains of nitrogen-fixing bacteria in sterilised media, coated on legume seed just before sowing to stimulate nodulation on acid, nutrient-poor replanting sites."
+   "put": "\\g<1> is a rhizobium inoculant: super-nodulating strains of nitrogen-fixing bacteria in sterilised media, coated on legume seed just before sowing to stimulate nodulation."
   },
   {
    "id": "c39-sa-im1-ms",
@@ -1124,7 +1162,7 @@
     "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting"
    ],
    "find": "Penggunaan\\ (<a href=\"/products/seed-activator\">Seed Activator</a>)\\ \\(rawatan\\ benih\\ yang\\ menggabungkan\\ inokulan\\ rizobium\\ dengan\\ nutrien\\ daripada\\ kompos\\)\\ sangat\\ berguna\\ untuk\\ tanaman\\ penutup\\ bumi\\ kekacang\\ yang\\ ditanam\\ di\\ tapak\\ penanaman\\ semula\\ yang\\ berasid\\ dan\\ miskin\\ nutrien,\\ di\\ mana\\ persekitaran\\ tanah\\ mencabar\\ untuk\\ percambahan\\.\\ Ia\\ bertujuan\\ menyokong\\ percambahan\\ yang\\ sekata\\ dan\\ pertumbuhan\\ akar\\ awal,\\ supaya\\ kurang\\ jurang\\ terbentuk\\ dalam\\ tanaman\\ yang\\ sedang\\ tumbuh\\.",
-   "put": "\\g<1> ialah inokulan rizobium: strain bakteria pengikat nitrogen yang sangat aktif membentuk nodul dalam media yang disterilkan, disalut pada biji benih kekacang sejurus sebelum menyemai untuk merangsang pembentukan nodul di tapak penanaman semula yang berasid dan miskin nutrien."
+   "put": "\\g<1> ialah inokulan rizobium: strain bakteria pengikat nitrogen yang sangat aktif membentuk nodul dalam media yang disterilkan, disalut pada biji benih kekacang sejurus sebelum menyemai untuk merangsang pembentukan nodul."
   },
   {
    "id": "c39-sa-im1-id",
@@ -1136,7 +1174,7 @@
     "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting"
    ],
    "find": "Menggunakan\\ (<a href=\"/products/seed-activator\">Seed Activator</a>)\\ \\(perlakuan\\ benih\\ yang\\ menggabungkan\\ inokulan\\ rhizobium\\ dengan\\ hara\\ dari\\ kompos\\)\\ sangat\\ berguna\\ untuk\\ tanaman\\ penutup\\ tanah\\ legum\\ yang\\ ditanam\\ di\\ lokasi\\ penanaman\\ kembali\\ yang\\ asam\\ dan\\ miskin\\ hara,\\ di\\ mana\\ lingkungan\\ tanah\\ menantang\\ untuk\\ perkecambahan\\.\\ Produk\\ ini\\ ditujukan\\ untuk\\ mendukung\\ perkecambahan\\ yang\\ seragam\\ dan\\ pertumbuhan\\ akar\\ awal,\\ sehingga\\ lebih\\ sedikit\\ celah\\ terbentuk\\ dalam\\ tegakan\\ yang\\ sedang\\ tumbuh\\.",
-   "put": "\\g<1> adalah inokulan rhizobium: strain bakteri penambat nitrogen yang sangat aktif membentuk bintil akar dalam media steril, dilapiskan pada benih legum menjelang tanam untuk merangsang pembentukan bintil akar di lokasi penanaman kembali yang asam dan miskin hara."
+   "put": "\\g<1> adalah inokulan rhizobium: strain bakteri penambat nitrogen yang sangat aktif membentuk bintil akar dalam media steril, dilapiskan pada benih legum menjelang tanam untuk merangsang pembentukan bintil akar."
   },
   {
    "id": "c39-sa-im1-es",
@@ -1148,7 +1186,7 @@
     "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting"
    ],
    "find": "Usar\\ (<a href=\"/es/products/seed-activator-activador-de-semillas\">Seed Activator</a>)\\ \\(un\\ tratamiento\\ de\\ semillas\\ que\\ combina\\ un\\ inoculante\\ de\\ rizobios\\ con\\ nutrientes\\ derivados\\ de\\ compost\\)\\ es\\ especialmente\\ valioso\\ para\\ las\\ leguminosas\\ de\\ cobertura\\ sembradas\\ en\\ sitios\\ de\\ renovación\\ ácidos\\ y\\ pobres\\ en\\ nutrientes,\\ donde\\ el\\ entorno\\ del\\ suelo\\ dificulta\\ la\\ germinación\\.\\ Su\\ objetivo\\ es\\ favorecer\\ una\\ germinación\\ uniforme\\ y\\ el\\ crecimiento\\ temprano\\ de\\ las\\ raíces,\\ de\\ modo\\ que\\ se\\ abran\\ menos\\ huecos\\ en\\ la\\ cobertura\\ en\\ establecimiento\\.",
-   "put": "\\g<1> es un inoculante de rizobio: cepas de bacterias fijadoras de nitrógeno de alta nodulación en un medio esterilizado, que se aplican como recubrimiento a la semilla de leguminosas justo antes de la siembra para estimular la nodulación en sitios de renovación ácidos y pobres en nutrientes."
+   "put": "\\g<1> es un inoculante de rizobio: cepas de bacterias fijadoras de nitrógeno de alta nodulación en un medio esterilizado, que se aplican como recubrimiento a la semilla de leguminosas justo antes de la siembra para estimular la nodulación."
   },
   {
    "id": "c39-sa-im2-en",
@@ -1160,7 +1198,7 @@
     "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting"
    ],
    "find": "(<a href=\"/products/seed-activator\">Seed Activator</a>)\\ already\\ contains\\ a\\ rhizobium\\ inoculant\\ together\\ with\\ compost\\-derived\\ nutrients,\\ so\\ treated\\ seed\\ carries\\ both\\ the\\ bacteria\\ and\\ early\\ nourishment\\ into\\ the\\ soil,\\ giving\\ a\\ sound\\ biological\\ foundation\\ for\\ a\\ productive\\ cover\\ crop\\ system\\ from\\ day\\ one\\.",
-   "put": "\\g<1> is such an inoculant: as its pack label gives it, 50 g in 200 to 500 ml of water coats 1 kg of MB seed, or 10 kg of PJ, CM, CP or CC seed, and the coated seed is sown within 2 hours."
+   "put": "\\g<1> is such an inoculant; its pack label gives 50 g in 200 to 500 ml of water to coat 1 kg of MB seed, or 10 kg of PJ, CM, CP or CC seed, with the coated seed sown within 2 hours."
   },
   {
    "id": "c39-sa-im2-ms",
@@ -1172,7 +1210,7 @@
     "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting"
    ],
    "find": "(<a href=\"/products/seed-activator\">Seed Activator</a>)\\ sudah\\ mengandungi\\ inokulan\\ rizobium\\ bersama\\ nutrien\\ daripada\\ kompos,\\ jadi\\ benih\\ yang\\ dirawat\\ membawa\\ kedua\\-dua\\ bakteria\\ dan\\ nutrien\\ awal\\ ke\\ dalam\\ tanah,\\ sebagai\\ asas\\ biologi\\ yang\\ kukuh\\ untuk\\ sistem\\ tanaman\\ penutup\\ bumi\\ yang\\ produktif\\ dari\\ hari\\ pertama\\.",
-   "put": "\\g<1> ialah inokulan sedemikian: seperti yang dinyatakan pada label peknya, 50 g dalam 200 hingga 500 ml air menyalut 1 kg biji benih MB, atau 10 kg biji benih PJ, CM, CP atau CC, dan biji benih yang disalut disemai dalam masa 2 jam."
+   "put": "\\g<1> ialah inokulan sedemikian; label peknya memberikan 50 g dalam 200 hingga 500 ml air untuk menyalut 1 kg biji benih MB, atau 10 kg biji benih PJ, CM, CP atau CC, dan biji benih yang disalut disemai dalam masa 2 jam."
   },
   {
    "id": "c39-sa-im2-id",
@@ -1184,7 +1222,7 @@
     "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting"
    ],
    "find": "(<a href=\"/products/seed-activator\">Seed Activator</a>)\\ sudah\\ mengandung\\ inokulan\\ rhizobium\\ bersama\\ hara\\ dari\\ kompos,\\ sehingga\\ benih\\ yang\\ diberi\\ perlakuan\\ membawa\\ bakteri\\ dan\\ hara\\ awal\\ sekaligus\\ ke\\ dalam\\ tanah,\\ sebagai\\ fondasi\\ biologis\\ yang\\ kuat\\ untuk\\ sistem\\ tanaman\\ penutup\\ tanah\\ yang\\ produktif\\ sejak\\ hari\\ pertama\\.",
-   "put": "\\g<1> adalah inokulan semacam itu: sesuai label kemasannya, 50 g dalam 200 sampai 500 ml air melapisi 1 kg benih MB, atau 10 kg benih PJ, CM, CP, atau CC, dan benih yang sudah dilapisi ditanam dalam 2 jam."
+   "put": "\\g<1> adalah inokulan semacam itu; label kemasannya memberikan 50 g dalam 200 sampai 500 ml air untuk melapisi 1 kg benih MB, atau 10 kg benih PJ, CM, CP, atau CC, dan benih yang sudah dilapisi ditanam dalam 2 jam."
   },
   {
    "id": "c39-sa-im2-es",
@@ -1196,7 +1234,7 @@
     "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting"
    ],
    "find": "(<a href=\"/es/products/seed-activator-activador-de-semillas\">Seed Activator</a>)\\ ya\\ contiene\\ un\\ inoculante\\ de\\ rizobios\\ junto\\ con\\ nutrientes\\ derivados\\ de\\ compost,\\ por\\ lo\\ que\\ la\\ semilla\\ tratada\\ lleva\\ al\\ suelo\\ tanto\\ las\\ bacterias\\ como\\ una\\ nutrición\\ temprana,\\ lo\\ que\\ ofrece\\ una\\ base\\ biológica\\ sólida\\ para\\ un\\ sistema\\ de\\ cultivo\\ de\\ cobertura\\ productivo\\ desde\\ el\\ primer\\ día\\.",
-   "put": "\\g<1> es un inoculante de este tipo: según la etiqueta del envase, 50 g en 200 a 500 ml de agua recubren 1 kg de semilla de MB, o 10 kg de semilla de PJ, CM, CP o CC, y la semilla recubierta se siembra dentro de las 2 horas."
+   "put": "\\g<1> es un inoculante de este tipo; la etiqueta del envase indica 50 g en 200 a 500 ml de agua para recubrir 1 kg de semilla de MB, o 10 kg de semilla de PJ, CM, CP o CC, y la semilla recubierta se siembra dentro de las 2 horas."
   },
   {
    "id": "c39-sa-cc1-en",
@@ -1256,7 +1294,7 @@
     "calopogonium-caeruleum-shade-tolerant-cover-crop-malaysia-oil-palm-canopy"
    ],
    "find": "(<a href=\"/products/calopogonium-caeruleum-cc\">[^<]+</a>)\\ treated\\ with\\ (<a href=\"/products/seed-activator\">Seed Activator</a>)\\ and\\ appropriate\\ Bradyrhizobium\\ inoculant\\ gives\\ the\\ best\\ results\\ on\\ Malaysian\\ acid\\ soils\\.",
-   "put": "On Malaysian acid soils, \\g<1> is coated with \\g<2>, a rhizobium inoculant, just before sowing to stimulate nodulation."
+   "put": "Coat \\g<1> with \\g<2>, a rhizobium inoculant, just before sowing to stimulate nodulation."
   },
   {
    "id": "c39-sa-cc2-ms",
@@ -1268,7 +1306,7 @@
     "calopogonium-caeruleum-shade-tolerant-cover-crop-malaysia-oil-palm-canopy"
    ],
    "find": "(<a href=\"/products/calopogonium-caeruleum-cc\">[^<]+</a>)\\ yang\\ dirawat\\ dengan\\ (<a href=\"/products/seed-activator\">Seed Activator</a>)\\ dan\\ inokulan\\ Bradyrhizobium\\ yang\\ sesuai\\ memberikan\\ hasil\\ terbaik\\ di\\ tanah\\ berasid\\ Malaysia\\.",
-   "put": "\\g<1> disalut dengan \\g<2>, iaitu inokulan rizobium, sejurus sebelum menyemai di tanah berasid Malaysia untuk merangsang pembentukan nodul."
+   "put": "\\g<1> disalut dengan \\g<2>, iaitu inokulan rizobium, sejurus sebelum menyemai untuk merangsang pembentukan nodul."
   },
   {
    "id": "c39-sa-cc2-id",
@@ -1280,7 +1318,7 @@
     "calopogonium-caeruleum-shade-tolerant-cover-crop-malaysia-oil-palm-canopy"
    ],
    "find": "(<a href=\"/products/calopogonium-caeruleum-cc\">[^<]+</a>)\\ yang\\ diperlakukan\\ dengan\\ (<a href=\"/products/seed-activator\">Seed Activator</a>)\\ dan\\ inokulan\\ Bradyrhizobium\\ yang\\ sesuai\\ memberikan\\ hasil\\ terbaik\\ pada\\ tanah\\ masam\\ Malaysia\\.",
-   "put": "\\g<1> dilapisi dengan \\g<2>, yaitu inokulan rhizobium, menjelang tanam di tanah masam Malaysia untuk merangsang pembentukan bintil akar."
+   "put": "\\g<1> dilapisi dengan \\g<2>, yaitu inokulan rhizobium, menjelang tanam untuk merangsang pembentukan bintil akar."
   },
   {
    "id": "c39-sa-cc2-es",
@@ -1292,7 +1330,7 @@
     "calopogonium-caeruleum-shade-tolerant-cover-crop-malaysia-oil-palm-canopy"
    ],
    "find": "La\\ (<a href=\"/es/products/semillas-calopogonium-caeruleum-cc\">[^<]+</a>)\\ tratada\\ con\\ (<a href=\"/es/products/seed-activator-activador-de-semillas\">Seed Activator</a>)\\ y\\ con\\ un\\ inoculante\\ de\\ Bradyrhizobium\\ adecuado\\ da\\ los\\ mejores\\ resultados\\ en\\ los\\ suelos\\ ácidos\\ de\\ Malasia\\.",
-   "put": "En los suelos ácidos de Malasia, la \\g<1> se recubre con \\g<2>, un inoculante de rizobio, justo antes de la siembra para estimular la nodulación."
+   "put": "La \\g<1> se recubre con \\g<2>, un inoculante de rizobio, justo antes de la siembra para estimular la nodulación."
   },
   {
    "id": "c39-sa-bnf-en",
@@ -1352,7 +1390,7 @@
     "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
    ],
    "find": "On\\ acid\\ rubber\\ soils,\\ establishment\\ is\\ more\\ reliable\\ with\\ (<a href=\"/products/seed-activator\">Seed Activator</a>)\\ treatment\\ and\\ Bradyrhizobium\\ inoculant\\.",
-   "put": "On acid rubber soils, coat the seed with \\g<1>, a rhizobium inoculant, just before sowing to stimulate nodulation."
+   "put": "Coat the seed with \\g<1>, a rhizobium inoculant, just before sowing to stimulate nodulation."
   },
   {
    "id": "c39-sa-rt-ms",
@@ -1364,7 +1402,7 @@
     "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
    ],
    "find": "Di\\ tanah\\ getah\\ berasid,\\ penubuhan\\ lebih\\ terjamin\\ dengan\\ rawatan\\ (<a href=\"/products/seed-activator\">Seed Activator</a>)\\ dan\\ inokulan\\ Bradyrhizobium\\.",
-   "put": "Di tanah getah berasid, salut biji benih dengan \\g<1>, iaitu inokulan rizobium, sejurus sebelum menyemai untuk merangsang pembentukan nodul."
+   "put": "Salut biji benih dengan \\g<1>, iaitu inokulan rizobium, sejurus sebelum menyemai untuk merangsang pembentukan nodul."
   },
   {
    "id": "c39-sa-rt-id",
@@ -1376,7 +1414,7 @@
     "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
    ],
    "find": "Di\\ tanah\\ karet\\ yang\\ asam,\\ pertumbuhan\\ lebih\\ andal\\ dengan\\ perlakuan\\ (<a href=\"/products/seed-activator\">Seed Activator</a>)\\ dan\\ inokulan\\ Bradyrhizobium\\.",
-   "put": "Di tanah karet yang asam, lapisi benih dengan \\g<1>, yaitu inokulan rhizobium, menjelang tanam untuk merangsang pembentukan bintil akar."
+   "put": "Lapisi benih dengan \\g<1>, yaitu inokulan rhizobium, menjelang tanam untuk merangsang pembentukan bintil akar."
   },
   {
    "id": "c39-sa-rt-es",
@@ -1388,7 +1426,7 @@
     "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
    ],
    "find": "En\\ los\\ suelos\\ ácidos\\ de\\ caucho,\\ el\\ establecimiento\\ es\\ más\\ fiable\\ con\\ el\\ tratamiento\\ con\\ (<a href=\"/es/products/seed-activator-activador-de-semillas\">Seed Activator</a>)\\ y\\ un\\ inoculante\\ de\\ Bradyrhizobium\\.",
-   "put": "En los suelos ácidos de caucho, recubra la semilla con \\g<1>, un inoculante de rizobio, justo antes de la siembra para estimular la nodulación."
+   "put": "Recubra la semilla con \\g<1>, un inoculante de rizobio, justo antes de la siembra para estimular la nodulación."
   },
   {
    "id": "c39-sa-pr1-en",
@@ -1448,7 +1486,7 @@
     "seed-priming-legume-cover-crops-germination-tropical-malaysia"
    ],
    "find": "<p>The\\ protocol\\ for\\ (<a href=\"/products/seed-activator\" style=\"color:#1a5276;\">Seed Activator</a>)\\ with\\ Chemiseed\\ cover\\ crop\\ seeds\\ is\\ designed\\ for\\ field\\-scale\\ application\\ without\\ laboratory\\ equipment\\.\\ Mix\\ the\\ Seed\\ Activator\\ solution\\ according\\ to\\ the\\ product\\ rate,\\ add\\ the\\ seeds,\\ and\\ allow\\ to\\ hydrate\\ for\\ the\\ recommended\\ period\\.\\ Seeds\\ are\\ then\\ surface\\-dried\\ in\\ shade\\ until\\ they\\ are\\ no\\ longer\\ wet\\ to\\ the\\ touch\\ before\\ sowing\\.\\ This\\ prevents\\ clumping,\\ so\\ the\\ seed\\ can\\ be\\ sown\\ evenly\\ in\\ drills\\ or\\ in\\ holes,\\ the\\ recommended\\ planting\\ method\\.</p>",
-   "put": "<p>\\g<1> is not a priming agent. It is a rhizobium active substrate: super-nodulating strains of nitrogen-fixing bacteria, packed in sterilised media, that coat legume seed just before sowing and stimulate high nodule production. As the pack label gives it, mix 50 g of Seed Activator with 200 to 500 ml of water; this is enough for 1 kg of Mucuna bracteata seed, or 10 kg of Pueraria javanica, Calopogonium mucunoides, Centrosema pubescens or Calopogonium caeruleum seed. Stir until every seed is completely coated, then sow within 2 hours, in drills or in holes, the recommended planting method. Seed Activator is not compatible with any pesticide, so do not mix the two.</p>"
+   "put": "<p>\\g<1> is not a priming agent. It is a rhizobium active substrate: super-nodulating strains of nitrogen-fixing bacteria, packed in sterilised media, that coat legume seed just before sowing and stimulate high nodule production. Following the pack label, mix 50 g of Seed Activator with 200 to 500 ml of water; this is enough for 1 kg of Mucuna bracteata seed, or 10 kg of Pueraria javanica, Calopogonium mucunoides, Centrosema pubescens or Calopogonium caeruleum seed. Stir until every seed is completely coated, then sow within 2 hours, in drills or in holes, the recommended planting method. Seed Activator is not compatible with any pesticide, so do not mix the two.</p>"
   },
   {
    "id": "c39-sa-pr2-ms",
@@ -1533,6 +1571,318 @@
    ],
    "find": "\\ y\\ las\\ dosis\\ de\\ aplicación\\ de\\ Seed\\ Activator\\ para\\ sus\\ especies\\ objetivo",
    "put": " para sus especies objetivo"
+  },
+  {
+   "id": "c39-sa-imx-en",
+   "locale": "*",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting"
+   ],
+   "find": "timed\\ planting,\\ Seed\\ Activator\\ use,\\ inoculation\\ and\\ circle\\ management",
+   "put": "timed planting, inoculation with Seed Activator and circle management"
+  },
+  {
+   "id": "c39-sa-imx-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting"
+   ],
+   "find": "penanaman\\ tepat\\ pada\\ masanya,\\ penggunaan\\ Seed\\ Activator,\\ inokulasi\\ dan\\ pengurusan\\ bulatan",
+   "put": "penanaman tepat pada masanya, inokulasi dengan Seed Activator dan pengurusan bulatan"
+  },
+  {
+   "id": "c39-sa-imx-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting"
+   ],
+   "find": "penanaman\\ tepat\\ waktu,\\ penggunaan\\ Seed\\ Activator,\\ inokulasi,\\ dan\\ pengelolaan\\ piringan",
+   "put": "penanaman tepat waktu, inokulasi dengan Seed Activator, dan pengelolaan piringan"
+  },
+  {
+   "id": "c39-sa-imx-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting"
+   ],
+   "find": "siembra\\ en\\ el\\ momento\\ oportuno,\\ uso\\ de\\ Seed\\ Activator,\\ inoculación\\ y\\ manejo\\ de\\ los\\ platos",
+   "put": "siembra en el momento oportuno, inoculación con Seed Activator y manejo de los platos"
+  },
+  {
+   "id": "c39-sa-about-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "<strong>Seed\\ Activator</strong>:\\ peningkat\\ percambahan\\ dengan\\ bakteria\\ rizobium\\ untuk\\ penubuhan\\ tanaman\\ yang\\ lebih\\ baik\\.",
+   "put": "<strong>Seed Activator</strong>: inokulan rizobium untuk biji benih (bakteria pengikat nitrogen) yang merangsang pembentukan nodul pada kekacang."
+  },
+  {
+   "id": "c39-sa-about-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "<strong>Seed\\ Activator</strong>:\\ peningkat\\ perkecambahan\\ dengan\\ bakteri\\ rhizobium\\ untuk\\ peningkatan\\ penanaman\\ tanaman\\.",
+   "put": "<strong>Seed Activator</strong>: inokulan rhizobium untuk benih (bakteri penambat nitrogen) yang merangsang pembentukan bintil akar pada kacang-kacangan."
+  },
+  {
+   "id": "c39-about-sister-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "Pembeli\\ di\\ Filipina\\ dilayan\\ oleh\\ syarikat\\ saudara\\ kami,\\ Kudzu\\ Seeds\\ Trading\\.",
+   "put": "Chemiseed Sdn. Bhd. dan syarikat saudaranya, Kudzu Seeds Trading, melayani negara yang sama: bergantung pada keperluan import dan eksport negara anda, pesanan anda boleh dikendalikan oleh mana-mana syarikat, dan sebut harga menyatakan syarikat yang mana."
+  },
+  {
+   "id": "c39-about-sister-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "Pembeli\\ di\\ Filipina\\ dilayani\\ oleh\\ perusahaan\\ saudari\\ kami,\\ Kudzu\\ Seeds\\ Trading\\.",
+   "put": "Chemiseed Sdn. Bhd. dan perusahaan saudarinya, Kudzu Seeds Trading, melayani negara yang sama: tergantung pada persyaratan impor dan ekspor negara Anda, pesanan Anda dapat ditangani oleh salah satu perusahaan, dan penawaran harga menyebutkan perusahaan mana."
+  },
+  {
+   "id": "c39-about-wrap-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "\\A(<div class=\"cs-about\" )",
+   "put": "<div class=\"cs-a11y\">\n\\g<1>"
+  },
+  {
+   "id": "c39-about-tail-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "(</p>)\\s*</div>\\s*\\Z",
+   "put": "\\g<1>\n</div>\n\n<style>/* Chemiseed accessibility and palette pass */\n.cs-a11y a:focus-visible,.cs-a11y button:focus-visible,.cs-a11y summary:focus-visible,.cs-a11y input:focus-visible,.cs-a11y select:focus-visible,.cs-a11y textarea:focus-visible,.cs-a11y details:focus-visible{outline:3px solid #10B981;outline-offset:2px;border-radius:4px}\n.cs-a11y .cs-tw{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}\n.cs-a11y .cs-tw>table{min-width:520px}\n.cs-a11y .btn-primary,.cs-a11y .btn-secondary,.cs-a11y a.btn-primary,.cs-a11y a.btn-secondary,.cs-a11y .cs-btn,.cs-a11y .cs-cta .cs-btn,.cs-a11y .csfaq-btn,.cs-a11y .csev-btn,.cs-a11y .cta-button,.cs-a11y .dc-btn,.cs-a11y .ec-btn,.cs-a11y .trust-btn{min-height:48px;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box}\n.cs-a11y .csg-toc a,.cs-a11y .cs-toc a,.cs-a11y .toc a{min-height:44px;display:inline-flex;align-items:center}\n.cs-a11y [style*=\"display: grid\"]>*,.cs-a11y [style*=\"display:grid\"]>*{min-width:0}\n.cs-a11y img{max-width:100%;height:auto}\n</style>\n</div>"
+  },
+  {
+   "id": "c39-about-c1-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "\\#1a3a4a",
+   "put": "#0F4C3A"
+  },
+  {
+   "id": "c39-about-c2-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "color:\\ \\#2e75b6;",
+   "put": "color: #0F4C3A;"
+  },
+  {
+   "id": "c39-about-c3-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "color:\\ \\#777;",
+   "put": "color: #555;"
+  },
+  {
+   "id": "c39-about-c4-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "<div\\ style=\"background:\\ \\#f0f7fb;\\ border\\-radius:\\ 8px;\\ padding:\\ 20px;\">",
+   "put": "<div style=\"background: #f0f7fb; border-radius: 8px; padding: 20px; min-width: 0;\">"
+  },
+  {
+   "id": "c39-about-c5-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "border\\-radius:\\ 8px;\\ padding:\\ 20px;\\ text\\-align:\\ center;\">",
+   "put": "border-radius: 8px; padding: 20px; text-align: center; min-width: 0;\">"
+  },
+  {
+   "id": "c39-about-wrap-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "\\A(<div class=\"cs-about\" )",
+   "put": "<div class=\"cs-a11y\">\n\\g<1>"
+  },
+  {
+   "id": "c39-about-tail-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "(</p>)\\s*</div>\\s*\\Z",
+   "put": "\\g<1>\n</div>\n\n<style>/* Chemiseed accessibility and palette pass */\n.cs-a11y a:focus-visible,.cs-a11y button:focus-visible,.cs-a11y summary:focus-visible,.cs-a11y input:focus-visible,.cs-a11y select:focus-visible,.cs-a11y textarea:focus-visible,.cs-a11y details:focus-visible{outline:3px solid #10B981;outline-offset:2px;border-radius:4px}\n.cs-a11y .cs-tw{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}\n.cs-a11y .cs-tw>table{min-width:520px}\n.cs-a11y .btn-primary,.cs-a11y .btn-secondary,.cs-a11y a.btn-primary,.cs-a11y a.btn-secondary,.cs-a11y .cs-btn,.cs-a11y .cs-cta .cs-btn,.cs-a11y .csfaq-btn,.cs-a11y .csev-btn,.cs-a11y .cta-button,.cs-a11y .dc-btn,.cs-a11y .ec-btn,.cs-a11y .trust-btn{min-height:48px;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box}\n.cs-a11y .csg-toc a,.cs-a11y .cs-toc a,.cs-a11y .toc a{min-height:44px;display:inline-flex;align-items:center}\n.cs-a11y [style*=\"display: grid\"]>*,.cs-a11y [style*=\"display:grid\"]>*{min-width:0}\n.cs-a11y img{max-width:100%;height:auto}\n</style>\n</div>"
+  },
+  {
+   "id": "c39-about-c1-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "\\#1a3a4a",
+   "put": "#0F4C3A"
+  },
+  {
+   "id": "c39-about-c2-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "color:\\ \\#2e75b6;",
+   "put": "color: #0F4C3A;"
+  },
+  {
+   "id": "c39-about-c3-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "color:\\ \\#777;",
+   "put": "color: #555;"
+  },
+  {
+   "id": "c39-about-c4-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "<div\\ style=\"background:\\ \\#f0f7fb;\\ border\\-radius:\\ 8px;\\ padding:\\ 20px;\">",
+   "put": "<div style=\"background: #f0f7fb; border-radius: 8px; padding: 20px; min-width: 0;\">"
+  },
+  {
+   "id": "c39-about-c5-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "border\\-radius:\\ 8px;\\ padding:\\ 20px;\\ text\\-align:\\ center;\">",
+   "put": "border-radius: 8px; padding: 20px; text-align: center; min-width: 0;\">"
+  },
+  {
+   "id": "c39-sa-sea-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-supplier-southeast-asia"
+   ],
+   "find": "<td>Penggalak\\ percambahan\\ dengan\\ rizobium\\ \\(dikeluarkan\\ oleh\\ Chemiseed\\)</td>\\\n<td>Rawatan\\ benih,\\ penubuhan\\ tanaman</td>",
+   "put": "<td>Inokulan rizobium untuk biji benih (dikeluarkan oleh Chemiseed)</td>\n<td>Salutan biji benih sebelum menyemai, pembentukan nodul</td>"
+  },
+  {
+   "id": "c39-sa-sea-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-supplier-southeast-asia"
+   ],
+   "find": "<td>Peningkat\\ perkecambahan\\ dengan\\ rizobium\\ \\(diproduksi\\ oleh\\ Chemiseed\\)</td>\\\n<td>Perlakuan\\ benih,\\ pertumbuhan\\ awal\\ tanaman</td>",
+   "put": "<td>Inokulan rhizobium untuk benih (diproduksi oleh Chemiseed)</td>\n<td>Pelapisan benih sebelum tanam, pembentukan bintil akar</td>"
+  },
+  {
+   "id": "c39-sea-ph-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-supplier-southeast-asia"
+   ],
+   "find": "Pembeli\\ di\\ Filipina\\ juga\\ boleh\\ berurusan\\ dengan\\ syarikat\\ saudara\\ kami\\ di\\ Filipina,\\ Kudzu\\ Seeds\\ Trading\\.",
+   "put": "Pembeli di Filipina boleh berurusan dengan Chemiseed atau dengan syarikat saudara kami di Filipina, Kudzu Seeds Trading. Kedua-dua syarikat melayani negara yang sama, dan sebut harga menyatakan syarikat yang mengendalikan pesanan anda."
+  },
+  {
+   "id": "c39-sea-ph-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-supplier-southeast-asia"
+   ],
+   "find": "Pembeli\\ di\\ Filipina\\ juga\\ dapat\\ berhubungan\\ dengan\\ perusahaan\\ saudari\\ kami\\ di\\ Filipina,\\ Kudzu\\ Seeds\\ Trading\\.",
+   "put": "Pembeli di Filipina dapat berhubungan dengan Chemiseed atau dengan perusahaan saudari kami di Filipina, Kudzu Seeds Trading. Kedua perusahaan melayani negara yang sama, dan penawaran harga menyebutkan perusahaan yang menangani pesanan Anda."
   },
   {
    "id": "c39-phone-hint",
@@ -1707,6 +2057,48 @@
    ],
    "find": "/\\*\\ cs\\-lead\\-v2\\ \\(15\\ Sept\\ 2026\\):\\ contact\\-form\\ success\\ state,\\ attribution\\ extras,\\ honeypot\\ \\*/[ \\t]*",
    "put": ""
+  },
+  {
+   "id": "n39-sa-claim",
+   "locale": "*",
+   "find": "Seed Activator(?:</a>|</strong>)?[^.<]{0,200}?(?:germinat|percambahan|perkecambahan|germinaci|germinaç|การงอก|compost|kompos|Bradyrhizobium|priming|nutrient|nutrien)",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "n39-sa-words",
+   "locale": "*",
+   "find": "germination booster|germination enhancer|Boost Germination|Germination Booster|penggalak percambahan|Penggalak Percambahan|peningkat percambahan|peningkat perkecambahan|Peningkat Perkecambahan|pemacu perkecambahan|potenciador de la germinación|impulsor de germinación|Meningkatkan Percambahan|Meningkatkan Perkecambahan",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "n39-year",
+   "locale": "*",
+   "find": "2026 catalogue|catalogue 2026|[Kk]atalog 2026|[Kk]atalog produk 2026|catálogo 2026|catálogo de 2026|Product catalogue 2026",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "n39-rl-soak",
+   "locale": "*",
+   "find": "15-20 minutes|15 hingga 20 minit|15 sampai 20 menit|15-20 minutos|thick-coated|berkulit tebal|cubierta gruesa",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "n39-phone-eg",
+   "locale": "*",
+   "find": "(?:e\\.g\\.|cth\\.|mis\\.|p\\. ej\\.|por ejemplo,?|par ex\\.|por exemplo,?|เช่น)\\s*\\+60 ?17[- ]?237[- ]?4058|placeholder=\\\"[^\\\"]*17-?237",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "n39-devnote",
+   "locale": "*",
+   "find": "/\\*[^*]{0,90}?(?:Sept|Sep|Oct|Nov|Dec) 2026|/\\* ?cs-[a-z][a-z-]+",
+   "put": "",
+   "note": true
   }
  ]
 }
