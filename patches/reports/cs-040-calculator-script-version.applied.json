@@ -1,0 +1,165 @@
+{
+ "check": [],
+ "errors": [],
+ "left_after": [],
+ "mode": "applied",
+ "outdated": [],
+ "patch": "cs-040-calculator-script-version",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "nfc-chemiseed-v8.js?v=1797404789"
+   ],
+   "n": 1,
+   "near": "oot\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/nfc-chemiseed-v8.js?v=1797404789\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-la",
+   "note": false,
+   "rule": "c40-nfc",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "nfc-chemiseed-v8.js?v=1797404789"
+   ],
+   "n": 1,
+   "near": "oot\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/nfc-chemiseed-v8.js?v=1797404789\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-la",
+   "note": false,
+   "rule": "c40-nfc",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "nfc-chemiseed-v8.js?v=1797404789"
+   ],
+   "n": 1,
+   "near": "oot\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/nfc-chemiseed-v8.js?v=1797404789\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-la",
+   "note": false,
+   "rule": "c40-nfc",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "nfc-chemiseed-v8.js?v=1797404789"
+   ],
+   "n": 1,
+   "near": "oot\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/nfc-chemiseed-v8.js?v=1797404789\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-la",
+   "note": false,
+   "rule": "c40-nfc",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "sbe-chemiseed-v5.js?v=1797404790"
+   ],
+   "n": 1,
+   "near": "oot\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/sbe-chemiseed-v5.js?v=1797404790\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-la",
+   "note": false,
+   "rule": "c40-sbe",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "sbe-chemiseed-v5.js?v=1797404790"
+   ],
+   "n": 1,
+   "near": "oot\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/sbe-chemiseed-v5.js?v=1797404790\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-la",
+   "note": false,
+   "rule": "c40-sbe",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "sbe-chemiseed-v5.js?v=1797404790"
+   ],
+   "n": 1,
+   "near": "oot\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/sbe-chemiseed-v5.js?v=1797404790\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-la",
+   "note": false,
+   "rule": "c40-sbe",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "sbe-chemiseed-v5.js?v=1797404790"
+   ],
+   "n": 1,
+   "near": "oot\"></div>\n<script src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/sbe-chemiseed-v5.js?v=1797404790\" defer></script>\n<!-- cs-ref-table v1 -->\n<section class=\"cs-ref-table\" aria-la",
+   "note": false,
+   "rule": "c40-sbe",
+   "type": "page"
+  }
+ ],
+ "saved": 8,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "c40-nfc | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c40-nfc | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c40-nfc | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c40-nfc | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c40-sbe | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c40-sbe | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c40-sbe | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c40-sbe | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
