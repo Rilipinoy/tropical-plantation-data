@@ -1,6 +1,6 @@
 {
  "store": "chemiseed",
- "active": true,
+ "active": false,
  "apply": true,
  "languages": [
   "ms",
@@ -10,7 +10,7 @@
   "pt-BR",
   "th"
  ],
- "status": "cs-040, 19 Dec 2026: the two calculator scripts in Shopify Files were replaced in place on 19 Dec (04:57 MYT, Shaharil's yes at 04:24 to swapping the two calculator files and adding Spanish: nitrogen calculator nfc-chemiseed-v8.js and SoilBoost calculator sbe-chemiseed-v5.js, both now ?v=1797627456). Shopify's CDN keeps serving the old file for the old ?v (cached copies, age about 2.5 days, not cleared by the replacement), so the page bodies must name the new ?v. Only the version number in the script address changes, on the two calculator pages, in English and every translation. The note rule reports any other place that still names the old versions. Dry run first. Dry run 21:06Z (05:06 MYT): 8 records (the two calculator pages in en, ms, id, es), one match each, nothing elsewhere, no errors; fr, pt-BR and th have no translated body. Shaharil's yes 06:58 MYT. Applying.",
+ "status": "cs-040, 19 Dec 2026: the two calculator scripts in Shopify Files were replaced in place on 19 Dec (04:57 MYT, Shaharil's yes at 04:24 to swapping the two calculator files and adding Spanish: nitrogen calculator nfc-chemiseed-v8.js and SoilBoost calculator sbe-chemiseed-v5.js, both now ?v=1797627456). Shopify's CDN keeps serving the old file for the old ?v (cached copies, age about 2.5 days, not cleared by the replacement), so the page bodies must name the new ?v. Only the version number in the script address changes, on the two calculator pages, in English and every translation. The note rule reports any other place that still names the old versions. Dry run first. Dry run 21:06Z (05:06 MYT): 8 records (the two calculator pages in en, ms, id, es), one match each, nothing elsewhere, no errors; fr, pt-BR and th have no translated body. Shaharil's yes 06:58 MYT. Applying. Applied 23:01Z (07:01 MYT): 8 saves, 0 errors, left_after 0. Switched off.",
  "rules": [
   {
    "id": "c40-nfc",
