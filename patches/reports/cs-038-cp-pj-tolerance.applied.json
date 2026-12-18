@@ -1,0 +1,2448 @@
+{
+ "check": [],
+ "errors": [],
+ "left_after": [
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "CP adalah salah satu dari dua spesies pengganti yang tahan naungan dan menjembatani transi"
+   ],
+   "n": 1,
+   "near": "scens (CP)</strong></p>\n<p>CP memiliki toleransi tinggi terhadap naungan berat: CP adalah salah satu dari dua spesies pengganti yang tahan naungan dan menjembatani transisi saat kanopi menutup dan PJ menipis. Tanamlah sebelum kanopi menutup, bukan sesu",
+   "note": false,
+   "rule": "c38-rub-cp-id",
+   "type": "page"
+  }
+ ],
+ "mode": "applied",
+ "outdated": [],
+ "patch": "cs-038-cp-pj-tolerance",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<td>Centrosema pubescens (CP)</td>\n<td>Moderate to heavy</td>"
+   ],
+   "n": 1,
+   "near": "cal Forages)</td>\n<td>Long-term persistence under closed canopy</td>\n</tr>\n<tr>\n<td>Centrosema pubescens (CP)</td>\n<td>Moderate to heavy</td>\n<td>Persists longer than CM as the canopy closes</td>\n</tr>\n<tr>\n<td>Mucuna bra",
+   "note": false,
+   "rule": "c38-faq-cp-shade-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<td>Centrosema pubescens (CP)</td>\n<td>Sederhana hingga tinggi</td>"
+   ],
+   "n": 1,
+   "near": "ges)</td>\n<td>Ketahanan jangka panjang di bawah kanopi tertutup</td>\n</tr>\n<tr>\n<td>Centrosema pubescens (CP)</td>\n<td>Sederhana hingga tinggi</td>\n<td>Bertahan lebih lama daripada CM apabila kanopi menutup</td>\n</tr>\n<tr>\n<td>",
+   "note": false,
+   "rule": "c38-faq-cp-shade-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<td>Centrosema pubescens (CP)</td>\n<td>Sedang hingga tinggi</td>"
+   ],
+   "n": 1,
+   "near": "ages)</td>\n<td>Bertahan jangka panjang di bawah kanopi tertutup</td>\n</tr>\n<tr>\n<td>Centrosema pubescens (CP)</td>\n<td>Sedang hingga tinggi</td>\n<td>Bertahan lebih lama daripada CM saat kanopi menutup</td>\n</tr>\n<tr>\n<td>Muc",
+   "note": false,
+   "rule": "c38-faq-cp-shade-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<td>Centrosema pubescens (CP)</td>\n<td>Moderada a alta</td>"
+   ],
+   "n": 1,
+   "near": "Forages)</td>\n<td>Persistencia a largo plazo bajo dosel cerrado</td>\n</tr>\n<tr>\n<td>Centrosema pubescens (CP)</td>\n<td>Moderada a alta</td>\n<td>Persiste más que CM a medida que se cierra el dosel</td>\n</tr>\n<tr>\n<td>Muc",
+   "note": false,
+   "rule": "c38-faq-cp-shade-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<td><strong>Drought Tolerance</strong></td>\n<td>Low to moderate</td>\n<td>Moderate</td>\n<td"
+   ],
+   "n": 1,
+   "near": "ed canopies</td>\n<td>High: the other shade-persistent successor</td>\n</tr>\n<tr>\n<td><strong>Drought Tolerance</strong></td>\n<td>Low to moderate</td>\n<td>Moderate</td>\n<td>Low-Moderate</td>\n<td>Moderate to high once established; young seedlings need adequate moisture during establishment</td>\n<td>Moderate-High</td>\n</tr>\n<tr>\n<td><strong>Biomass (dry matter)</strong></td>\n<td>5 to 10 t DM/ha i",
+   "note": false,
+   "rule": "c38-cmp-drought-row-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Use PJ on open and immature blocks. Its drought tolerance is moderate."
+   ],
+   "n": 1,
+   "near": " alone): 10 kg/ha. In a mixture, the quantity is set on the quotation.</div>\n<p>Use PJ on open and immature blocks. Its drought tolerance is moderate. Nitrogen: approximately 250 kg N/ha/yr accumulated in aboveground biomass at 85",
+   "note": false,
+   "rule": "c38-cmp-pj-drought-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<td><strong>Toleransi Kemarau</strong></td>\n<td>Rendah hingga sederhana</td>\n<td>Sederhana"
+   ],
+   "n": 1,
+   "near": ">\n<td>Tinggi: spesies penerus kedua yang kekal di bawah teduhan</td>\n</tr>\n<tr>\n<td><strong>Toleransi Kemarau</strong></td>\n<td>Rendah hingga sederhana</td>\n<td>Sederhana</td>\n<td>Rendah-Sederhana</td>\n<td>Sederhana hingga tinggi setelah bertapak; anak benih muda memerlukan kelembapan yang mencukupi semasa penubuhan</td>\n<td>Sederhana-Tinggi</td>\n</tr>\n<tr>\n<td><strong>Biojisim (bahan kering)</strong></td>\n<td>5 hingga 10 t ",
+   "note": false,
+   "rule": "c38-cmp-drought-row-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Toleransi kemaraunya sederhana."
+   ],
+   "n": 1,
+   "near": "tapkan dalam sebut harga.</div>\n<p>Gunakan PJ di blok terbuka dan belum matang. Toleransi kemaraunya sederhana. Nitrogen: dalam satu percubaan tanaman selingan getah di timur laut Thailand, p",
+   "note": false,
+   "rule": "c38-cmp-pj-drought-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<td><strong>Toleransi Kekeringan</strong></td>\n<td>Rendah hingga sedang</td>\n<td>Sedang</t"
+   ],
+   "n": 1,
+   "near": "td>Tinggi: spesies penerus kedua yang bertahan di bawah naungan</td>\n</tr>\n<tr>\n<td><strong>Toleransi Kekeringan</strong></td>\n<td>Rendah hingga sedang</td>\n<td>Sedang</td>\n<td>Rendah-Sedang</td>\n<td>Sedang hingga tinggi setelah mapan; bibit muda memerlukan kelembapan yang cukup selama masa pemapanan</td>\n<td>Sedang-Tinggi</td>\n</tr>\n<tr>\n<td><strong>Biomassa (bahan kering)</strong></td>\n<td>5 hingga 10 t ",
+   "note": false,
+   "rule": "c38-cmp-drought-row-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Toleransi kekeringannya sedang."
+   ],
+   "n": 1,
+   "near": "lahnya ditetapkan dalam penawaran.</div>\n<p>Gunakan PJ di blok terbuka dan TBM. Toleransi kekeringannya sedang. Nitrogen: sekitar 250 kg N/ha/tahun terakumulasi dalam biomassa di atas tanah d",
+   "note": false,
+   "rule": "c38-cmp-pj-drought-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<td><strong>Tolerancia a la sequía</strong></td>\n<td>Baja a moderada</td>\n<td>Moderada</td"
+   ],
+   "n": 1,
+   "near": "errados</td>\n<td>Alta: la otra sucesora persistente a la sombra</td>\n</tr>\n<tr>\n<td><strong>Tolerancia a la sequía</strong></td>\n<td>Baja a moderada</td>\n<td>Moderada</td>\n<td>Baja a moderada</td>\n<td>Moderada a alta una vez establecida; las plántulas jóvenes necesitan humedad adecuada durante el establecimiento</td>\n<td>Moderada a alta</td>\n</tr>\n<tr>\n<td><strong>Biomasa (materia seca)</strong></td>\n<td>5 a 10 t DM/ha ",
+   "note": false,
+   "rule": "c38-cmp-drought-row-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-pj-cm-cp-mb",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Su tolerancia a la sequía es moderada."
+   ],
+   "n": 1,
+   "near": " se fija en la cotización.</div>\n<p>Utilice PJ en bloques abiertos e inmaduros. Su tolerancia a la sequía es moderada. Nitrógeno: aproximadamente 250 kg N/ha/año acumulados en la biomasa aérea con u",
+   "note": false,
+   "rule": "c38-cmp-pj-drought-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<p>Tolerates acidic soils well. PJ handles"
+   ],
+   "n": 1,
+   "near": " easily.</p>\n</div>\n<div class=\"rate-box\">\n<h4>Soil requirements and shade</h4>\n<p>Tolerates acidic soils well. PJ handles moderate shade while the canopy is still open, but it <strong>thins as the cano",
+   "note": false,
+   "rule": "c38-pjg-soil-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<p>Toleransi yang baik terhadap tanah berasid. PJ"
+   ],
+   "n": 1,
+   "near": "ng.</p>\n\n\n</div>\n\n<div class=\"rate-box\">\n\n<h4>Keperluan tanah dan teduhan</h4>\n\n<p>Toleransi yang baik terhadap tanah berasid. PJ boleh bertahan di bawah teduhan sederhana semasa kanopi masih terbuka, tetapi i",
+   "note": false,
+   "rule": "c38-pjg-soil-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<p>Toleran terhadap tanah asam. PJ"
+   ],
+   "n": 1,
+   "near": "ng.</p>\n\n\n</div>\n\n<div class=\"rate-box\">\n\n<h4>Kebutuhan tanah dan naungan</h4>\n\n<p>Toleran terhadap tanah asam. PJ toleran terhadap naungan sedang selama kanopi masih terbuka, tetapi <strong>men",
+   "note": false,
+   "rule": "c38-pjg-soil-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-tropical-plantations-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<p>Tolera bien los suelos ácidos. PJ"
+   ],
+   "n": 1,
+   "near": "ilidad.</p>\n</div>\n<div class=\"rate-box\">\n<h4>Requisitos de suelo y sombra</h4>\n<p>Tolera bien los suelos ácidos. PJ soporta sombra moderada mientras el dosel sigue abierto, pero <strong>se ralea ",
+   "note": false,
+   "rule": "c38-pjg-soil-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<td>Tolerates acidic soils and temporary waterlogging</td>"
+   ],
+   "n": 1,
+   "near": "d><strong>Soil acidity</strong></td>\n<td>Performs on acidic tropical soils</td>\n<td>Tolerates acidic soils and temporary waterlogging</td>\n</tr>\n<tr>\n<td><strong>Management demand</strong></td>\n<td>High, vigorous, can ",
+   "note": false,
+   "rule": "c38-pjmb-soil-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<td>Tahan tanah berasid dan genangan air sementara</td>"
+   ],
+   "n": 1,
+   "near": "Keasidan tanah</strong></td>\n<td>Berprestasi baik di tanah tropika berasid</td>\n<td>Tahan tanah berasid dan genangan air sementara</td>\n</tr>\n<tr>\n<td><strong>Keperluan pengurusan</strong></td>\n<td>Tinggi, cergas, b",
+   "note": false,
+   "rule": "c38-pjmb-soil-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<td>Toleran terhadap tanah masam dan genangan sementara</td>"
+   ],
+   "n": 1,
+   "near": "<strong>Keasaman tanah</strong></td>\n<td>Tumbuh baik di tanah tropis masam</td>\n<td>Toleran terhadap tanah masam dan genangan sementara</td>\n</tr>\n<tr>\n<td><strong>Kebutuhan pengelolaan</strong></td>\n<td>Tinggi, kuat, da",
+   "note": false,
+   "rule": "c38-pjmb-soil-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<td>Tolera suelos ácidos y anegamientos temporales</td>"
+   ],
+   "n": 1,
+   "near": " del suelo</strong></td>\n<td>Se desempeña bien en suelos tropicales ácidos</td>\n<td>Tolera suelos ácidos y anegamientos temporales</td>\n</tr>\n<tr>\n<td><strong>Exigencia de manejo</strong></td>\n<td>Alta, vigorosa, pu",
+   "note": false,
+   "rule": "c38-pjmb-soil-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "PJ tolerates strongly acid soils and temporary waterlogging."
+   ],
+   "n": 1,
+   "near": "ver with less aggressive growth on open ground. CM tolerates acidic clay soils; PJ tolerates strongly acid soils and temporary waterlogging. Both thin as light at ground level falls, so plan a shade-persistent successor.",
+   "note": false,
+   "rule": "c38-op-pj-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "PJ tahan tanah yang sangat berasid dan genangan air sementara."
+   ],
+   "n": 1,
+   "near": "ertumbuhan yang kurang agresif di kawasan terbuka. CM tahan tanah liat berasid; PJ tahan tanah yang sangat berasid dan genangan air sementara. Kedua-duanya semakin jarang apabila cahaya di paras tanah berkurangan, jadi ran",
+   "note": false,
+   "rule": "c38-op-pj-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "PJ tahan tanah yang sangat masam dan genangan sementara."
+   ],
+   "n": 1,
+   "near": "an pertumbuhan yang kurang agresif di lahan terbuka. CM tahan tanah liat masam; PJ tahan tanah yang sangat masam dan genangan sementara. Keduanya makin jarang saat cahaya di permukaan tanah berkurang, jadi rencanakan",
+   "note": false,
+   "rule": "c38-op-pj-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "PJ tolera suelos fuertemente ácidos y anegamientos temporales."
+   ],
+   "n": 1,
+   "near": "cimiento menos agresivo en terreno abierto. CM tolera suelos arcillosos ácidos; PJ tolera suelos fuertemente ácidos y anegamientos temporales. Ambas se ralean a medida que disminuye la luz a nivel del suelo, por lo que con",
+   "note": false,
+   "rule": "c38-op-pj-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "CP is one of the two shade-persistent successors and bridges the transition"
+   ],
+   "n": 1,
+   "near": "al shade)</h4>\n<p><strong>Transition: Centrosema pubescens (CP)</strong></p>\n<p>CP is one of the two shade-persistent successors and bridges the transition as the canopy closes and PJ thins. Establish it before closure, not after.</p>\n",
+   "note": false,
+   "rule": "c38-rub-cp-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<td>Mature (shade)</td>\n<td>CC</td>\n<td>CP</td>"
+   ],
+   "n": 1,
+   "near": "td>\n<td>CP</td>\n<td>CP + CC</td>\n<td>Shade-tolerance literature</td>\n</tr>\n<tr>\n<td>Mature (shade)</td>\n<td>CC</td>\n<td>CP</td>\n<td>Shade-tolerance literature</td>\n</tr>\n</tbody>\n</table>\n</div>\n<h2>How PJ n",
+   "note": false,
+   "rule": "c38-rub-mature-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "CP ialah salah satu daripada dua spesies pengganti yang kekal di bawah naungan dan menyamb"
+   ],
+   "n": 1,
+   "near": "an separa)</h4>\n<p><strong>Peralihan: Centrosema pubescens (CP)</strong></p>\n<p>CP ialah salah satu daripada dua spesies pengganti yang kekal di bawah naungan dan menyambung peralihan apabila kanopi bertaut dan PJ semakin jarang. Tanam sebelum kanopi bertaut, buk",
+   "note": false,
+   "rule": "c38-rub-cp-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<td>Matang (teduh)</td>\n<td>CC</td>\n<td>CP</td>"
+   ],
+   "n": 1,
+   "near": "d>\n<td>CP</td>\n<td>CP + CC</td>\n<td>Literatur ketahanan naungan</td>\n</tr>\n<tr>\n<td>Matang (teduh)</td>\n<td>CC</td>\n<td>CP</td>\n<td>Literatur ketahanan naungan</td>\n</tr>\n</tbody>\n</table>\n</div>\n<h2>Bagaima",
+   "note": false,
+   "rule": "c38-rub-mature-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "CP adalah salah satu dari dua spesies pengganti yang tahan naungan dan menjembatani transi"
+   ],
+   "n": 1,
+   "near": "n sebagian)</h4>\n<p><strong>Transisi: Centrosema pubescens (CP)</strong></p>\n<p>CP adalah salah satu dari dua spesies pengganti yang tahan naungan dan menjembatani transisi saat kanopi menutup dan PJ menipis. Tanamlah sebelum kanopi menutup, bukan sesu",
+   "note": false,
+   "rule": "c38-rub-cp-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<td>Menghasilkan (ternaungi)</td>\n<td>CC</td>\n<td>CP</td>"
+   ],
+   "n": 1,
+   "near": "d>\n<td>CP</td>\n<td>CP + CC</td>\n<td>Literatur ketahanan naungan</td>\n</tr>\n<tr>\n<td>Menghasilkan (ternaungi)</td>\n<td>CC</td>\n<td>CP</td>\n<td>Literatur ketahanan naungan</td>\n</tr>\n</tbody>\n</table>\n</div>\n<h2>Bagaima",
+   "note": false,
+   "rule": "c38-rub-mature-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "CP es una de las dos especies sucesoras persistentes a la sombra y cubre la transición"
+   ],
+   "n": 1,
+   "near": " parcial)</h4>\n<p><strong>Transición: Centrosema pubescens (CP)</strong></p>\n<p>CP es una de las dos especies sucesoras persistentes a la sombra y cubre la transición a medida que el dosel se cierra y PJ se ralea. Establézcala antes del cierre, n",
+   "note": false,
+   "rule": "c38-rub-cp-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<td>Maduro (sombra)</td>\n<td>CC</td>\n<td>CP</td>"
+   ],
+   "n": 1,
+   "near": "d>\n<td>CP + CC</td>\n<td>Literatura sobre tolerancia a la sombra</td>\n</tr>\n<tr>\n<td>Maduro (sombra)</td>\n<td>CC</td>\n<td>CP</td>\n<td>Literatura sobre tolerancia a la sombra</td>\n</tr>\n</tbody>\n</table>\n</div>",
+   "note": false,
+   "rule": "c38-rub-mature-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "CP est l'une des deux espèces persistantes à l'ombre qui prennent le relais, et il assure "
+   ],
+   "n": 1,
+   "near": "rtielle)</h4>\n<p><strong>Transition : Centrosema pubescens (CP)</strong></p>\n<p>CP est l'une des deux espèces persistantes à l'ombre qui prennent le relais, et il assure la transition quand la canopée se ferme et que PJ s'éclaircit. Installez-le avant la fermetur",
+   "note": false,
+   "rule": "c38-rub-cp-fr",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "<td>Adulte (ombre)</td>\n<td>CC</td>\n<td>CP</td>"
+   ],
+   "n": 1,
+   "near": "td>\n<td>CP + CC</td>\n<td>Littérature sur la tolérance à l'ombre</td>\n</tr>\n<tr>\n<td>Adulte (ombre)</td>\n<td>CC</td>\n<td>CP</td>\n<td>Littérature sur la tolérance à l'ombre</td>\n</tr>\n</tbody>\n</table>\n</div>\n",
+   "note": false,
+   "rule": "c38-rub-mature-fr",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Moderately shade tolerant; persists longer than"
+   ],
+   "n": 1,
+   "near": "dth=\"52\" height=\"52\" loading=\"lazy\"><br><em>Centrosema pubescens</em>\n</td>\n<td>Moderately shade tolerant; persists longer than <em>C. mucunoides</em>\n</td>\n<td>Also a mixture component. Same caveat: no isol",
+   "note": false,
+   "rule": "c38-fobs-cp-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Sederhana tahan teduhan; bertahan lebih lama daripada"
+   ],
+   "n": 1,
+   "near": "dth=\"52\" height=\"52\" loading=\"lazy\"><br><em>Centrosema pubescens</em>\n</td>\n<td>Sederhana tahan teduhan; bertahan lebih lama daripada <em>C. mucunoides</em>\n</td>\n<td>Juga komponen campuran. Kaveat yang sama: tiad",
+   "note": false,
+   "rule": "c38-fobs-cp-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Cukup tahan naungan; bertahan lebih lama daripada"
+   ],
+   "n": 1,
+   "near": "dth=\"52\" height=\"52\" loading=\"lazy\"><br><em>Centrosema pubescens</em>\n</td>\n<td>Cukup tahan naungan; bertahan lebih lama daripada <em>C. mucunoides</em>\n</td>\n<td>Juga komponen campuran. Catatan yang sama: tid",
+   "note": false,
+   "rule": "c38-fobs-cp-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Moderadamente tolerante a la sombra; persiste más que"
+   ],
+   "n": 1,
+   "near": "dth=\"52\" height=\"52\" loading=\"lazy\"><br><em>Centrosema pubescens</em>\n</td>\n<td>Moderadamente tolerante a la sombra; persiste más que <em>C. mucunoides</em>\n</td>\n<td>También es componente de mezclas. La misma sal",
+   "note": false,
+   "rule": "c38-fobs-cp-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sabah-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<td>Mixed or wetter or shadier patches</td>"
+   ],
+   "n": 1,
+   "near": "ally sown in a mixture, with the quantity set on the quotation.</td>\n</tr>\n<tr>\n<td>Mixed or wetter or shadier patches</td>\n<td>CP / CC</td>\n<td>CP 10 kg/ha sown alone; CC 5 kg/ha sown alone. Use to fill",
+   "note": false,
+   "rule": "c38-sab-row-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sabah-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ", and CM or CP for acidic or wetter patches."
+   ],
+   "n": 1,
+   "near": "ter-rows and slopes, MB in open blocks where teams can maintain the palm circles, and CM or CP for acidic or wetter patches. The rates in the table are for one species sown alone. For a mixture, the quant",
+   "note": false,
+   "rule": "c38-sab-text-en",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "cover-crops-sabah-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "acidic or wetter patches"
+   ],
+   "n": 1,
+   "near": "and slopes, MB in open blocks where teams can maintain the palm circles, CM for acidic or wetter patches, and CP or CC for shadier ones. The rates in the table are for one species sown",
+   "note": true,
+   "rule": "c38-note-left",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sabah-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<td>Tompok bercampur, lebih basah atau lebih teduh</td>"
+   ],
+   "n": 1,
+   "near": "m dalam campuran, dengan kuantiti ditetapkan dalam sebut harga.</td>\n</tr>\n<tr>\n<td>Tompok bercampur, lebih basah atau lebih teduh</td>\n<td>CP / CC</td>\n<td>CP 10 kg/ha ditanam sendirian; CC 5 kg/ha ditanam sendiria",
+   "note": false,
+   "rule": "c38-sab-row-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sabah-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    ", dan CM atau CP untuk tompok berasid atau lebih basah."
+   ],
+   "n": 1,
+   "near": " dan cerun, MB di blok terbuka di mana pekerja boleh menyelenggara bulatan sawit, dan CM atau CP untuk tompok berasid atau lebih basah. Kadar dalam jadual adalah untuk satu spesies yang ditanam sendirian. Bagi campu",
+   "note": false,
+   "rule": "c38-sab-text-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sabah-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<td>Petak campuran, lebih basah, atau lebih ternaungi</td>"
+   ],
+   "n": 1,
+   "near": "tanam dalam campuran, dengan jumlah ditetapkan dalam penawaran.</td>\n</tr>\n<tr>\n<td>Petak campuran, lebih basah, atau lebih ternaungi</td>\n<td>CP / CC</td>\n<td>CP 10 kg/ha ditanam tunggal; CC 5 kg/ha ditanam tunggal. G",
+   "note": false,
+   "rule": "c38-sab-row-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sabah-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ", serta CM atau CP untuk petak yang masam atau lebih basah."
+   ],
+   "n": 1,
+   "near": " gawangan dan lereng, MB di blok terbuka yang piringannya dapat dirawat oleh tim, serta CM atau CP untuk petak yang masam atau lebih basah. Takaran dalam tabel untuk satu spesies yang ditanam tunggal. Untuk campuran, ju",
+   "note": false,
+   "rule": "c38-sab-text-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sabah-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<td>Zonas mixtas, más húmedas o más sombreadas</td>"
+   ],
+   "n": 1,
+   "near": "e sembrarse en mezcla, con la cantidad fijada en la cotización.</td>\n</tr>\n<tr>\n<td>Zonas mixtas, más húmedas o más sombreadas</td>\n<td>CP / CC</td>\n<td>CP 10 kg/ha sembrada sola; CC 5 kg/ha sembrada sola. Se us",
+   "note": false,
+   "rule": "c38-sab-row-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sabah-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ", y CM o CP en zonas ácidas o más húmedas."
+   ],
+   "n": 1,
+   "near": "en bloques abiertos donde los equipos pueden mantener los círculos de las palmas, y CM o CP en zonas ácidas o más húmedas. Las dosis de la tabla corresponden a una sola especie sembrada sola. Para una m",
+   "note": false,
+   "rule": "c38-sab-text-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sarawak-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<td>Wetter or shadier patches</td>"
+   ],
+   "n": 1,
+   "near": "int, were raised from about 500 seeds (75 g) (MPOB TT No. 501).</td>\n</tr>\n<tr>\n<td>Wetter or shadier patches</td>\n<td>CP / CC</td>\n<td>CP 10 kg/ha sown alone; CC 5 kg/ha sown alone (Chemiseed r",
+   "note": false,
+   "rule": "c38-sar-row-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sarawak-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "with CP or CC filling wetter or shadier patches."
+   ],
+   "n": 1,
+   "near": "J across inter-rows and MB in open blocks where circle maintenance is possible, with CP or CC filling wetter or shadier patches. These rates are for one species sown alone. For a mixture, the quantity of each",
+   "note": false,
+   "rule": "c38-sar-text-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sarawak-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<td>Tompok lebih basah atau lebih teduh</td>"
+   ],
+   "n": 1,
+   "near": "mai daripada kira-kira 500 biji benih (75 g) (MPOB TT No. 501).</td>\n</tr>\n<tr>\n<td>Tompok lebih basah atau lebih teduh</td>\n<td>CP / CC</td>\n<td>CP 10 kg/ha jika ditanam sendirian; CC 5 kg/ha jika ditana",
+   "note": false,
+   "rule": "c38-sar-row-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sarawak-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "dengan CP atau CC mengisi tompok yang lebih basah atau lebih teduh."
+   ],
+   "n": 1,
+   "near": "barisan dan MB di blok terbuka di mana penyelenggaraan bulatan boleh dilakukan, dengan CP atau CC mengisi tompok yang lebih basah atau lebih teduh. Kadar ini adalah untuk satu spesies yang ditanam sendirian. Bagi campuran, kuan",
+   "note": false,
+   "rule": "c38-sar-text-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sarawak-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<td>Petak lebih basah atau lebih ternaungi</td>"
+   ],
+   "n": 1,
+   "near": "bibitkan dari sekitar 500 butir benih (75 g) (MPOB TT No. 501).</td>\n</tr>\n<tr>\n<td>Petak lebih basah atau lebih ternaungi</td>\n<td>CP / CC</td>\n<td>CP 10 kg/ha bila ditanam tunggal; CC 5 kg/ha bila ditanam ",
+   "note": false,
+   "rule": "c38-sar-row-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sarawak-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "dengan CP atau CC mengisi petak yang lebih basah atau lebih ternaungi."
+   ],
+   "n": 1,
+   "near": "an dengan PJ di gawangan dan MB di blok terbuka yang piringannya dapat dirawat, dengan CP atau CC mengisi petak yang lebih basah atau lebih ternaungi. Takaran ini untuk satu spesies yang ditanam tunggal. Untuk campuran, jumlah tia",
+   "note": false,
+   "rule": "c38-sar-text-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sarawak-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<td>Zonas más húmedas o más sombreadas</td>"
+   ],
+   "n": 1,
+   "near": " palma, a partir de unas 500 semillas (75 g) (MPOB TT No. 501).</td>\n</tr>\n<tr>\n<td>Zonas más húmedas o más sombreadas</td>\n<td>CP / CC</td>\n<td>CP 10 kg/ha sembrada sola; CC 5 kg/ha sembrada sola (recom",
+   "note": false,
+   "rule": "c38-sar-row-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-sarawak-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "con CP o CC cubriendo las zonas más húmedas o sombreadas."
+   ],
+   "n": 1,
+   "near": " MB en los bloques abiertos donde sea posible el mantenimiento de los círculos, con CP o CC cubriendo las zonas más húmedas o sombreadas. Estas dosis corresponden a una sola especie sembrada sola. Para una mezcla, la ",
+   "note": false,
+   "rule": "c38-sar-text-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<li>PJ tolerates strongly acid soils, but it is not salt-tolerant.</li>"
+   ],
+   "n": 1,
+   "near": "i>PJ is not a drought specialist. In prolonged dry seasons it can decline.</li>\n<li>PJ tolerates strongly acid soils, but it is not salt-tolerant.</li>\n<li>PJ tolerates short waterlogging better than MB.</li>\n</ul>\n<p>If you are ma",
+   "note": false,
+   "rule": "c38-a4-acid-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<li>PJ tolerates short waterlogging better than MB.</li>"
+   ],
+   "n": 1,
+   "near": "J has high tolerance of extreme soil acidity, but it is not salt-tolerant.</li>\n<li>PJ tolerates short waterlogging better than MB.</li>\n</ul>\n<p>If you are making a single-species choice and your block has frequent ",
+   "note": false,
+   "rule": "c38-a4-wet-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Pueraria is a strong alternative in humid conditions and short-waterlogging contexts,"
+   ],
+   "n": 1,
+   "near": "eatured in MPOB's peat BMP bulletin (TT-501). It also requires more management. Pueraria is a strong alternative in humid conditions and short-waterlogging contexts, and it is often used in mixtures with MB or with Calopogonium and Centrosema sp",
+   "note": false,
+   "rule": "c38-a4-faq-en",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "short waterlogging"
+   ],
+   "n": 1,
+   "near": "\n</ul>\n<p>If you are making a single-species choice and your block has frequent short waterlogging events, PJ may be a better fit than MB. If your block has dry-season risk and y",
+   "note": true,
+   "rule": "c38-note-left",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<li>PJ tahan tanah yang sangat berasid, tetapi tidak tahan garam.</li>"
+   ],
+   "n": 1,
+   "near": "g khusus untuk kemarau. Dalam musim kemarau yang panjang ia boleh merosot.</li>\n<li>PJ tahan tanah yang sangat berasid, tetapi tidak tahan garam.</li>\n<li>PJ lebih tahan genangan air jangka pendek berbanding MB.</li>\n</ul>\n<p>Jika",
+   "note": false,
+   "rule": "c38-a4-acid-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<li>PJ lebih tahan genangan air jangka pendek berbanding MB.</li>"
+   ],
+   "n": 1,
+   "near": "si tinggi terhadap keasidan tanah yang melampau, tetapi tidak tahan garam.</li>\n<li>PJ lebih tahan genangan air jangka pendek berbanding MB.</li>\n</ul>\n<p>Jika anda membuat pilihan spesies tunggal dan blok anda kerap mengalam",
+   "note": false,
+   "rule": "c38-a4-wet-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "adalah alternatif yang kuat dalam keadaan lembap dan konteks genangan air jangka pendek,"
+   ],
+   "n": 1,
+   "near": "ut MPOB (TT-501). Ia juga memerlukan lebih banyak pengurusan. <em>Pueraria</em> adalah alternatif yang kuat dalam keadaan lembap dan konteks genangan air jangka pendek, dan ia sering digunakan dalam campuran dengan MB atau dengan spesies <em>Calopo",
+   "note": false,
+   "rule": "c38-a4-faq-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<li>PJ toleran terhadap tanah yang sangat masam, tetapi tidak toleran garam.</li>"
+   ],
+   "n": 1,
+   "near": "n spesialis kekeringan. Pada musim kemarau yang panjang, PJ dapat menurun.</li>\n<li>PJ toleran terhadap tanah yang sangat masam, tetapi tidak toleran garam.</li>\n<li>PJ lebih toleran terhadap genangan air singkat dibandingkan MB.</li>\n</ul>\n",
+   "note": false,
+   "rule": "c38-a4-acid-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<li>PJ lebih toleran terhadap genangan air singkat dibandingkan MB.</li>"
+   ],
+   "n": 1,
+   "near": "ransi tinggi terhadap kemasaman tanah ekstrem, tetapi tidak toleran garam.</li>\n<li>PJ lebih toleran terhadap genangan air singkat dibandingkan MB.</li>\n</ul>\n<p>Jika Anda membuat pilihan satu spesies dan blok Anda sering mengalami ",
+   "note": false,
+   "rule": "c38-a4-wet-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Pueraria adalah alternatif yang kuat dalam kondisi lembab dan konteks genangan air jangka "
+   ],
+   "n": 1,
+   "near": "buletin BMP gambut MPOB (TT-501). MB juga membutuhkan lebih banyak pengelolaan. Pueraria adalah alternatif yang kuat dalam kondisi lembab dan konteks genangan air jangka pendek, dan sering digunakan dalam campuran dengan MB atau dengan spesies Calopogonium ",
+   "note": false,
+   "rule": "c38-a4-faq-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<li>La PJ tolera suelos fuertemente ácidos, pero no es tolerante a la salinidad.</li>"
+   ],
+   "n": 1,
+   "near": "o es especialista en sequía. En estaciones secas prolongadas puede decaer.</li>\n<li>La PJ tolera suelos fuertemente ácidos, pero no es tolerante a la salinidad.</li>\n<li>La PJ tolera los encharcamientos cortos mejor que la MB.</li>\n</ul>\n<p>Si v",
+   "note": false,
+   "rule": "c38-a4-acid-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<li>La PJ tolera los encharcamientos cortos mejor que la MB.</li>"
+   ],
+   "n": 1,
+   "near": "rancia a la acidez extrema del suelo, pero no es tolerante a la salinidad.</li>\n<li>La PJ tolera los encharcamientos cortos mejor que la MB.</li>\n</ul>\n<p>Si va a elegir una sola especie y su bloque sufre con frecuencia encha",
+   "note": false,
+   "rule": "c38-a4-wet-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Pueraria es una buena alternativa en condiciones húmedas y en contextos de encharcamientos"
+   ],
+   "n": 1,
+   "near": "a en el boletín de BMP en turba del MPOB (TT-501). También requiere más manejo. Pueraria es una buena alternativa en condiciones húmedas y en contextos de encharcamientos cortos, y a menudo se utiliza en mezclas con MB o con especies de Calopogonium y Centro",
+   "note": false,
+   "rule": "c38-a4-faq-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "disease-suppressive-soil-cacao-biological-approach-black-pod",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<td>Moderately shade tolerant</td>\n<td>Persists into moderate shade</td>"
+   ],
+   "n": 1,
+   "near": "href=\"/products/centrosema-pubescens-cp\"><em>Centrosema pubescens</em></a></td>\n<td>Moderately shade tolerant</td>\n<td>Persists into moderate shade</td>\n<td>Establishes rapidly (Han and Chew, 1982)</td>\n</tr>\n<tr>\n<td><a href=\"/prod",
+   "note": false,
+   "rule": "c38-a3-row-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "disease-suppressive-soil-cacao-biological-approach-black-pod",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "</em> where some light still reaches the ground, are the more suitable choices."
+   ],
+   "n": 1,
+   "near": "de-tolerant covers such as <em>Arachis pintoi</em>, and <em>Centrosema pubescens</em> where some light still reaches the ground, are the more suitable choices.</p><hr><h2>4) Where humic acid conditioning fits</h2><p>Humic acid contributes ",
+   "note": false,
+   "rule": "c38-a3-para-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "disease-suppressive-soil-cacao-biological-approach-black-pod",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<td>Tahan teduhan sederhana</td>\n<td>Kekal dalam teduhan sederhana</td>"
+   ],
+   "n": 1,
+   "near": "href=\"/products/centrosema-pubescens-cp\"><em>Centrosema pubescens</em></a></td>\n<td>Tahan teduhan sederhana</td>\n<td>Kekal dalam teduhan sederhana</td>\n<td>Tumbuh dengan cepat (Han dan Chew, 1982)</td>\n</tr>\n<tr>\n<td><a href=\"/prod",
+   "note": false,
+   "rule": "c38-a3-row-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "disease-suppressive-soil-cacao-biological-approach-black-pod",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "</em> di tempat yang masih menerima sedikit cahaya, adalah pilihan yang lebih sesuai."
+   ],
+   "n": 1,
+   "near": "utup tahan teduhan seperti <em>Arachis pintoi</em>, dan <em>Centrosema pubescens</em> di tempat yang masih menerima sedikit cahaya, adalah pilihan yang lebih sesuai.</p><hr><h2>4) Peranan asid humik sebagai perapi tanah</h2><p>Asid humik menyumb",
+   "note": false,
+   "rule": "c38-a3-para-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "disease-suppressive-soil-cacao-biological-approach-black-pod",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<td>Toleran naungan sedang</td>\n<td>Bertahan di bawah naungan sedang</td>"
+   ],
+   "n": 1,
+   "near": "href=\"/products/centrosema-pubescens-cp\"><em>Centrosema pubescens</em></a></td>\n<td>Toleran naungan sedang</td>\n<td>Bertahan di bawah naungan sedang</td>\n<td>Cepat mapan (Han dan Chew, 1982)</td>\n</tr>\n<tr>\n<td><a href=\"/products/pue",
+   "note": false,
+   "rule": "c38-a3-row-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "disease-suppressive-soil-cacao-biological-approach-black-pod",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "</em> di tempat yang masih mendapat sedikit cahaya, adalah pilihan yang lebih sesuai."
+   ],
+   "n": 1,
+   "near": "ah toleran naungan seperti <em>Arachis pintoi</em>, dan <em>Centrosema pubescens</em> di tempat yang masih mendapat sedikit cahaya, adalah pilihan yang lebih sesuai.</p><hr><h2>4) Peran asam humat sebagai pembenah tanah</h2><p>Asam humat berkont",
+   "note": false,
+   "rule": "c38-a3-para-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "disease-suppressive-soil-cacao-biological-approach-black-pod",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<td>Moderadamente tolerante a la sombra</td>\n<td>Persiste con sombra moderada</td>"
+   ],
+   "n": 1,
+   "near": "oducts/semillas-centrosema-pubescens-cp\"><em>Centrosema pubescens</em></a></td>\n<td>Moderadamente tolerante a la sombra</td>\n<td>Persiste con sombra moderada</td>\n<td>Se establece rápidamente (Han and Chew, 1982)</td>\n</tr>\n<tr>\n<td><a href=\"",
+   "note": false,
+   "rule": "c38-a3-row-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "disease-suppressive-soil-cacao-biological-approach-black-pod",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "</em> donde todavía llega algo de luz al suelo, son las opciones más adecuadas."
+   ],
+   "n": 1,
+   "near": " tolerantes a la sombra como <em>Arachis pintoi</em>, y <em>Centrosema pubescens</em> donde todavía llega algo de luz al suelo, son las opciones más adecuadas.</p><hr><h2>4) Dónde encaja el acondicionamiento con ácido húmico</h2><p>El ácid",
+   "note": false,
+   "rule": "c38-a3-para-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Interrows that will become moderately shaded as the canopy develops, and mixtures with PJ "
+   ],
+   "n": 1,
+   "near": "-pubescens-cp\">Centrosema pubescens</a> (CP)</h3>\n<p><strong>Best for:</strong> Interrows that will become moderately shaded as the canopy develops, and mixtures with PJ and CC.</p>\n<ul>\n  <li>Nitrogen: no nitrogen figure is quoted here for CP; how much it ",
+   "note": false,
+   "rule": "c38-a5-best-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<li>Shade tolerance: moderate; under heavy shade, CC eventually dominates mixtures"
+   ],
+   "n": 1,
+   "near": "pid in inter-row trials on Malaysian oil palm soils (Han and Chew, 1982)</li>\n  <li>Shade tolerance: moderate; under heavy shade, CC eventually dominates mixtures (Tropical Forages)</li>\n  <li>Growth habit: vigorous, climbing perennial (PROSE",
+   "note": false,
+   "rule": "c38-a5-shade-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "it persists into moderate shade as the palm canopy develops, where PJ starts to thin out."
+   ],
+   "n": 1,
+   "near": "bing perennial (PROSEA 11)</li>\n</ul>\n<p>CP is a useful companion to PJ and CC: it persists into moderate shade as the palm canopy develops, where PJ starts to thin out.</p>\n\n<h3>\n<a href=\"/products/calopogonium-caeruleum-cc\">Calopogonium caeruleum<",
+   "note": false,
+   "rule": "c38-a5-comp-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Lorong antara barisan yang akan menjadi teduh sederhana apabila kanopi berkembang, dan cam"
+   ],
+   "n": 1,
+   "near": "scens-cp\">Centrosema pubescens</a> (CP)</h3>\n<p><strong>Terbaik untuk:</strong> Lorong antara barisan yang akan menjadi teduh sederhana apabila kanopi berkembang, dan campuran dengan PJ dan CC.</p>\n<ul>\n  <li>Nitrogen: tiada angka nitrogen dinyatakan di sini untuk CP; juml",
+   "note": false,
+   "rule": "c38-a5-best-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<li>Toleransi teduhan: sederhana; di bawah teduhan tebal, CC akhirnya menguasai campuran"
+   ],
+   "n": 1,
+   "near": "ong antara barisan pada tanah kelapa sawit Malaysia (Han dan Chew, 1982)</li>\n  <li>Toleransi teduhan: sederhana; di bawah teduhan tebal, CC akhirnya menguasai campuran (Tropical Forages)</li>\n  <li>Tabiat pertumbuhan: tumbuhan saka memanjat yang c",
+   "note": false,
+   "rule": "c38-a5-shade-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "ia kekal dalam teduhan sederhana apabila kanopi sawit berkembang, di mana PJ mula menipis."
+   ],
+   "n": 1,
+   "near": " cergas (PROSEA 11)</li>\n</ul>\n<p>CP ialah teman yang berguna kepada PJ dan CC: ia kekal dalam teduhan sederhana apabila kanopi sawit berkembang, di mana PJ mula menipis.</p>\n<h3>\n<a href=\"/products/calopogonium-caeruleum-cc\">Calopogonium caeruleum</",
+   "note": false,
+   "rule": "c38-a5-comp-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Antar baris yang akan menjadi agak ternaungi seiring berkembangnya kanopi, serta campuran "
+   ],
+   "n": 1,
+   "near": "scens-cp\">Centrosema pubescens</a> (CP)</h3>\n<p><strong>Terbaik untuk:</strong> Antar baris yang akan menjadi agak ternaungi seiring berkembangnya kanopi, serta campuran dengan PJ dan CC.</p>\n<ul>\n  <li>Nitrogen: tidak ada angka nitrogen yang dicantumkan di sini untu",
+   "note": false,
+   "rule": "c38-a5-best-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<li>Toleransi naungan: sedang; di bawah naungan berat, CC akhirnya mendominasi campuran"
+   ],
+   "n": 1,
+   "near": "uji coba antar baris di tanah kelapa sawit Malaysia (Han dan Chew, 1982)</li>\n  <li>Toleransi naungan: sedang; di bawah naungan berat, CC akhirnya mendominasi campuran (Tropical Forages)</li>\n  <li>Pola pertumbuhan: tanaman perenial memanjat yang ",
+   "note": false,
+   "rule": "c38-a5-shade-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "tanaman ini bertahan di bawah naungan sedang saat kanopi kelapa sawit berkembang, ketika P"
+   ],
+   "n": 1,
+   "near": "gor (PROSEA 11)</li>\n</ul>\n<p>CP adalah pendamping yang berguna bagi PJ dan CC: tanaman ini bertahan di bawah naungan sedang saat kanopi kelapa sawit berkembang, ketika PJ mulai menipis.</p>\n<h3>\n<a href=\"/products/calopogonium-caeruleum-cc\">Calopogonium caeruleum</",
+   "note": false,
+   "rule": "c38-a5-comp-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "entrelíneas que quedarán moderadamente sombreadas a medida que se desarrolla el dosel, y m"
+   ],
+   "n": 1,
+   "near": "ubescens-cp\">Centrosema pubescens</a> (CP)</h3>\n<p><strong>Ideal para:</strong> entrelíneas que quedarán moderadamente sombreadas a medida que se desarrolla el dosel, y mezclas con PJ y CC.</p>\n<ul>\n  <li>Nitrógeno: aquí no se cita ninguna cifra de nitrógeno para la CP",
+   "note": false,
+   "rule": "c38-a5-best-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<li>Tolerancia a la sombra: moderada; con sombra intensa, la CC termina dominando las mezc"
+   ],
+   "n": 1,
+   "near": "relíneas sobre suelos de palma de aceite de Malasia (Han and Chew, 1982)</li>\n  <li>Tolerancia a la sombra: moderada; con sombra intensa, la CC termina dominando las mezclas (Tropical Forages)</li>\n  <li>Hábito de crecimiento: perenne trepadora y vigoro",
+   "note": false,
+   "rule": "c38-a5-shade-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-malaysian-plantations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "persiste con sombra moderada a medida que se desarrolla el dosel de las palmas, donde la P"
+   ],
+   "n": 1,
+   "near": "igorosa (PROSEA 11)</li>\n</ul>\n<p>La CP es una compañera útil de la PJ y la CC: persiste con sombra moderada a medida que se desarrolla el dosel de las palmas, donde la PJ empieza a ralear.</p>\n\n<h3>\n<a href=\"/es/products/semillas-calopogonium-caeruleum-cc\">Calopogoniu",
+   "note": false,
+   "rule": "c38-a5-comp-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "why-cover-crop-failed-7-common-mistakes-fix",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "</a> tolerates light to moderate shade;"
+   ],
+   "n": 1,
+   "near": "and decline as the canopy closes; <a href=\"/products/centrosema-pubescens-cp\">CP</a> tolerates light to moderate shade; <a href=\"/products/calopogonium-caeruleum-cc\">CC</a> is the most shade-tolerant",
+   "note": false,
+   "rule": "c38-a1-cp-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "why-cover-crop-failed-7-common-mistakes-fix",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "</a> tahan teduhan ringan hingga sederhana;"
+   ],
+   "n": 1,
+   "near": "n merosot apabila kanopi bertaut; <a href=\"/products/centrosema-pubescens-cp\">CP</a> tahan teduhan ringan hingga sederhana; <a href=\"/products/calopogonium-caeruleum-cc\">CC</a> ialah tanaman penutup bumi",
+   "note": false,
+   "rule": "c38-a1-cp-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "why-cover-crop-failed-7-common-mistakes-fix",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "</a> tahan naungan ringan hingga sedang;"
+   ],
+   "n": 1,
+   "near": "an menurun ketika kanopi menutup; <a href=\"/products/centrosema-pubescens-cp\">CP</a> tahan naungan ringan hingga sedang; <a href=\"/products/calopogonium-caeruleum-cc\">CC</a> adalah tanaman penutup kac",
+   "note": false,
+   "rule": "c38-a1-cp-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "why-cover-crop-failed-7-common-mistakes-fix",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "</a> tolera sombra de ligera a moderada;"
+   ],
+   "n": 1,
+   "near": "e cierra el dosel; la <a href=\"/es/products/semillas-centrosema-pubescens-cp\">CP</a> tolera sombra de ligera a moderada; la <a href=\"/es/products/semillas-calopogonium-caeruleum-cc\">CC</a> es la más t",
+   "note": false,
+   "rule": "c38-a1-cp-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "CP tolerates moderate shade and can persist"
+   ],
+   "n": 1,
+   "near": "and the first species to be shaded out as the palm canopy develops (PROSEA 11). CP tolerates moderate shade and can persist into the canopy closure transition, making it useful in the long-term interrow ",
+   "note": false,
+   "rule": "c38-a2-cp-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "CP tahan teduhan sederhana dan boleh kekal"
+   ],
+   "n": 1,
+   "near": "pertama yang hilang akibat teduhan apabila kanopi sawit berkembang (PROSEA 11). CP tahan teduhan sederhana dan boleh kekal hingga ke peralihan penutupan kanopi, menjadikannya berguna untuk komuniti loro",
+   "note": false,
+   "rule": "c38-a2-cp-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "CP toleran terhadap naungan sedang dan dapat"
+   ],
+   "n": 1,
+   "near": "ma yang hilang karena ternaungi saat tajuk kelapa sawit berkembang (PROSEA 11). CP toleran terhadap naungan sedang dan dapat bertahan hingga masa transisi penutupan tajuk, sehingga berguna untuk komunitas",
+   "note": false,
+   "rule": "c38-a2-cp-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "CP tolera una sombra moderada y puede persistir"
+   ],
+   "n": 1,
+   "near": "da por la sombra a medida que se desarrolla el dosel de las palmas (PROSEA 11). CP tolera una sombra moderada y puede persistir durante la transición al cierre del dosel, lo que la hace útil en la comunidad ",
+   "note": false,
+   "rule": "c38-a2-cp-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Deep root system contributes to subsoil moisture access and nutrient cycling.</p>"
+   ],
+   "n": 1,
+   "near": "der plantation conditions. Forms a dense ground cover while the canopy is open. Deep root system contributes to subsoil moisture access and nutrient cycling.</p>\n<p> </p>\n<p><strong>USES</strong><br>\nNitrogen fixation, erosion control, soil ",
+   "note": false,
+   "rule": "c38-pj-char-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Sistem akar yang dalam membantu akses kepada lembapan subtanah dan kitaran nutrien.</p>"
+   ],
+   "n": 1,
+   "near": "keadaan ladang. Membentuk litupan tanah yang padat semasa kanopi masih terbuka. Sistem akar yang dalam membantu akses kepada lembapan subtanah dan kitaran nutrien.</p>\n<p> </p>\n<p><strong>KEGUNAAN</strong><br>\nPengikatan nitrogen, kawalan hakisan,",
+   "note": false,
+   "rule": "c38-pj-char-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Sistem perakaran yang dalam membantu akses ke kelembapan lapisan bawah tanah dan siklus ha"
+   ],
+   "n": 1,
+   "near": "i perkebunan. Membentuk penutupan tanah yang rapat selama kanopi masih terbuka. Sistem perakaran yang dalam membantu akses ke kelembapan lapisan bawah tanah dan siklus hara.</p>\n<p> </p>\n<p><strong>KEGUNAAN</strong><br>\nFiksasi nitrogen, pengendalian erosi,",
+   "note": false,
+   "rule": "c38-pj-char-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Su sistema radicular profundo contribuye al acceso a la humedad del subsuelo y al reciclaj"
+   ],
+   "n": 1,
+   "near": "plantación. Forma una cobertura densa del suelo mientras el dosel está abierto. Su sistema radicular profundo contribuye al acceso a la humedad del subsuelo y al reciclaje de nutrientes.</p>\n<p> </p>\n<p><strong>USOS</strong><br>\nFijación de nitrógeno, control de la eros",
+   "note": false,
+   "rule": "c38-pj-char-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "Son enracinement profond contribue à l'accès à l'humidité du sous-sol et au recyclage des "
+   ],
+   "n": 1,
+   "near": " plantation. Forme une couverture du sol dense tant que la canopée est ouverte. Son enracinement profond contribue à l'accès à l'humidité du sous-sol et au recyclage des éléments nutritifs.</p>\n<p> </p>\n<p><strong>USAGES</strong><br>\nFixation de l'azote, lutte contre l'éro",
+   "note": false,
+   "rule": "c38-pj-char-fr",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "pt-BR",
+   "matched": [
+    "O sistema radicular profundo contribui para o acesso à umidade do subsolo e para a ciclage"
+   ],
+   "n": 1,
+   "near": "es de plantio. Forma uma cobertura densa do solo enquanto o dossel está aberto. O sistema radicular profundo contribui para o acesso à umidade do subsolo e para a ciclagem de nutrientes.</p>\n<p> </p>\n<p><strong>USOS</strong><br>\nFixação de nitrogênio, controle da erosão",
+   "note": false,
+   "rule": "c38-pj-char-pt",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "th",
+   "matched": [
+    "ระบบรากลึกช่วยเข้าถึงความชื้นในดินชั้นล่างและการหมุนเวียนธาตุอาหาร</p>"
+   ],
+   "n": 1,
+   "near": "าว และอาจลดลงหลังประมาณ 3 ถึง 4 ปีในสภาพสวน คลุมดินหนาแน่นขณะที่เรือนยอดยังเปิด ระบบรากลึกช่วยเข้าถึงความชื้นในดินชั้นล่างและการหมุนเวียนธาตุอาหาร</p>\n<p> </p>\n<p><strong>การใช้ประโยชน์</strong><br>\nตรึงไนโตรเจน ป้องกันการชะล้างพั",
+   "note": false,
+   "rule": "c38-pj-char-th",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "It tolerates partial canopy shade and, in a pure sward,"
+   ],
+   "n": 1,
+   "near": "tablish perennial legume cover crop for plantation inter-rows and agroforestry. It tolerates partial canopy shade and, in a pure sward, forms dense ground cover in 4 to 8 months (PROSEA 11). No verified species-spec",
+   "note": false,
+   "rule": "c38-cp-intro-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "with good shade tolerance, supplied by"
+   ],
+   "n": 1,
+   "near": ">\n\n<p><strong>PLANT CHARACTER</strong></p>\n<p>Robust, creeping perennial legume with good shade tolerance, supplied by Chemiseed Sdn. Bhd. (Malaysia). Produces persistent ground cover under partial ",
+   "note": false,
+   "rule": "c38-cp-char1-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Produces persistent ground cover under partial plantation canopy shade."
+   ],
+   "n": 1,
+   "near": "l legume with high shade tolerance, supplied by Chemiseed Sdn. Bhd. (Malaysia). Produces persistent ground cover under partial plantation canopy shade. Deep-rooting system contributes to subsoil nutrition and aggregate stability.</",
+   "note": false,
+   "rule": "c38-cp-char2-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "</em> persists under partial canopy shade, which makes it"
+   ],
+   "n": 1,
+   "near": " and establishment for replanting and slope protection. <em>Centrosema pubescens</em> persists under partial canopy shade, which makes it a common choice where less shade-tolerant cover crops thin out as cacao or rubb",
+   "note": false,
+   "rule": "c38-cp-uses-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<div class=\"crs-num crs-num--sm\">Good</div>\n    <div class=\"crs-tag\">Shade tolerance</div>"
+   ],
+   "n": 1,
+   "near": "\"><polygon points=\"13 2 3 14 12 14 11 22 21 10 12 10 13 2\"></polygon></svg>\n    <div class=\"crs-num crs-num--sm\">Good</div>\n    <div class=\"crs-tag\">Shade tolerance</div>\n    <div class=\"crs-ctx\">Persists under partial canopy shade. With Calopogonium caeruleum, CP is one of the shade-persistent species as a can",
+   "note": false,
+   "rule": "c38-cp-card-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Ia tahan teduhan kanopi separa dan, sebagai tanaman tunggal,"
+   ],
+   "n": 1,
+   "near": " dan cepat tumbuh untuk kawasan antara baris ladang dan sistem perhutanan tani. Ia tahan teduhan kanopi separa dan, sebagai tanaman tunggal, membentuk litupan tanah yang padat dalam 4 hingga 8 bulan (PROSEA 11). Tiada an",
+   "note": false,
+   "rule": "c38-cp-intro-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "dengan ketahanan teduhan yang baik, dibekalkan"
+   ],
+   "n": 1,
+   "near": "<p><strong>CIRI-CIRI TUMBUHAN</strong></p>\n<p>Kekacang saka menjalar yang lasak dengan ketahanan teduhan yang baik, dibekalkan oleh Chemiseed Sdn. Bhd. (Malaysia). Menghasilkan litupan tanah yang kekal di b",
+   "note": false,
+   "rule": "c38-cp-char1-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "di bawah teduhan kanopi ladang separa."
+   ],
+   "n": 1,
+   "near": "lkan oleh Chemiseed Sdn. Bhd. (Malaysia). Menghasilkan litupan tanah yang kekal di bawah teduhan kanopi ladang separa. Sistem akar yang dalam menyumbang kepada pemakanan subtanah dan kestabilan agre",
+   "note": false,
+   "rule": "c38-cp-char2-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "</em> kekal hidup di bawah teduhan kanopi separa, menjadikannya"
+   ],
+   "n": 1,
+   "near": "uhan litupan untuk tanam semula dan perlindungan cerun. <em>Centrosema pubescens</em> kekal hidup di bawah teduhan kanopi separa, menjadikannya pilihan biasa apabila tanaman penutup yang kurang tahan teduhan menjadi jarang ",
+   "note": false,
+   "rule": "c38-cp-uses-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<div class=\"crs-num crs-num--sm\">Baik</div>\n    <div class=\"crs-tag\">Ketahanan teduhan</di"
+   ],
+   "n": 1,
+   "near": "\"><polygon points=\"13 2 3 14 12 14 11 22 21 10 12 10 13 2\"></polygon></svg>\n    <div class=\"crs-num crs-num--sm\">Baik</div>\n    <div class=\"crs-tag\">Ketahanan teduhan</div>\n    <div class=\"crs-ctx\">Kekal hidup di bawah teduhan kanopi separa. Bersama Calopogonium caeruleum, CP ialah antara spesies yang bertahan apabila k",
+   "note": false,
+   "rule": "c38-cp-card-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Tanaman ini toleran terhadap naungan kanopi parsial dan, sebagai tanaman tunggal,"
+   ],
+   "n": 1,
+   "near": "ng toleran naungan dan cepat tumbuh untuk gawangan perkebunan dan agroforestri. Tanaman ini toleran terhadap naungan kanopi parsial dan, sebagai tanaman tunggal, membentuk penutupan tanah yang rapat dalam 4 sampai 8 bulan (PROSEA 11). Tidak ",
+   "note": false,
+   "rule": "c38-cp-intro-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "dengan toleransi naungan yang baik, dipasok"
+   ],
+   "n": 1,
+   "near": "ong>KARAKTER TANAMAN</strong></p>\n<p>Kacang-kacangan tahunan merambat yang kuat dengan toleransi naungan yang baik, dipasok oleh Chemiseed Sdn. Bhd. (Malaysia). Membentuk penutupan tanah yang persisten d",
+   "note": false,
+   "rule": "c38-cp-char1-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "di bawah naungan kanopi perkebunan parsial."
+   ],
+   "n": 1,
+   "near": "k oleh Chemiseed Sdn. Bhd. (Malaysia). Membentuk penutupan tanah yang persisten di bawah naungan kanopi perkebunan parsial. Sistem perakaran yang dalam berkontribusi pada nutrisi lapisan bawah tanah dan ",
+   "note": false,
+   "rule": "c38-cp-char2-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "</em> tetap bertahan di bawah naungan kanopi parsial, sehingga"
+   ],
+   "n": 1,
+   "near": "tukan penutup untuk peremajaan dan perlindungan lereng. <em>Centrosema pubescens</em> tetap bertahan di bawah naungan kanopi parsial, sehingga menjadi pilihan umum ketika tanaman penutup yang kurang toleran naungan menipis",
+   "note": false,
+   "rule": "c38-cp-uses-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<div class=\"crs-num crs-num--sm\">Baik</div>\n    <div class=\"crs-tag\">Toleransi naungan</di"
+   ],
+   "n": 1,
+   "near": "\"><polygon points=\"13 2 3 14 12 14 11 22 21 10 12 10 13 2\"></polygon></svg>\n    <div class=\"crs-num crs-num--sm\">Baik</div>\n    <div class=\"crs-tag\">Toleransi naungan</div>\n    <div class=\"crs-ctx\">Tetap bertahan di bawah naungan kanopi parsial. Bersama Calopogonium caeruleum, CP termasuk spesies yang bertahan saat kanopi m",
+   "note": false,
+   "rule": "c38-cp-card-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Tolera la sombra parcial del dosel y, en un"
+   ],
+   "n": 1,
+   "near": "imiento rápido, para las entrelíneas de plantaciones y sistemas agroforestales. Tolera la sombra parcial del dosel y, en un tapiz puro, forma una cobertura del suelo densa en 4 a 8 meses (PROSEA 11). No ",
+   "note": false,
+   "rule": "c38-cp-intro-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "con buena tolerancia a la sombra, suministrada"
+   ],
+   "n": 1,
+   "near": "TERÍSTICAS DE LA PLANTA</strong></p>\n<p>Leguminosa perenne, robusta y rastrera, con buena tolerancia a la sombra, suministrada por Chemiseed Sdn. Bhd. (Malasia). Produce una cobertura del suelo persistente ",
+   "note": false,
+   "rule": "c38-cp-char1-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "bajo la sombra parcial del dosel de las plantaciones."
+   ],
+   "n": 1,
+   "near": " por Chemiseed Sdn. Bhd. (Malasia). Produce una cobertura del suelo persistente bajo la sombra parcial del dosel de las plantaciones. Su sistema radicular profundo contribuye a la nutrición del subsuelo y a la est",
+   "note": false,
+   "rule": "c38-cp-char2-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "</em> persiste bajo la sombra parcial del dosel, lo que"
+   ],
+   "n": 1,
+   "near": "renovación de la plantación y la protección de taludes. <em>Centrosema pubescens</em> persiste bajo la sombra parcial del dosel, lo que la convierte en una opción habitual donde los cultivos de cobertura menos toler",
+   "note": false,
+   "rule": "c38-cp-uses-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<div class=\"crs-num crs-num--sm\">Buena</div>\n    <div class=\"crs-tag\">Tolerancia a la somb"
+   ],
+   "n": 1,
+   "near": "\"><polygon points=\"13 2 3 14 12 14 11 22 21 10 12 10 13 2\"></polygon></svg>\n    <div class=\"crs-num crs-num--sm\">Buena</div>\n    <div class=\"crs-tag\">Tolerancia a la sombra</div>\n    <div class=\"crs-ctx\">Persiste bajo la sombra parcial del dosel. Junto con Calopogonium caeruleum, CP es una de las especies que persisten en la",
+   "note": false,
+   "rule": "c38-cp-card-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "Elle tolère l'ombre partielle de la canopée et, en tapis pur,"
+   ],
+   "n": 1,
+   "near": "t rapide à s'installer, pour les interlignes de plantation et l'agroforesterie. Elle tolère l'ombre partielle de la canopée et, en tapis pur, forme une couverture du sol dense en 4 à 8 mois (PROSEA 11). Aucun chiffre d'az",
+   "note": false,
+   "rule": "c38-cp-intro-fr",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "bien tolérante à l'ombre, fournie"
+   ],
+   "n": 1,
+   "near": ">CARACTÈRE DE LA PLANTE</strong></p>\n<p>Légumineuse vivace rampante et robuste, bien tolérante à l'ombre, fournie par Chemiseed Sdn. Bhd. (Malaisie). Forme une couverture du sol persistante sou",
+   "note": false,
+   "rule": "c38-cp-char1-fr",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "sous l'ombre partielle de la canopée des plantations."
+   ],
+   "n": 1,
+   "near": "nie par Chemiseed Sdn. Bhd. (Malaisie). Forme une couverture du sol persistante sous l'ombre partielle de la canopée des plantations. Son enracinement profond contribue à la nutrition du sous-sol et à la stabilité",
+   "note": false,
+   "rule": "c38-cp-char2-fr",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "</em> persiste sous l'ombre partielle de la canopée, ce qui"
+   ],
+   "n": 1,
+   "near": "ation pour la replantation et la protection des pentes. <em>Centrosema pubescens</em> persiste sous l'ombre partielle de la canopée, ce qui en fait un choix courant là où des plantes de couverture moins tolérantes à l'o",
+   "note": false,
+   "rule": "c38-cp-uses-fr",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "<div class=\"crs-num crs-num--sm\">Bonne</div>\n    <div class=\"crs-tag\">Tolérance à l'ombre<"
+   ],
+   "n": 1,
+   "near": "\"><polygon points=\"13 2 3 14 12 14 11 22 21 10 12 10 13 2\"></polygon></svg>\n    <div class=\"crs-num crs-num--sm\">Bonne</div>\n    <div class=\"crs-tag\">Tolérance à l'ombre</div>\n    <div class=\"crs-ctx\">Persiste sous l'ombre partielle de la canopée. Avec Calopogonium caeruleum, CP est l'une des espèces qui persistent à l'ombre ",
+   "note": false,
+   "rule": "c38-cp-card-fr",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "pt-BR",
+   "matched": [
+    "Tolera a sombra parcial do dossel e, em relvado puro,"
+   ],
+   "n": 1,
+   "near": "estabelecimento rápido, para entrelinhas de plantios e sistemas agroflorestais. Tolera a sombra parcial do dossel e, em relvado puro, forma uma cobertura densa do solo em 4 a 8 meses (PROSEA 11). Nenhum número de ",
+   "note": false,
+   "rule": "c38-cp-intro-pt",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "pt-BR",
+   "matched": [
+    "com boa tolerância à sombra, fornecida"
+   ],
+   "n": 1,
+   "near": "ARACTERÍSTICAS DA PLANTA</strong></p>\n<p>Leguminosa perene, rasteira e robusta, com boa tolerância à sombra, fornecida pela Chemiseed Sdn. Bhd. (Malásia). Forma cobertura persistente do solo sob a s",
+   "note": false,
+   "rule": "c38-cp-char1-pt",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "pt-BR",
+   "matched": [
+    "sob a sombra parcial do dossel dos plantios."
+   ],
+   "n": 1,
+   "near": "rnecida pela Chemiseed Sdn. Bhd. (Malásia). Forma cobertura persistente do solo sob a sombra parcial do dossel dos plantios. O sistema radicular profundo contribui para a nutrição do subsolo e para a esta",
+   "note": false,
+   "rule": "c38-cp-char2-pt",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "pt-BR",
+   "matched": [
+    "</em> persiste sob a sombra parcial do dossel, o que"
+   ],
+   "n": 1,
+   "near": "stabelecimento no replantio e na proteção de taludes. A <em>Centrosema pubescens</em> persiste sob a sombra parcial do dossel, o que faz dela uma escolha comum onde plantas de cobertura menos tolerantes à sombra ",
+   "note": false,
+   "rule": "c38-cp-uses-pt",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "pt-BR",
+   "matched": [
+    "<div class=\"crs-num crs-num--sm\">Boa</div>\n    <div class=\"crs-tag\">Tolerância à sombra</d"
+   ],
+   "n": 1,
+   "near": "\"><polygon points=\"13 2 3 14 12 14 11 22 21 10 12 10 13 2\"></polygon></svg>\n    <div class=\"crs-num crs-num--sm\">Boa</div>\n    <div class=\"crs-tag\">Tolerância à sombra</div>\n    <div class=\"crs-ctx\">Persiste sob a sombra parcial do dossel. Junto com a Calopogonium caeruleum, a CP é uma das espécies que persistem à som",
+   "note": false,
+   "rule": "c38-cp-card-pt",
+   "type": "product"
+  },
+  {
+   "action": "note",
+   "handle": "33212069773399",
+   "key": "value",
+   "locale": "en",
+   "matched": [
+    "persists under partial canopy shade"
+   ],
+   "n": 1,
+   "near": "Good; persists under partial canopy shade",
+   "note": true,
+   "rule": "c38-note-left",
+   "type": "metafield"
+  }
+ ],
+ "saved": 70,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "c38-a1-cp-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a1-cp-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a1-cp-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a1-cp-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a2-cp-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a2-cp-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a2-cp-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a2-cp-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a3-para-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a3-para-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a3-para-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a3-para-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a3-row-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a3-row-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a3-row-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a3-row-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a4-acid-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a4-acid-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a4-acid-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a4-acid-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a4-faq-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a4-faq-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a4-faq-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a4-faq-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a4-wet-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a4-wet-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a4-wet-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a4-wet-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a5-best-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a5-best-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a5-best-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a5-best-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a5-comp-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a5-comp-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a5-comp-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a5-comp-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a5-shade-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a5-shade-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a5-shade-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-a5-shade-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cmp-drought-row-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cmp-drought-row-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cmp-drought-row-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cmp-drought-row-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cmp-pj-drought-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cmp-pj-drought-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cmp-pj-drought-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cmp-pj-drought-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cp-card-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cp-card-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cp-card-fr | fr | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cp-card-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cp-card-ms | ms | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cp-card-pt | pt-BR | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cp-char1-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cp-char1-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cp-char1-fr | fr | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cp-char1-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cp-char1-ms | ms | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cp-char1-pt | pt-BR | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cp-char2-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cp-char2-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cp-char2-fr | fr | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cp-char2-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cp-char2-ms | ms | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cp-char2-pt | pt-BR | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cp-intro-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cp-intro-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cp-intro-fr | fr | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cp-intro-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cp-intro-ms | ms | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cp-intro-pt | pt-BR | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cp-uses-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cp-uses-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cp-uses-fr | fr | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cp-uses-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cp-uses-ms | ms | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-cp-uses-pt | pt-BR | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-faq-cp-shade-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-faq-cp-shade-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-faq-cp-shade-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-faq-cp-shade-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-fobs-cp-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-fobs-cp-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-fobs-cp-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-fobs-cp-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-note-left | en | article | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-note-left | en | metafield | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-note-left | en | page | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-op-pj-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-op-pj-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-op-pj-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-op-pj-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-pj-char-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-pj-char-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-pj-char-fr | fr | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-pj-char-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-pj-char-ms | ms | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-pj-char-pt | pt-BR | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-pj-char-th | th | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-pjg-soil-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-pjg-soil-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-pjg-soil-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-pjg-soil-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-pjmb-soil-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-pjmb-soil-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-pjmb-soil-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-pjmb-soil-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-rub-cp-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-rub-cp-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-rub-cp-fr | fr | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-rub-cp-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-rub-cp-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-rub-mature-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-rub-mature-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-rub-mature-fr | fr | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-rub-mature-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-rub-mature-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-sab-row-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-sab-row-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-sab-row-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-sab-row-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-sab-text-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-sab-text-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-sab-text-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-sab-text-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-sar-row-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-sar-row-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-sar-row-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-sar-row-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-sar-text-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-sar-text-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-sar-text-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c38-sar-text-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
