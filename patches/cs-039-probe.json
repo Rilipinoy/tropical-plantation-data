@@ -1,0 +1,71 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es",
+  "fr",
+  "pt-BR",
+  "th"
+ ],
+ "status": "Probe only (note rules, nothing changes): where the catalogue year, Rootlife soaking, Seed Activator claims and mentions, phone hints, the old trap names, code comments and internal-traffic notes sit in store text, all languages. 18 Dec 2026.",
+ "rules": [
+  {
+   "id": "p-cat",
+   "note": true,
+   "find": "(?i)[^<>\\\"]{0,40}(?:2026[^<>\\\"]{0,8}(?:catalog|katalog|cat[aá]log|แคตตาล็อก)|(?:catalog(?:ue)?|katalog|cat[aá]logo|แคตตาล็อก)[^<>\\\"]{0,16}2026)[^<>\\\"]{0,24}"
+  },
+  {
+   "id": "p-rl-soak",
+   "note": true,
+   "find": "(?i)(?:15-20 minutes|15 hingga 20 minit|15 sampai 20 menit|15-20 minutos|thin[- ]coat|berkulit (?:nipis|tipis)|cubierta delgada|about an hour before sowing)[^<>]{0,60}"
+  },
+  {
+   "id": "p-sa-claim",
+   "note": true,
+   "find": "(?i)(?:200 ?g (?:of )?seed activator|air-dry|kering angin|keringangin|secar las semillas al aire|pre-?germinated|pra-cambah|pregerminad|sudah berkecambah)[^<>]{0,60}"
+  },
+  {
+   "id": "p-sa-mention",
+   "note": true,
+   "find": "(?i)[^<>]{0,30}seed activator[^<>]{0,58}"
+  },
+  {
+   "id": "p-phone-ph",
+   "note": true,
+   "find": "placeholder=\\\"[^\\\"]*\\d{3,}[^\\\"]*\\\""
+  },
+  {
+   "id": "p-phone-eg",
+   "note": true,
+   "find": "(?i)(?:e\\.g\\.|eg\\.|contoh|ejemplo|exemple|exemplo|ตัวอย่าง)[^<]{0,12}\\+\\d[^<]{0,40}"
+  },
+  {
+   "id": "p-trap",
+   "note": true,
+   "find": "[^<>]{0,30}(?:cs_website_url|cs-(?:eq|cr|da|sr)-website)[^<>]{0,40}"
+  },
+  {
+   "id": "p-jscomment",
+   "note": true,
+   "find": "/\\*[^\\n]{0,86}"
+  },
+  {
+   "id": "p-linecomment",
+   "note": true,
+   "find": "(?m)^[ \\t]*//[^\\n]{0,86}"
+  },
+  {
+   "id": "p-htmlcomment",
+   "note": true,
+   "find": "<!--[^\\n]{0,86}"
+  },
+  {
+   "id": "p-internal",
+   "note": true,
+   "find": "(?i)[^<>]{0,30}(?:cs_internal|internal traffic|honeypot|anti-?spam|bot check|spam bot)[^<>]{0,50}"
+  }
+ ]
+}
