@@ -1,0 +1,1595 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es",
+  "fr",
+  "pt-BR",
+  "th"
+ ],
+ "status": "18 Dec 2026: CP and PJ tolerance on chemiseed.com, per Shaharil's ruling of 17 Dec 2026 (catalogue handoff decision 10: \"Cp high tolerance to heavy shading, drought and heavy grazing While Pj is high tolerance in extreme soil acidity and waterlogging\") and his 18 Dec instruction \"follow the new tolerance i gave you for both websites. fix all\". Same approach as Kudzu kz-020: lines that undersold CP's shade tolerance now say heavy shade (lines where partial shade describes the setting stay); PJ gets the acidity and waterlogging line; the five-species drought row follows the agreed ratings (CM low, CP high, CC moderate; PJ low to moderate as before); CP and CC are no longer offered for wetter patches on the Sabah and Sarawak pages. Rules built from a crawl of the live site on 18 Dec (all English records, translations of the affected records), each checked offline to match its record. English rules use locale * so untranslated copies follow. Dry run first.",
+ "rules": [
+  {
+   "id": "c38-cp-intro-en",
+   "locale": "*",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "It\\ tolerates\\ partial\\ canopy\\ shade\\ and,\\ in\\ a\\ pure\\ sward,",
+   "put": "It has high tolerance of heavy shade, drought and heavy grazing and, in a pure sward,"
+  },
+  {
+   "id": "c38-cp-intro-ms",
+   "locale": "ms",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "Ia\\ tahan\\ teduhan\\ kanopi\\ separa\\ dan,\\ sebagai\\ tanaman\\ tunggal,",
+   "put": "Ia mempunyai toleransi tinggi terhadap teduhan tebal, kemarau dan ragutan berat dan, sebagai tanaman tunggal,"
+  },
+  {
+   "id": "c38-cp-intro-id",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "Tanaman\\ ini\\ toleran\\ terhadap\\ naungan\\ kanopi\\ parsial\\ dan,\\ sebagai\\ tanaman\\ tunggal,",
+   "put": "Tanaman ini memiliki toleransi tinggi terhadap naungan berat, kekeringan, dan penggembalaan berat dan, sebagai tanaman tunggal,"
+  },
+  {
+   "id": "c38-cp-intro-es",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "Tolera\\ la\\ sombra\\ parcial\\ del\\ dosel\\ y,\\ en\\ un",
+   "put": "Tiene alta tolerancia a la sombra intensa, la sequía y el pastoreo intenso y, en un"
+  },
+  {
+   "id": "c38-cp-intro-fr",
+   "locale": "fr",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "Elle\\ tolère\\ l'ombre\\ partielle\\ de\\ la\\ canopée\\ et,\\ en\\ tapis\\ pur,",
+   "put": "Elle a une forte tolérance à l'ombre dense, à la sécheresse et au pâturage intensif et, en tapis pur,"
+  },
+  {
+   "id": "c38-cp-intro-pt",
+   "locale": "pt-BR",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "Tolera\\ a\\ sombra\\ parcial\\ do\\ dossel\\ e,\\ em\\ relvado\\ puro,",
+   "put": "Tem alta tolerância à sombra intensa, à seca e ao pastejo intenso e, em relvado puro,"
+  },
+  {
+   "id": "c38-cp-char1-en",
+   "locale": "*",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "with\\ good\\ shade\\ tolerance,\\ supplied\\ by",
+   "put": "with high shade tolerance, supplied by"
+  },
+  {
+   "id": "c38-cp-char1-ms",
+   "locale": "ms",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "dengan\\ ketahanan\\ teduhan\\ yang\\ baik,\\ dibekalkan",
+   "put": "dengan ketahanan teduhan yang tinggi, dibekalkan"
+  },
+  {
+   "id": "c38-cp-char1-id",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "dengan\\ toleransi\\ naungan\\ yang\\ baik,\\ dipasok",
+   "put": "dengan toleransi naungan yang tinggi, dipasok"
+  },
+  {
+   "id": "c38-cp-char1-es",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "con\\ buena\\ tolerancia\\ a\\ la\\ sombra,\\ suministrada",
+   "put": "con alta tolerancia a la sombra, suministrada"
+  },
+  {
+   "id": "c38-cp-char1-fr",
+   "locale": "fr",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "bien\\ tolérante\\ à\\ l'ombre,\\ fournie",
+   "put": "très tolérante à l'ombre, fournie"
+  },
+  {
+   "id": "c38-cp-char1-pt",
+   "locale": "pt-BR",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "com\\ boa\\ tolerância\\ à\\ sombra,\\ fornecida",
+   "put": "com alta tolerância à sombra, fornecida"
+  },
+  {
+   "id": "c38-cp-char2-en",
+   "locale": "*",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "Produces\\ persistent\\ ground\\ cover\\ under\\ partial\\ plantation\\ canopy\\ shade\\.",
+   "put": "Produces persistent ground cover under heavy plantation canopy shade."
+  },
+  {
+   "id": "c38-cp-char2-ms",
+   "locale": "ms",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "di\\ bawah\\ teduhan\\ kanopi\\ ladang\\ separa\\.",
+   "put": "di bawah teduhan kanopi ladang yang tebal."
+  },
+  {
+   "id": "c38-cp-char2-id",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "di\\ bawah\\ naungan\\ kanopi\\ perkebunan\\ parsial\\.",
+   "put": "di bawah naungan kanopi perkebunan yang berat."
+  },
+  {
+   "id": "c38-cp-char2-es",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "bajo\\ la\\ sombra\\ parcial\\ del\\ dosel\\ de\\ las\\ plantaciones\\.",
+   "put": "bajo la sombra intensa del dosel de las plantaciones."
+  },
+  {
+   "id": "c38-cp-char2-fr",
+   "locale": "fr",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "sous\\ l'ombre\\ partielle\\ de\\ la\\ canopée\\ des\\ plantations\\.",
+   "put": "sous l'ombre dense de la canopée des plantations."
+  },
+  {
+   "id": "c38-cp-char2-pt",
+   "locale": "pt-BR",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "sob\\ a\\ sombra\\ parcial\\ do\\ dossel\\ dos\\ plantios\\.",
+   "put": "sob a sombra intensa do dossel dos plantios."
+  },
+  {
+   "id": "c38-cp-uses-en",
+   "locale": "*",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "</em>\\ persists\\ under\\ partial\\ canopy\\ shade,\\ which\\ makes\\ it",
+   "put": "</em> persists under heavy canopy shade, which makes it"
+  },
+  {
+   "id": "c38-cp-uses-ms",
+   "locale": "ms",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "</em>\\ kekal\\ hidup\\ di\\ bawah\\ teduhan\\ kanopi\\ separa,\\ menjadikannya",
+   "put": "</em> kekal hidup di bawah teduhan kanopi yang tebal, menjadikannya"
+  },
+  {
+   "id": "c38-cp-uses-id",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "</em>\\ tetap\\ bertahan\\ di\\ bawah\\ naungan\\ kanopi\\ parsial,\\ sehingga",
+   "put": "</em> tetap bertahan di bawah naungan kanopi yang berat, sehingga"
+  },
+  {
+   "id": "c38-cp-uses-es",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "</em>\\ persiste\\ bajo\\ la\\ sombra\\ parcial\\ del\\ dosel,\\ lo\\ que",
+   "put": "</em> persiste bajo la sombra intensa del dosel, lo que"
+  },
+  {
+   "id": "c38-cp-uses-fr",
+   "locale": "fr",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "</em>\\ persiste\\ sous\\ l'ombre\\ partielle\\ de\\ la\\ canopée,\\ ce\\ qui",
+   "put": "</em> persiste sous l'ombre dense de la canopée, ce qui"
+  },
+  {
+   "id": "c38-cp-uses-pt",
+   "locale": "pt-BR",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "</em>\\ persiste\\ sob\\ a\\ sombra\\ parcial\\ do\\ dossel,\\ o\\ que",
+   "put": "</em> persiste sob a sombra intensa do dossel, o que"
+  },
+  {
+   "id": "c38-cp-card-en",
+   "locale": "*",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "(<div class=\"crs-num crs-num--sm\">)Good(</div>\\s*<div class=\"crs-tag\">Shade\\ tolerance</div>\\s*<div class=\"crs-ctx\">)Persists\\ under\\ partial\\ canopy\\ shade\\.",
+   "put": "\\g<1>High\\g<2>Tolerates heavy shade."
+  },
+  {
+   "id": "c38-cp-card-ms",
+   "locale": "ms",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "(<div class=\"crs-num crs-num--sm\">)Baik(</div>\\s*<div class=\"crs-tag\">Ketahanan\\ teduhan</div>\\s*<div class=\"crs-ctx\">)Kekal\\ hidup\\ di\\ bawah\\ teduhan\\ kanopi\\ separa\\.",
+   "put": "\\g<1>Tinggi\\g<2>Tahan teduhan tebal."
+  },
+  {
+   "id": "c38-cp-card-id",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "(<div class=\"crs-num crs-num--sm\">)Baik(</div>\\s*<div class=\"crs-tag\">Toleransi\\ naungan</div>\\s*<div class=\"crs-ctx\">)Tetap\\ bertahan\\ di\\ bawah\\ naungan\\ kanopi\\ parsial\\.",
+   "put": "\\g<1>Tinggi\\g<2>Tahan naungan berat."
+  },
+  {
+   "id": "c38-cp-card-es",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "(<div class=\"crs-num crs-num--sm\">)Buena(</div>\\s*<div class=\"crs-tag\">Tolerancia\\ a\\ la\\ sombra</div>\\s*<div class=\"crs-ctx\">)Persiste\\ bajo\\ la\\ sombra\\ parcial\\ del\\ dosel\\.",
+   "put": "\\g<1>Alta\\g<2>Tolera la sombra intensa."
+  },
+  {
+   "id": "c38-cp-card-fr",
+   "locale": "fr",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "(<div class=\"crs-num crs-num--sm\">)Bonne(</div>\\s*<div class=\"crs-tag\">Tolérance\\ à\\ l'ombre</div>\\s*<div class=\"crs-ctx\">)Persiste\\ sous\\ l'ombre\\ partielle\\ de\\ la\\ canopée\\.",
+   "put": "\\g<1>Élevée\\g<2>Tolère l'ombre dense."
+  },
+  {
+   "id": "c38-cp-card-pt",
+   "locale": "pt-BR",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "(<div class=\"crs-num crs-num--sm\">)Boa(</div>\\s*<div class=\"crs-tag\">Tolerância\\ à\\ sombra</div>\\s*<div class=\"crs-ctx\">)Persiste\\ sob\\ a\\ sombra\\ parcial\\ do\\ dossel\\.",
+   "put": "\\g<1>Alta\\g<2>Tolera sombra intensa."
+  },
+  {
+   "id": "c38-pj-char-en",
+   "locale": "*",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ],
+   "find": "Deep\\ root\\ system\\ contributes\\ to\\ subsoil\\ moisture\\ access\\ and\\ nutrient\\ cycling\\.</p>",
+   "put": "Deep root system contributes to subsoil moisture access and nutrient cycling. It has high tolerance of extreme soil acidity and waterlogging.</p>"
+  },
+  {
+   "id": "c38-pj-char-ms",
+   "locale": "ms",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ],
+   "find": "Sistem\\ akar\\ yang\\ dalam\\ membantu\\ akses\\ kepada\\ lembapan\\ subtanah\\ dan\\ kitaran\\ nutrien\\.</p>",
+   "put": "Sistem akar yang dalam membantu akses kepada lembapan subtanah dan kitaran nutrien. Ia mempunyai toleransi tinggi terhadap keasidan tanah yang melampau dan tanah bertakung air.</p>"
+  },
+  {
+   "id": "c38-pj-char-id",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ],
+   "find": "Sistem\\ perakaran\\ yang\\ dalam\\ membantu\\ akses\\ ke\\ kelembapan\\ lapisan\\ bawah\\ tanah\\ dan\\ siklus\\ hara\\.</p>",
+   "put": "Sistem perakaran yang dalam membantu akses ke kelembapan lapisan bawah tanah dan siklus hara. Tanaman ini memiliki toleransi tinggi terhadap kemasaman tanah ekstrem dan genangan.</p>"
+  },
+  {
+   "id": "c38-pj-char-es",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ],
+   "find": "Su\\ sistema\\ radicular\\ profundo\\ contribuye\\ al\\ acceso\\ a\\ la\\ humedad\\ del\\ subsuelo\\ y\\ al\\ reciclaje\\ de\\ nutrientes\\.</p>",
+   "put": "Su sistema radicular profundo contribuye al acceso a la humedad del subsuelo y al reciclaje de nutrientes. Tiene alta tolerancia a la acidez extrema del suelo y al anegamiento.</p>"
+  },
+  {
+   "id": "c38-pj-char-fr",
+   "locale": "fr",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ],
+   "find": "Son\\ enracinement\\ profond\\ contribue\\ à\\ l'accès\\ à\\ l'humidité\\ du\\ sous\\-sol\\ et\\ au\\ recyclage\\ des\\ éléments\\ nutritifs\\.</p>",
+   "put": "Son enracinement profond contribue à l'accès à l'humidité du sous-sol et au recyclage des éléments nutritifs. Elle a une forte tolérance à l'acidité extrême du sol et à l'engorgement.</p>"
+  },
+  {
+   "id": "c38-pj-char-pt",
+   "locale": "pt-BR",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ],
+   "find": "O\\ sistema\\ radicular\\ profundo\\ contribui\\ para\\ o\\ acesso\\ à\\ umidade\\ do\\ subsolo\\ e\\ para\\ a\\ ciclagem\\ de\\ nutrientes\\.</p>",
+   "put": "O sistema radicular profundo contribui para o acesso à umidade do subsolo e para a ciclagem de nutrientes. Tem alta tolerância à acidez extrema do solo e ao encharcamento.</p>"
+  },
+  {
+   "id": "c38-pj-char-th",
+   "locale": "th",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ],
+   "find": "ระบบรากลึกช่วยเข้าถึงความชื้นในดินชั้นล่างและการหมุนเวียนธาตุอาหาร</p>",
+   "put": "ระบบรากลึกช่วยเข้าถึงความชื้นในดินชั้นล่างและการหมุนเวียนธาตุอาหาร มีความทนทานสูงต่อความเป็นกรดจัดของดินและสภาพน้ำขัง</p>"
+  },
+  {
+   "id": "c38-faq-cp-shade-en",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "(<td>Centrosema pubescens \\(CP\\)</td>\\s*<td>)Moderate\\ to\\ heavy(</td>)",
+   "put": "\\g<1>High; tolerates heavy shade\\g<2>"
+  },
+  {
+   "id": "c38-faq-cp-shade-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "(<td>Centrosema pubescens \\(CP\\)</td>\\s*<td>)Sederhana\\ hingga\\ tinggi(</td>)",
+   "put": "\\g<1>Tinggi; tahan teduhan tebal\\g<2>"
+  },
+  {
+   "id": "c38-faq-cp-shade-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "(<td>Centrosema pubescens \\(CP\\)</td>\\s*<td>)Sedang\\ hingga\\ tinggi(</td>)",
+   "put": "\\g<1>Tinggi; tahan naungan berat\\g<2>"
+  },
+  {
+   "id": "c38-faq-cp-shade-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "(<td>Centrosema pubescens \\(CP\\)</td>\\s*<td>)Moderada\\ a\\ alta(</td>)",
+   "put": "\\g<1>Alta; tolera la sombra intensa\\g<2>"
+  },
+  {
+   "id": "c38-cmp-drought-row-en",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ],
+   "find": "(<td><strong>Drought\\ Tolerance</strong></td>\\s*<td>Low\\ to\\ moderate</td>\\s*<td>)Moderate(</td>\\s*<td>)Low\\-Moderate(</td>\\s*<td>Moderate\\ to\\ high\\ once\\ established;\\ young\\ seedlings\\ need\\ adequate\\ moisture\\ during\\ establishment</td>\\s*<td>)Moderate\\-High(</td>)",
+   "put": "\\g<1>Low\\g<2>High\\g<3>Moderate\\g<4>"
+  },
+  {
+   "id": "c38-cmp-drought-row-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ],
+   "find": "(<td><strong>Toleransi\\ Kemarau</strong></td>\\s*<td>Rendah\\ hingga\\ sederhana</td>\\s*<td>)Sederhana(</td>\\s*<td>)Rendah\\-Sederhana(</td>\\s*<td>Sederhana\\ hingga\\ tinggi\\ setelah\\ bertapak;\\ anak\\ benih\\ muda\\ memerlukan\\ kelembapan\\ yang\\ mencukupi\\ semasa\\ penubuhan</td>\\s*<td>)Sederhana\\-Tinggi(</td>)",
+   "put": "\\g<1>Rendah\\g<2>Tinggi\\g<3>Sederhana\\g<4>"
+  },
+  {
+   "id": "c38-cmp-drought-row-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ],
+   "find": "(<td><strong>Toleransi\\ Kekeringan</strong></td>\\s*<td>Rendah\\ hingga\\ sedang</td>\\s*<td>)Sedang(</td>\\s*<td>)Rendah\\-Sedang(</td>\\s*<td>Sedang\\ hingga\\ tinggi\\ setelah\\ mapan;\\ bibit\\ muda\\ memerlukan\\ kelembapan\\ yang\\ cukup\\ selama\\ masa\\ pemapanan</td>\\s*<td>)Sedang\\-Tinggi(</td>)",
+   "put": "\\g<1>Rendah\\g<2>Tinggi\\g<3>Sedang\\g<4>"
+  },
+  {
+   "id": "c38-cmp-drought-row-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ],
+   "find": "(<td><strong>Tolerancia\\ a\\ la\\ sequía</strong></td>\\s*<td>Baja\\ a\\ moderada</td>\\s*<td>)Moderada(</td>\\s*<td>)Baja\\ a\\ moderada(</td>\\s*<td>Moderada\\ a\\ alta\\ una\\ vez\\ establecida;\\ las\\ plántulas\\ jóvenes\\ necesitan\\ humedad\\ adecuada\\ durante\\ el\\ establecimiento</td>\\s*<td>)Moderada\\ a\\ alta(</td>)",
+   "put": "\\g<1>Baja\\g<2>Alta\\g<3>Moderada\\g<4>"
+  },
+  {
+   "id": "c38-cmp-pj-drought-en",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ],
+   "find": "Use\\ PJ\\ on\\ open\\ and\\ immature\\ blocks\\.\\ Its\\ drought\\ tolerance\\ is\\ moderate\\.",
+   "put": "Use PJ on open and immature blocks. Its drought tolerance is low to moderate."
+  },
+  {
+   "id": "c38-cmp-pj-drought-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ],
+   "find": "Toleransi\\ kemaraunya\\ sederhana\\.",
+   "put": "Toleransi kemaraunya rendah hingga sederhana."
+  },
+  {
+   "id": "c38-cmp-pj-drought-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ],
+   "find": "Toleransi\\ kekeringannya\\ sedang\\.",
+   "put": "Toleransi kekeringannya rendah hingga sedang."
+  },
+  {
+   "id": "c38-cmp-pj-drought-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ],
+   "find": "Su\\ tolerancia\\ a\\ la\\ sequía\\ es\\ moderada\\.",
+   "put": "Su tolerancia a la sequía es de baja a moderada."
+  },
+  {
+   "id": "c38-pjmb-soil-en",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ],
+   "find": "<td>Tolerates\\ acidic\\ soils\\ and\\ temporary\\ waterlogging</td>",
+   "put": "<td>High tolerance of extreme soil acidity and waterlogging</td>"
+  },
+  {
+   "id": "c38-pjmb-soil-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ],
+   "find": "<td>Tahan\\ tanah\\ berasid\\ dan\\ genangan\\ air\\ sementara</td>",
+   "put": "<td>Toleransi tinggi terhadap keasidan tanah yang melampau dan tanah bertakung air</td>"
+  },
+  {
+   "id": "c38-pjmb-soil-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ],
+   "find": "<td>Toleran\\ terhadap\\ tanah\\ masam\\ dan\\ genangan\\ sementara</td>",
+   "put": "<td>Toleransi tinggi terhadap kemasaman tanah ekstrem dan genangan</td>"
+  },
+  {
+   "id": "c38-pjmb-soil-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ],
+   "find": "<td>Tolera\\ suelos\\ ácidos\\ y\\ anegamientos\\ temporales</td>",
+   "put": "<td>Alta tolerancia a la acidez extrema del suelo y al anegamiento</td>"
+  },
+  {
+   "id": "c38-op-pj-en",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ],
+   "find": "PJ\\ tolerates\\ strongly\\ acid\\ soils\\ and\\ temporary\\ waterlogging\\.",
+   "put": "PJ has high tolerance of extreme soil acidity and waterlogging."
+  },
+  {
+   "id": "c38-op-pj-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ],
+   "find": "PJ\\ tahan\\ tanah\\ yang\\ sangat\\ berasid\\ dan\\ genangan\\ air\\ sementara\\.",
+   "put": "PJ mempunyai toleransi tinggi terhadap keasidan tanah yang melampau dan tanah bertakung air."
+  },
+  {
+   "id": "c38-op-pj-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ],
+   "find": "PJ\\ tahan\\ tanah\\ yang\\ sangat\\ masam\\ dan\\ genangan\\ sementara\\.",
+   "put": "PJ memiliki toleransi tinggi terhadap kemasaman tanah ekstrem dan genangan."
+  },
+  {
+   "id": "c38-op-pj-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ],
+   "find": "PJ\\ tolera\\ suelos\\ fuertemente\\ ácidos\\ y\\ anegamientos\\ temporales\\.",
+   "put": "PJ tiene alta tolerancia a la acidez extrema del suelo y al anegamiento."
+  },
+  {
+   "id": "c38-rub-cp-en",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ],
+   "find": "CP\\ is\\ one\\ of\\ the\\ two\\ shade\\-persistent\\ successors\\ and\\ bridges\\ the\\ transition",
+   "put": "CP has high tolerance of heavy shade: it is one of the two shade-persistent successors and bridges the transition"
+  },
+  {
+   "id": "c38-rub-cp-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ],
+   "find": "CP\\ ialah\\ salah\\ satu\\ daripada\\ dua\\ spesies\\ pengganti\\ yang\\ kekal\\ di\\ bawah\\ naungan\\ dan\\ menyambung\\ peralihan",
+   "put": "CP mempunyai toleransi tinggi terhadap teduhan tebal: ia salah satu daripada dua spesies pengganti yang kekal di bawah naungan dan menyambung peralihan"
+  },
+  {
+   "id": "c38-rub-cp-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ],
+   "find": "CP\\ adalah\\ salah\\ satu\\ dari\\ dua\\ spesies\\ pengganti\\ yang\\ tahan\\ naungan\\ dan\\ menjembatani\\ transisi",
+   "put": "CP memiliki toleransi tinggi terhadap naungan berat: CP adalah salah satu dari dua spesies pengganti yang tahan naungan dan menjembatani transisi"
+  },
+  {
+   "id": "c38-rub-cp-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ],
+   "find": "CP\\ es\\ una\\ de\\ las\\ dos\\ especies\\ sucesoras\\ persistentes\\ a\\ la\\ sombra\\ y\\ cubre\\ la\\ transición",
+   "put": "CP tiene alta tolerancia a la sombra intensa: es una de las dos especies sucesoras persistentes a la sombra y cubre la transición"
+  },
+  {
+   "id": "c38-rub-cp-fr",
+   "locale": "fr",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ],
+   "find": "CP\\ est\\ l'une\\ des\\ deux\\ espèces\\ persistantes\\ à\\ l'ombre\\ qui\\ prennent\\ le\\ relais,\\ et\\ il\\ assure\\ la\\ transition",
+   "put": "CP a une forte tolérance à l'ombre dense : c'est l'une des deux espèces persistantes à l'ombre qui prennent le relais, et il assure la transition"
+  },
+  {
+   "id": "c38-rub-mature-en",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ],
+   "find": "(<td>Mature\\ \\(shade\\)</td>\\s*<td>)CC(</td>\\s*<td>)CP(</td>)",
+   "put": "\\g<1>CC or CP\\g<2>CP + CC mix\\g<3>"
+  },
+  {
+   "id": "c38-rub-mature-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ],
+   "find": "(<td>Matang\\ \\(teduh\\)</td>\\s*<td>)CC(</td>\\s*<td>)CP(</td>)",
+   "put": "\\g<1>CC atau CP\\g<2>Campuran CP + CC\\g<3>"
+  },
+  {
+   "id": "c38-rub-mature-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ],
+   "find": "(<td>Menghasilkan\\ \\(ternaungi\\)</td>\\s*<td>)CC(</td>\\s*<td>)CP(</td>)",
+   "put": "\\g<1>CC atau CP\\g<2>Campuran CP + CC\\g<3>"
+  },
+  {
+   "id": "c38-rub-mature-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ],
+   "find": "(<td>Maduro\\ \\(sombra\\)</td>\\s*<td>)CC(</td>\\s*<td>)CP(</td>)",
+   "put": "\\g<1>CC o CP\\g<2>Mezcla CP + CC\\g<3>"
+  },
+  {
+   "id": "c38-rub-mature-fr",
+   "locale": "fr",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ],
+   "find": "(<td>Adulte\\ \\(ombre\\)</td>\\s*<td>)CC(</td>\\s*<td>)CP(</td>)",
+   "put": "\\g<1>CC ou CP\\g<2>Mélange CP + CC\\g<3>"
+  },
+  {
+   "id": "c38-fobs-cp-en",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "Moderately\\ shade\\ tolerant;\\ persists\\ longer\\ than",
+   "put": "High shade tolerance, heavy shade included; persists longer than"
+  },
+  {
+   "id": "c38-fobs-cp-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "Sederhana\\ tahan\\ teduhan;\\ bertahan\\ lebih\\ lama\\ daripada",
+   "put": "Toleransi teduhan tinggi, termasuk teduhan tebal; bertahan lebih lama daripada"
+  },
+  {
+   "id": "c38-fobs-cp-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "Cukup\\ tahan\\ naungan;\\ bertahan\\ lebih\\ lama\\ daripada",
+   "put": "Toleransi naungan tinggi, termasuk naungan berat; bertahan lebih lama daripada"
+  },
+  {
+   "id": "c38-fobs-cp-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "Moderadamente\\ tolerante\\ a\\ la\\ sombra;\\ persiste\\ más\\ que",
+   "put": "Alta tolerancia a la sombra, incluida la sombra intensa; persiste más que"
+  },
+  {
+   "id": "c38-sab-row-en",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sabah-oil-palm"
+   ],
+   "find": "<td>Mixed\\ or\\ wetter\\ or\\ shadier\\ patches</td>",
+   "put": "<td>Mixed or shadier patches</td>"
+  },
+  {
+   "id": "c38-sab-row-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sabah-oil-palm"
+   ],
+   "find": "<td>Tompok\\ bercampur,\\ lebih\\ basah\\ atau\\ lebih\\ teduh</td>",
+   "put": "<td>Tompok bercampur atau lebih teduh</td>"
+  },
+  {
+   "id": "c38-sab-row-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sabah-oil-palm"
+   ],
+   "find": "<td>Petak\\ campuran,\\ lebih\\ basah,\\ atau\\ lebih\\ ternaungi</td>",
+   "put": "<td>Petak campuran atau lebih ternaungi</td>"
+  },
+  {
+   "id": "c38-sab-row-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sabah-oil-palm"
+   ],
+   "find": "<td>Zonas\\ mixtas,\\ más\\ húmedas\\ o\\ más\\ sombreadas</td>",
+   "put": "<td>Zonas mixtas o más sombreadas</td>"
+  },
+  {
+   "id": "c38-sab-text-en",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sabah-oil-palm"
+   ],
+   "find": ",\\ and\\ CM\\ or\\ CP\\ for\\ acidic\\ or\\ wetter\\ patches\\.",
+   "put": ", CM for acidic or wetter patches, and CP or CC for shadier ones."
+  },
+  {
+   "id": "c38-sab-text-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sabah-oil-palm"
+   ],
+   "find": ",\\ dan\\ CM\\ atau\\ CP\\ untuk\\ tompok\\ berasid\\ atau\\ lebih\\ basah\\.",
+   "put": ", CM untuk tompok berasid atau lebih basah, dan CP atau CC untuk tompok yang lebih teduh."
+  },
+  {
+   "id": "c38-sab-text-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sabah-oil-palm"
+   ],
+   "find": ",\\ serta\\ CM\\ atau\\ CP\\ untuk\\ petak\\ yang\\ masam\\ atau\\ lebih\\ basah\\.",
+   "put": ", CM untuk petak yang masam atau lebih basah, serta CP atau CC untuk petak yang lebih ternaungi."
+  },
+  {
+   "id": "c38-sab-text-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sabah-oil-palm"
+   ],
+   "find": ",\\ y\\ CM\\ o\\ CP\\ en\\ zonas\\ ácidas\\ o\\ más\\ húmedas\\.",
+   "put": ", CM en zonas ácidas o más húmedas, y CP o CC en zonas más sombreadas."
+  },
+  {
+   "id": "c38-sar-row-en",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sarawak-oil-palm"
+   ],
+   "find": "<td>Wetter\\ or\\ shadier\\ patches</td>",
+   "put": "<td>Shadier patches</td>"
+  },
+  {
+   "id": "c38-sar-row-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sarawak-oil-palm"
+   ],
+   "find": "<td>Tompok\\ lebih\\ basah\\ atau\\ lebih\\ teduh</td>",
+   "put": "<td>Tompok lebih teduh</td>"
+  },
+  {
+   "id": "c38-sar-row-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sarawak-oil-palm"
+   ],
+   "find": "<td>Petak\\ lebih\\ basah\\ atau\\ lebih\\ ternaungi</td>",
+   "put": "<td>Petak lebih ternaungi</td>"
+  },
+  {
+   "id": "c38-sar-row-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sarawak-oil-palm"
+   ],
+   "find": "<td>Zonas\\ más\\ húmedas\\ o\\ más\\ sombreadas</td>",
+   "put": "<td>Zonas más sombreadas</td>"
+  },
+  {
+   "id": "c38-sar-text-en",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sarawak-oil-palm"
+   ],
+   "find": "with\\ CP\\ or\\ CC\\ filling\\ wetter\\ or\\ shadier\\ patches\\.",
+   "put": "with CP or CC filling shadier patches."
+  },
+  {
+   "id": "c38-sar-text-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sarawak-oil-palm"
+   ],
+   "find": "dengan\\ CP\\ atau\\ CC\\ mengisi\\ tompok\\ yang\\ lebih\\ basah\\ atau\\ lebih\\ teduh\\.",
+   "put": "dengan CP atau CC mengisi tompok yang lebih teduh."
+  },
+  {
+   "id": "c38-sar-text-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sarawak-oil-palm"
+   ],
+   "find": "dengan\\ CP\\ atau\\ CC\\ mengisi\\ petak\\ yang\\ lebih\\ basah\\ atau\\ lebih\\ ternaungi\\.",
+   "put": "dengan CP atau CC mengisi petak yang lebih ternaungi."
+  },
+  {
+   "id": "c38-sar-text-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sarawak-oil-palm"
+   ],
+   "find": "con\\ CP\\ o\\ CC\\ cubriendo\\ las\\ zonas\\ más\\ húmedas\\ o\\ sombreadas\\.",
+   "put": "con CP o CC cubriendo las zonas más sombreadas."
+  },
+  {
+   "id": "c38-pjg-soil-en",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-tropical-plantations-guide"
+   ],
+   "find": "<p>Tolerates\\ acidic\\ soils\\ well\\.\\ PJ\\ handles",
+   "put": "<p>High tolerance of extreme soil acidity and waterlogging. PJ handles"
+  },
+  {
+   "id": "c38-pjg-soil-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-tropical-plantations-guide"
+   ],
+   "find": "<p>Toleransi\\ yang\\ baik\\ terhadap\\ tanah\\ berasid\\.\\ PJ",
+   "put": "<p>Toleransi tinggi terhadap keasidan tanah yang melampau dan tanah bertakung air. PJ"
+  },
+  {
+   "id": "c38-pjg-soil-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-tropical-plantations-guide"
+   ],
+   "find": "<p>Toleran\\ terhadap\\ tanah\\ asam\\.\\ PJ",
+   "put": "<p>Toleransi tinggi terhadap kemasaman tanah ekstrem dan genangan. PJ"
+  },
+  {
+   "id": "c38-pjg-soil-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-tropical-plantations-guide"
+   ],
+   "find": "<p>Tolera\\ bien\\ los\\ suelos\\ ácidos\\.\\ PJ",
+   "put": "<p>Alta tolerancia a la acidez extrema del suelo y al anegamiento. PJ"
+  },
+  {
+   "id": "c38-a1-cp-en",
+   "locale": "*",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "why-cover-crop-failed-7-common-mistakes-fix"
+   ],
+   "find": "</a>\\ tolerates\\ light\\ to\\ moderate\\ shade;",
+   "put": "</a> tolerates heavy shade;"
+  },
+  {
+   "id": "c38-a1-cp-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "why-cover-crop-failed-7-common-mistakes-fix"
+   ],
+   "find": "</a>\\ tahan\\ teduhan\\ ringan\\ hingga\\ sederhana;",
+   "put": "</a> tahan teduhan tebal;"
+  },
+  {
+   "id": "c38-a1-cp-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "why-cover-crop-failed-7-common-mistakes-fix"
+   ],
+   "find": "</a>\\ tahan\\ naungan\\ ringan\\ hingga\\ sedang;",
+   "put": "</a> tahan naungan berat;"
+  },
+  {
+   "id": "c38-a2-cp-en",
+   "locale": "*",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting"
+   ],
+   "find": "CP\\ tolerates\\ moderate\\ shade\\ and\\ can\\ persist",
+   "put": "CP tolerates heavy shade and can persist"
+  },
+  {
+   "id": "c38-a2-cp-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting"
+   ],
+   "find": "CP\\ tahan\\ teduhan\\ sederhana\\ dan\\ boleh\\ kekal",
+   "put": "CP tahan teduhan tebal dan boleh kekal"
+  },
+  {
+   "id": "c38-a2-cp-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting"
+   ],
+   "find": "CP\\ toleran\\ terhadap\\ naungan\\ sedang\\ dan\\ dapat",
+   "put": "CP toleran terhadap naungan berat dan dapat"
+  },
+  {
+   "id": "c38-a2-cp-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting"
+   ],
+   "find": "CP\\ tolera\\ una\\ sombra\\ moderada\\ y\\ puede\\ persistir",
+   "put": "CP tolera la sombra intensa y puede persistir"
+  },
+  {
+   "id": "c38-a3-row-en",
+   "locale": "*",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "disease-suppressive-soil-cacao-biological-approach-black-pod"
+   ],
+   "find": "<td>Moderately\\ shade\\ tolerant</td>(\\s*)<td>Persists\\ into\\ moderate\\ shade</td>",
+   "put": "<td>High shade tolerance</td>\\g<1><td>Persists under heavy shade</td>"
+  },
+  {
+   "id": "c38-a3-row-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "disease-suppressive-soil-cacao-biological-approach-black-pod"
+   ],
+   "find": "<td>Tahan\\ teduhan\\ sederhana</td>(\\s*)<td>Kekal\\ dalam\\ teduhan\\ sederhana</td>",
+   "put": "<td>Toleransi teduhan tinggi</td>\\g<1><td>Kekal di bawah teduhan tebal</td>"
+  },
+  {
+   "id": "c38-a3-row-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "disease-suppressive-soil-cacao-biological-approach-black-pod"
+   ],
+   "find": "<td>Toleran\\ naungan\\ sedang</td>(\\s*)<td>Bertahan\\ di\\ bawah\\ naungan\\ sedang</td>",
+   "put": "<td>Toleransi naungan tinggi</td>\\g<1><td>Bertahan di bawah naungan berat</td>"
+  },
+  {
+   "id": "c38-a3-para-en",
+   "locale": "*",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "disease-suppressive-soil-cacao-biological-approach-black-pod"
+   ],
+   "find": "</em>\\ where\\ some\\ light\\ still\\ reaches\\ the\\ ground,\\ are\\ the\\ more\\ suitable\\ choices\\.",
+   "put": "</em>, which tolerates heavy shade, are the more suitable choices."
+  },
+  {
+   "id": "c38-a3-para-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "disease-suppressive-soil-cacao-biological-approach-black-pod"
+   ],
+   "find": "</em>\\ di\\ tempat\\ yang\\ masih\\ menerima\\ sedikit\\ cahaya,\\ adalah\\ pilihan\\ yang\\ lebih\\ sesuai\\.",
+   "put": "</em>, yang tahan teduhan tebal, adalah pilihan yang lebih sesuai."
+  },
+  {
+   "id": "c38-a3-para-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "disease-suppressive-soil-cacao-biological-approach-black-pod"
+   ],
+   "find": "</em>\\ di\\ tempat\\ yang\\ masih\\ mendapat\\ sedikit\\ cahaya,\\ adalah\\ pilihan\\ yang\\ lebih\\ sesuai\\.",
+   "put": "</em>, yang tahan naungan berat, adalah pilihan yang lebih sesuai."
+  },
+  {
+   "id": "c38-a4-acid-en",
+   "locale": "*",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ],
+   "find": "<li>PJ\\ tolerates\\ strongly\\ acid\\ soils,\\ but\\ it\\ is\\ not\\ salt\\-tolerant\\.</li>",
+   "put": "<li>PJ has high tolerance of extreme soil acidity, but it is not salt-tolerant.</li>"
+  },
+  {
+   "id": "c38-a4-acid-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ],
+   "find": "<li>PJ\\ tahan\\ tanah\\ yang\\ sangat\\ berasid,\\ tetapi\\ tidak\\ tahan\\ garam\\.</li>",
+   "put": "<li>PJ mempunyai toleransi tinggi terhadap keasidan tanah yang melampau, tetapi tidak tahan garam.</li>"
+  },
+  {
+   "id": "c38-a4-acid-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ],
+   "find": "<li>PJ\\ toleran\\ terhadap\\ tanah\\ yang\\ sangat\\ masam,\\ tetapi\\ tidak\\ toleran\\ garam\\.</li>",
+   "put": "<li>PJ memiliki toleransi tinggi terhadap kemasaman tanah ekstrem, tetapi tidak toleran garam.</li>"
+  },
+  {
+   "id": "c38-a4-acid-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ],
+   "find": "<li>La\\ PJ\\ tolera\\ suelos\\ fuertemente\\ ácidos,\\ pero\\ no\\ es\\ tolerante\\ a\\ la\\ salinidad\\.</li>",
+   "put": "<li>La PJ tiene alta tolerancia a la acidez extrema del suelo, pero no es tolerante a la salinidad.</li>"
+  },
+  {
+   "id": "c38-a4-wet-en",
+   "locale": "*",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ],
+   "find": "<li>PJ\\ tolerates\\ short\\ waterlogging\\ better\\ than\\ MB\\.</li>",
+   "put": "<li>PJ has high tolerance of waterlogging and copes with it better than MB.</li>"
+  },
+  {
+   "id": "c38-a4-wet-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ],
+   "find": "<li>PJ\\ lebih\\ tahan\\ genangan\\ air\\ jangka\\ pendek\\ berbanding\\ MB\\.</li>",
+   "put": "<li>PJ mempunyai toleransi tinggi terhadap tanah bertakung air dan lebih tahan genangan berbanding MB.</li>"
+  },
+  {
+   "id": "c38-a4-wet-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ],
+   "find": "<li>PJ\\ lebih\\ toleran\\ terhadap\\ genangan\\ air\\ singkat\\ dibandingkan\\ MB\\.</li>",
+   "put": "<li>PJ memiliki toleransi tinggi terhadap genangan dan lebih tahan genangan dibandingkan MB.</li>"
+  },
+  {
+   "id": "c38-a4-wet-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ],
+   "find": "<li>La\\ PJ\\ tolera\\ los\\ encharcamientos\\ cortos\\ mejor\\ que\\ la\\ MB\\.</li>",
+   "put": "<li>La PJ tiene alta tolerancia al anegamiento y lo soporta mejor que la MB.</li>"
+  },
+  {
+   "id": "c38-a4-faq-en",
+   "locale": "*",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ],
+   "find": "Pueraria\\ is\\ a\\ strong\\ alternative\\ in\\ humid\\ conditions\\ and\\ short\\-waterlogging\\ contexts,",
+   "put": "Pueraria is a strong alternative in humid conditions and on waterlogged or strongly acid ground,"
+  },
+  {
+   "id": "c38-a4-faq-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ],
+   "find": "adalah\\ alternatif\\ yang\\ kuat\\ dalam\\ keadaan\\ lembap\\ dan\\ konteks\\ genangan\\ air\\ jangka\\ pendek,",
+   "put": "adalah alternatif yang kuat dalam keadaan lembap dan di tanah bertakung air atau sangat berasid,"
+  },
+  {
+   "id": "c38-a4-faq-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ],
+   "find": "Pueraria\\ adalah\\ alternatif\\ yang\\ kuat\\ dalam\\ kondisi\\ lembab\\ dan\\ konteks\\ genangan\\ air\\ jangka\\ pendek,",
+   "put": "Pueraria adalah alternatif yang kuat dalam kondisi lembab dan di lahan tergenang atau sangat masam,"
+  },
+  {
+   "id": "c38-a4-faq-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ],
+   "find": "Pueraria\\ es\\ una\\ buena\\ alternativa\\ en\\ condiciones\\ húmedas\\ y\\ en\\ contextos\\ de\\ encharcamientos\\ cortos,",
+   "put": "Pueraria es una buena alternativa en condiciones húmedas y en suelos anegados o fuertemente ácidos,"
+  },
+  {
+   "id": "c38-a5-best-en",
+   "locale": "*",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "Interrows\\ that\\ will\\ become\\ moderately\\ shaded\\ as\\ the\\ canopy\\ develops,\\ and\\ mixtures\\ with\\ PJ\\ and\\ CC\\.",
+   "put": "Interrows that will become heavily shaded as the canopy closes, and mixtures with PJ and CC."
+  },
+  {
+   "id": "c38-a5-best-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "Lorong\\ antara\\ barisan\\ yang\\ akan\\ menjadi\\ teduh\\ sederhana\\ apabila\\ kanopi\\ berkembang,\\ dan\\ campuran\\ dengan\\ PJ\\ dan\\ CC\\.",
+   "put": "Lorong antara barisan yang akan menjadi sangat teduh apabila kanopi bertaut, dan campuran dengan PJ dan CC."
+  },
+  {
+   "id": "c38-a5-best-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "Antar\\ baris\\ yang\\ akan\\ menjadi\\ agak\\ ternaungi\\ seiring\\ berkembangnya\\ kanopi,\\ serta\\ campuran\\ dengan\\ PJ\\ dan\\ CC\\.",
+   "put": "Antar baris yang akan menjadi sangat ternaungi saat kanopi menutup, serta campuran dengan PJ dan CC."
+  },
+  {
+   "id": "c38-a5-best-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "entrelíneas\\ que\\ quedarán\\ moderadamente\\ sombreadas\\ a\\ medida\\ que\\ se\\ desarrolla\\ el\\ dosel,\\ y\\ mezclas\\ con\\ PJ\\ y\\ CC\\.",
+   "put": "entrelíneas que quedarán muy sombreadas a medida que se cierra el dosel, y mezclas con PJ y CC."
+  },
+  {
+   "id": "c38-a5-shade-en",
+   "locale": "*",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "<li>Shade\\ tolerance:\\ moderate;\\ under\\ heavy\\ shade,\\ CC\\ eventually\\ dominates\\ mixtures",
+   "put": "<li>Shade tolerance: high, including heavy shade; under heavy shade, CC eventually dominates mixtures"
+  },
+  {
+   "id": "c38-a5-shade-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "<li>Toleransi\\ teduhan:\\ sederhana;\\ di\\ bawah\\ teduhan\\ tebal,\\ CC\\ akhirnya\\ menguasai\\ campuran",
+   "put": "<li>Toleransi teduhan: tinggi, termasuk teduhan tebal; di bawah teduhan tebal, CC akhirnya menguasai campuran"
+  },
+  {
+   "id": "c38-a5-shade-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "<li>Toleransi\\ naungan:\\ sedang;\\ di\\ bawah\\ naungan\\ berat,\\ CC\\ akhirnya\\ mendominasi\\ campuran",
+   "put": "<li>Toleransi naungan: tinggi, termasuk naungan berat; di bawah naungan berat, CC akhirnya mendominasi campuran"
+  },
+  {
+   "id": "c38-a5-shade-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "<li>Tolerancia\\ a\\ la\\ sombra:\\ moderada;\\ con\\ sombra\\ intensa,\\ la\\ CC\\ termina\\ dominando\\ las\\ mezclas",
+   "put": "<li>Tolerancia a la sombra: alta, incluida la sombra intensa; con sombra intensa, la CC termina dominando las mezclas"
+  },
+  {
+   "id": "c38-a5-comp-en",
+   "locale": "*",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "it\\ persists\\ into\\ moderate\\ shade\\ as\\ the\\ palm\\ canopy\\ develops,\\ where\\ PJ\\ starts\\ to\\ thin\\ out\\.",
+   "put": "it persists into heavy shade as the palm canopy closes, long after PJ starts to thin out."
+  },
+  {
+   "id": "c38-a5-comp-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "ia\\ kekal\\ dalam\\ teduhan\\ sederhana\\ apabila\\ kanopi\\ sawit\\ berkembang,\\ di\\ mana\\ PJ\\ mula\\ menipis\\.",
+   "put": "ia kekal di bawah teduhan tebal apabila kanopi sawit bertaut, lama selepas PJ mula menipis."
+  },
+  {
+   "id": "c38-a5-comp-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "tanaman\\ ini\\ bertahan\\ di\\ bawah\\ naungan\\ sedang\\ saat\\ kanopi\\ kelapa\\ sawit\\ berkembang,\\ ketika\\ PJ\\ mulai\\ menipis\\.",
+   "put": "tanaman ini bertahan di bawah naungan berat saat kanopi kelapa sawit menutup, jauh setelah PJ mulai menipis."
+  },
+  {
+   "id": "c38-a5-comp-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "persiste\\ con\\ sombra\\ moderada\\ a\\ medida\\ que\\ se\\ desarrolla\\ el\\ dosel\\ de\\ las\\ palmas,\\ donde\\ la\\ PJ\\ empieza\\ a\\ ralear\\.",
+   "put": "persiste con sombra intensa a medida que se cierra el dosel de las palmas, mucho después de que la PJ empiece a ralear."
+  },
+  {
+   "id": "c38-a1-cp-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "why-cover-crop-failed-7-common-mistakes-fix"
+   ],
+   "find": "</a>\\ tolera\\ sombra\\ de\\ ligera\\ a\\ moderada;",
+   "put": "</a> tolera la sombra intensa;"
+  },
+  {
+   "id": "c38-a3-row-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "disease-suppressive-soil-cacao-biological-approach-black-pod"
+   ],
+   "find": "<td>Moderadamente\\ tolerante\\ a\\ la\\ sombra</td>(\\s*)<td>Persiste\\ con\\ sombra\\ moderada</td>",
+   "put": "<td>Alta tolerancia a la sombra</td>\\g<1><td>Persiste con sombra intensa</td>"
+  },
+  {
+   "id": "c38-a3-para-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "disease-suppressive-soil-cacao-biological-approach-black-pod"
+   ],
+   "find": "</em>\\ donde\\ todavía\\ llega\\ algo\\ de\\ luz\\ al\\ suelo,\\ son\\ las\\ opciones\\ más\\ adecuadas\\.",
+   "put": "</em>, que tolera la sombra intensa, son las opciones más adecuadas."
+  },
+  {
+   "id": "c38-note-left",
+   "locale": "*",
+   "note": true,
+   "find": "(tolerates partial canopy shade|persists under partial canopy shade|good shade tolerance|light to moderate shade|CP tolerates moderate shade|temporary waterlogging|short waterlogging|short-waterlogging|Moderately shade tolerant|drought tolerance is moderate|wetter or shadier|acidic or wetter patches)",
+   "put": ""
+  }
+ ]
+}
