@@ -1,0 +1,34 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es",
+  "fr",
+  "pt-BR",
+  "th"
+ ],
+ "status": "cs-043, 20 Dec 2026: the soil erosion calculator script in Shopify Files (erc-chemiseed-v4.js) was replaced in place at 01:35 MYT with the version that adds Spanish (Shaharil 20 Dec 01:16 MYT: 'fix this on chemiseed: The erosion calculator is still in English on Spanish pages ... then we go live after'). The file is now ?v=1797701740; Shopify's CDN keeps serving the old file for the old ?v=1797404790, so the page bodies must name the new ?v. Only the version number in the script address changes, on the soil erosion calculator page, in English and every translation. The note rule reports any other place that still names the old version. Dry run first.",
+ "rules": [
+  {
+   "id": "c43-erc",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-erosion-calculator"
+   ],
+   "find": "erc-chemiseed-v4\\.js\\?v=1797404790",
+   "put": "erc-chemiseed-v4.js?v=1797701740"
+  },
+  {
+   "id": "c43-note-old-version-elsewhere",
+   "locale": "*",
+   "note": true,
+   "find": "erc-chemiseed-v4\\.js\\?v=1797404790"
+  }
+ ]
+}
