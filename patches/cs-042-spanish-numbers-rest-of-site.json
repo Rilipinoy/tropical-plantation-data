@@ -1,0 +1,4453 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "es"
+ ],
+ "status": "cs-042, 20 Dec 2026: the same Spanish number format on the rest of the Spanish site (found while fixing cs-041): 111 records (pages, articles, products, collections), 570 numbers, 120 fields. Not applied without Shaharil's yes. Approved Spanish number format (15 Dec 2026): decimal comma; thousands from five digits grouped with a no-break space (14 320 000); four-digit numbers unspaced (1000); a percent sign stays as written (17,5%). Only Spanish translations change, and in them only the number tokens; figures are unchanged. Each rule names its records by handle and carries its own context. Left as they are: CC BY 4.0, version labels (TSPKS 2.0, Version 2.2, version 1.0), Brazil's Decreto 10.586, DOIs and other web addresses, English titles in reference lists, gene names (NRT2.1), form option values (English codes), and the Spanish fields the store marks outdated. Simulated on the Spanish text of all 258 pages, articles, products and collections (20 Dec 2026, 00:50 MYT): only the intended fields change, nothing else; the 23 structured-data blocks stay valid JSON. Dry run first.",
+ "rules": [
+  {
+   "id": "c42-001",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "from-bare-to-bountiful-the-cover-crop-chemiseed",
+    "soil-erosion-sloping-oil-palm-malaysia-cover-crop-runoff-management"
+   ],
+   "find": "as/ha\\ plantadas\\ a\\ 1\\.5\\ m\\ de\\ dist",
+   "put": "as/ha plantadas a 1,5 m de dist"
+  },
+  {
+   "id": "c42-002",
+   "locale": "es",
+   "types": [
+    "article",
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "integrated-weed-management-using-leguminous-ground-cover-in-oil-palm",
+    "mucuna-bracteata-mb-the-complete-plantation-guide"
+   ],
+   "find": "tura\\ fue\\ entre\\ un\\ 97\\.3\\ y\\ un\\ ",
+   "put": "tura fue entre un 97,3 y un "
+  },
+  {
+   "id": "c42-003",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "integrated-weed-management-using-leguminous-ground-cover-in-oil-palm",
+    "mucuna-bracteata-mb-the-complete-plantation-guide"
+   ],
+   "find": "\\ y\\ un\\ 99\\.9%\\ menor,\\ y",
+   "put": " y un 99,9% menor, y"
+  },
+  {
+   "id": "c42-004",
+   "locale": "es",
+   "types": [
+    "article",
+    "page"
+   ],
+   "handles": [
+    "best-cover-crops-for-tropical-climates-in-malaysia-chemiseed",
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "cover-crops-west-africa-oil-palm",
+    "integrated-weed-management-using-leguminous-ground-cover-in-oil-palm",
+    "mucuna-bracteata-mb-the-complete-plantation-guide",
+    "mucuna-bracteata-weed-suppression-vs-herbicide-cost-malaysia-oil-palm"
+   ],
+   "find": "\\ malezas\\ entre\\ un\\ 94\\.77\\ y\\ un\\ ",
+   "put": " malezas entre un 94,77 y un "
+  },
+  {
+   "id": "c42-005",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "integrated-weed-management-using-leguminous-ground-cover-in-oil-palm",
+    "mucuna-bracteata-mb-the-complete-plantation-guide"
+   ],
+   "find": "\\ y\\ un\\ 99\\.73%\\ menor,\\ q",
+   "put": " y un 99,73% menor, q"
+  },
+  {
+   "id": "c42-006",
+   "locale": "es",
+   "types": [
+    "article",
+    "page"
+   ],
+   "handles": [
+    "cover-crops-central-america-oil-palm",
+    "cover-crops-colombia-oil-palm",
+    "cover-crops-green-manure-brazil",
+    "cover-crops-nigeria-oil-palm",
+    "how-to-calculate-cover-crop-seed-rates-for-your-plantation",
+    "mucuna-bracteata-mb-the-complete-plantation-guide"
+   ],
+   "find": "80\\ pl\u00e1ntulas/ha\\ a\\ 1\\.5\\ m\\ de\\ dist",
+   "put": "80 pl\u00e1ntulas/ha a 1,5 m de dist"
+  },
+  {
+   "id": "c42-007",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs"
+   ],
+   "find": "rtado\\ \\(kg\\ N/ha\\)\\ \u00f7\\ 0\\.46\\ =\\ equival",
+   "put": "rtado (kg N/ha) \u00f7 0,46 = equival"
+  },
+  {
+   "id": "c42-008",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs"
+   ],
+   "find": "\\ de\\ la\\ urea\\ de\\ RM\\ 1,800\\ por\\ tonel",
+   "put": " de la urea de RM 1800 por tonel"
+  },
+  {
+   "id": "c42-009",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-calculate-cover-crop-seed-rates-for-your-plantation"
+   ],
+   "find": "rages\\ indica\\ unas\\ 60,000\\ a\\ ",
+   "put": "rages indica unas 60\u00a0000 a "
+  },
+  {
+   "id": "c42-010",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-calculate-cover-crop-seed-rates-for-your-plantation"
+   ],
+   "find": "\\ a\\ 90,000\\ semillas/",
+   "put": " a 90\u00a0000 semillas/"
+  },
+  {
+   "id": "c42-011",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-calculate-cover-crop-seed-rates-for-your-plantation"
+   ],
+   "find": "illas/kg\\ para\\ PJ,\\ 50,000\\ a\\ ",
+   "put": "illas/kg para PJ, 50\u00a0000 a "
+  },
+  {
+   "id": "c42-012",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-calculate-cover-crop-seed-rates-for-your-plantation"
+   ],
+   "find": "\\ a\\ 100,000\\ para\\ CM\\ y",
+   "put": " a 100\u00a0000 para CM y"
+  },
+  {
+   "id": "c42-013",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-calculate-cover-crop-seed-rates-for-your-plantation"
+   ],
+   "find": "\\ para\\ CM\\ y\\ 20,000\\ a\\ ",
+   "put": " para CM y 20\u00a0000 a "
+  },
+  {
+   "id": "c42-014",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-calculate-cover-crop-seed-rates-for-your-plantation"
+   ],
+   "find": "\\ a\\ 50,000\\ para\\ CC\\.\\ ",
+   "put": " a 50\u00a0000 para CC. "
+  },
+  {
+   "id": "c42-015",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-calculate-cover-crop-seed-rates-for-your-plantation"
+   ],
+   "find": "\\ dosis\\ base\\ entre\\ 0\\.85,\\ lo\\ que\\ s",
+   "put": " dosis base entre 0,85, lo que s"
+  },
+  {
+   "id": "c42-016",
+   "locale": "es",
+   "types": [
+    "article",
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "how-to-calculate-cover-crop-seed-rates-for-your-plantation"
+   ],
+   "find": "60,000\\ a\\ ",
+   "put": "60\u00a0000 a "
+  },
+  {
+   "id": "c42-017",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations",
+    "how-to-calculate-cover-crop-seed-rates-for-your-plantation"
+   ],
+   "find": "\\ a\\ 90,000",
+   "put": " a 90\u00a0000"
+  },
+  {
+   "id": "c42-018",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-calculate-cover-crop-seed-rates-for-your-plantation"
+   ],
+   "find": "Alrededor\\ de\\ 40,000\\ \\(ficha\\ de",
+   "put": "Alrededor de 40\u00a0000 (ficha de"
+  },
+  {
+   "id": "c42-019",
+   "locale": "es",
+   "types": [
+    "article",
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "how-to-calculate-cover-crop-seed-rates-for-your-plantation"
+   ],
+   "find": "50,000\\ a\\ ",
+   "put": "50\u00a0000 a "
+  },
+  {
+   "id": "c42-020",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations",
+    "how-to-calculate-cover-crop-seed-rates-for-your-plantation"
+   ],
+   "find": "\\ a\\ 100,000",
+   "put": " a 100\u00a0000"
+  },
+  {
+   "id": "c42-021",
+   "locale": "es",
+   "types": [
+    "article",
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "how-to-calculate-cover-crop-seed-rates-for-your-plantation"
+   ],
+   "find": "20,000\\ a\\ ",
+   "put": "20\u00a0000 a "
+  },
+  {
+   "id": "c42-022",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations",
+    "how-to-calculate-cover-crop-seed-rates-for-your-plantation"
+   ],
+   "find": "\\ a\\ 50,000",
+   "put": " a 50\u00a0000"
+  },
+  {
+   "id": "c42-023",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-calculate-cover-crop-seed-rates-for-your-plantation"
+   ],
+   "find": "\\ dosis\\ base\\ entre\\ 0\\.88\\.",
+   "put": " dosis base entre 0,88."
+  },
+  {
+   "id": "c42-024",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-calculate-cover-crop-seed-rates-for-your-plantation"
+   ],
+   "find": "is\\ ajustada:\\ 10\\ \u00f7\\ 0\\.85\\ =\\ ",
+   "put": "is ajustada: 10 \u00f7 0,85 = "
+  },
+  {
+   "id": "c42-025",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-calculate-cover-crop-seed-rates-for-your-plantation"
+   ],
+   "find": "\\ =\\ 11\\.8\\ kg/ha",
+   "put": " = 11,8 kg/ha"
+  },
+  {
+   "id": "c42-026",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-calculate-cover-crop-seed-rates-for-your-plantation"
+   ],
+   "find": "emilla\\ necesaria:\\ 11\\.8\\ \u00d7\\ 150\\ =\\ u",
+   "put": "emilla necesaria: 11,8 \u00d7 150 = u"
+  },
+  {
+   "id": "c42-027",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-calculate-cover-crop-seed-rates-for-your-plantation"
+   ],
+   "find": "\\ \u00d7\\ 150\\ =\\ unos\\ 1,770\\ kg,\\ m\u00e1s\\ s",
+   "put": " \u00d7 150 = unos 1770 kg, m\u00e1s s"
+  },
+  {
+   "id": "c42-028",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cm-erosion-control-for-young-oil-palm-blocks"
+   ],
+   "find": "\\ 50,000\\ a\\ ",
+   "put": " 50\u00a0000 a "
+  },
+  {
+   "id": "c42-029",
+   "locale": "es",
+   "types": [
+    "article",
+    "page"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cm-erosion-control-for-young-oil-palm-blocks",
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "\\ a\\ 100,000\\ \\(Tropical",
+   "put": " a 100\u00a0000 (Tropical"
+  },
+  {
+   "id": "c42-030",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "integrated-weed-management-using-leguminous-ground-cover-in-oil-palm"
+   ],
+   "find": "a\\ palma\\ \\(radio\\ de\\ 1\\.5\\-2\\ m\\ alred",
+   "put": "a palma (radio de 1,5-2 m alred"
+  },
+  {
+   "id": "c42-031",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover"
+   ],
+   "find": "\\(espaciamiento\\ de\\ 1\\.5\\ m\\)\\ en\\ sue",
+   "put": "(espaciamiento de 1,5 m) en sue"
+  },
+  {
+   "id": "c42-032",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-humic-acid-works-in-agriculture-chemiseed"
+   ],
+   "find": "tro\\ \\(alrededor\\ de\\ 5\\.5\\ a\\ ",
+   "put": "tro (alrededor de 5,5 a "
+  },
+  {
+   "id": "c42-033",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-humic-acid-works-in-agriculture-chemiseed"
+   ],
+   "find": "\\ a\\ 7\\.0\\)\\.\\ Los\\ sue",
+   "put": " a 7,0). Los sue"
+  },
+  {
+   "id": "c42-034",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-humic-acid-works-in-agriculture-chemiseed",
+    "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed"
+   ],
+   "find": "\u00ed\\ mismo\\ \u00e1cido\\ \\(pH\\ 3\\.84\\ en\\ un\\ an\u00e1",
+   "put": "\u00ed mismo \u00e1cido (pH 3,84 en un an\u00e1"
+  },
+  {
+   "id": "c42-035",
+   "locale": "es",
+   "types": [
+    "article",
+    "page"
+   ],
+   "handles": [
+    "best-cover-crops-for-tropical-climates-in-malaysia-chemiseed",
+    "cover-crops-west-africa-oil-palm",
+    "mucuna-bracteata-weed-suppression-vs-herbicide-cost-malaysia-oil-palm"
+   ],
+   "find": "ezas\\ fue\\ entre\\ un\\ 97\\.3\\ y\\ un\\ ",
+   "put": "ezas fue entre un 97,3 y un "
+  },
+  {
+   "id": "c42-036",
+   "locale": "es",
+   "types": [
+    "article",
+    "page"
+   ],
+   "handles": [
+    "best-cover-crops-for-tropical-climates-in-malaysia-chemiseed",
+    "cover-crops-west-africa-oil-palm",
+    "mucuna-bracteata-weed-suppression-vs-herbicide-cost-malaysia-oil-palm"
+   ],
+   "find": "\\ y\\ un\\ 99\\.9%\\ menor\\ y\\ ",
+   "put": " y un 99,9% menor y "
+  },
+  {
+   "id": "c42-037",
+   "locale": "es",
+   "types": [
+    "article",
+    "page"
+   ],
+   "handles": [
+    "best-cover-crops-for-tropical-climates-in-malaysia-chemiseed",
+    "cover-crops-west-africa-oil-palm",
+    "mucuna-bracteata-weed-suppression-vs-herbicide-cost-malaysia-oil-palm"
+   ],
+   "find": "\\ y\\ un\\ 99\\.73%\\ menor\\ qu",
+   "put": " y un 99,73% menor qu"
+  },
+  {
+   "id": "c42-038",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "suelos\\ \u00e1cidos\\ \\(pH\\ 5\\.0\\-",
+   "put": "suelos \u00e1cidos (pH 5,0-"
+  },
+  {
+   "id": "c42-039",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "\\-5\\.5\\),\\ el\\ NH\u2084\u207a",
+   "put": "-5,5), el NH\u2084\u207a"
+  },
+  {
+   "id": "c42-040",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "\\ al\\ dividir\\ entre\\ 0\\.46;\\ sume\\ cua",
+   "put": " al dividir entre 0,46; sume cua"
+  },
+  {
+   "id": "c42-041",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-replanting-soil-biology"
+   ],
+   "find": "\\ 27%,\\ un\\ 22%\\ y\\ un\\ 2\\.5%,\\ respect",
+   "put": " 27%, un 22% y un 2,5%, respect"
+  },
+  {
+   "id": "c42-042",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "pH\\ 4\\.5\\-",
+   "put": "pH 4,5-"
+  },
+  {
+   "id": "c42-043",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "\\-5\\.0:",
+   "put": "-5,0:"
+  },
+  {
+   "id": "c42-044",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "pH\\ 5\\.1\\-",
+   "put": "pH 5,1-"
+  },
+  {
+   "id": "c42-045",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "\\-5\\.5:",
+   "put": "-5,5:"
+  },
+  {
+   "id": "c42-046",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "pH\\ 5\\.6\\-",
+   "put": "pH 5,6-"
+  },
+  {
+   "id": "c42-047",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "\\-6\\.5:",
+   "put": "-6,5:"
+  },
+  {
+   "id": "c42-048",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "pH\\ 6\\.6\\-",
+   "put": "pH 6,6-"
+  },
+  {
+   "id": "c42-049",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "\\-7\\.5:",
+   "put": "-7,5:"
+  },
+  {
+   "id": "c42-050",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "\\ soluble\\ que\\ a\\ pH\\ 6\\.0\\-",
+   "put": " soluble que a pH 6,0-"
+  },
+  {
+   "id": "c42-051",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "\\-6\\.5\\)\\.\\ El\\ pota",
+   "put": "-6,5). El pota"
+  },
+  {
+   "id": "c42-052",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "\"\\ de\\ f\u00f3sforo\\ a\\ pH\\ 4\\.5\\ no\\ signif",
+   "put": "\" de f\u00f3sforo a pH 4,5 no signif"
+  },
+  {
+   "id": "c42-053",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "de\\ su\\ suelo\\ ronda\\ 5\\.0,\\ gran\\ par",
+   "put": "de su suelo ronda 5,0, gran par"
+  },
+  {
+   "id": "c42-054",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "\\ Si\\ el\\ pH\\ es\\ \\&lt;\\ 5\\.5\\ y\\ el\\ an\u00e1l",
+   "put": " Si el pH es &lt; 5,5 y el an\u00e1l"
+  },
+  {
+   "id": "c42-055",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "\\ Si\\ el\\ pH\\ es\\ \\&gt;\\ 6\\.5\\ y\\ el\\ P\\ es",
+   "put": " Si el pH es &gt; 6,5 y el P es"
+  },
+  {
+   "id": "c42-056",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "l\\ del\\ subsuelo\\ es\\ 4\\.5,\\ las\\ plan",
+   "put": "l del subsuelo es 4,5, las plan"
+  },
+  {
+   "id": "c42-057",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-replanting-soil-structure-cec-whc",
+    "paddy-iron-deficiency-humic-acid-malaysia"
+   ],
+   "find": "\\ no\\ garantizados:\\ 0\\.45%\\ de\\ S,\\ pH",
+   "put": " no garantizados: 0,45% de S, pH"
+  },
+  {
+   "id": "c42-058",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-replanting-soil-structure-cec-whc"
+   ],
+   "find": "%\\ de\\ S,\\ pH\\ 3\\.84\\)\\ contiene",
+   "put": "% de S, pH 3,84) contiene"
+  },
+  {
+   "id": "c42-059",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "paddy-iron-deficiency-humic-acid-malaysia"
+   ],
+   "find": "%\\ de\\ S,\\ pH\\ 3\\.84\\),\\ aplicad",
+   "put": "% de S, pH 3,84), aplicad"
+  },
+  {
+   "id": "c42-060",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "durian-phosphorus-root-depth-malaysia"
+   ],
+   "find": "\\ \\(por\\ ejemplo,\\ de\\ 0\\.5\\ m\\ por\\ ",
+   "put": " (por ejemplo, de 0,5 m por "
+  },
+  {
+   "id": "c42-061",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "durian-phosphorus-root-depth-malaysia"
+   ],
+   "find": "\\ m\\ por\\ 0\\.5\\ m\\)\\ en\\ el\\ ",
+   "put": " m por 0,5 m) en el "
+  },
+  {
+   "id": "c42-062",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "humic-acid-cec-light-soils-malaysia"
+   ],
+   "find": "isis\\ t\u00edpico\\ da\\ pH\\ 3\\.84\\ y\\ ",
+   "put": "isis t\u00edpico da pH 3,84 y "
+  },
+  {
+   "id": "c42-063",
+   "locale": "es",
+   "types": [
+    "article",
+    "page"
+   ],
+   "handles": [
+    "cover-crops-indonesian-oil-palm",
+    "cover-crops-indonesian-smallholders",
+    "cover-crops-kalimantan-oil-palm",
+    "cover-crops-mena",
+    "cover-crops-oil-palm-replanting-indonesia",
+    "cover-crops-sumatra-oil-palm",
+    "humic-acid-cec-light-soils-malaysia"
+   ],
+   "find": "\\ y\\ 0\\.45%\\ de\\ azufr",
+   "put": " y 0,45% de azufr"
+  },
+  {
+   "id": "c42-064",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "amino-acid-stress-recovery-drought-malaysia"
+   ],
+   "find": "\\ medidas:\\ prolina\\ 0\\.34%,\\ \u00e1cido\\ g",
+   "put": " medidas: prolina 0,34%, \u00e1cido g"
+  },
+  {
+   "id": "c42-065",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "amino-acid-stress-recovery-drought-malaysia"
+   ],
+   "find": ",\\ \u00e1cido\\ glut\u00e1mico\\ 0\\.47%,\\ glicina",
+   "put": ", \u00e1cido glut\u00e1mico 0,47%, glicina"
+  },
+  {
+   "id": "c42-066",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "amino-acid-stress-recovery-drought-malaysia"
+   ],
+   "find": "%,\\ glicina\\ 0\\.54%\\.\\ Cada\\ un",
+   "put": "%, glicina 0,54%. Cada un"
+  },
+  {
+   "id": "c42-067",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "amino-acid-stress-recovery-drought-malaysia"
+   ],
+   "find": "Prolina\\ \\(0\\.34%\\):",
+   "put": "Prolina (0,34%):"
+  },
+  {
+   "id": "c42-068",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "amino-acid-stress-recovery-drought-malaysia"
+   ],
+   "find": "\u00c1cido\\ glut\u00e1mico\\ \\(0\\.47%\\):",
+   "put": "\u00c1cido glut\u00e1mico (0,47%):"
+  },
+  {
+   "id": "c42-069",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "amino-acid-stress-recovery-drought-malaysia"
+   ],
+   "find": "Glicina\\ \\(0\\.54%\\):",
+   "put": "Glicina (0,54%):"
+  },
+  {
+   "id": "c42-070",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ],
+   "find": "ceite\\ de\\ palma\\ de\\ 1\\.69\\ t/ha\\ bajo",
+   "put": "ceite de palma de 1,69 t/ha bajo"
+  },
+  {
+   "id": "c42-071",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ],
+   "find": "\\ bajo\\ MB\\ frente\\ a\\ 0\\.92\\ t/ha\\ sin\\ ",
+   "put": " bajo MB frente a 0,92 t/ha sin "
+  },
+  {
+   "id": "c42-072",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ],
+   "find": "\\ espaciamiento\\ de\\ 1\\.5\\ m\\ en\\ un\\ e",
+   "put": " espaciamiento de 1,5 m en un e"
+  },
+  {
+   "id": "c42-073",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ],
+   "find": "en\\ Dithane\\ M\\-45\\ a\\ 0\\.10\\ g/L\\ dio\\ e",
+   "put": "en Dithane M-45 a 0,10 g/L dio e"
+  },
+  {
+   "id": "c42-074",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ],
+   "find": "88\\ \u00b1\\ 9\\.1%\\ de\\ germi",
+   "put": "88 \u00b1 9,1% de germi"
+  },
+  {
+   "id": "c42-075",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ],
+   "find": "rminaci\u00f3n\\ de\\ unos\\ 4\\.25\\ d\u00edas",
+   "put": "rminaci\u00f3n de unos 4,25 d\u00edas"
+  },
+  {
+   "id": "c42-076",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "durian-below-ph-5-acidic-soil-stem-canker-fix"
+   ],
+   "find": "proximadamente\\ pH\\ 5\\.0,\\ el\\ alumi",
+   "put": "proximadamente pH 5,0, el alumi"
+  },
+  {
+   "id": "c42-077",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "durian-below-ph-5-acidic-soil-stem-canker-fix"
+   ],
+   "find": "proximadamente\\ pH\\ 5\\.0,\\ lo\\ que\\ d",
+   "put": "proximadamente pH 5,0, lo que d"
+  },
+  {
+   "id": "c42-078",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "durian-below-ph-5-acidic-soil-stem-canker-fix"
+   ],
+   "find": "Duri\u00e1n\\ bajo\\ pH\\ 5\\.0:\\ manejo\\ d",
+   "put": "Duri\u00e1n bajo pH 5,0: manejo d"
+  },
+  {
+   "id": "c42-079",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "durian-below-ph-5-acidic-soil-stem-canker-fix"
+   ],
+   "find": "\\ por\\ debajo\\ de\\ pH\\ 5\\.0:\\ relaci\u00f3n",
+   "put": " por debajo de pH 5,0: relaci\u00f3n"
+  },
+  {
+   "id": "c42-080",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "green-manure-rice-nitrogen-hack-not-fertilizer"
+   ],
+   "find": "go\\ sin\\ tratar,\\ en\\ 1\\.3\\ a\\ ",
+   "put": "go sin tratar, en 1,3 a "
+  },
+  {
+   "id": "c42-081",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "green-manure-rice-nitrogen-hack-not-fertilizer"
+   ],
+   "find": "\\ a\\ 1\\.7\\ t/ha,\\ y\\ l",
+   "put": " a 1,7 t/ha, y l"
+  },
+  {
+   "id": "c42-082",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "millas\\ por\\ kg:\\ de\\ 60,000\\ a\\ ",
+   "put": "millas por kg: de 60\u00a0000 a "
+  },
+  {
+   "id": "c42-083",
+   "locale": "es",
+   "types": [
+    "article",
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "\\ a\\ 90,000\\ \\(Tropical",
+   "put": " a 90\u00a0000 (Tropical"
+  },
+  {
+   "id": "c42-084",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "millas\\ por\\ kg:\\ de\\ 50,000\\ a\\ ",
+   "put": "millas por kg: de 50\u00a0000 a "
+  },
+  {
+   "id": "c42-085",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "pleno\\ sol;\\ de\\ 1\\ a\\ 1\\.5\\ t\\ bajo\\ pa",
+   "put": "pleno sol; de 1 a 1,5 t bajo pa"
+  },
+  {
+   "id": "c42-086",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "millas\\ por\\ kg:\\ de\\ 20,000\\ a\\ ",
+   "put": "millas por kg: de 20\u00a0000 a "
+  },
+  {
+   "id": "c42-087",
+   "locale": "es",
+   "types": [
+    "article",
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "\\ a\\ 50,000\\ \\(Tropical",
+   "put": " a 50\u00a0000 (Tropical"
+  },
+  {
+   "id": "c42-088",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "a\\ aproximadamente\\ 1\\.8\\ veces\\ m\u00e1s",
+   "put": "a aproximadamente 1,8 veces m\u00e1s"
+  },
+  {
+   "id": "c42-089",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "\\ espaciamiento\\ de\\ 1\\.5\\ m\\ \\(Sameda",
+   "put": " espaciamiento de 1,5 m (Sameda"
+  },
+  {
+   "id": "c42-090",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "De\\ 60,000\\ a\\ ",
+   "put": "De 60\u00a0000 a "
+  },
+  {
+   "id": "c42-091",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "De\\ 50,000\\ a\\ ",
+   "put": "De 50\u00a0000 a "
+  },
+  {
+   "id": "c42-092",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-malaysian-plantations"
+   ],
+   "find": "De\\ 20,000\\ a\\ ",
+   "put": "De 20\u00a0000 a "
+  },
+  {
+   "id": "c42-093",
+   "locale": "es",
+   "types": [
+    "article",
+    "page"
+   ],
+   "handles": [
+    "evidence-hub",
+    "soil-health-foundations-cover-crops-malaysian-plantations"
+   ],
+   "find": "bertura\\ fue\\ entre\\ 97\\.3\\ y\\ ",
+   "put": "bertura fue entre 97,3 y "
+  },
+  {
+   "id": "c42-094",
+   "locale": "es",
+   "types": [
+    "article",
+    "page"
+   ],
+   "handles": [
+    "evidence-hub",
+    "soil-health-foundations-cover-crops-malaysian-plantations"
+   ],
+   "find": "\\ y\\ 99\\.9%\\ menor,\\ y",
+   "put": " y 99,9% menor, y"
+  },
+  {
+   "id": "c42-095",
+   "locale": "es",
+   "types": [
+    "article",
+    "page",
+    "product"
+   ],
+   "handles": [
+    "cover-crops-central-america-oil-palm",
+    "cover-crops-colombia-oil-palm",
+    "cover-crops-nigeria-oil-palm",
+    "cover-crops-weed-suppression-tropical-plantations",
+    "evidence-hub",
+    "how-to-choose-cover-crops-malaysian-estate",
+    "mucuna-bracteata-mb",
+    "soil-health-foundations-cover-crops-malaysian-plantations"
+   ],
+   "find": "\\ de\\ malezas\\ entre\\ 94\\.77\\ y\\ ",
+   "put": " de malezas entre 94,77 y "
+  },
+  {
+   "id": "c42-096",
+   "locale": "es",
+   "types": [
+    "article",
+    "page"
+   ],
+   "handles": [
+    "evidence-hub",
+    "soil-health-foundations-cover-crops-malaysian-plantations"
+   ],
+   "find": "\\ y\\ 99\\.73%\\ menor,\\ q",
+   "put": " y 99,73% menor, q"
+  },
+  {
+   "id": "c42-097",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-choose-cover-crops-malaysian-estate"
+   ],
+   "find": "\\(espaciamiento\\ de\\ 1\\.5\\ m\\)\\ alcanz",
+   "put": "(espaciamiento de 1,5 m) alcanz"
+  },
+  {
+   "id": "c42-098",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-choose-cover-crops-malaysian-estate"
+   ],
+   "find": "las\\ malezas\\ entre\\ 97\\.3\\ y\\ ",
+   "put": "las malezas entre 97,3 y "
+  },
+  {
+   "id": "c42-099",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-choose-cover-crops-malaysian-estate"
+   ],
+   "find": "\\ y\\ 99\\.9%\\ y\\ la\\ den",
+   "put": " y 99,9% y la den"
+  },
+  {
+   "id": "c42-100",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-choose-cover-crops-malaysian-estate"
+   ],
+   "find": "\\ y\\ 99\\.73%\\ en\\ compa",
+   "put": " y 99,73% en compa"
+  },
+  {
+   "id": "c42-101",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-choose-cover-crops-malaysian-estate"
+   ],
+   "find": "con\\ un\\ pH\\(H2O\\)\\ de\\ 4\\.5\\ a\\ 5,\\ y\\ qu",
+   "put": "con un pH(H2O) de 4,5 a 5, y qu"
+  },
+  {
+   "id": "c42-102",
+   "locale": "es",
+   "types": [
+    "article",
+    "product"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cm",
+    "centrosema-pubescens-cp",
+    "mucuna-bracteata-mb",
+    "pueraria-javanica-pj",
+    "seed-activator",
+    "tspks-2-oil-palm-replanting-malaysia-grant"
+   ],
+   "find": "RM14,000\\ por\\ hect\u00e1",
+   "put": "RM14\u00a0000 por hect\u00e1"
+  },
+  {
+   "id": "c42-103",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "tspks-2-oil-palm-replanting-malaysia-grant"
+   ],
+   "find": "\\ Malasia\\ ofrece\\ RM14,000\\ por\\ hect\u00e1",
+   "put": " Malasia ofrece RM14\u00a0000 por hect\u00e1"
+  },
+  {
+   "id": "c42-104",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "tspks-2-oil-palm-replanting-malaysia-grant"
+   ],
+   "find": "ia\\ Peninsular\\ y\\ RM18,000\\ por\\ hect\u00e1",
+   "put": "ia Peninsular y RM18\u00a0000 por hect\u00e1"
+  },
+  {
+   "id": "c42-105",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "tspks-2-oil-palm-replanting-malaysia-grant"
+   ],
+   "find": "l\\ incentivo\\ es\\ de\\ 6\\.5\\ hect\u00e1reas",
+   "put": "l incentivo es de 6,5 hect\u00e1reas"
+  },
+  {
+   "id": "c42-106",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "tspks-2-oil-palm-replanting-malaysia-grant"
+   ],
+   "find": "2\\.0\\ de\\ Malasia:\\ RM14,000\\ por\\ hect\u00e1",
+   "put": "2.0 de Malasia: RM14\u00a0000 por hect\u00e1"
+  },
+  {
+   "id": "c42-107",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "tspks-2-oil-palm-replanting-malaysia-grant"
+   ],
+   "find": "SPKS\\ 2\\.0\\ ofrece\\ RM14,000\\ por\\ hect\u00e1",
+   "put": "SPKS 2.0 ofrece RM14\u00a0000 por hect\u00e1"
+  },
+  {
+   "id": "c42-108",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mspo-ghg-reporting-fertiliser-programme-malaysia"
+   ],
+   "find": "e\\ certificadas\\ de\\ 40\\.46\\ hect\u00e1reas",
+   "put": "e certificadas de 40,46 hect\u00e1reas"
+  },
+  {
+   "id": "c42-109",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rspo-ish-2024-standard-changes-smallholder-guide"
+   ],
+   "find": "nforma\\ que\\ m\u00e1s\\ de\\ 40,000\\ peque\u00f1os\\ ",
+   "put": "nforma que m\u00e1s de 40\u00a0000 peque\u00f1os "
+  },
+  {
+   "id": "c42-110",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "liming-acid-soils-tropical-malaysia-guide"
+   ],
+   "find": "con\\ pH\\ inferior\\ a\\ 5\\.5\\ no\\ hace\\ d",
+   "put": "con pH inferior a 5,5 no hace d"
+  },
+  {
+   "id": "c42-111",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "liming-acid-soils-tropical-malaysia-guide"
+   ],
+   "find": "a\\ un\\ suelo\\ con\\ pH\\ 6\\.0\\ aporta\\ m\u00e1",
+   "put": "a un suelo con pH 6,0 aporta m\u00e1"
+  },
+  {
+   "id": "c42-112",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "liming-acid-soils-tropical-malaysia-guide"
+   ],
+   "find": "a\\ un\\ suelo\\ con\\ pH\\ 4\\.8\\.",
+   "put": "a un suelo con pH 4,8."
+  },
+  {
+   "id": "c42-113",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "liming-acid-soils-tropical-malaysia-guide"
+   ],
+   "find": "\\ por\\ debajo\\ de\\ pH\\ 5\\.5",
+   "put": " por debajo de pH 5,5"
+  },
+  {
+   "id": "c42-114",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "liming-acid-soils-tropical-malaysia-guide"
+   ],
+   "find": "Por\\ debajo\\ de\\ pH\\ 5\\.5,\\ el\\ alumi",
+   "put": "Por debajo de pH 5,5, el alumi"
+  },
+  {
+   "id": "c42-115",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "liming-acid-soils-tropical-malaysia-guide"
+   ],
+   "find": "\\ por\\ debajo\\ de\\ pH\\ 5\\.5\\.\\ Con\\ un\\ p",
+   "put": " por debajo de pH 5,5. Con un p"
+  },
+  {
+   "id": "c42-116",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "liming-acid-soils-tropical-malaysia-guide"
+   ],
+   "find": "a\\ un\\ suelo\\ con\\ pH\\ 4\\.8,\\ una\\ gran",
+   "put": "a un suelo con pH 4,8, una gran"
+  },
+  {
+   "id": "c42-117",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "liming-acid-soils-tropical-malaysia-guide"
+   ],
+   "find": "ube\\ por\\ encima\\ de\\ 5\\.5,\\ el\\ alumi",
+   "put": "ube por encima de 5,5, el alumi"
+  },
+  {
+   "id": "c42-118",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "liming-acid-soils-tropical-malaysia-guide"
+   ],
+   "find": "suele\\ estar\\ entre\\ 3\\.5\\ y\\ ",
+   "put": "suele estar entre 3,5 y "
+  },
+  {
+   "id": "c42-119",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "liming-acid-soils-tropical-malaysia-guide"
+   ],
+   "find": "\\ y\\ 4\\.5\\.\\ Encalar\\ ",
+   "put": " y 4,5. Encalar "
+  },
+  {
+   "id": "c42-120",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "liming-acid-soils-tropical-malaysia-guide"
+   ],
+   "find": "\\ suelo\\ inferior\\ a\\ 5\\.5\\ bloquea\\ n",
+   "put": " suelo inferior a 5,5 bloquea n"
+  },
+  {
+   "id": "c42-121",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "liming-acid-soils-tropical-malaysia-guide"
+   ],
+   "find": "\\ por\\ debajo\\ de\\ pH\\ 5\\.5,\\ c\u00f3mo\\ se\\ ",
+   "put": " por debajo de pH 5,5, c\u00f3mo se "
+  },
+  {
+   "id": "c42-122",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soil-organic-carbon-sequestration-oil-palm-malaysia"
+   ],
+   "find": "\\ de\\ alrededor\\ del\\ 1\\.6\\ al\\ 2%,\\ y\\ ",
+   "put": " de alrededor del 1,6 al 2%, y "
+  },
+  {
+   "id": "c42-123",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soil-organic-carbon-sequestration-oil-palm-malaysia"
+   ],
+   "find": "nico\\ del\\ suelo\\ un\\ 0\\.4\\ por\\ cient",
+   "put": "nico del suelo un 0,4 por cient"
+  },
+  {
+   "id": "c42-124",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soil-organic-carbon-sequestration-oil-palm-malaysia"
+   ],
+   "find": "on\\ un\\ promedio\\ de\\ 1\\.8\\ por\\ cient",
+   "put": "on un promedio de 1,8 por cient"
+  },
+  {
+   "id": "c42-125",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soil-organic-carbon-sequestration-oil-palm-malaysia"
+   ],
+   "find": "llegar\\ a\\ cerca\\ de\\ 1\\.807\\ por\\ cient",
+   "put": "llegar a cerca de 1,807 por cient"
+  },
+  {
+   "id": "c42-126",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soil-organic-carbon-sequestration-oil-palm-malaysia"
+   ],
+   "find": "ento\\ relativo\\ del\\ 0\\.4\\ por\\ cient",
+   "put": "ento relativo del 0,4 por cient"
+  },
+  {
+   "id": "c42-127",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "phosphorus-fixation-acid-soils-malaysia-ultisols-management"
+   ],
+   "find": "del\\ suelo\\ baja\\ de\\ 5\\.5,\\ aumenta\\ ",
+   "put": "del suelo baja de 5,5, aumenta "
+  },
+  {
+   "id": "c42-128",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "phosphorus-fixation-acid-soils-malaysia-ultisols-management"
+   ],
+   "find": "Malasia\\ con\\ pH\\ de\\ 4\\.0\\ a\\ ",
+   "put": "Malasia con pH de 4,0 a "
+  },
+  {
+   "id": "c42-129",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "phosphorus-fixation-acid-soils-malaysia-ultisols-management"
+   ],
+   "find": "\\ a\\ 5\\.0,\\ esta\\ fij",
+   "put": " a 5,0, esta fij"
+  },
+  {
+   "id": "c42-130",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "phosphorus-fixation-acid-soils-malaysia-ultisols-management"
+   ],
+   "find": "ele\\ oscilar\\ entre\\ 4\\.0\\ y\\ ",
+   "put": "ele oscilar entre 4,0 y "
+  },
+  {
+   "id": "c42-131",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "phosphorus-fixation-acid-soils-malaysia-ultisols-management"
+   ],
+   "find": "\\ y\\ 5\\.0\\.\\ Ambos\\ \u00f3r",
+   "put": " y 5,0. Ambos \u00f3r"
+  },
+  {
+   "id": "c42-132",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "phosphorus-fixation-acid-soils-malaysia-ultisols-management"
+   ],
+   "find": "les\\.\\ Con\\ un\\ pH\\ de\\ 6\\.0\\ a\\ ",
+   "put": "les. Con un pH de 6,0 a "
+  },
+  {
+   "id": "c42-133",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "phosphorus-fixation-acid-soils-malaysia-ultisols-management"
+   ],
+   "find": "\\ a\\ 6\\.5,\\ la\\ solub",
+   "put": " a 6,5, la solub"
+  },
+  {
+   "id": "c42-134",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "water-hyacinth-green-manure-soil-amendment-malaysia-hyacinth-plus"
+   ],
+   "find": "el\\ suelo\\ hasta\\ en\\ 0\\.69\\ unidades,",
+   "put": "el suelo hasta en 0,69 unidades,"
+  },
+  {
+   "id": "c42-135",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "water-hyacinth-green-manure-soil-amendment-malaysia-hyacinth-plus"
+   ],
+   "find": "rente\\ hasta\\ en\\ un\\ 10\\.3\\ por\\ cient",
+   "put": "rente hasta en un 10,3 por cient"
+  },
+  {
+   "id": "c42-136",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "water-hyacinth-green-manure-soil-amendment-malaysia-hyacinth-plus"
+   ],
+   "find": "iable\\ hasta\\ en\\ un\\ 24\\.3,\\ ",
+   "put": "iable hasta en un 24,3, "
+  },
+  {
+   "id": "c42-137",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "water-hyacinth-green-manure-soil-amendment-malaysia-hyacinth-plus"
+   ],
+   "find": ",\\ 28\\.6,\\ ",
+   "put": ", 28,6, "
+  },
+  {
+   "id": "c42-138",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "water-hyacinth-green-manure-soil-amendment-malaysia-hyacinth-plus"
+   ],
+   "find": ",\\ 80\\.2,\\ ",
+   "put": ", 80,2, "
+  },
+  {
+   "id": "c42-139",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "water-hyacinth-green-manure-soil-amendment-malaysia-hyacinth-plus"
+   ],
+   "find": ",\\ 26\\.2\\ y\\ ",
+   "put": ", 26,2 y "
+  },
+  {
+   "id": "c42-140",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "water-hyacinth-green-manure-soil-amendment-malaysia-hyacinth-plus"
+   ],
+   "find": "\\ y\\ 112\\.7\\ por\\ cient",
+   "put": " y 112,7 por cient"
+  },
+  {
+   "id": "c42-141",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ],
+   "find": "e\\ aproximadamente\\ 4\\.5\\ a\\ ",
+   "put": "e aproximadamente 4,5 a "
+  },
+  {
+   "id": "c42-142",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ],
+   "find": "\\ a\\ 8\\.0,\\ pero\\ la\\ ",
+   "put": " a 8,0, pero la "
+  },
+  {
+   "id": "c42-143",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ],
+   "find": "ptimo\\ es\\ un\\ pH\\ de\\ 5\\.5\\ a\\ ",
+   "put": "ptimo es un pH de 5,5 a "
+  },
+  {
+   "id": "c42-144",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ],
+   "find": "\\ a\\ 6\\.0\\ \\(PROSEA\\)\\.",
+   "put": " a 6,0 (PROSEA)."
+  },
+  {
+   "id": "c42-145",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ],
+   "find": "io\\ de\\ urea\\):\\ a\\ RM\\ 1,600\\ por\\ tonel",
+   "put": "io de urea): a RM 1600 por tonel"
+  },
+  {
+   "id": "c42-146",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia"
+   ],
+   "find": "aturales\\ de\\ pH\\ de\\ 4\\.0\\ a\\ ",
+   "put": "aturales de pH de 4,0 a "
+  },
+  {
+   "id": "c42-147",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia"
+   ],
+   "find": "\\ a\\ 5\\.5\\.\\ La\\ mayor",
+   "put": " a 5,5. La mayor"
+  },
+  {
+   "id": "c42-148",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia"
+   ],
+   "find": "das\\ para\\ un\\ pH\\ de\\ 6\\.0\\ a\\ ",
+   "put": "das para un pH de 6,0 a "
+  },
+  {
+   "id": "c42-149",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia"
+   ],
+   "find": "\\ a\\ 7\\.5\\.\\ Con\\ un\\ p",
+   "put": " a 7,5. Con un p"
+  },
+  {
+   "id": "c42-150",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia"
+   ],
+   "find": "\\.\\ Con\\ un\\ pH\\ de\\ 4\\.0\\ a\\ ",
+   "put": ". Con un pH de 4,0 a "
+  },
+  {
+   "id": "c42-151",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia"
+   ],
+   "find": "\\ a\\ 5\\.0,\\ varios\\ m",
+   "put": " a 5,0, varios m"
+  },
+  {
+   "id": "c42-152",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia"
+   ],
+   "find": "ebajo\\ de\\ un\\ pH\\ de\\ 5\\.0\\ en\\ presen",
+   "put": "ebajo de un pH de 5,0 en presen"
+  },
+  {
+   "id": "c42-153",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia"
+   ],
+   "find": "en\\ un\\ suelo\\ de\\ pH\\ 4\\.2\\ producir\u00e1",
+   "put": "en un suelo de pH 4,2 producir\u00e1"
+  },
+  {
+   "id": "c42-154",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia"
+   ],
+   "find": "en\\ un\\ suelo\\ de\\ pH\\ 5\\.5\\ a\\ ",
+   "put": "en un suelo de pH 5,5 a "
+  },
+  {
+   "id": "c42-155",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia"
+   ],
+   "find": "\\ a\\ 6\\.0\\.\\ Por\\ lo\\ t",
+   "put": " a 6,0. Por lo t"
+  },
+  {
+   "id": "c42-156",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia"
+   ],
+   "find": "ebajo\\ de\\ un\\ pH\\ de\\ 5\\.0\\.",
+   "put": "ebajo de un pH de 5,0."
+  },
+  {
+   "id": "c42-157",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia"
+   ],
+   "find": "os\\ \\(pH\\ inferior\\ a\\ 5\\.0\\),\\ el\\ enca",
+   "put": "os (pH inferior a 5,0), el enca"
+  },
+  {
+   "id": "c42-158",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia"
+   ],
+   "find": "elo\\ por\\ encima\\ de\\ 5\\.5\\ es\\ la\\ int",
+   "put": "elo por encima de 5,5 es la int"
+  },
+  {
+   "id": "c42-159",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "ganoderma-basal-stem-rot-oil-palm-malaysia-biological-control-soil"
+   ],
+   "find": "\\ silicio\\ \\(SiO2\\)\\ a\\ 1,200\\ mg/L\\ fue\\ ",
+   "put": " silicio (SiO2) a 1200 mg/L fue "
+  },
+  {
+   "id": "c42-160",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "liming-acid-soils-dolomite-oil-palm-malaysia-ph-calcium-magnesium"
+   ],
+   "find": "bajo\\ del\\ rango\\ de\\ 5\\.5\\ a\\ ",
+   "put": "bajo del rango de 5,5 a "
+  },
+  {
+   "id": "c42-161",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "liming-acid-soils-dolomite-oil-palm-malaysia-ph-calcium-magnesium"
+   ],
+   "find": "\\ a\\ 6\\.5\\ que\\ suele",
+   "put": " a 6,5 que suele"
+  },
+  {
+   "id": "c42-162",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soil-erosion-sloping-oil-palm-malaysia-cover-crop-runoff-management"
+   ],
+   "find": "es\\ reporta\\ de\\ 1\\ a\\ 1\\.5\\ t\\ MS/ha\\ a",
+   "put": "es reporta de 1 a 1,5 t MS/ha a"
+  },
+  {
+   "id": "c42-163",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-weed-suppression-vs-herbicide-cost-malaysia-oil-palm"
+   ],
+   "find": "\\ pl\u00e1ntulas/ha\\ con\\ 1\\.5\\ m\\ de\\ dist",
+   "put": " pl\u00e1ntulas/ha con 1,5 m de dist"
+  },
+  {
+   "id": "c42-164",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-weed-suppression-vs-herbicide-cost-malaysia-oil-palm"
+   ],
+   "find": "\\ malezas\\ entre\\ un\\ 97\\.3\\ y\\ un\\ ",
+   "put": " malezas entre un 97,3 y un "
+  },
+  {
+   "id": "c42-165",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-weed-suppression-vs-herbicide-cost-malaysia-oil-palm"
+   ],
+   "find": "\\ y\\ un\\ 99\\.9%\\ menor\\ co",
+   "put": " y un 99,9% menor co"
+  },
+  {
+   "id": "c42-166",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-immature-oil-palm-establishment-strategy-malaysia-replanting"
+   ],
+   "find": "680\\ pl\u00e1ntulas/ha\\ \\(1\\.5\\ m\\ de\\ dist",
+   "put": "680 pl\u00e1ntulas/ha (1,5 m de dist"
+  },
+  {
+   "id": "c42-167",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison-malaysia-oil-palm"
+   ],
+   "find": "las\\ por\\ hect\u00e1rea\\ \\(1\\.5\\ m\\ de\\ dist",
+   "put": "las por hect\u00e1rea (1,5 m de dist"
+  },
+  {
+   "id": "c42-168",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-shade-tolerant-cover-crop-malaysia-oil-palm-canopy"
+   ],
+   "find": "Forages\\ indica\\ de\\ 20,000\\ a\\ ",
+   "put": "Forages indica de 20\u00a0000 a "
+  },
+  {
+   "id": "c42-169",
+   "locale": "es",
+   "types": [
+    "article",
+    "product"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cc",
+    "calopogonium-caeruleum-shade-tolerant-cover-crop-malaysia-oil-palm-canopy"
+   ],
+   "find": "\\ a\\ 50,000\\ semillas\\ ",
+   "put": " a 50\u00a0000 semillas "
+  },
+  {
+   "id": "c42-170",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-shade-tolerant-cover-crop-malaysia-oil-palm-canopy"
+   ],
+   "find": "ntos\\ de\\ CC\\ de\\ 1\\ a\\ 1\\.5\\ t\\ MS/ha/a",
+   "put": "ntos de CC de 1 a 1,5 t MS/ha/a"
+  },
+  {
+   "id": "c42-171",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ],
+   "find": "es\\ reporta\\ de\\ 1\\ a\\ 1\\.5\\ t\\ de\\ mate",
+   "put": "es reporta de 1 a 1,5 t de mate"
+  },
+  {
+   "id": "c42-172",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "potassium-deficiency-oil-palm-smallholder"
+   ],
+   "find": "\\ \\(pH\\ 3\\.84\\)\\ puede\\ ap",
+   "put": " (pH 3,84) puede ap"
+  },
+  {
+   "id": "c42-173",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-vs-mucunoides"
+   ],
+   "find": "av\u00eda\\ rinde\\ de\\ 1\\ a\\ 1\\.5\\ toneladas",
+   "put": "av\u00eda rinde de 1 a 1,5 toneladas"
+  },
+  {
+   "id": "c42-174",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-vs-mucunoides"
+   ],
+   "find": "\\~1\\ a\\ 1\\.5\\ t/ha\\ con\\ ",
+   "put": "~1 a 1,5 t/ha con "
+  },
+  {
+   "id": "c42-175",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "humic-acid-tropical-acid-soils-meta-analysis"
+   ],
+   "find": "H\\ del\\ producto\\ de\\ 3\\.84\\ tal\\ como\\ ",
+   "put": "H del producto de 3,84 tal como "
+  },
+  {
+   "id": "c42-176",
+   "locale": "es",
+   "types": [
+    "article",
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+    "cover-crop-seed-mix-design-oil-palm"
+   ],
+   "find": "\\ alrededor\\ de\\ 1\\ a\\ 1\\.5\\ toneladas",
+   "put": " alrededor de 1 a 1,5 toneladas"
+  },
+  {
+   "id": "c42-177",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oryctes-rhinoceros-lure-management"
+   ],
+   "find": "negras\\ capturaron\\ 1\\.5\\ veces\\ m\u00e1s",
+   "put": "negras capturaron 1,5 veces m\u00e1s"
+  },
+  {
+   "id": "c42-178",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-green-manure-before-rice-rotation"
+   ],
+   "find": "z\\ siguiente\\ en\\ un\\ 15\\.7\\ por\\ cient",
+   "put": "z siguiente en un 15,7 por cient"
+  },
+  {
+   "id": "c42-179",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-green-manure-before-rice-rotation"
+   ],
+   "find": "ancia\\ mediana\\ del\\ 8\\.8\\ por\\ cient",
+   "put": "ancia mediana del 8,8 por cient"
+  },
+  {
+   "id": "c42-180",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-green-manure-before-rice-rotation"
+   ],
+   "find": "\\ por\\ ciento,\\ en\\ 1,483\\ comparaci",
+   "put": " por ciento, en 1483 comparaci"
+  },
+  {
+   "id": "c42-181",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-green-manure-before-rice-rotation"
+   ],
+   "find": "La\\ cifra\\ del\\ 15\\.7\\ por\\ cient",
+   "put": "La cifra del 15,7 por cient"
+  },
+  {
+   "id": "c42-182",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-green-manure-before-rice-rotation"
+   ],
+   "find": "a\\ mediana\\ fue\\ del\\ 8\\.8\\ por\\ cient",
+   "put": "a mediana fue del 8,8 por cient"
+  },
+  {
+   "id": "c42-183",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-green-manure-before-rice-rotation"
+   ],
+   "find": "cto\\ al\\ testigo\\ en\\ 1\\.3\\ a\\ ",
+   "put": "cto al testigo en 1,3 a "
+  },
+  {
+   "id": "c42-184",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-green-manure-before-rice-rotation"
+   ],
+   "find": "\\ a\\ 1\\.7\\ t\\ por\\ hec",
+   "put": " a 1,7 t por hec"
+  },
+  {
+   "id": "c42-185",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-green-manure-before-rice-rotation"
+   ],
+   "find": "e\\ rendimiento\\ del\\ 15\\.7\\ por\\ cient",
+   "put": "e rendimiento del 15,7 por cient"
+  },
+  {
+   "id": "c42-186",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-green-manure-before-rice-rotation"
+   ],
+   "find": "\\\nNo\\.\\ El\\ 15\\.7\\ por\\ cient",
+   "put": "\nNo. El 15,7 por cient"
+  },
+  {
+   "id": "c42-187",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-green-manure-before-rice-rotation"
+   ],
+   "find": "es\\ el\\ promedio\\ de\\ 1,483\\ comparaci",
+   "put": "es el promedio de 1483 comparaci"
+  },
+  {
+   "id": "c42-188",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "legume-green-manure-before-rice-rotation"
+   ],
+   "find": "edio\\ \\(mediana\\ del\\ 8\\.8\\ por\\ cient",
+   "put": "edio (mediana del 8,8 por cient"
+  },
+  {
+   "id": "c42-189",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-cover-crop-pairing-malaysia"
+   ],
+   "find": "mico\\ con\\ un\\ pH\\ de\\ 3\\.84\\ \\(valor\\ t\u00ed",
+   "put": "mico con un pH de 3,84 (valor t\u00ed"
+  },
+  {
+   "id": "c42-190",
+   "locale": "es",
+   "types": [
+    "collection"
+   ],
+   "handles": [
+    "soil-conditioners"
+   ],
+   "find": "aterial\\ \u00e1cido\\ \\(pH\\ 3\\.84\\)\\ y\\ no\\ reg",
+   "put": "aterial \u00e1cido (pH 3,84) y no reg"
+  },
+  {
+   "id": "c42-191",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact-us",
+    "distributor-application"
+   ],
+   "find": "500\\ a\\ 2,000\\ ha",
+   "put": "500 a 2000 ha"
+  },
+  {
+   "id": "c42-192",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-application"
+   ],
+   "find": "2,000\\ a\\ ",
+   "put": "2000 a "
+  },
+  {
+   "id": "c42-193",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-application"
+   ],
+   "find": "\\ a\\ 10,000\\ ha",
+   "put": " a 10\u00a0000 ha"
+  },
+  {
+   "id": "c42-194",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-application"
+   ],
+   "find": "10,000\\ a\\ ",
+   "put": "10\u00a0000 a "
+  },
+  {
+   "id": "c42-195",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-application"
+   ],
+   "find": "\\ a\\ 50,000\\ ha",
+   "put": " a 50\u00a0000 ha"
+  },
+  {
+   "id": "c42-196",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-application"
+   ],
+   "find": "M\u00e1s\\ de\\ 50,000\\ ha",
+   "put": "M\u00e1s de 50\u00a0000 ha"
+  },
+  {
+   "id": "c42-197",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "document-center",
+    "knowledge-hub"
+   ],
+   "find": "ampo\\.\\ 40\\ p\u00e1ginas,\\ 12\\.6\\ MB,\\ sin\\ n",
+   "put": "ampo. 40 p\u00e1ginas, 12,6 MB, sin n"
+  },
+  {
+   "id": "c42-198",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "e-catalogue"
+   ],
+   "find": "PDF,\\ 40\\ p\u00e1ginas,\\ 12\\.6\\ MB\\.\\ Versi",
+   "put": "PDF, 40 p\u00e1ginas, 12,6 MB. Versi"
+  },
+  {
+   "id": "c42-199",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ],
+   "find": "ielo\\ abierto;\\ 1\\ a\\ 1\\.5\\ bajo\\ palm",
+   "put": "ielo abierto; 1 a 1,5 bajo palm"
+  },
+  {
+   "id": "c42-200",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-pj-cm-cp-mb"
+   ],
+   "find": "elo\\ abierto\\ y\\ 1\\ a\\ 1\\.5\\ t\\ bajo\\ pa",
+   "put": "elo abierto y 1 a 1,5 t bajo pa"
+  },
+  {
+   "id": "c42-201",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-tropical-plantations-guide"
+   ],
+   "find": "de\\ semillas\\ es\\ de\\ 60,000\\ a\\ ",
+   "put": "de semillas es de 60\u00a0000 a "
+  },
+  {
+   "id": "c42-202",
+   "locale": "es",
+   "types": [
+    "page",
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj",
+    "pueraria-javanica-tropical-plantations-guide"
+   ],
+   "find": "\\ a\\ 90,000\\ semillas\\ ",
+   "put": " a 90\u00a0000 semillas "
+  },
+  {
+   "id": "c42-203",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "\\ a\\ pleno\\ sol;\\ 1\\ a\\ 1\\.5\\ bajo\\ palm",
+   "put": " a pleno sol; 1 a 1,5 bajo palm"
+  },
+  {
+   "id": "c42-204",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-africa",
+    "cover-crops-sri-lanka",
+    "cover-crops-sumatra-oil-palm",
+    "cover-crops-taiwan",
+    "cover-crops-thailand",
+    "cover-crops-vietnam",
+    "evidence-hub",
+    "government-cover-crop-supply-indonesia",
+    "government-cover-crop-supply-malaysia",
+    "green-manure-guide",
+    "how-to-order-from-indonesia",
+    "llms-txt",
+    "mucuna-bracteata-cover-crop-guide",
+    "mucuna-bracteata-vs-pueraria-javanica"
+   ],
+   "find": "\\ espaciamiento\\ de\\ 1\\.5\\ m\\ en\\ suel",
+   "put": " espaciamiento de 1,5 m en suel"
+  },
+  {
+   "id": "c42-205",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "la\\ escorrent\u00eda\\ de\\ 30\\.8%\\ a\\ ",
+   "put": "la escorrent\u00eda de 30,8% a "
+  },
+  {
+   "id": "c42-206",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "%\\ a\\ 17\\.9%,\\ y\\ a\\ ",
+   "put": "% a 17,9%, y a "
+  },
+  {
+   "id": "c42-207",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "%,\\ y\\ a\\ 10\\.7%\\ con\\ fosa",
+   "put": "%, y a 10,7% con fosa"
+  },
+  {
+   "id": "c42-208",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "ficativas\\ \\(p\\ \\&lt;\\ 0\\.01\\)\\.",
+   "put": "ficativas (p &lt; 0,01)."
+  },
+  {
+   "id": "c42-209",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "become-a-distributor"
+   ],
+   "find": "riba\\.\\ 40\\ p\u00e1ginas,\\ 12\\.6\\ MB,\\ desca",
+   "put": "riba. 40 p\u00e1ginas, 12,6 MB, desca"
+  },
+  {
+   "id": "c42-210",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "s\\ t\u00edpico,\\ azufre:\\ 0\\.45%\\ tal\\ como",
+   "put": "s t\u00edpico, azufre: 0,45% tal como"
+  },
+  {
+   "id": "c42-211",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "\\ de\\ la\\ muestra\\ de\\ 25\\.81%;\\ ",
+   "put": " de la muestra de 25,81%; "
+  },
+  {
+   "id": "c42-212",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "%;\\ 0\\.61%\\ en\\ base\\ ",
+   "put": "%; 0,61% en base "
+  },
+  {
+   "id": "c42-213",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "lisis\\ t\u00edpico,\\ pH:\\ 3\\.84\\\n\\-\\ An\u00e1lisi",
+   "put": "lisis t\u00edpico, pH: 3,84\n- An\u00e1lisi"
+  },
+  {
+   "id": "c42-214",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "o,\\ \u00e1cido\\ f\u00falvico:\\ 22\\.01%\\ \\(certifi",
+   "put": "o, \u00e1cido f\u00falvico: 22,01% (certifi"
+  },
+  {
+   "id": "c42-215",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "e\\ aproximadamente\\ 1,400\\ mm\\ de\\ alt",
+   "put": "e aproximadamente 1400 mm de alt"
+  },
+  {
+   "id": "c42-216",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ],
+   "find": "milla\\ por\\ cuenca\\ \\(1\\.8\\ m\\ de\\ radi",
+   "put": "milla por cuenca (1,8 m de radi"
+  },
+  {
+   "id": "c42-217",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ],
+   "find": "de\\ radio\\)\\ produjo\\ 28\\.45\\ kg\\ de\\ bio",
+   "put": "de radio) produjo 28,45 kg de bio"
+  },
+  {
+   "id": "c42-218",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ],
+   "find": "\\ biomasa\\ fresca\\ y\\ 196\\.2\\ g\\ de\\ N\\ en",
+   "put": " biomasa fresca y 196,2 g de N en"
+  },
+  {
+   "id": "c42-219",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "rhinoceros-beetle-pheromone-trap-rb-lure"
+   ],
+   "find": "litros\\ colgadas\\ a\\ 1\\.5\\ m\\ sobre\\ e",
+   "put": "litros colgadas a 1,5 m sobre e"
+  },
+  {
+   "id": "c42-220",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "rhinoceros-beetle-pheromone-trap-rb-lure"
+   ],
+   "find": "alma\\ de\\ aceite\\ de\\ 4,000\\ hect\u00e1reas",
+   "put": "alma de aceite de 4000 hect\u00e1reas"
+  },
+  {
+   "id": "c42-221",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "rhinoceros-beetle-pheromone-trap-rb-lure"
+   ],
+   "find": "a\u00edda\\ del\\ da\u00f1o\\ del\\ 3\\.8%\\ en\\ 2001\\ ",
+   "put": "a\u00edda del da\u00f1o del 3,8% en 2001 "
+  },
+  {
+   "id": "c42-222",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "rhinoceros-beetle-pheromone-trap-rb-lure"
+   ],
+   "find": "%\\ en\\ 2001\\ al\\ 0\\.5%\\ en\\ 2002\\ ",
+   "put": "% en 2001 al 0,5% en 2002 "
+  },
+  {
+   "id": "c42-223",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "rhinoceros-beetle-pheromone-trap-rb-lure"
+   ],
+   "find": "%\\ en\\ 2002\\ y\\ al\\ 0\\.2%\\ en\\ 2003;",
+   "put": "% en 2002 y al 0,2% en 2003;"
+  },
+  {
+   "id": "c42-224",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "rhinoceros-beetle-pheromone-trap-rb-lure"
+   ],
+   "find": "rampas\\ capturaron\\ 3,369\\ escarabaj",
+   "put": "rampas capturaron 3369 escarabaj"
+  },
+  {
+   "id": "c42-225",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "rhinoceros-beetle-pheromone-trap-rb-lure"
+   ],
+   "find": "y\\ el\\ da\u00f1o\\ fue\\ del\\ 0\\.0%\\.",
+   "put": "y el da\u00f1o fue del 0,0%."
+  },
+  {
+   "id": "c42-226",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "rhinoceros-beetle-pheromone-trap-rb-lure"
+   ],
+   "find": "\\ el\\ da\u00f1o\\ cay\u00f3\\ del\\ 3\\.8%\\ a\\ cero\\ e",
+   "put": " el da\u00f1o cay\u00f3 del 3,8% a cero e"
+  },
+  {
+   "id": "c42-227",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-west-africa-oil-palm",
+    "government-b2g-cover-crop-supply"
+   ],
+   "find": "\\ espaciamiento\\ de\\ 1\\.5\\ m\\.",
+   "put": " espaciamiento de 1,5 m."
+  },
+  {
+   "id": "c42-228",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-erosion-calculator"
+   ],
+   "find": "ad\\ de\\ la\\ lluvia\\ R\\ 14,000\\ MJ\\ mm\\ por",
+   "put": "ad de la lluvia R 14\u00a0000 MJ mm por"
+  },
+  {
+   "id": "c42-229",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-erosion-calculator"
+   ],
+   "find": "lidad\\ del\\ suelo\\ K\\ 0\\.035,\\ pr\u00e1ctica",
+   "put": "lidad del suelo K 0,035, pr\u00e1ctica"
+  },
+  {
+   "id": "c42-230",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-erosion-calculator"
+   ],
+   "find": "de\\ conservaci\u00f3n\\ P\\ 1\\.0\\.\\ Ajuste\\ l",
+   "put": "de conservaci\u00f3n P 1,0. Ajuste l"
+  },
+  {
+   "id": "c42-231",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-weed-suppression-tropical-plantations"
+   ],
+   "find": "97\\.3\\ a\\ ",
+   "put": "97,3 a "
+  },
+  {
+   "id": "c42-232",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-weed-suppression-tropical-plantations"
+   ],
+   "find": "\\ a\\ 99\\.9%",
+   "put": " a 99,9%"
+  },
+  {
+   "id": "c42-233",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-weed-suppression-tropical-plantations"
+   ],
+   "find": "\\ y\\ 99\\.73%\\ menor\\)\\ q",
+   "put": " y 99,73% menor) q"
+  },
+  {
+   "id": "c42-234",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide"
+   ],
+   "find": "o\\ sol,\\ y\\ unas\\ 1\\ a\\ 1\\.5\\ t/ha\\ bajo",
+   "put": "o sol, y unas 1 a 1,5 t/ha bajo"
+  },
+  {
+   "id": "c42-235",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-indonesian-oil-palm",
+    "cover-crops-indonesian-smallholders",
+    "cover-crops-kalimantan-oil-palm",
+    "cover-crops-malaysian-smallholders",
+    "cover-crops-oil-palm-replanting-indonesia",
+    "cover-crops-oil-palm-replanting-malaysia",
+    "cover-crops-sabah-oil-palm",
+    "cover-crops-sarawak-oil-palm",
+    "cover-crops-sumatra-oil-palm",
+    "government-cover-crop-supply-indonesia"
+   ],
+   "find": "\\(\u00e1cido\\ h\u00famico,\\ pH\\ 3\\.84,\\ ",
+   "put": "(\u00e1cido h\u00famico, pH 3,84, "
+  },
+  {
+   "id": "c42-236",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-indonesian-oil-palm",
+    "cover-crops-indonesian-smallholders",
+    "cover-crops-kalimantan-oil-palm",
+    "cover-crops-malaysian-smallholders",
+    "cover-crops-oil-palm-replanting-indonesia",
+    "cover-crops-oil-palm-replanting-malaysia",
+    "cover-crops-sumatra-oil-palm",
+    "government-cover-crop-supply-indonesia",
+    "humic-acid-for-plantations",
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": ",\\ 0\\.45%\\ de\\ azufr",
+   "put": ", 0,45% de azufr"
+  },
+  {
+   "id": "c42-237",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-indonesian-oil-palm",
+    "cover-crops-kalimantan-oil-palm",
+    "cover-crops-sumatra-oil-palm"
+   ],
+   "find": "n\\ base\\ tal\\ cual\\ o\\ 0\\.61%\\ en\\ base\\ ",
+   "put": "n base tal cual o 0,61% en base "
+  },
+  {
+   "id": "c42-238",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-indonesian-oil-palm",
+    "cover-crops-indonesian-smallholders",
+    "cover-crops-kalimantan-oil-palm",
+    "cover-crops-oil-palm-replanting-indonesia",
+    "cover-crops-sumatra-oil-palm"
+   ],
+   "find": "g\\.\\ Tiene\\ un\\ pH\\ de\\ 3\\.84\\ y\\ ",
+   "put": "g. Tiene un pH de 3,84 y "
+  },
+  {
+   "id": "c42-239",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-indonesian-oil-palm",
+    "cover-crops-kalimantan-oil-palm",
+    "cover-crops-sumatra-oil-palm"
+   ],
+   "find": "dad\\ de\\ la\\ muestra\\ 25\\.81%\\),\\ equiva",
+   "put": "dad de la muestra 25,81%), equiva"
+  },
+  {
+   "id": "c42-240",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-indonesian-oil-palm",
+    "cover-crops-kalimantan-oil-palm",
+    "cover-crops-sumatra-oil-palm"
+   ],
+   "find": "%\\),\\ equivalente\\ a\\ 0\\.61%\\ en\\ base\\ ",
+   "put": "%), equivalente a 0,61% en base "
+  },
+  {
+   "id": "c42-241",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations",
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "\\ \u00e1cido\\ h\u00famico,\\ pH\\ 3\\.84,\\ ",
+   "put": " \u00e1cido h\u00famico, pH 3,84, "
+  },
+  {
+   "id": "c42-242",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations",
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "en\\ base\\ tal\\ cual\\ \\(0\\.61%\\ en\\ base\\ ",
+   "put": "en base tal cual (0,61% en base "
+  },
+  {
+   "id": "c42-243",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "\\ 3\\.84",
+   "put": " 3,84"
+  },
+  {
+   "id": "c42-244",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "\\ 0\\.45%\\ en\\ base\\ ",
+   "put": " 0,45% en base "
+  },
+  {
+   "id": "c42-245",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "dad\\ de\\ la\\ muestra\\ 25\\.81%\\);\\ ",
+   "put": "dad de la muestra 25,81%); "
+  },
+  {
+   "id": "c42-246",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "%\\);\\ 0\\.61%\\ en\\ base\\ ",
+   "put": "%); 0,61% en base "
+  },
+  {
+   "id": "c42-247",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations",
+    "potassium-for-oil-palm"
+   ],
+   "find": "\\ de\\ Chemiseed\\ \\(pH\\ 3\\.84;\\ ",
+   "put": " de Chemiseed (pH 3,84; "
+  },
+  {
+   "id": "c42-248",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "government-cover-crop-supply-indonesia",
+    "humic-acid-for-plantations",
+    "humic-acid-vs-biofertiliser",
+    "potassium-for-oil-palm"
+   ],
+   "find": ";\\ 0\\.45%\\ de\\ azufr",
+   "put": "; 0,45% de azufr"
+  },
+  {
+   "id": "c42-249",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations",
+    "humic-acid-vs-biofertiliser",
+    "potassium-for-oil-palm"
+   ],
+   "find": "en\\ base\\ tal\\ cual,\\ 0\\.61%\\ en\\ base\\ ",
+   "put": "en base tal cual, 0,61% en base "
+  },
+  {
+   "id": "c42-250",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": "Seeds\\ Trading\\ \\(pH\\ 3\\.84;\\ ",
+   "put": "Seeds Trading (pH 3,84; "
+  },
+  {
+   "id": "c42-251",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "government-cover-crop-supply-indonesia",
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "\\ SoilBoost\\ EA\\ \\(pH\\ 3\\.84;\\ ",
+   "put": " SoilBoost EA (pH 3,84; "
+  },
+  {
+   "id": "c42-252",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sabah-oil-palm",
+    "cover-crops-sarawak-oil-palm"
+   ],
+   "find": "uele\\ dar\\ un\\ pH\\ de\\ 3\\.84,\\ con\\ ",
+   "put": "uele dar un pH de 3,84, con "
+  },
+  {
+   "id": "c42-253",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sabah-oil-palm",
+    "cover-crops-sarawak-oil-palm"
+   ],
+   "find": ",\\ con\\ 0\\.45\\ por\\ cient",
+   "put": ", con 0,45 por cient"
+  },
+  {
+   "id": "c42-254",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sabah-oil-palm",
+    "cover-crops-sarawak-oil-palm"
+   ],
+   "find": "dad\\ de\\ la\\ muestra\\ 25\\.81\\ por\\ cient",
+   "put": "dad de la muestra 25,81 por cient"
+  },
+  {
+   "id": "c42-255",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sabah-oil-palm",
+    "cover-crops-sarawak-oil-palm"
+   ],
+   "find": "\\ por\\ ciento\\)\\ o\\ 0\\.61\\ por\\ cient",
+   "put": " por ciento) o 0,61 por cient"
+  },
+  {
+   "id": "c42-256",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sabah-oil-palm",
+    "cover-crops-sarawak-oil-palm"
+   ],
+   "find": "o\\ \\(normalmente\\ pH\\ 3\\.84,\\ ",
+   "put": "o (normalmente pH 3,84, "
+  },
+  {
+   "id": "c42-257",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sabah-oil-palm",
+    "cover-crops-sarawak-oil-palm"
+   ],
+   "find": ",\\ 0\\.45\\ por\\ cient",
+   "put": ", 0,45 por cient"
+  },
+  {
+   "id": "c42-258",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-sabah-oil-palm",
+    "cover-crops-sarawak-oil-palm"
+   ],
+   "find": "n\\ base\\ tal\\ cual\\ o\\ 0\\.61\\ por\\ cient",
+   "put": "n base tal cual o 0,61 por cient"
+  },
+  {
+   "id": "c42-259",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-indonesian-smallholders",
+    "cover-crops-malaysian-smallholders",
+    "cover-crops-oil-palm-replanting-indonesia",
+    "cover-crops-oil-palm-replanting-malaysia",
+    "government-cover-crop-supply-indonesia"
+   ],
+   "find": "l\\ como\\ se\\ env\u00eda\\ o\\ 0\\.61%\\ en\\ base\\ ",
+   "put": "l como se env\u00eda o 0,61% en base "
+  },
+  {
+   "id": "c42-260",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "government-cover-crop-supply-malaysia"
+   ],
+   "find": "\\(\u00e1cido\\ h\u00famico,\\ pH\\ 3\\.84,\\ derivado",
+   "put": "(\u00e1cido h\u00famico, pH 3,84, derivado"
+  },
+  {
+   "id": "c42-261",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "government-cover-crop-supply-malaysia"
+   ],
+   "find": "\\ SoilBoost\\ EA\\ \\(pH\\ 3\\.84\\)\\ son\\ valo",
+   "put": " SoilBoost EA (pH 3,84) son valo"
+  },
+  {
+   "id": "c42-262",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-brunei",
+    "cover-crops-cambodia",
+    "cover-crops-india",
+    "cover-crops-indonesian-smallholders",
+    "cover-crops-laos",
+    "cover-crops-mena",
+    "cover-crops-myanmar",
+    "cover-crops-oil-palm-replanting-indonesia",
+    "cover-crops-png",
+    "cover-crops-singapore",
+    "cover-crops-sri-lanka",
+    "cover-crops-taiwan",
+    "cover-crops-thailand",
+    "cover-crops-vietnam"
+   ],
+   "find": "al\\ como\\ se\\ env\u00eda\\ \\(25\\.81%\\ de\\ humed",
+   "put": "al como se env\u00eda (25,81% de humed"
+  },
+  {
+   "id": "c42-263",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-indonesian-smallholders",
+    "cover-crops-oil-palm-replanting-indonesia"
+   ],
+   "find": "a\\),\\ equivalente\\ a\\ 0\\.61%\\ en\\ base\\ ",
+   "put": "a), equivalente a 0,61% en base "
+  },
+  {
+   "id": "c42-264",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "government-cover-crop-supply-indonesia"
+   ],
+   "find": "al\\ como\\ se\\ env\u00eda,\\ 0\\.61%\\ en\\ base\\ ",
+   "put": "al como se env\u00eda, 0,61% en base "
+  },
+  {
+   "id": "c42-265",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-africa",
+    "cover-crops-west-africa-oil-palm"
+   ],
+   "find": "ene\\ como\\ objetivo\\ 100,000\\ nuevas\\ he",
+   "put": "ene como objetivo 100\u00a0000 nuevas he"
+  },
+  {
+   "id": "c42-266",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-nigeria-oil-palm",
+    "cover-crops-west-africa-oil-palm"
+   ],
+   "find": "sidad\\ aparente\\ de\\ 1\\.11\\ g/cm",
+   "put": "sidad aparente de 1,11 g/cm"
+  },
+  {
+   "id": "c42-267",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-nigeria-oil-palm",
+    "cover-crops-west-africa-oil-palm"
+   ],
+   "find": "racteata\\ frente\\ a\\ 1\\.40\\ g/cm",
+   "put": "racteata frente a 1,40 g/cm"
+  },
+  {
+   "id": "c42-268",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-central-america-oil-palm",
+    "cover-crops-cocoa-west-africa",
+    "cover-crops-colombia-oil-palm",
+    "cover-crops-green-manure-brazil",
+    "cover-crops-nigeria-oil-palm",
+    "cover-crops-west-africa-oil-palm"
+   ],
+   "find": "a\\ pleno\\ sol\\ y\\ 1\\ a\\ 1\\.5\\ t\\ bajo\\ pa",
+   "put": "a pleno sol y 1 a 1,5 t bajo pa"
+  },
+  {
+   "id": "c42-269",
+   "locale": "es",
+   "types": [
+    "page",
+    "product"
+   ],
+   "handles": [
+    "cover-crops-central-america-oil-palm",
+    "cover-crops-colombia-oil-palm",
+    "cover-crops-nigeria-oil-palm",
+    "mucuna-bracteata-mb"
+   ],
+   "find": "malezas\\ fue\\ entre\\ 97\\.3\\ y\\ ",
+   "put": "malezas fue entre 97,3 y "
+  },
+  {
+   "id": "c42-270",
+   "locale": "es",
+   "types": [
+    "page",
+    "product"
+   ],
+   "handles": [
+    "cover-crops-central-america-oil-palm",
+    "cover-crops-colombia-oil-palm",
+    "cover-crops-nigeria-oil-palm",
+    "mucuna-bracteata-mb"
+   ],
+   "find": "\\ y\\ 99\\.9%\\ menor\\ y\\ ",
+   "put": " y 99,9% menor y "
+  },
+  {
+   "id": "c42-271",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-central-america-oil-palm",
+    "cover-crops-colombia-oil-palm",
+    "cover-crops-nigeria-oil-palm"
+   ],
+   "find": "\\ y\\ 99\\.73%\\ menor\\ qu",
+   "put": " y 99,73% menor qu"
+  },
+  {
+   "id": "c42-272",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-brunei",
+    "cover-crops-cambodia",
+    "cover-crops-india",
+    "cover-crops-laos",
+    "cover-crops-myanmar",
+    "cover-crops-png",
+    "cover-crops-singapore",
+    "cover-crops-sri-lanka",
+    "cover-crops-taiwan",
+    "cover-crops-thailand",
+    "cover-crops-vietnam"
+   ],
+   "find": "g\\.\\ Tiene\\ un\\ pH\\ de\\ 3\\.84\\ y\\ un\\ ",
+   "put": "g. Tiene un pH de 3,84 y un "
+  },
+  {
+   "id": "c42-273",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-brunei",
+    "cover-crops-cambodia",
+    "cover-crops-india",
+    "cover-crops-laos",
+    "cover-crops-myanmar",
+    "cover-crops-png",
+    "cover-crops-singapore",
+    "cover-crops-sri-lanka",
+    "cover-crops-taiwan",
+    "cover-crops-thailand",
+    "cover-crops-vietnam"
+   ],
+   "find": "\\ y\\ un\\ 0\\.45%\\ de\\ azufr",
+   "put": " y un 0,45% de azufr"
+  },
+  {
+   "id": "c42-274",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-brunei",
+    "cover-crops-cambodia",
+    "cover-crops-india",
+    "cover-crops-laos",
+    "cover-crops-mena",
+    "cover-crops-myanmar",
+    "cover-crops-png",
+    "cover-crops-singapore",
+    "cover-crops-sri-lanka",
+    "cover-crops-taiwan",
+    "cover-crops-thailand",
+    "cover-crops-vietnam"
+   ],
+   "find": "\\ equivalente\\ a\\ un\\ 0\\.61%\\ en\\ base\\ ",
+   "put": " equivalente a un 0,61% en base "
+  },
+  {
+   "id": "c42-275",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-africa"
+   ],
+   "find": "leno\\ sol\\ y\\ de\\ 1\\ a\\ 1\\.5\\ t\\ bajo\\ pa",
+   "put": "leno sol y de 1 a 1,5 t bajo pa"
+  },
+  {
+   "id": "c42-276",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-mena"
+   ],
+   "find": "rantizados:\\ pH\\ de\\ 3\\.84\\ y\\ ",
+   "put": "rantizados: pH de 3,84 y "
+  },
+  {
+   "id": "c42-277",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "y\\ aproximadamente\\ 0\\.45%\\ de\\ azufr",
+   "put": "y aproximadamente 0,45% de azufr"
+  },
+  {
+   "id": "c42-278",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "envi\u00f3\\ la\\ muestra,\\ 0\\.61%\\ en\\ base\\ ",
+   "put": "envi\u00f3 la muestra, 0,61% en base "
+  },
+  {
+   "id": "c42-279",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "\\ en\\ base\\ seca;\\ pH\\ 3\\.84\\ \\(an\u00e1lisis",
+   "put": " en base seca; pH 3,84 (an\u00e1lisis"
+  },
+  {
+   "id": "c42-280",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "Aproximadamente\\ 0\\.45%\\ tal\\ como",
+   "put": "Aproximadamente 0,45% tal como"
+  },
+  {
+   "id": "c42-281",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "envi\u00f3\\ la\\ muestra\\ \\(25\\.81%\\ de\\ humed",
+   "put": "envi\u00f3 la muestra (25,81% de humed"
+  },
+  {
+   "id": "c42-282",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "d\\ de\\ la\\ muestra\\);\\ 0\\.61%\\ en\\ base\\ ",
+   "put": "d de la muestra); 0,61% en base "
+  },
+  {
+   "id": "c42-283",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "3\\.84\\ \\(\u00e1cido;\\ a",
+   "put": "3,84 (\u00e1cido; a"
+  },
+  {
+   "id": "c42-284",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "\\ SoilBoost\\ EA\\ \\(pH\\ 3\\.84;\\ aproxima",
+   "put": " SoilBoost EA (pH 3,84; aproxima"
+  },
+  {
+   "id": "c42-285",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": ";\\ aproximadamente\\ 0\\.45%\\ de\\ azufr",
+   "put": "; aproximadamente 0,45% de azufr"
+  },
+  {
+   "id": "c42-286",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact-us"
+   ],
+   "find": "M\u00e1s\\ de\\ 2,000\\ ha",
+   "put": "M\u00e1s de 2000 ha"
+  },
+  {
+   "id": "c42-287",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "0\\.3\\ a\\ ",
+   "put": "0,3 a "
+  },
+  {
+   "id": "c42-288",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "\\ a\\ 34\\.2\\ kg\\ N/ha",
+   "put": " a 34,2 kg N/ha"
+  },
+  {
+   "id": "c42-289",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "\\ 491,\\ R\u00b2\\ =\\ 0\\.55\\.",
+   "put": " 491, R\u00b2 = 0,55."
+  },
+  {
+   "id": "c42-290",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "\\ alrededor\\ de\\ 1\\ a\\ 1\\.5\\ t/ha\\ bajo",
+   "put": " alrededor de 1 a 1,5 t/ha bajo"
+  },
+  {
+   "id": "c42-291",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "\\ alrededor\\ de\\ 1\\ a\\ 1\\.5\\ t\\ de\\ mate",
+   "put": " alrededor de 1 a 1,5 t de mate"
+  },
+  {
+   "id": "c42-292",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "\\ Alrededor\\ de\\ 1\\ a\\ 1\\.5\\ t\\ MS/ha/a",
+   "put": " Alrededor de 1 a 1,5 t MS/ha/a"
+  },
+  {
+   "id": "c42-293",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "97\\.3\\ y\\ un\\ ",
+   "put": "97,3 y un "
+  },
+  {
+   "id": "c42-294",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "\\ y\\ un\\ 99\\.9%\\ menor",
+   "put": " y un 99,9% menor"
+  },
+  {
+   "id": "c42-295",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "94\\.77\\ y\\ un\\ ",
+   "put": "94,77 y un "
+  },
+  {
+   "id": "c42-296",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "\\ y\\ un\\ 99\\.73%\\ menor",
+   "put": " y un 99,73% menor"
+  },
+  {
+   "id": "c42-297",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "scorrent\u00eda\\ fue\\ de\\ 30\\.8%\\ con\\ las\\ ",
+   "put": "scorrent\u00eda fue de 30,8% con las "
+  },
+  {
+   "id": "c42-298",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "\\ la\\ pendiente,\\ de\\ 17\\.9%\\ con\\ apil",
+   "put": " la pendiente, de 17,9% con apil"
+  },
+  {
+   "id": "c42-299",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "vas\\ de\\ nivel\\ y\\ de\\ 10\\.7%\\ al\\ a\u00f1adi",
+   "put": "vas de nivel y de 10,7% al a\u00f1adi"
+  },
+  {
+   "id": "c42-300",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "5,370\\ kg/ha",
+   "put": "5370 kg/ha"
+  },
+  {
+   "id": "c42-301",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "ria\\ seca\\ frente\\ a\\ 1,930\\ kg/ha\\ de\\ ",
+   "put": "ria seca frente a 1930 kg/ha de "
+  },
+  {
+   "id": "c42-302",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "88\\ \u00b1\\ 9\\.1%",
+   "put": "88 \u00b1 9,1%"
+  },
+  {
+   "id": "c42-303",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "de\\ germinaci\u00f3n\\ de\\ 4\\.25\\ d\u00edas\\.",
+   "put": "de germinaci\u00f3n de 4,25 d\u00edas."
+  },
+  {
+   "id": "c42-304",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "\\.\\ El\\ azufre\\ es\\ de\\ 0\\.45%\\ en\\ base\\ ",
+   "put": ". El azufre es de 0,45% en base "
+  },
+  {
+   "id": "c42-305",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "al\\ como\\ se\\ envi\u00f3\\ \\(25\\.81%\\ de\\ humed",
+   "put": "al como se envi\u00f3 (25,81% de humed"
+  },
+  {
+   "id": "c42-306",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "\\ la\\ muestra\\)\\ o\\ de\\ 0\\.61%\\ en\\ base\\ ",
+   "put": " la muestra) o de 0,61% en base "
+  },
+  {
+   "id": "c42-307",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "ca,\\ y\\ el\\ pH\\ es\\ de\\ 3\\.84\\.\\ Es\\ un\\ pr",
+   "put": "ca, y el pH es de 3,84. Es un pr"
+  },
+  {
+   "id": "c42-308",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "rea\\ y\\ encontr\u00f3\\ de\\ 0\\.3\\ a\\ ",
+   "put": "rea y encontr\u00f3 de 0,3 a "
+  },
+  {
+   "id": "c42-309",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "\\ a\\ 34\\.2\\ kg\\ de\\ N\\ p",
+   "put": " a 34,2 kg de N p"
+  },
+  {
+   "id": "c42-310",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "\\ alrededor\\ de\\ 1\\ a\\ 1\\.5\\ bajo\\ palm",
+   "put": " alrededor de 1 a 1,5 bajo palm"
+  },
+  {
+   "id": "c42-311",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "\\ y\\ un\\ 99\\.9%\\ menor\\ qu",
+   "put": " y un 99,9% menor qu"
+  },
+  {
+   "id": "c42-312",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "\\ y\\ un\\ 99\\.73%\\ menor\\.\\ H",
+   "put": " y un 99,73% menor. H"
+  },
+  {
+   "id": "c42-313",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cm"
+   ],
+   "find": "27\\.21\\ kg\\ de\\ bio",
+   "put": "27,21 kg de bio"
+  },
+  {
+   "id": "c42-314",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cm"
+   ],
+   "find": "\\ biomasa\\ fresca\\ y\\ 186\\.5\\ g\\ de\\ nitr",
+   "put": " biomasa fresca y 186,5 g de nitr"
+  },
+  {
+   "id": "c42-315",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cm"
+   ],
+   "find": "\\\n50,000\\ a\\ ",
+   "put": "\n50\u00a0000 a "
+  },
+  {
+   "id": "c42-316",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cm"
+   ],
+   "find": "\\ a\\ 100,000\\ semillas\\ ",
+   "put": " a 100\u00a0000 semillas "
+  },
+  {
+   "id": "c42-317",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ],
+   "find": "\\ aport\u00f3\\ 28\\.45\\ kg\\ de\\ bio",
+   "put": " aport\u00f3 28,45 kg de bio"
+  },
+  {
+   "id": "c42-318",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ],
+   "find": "\\ biomasa\\ fresca\\ y\\ 196\\.2\\ g\\ de\\ nitr",
+   "put": " biomasa fresca y 196,2 g de nitr"
+  },
+  {
+   "id": "c42-319",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj"
+   ],
+   "find": "\\\n60,000\\ a\\ ",
+   "put": "\n60\u00a0000 a "
+  },
+  {
+   "id": "c42-320",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "mucuna-bracteata-mb"
+   ],
+   "find": "istanciamiento\\ de\\ 1\\.5\\ m\\),\\ la\\ co",
+   "put": "istanciamiento de 1,5 m), la co"
+  },
+  {
+   "id": "c42-321",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "mucuna-bracteata-mb"
+   ],
+   "find": "\\ de\\ malezas\\ entre\\ 97\\.3\\ y\\ ",
+   "put": " de malezas entre 97,3 y "
+  },
+  {
+   "id": "c42-322",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "mucuna-bracteata-mb"
+   ],
+   "find": "\\ y\\ 99\\.73%\\ menor",
+   "put": " y 99,73% menor"
+  },
+  {
+   "id": "c42-323",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "mucuna-bracteata-mb"
+   ],
+   "find": "istanciamiento\\ de\\ 1\\.5\\ m,\\ ensayo",
+   "put": "istanciamiento de 1,5 m, ensayo"
+  },
+  {
+   "id": "c42-324",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "mucuna-bracteata-mb"
+   ],
+   "find": "\\ Nigeria,\\ inform\u00f3\\ 1\\.69\\ t/ha\\ bajo",
+   "put": " Nigeria, inform\u00f3 1,69 t/ha bajo"
+  },
+  {
+   "id": "c42-325",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "mucuna-bracteata-mb"
+   ],
+   "find": "e\\ Mucuna\\ frente\\ a\\ 0\\.92\\ t/ha\\ en\\ s",
+   "put": "e Mucuna frente a 0,92 t/ha en s"
+  },
+  {
+   "id": "c42-326",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "mucuna-bracteata-mb"
+   ],
+   "find": "94\\.77\\ a\\ ",
+   "put": "94,77 a "
+  },
+  {
+   "id": "c42-327",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "mucuna-bracteata-mb"
+   ],
+   "find": "\\ a\\ 99\\.73%",
+   "put": " a 99,73%"
+  },
+  {
+   "id": "c42-328",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "mucuna-bracteata-mb"
+   ],
+   "find": "\\ y\\ 99\\.9%\\ menor\\.",
+   "put": " y 99,9% menor."
+  },
+  {
+   "id": "c42-329",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "mucuna-bracteata-mb"
+   ],
+   "find": "1\\.11",
+   "put": "1,11"
+  },
+  {
+   "id": "c42-330",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "mucuna-bracteata-mb"
+   ],
+   "find": "e\\ Mucuna\\ frente\\ a\\ 1\\.40\\ g/cm3\\ sin",
+   "put": "e Mucuna frente a 1,40 g/cm3 sin"
+  },
+  {
+   "id": "c42-331",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cc"
+   ],
+   "find": "s\\ \u00e1cidos\\ hasta\\ pH\\ 4\\.0\\ y\\ produce",
+   "put": "s \u00e1cidos hasta pH 4,0 y produce"
+  },
+  {
+   "id": "c42-332",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cc"
+   ],
+   "find": "osici\u00f3n,\\ o\\ de\\ 1\\ a\\ 1\\.5\\ t\\ bajo\\ pa",
+   "put": "osici\u00f3n, o de 1 a 1,5 t bajo pa"
+  },
+  {
+   "id": "c42-333",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cc"
+   ],
+   "find": "s\\ con\\ pH\\ de\\ hasta\\ 4\\.0\\.\\ M\u00e1s\\ tole",
+   "put": "s con pH de hasta 4,0. M\u00e1s tole"
+  },
+  {
+   "id": "c42-334",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cc"
+   ],
+   "find": "a\\ exposici\u00f3n;\\ 1\\ a\\ 1\\.5\\ t/ha/a\u00f1o\\ ",
+   "put": "a exposici\u00f3n; 1 a 1,5 t/ha/a\u00f1o "
+  },
+  {
+   "id": "c42-335",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cc"
+   ],
+   "find": "\\\n20,000\\ a\\ ",
+   "put": "\n20\u00a0000 a "
+  },
+  {
+   "id": "c42-336",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cc"
+   ],
+   "find": "fuente\\ indica\\ 1\\ a\\ 1\\.5\\ t\\ MS/ha/a",
+   "put": "fuente indica 1 a 1,5 t MS/ha/a"
+  },
+  {
+   "id": "c42-337",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cc"
+   ],
+   "find": "pH\\ 4\\.0",
+   "put": "pH 4,0"
+  },
+  {
+   "id": "c42-338",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cc"
+   ],
+   "find": "s\\ con\\ pH\\ de\\ hasta\\ 4\\.0\\ y\\ persist",
+   "put": "s con pH de hasta 4,0 y persist"
+  },
+  {
+   "id": "c42-339",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "coconut-fibre-net"
+   ],
+   "find": "\u00b1\\ 1\\ mm\\)\\.\\ 700\\ GSM:\\ 7\\.5\\ mm\\ \\(\u00b1\\ 1\\ m",
+   "put": "\u00b1 1 mm). 700 GSM: 7,5 mm (\u00b1 1 m"
+  },
+  {
+   "id": "c42-340",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "coconut-fibre-net"
+   ],
+   "find": "900\\ GSM:\\ 10\\ mm\\ \\(\u00b1\\ 1\\.5\\ mm\\)\\.",
+   "put": "900 GSM: 10 mm (\u00b1 1,5 mm)."
+  },
+  {
+   "id": "c42-341",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "coconut-fibre-net"
+   ],
+   "find": "298\\ rollos\\ \\(14,900\\ m\u00b2\\)\\ en\\ un",
+   "put": "298 rollos (14\u00a0900 m\u00b2) en un"
+  },
+  {
+   "id": "c42-342",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "coconut-fibre-net"
+   ],
+   "find": "0\\ ft,\\ 596\\ rollos\\ \\(29,800\\ m\u00b2\\)\\ en\\ un",
+   "put": "0 ft, 596 rollos (29\u00a0800 m\u00b2) en un"
+  },
+  {
+   "id": "c42-343",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "coconut-fibre-net"
+   ],
+   "find": "Al\\ menos\\ 6\\.78\\ kN/m",
+   "put": "Al menos 6,78 kN/m"
+  },
+  {
+   "id": "c42-344",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "coconut-fibre-net"
+   ],
+   "find": "Al\\ menos\\ 4\\.89\\ kN/m",
+   "put": "Al menos 4,89 kN/m"
+  },
+  {
+   "id": "c42-345",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "coconut-fibre-net"
+   ],
+   "find": "Al\\ menos\\ 14\\.63\\ kN/m",
+   "put": "Al menos 14,63 kN/m"
+  },
+  {
+   "id": "c42-346",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "coconut-fibre-net"
+   ],
+   "find": "Al\\ menos\\ 9\\.66\\ kN/m",
+   "put": "Al menos 9,66 kN/m"
+  },
+  {
+   "id": "c42-347",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "coconut-fibre-net"
+   ],
+   "find": "Al\\ menos\\ 21\\.05\\ kN/m",
+   "put": "Al menos 21,05 kN/m"
+  },
+  {
+   "id": "c42-348",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "coconut-fibre-net"
+   ],
+   "find": "Al\\ menos\\ 11\\.66\\ kN/m",
+   "put": "Al menos 11,66 kN/m"
+  },
+  {
+   "id": "c42-349",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "coconut-fibre-net"
+   ],
+   "find": "0\\ GSM,\\ que\\ cubren\\ 14,900\\ m\u00b2\\ antes\\ ",
+   "put": "0 GSM, que cubren 14\u00a0900 m\u00b2 antes "
+  },
+  {
+   "id": "c42-350",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "coconut-fibre-net"
+   ],
+   "find": "la\\ urdimbre\\ es\\ de\\ 6\\.78\\ kN/m,\\ ",
+   "put": "la urdimbre es de 6,78 kN/m, "
+  },
+  {
+   "id": "c42-351",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "coconut-fibre-net"
+   ],
+   "find": "\\ kN/m,\\ 14\\.63\\ kN/m\\ y\\ ",
+   "put": " kN/m, 14,63 kN/m y "
+  },
+  {
+   "id": "c42-352",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "coconut-fibre-net"
+   ],
+   "find": "\\ kN/m\\ y\\ 21\\.05\\ kN/m,\\ res",
+   "put": " kN/m y 21,05 kN/m, res"
+  },
+  {
+   "id": "c42-353",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "coconut-fibre-net"
+   ],
+   "find": "red\\ de\\ 400\\ GSM,\\ o\\ 14,900\\ m\u00b2\\.\\ Un\\ co",
+   "put": "red de 400 GSM, o 14\u00a0900 m\u00b2. Un co"
+  }
+ ]
+}

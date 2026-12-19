@@ -1,0 +1,1184 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "es"
+ ],
+ "report_outdated": true,
+ "status": "cs-041, 20 Dec 2026: Spanish SoilBoost pages write numbers the English way (Shaharil 20 Dec 00:01: 'the Spanish SoilBoost page writes numbers the English way'). 10 records: the three SoilBoost products (plant-boost, soilboost-ea-1kg, soil-conditioner-soilboost-ea-500g) and seven SoilBoost pages, 129 numbers, one field each. Approved Spanish number format (15 Dec 2026): decimal comma; thousands from five digits grouped with a no-break space (14 320 000); four-digit numbers unspaced (1000); a percent sign stays as written (17,5%). Only Spanish translations change, and in them only the number tokens; figures are unchanged. Each rule names its records by handle and carries its own context. Left as they are: CC BY 4.0, version labels (TSPKS 2.0, Version 2.2, version 1.0), Brazil's Decreto 10.586, DOIs and other web addresses, English titles in reference lists, gene names (NRT2.1), form option values (English codes), and the Spanish fields the store marks outdated. Simulated on the Spanish text of all 258 pages, articles, products and collections (20 Dec 2026, 00:50 MYT): only the intended fields change, nothing else; the 23 structured-data blocks stay valid JSON. Dry run first.",
+ "rules": [
+  {
+   "id": "c41-001",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-distributor-borneo"
+   ],
+   "find": "0\\.45%\\ en\\ la\\ mu",
+   "put": "0,45% en la mu"
+  },
+  {
+   "id": "c41-002",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia",
+    "soilboost-distributor-borneo"
+   ],
+   "find": "dad\\ de\\ la\\ muestra\\ 25\\.81%\\);\\ ",
+   "put": "dad de la muestra 25,81%); "
+  },
+  {
+   "id": "c41-003",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia",
+    "soilboost-distributor-borneo"
+   ],
+   "find": "%\\);\\ 0\\.61%\\ en\\ base\\ ",
+   "put": "%); 0,61% en base "
+  },
+  {
+   "id": "c41-004",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-distributor-borneo"
+   ],
+   "find": "3\\.84",
+   "put": "3,84"
+  },
+  {
+   "id": "c41-005",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-distributor-borneo",
+    "soilboost-ea-application-rate-calculator",
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": "500\\ a\\ 1,000\\ ppm",
+   "put": "500 a 1000 ppm"
+  },
+  {
+   "id": "c41-006",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-distributor-borneo"
+   ],
+   "find": "ita;\\ el\\ azufre\\ es\\ 0\\.45%\\ en\\ la\\ mu",
+   "put": "ita; el azufre es 0,45% en la mu"
+  },
+  {
+   "id": "c41-007",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia",
+    "soilboost-distributor-borneo"
+   ],
+   "find": "dad\\ de\\ la\\ muestra\\ 25\\.81%\\)\\ o\\ ",
+   "put": "dad de la muestra 25,81%) o "
+  },
+  {
+   "id": "c41-008",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia",
+    "soilboost-distributor-borneo"
+   ],
+   "find": "%\\)\\ o\\ 0\\.61%\\ en\\ base\\ ",
+   "put": "%) o 0,61% en base "
+  },
+  {
+   "id": "c41-009",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-distributor-borneo"
+   ],
+   "find": "\\ en\\ base\\ seca;\\ pH\\ 3\\.84\\.\\ Aparte\\ d",
+   "put": " en base seca; pH 3,84. Aparte d"
+  },
+  {
+   "id": "c41-010",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-distributor-borneo"
+   ],
+   "find": "\\ An\u00e1lisis\\ t\u00edpico:\\ 0\\.45%\\ de\\ azufr",
+   "put": " An\u00e1lisis t\u00edpico: 0,45% de azufr"
+  },
+  {
+   "id": "c41-011",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-distributor-borneo"
+   ],
+   "find": "como\\ se\\ envi\u00f3,\\ pH\\ 3\\.84\\.\\ Certific",
+   "put": "como se envi\u00f3, pH 3,84. Certific"
+  },
+  {
+   "id": "c41-012",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": "750\\ a\\ 1,000\\ ppm",
+   "put": "750 a 1000 ppm"
+  },
+  {
+   "id": "c41-013",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": "e\\ SoilBoost\\ EA\\ en\\ 1,000\\ litros\\ de",
+   "put": "e SoilBoost EA en 1000 litros de"
+  },
+  {
+   "id": "c41-014",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": "\\ \u00e1rboles:\\ a\\ 750\\ a\\ 1,000\\ ppm,\\ 10\\ a",
+   "put": " \u00e1rboles: a 750 a 1000 ppm, 10 a"
+  },
+  {
+   "id": "c41-015",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": "15\\ kg\\ producen\\ de\\ 10,000\\ a\\ ",
+   "put": "15 kg producen de 10\u00a0000 a "
+  },
+  {
+   "id": "c41-016",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": "\\ a\\ 20,000\\ litros\\ de",
+   "put": " a 20\u00a0000 litros de"
+  },
+  {
+   "id": "c41-017",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": "uido\\ a\\ unos\\ 500\\ a\\ 1,000\\ ppm\\.\\ Haga",
+   "put": "uido a unos 500 a 1000 ppm. Haga"
+  },
+  {
+   "id": "c41-018",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": "\\ 25\\ kg\\ cubre\\ unas\\ 0\\.25\\ a\\ ",
+   "put": " 25 kg cubre unas 0,25 a "
+  },
+  {
+   "id": "c41-019",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": "\\ a\\ 0\\.5\\ ha\\ a\\ la\\ d",
+   "put": " a 0,5 ha a la d"
+  },
+  {
+   "id": "c41-020",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": "00\\ kg/ha\\),\\ o\\ unas\\ 1\\.7\\ a\\ ",
+   "put": "00 kg/ha), o unas 1,7 a "
+  },
+  {
+   "id": "c41-021",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": "\\ a\\ 2\\.5\\ ha\\ a\\ la\\ d",
+   "put": " a 2,5 ha a la d"
+  },
+  {
+   "id": "c41-022",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "alma\\ de\\ aceite\\ de\\ 1,000\\ hect\u00e1reas",
+   "put": "alma de aceite de 1000 hect\u00e1reas"
+  },
+  {
+   "id": "c41-023",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "as/ha\\ necesitar\u00eda\\ 5,000\\ toneladas",
+   "put": "as/ha necesitar\u00eda 5000 toneladas"
+  },
+  {
+   "id": "c41-024",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "\\ \\(y\\ apenas\\ del\\ 0\\.6%\\ en\\ la\\ pl",
+   "put": " (y apenas del 0,6% en la pl"
+  },
+  {
+   "id": "c41-025",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "\\ \\(R\u00b2\\ =\\ 0\\.55\\),\\ y\\ dismi",
+   "put": " (R\u00b2 = 0,55), y dismi"
+  },
+  {
+   "id": "c41-026",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "0\\.3\\ a\\ ",
+   "put": "0,3 a "
+  },
+  {
+   "id": "c41-027",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "\\ a\\ 34\\.2\\ kg\\ N/ha",
+   "put": " a 34,2 kg N/ha"
+  },
+  {
+   "id": "c41-028",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "97\\.3\\ y\\ un\\ ",
+   "put": "97,3 y un "
+  },
+  {
+   "id": "c41-029",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "\\ y\\ un\\ 99\\.9%",
+   "put": " y un 99,9%"
+  },
+  {
+   "id": "c41-030",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "94\\.77\\ y\\ un\\ ",
+   "put": "94,77 y un "
+  },
+  {
+   "id": "c41-031",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "\\ y\\ un\\ 99\\.73%",
+   "put": " y un 99,73%"
+  },
+  {
+   "id": "c41-032",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "duce\\ cerca\\ de\\ 1\\ a\\ 1\\.5\\ t\\ MS/ha/a",
+   "put": "duce cerca de 1 a 1,5 t MS/ha/a"
+  },
+  {
+   "id": "c41-033",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "8\\.8\\ t/ha/a\u00f1o\\ ",
+   "put": "8,8 t/ha/a\u00f1o "
+  },
+  {
+   "id": "c41-034",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "\\ t/ha/a\u00f1o\\ a\\ 2\u00b0,\\ 24\\.0\\ a\\ 5\u00b0,\\ ",
+   "put": " t/ha/a\u00f1o a 2\u00b0, 24,0 a 5\u00b0, "
+  },
+  {
+   "id": "c41-035",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "\\ a\\ 5\u00b0,\\ 35\\.4\\ a\\ 9\u00b0,\\ ",
+   "put": " a 5\u00b0, 35,4 a 9\u00b0, "
+  },
+  {
+   "id": "c41-036",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "\\ a\\ 9\u00b0,\\ 50\\.0\\ a\\ 15\u00b0",
+   "put": " a 9\u00b0, 50,0 a 15\u00b0"
+  },
+  {
+   "id": "c41-037",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "corrent\u00eda\\ fue\\ del\\ 30\\.8%\\ con\\ las\\ ",
+   "put": "corrent\u00eda fue del 30,8% con las "
+  },
+  {
+   "id": "c41-038",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "la\\ pendiente,\\ del\\ 17\\.9%\\ con\\ apil",
+   "put": "la pendiente, del 17,9% con apil"
+  },
+  {
+   "id": "c41-039",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "as\\ de\\ nivel\\ y\\ del\\ 10\\.7%\\ al\\ a\u00f1adi",
+   "put": "as de nivel y del 10,7% al a\u00f1adi"
+  },
+  {
+   "id": "c41-040",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "5,370\\ kg/ha",
+   "put": "5370 kg/ha"
+  },
+  {
+   "id": "c41-041",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "1,930\\ kg/ha",
+   "put": "1930 kg/ha"
+  },
+  {
+   "id": "c41-042",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "Esos\\ valores\\ de\\ 8\\.8\\ a\\ 50\\ t/ha",
+   "put": "Esos valores de 8,8 a 50 t/ha"
+  },
+  {
+   "id": "c41-043",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "88\\ \u00b1\\ 9\\.1%",
+   "put": "88 \u00b1 9,1%"
+  },
+  {
+   "id": "c41-044",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "de\\ germinaci\u00f3n\\ de\\ 4\\.25\\ d\u00edas\\.",
+   "put": "de germinaci\u00f3n de 4,25 d\u00edas."
+  },
+  {
+   "id": "c41-045",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "rivado\\ de\\ carb\u00f3n\\ \\(0\\.05\\ a\\ ",
+   "put": "rivado de carb\u00f3n (0,05 a "
+  },
+  {
+   "id": "c41-046",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "\\ a\\ 0\\.10\\ g/kg\\)\\ mej",
+   "put": " a 0,10 g/kg) mej"
+  },
+  {
+   "id": "c41-047",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "a\\ dosis\\ m\u00e1s\\ alta\\ \\(1\\.00\\ g/kg\\),\\ pe",
+   "put": "a dosis m\u00e1s alta (1,00 g/kg), pe"
+  },
+  {
+   "id": "c41-048",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "ero\\ por\\ encima\\ de\\ 0\\.05\\ g/kg\\ las\\ ",
+   "put": "ero por encima de 0,05 g/kg las "
+  },
+  {
+   "id": "c41-049",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "rea\\ y\\ encontr\u00f3\\ de\\ 0\\.3\\ a\\ ",
+   "put": "rea y encontr\u00f3 de 0,3 a "
+  },
+  {
+   "id": "c41-050",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "\\ a\\ 34\\.2\\ kg\\ N/ha,\\ ",
+   "put": " a 34,2 kg N/ha, "
+  },
+  {
+   "id": "c41-051",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "endo\\ cerca\\ de\\ 1\\ a\\ 1\\.5\\ t\\ de\\ mate",
+   "put": "endo cerca de 1 a 1,5 t de mate"
+  },
+  {
+   "id": "c41-052",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "endo\\ cerca\\ de\\ 1\\ a\\ 1\\.5\\ toneladas",
+   "put": "endo cerca de 1 a 1,5 toneladas"
+  },
+  {
+   "id": "c41-053",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "0\\.5\\ a\\ ",
+   "put": "0,5 a "
+  },
+  {
+   "id": "c41-054",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "\\ a\\ 1\\.0\\ g\\ de\\ prod",
+   "put": " a 1,0 g de prod"
+  },
+  {
+   "id": "c41-055",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "\\ del\\ producto:\\ pH\\ 3\\.84\\ y\\ azufre\\ ",
+   "put": " del producto: pH 3,84 y azufre "
+  },
+  {
+   "id": "c41-056",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "\\ y\\ azufre\\ 0\\.45\\ por\\ cient",
+   "put": " y azufre 0,45 por cient"
+  },
+  {
+   "id": "c41-057",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "al\\ como\\ se\\ env\u00eda\\ \\(0\\.61\\ por\\ cient",
+   "put": "al como se env\u00eda (0,61 por cient"
+  },
+  {
+   "id": "c41-058",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "ficativas\\ \\(p\\ \\&lt;\\ 0\\.01\\)\\.\\ SoilBoo",
+   "put": "ficativas (p &lt; 0,01). SoilBoo"
+  },
+  {
+   "id": "c41-059",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "ficativas\\ \\(p\\ \\&lt;\\ 0\\.01\\)\\.\\ La\\ mejo",
+   "put": "ficativas (p &lt; 0,01). La mejo"
+  },
+  {
+   "id": "c41-060",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "10\\.5",
+   "put": "10,5"
+  },
+  {
+   "id": "c41-061",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "13\\.6",
+   "put": "13,6"
+  },
+  {
+   "id": "c41-062",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "21\\.5",
+   "put": "21,5"
+  },
+  {
+   "id": "c41-063",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "57\\.9",
+   "put": "57,9"
+  },
+  {
+   "id": "c41-064",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "86\\.6",
+   "put": "86,6"
+  },
+  {
+   "id": "c41-065",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "131\\.0",
+   "put": "131,0"
+  },
+  {
+   "id": "c41-066",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "9\\.3",
+   "put": "9,3"
+  },
+  {
+   "id": "c41-067",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "10\\.7",
+   "put": "10,7"
+  },
+  {
+   "id": "c41-068",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "12\\.4",
+   "put": "12,4"
+  },
+  {
+   "id": "c41-069",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "9\\.1",
+   "put": "9,1"
+  },
+  {
+   "id": "c41-070",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "10\\.8",
+   "put": "10,8"
+  },
+  {
+   "id": "c41-071",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "13\\.1",
+   "put": "13,1"
+  },
+  {
+   "id": "c41-072",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "go\\ sin\\ fertilizar\\ 57\\.9\\ cm,\\ SoilB",
+   "put": "go sin fertilizar 57,9 cm, SoilB"
+  },
+  {
+   "id": "c41-073",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "SoilBoost\\ EA\\ solo\\ 86\\.6\\ cm,\\ ferti",
+   "put": "SoilBoost EA solo 86,6 cm, ferti"
+  },
+  {
+   "id": "c41-074",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "\\ m\u00e1s\\ SoilBoost\\ EA\\ 131\\.0\\ cm\\.",
+   "put": " m\u00e1s SoilBoost EA 131,0 cm."
+  },
+  {
+   "id": "c41-075",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "ativas\\ con\\ p\\ \\&lt;\\ 0\\.01\\.",
+   "put": "ativas con p &lt; 0,01."
+  },
+  {
+   "id": "c41-076",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "oilBoost\\ EA\\ solo\\ \\(3\\.18%\\)\\ que\\ en\\ ",
+   "put": "oilBoost EA solo (3,18%) que en "
+  },
+  {
+   "id": "c41-077",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "ue\\ en\\ el\\ testigo\\ \\(2\\.63%\\);\\ el\\ nit",
+   "put": "ue en el testigo (2,63%); el nit"
+  },
+  {
+   "id": "c41-078",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "\\ el\\ pH\\ del\\ suelo\\ \\(5\\.8\\ frente\\ a\\ ",
+   "put": " el pH del suelo (5,8 frente a "
+  },
+  {
+   "id": "c41-079",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "\\ frente\\ a\\ 5\\.1\\ en\\ el\\ tes",
+   "put": " frente a 5,1 en el tes"
+  },
+  {
+   "id": "c41-080",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "\\ retuvo\\ m\u00e1s\\ agua\\ \\(88\\.7%\\ con\\ la\\ d",
+   "put": " retuvo m\u00e1s agua (88,7% con la d"
+  },
+  {
+   "id": "c41-081",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "completa\\ frente\\ a\\ 80\\.0%\\ en\\ el\\ te",
+   "put": "completa frente a 80,0% en el te"
+  },
+  {
+   "id": "c41-082",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ],
+   "find": "\\ 0\\.45%\\ en\\ base\\ ",
+   "put": " 0,45% en base "
+  },
+  {
+   "id": "c41-083",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ],
+   "find": "\\ 3\\.84",
+   "put": " 3,84"
+  },
+  {
+   "id": "c41-084",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ],
+   "find": "eonardita;\\ azufre\\ 0\\.45%\\ en\\ base\\ ",
+   "put": "eonardita; azufre 0,45% en base "
+  },
+  {
+   "id": "c41-085",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ],
+   "find": "\\ en\\ base\\ seca;\\ pH\\ 3\\.84\\.\\ Salvo\\ el",
+   "put": " en base seca; pH 3,84. Salvo el"
+  },
+  {
+   "id": "c41-086",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ],
+   "find": "is\\ t\u00edpico:\\ azufre\\ 0\\.45%\\ en\\ base\\ ",
+   "put": "is t\u00edpico: azufre 0,45% en base "
+  },
+  {
+   "id": "c41-087",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ],
+   "find": "como\\ se\\ envi\u00f3,\\ pH\\ 3\\.84\\.\\ Los\\ valo",
+   "put": "como se envi\u00f3, pH 3,84. Los valo"
+  },
+  {
+   "id": "c41-088",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "plant-boost",
+    "soil-conditioner-soilboost-ea-500g",
+    "soilboost-ea-1kg"
+   ],
+   "find": "\\.\\ pH\\ 3\\.84\\.\\ Azufre\\ ",
+   "put": ". pH 3,84. Azufre "
+  },
+  {
+   "id": "c41-089",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "plant-boost",
+    "soil-conditioner-soilboost-ea-500g",
+    "soilboost-ea-1kg"
+   ],
+   "find": "\\.\\ Azufre\\ 0\\.45%\\ en\\ la\\ mu",
+   "put": ". Azufre 0,45% en la mu"
+  },
+  {
+   "id": "c41-090",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "plant-boost",
+    "soil-conditioner-soilboost-ea-500g",
+    "soilboost-ea-1kg"
+   ],
+   "find": "\\(la\\ muestra\\ ten\u00eda\\ 25\\.81%\\ de\\ humed",
+   "put": "(la muestra ten\u00eda 25,81% de humed"
+  },
+  {
+   "id": "c41-091",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "plant-boost",
+    "soil-conditioner-soilboost-ea-500g",
+    "soilboost-ea-1kg"
+   ],
+   "find": "d\\),\\ equivalente\\ a\\ 0\\.61%\\ en\\ base\\ ",
+   "put": "d), equivalente a 0,61% en base "
+  },
+  {
+   "id": "c41-092",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "plant-boost"
+   ],
+   "find": "soluci\u00f3n\\ de\\ 500\\ a\\ 1,000\\ ppm\\.",
+   "put": "soluci\u00f3n de 500 a 1000 ppm."
+  },
+  {
+   "id": "c41-093",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "plant-boost",
+    "soil-conditioner-soilboost-ea-500g",
+    "soilboost-ea-1kg"
+   ],
+   "find": "ativas\\ con\\ p\\ \\&lt;\\ 0\\.01\\):",
+   "put": "ativas con p &lt; 0,01):"
+  },
+  {
+   "id": "c41-094",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "plant-boost",
+    "soil-conditioner-soilboost-ea-500g",
+    "soilboost-ea-1kg"
+   ],
+   "find": "e\\ agua\\ del\\ suelo\\ \\(88\\.7%\\ frente\\ a",
+   "put": "e agua del suelo (88,7% frente a"
+  },
+  {
+   "id": "c41-095",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "plant-boost",
+    "soil-conditioner-soilboost-ea-500g",
+    "soilboost-ea-1kg"
+   ],
+   "find": "%\\ frente\\ a\\ 80\\.0%\\ en\\ el\\ te",
+   "put": "% frente a 80,0% en el te"
+  },
+  {
+   "id": "c41-096",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea-1kg"
+   ],
+   "find": "soluci\u00f3n\\ de\\ 500\\ a\\ 1,000\\ ppm",
+   "put": "soluci\u00f3n de 500 a 1000 ppm"
+  }
+ ]
+}
