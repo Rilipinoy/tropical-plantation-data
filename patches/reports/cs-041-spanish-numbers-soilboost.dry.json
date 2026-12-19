@@ -1,0 +1,1801 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "outdated": [
+  {
+   "handle": "the-science-behind-soil-health-a-beginners-guide-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "summary_html",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_title",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_description",
+   "locale": "es",
+   "type": "article"
+  }
+ ],
+ "patch": "cs-041-spanish-numbers-soilboost",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "dad de la muestra 25.81%); "
+   ],
+   "n": 1,
+   "near": "ratorio</li>\n<li>\n<strong>Azufre:</strong> 0.45% en base tal como se envió (humedad de la muestra 25.81%); 0.61% en base seca</li>\n<li>\n<strong>pH:</strong> 3.84</li>\n<li>\n<strong>Origen:",
+   "note": false,
+   "rule": "c41-002",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "%); 0.61% en base "
+   ],
+   "n": 1,
+   "near": "ng>Azufre:</strong> 0.45% en base tal como se envió (humedad de la muestra 25,81%); 0.61% en base seca</li>\n<li>\n<strong>pH:</strong> 3.84</li>\n<li>\n<strong>Origen:</strong> mine",
+   "note": false,
+   "rule": "c41-003",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "dad de la muestra 25.81%) o "
+   ],
+   "n": 2,
+   "near": "oratorio. Materia prima leonardita; azufre 0.45% en base tal como se envió (humedad de la muestra 25.81%) o 0.61% en base seca; pH 3.84. Salvo el contenido mínimo garantizado de ácido húmi",
+   "note": false,
+   "rule": "c41-007",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "%) o 0.61% en base "
+   ],
+   "n": 2,
+   "near": " leonardita; azufre 0.45% en base tal como se envió (humedad de la muestra 25,81%) o 0.61% en base seca; pH 3.84. Salvo el contenido mínimo garantizado de ácido húmico, estas cifr",
+   "note": false,
+   "rule": "c41-008",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " 0.45% en base "
+   ],
+   "n": 4,
+   "near": "do al menos 82% según análisis de laboratorio</li>\n<li>\n<strong>Azufre:</strong> 0.45% en base tal como se envió (humedad de la muestra 25,81%); 0,61% en base seca</li>\n<li>\n<",
+   "note": false,
+   "rule": "c41-082",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " 3.84"
+   ],
+   "n": 4,
+   "near": "humedad de la muestra 25,81%); 0,61% en base seca</li>\n<li>\n<strong>pH:</strong> 3.84</li>\n<li>\n<strong>Origen:</strong> mineral de leonardita</li>\n<li>\n<strong>Apli",
+   "note": false,
+   "rule": "c41-083",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "0.45% en la mu"
+   ],
+   "n": 3,
+   "near": "ratorio</dd>\n<dt>Origen</dt>\n<dd>Mineral de leonardita</dd>\n<dt>Azufre</dt>\n<dd>0.45% en la muestra tal como se envió (humedad de la muestra 25.81%); 0.61% en base seca</dd>\n",
+   "note": false,
+   "rule": "c41-001",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "dad de la muestra 25.81%); "
+   ],
+   "n": 1,
+   "near": " leonardita</dd>\n<dt>Azufre</dt>\n<dd>0,45% en la muestra tal como se envió (humedad de la muestra 25.81%); 0.61% en base seca</dd>\n<dt>pH</dt>\n<dd>3.84</dd>\n<dt>Forma física</dt>\n<dd>Grán",
+   "note": false,
+   "rule": "c41-002",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "%); 0.61% en base "
+   ],
+   "n": 1,
+   "near": "ufre</dt>\n<dd>0,45% en la muestra tal como se envió (humedad de la muestra 25,81%); 0.61% en base seca</dd>\n<dt>pH</dt>\n<dd>3.84</dd>\n<dt>Forma física</dt>\n<dd>Gránulos</dd>\n<dt>",
+   "note": false,
+   "rule": "c41-003",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "3.84"
+   ],
+   "n": 4,
+   "near": "e envió (humedad de la muestra 25,81%); 0,61% en base seca</dd>\n<dt>pH</dt>\n<dd>3.84</dd>\n<dt>Forma física</dt>\n<dd>Gránulos</dd>\n<dt>Tamaños de envase</dt>\n<dd>500",
+   "note": false,
+   "rule": "c41-004",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "500 a 1,000 ppm"
+   ],
+   "n": 1,
+   "near": "to y aplicar en la zona radicular</td>\n</tr>\n<tr>\n<td>Aspersión foliar</td>\n<td>500 a 1,000 ppm</td>\n<td>Concentración de la solución, no un peso por hectárea</td>\n</tr>\n<tr>\n",
+   "note": false,
+   "rule": "c41-005",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "dad de la muestra 25.81%) o "
+   ],
+   "n": 2,
+   "near": " mineral de leonardita; el azufre es 0,45% en la muestra tal como se envió (humedad de la muestra 25.81%) o 0.61% en base seca; pH 3,84. Aparte del mínimo garantizado de ácido húmico, esto",
+   "note": false,
+   "rule": "c41-007",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "%) o 0.61% en base "
+   ],
+   "n": 2,
+   "near": " el azufre es 0,45% en la muestra tal como se envió (humedad de la muestra 25,81%) o 0.61% en base seca; pH 3,84. Aparte del mínimo garantizado de ácido húmico, estos son valores ",
+   "note": false,
+   "rule": "c41-008",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " Análisis típico: 0.45% de azufr"
+   ],
+   "n": 1,
+   "near": "eonardita. Ácido húmico garantizado: al menos 82% según análisis de laboratorio. Análisis típico: 0.45% de azufre en la muestra tal como se envió, pH 3,84. Certificado de análisis del lote sum",
+   "note": false,
+   "rule": "c41-010",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-durian-fruit-trees-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "500 a 1,000 ppm"
+   ],
+   "n": 2,
+   "near": "después de la plantación</td>\n</tr>\n<tr>\n<td><strong>Cítricos</strong></td>\n<td>500 a 1,000 ppm</td>\n<td>Fertirrigación o drench al suelo</td>\n<td>Cada 8 semanas durante la te",
+   "note": false,
+   "rule": "c41-005",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-durian-fruit-trees-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "750 a 1,000 ppm"
+   ],
+   "n": 2,
+   "near": "Frecuencia</th>\n</tr></thead>\n<tbody>\n<tr>\n<td><strong>Durián</strong></td>\n<td>750 a 1,000 ppm</td>\n<td>Drench al suelo o fertirrigación</td>\n<td>Cada 6 a 8 semanas durante e",
+   "note": false,
+   "rule": "c41-012",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-durian-fruit-trees-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "e SoilBoost EA en 1,000 litros de"
+   ],
+   "n": 1,
+   "near": "-top:25px;margin-bottom:15px\">Aspersión foliar</h3>\n<p>Disuelva de 500 a 750 g de SoilBoost EA en 1,000 litros de agua para obtener una solución de 500 a 750 ppm. Es un valor de planificación p",
+   "note": false,
+   "rule": "c41-013",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-durian-fruit-trees-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "15 kg producen de 10,000 a "
+   ],
+   "n": 1,
+   "near": "ua depende del tamaño y el espaciamiento de los árboles: a 750 a 1000 ppm, 10 a 15 kg producen de 10,000 a 20,000 litros de solución.</div>\n<h3 style=\"color:#0F4C3A;margin-top:25px;margin",
+   "note": false,
+   "rule": "c41-015",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-durian-fruit-trees-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " a 20,000 litros de"
+   ],
+   "n": 1,
+   "near": "el espaciamiento de los árboles: a 750 a 1000 ppm, 10 a 15 kg producen de 10 000 a 20,000 litros de solución.</div>\n<h3 style=\"color:#0F4C3A;margin-top:25px;margin-bottom:15px\">Fe",
+   "note": false,
+   "rule": "c41-016",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-durian-fruit-trees-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " 25 kg cubre unas 0.25 a "
+   ],
+   "n": 1,
+   "near": "500 g y 1 kg son adecuadas para ensayos, viveros y parcelas pequeñas. Un saco de 25 kg cubre unas 0.25 a 0.5 ha a la dosis de etiqueta para aplicación esparcida (50 a 100 kg/ha), o unas",
+   "note": false,
+   "rule": "c41-018",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-durian-fruit-trees-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " a 0.5 ha a la d"
+   ],
+   "n": 1,
+   "near": "adas para ensayos, viveros y parcelas pequeñas. Un saco de 25 kg cubre unas 0,25 a 0.5 ha a la dosis de etiqueta para aplicación esparcida (50 a 100 kg/ha), o unas 1.7 a 2.5 ha",
+   "note": false,
+   "rule": "c41-019",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-durian-fruit-trees-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "00 kg/ha), o unas 1.7 a "
+   ],
+   "n": 1,
+   "near": "ubre unas 0,25 a 0,5 ha a la dosis de etiqueta para aplicación esparcida (50 a 100 kg/ha), o unas 1.7 a 2.5 ha a la dosis de etiqueta para drench (10 a 15 kg/ha). Para áreas más grande",
+   "note": false,
+   "rule": "c41-020",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-durian-fruit-trees-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " a 2.5 ha a la d"
+   ],
+   "n": 1,
+   "near": "ha a la dosis de etiqueta para aplicación esparcida (50 a 100 kg/ha), o unas 1,7 a 2.5 ha a la dosis de etiqueta para drench (10 a 15 kg/ha). Para áreas más grandes, solicite u",
+   "note": false,
+   "rule": "c41-021",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-vs-compost-humic-acid-comparison",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "alma de aceite de 1,000 hectáreas"
+   ],
+   "n": 1,
+   "near": "ura de plantación, la escala importa. Como ejemplo sencillo, una plantación de palma de aceite de 1,000 hectáreas que aplique compost a 5 toneladas/ha necesitaría 5,000 toneladas de material, l",
+   "note": false,
+   "rule": "c41-022",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-vs-compost-humic-acid-comparison",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "as/ha necesitaría 5,000 toneladas"
+   ],
+   "n": 1,
+   "near": " plantación de palma de aceite de 1000 hectáreas que aplique compost a 5 toneladas/ha necesitaría 5,000 toneladas de material, lo que exige una infraestructura considerable de transporte, almac",
+   "note": false,
+   "rule": "c41-023",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " (y apenas del 0.6% en la pl"
+   ],
+   "n": 1,
+   "near": "uinea donde la cobertura de leguminosas fue como máximo del <strong>44%</strong> (y apenas del 0.6% en la plantación más antigua muestreada) y donde la proporción de nitrógeno procedente d",
+   "note": false,
+   "rule": "c41-024",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " (R² = 0.55), y dismi"
+   ],
+   "n": 1,
+   "near": " <strong>fuerte y negativamente correlacionado con el nitrato del suelo</strong> (R² = 0.55), y disminuyó marcadamente cuando el N-nitrato del suelo superó los <strong>5 mg/kg</stro",
+   "note": false,
+   "rule": "c41-025",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "0.3 a "
+   ],
+   "n": 3,
+   "near": "gún Pardon et al. (2016), midió solo la biomasa aérea y encontró apenas <strong>0.3 a 34.2 kg N/ha</strong>, sin contar la renovación de raíces; las estimaciones mala",
+   "note": false,
+   "rule": "c41-026",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " a 34.2 kg N/ha"
+   ],
+   "n": 3,
+   "near": " Pardon et al. (2016), midió solo la biomasa aérea y encontró apenas <strong>0,3 a 34.2 kg N/ha</strong>, sin contar la renovación de raíces; las estimaciones malasias más ant",
+   "note": false,
+   "rule": "c41-027",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "97.3 y un "
+   ],
+   "n": 1,
+   "near": "xonopus compressus</em>) redujeron el peso seco de las malezas entre un <strong>97.3 y un 99.9%</strong> y la densidad de malezas entre un <strong>94.77 y un 99.73%</stro",
+   "note": false,
+   "rule": "c41-028",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " y un 99.9%"
+   ],
+   "n": 1,
+   "near": "pus compressus</em>) redujeron el peso seco de las malezas entre un <strong>97,3 y un 99.9%</strong> y la densidad de malezas entre un <strong>94.77 y un 99.73%</strong>.<",
+   "note": false,
+   "rule": "c41-029",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "94.77 y un "
+   ],
+   "n": 1,
+   "near": "e un <strong>97,3 y un 99,9%</strong> y la densidad de malezas entre un <strong>94.77 y un 99.73%</strong>.<sup><a href=\"#r-samedani\">3</a></sup></p>\n\n<div class=\"csev-not",
+   "note": false,
+   "rule": "c41-030",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " y un 99.73%"
+   ],
+   "n": 1,
+   "near": "<strong>97,3 y un 99,9%</strong> y la densidad de malezas entre un <strong>94,77 y un 99.73%</strong>.<sup><a href=\"#r-samedani\">3</a></sup></p>\n\n<div class=\"csev-note caut",
+   "note": false,
+   "rule": "c41-031",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "duce cerca de 1 a 1.5 t MS/ha/a"
+   ],
+   "n": 1,
+   "near": ">4</a></sup>\n</td>\n<td>Persistencia bajo dosel cerrado, no tonelaje. Aun así produce cerca de 1 a 1.5 t MS/ha/año bajo palma de aceite madura con aproximadamente un 10% de luz<sup><a href=\"#r",
+   "note": false,
+   "rule": "c41-032",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "8.8 t/ha/año "
+   ],
+   "n": 1,
+   "near": "después de la plantación, la pérdida de suelo aumentó con la pendiente: <strong>8.8 t/ha/año a 2°, 24.0 a 5°, 35.4 a 9°, 50.0 a 15°</strong>.<sup><a href=\"#r-afandi\">9</a></",
+   "note": false,
+   "rule": "c41-033",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " t/ha/año a 2°, 24.0 a 5°, "
+   ],
+   "n": 1,
+   "near": "pués de la plantación, la pérdida de suelo aumentó con la pendiente: <strong>8,8 t/ha/año a 2°, 24.0 a 5°, 35.4 a 9°, 50.0 a 15°</strong>.<sup><a href=\"#r-afandi\">9</a></sup>\n</li>\n<li>La",
+   "note": false,
+   "rule": "c41-034",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " a 5°, 35.4 a 9°, "
+   ],
+   "n": 1,
+   "near": "n, la pérdida de suelo aumentó con la pendiente: <strong>8,8 t/ha/año a 2°, 24,0 a 5°, 35.4 a 9°, 50.0 a 15°</strong>.<sup><a href=\"#r-afandi\">9</a></sup>\n</li>\n<li>La escorrentí",
+   "note": false,
+   "rule": "c41-035",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " a 9°, 50.0 a 15°"
+   ],
+   "n": 1,
+   "near": "da de suelo aumentó con la pendiente: <strong>8,8 t/ha/año a 2°, 24,0 a 5°, 35,4 a 9°, 50.0 a 15°</strong>.<sup><a href=\"#r-afandi\">9</a></sup>\n</li>\n<li>La escorrentía fue del ",
+   "note": false,
+   "rule": "c41-036",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "correntía fue del 30.8% con las "
+   ],
+   "n": 1,
+   "near": "4 a 9°, 50,0 a 15°</strong>.<sup><a href=\"#r-afandi\">9</a></sup>\n</li>\n<li>La escorrentía fue del 30.8% con las hojas (frondas) apiladas a favor de la pendiente, del 17.9% con apilamiento de h",
+   "note": false,
+   "rule": "c41-037",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "la pendiente, del 17.9% con apil"
+   ],
+   "n": 1,
+   "near": "i>\n<li>La escorrentía fue del 30,8% con las hojas (frondas) apiladas a favor de la pendiente, del 17.9% con apilamiento de hojas en curvas de nivel y del 10.7% al añadir fosas de sedimentación",
+   "note": false,
+   "rule": "c41-038",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "as de nivel y del 10.7% al añadi"
+   ],
+   "n": 1,
+   "near": "as) apiladas a favor de la pendiente, del 17,9% con apilamiento de hojas en curvas de nivel y del 10.7% al añadir fosas de sedimentación.<sup><a href=\"#r-afandi\">9</a></sup>\n</li>\n<li>En uno d",
+   "note": false,
+   "rule": "c41-039",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "5,370 kg/ha"
+   ],
+   "n": 1,
+   "near": "s anteriores que revisa el boletín, la cobertura de leguminosas produjo <strong>5,370 kg/ha</strong> de materia seca frente a <strong>1,930 kg/ha</strong> de la cobertura ",
+   "note": false,
+   "rule": "c41-040",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "1,930 kg/ha"
+   ],
+   "n": 1,
+   "near": "eguminosas produjo <strong>5370 kg/ha</strong> de materia seca frente a <strong>1,930 kg/ha</strong> de la cobertura natural de malezas, aportando 113 kg de N, 11 kg de P ",
+   "note": false,
+   "rule": "c41-041",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Esos valores de 8.8 a 50 t/ha"
+   ],
+   "n": 1,
+   "near": " las cifras por pendiente como una comparación de cultivos de cobertura</h3>\n<p>Esos valores de 8.8 a 50 t/ha/año proceden todos de parcelas con cobertura de leguminosas en distintas pendie",
+   "note": false,
+   "rule": "c41-042",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "88 ± 9.1%"
+   ],
+   "n": 1,
+   "near": "Un análisis de germinación de laboratorio publicado en 2024 registró un <strong>88 ± 9.1%</strong> de germinación con un corte de la cubierta combinado con un tratamient",
+   "note": false,
+   "rule": "c41-043",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "de germinación de 4.25 días."
+   ],
+   "n": 1,
+   "near": "orte de la cubierta combinado con un tratamiento fungicida, con un tiempo medio de germinación de 4.25 días.<sup><a href=\"#r-hastuti\">12</a></sup></p>\n\n<h3>El vigor tiene dos caras</h3>\n<p",
+   "note": false,
+   "rule": "c41-044",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "rivado de carbón (0.05 a "
+   ],
+   "n": 1,
+   "near": "estudio de laboratorio con tres suelos italianos, dosis bajas de ácido húmico derivado de carbón (0.05 a 0.10 g/kg) mejoraron la estabilidad de los agregados entre un <strong>40 y un 12",
+   "note": false,
+   "rule": "c41-045",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " a 0.10 g/kg) mej"
+   ],
+   "n": 1,
+   "near": " con tres suelos italianos, dosis bajas de ácido húmico derivado de carbón (0,05 a 0.10 g/kg) mejoraron la estabilidad de los agregados entre un <strong>40 y un 120%</strong>. L",
+   "note": false,
+   "rule": "c41-046",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "a dosis más alta (1.00 g/kg), pe"
+   ],
+   "n": 1,
+   "near": "capacidad de agua disponible aumentó entre un <strong>10 y un 30%</strong> con la dosis más alta (1.00 g/kg), pero por encima de 0.05 g/kg las diferencias en las propiedades hídricas del suelo",
+   "note": false,
+   "rule": "c41-047",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ero por encima de 0.05 g/kg las "
+   ],
+   "n": 1,
+   "near": "mentó entre un <strong>10 y un 30%</strong> con la dosis más alta (1,00 g/kg), pero por encima de 0.05 g/kg las diferencias en las propiedades hídricas del suelo no fueron significativas.<sup>",
+   "note": false,
+   "rule": "c41-048",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "endo cerca de 1 a 1.5 t de mate"
+   ],
+   "n": 1,
+   "near": "plantaciones de más de cinco años, y Tropical Forages registra que sigue produciendo cerca de 1 a 1.5 t de materia seca por hectárea al año bajo palma de aceite madura. <em>Pueraria phaseoloi",
+   "note": false,
+   "rule": "c41-051",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "endo cerca de 1 a 1.5 toneladas"
+   ],
+   "n": 1,
+   "near": "plantaciones de más de cinco años, y Tropical Forages registra que sigue produciendo cerca de 1 a 1.5 toneladas de materia seca por hectárea al año bajo palma de aceite madura. Pueraria phase",
+   "note": false,
+   "rule": "c41-052",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "500 a 1,000 ppm"
+   ],
+   "n": 1,
+   "near": " el ciclo de fertirrigación</td>\n</tr>\n      <tr>\n<td>Aspersión foliar</td>\n<td>500 a 1,000 ppm</td>\n<td>0.5 a 1.0 g de producto por litro de solución de aspersión</td>\n</tr>\n",
+   "note": false,
+   "rule": "c41-005",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "0.5 a "
+   ],
+   "n": 1,
+   "near": "ión</td>\n</tr>\n      <tr>\n<td>Aspersión foliar</td>\n<td>500 a 1000 ppm</td>\n<td>0.5 a 1.0 g de producto por litro de solución de aspersión</td>\n</tr>\n      <tr>\n<td>P",
+   "note": false,
+   "rule": "c41-053",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " a 1.0 g de prod"
+   ],
+   "n": 1,
+   "near": "</td>\n</tr>\n      <tr>\n<td>Aspersión foliar</td>\n<td>500 a 1000 ppm</td>\n<td>0,5 a 1.0 g de producto por litro de solución de aspersión</td>\n</tr>\n      <tr>\n<td>Por hoyo de si",
+   "note": false,
+   "rule": "c41-054",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " del producto: pH 3.84 y azufre "
+   ],
+   "n": 1,
+   "near": "ípico (valores típicos, no garantizados), según el certificado de análisis (COA) del producto: pH 3.84 y azufre 0.45 por ciento tal como se envía (0.61 por ciento en base seca). Los valores va",
+   "note": false,
+   "rule": "c41-055",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " y azufre 0.45 por cient"
+   ],
+   "n": 1,
+   "near": ", no garantizados), según el certificado de análisis (COA) del producto: pH 3,84 y azufre 0.45 por ciento tal como se envía (0.61 por ciento en base seca). Los valores varían entre lot",
+   "note": false,
+   "rule": "c41-056",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "al como se envía (0.61 por cient"
+   ],
+   "n": 1,
+   "near": "l certificado de análisis (COA) del producto: pH 3,84 y azufre 0,45 por ciento tal como se envía (0.61 por ciento en base seca). Los valores varían entre lotes; el certificado de análisis del ",
+   "note": false,
+   "rule": "c41-057",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ficativas (p &lt; 0.01). SoilBoo"
+   ],
+   "n": 1,
+   "near": " al testigo). Todas las diferencias de crecimiento fueron estadísticamente significativas (p &lt; 0.01). SoilBoost EA es un acondicionador de suelo a base de ácido húmico que ayuda a que el fe",
+   "note": false,
+   "rule": "c41-058",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ficativas (p &lt; 0.01). La mejo"
+   ],
+   "n": 1,
+   "near": "licación)</h2>\n<p>Todas las diferencias siguientes fueron estadísticamente significativas (p &lt; 0.01). La mejor combinación que se muestra es T4 (fertilización completa más SoilBoost EA al 1",
+   "note": false,
+   "rule": "c41-059",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "10.5"
+   ],
+   "n": 1,
+   "near": "T4)</th>\n</tr></thead>\n<tbody>\n<tr>\n<td>Perímetro del pseudotallo (cm)</td>\n<td>10.5</td>\n<td>13.6</td>\n<td>21.5</td>\n</tr>\n<tr>\n<td>Altura de la planta (cm)</td>\n<",
+   "note": false,
+   "rule": "c41-060",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "13.6"
+   ],
+   "n": 1,
+   "near": "</thead>\n<tbody>\n<tr>\n<td>Perímetro del pseudotallo (cm)</td>\n<td>10,5</td>\n<td>13.6</td>\n<td>21.5</td>\n</tr>\n<tr>\n<td>Altura de la planta (cm)</td>\n<td>57.9</td>\n<",
+   "note": false,
+   "rule": "c41-061",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "21.5"
+   ],
+   "n": 1,
+   "near": "y>\n<tr>\n<td>Perímetro del pseudotallo (cm)</td>\n<td>10,5</td>\n<td>13,6</td>\n<td>21.5</td>\n</tr>\n<tr>\n<td>Altura de la planta (cm)</td>\n<td>57.9</td>\n<td>86.6</td>\n<",
+   "note": false,
+   "rule": "c41-062",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "57.9"
+   ],
+   "n": 3,
+   "near": "d>\n<td>13,6</td>\n<td>21,5</td>\n</tr>\n<tr>\n<td>Altura de la planta (cm)</td>\n<td>57.9</td>\n<td>86.6</td>\n<td>131.0</td>\n</tr>\n<tr>\n<td>Hojas (frondas) vivas (n.º)</t",
+   "note": false,
+   "rule": "c41-063",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "86.6"
+   ],
+   "n": 3,
+   "near": "d>\n<td>21,5</td>\n</tr>\n<tr>\n<td>Altura de la planta (cm)</td>\n<td>57,9</td>\n<td>86.6</td>\n<td>131.0</td>\n</tr>\n<tr>\n<td>Hojas (frondas) vivas (n.º)</td>\n<td>9.3</td",
+   "note": false,
+   "rule": "c41-064",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "131.0"
+   ],
+   "n": 3,
+   "near": "d>\n</tr>\n<tr>\n<td>Altura de la planta (cm)</td>\n<td>57,9</td>\n<td>86,6</td>\n<td>131.0</td>\n</tr>\n<tr>\n<td>Hojas (frondas) vivas (n.º)</td>\n<td>9.3</td>\n<td>10.7</td>",
+   "note": false,
+   "rule": "c41-065",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "9.3"
+   ],
+   "n": 1,
+   "near": "td>86,6</td>\n<td>131,0</td>\n</tr>\n<tr>\n<td>Hojas (frondas) vivas (n.º)</td>\n<td>9.3</td>\n<td>10.7</td>\n<td>12.4</td>\n</tr>\n<tr>\n<td>Hojas producidas (n.º)</td>\n<td",
+   "note": false,
+   "rule": "c41-066",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "10.7"
+   ],
+   "n": 1,
+   "near": "<td>131,0</td>\n</tr>\n<tr>\n<td>Hojas (frondas) vivas (n.º)</td>\n<td>9,3</td>\n<td>10.7</td>\n<td>12.4</td>\n</tr>\n<tr>\n<td>Hojas producidas (n.º)</td>\n<td>9.1</td>\n<td>",
+   "note": false,
+   "rule": "c41-067",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "12.4"
+   ],
+   "n": 1,
+   "near": "\n</tr>\n<tr>\n<td>Hojas (frondas) vivas (n.º)</td>\n<td>9,3</td>\n<td>10,7</td>\n<td>12.4</td>\n</tr>\n<tr>\n<td>Hojas producidas (n.º)</td>\n<td>9.1</td>\n<td>10.8</td>\n<td>",
+   "note": false,
+   "rule": "c41-068",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "9.1"
+   ],
+   "n": 1,
+   "near": "/td>\n<td>10,7</td>\n<td>12,4</td>\n</tr>\n<tr>\n<td>Hojas producidas (n.º)</td>\n<td>9.1</td>\n<td>10.8</td>\n<td>13.1</td>\n</tr>\n</tbody>\n</table></div>\n<figure class=\"e",
+   "note": false,
+   "rule": "c41-069",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "10.8"
+   ],
+   "n": 1,
+   "near": "</td>\n<td>12,4</td>\n</tr>\n<tr>\n<td>Hojas producidas (n.º)</td>\n<td>9,1</td>\n<td>10.8</td>\n<td>13.1</td>\n</tr>\n</tbody>\n</table></div>\n<figure class=\"ev-card\" style=",
+   "note": false,
+   "rule": "c41-070",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "13.1"
+   ],
+   "n": 1,
+   "near": "</td>\n</tr>\n<tr>\n<td>Hojas producidas (n.º)</td>\n<td>9,1</td>\n<td>10,8</td>\n<td>13.1</td>\n</tr>\n</tbody>\n</table></div>\n<figure class=\"ev-card\" style=\"text-align:ce",
+   "note": false,
+   "rule": "c41-071",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ativas con p &lt; 0.01."
+   ],
+   "n": 1,
+   "near": "no Lacatan, 3 meses después de la aplicación. FPA EUP 3227. Diferencias significativas con p &lt; 0.01.</figcaption>\n</figure>\n<h2>Resultados sobre el suelo y la nutrición</h2>\n<ul>\n<",
+   "note": false,
+   "rule": "c41-075",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "oilBoost EA solo (3.18%) que en "
+   ],
+   "n": 1,
+   "near": "<li>\n<strong>Absorción de nutrientes:</strong> el potasio foliar fue mayor con SoilBoost EA solo (3.18%) que en el testigo (2.63%); el nitrógeno también mejoró frente al testigo deficiente.</l",
+   "note": false,
+   "rule": "c41-076",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ue en el testigo (2.63%); el nit"
+   ],
+   "n": 1,
+   "near": "nutrientes:</strong> el potasio foliar fue mayor con SoilBoost EA solo (3,18%) que en el testigo (2.63%); el nitrógeno también mejoró frente al testigo deficiente.</li>\n<li>\n<strong>Fertilidad",
+   "note": false,
+   "rule": "c41-077",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " el pH del suelo (5.8 frente a "
+   ],
+   "n": 1,
+   "near": "nible y el potasio intercambiable por encima del testigo sin fertilizar, y elevó el pH del suelo (5.8 frente a 5.1 en el testigo).</li>\n<li>\n<strong>Capacidad de retención de agua:</strong> e",
+   "note": false,
+   "rule": "c41-078",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " frente a 5.1 en el tes"
+   ],
+   "n": 1,
+   "near": "tercambiable por encima del testigo sin fertilizar, y elevó el pH del suelo (5,8 frente a 5.1 en el testigo).</li>\n<li>\n<strong>Capacidad de retención de agua:</strong> el suelo trata",
+   "note": false,
+   "rule": "c41-079",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " retuvo más agua (88.7% con la d"
+   ],
+   "n": 1,
+   "near": "trong>Capacidad de retención de agua:</strong> el suelo tratado con SoilBoost EA retuvo más agua (88.7% con la dosis completa frente a 80.0% en el testigo) y se secó más lentamente.</li>\n</ul>",
+   "note": false,
+   "rule": "c41-080",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "completa frente a 80.0% en el te"
+   ],
+   "n": 1,
+   "near": "</strong> el suelo tratado con SoilBoost EA retuvo más agua (88,7% con la dosis completa frente a 80.0% en el testigo) y se secó más lentamente.</li>\n</ul>\n<h2>Lo que muestra este ensayo y lo ",
+   "note": false,
+   "rule": "c41-081",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ". pH 3.84. Azufre "
+   ],
+   "n": 1,
+   "near": "Garantizado: al menos 82% de ácido húmico según análisis de laboratorio</strong>. pH 3.84. Azufre 0.45% en la muestra tal como se recibió (la muestra tenía 25.81% de humedad), eq",
+   "note": false,
+   "rule": "c41-088",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ". Azufre 0.45% en la mu"
+   ],
+   "n": 1,
+   "near": "do: al menos 82% de ácido húmico según análisis de laboratorio</strong>. pH 3,84. Azufre 0.45% en la muestra tal como se recibió (la muestra tenía 25.81% de humedad), equivalente a 0.",
+   "note": false,
+   "rule": "c41-089",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "(la muestra tenía 25.81% de humed"
+   ],
+   "n": 1,
+   "near": "e laboratorio</strong>. pH 3,84. Azufre 0,45% en la muestra tal como se recibió (la muestra tenía 25.81% de humedad), equivalente a 0.61% en base seca. Verifique siempre en qué base se expresa ",
+   "note": false,
+   "rule": "c41-090",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "d), equivalente a 0.61% en base "
+   ],
+   "n": 1,
+   "near": "zufre 0,45% en la muestra tal como se recibió (la muestra tenía 25,81% de humedad), equivalente a 0.61% en base seca. Verifique siempre en qué base se expresa una cifra de azufre.<br>\n<strong>",
+   "note": false,
+   "rule": "c41-091",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "solución de 500 a 1,000 ppm."
+   ],
+   "n": 1,
+   "near": "ua y aplicado a la zona radicular.</li>\n<li>\n<strong>Aspersión foliar:</strong> solución de 500 a 1,000 ppm.</li>\n<li>\n<strong>Cultivos arbóreos:</strong> 20 a 50 g por hoyo de plantación,",
+   "note": false,
+   "rule": "c41-092",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ativas con p &lt; 0.01):"
+   ],
+   "n": 1,
+   "near": " meses después de la aplicación (todas las diferencias estadísticamente significativas con p &lt; 0.01):</p>\n<ul>\n<li>SoilBoost EA por sí solo produjo plántulas más altas, con mayor gr",
+   "note": false,
+   "rule": "c41-093",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "e agua del suelo (88.7% frente a"
+   ],
+   "n": 1,
+   "near": " potasio disponibles, elevó el pH del suelo y mejoró la capacidad de retención de agua del suelo (88.7% frente a 80.0% en el testigo sin tratar), con un secado más lento del suelo.</li>\n</ul>\n",
+   "note": false,
+   "rule": "c41-094",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "% frente a 80.0% en el te"
+   ],
+   "n": 1,
+   "near": "elevó el pH del suelo y mejoró la capacidad de retención de agua del suelo (88,7% frente a 80.0% en el testigo sin tratar), con un secado más lento del suelo.</li>\n</ul>\n<p>Consulte el ",
+   "note": false,
+   "rule": "c41-095",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ". pH 3.84. Azufre "
+   ],
+   "n": 1,
+   "near": "Garantizado: al menos 82% de ácido húmico según análisis de laboratorio</strong>. pH 3.84. Azufre 0.45% en la muestra tal como se recibió (la muestra tenía 25.81% de humedad), eq",
+   "note": false,
+   "rule": "c41-088",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ". Azufre 0.45% en la mu"
+   ],
+   "n": 1,
+   "near": "do: al menos 82% de ácido húmico según análisis de laboratorio</strong>. pH 3,84. Azufre 0.45% en la muestra tal como se recibió (la muestra tenía 25.81% de humedad), equivalente a 0.",
+   "note": false,
+   "rule": "c41-089",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "(la muestra tenía 25.81% de humed"
+   ],
+   "n": 1,
+   "near": "e laboratorio</strong>. pH 3,84. Azufre 0,45% en la muestra tal como se recibió (la muestra tenía 25.81% de humedad), equivalente a 0.61% en base seca. Verifique siempre en qué base se expresa ",
+   "note": false,
+   "rule": "c41-090",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "d), equivalente a 0.61% en base "
+   ],
+   "n": 1,
+   "near": "zufre 0,45% en la muestra tal como se recibió (la muestra tenía 25,81% de humedad), equivalente a 0.61% en base seca. Verifique siempre en qué base se expresa una cifra de azufre.<br>\n<strong>",
+   "note": false,
+   "rule": "c41-091",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ativas con p &lt; 0.01):"
+   ],
+   "n": 1,
+   "near": " meses después de la aplicación (todas las diferencias estadísticamente significativas con p &lt; 0.01):</p>\n<ul>\n<li>SoilBoost EA por sí solo produjo plántulas más altas, con mayor gr",
+   "note": false,
+   "rule": "c41-093",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "e agua del suelo (88.7% frente a"
+   ],
+   "n": 1,
+   "near": " potasio disponibles, elevó el pH del suelo y mejoró la capacidad de retención de agua del suelo (88.7% frente a 80.0% en el testigo sin tratar), con un secado más lento del suelo.</li>\n</ul>\n",
+   "note": false,
+   "rule": "c41-094",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "% frente a 80.0% en el te"
+   ],
+   "n": 1,
+   "near": "elevó el pH del suelo y mejoró la capacidad de retención de agua del suelo (88,7% frente a 80.0% en el testigo sin tratar), con un secado más lento del suelo.</li>\n</ul>\n<p>Consulte el ",
+   "note": false,
+   "rule": "c41-095",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "solución de 500 a 1,000 ppm"
+   ],
+   "n": 1,
+   "near": "n solución:</strong> 10 a 15 kg/ha</li>\n<li>\n<strong>Aspersión foliar:</strong> solución de 500 a 1,000 ppm</li>\n<li>\n<strong>Cultivos arbóreos:</strong> 20 a 50 g por hoyo de plantación,",
+   "note": false,
+   "rule": "c41-096",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soil-conditioner-soilboost-ea-500g",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ". pH 3.84. Azufre "
+   ],
+   "n": 1,
+   "near": "Garantizado: al menos 82% de ácido húmico según análisis de laboratorio</strong>. pH 3.84. Azufre 0.45% en la muestra tal como se recibió (la muestra tenía 25.81% de humedad), eq",
+   "note": false,
+   "rule": "c41-088",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soil-conditioner-soilboost-ea-500g",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ". Azufre 0.45% en la mu"
+   ],
+   "n": 1,
+   "near": "do: al menos 82% de ácido húmico según análisis de laboratorio</strong>. pH 3,84. Azufre 0.45% en la muestra tal como se recibió (la muestra tenía 25.81% de humedad), equivalente a 0.",
+   "note": false,
+   "rule": "c41-089",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soil-conditioner-soilboost-ea-500g",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "(la muestra tenía 25.81% de humed"
+   ],
+   "n": 1,
+   "near": "e laboratorio</strong>. pH 3,84. Azufre 0,45% en la muestra tal como se recibió (la muestra tenía 25.81% de humedad), equivalente a 0.61% en base seca. Verifique siempre en qué base se expresa ",
+   "note": false,
+   "rule": "c41-090",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soil-conditioner-soilboost-ea-500g",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "d), equivalente a 0.61% en base "
+   ],
+   "n": 1,
+   "near": "zufre 0,45% en la muestra tal como se recibió (la muestra tenía 25,81% de humedad), equivalente a 0.61% en base seca. Verifique siempre en qué base se expresa una cifra de azufre.<br>\n<strong>",
+   "note": false,
+   "rule": "c41-091",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soil-conditioner-soilboost-ea-500g",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ativas con p &lt; 0.01):"
+   ],
+   "n": 1,
+   "near": " meses después de la aplicación (todas las diferencias estadísticamente significativas con p &lt; 0.01):</p>\n<ul>\n<li>SoilBoost EA por sí solo produjo plántulas más altas, con mayor gr",
+   "note": false,
+   "rule": "c41-093",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soil-conditioner-soilboost-ea-500g",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "e agua del suelo (88.7% frente a"
+   ],
+   "n": 1,
+   "near": " potasio disponibles, elevó el pH del suelo y mejoró la capacidad de retención de agua del suelo (88.7% frente a 80.0% en el testigo sin tratar), con un secado más lento del suelo.</li>\n</ul>\n",
+   "note": false,
+   "rule": "c41-094",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soil-conditioner-soilboost-ea-500g",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "% frente a 80.0% en el te"
+   ],
+   "n": 1,
+   "near": "elevó el pH del suelo y mejoró la capacidad de retención de agua del suelo (88,7% frente a 80.0% en el testigo sin tratar), con un secado más lento del suelo.</li>\n</ul>\n<p>Las tablas d",
+   "note": false,
+   "rule": "c41-095",
+   "type": "product"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "c41-001 | es | page | change": {
+   "matches": 3,
+   "records": 1
+  },
+  "c41-002 | es | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "c41-003 | es | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "c41-004 | es | page | change": {
+   "matches": 4,
+   "records": 1
+  },
+  "c41-005 | es | page | change": {
+   "matches": 4,
+   "records": 3
+  },
+  "c41-007 | es | page | change": {
+   "matches": 4,
+   "records": 2
+  },
+  "c41-008 | es | page | change": {
+   "matches": 4,
+   "records": 2
+  },
+  "c41-010 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-012 | es | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "c41-013 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-015 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-016 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-018 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-019 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-020 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-021 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-022 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-023 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-024 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-025 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-026 | es | page | change": {
+   "matches": 3,
+   "records": 1
+  },
+  "c41-027 | es | page | change": {
+   "matches": 3,
+   "records": 1
+  },
+  "c41-028 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-029 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-030 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-031 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-032 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-033 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-034 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-035 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-036 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-037 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-038 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-039 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-040 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-041 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-042 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-043 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-044 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-045 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-046 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-047 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-048 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-051 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-052 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-053 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-054 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-055 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-056 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-057 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-058 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-059 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-060 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-061 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-062 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-063 | es | page | change": {
+   "matches": 3,
+   "records": 1
+  },
+  "c41-064 | es | page | change": {
+   "matches": 3,
+   "records": 1
+  },
+  "c41-065 | es | page | change": {
+   "matches": 3,
+   "records": 1
+  },
+  "c41-066 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-067 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-068 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-069 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-070 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-071 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-075 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-076 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-077 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-078 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-079 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-080 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-081 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-082 | es | page | change": {
+   "matches": 4,
+   "records": 1
+  },
+  "c41-083 | es | page | change": {
+   "matches": 4,
+   "records": 1
+  },
+  "c41-088 | es | product | change": {
+   "matches": 3,
+   "records": 3
+  },
+  "c41-089 | es | product | change": {
+   "matches": 3,
+   "records": 3
+  },
+  "c41-090 | es | product | change": {
+   "matches": 3,
+   "records": 3
+  },
+  "c41-091 | es | product | change": {
+   "matches": 3,
+   "records": 3
+  },
+  "c41-092 | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c41-093 | es | product | change": {
+   "matches": 3,
+   "records": 3
+  },
+  "c41-094 | es | product | change": {
+   "matches": 3,
+   "records": 3
+  },
+  "c41-095 | es | product | change": {
+   "matches": 3,
+   "records": 3
+  },
+  "c41-096 | es | product | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
