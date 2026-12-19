@@ -1,12 +1,12 @@
 {
  "store": "chemiseed",
  "active": true,
- "apply": false,
+ "apply": true,
  "languages": [
   "es"
  ],
  "report_outdated": true,
- "status": "cs-041, 20 Dec 2026: Spanish SoilBoost pages write numbers the English way (Shaharil 20 Dec 00:01: 'the Spanish SoilBoost page writes numbers the English way'). 10 records: the three SoilBoost products (plant-boost, soilboost-ea-1kg, soil-conditioner-soilboost-ea-500g) and seven SoilBoost pages, 129 numbers, one field each. Approved Spanish number format (15 Dec 2026): decimal comma; thousands from five digits grouped with a no-break space (14 320 000); four-digit numbers unspaced (1000); a percent sign stays as written (17,5%). Only Spanish translations change, and in them only the number tokens; figures are unchanged. Each rule names its records by handle and carries its own context. Left as they are: CC BY 4.0, version labels (TSPKS 2.0, Version 2.2, version 1.0), Brazil's Decreto 10.586, DOIs and other web addresses, English titles in reference lists, gene names (NRT2.1), form option values (English codes), and the Spanish fields the store marks outdated. Simulated on the Spanish text of all 258 pages, articles, products and collections (20 Dec 2026, 00:50 MYT): only the intended fields change, nothing else; the 23 structured-data blocks stay valid JSON. Dry run first.",
+ "status": "cs-041, 20 Dec 2026: Spanish SoilBoost pages write numbers the English way (Shaharil 20 Dec 00:01: 'the Spanish SoilBoost page writes numbers the English way'). 10 records: the three SoilBoost products (plant-boost, soilboost-ea-1kg, soil-conditioner-soilboost-ea-500g) and seven SoilBoost pages, 129 numbers, one field each. Approved Spanish number format (15 Dec 2026): decimal comma; thousands from five digits grouped with a no-break space (14 320 000); four-digit numbers unspaced (1000); a percent sign stays as written (17,5%). Only Spanish translations change, and in them only the number tokens; figures are unchanged. Each rule names its records by handle and carries its own context. Left as they are: CC BY 4.0, version labels (TSPKS 2.0, Version 2.2, version 1.0), Brazil's Decreto 10.586, DOIs and other web addresses, English titles in reference lists, gene names (NRT2.1), form option values (English codes), and the Spanish fields the store marks outdated. Simulated on the Spanish text of all 258 pages, articles, products and collections (20 Dec 2026, 00:50 MYT): only the intended fields change, nothing else; the 23 structured-data blocks stay valid JSON. Dry run first. Shaharil's yes 20 Dec 2026 01:16 MYT ('then we go live after', after the Spanish erosion calculator). CS v69 published 01:33 MYT. Applying.",
  "rules": [
   {
    "id": "c41-001",
