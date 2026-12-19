@@ -1,6 +1,6 @@
 {
  "store": "chemiseed",
- "active": true,
+ "active": false,
  "apply": true,
  "languages": [
   "ms",
@@ -10,7 +10,7 @@
   "pt-BR",
   "th"
  ],
- "status": "cs-043, 20 Dec 2026: the soil erosion calculator script in Shopify Files (erc-chemiseed-v4.js) was replaced in place at 01:35 MYT with the version that adds Spanish (Shaharil 20 Dec 01:16 MYT: 'fix this on chemiseed: The erosion calculator is still in English on Spanish pages ... then we go live after'). The file is now ?v=1797701740; Shopify's CDN keeps serving the old file for the old ?v=1797404790, so the page bodies must name the new ?v. Only the version number in the script address changes, on the soil erosion calculator page, in English and every translation. The note rule reports any other place that still names the old version. Dry run first. Dry run 17:37Z (01:37 MYT): 4 records (the erosion calculator page in en, ms, id, es), one match each, nothing elsewhere, no errors; fr, pt-BR and th have no translated body. Applying (part of going live, Shaharil 01:16 MYT).",
+ "status": "cs-043, 20 Dec 2026: the soil erosion calculator script in Shopify Files (erc-chemiseed-v4.js) was replaced in place at 01:35 MYT with the version that adds Spanish (Shaharil 20 Dec 01:16 MYT: 'fix this on chemiseed: The erosion calculator is still in English on Spanish pages ... then we go live after'). The file is now ?v=1797701740; Shopify's CDN keeps serving the old file for the old ?v=1797404790, so the page bodies must name the new ?v. Only the version number in the script address changes, on the soil erosion calculator page, in English and every translation. The note rule reports any other place that still names the old version. Dry run first. Dry run 17:37Z (01:37 MYT): 4 records (the erosion calculator page in en, ms, id, es), one match each, nothing elsewhere, no errors; fr, pt-BR and th have no translated body. Applying (part of going live, Shaharil 01:16 MYT). Applied 17:38Z (01:38 MYT): 4 saves, 0 errors, left_after 0. Switched off.",
  "rules": [
   {
    "id": "c43-erc",
