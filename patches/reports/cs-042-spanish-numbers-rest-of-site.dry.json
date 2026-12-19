@@ -1113,6 +1113,20 @@
   },
   {
    "action": "change",
+   "handle": "unit-converter",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "g('uc-lbac').textContent=(k===null?'0':Math.round(k*KGHA_LBAC*10000)/10000);"
+   ],
+   "n": 1,
+   "near": "GAC);}else{var c=num('uc-kgac');k=(c===null?null:c/KGHA_KGAC);put('uc-kgha',k);}g('uc-lbac').textContent=(k===null?'0':Math.round(k*KGHA_LBAC*10000)/10000);}\nfunction wt(from){if(from==='kg'){var k=num('uc-kg');put('uc-lb',k===null?null",
+   "note": false,
+   "rule": "c42-354",
+   "type": "page"
+  },
+  {
+   "action": "change",
    "handle": "document-center",
    "key": "body_html",
    "locale": "es",
@@ -8874,6 +8888,10 @@
   },
   "c42-353 | es | product | change": {
    "matches": 2,
+   "records": 1
+  },
+  "c42-354 | es | page | change": {
+   "matches": 1,
    "records": 1
   }
  }
