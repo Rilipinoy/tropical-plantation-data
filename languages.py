@@ -982,7 +982,8 @@ FORM = {
         ("Company or organisation", {"ms": "Syarikat atau organisasi", "id": "Perusahaan atau organisasi", "es": "Empresa u organización"}),
         ("Email", {"ms": "E-mel", "id": "Email", "es": "Correo electrónico"}),
         ("Phone or WhatsApp", {"ms": "Telefon atau WhatsApp", "id": "Telepon atau WhatsApp", "es": "Teléfono o WhatsApp"}),
-        ("Include your country code, e.g. +60 17-237-4058", {"ms": "Sertakan kod negara anda, cth. +60 17-237-4058", "id": "Sertakan kode negara Anda, mis. +60 17-237-4058", "es": "Incluya el código de su país, por ejemplo +60 17-237-4058"}),
+        # the example is a made-up number, as on the store since cs-039 (18 Dec 2026, audit L14), so the monthly run does not put the real one back
+        ("Include your country code, e.g. +60 12-345 6789", {"ms": "Sertakan kod negara anda, cth. +60 12-345 6789", "id": "Sertakan kode negara Anda, mis. +60 12-345 6789", "es": "Incluya el código de su país, por ejemplo +60 12-345 6789"}),
         ("Country", {"ms": "Negara", "id": "Negara", "es": "País"}),
         ("Select your country or region", {"ms": "Pilih negara atau wilayah anda", "id": "Pilih negara atau wilayah Anda", "es": "Seleccione su país o región"}),
         ("Other or not listed", {"ms": "Lain-lain atau tiada dalam senarai", "id": "Lainnya atau tidak tercantum", "es": "Otro o no figura en la lista"}),

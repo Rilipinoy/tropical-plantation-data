@@ -253,7 +253,7 @@ QF = {
                             "eggplant-long-purple-seeds=Eggplant Long Purple seeds", "squash-extra-maligat-seeds=Squash Extra Maligat seeds", "okra-smooth-green-seeds=Okra Smooth Green seeds",
                             "pechay-black-behi-seeds=Pechay Black Behi seeds", "pole-sitao-super-green-xl-seeds=Pole Sitao Super Green XL seeds", "coconet=Coconet (coco coir net)", "other=Other / not sure"]),
     "chemiseed": dict(home="Malaysia", r1="CSROUTEMY", r2="CSROUTEINTL", blank="", gt="1", cls=' class="tracked-form"', name_l="Full name", company_l="Company or organisation",
-                      phone_h="Include your country code, e.g. +60 17-237-4058", pick="Select", qty="quantity", qty_l="Area (ha) or quantity needed", qty_h="For example 200 ha, 40 bags of 25 kg or 2 tonnes",
+                      phone_h="Include your country code, e.g. +60 12-345 6789", pick="Select", qty="quantity", qty_l="Area (ha) or quantity needed", qty_h="For example 200 ha, 40 bags of 25 kg or 2 tonnes",
                       msg_l="Message", msg_h="Your crop, the planting date and what you need from us.",
                       optin='Send me occasional agronomy updates from Chemiseed. Optional. We will answer your enquiry either way. See our <a href="/pages/privacy-policy">privacy policy</a>.',
                       btn="Send enquiry", note="We reply within one business day (Malaysia time). We use your details only to answer your enquiry and route it to the right team.",
