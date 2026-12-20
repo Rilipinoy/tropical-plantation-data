@@ -1,0 +1,264 @@
+{
+ "check": [],
+ "errors": [],
+ "left_after": [],
+ "mode": "applied",
+ "outdated": [
+  {
+   "handle": "the-science-behind-soil-health-a-beginners-guide-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "summary_html",
+   "locale": "ms",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_title",
+   "locale": "ms",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_description",
+   "locale": "ms",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "summary_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_title",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "summary_html",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_title",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_description",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "33212058632279",
+   "key": "value",
+   "locale": "ms",
+   "type": "metafield"
+  },
+  {
+   "handle": "33212058632279",
+   "key": "value",
+   "locale": "id",
+   "type": "metafield"
+  }
+ ],
+ "patch": "cs-048-outdated-translations",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "the-science-behind-soil-health-a-beginners-guide-chemiseed",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Compártalo con otros agricultores</h4>"
+   ],
+   "n": 1,
+   "near": "encia durante muchos años.</p>\n<div class=\"social-share\">\n<h4>¿Le resultó útil? Compártalo con otros agricultores</h4>\n<div class=\"share-buttons\">\n<a class=\"share-btn share-facebook\" href=\"https://w",
+   "note": false,
+   "rule": "c48-1",
+   "type": "article"
+  },
+  {
+   "action": "refresh",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "summary_html",
+   "locale": "ms",
+   "matched": [],
+   "n": 1,
+   "near": "",
+   "note": false,
+   "rule": "refresh",
+   "type": "article"
+  },
+  {
+   "action": "refresh",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_title",
+   "locale": "ms",
+   "matched": [],
+   "n": 1,
+   "near": "",
+   "note": false,
+   "rule": "refresh",
+   "type": "article"
+  },
+  {
+   "action": "refresh",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_description",
+   "locale": "ms",
+   "matched": [],
+   "n": 1,
+   "near": "",
+   "note": false,
+   "rule": "refresh",
+   "type": "article"
+  },
+  {
+   "action": "refresh",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "summary_html",
+   "locale": "id",
+   "matched": [],
+   "n": 1,
+   "near": "",
+   "note": false,
+   "rule": "refresh",
+   "type": "article"
+  },
+  {
+   "action": "refresh",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_title",
+   "locale": "id",
+   "matched": [],
+   "n": 1,
+   "near": "",
+   "note": false,
+   "rule": "refresh",
+   "type": "article"
+  },
+  {
+   "action": "refresh",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_description",
+   "locale": "id",
+   "matched": [],
+   "n": 1,
+   "near": "",
+   "note": false,
+   "rule": "refresh",
+   "type": "article"
+  },
+  {
+   "action": "refresh",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "summary_html",
+   "locale": "es",
+   "matched": [],
+   "n": 1,
+   "near": "",
+   "note": false,
+   "rule": "refresh",
+   "type": "article"
+  },
+  {
+   "action": "refresh",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_title",
+   "locale": "es",
+   "matched": [],
+   "n": 1,
+   "near": "",
+   "note": false,
+   "rule": "refresh",
+   "type": "article"
+  },
+  {
+   "action": "refresh",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_description",
+   "locale": "es",
+   "matched": [],
+   "n": 1,
+   "near": "",
+   "note": false,
+   "rule": "refresh",
+   "type": "article"
+  },
+  {
+   "action": "refresh",
+   "handle": "33212058632279",
+   "key": "value",
+   "locale": "ms",
+   "matched": [],
+   "n": 1,
+   "near": "",
+   "note": false,
+   "rule": "refresh",
+   "type": "metafield"
+  },
+  {
+   "action": "refresh",
+   "handle": "33212058632279",
+   "key": "value",
+   "locale": "id",
+   "matched": [],
+   "n": 1,
+   "near": "",
+   "note": false,
+   "rule": "refresh",
+   "type": "metafield"
+  }
+ ],
+ "saved": 12,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "c48-1 | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "refresh | es | article | refresh": {
+   "matches": 3,
+   "records": 3
+  },
+  "refresh | id | article | refresh": {
+   "matches": 3,
+   "records": 3
+  },
+  "refresh | id | metafield | refresh": {
+   "matches": 1,
+   "records": 1
+  },
+  "refresh | ms | article | refresh": {
+   "matches": 3,
+   "records": 3
+  },
+  "refresh | ms | metafield | refresh": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
