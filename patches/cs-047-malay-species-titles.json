@@ -1,0 +1,30 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "es",
+  "fr",
+  "pt-BR",
+  "th"
+ ],
+ "report_outdated": true,
+ "status": "cs-047, 21 Dec 2026 (language readiness before the recrawl, item 7): the Malay search titles of three species pages use the Indonesian term 'Penutup Tanah'. Malay uses 'Penutup Bumi', as the other two species and all five Malay product titles already do. PJ 'Benih Pueraria javanica (PJ): Tanaman Penutup Tanah', CP 'Benih Centrosema pubescens (CP): Penutup Tanah' and CC 'Benih Calopogonium caeruleum (CC): Penutup Tanah' end in 'Penutup Bumi' instead. Read 21 Dec 2026: the phrase appears only in these three search titles in the Malay text of the five species products. The other languages are read only for the outdated list. Dry run first.",
+ "rules": [
+  {
+   "id": "c47-1",
+   "locale": "ms",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "pueraria-javanica-pj",
+    "centrosema-pubescens-cp",
+    "calopogonium-caeruleum-cc"
+   ],
+   "find": "Penutup Tanah",
+   "put": "Penutup Bumi"
+  }
+ ]
+}

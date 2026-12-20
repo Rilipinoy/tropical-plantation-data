@@ -1,0 +1,812 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "id"
+ ],
+ "report_outdated": true,
+ "status": "cs-046, 21 Dec 2026 (language readiness before the recrawl, item 6): Indonesian translations write some numbers the English way (0.45%, 25.81%, pH 3.84, RM 1,800, 1,000 ppm). Indonesian form: decimal comma (0,45%), thousands with a full stop (1.000). 82 numbers in 13 Indonesian records, one field each: pages distributor-soilboost-indonesia, soilboost-distributor-borneo, evidence-hub, the cover crop FAQ, llms-txt and the chart labels of the banana field trial; articles on nitrogen fixation, reducing urea, reading soil test reports, replanting soil structure, paddy iron deficiency and liming, and the title of the durian below pH 5 article. /id-id/ shows the same Indonesian text. Left as they are: numbers already in Indonesian form (1.000, 40.000, 1,807 persen), version labels (TSPKS 2.0, RSPO ISH Versi 2.2, CC BY 4.0), Brazil's Decreto 10.586, DOIs, times (pukul 10.00), English titles and headlines in reference lists (less than 40.46 hectares, 100,000 new hectares), SVG coordinates. Only the Indonesian text changes, and in it only the number tokens; figures are unchanged. Simulated on the Indonesian text of all 252 pages, articles and products (21 Dec 2026): only the 13 intended fields change, nothing else; structured data stays valid JSON. Dry run first.",
+ "rules": [
+  {
+   "id": "c46-001",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs"
+   ],
+   "find": "uplai\\ \\(kg\\ N/ha\\)\\ ÷\\ 0\\.46\\ =\\ setara\\ ",
+   "put": "uplai (kg N/ha) ÷ 0,46 = setara "
+  },
+  {
+   "id": "c46-002",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs"
+   ],
+   "find": "gan\\ harga\\ urea\\ RM\\ 1,800\\ per\\ ton,\\ ",
+   "put": "gan harga urea RM 1.800 per ton, "
+  },
+  {
+   "id": "c46-003",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "Di\\ tanah\\ asam\\ \\(pH\\ 5\\.0\\-",
+   "put": "Di tanah asam (pH 5,0-"
+  },
+  {
+   "id": "c46-004",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "\\-5\\.5\\),\\ NH₄⁺\\ ad",
+   "put": "-5,5), NH₄⁺ ad"
+  },
+  {
+   "id": "c46-005",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "\\ pembagian\\ dengan\\ 0\\.46;\\ tambahka",
+   "put": " pembagian dengan 0,46; tambahka"
+  },
+  {
+   "id": "c46-006",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "pH\\ 4\\.5\\-",
+   "put": "pH 4,5-"
+  },
+  {
+   "id": "c46-007",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "\\-5\\.0:",
+   "put": "-5,0:"
+  },
+  {
+   "id": "c46-008",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "pH\\ 5\\.1\\-",
+   "put": "pH 5,1-"
+  },
+  {
+   "id": "c46-009",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "\\-5\\.5:",
+   "put": "-5,5:"
+  },
+  {
+   "id": "c46-010",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "pH\\ 5\\.6\\-",
+   "put": "pH 5,6-"
+  },
+  {
+   "id": "c46-011",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "\\-6\\.5:",
+   "put": "-6,5:"
+  },
+  {
+   "id": "c46-012",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "pH\\ 6\\.6\\-",
+   "put": "pH 6,6-"
+  },
+  {
+   "id": "c46-013",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "\\-7\\.5:",
+   "put": "-7,5:"
+  },
+  {
+   "id": "c46-014",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "andingkan\\ pada\\ pH\\ 6\\.0\\-",
+   "put": "andingkan pada pH 6,0-"
+  },
+  {
+   "id": "c46-015",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "\\-6\\.5\\)\\.\\ Kalium\\ ",
+   "put": "-6,5). Kalium "
+  },
+  {
+   "id": "c46-016",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "\\ \"normal\"\\ pada\\ pH\\ 4\\.5\\ tidak\\ ber",
+   "put": " \"normal\" pada pH 4,5 tidak ber"
+  },
+  {
+   "id": "c46-017",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "anah\\ Anda\\ sekitar\\ 5\\.0,\\ sebagian",
+   "put": "anah Anda sekitar 5,0, sebagian"
+  },
+  {
+   "id": "c46-018",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "san:\\ Jika\\ pH\\ \\&lt;\\ 5\\.5\\ dan\\ uji\\ P",
+   "put": "san: Jika pH &lt; 5,5 dan uji P"
+  },
+  {
+   "id": "c46-019",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "tif\\.\\ Jika\\ pH\\ \\&gt;\\ 6\\.5\\ dan\\ P\\ ren",
+   "put": "tif. Jika pH &gt; 6,5 dan P ren"
+  },
+  {
+   "id": "c46-020",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reading-soil-test-reports-malaysia"
+   ],
+   "find": "pi\\ pH\\ tanah\\ bawah\\ 4\\.5,\\ tanaman\\ ",
+   "put": "pi pH tanah bawah 4,5, tanaman "
+  },
+  {
+   "id": "c46-021",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-replanting-soil-structure-cec-whc",
+    "paddy-iron-deficiency-humic-acid-malaysia"
+   ],
+   "find": "t\\ EA\\ \\(asam\\ humat,\\ 0\\.45%\\ S,\\ pH\\ ",
+   "put": "t EA (asam humat, 0,45% S, pH "
+  },
+  {
+   "id": "c46-022",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-replanting-soil-structure-cec-whc"
+   ],
+   "find": "%\\ S,\\ pH\\ 3\\.84\\)\\ mengandu",
+   "put": "% S, pH 3,84) mengandu"
+  },
+  {
+   "id": "c46-023",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "paddy-iron-deficiency-humic-acid-malaysia"
+   ],
+   "find": "%\\ S,\\ pH\\ 3\\.84\\)\\ yang\\ dia",
+   "put": "% S, pH 3,84) yang dia"
+  },
+  {
+   "id": "c46-024",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "durian-below-ph-5-acidic-soil-stem-canker-fix"
+   ],
+   "find": "urian\\ di\\ bawah\\ pH\\ 5\\.0:\\ bagaiman",
+   "put": "urian di bawah pH 5,0: bagaiman"
+  },
+  {
+   "id": "c46-025",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "liming-acid-soils-tropical-malaysia-guide"
+   ],
+   "find": "engan\\ pH\\ di\\ bawah\\ 5\\.5\\ tidak\\ mem",
+   "put": "engan pH di bawah 5,5 tidak mem"
+  },
+  {
+   "id": "c46-026",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "liming-acid-soils-tropical-malaysia-guide"
+   ],
+   "find": "a\\ tanah\\ dengan\\ pH\\ 6\\.0\\ memberika",
+   "put": "a tanah dengan pH 6,0 memberika"
+  },
+  {
+   "id": "c46-027",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "liming-acid-soils-tropical-malaysia-guide"
+   ],
+   "find": "a\\ tanah\\ dengan\\ pH\\ 4\\.8\\.",
+   "put": "a tanah dengan pH 4,8."
+  },
+  {
+   "id": "c46-028",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "liming-acid-soils-tropical-malaysia-guide"
+   ],
+   "find": "tanah\\ di\\ bawah\\ pH\\ 5\\.5",
+   "put": "tanah di bawah pH 5,5"
+  },
+  {
+   "id": "c46-029",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "liming-acid-soils-tropical-malaysia-guide"
+   ],
+   "find": "Di\\ bawah\\ pH\\ 5\\.5,\\ aluminiu",
+   "put": "Di bawah pH 5,5, aluminiu"
+  },
+  {
+   "id": "c46-030",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "liming-acid-soils-tropical-malaysia-guide"
+   ],
+   "find": "tajam\\ di\\ bawah\\ pH\\ 5\\.5\\.\\ Fosfor\\ m",
+   "put": "tajam di bawah pH 5,5. Fosfor m"
+  },
+  {
+   "id": "c46-031",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "liming-acid-soils-tropical-malaysia-guide"
+   ],
+   "find": "\\ ke\\ tanah\\ pada\\ pH\\ 4\\.8\\ membuat\\ s",
+   "put": " ke tanah pada pH 4,8 membuat s"
+  },
+  {
+   "id": "c46-032",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "liming-acid-soils-tropical-malaysia-guide"
+   ],
+   "find": "t\\ pH\\ naik\\ di\\ atas\\ 5\\.5,\\ aluminiu",
+   "put": "t pH naik di atas 5,5, aluminiu"
+  },
+  {
+   "id": "c46-033",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "liming-acid-soils-tropical-malaysia-guide"
+   ],
+   "find": "H\\ biasanya\\ antara\\ 3\\.5\\ dan\\ ",
+   "put": "H biasanya antara 3,5 dan "
+  },
+  {
+   "id": "c46-034",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "liming-acid-soils-tropical-malaysia-guide"
+   ],
+   "find": "\\ dan\\ 4\\.5\\.\\ Pengapur",
+   "put": " dan 4,5. Pengapur"
+  },
+  {
+   "id": "c46-035",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-distributor-borneo"
+   ],
+   "find": "0\\.45%\\ sebagaim",
+   "put": "0,45% sebagaim"
+  },
+  {
+   "id": "c46-036",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia",
+    "soilboost-distributor-borneo"
+   ],
+   "find": "\\(kadar\\ air\\ sampel\\ 25\\.81%\\);\\ ",
+   "put": "(kadar air sampel 25,81%); "
+  },
+  {
+   "id": "c46-037",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia",
+    "soilboost-distributor-borneo"
+   ],
+   "find": "%\\);\\ 0\\.61%\\ atas\\ das",
+   "put": "%); 0,61% atas das"
+  },
+  {
+   "id": "c46-038",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-distributor-borneo"
+   ],
+   "find": "3\\.84",
+   "put": "3,84"
+  },
+  {
+   "id": "c46-039",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-distributor-borneo"
+   ],
+   "find": "500\\ sampai\\ 1,000\\ ppm",
+   "put": "500 sampai 1.000 ppm"
+  },
+  {
+   "id": "c46-040",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia",
+    "soilboost-distributor-borneo"
+   ],
+   "find": "eonardite;\\ sulfur\\ 0\\.45%\\ sebagaim",
+   "put": "eonardite; sulfur 0,45% sebagaim"
+  },
+  {
+   "id": "c46-041",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia",
+    "soilboost-distributor-borneo"
+   ],
+   "find": "\\(kadar\\ air\\ sampel\\ 25\\.81%\\)\\ atau\\ ",
+   "put": "(kadar air sampel 25,81%) atau "
+  },
+  {
+   "id": "c46-042",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia",
+    "soilboost-distributor-borneo"
+   ],
+   "find": "%\\)\\ atau\\ 0\\.61%\\ atas\\ das",
+   "put": "%) atau 0,61% atas das"
+  },
+  {
+   "id": "c46-043",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia",
+    "soilboost-distributor-borneo"
+   ],
+   "find": "\\ berat\\ kering;\\ pH\\ 3\\.84\\.\\ Selain\\ k",
+   "put": " berat kering; pH 3,84. Selain k"
+  },
+  {
+   "id": "c46-044",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia",
+    "soilboost-distributor-borneo"
+   ],
+   "find": "s\\ tipikal:\\ sulfur\\ 0\\.45%\\ sebagaim",
+   "put": "s tipikal: sulfur 0,45% sebagaim"
+  },
+  {
+   "id": "c46-045",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-distributor-borneo"
+   ],
+   "find": "imana\\ dikirim,\\ pH\\ 3\\.84\\.\\ Sertifik",
+   "put": "imana dikirim, pH 3,84. Sertifik"
+  },
+  {
+   "id": "c46-046",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "terbuka;\\ 1\\ hingga\\ 1\\.5\\ di\\ bawah\\ ",
+   "put": "terbuka; 1 hingga 1,5 di bawah "
+  },
+  {
+   "id": "c46-047",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "n\\ tanaman\\ penutup\\ 97\\.3\\ hingga\\ ",
+   "put": "n tanaman penutup 97,3 hingga "
+  },
+  {
+   "id": "c46-048",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "\\ hingga\\ 99\\.9%\\ lebih\\ re",
+   "put": " hingga 99,9% lebih re"
+  },
+  {
+   "id": "c46-049",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "n\\ kerapatan\\ gulma\\ 94\\.77\\ hingga\\ ",
+   "put": "n kerapatan gulma 94,77 hingga "
+  },
+  {
+   "id": "c46-050",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "\\ hingga\\ 99\\.73%\\ lebih\\ re",
+   "put": " hingga 99,73% lebih re"
+  },
+  {
+   "id": "c46-051",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "kan\\ limpasan\\ dari\\ 30\\.8%\\ menjadi\\ ",
+   "put": "kan limpasan dari 30,8% menjadi "
+  },
+  {
+   "id": "c46-052",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "%\\ menjadi\\ 17\\.9%,\\ dan\\ men",
+   "put": "% menjadi 17,9%, dan men"
+  },
+  {
+   "id": "c46-053",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "%,\\ dan\\ menjadi\\ 10\\.7%\\ dengan\\ r",
+   "put": "%, dan menjadi 10,7% dengan r"
+  },
+  {
+   "id": "c46-054",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "statistik\\ \\(p\\ \\&lt;\\ 0\\.01\\)\\.",
+   "put": "statistik (p &lt; 0,01)."
+  },
+  {
+   "id": "c46-055",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "\\ tipikal,\\ sulfur:\\ 0\\.45%\\ dalam\\ ko",
+   "put": " tipikal, sulfur: 0,45% dalam ko"
+  },
+  {
+   "id": "c46-056",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "\\ kadar\\ air\\ sampel\\ 25\\.81%;\\ ",
+   "put": " kadar air sampel 25,81%; "
+  },
+  {
+   "id": "c46-057",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "%;\\ 0\\.61%\\ berdasar",
+   "put": "%; 0,61% berdasar"
+  },
+  {
+   "id": "c46-058",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "isis\\ tipikal,\\ pH:\\ 3\\.84\\\n\\-\\ Analisi",
+   "put": "isis tipikal, pH: 3,84\n- Analisi"
+  },
+  {
+   "id": "c46-059",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "kal,\\ asam\\ fulvat:\\ 22\\.01%\\ \\(sertifi",
+   "put": "kal, asam fulvat: 22,01% (sertifi"
+  },
+  {
+   "id": "c46-060",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "57\\.9",
+   "put": "57,9"
+  },
+  {
+   "id": "c46-061",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "86\\.6",
+   "put": "86,6"
+  },
+  {
+   "id": "c46-062",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "131\\.0",
+   "put": "131,0"
+  },
+  {
+   "id": "c46-063",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "\\ 491,\\ R²\\ =\\ 0\\.55\\.",
+   "put": " 491, R² = 0,55."
+  },
+  {
+   "id": "c46-064",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ],
+   "find": "\\ 0\\.45%\\ sebagaim",
+   "put": " 0,45% sebagaim"
+  },
+  {
+   "id": "c46-065",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ],
+   "find": "\\ 3\\.84",
+   "put": " 3,84"
+  },
+  {
+   "id": "c46-066",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ],
+   "find": "imana\\ dikirim,\\ pH\\ 3\\.84\\.\\ Nilai\\ su",
+   "put": "imana dikirim, pH 3,84. Nilai su"
+  }
+ ]
+}
