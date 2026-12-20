@@ -1,11 +1,11 @@
 {
  "store": "chemiseed",
- "active": true,
+ "active": false,
  "apply": true,
  "languages": [
   "es"
  ],
- "status": "20 Dec 2026 (Kudzu translation pass; Spanish number format approved 15 Dec 2026 for both sites): the Spanish data pages (the five pages the data pipeline builds) group four-digit numbers with a no-break space (3 803 mm, US$1 086), and their scripts write numbers with the French locale. Now four-digit numbers unspaced (3803), five digits and more grouped with a no-break space (14 320 000), scripts use es-ES with a no-break space for the group point. Same change as languages.py in the repo (JSLOC es-ES, numbers() keeps four digits together), so the monthly run keeps it. Dry run first. Dry run 20 Dec 06:03Z: 950 and 3 matches on 5 records, identical to the simulation. Shaharil's yes 20 Dec 15:03 MYT: applying.",
+ "status": "20 Dec 2026 (Kudzu translation pass; Spanish number format approved 15 Dec 2026 for both sites): the Spanish data pages (the five pages the data pipeline builds) group four-digit numbers with a no-break space (3 803 mm, US$1 086), and their scripts write numbers with the French locale. Now four-digit numbers unspaced (3803), five digits and more grouped with a no-break space (14 320 000), scripts use es-ES with a no-break space for the group point. Same change as languages.py in the repo (JSLOC es-ES, numbers() keeps four digits together), so the monthly run keeps it. Dry run first. Dry run 20 Dec 06:03Z: 950 and 3 matches on 5 records, identical to the simulation. Shaharil's yes 20 Dec 15:03 MYT: applying. Applied 20 Dec 07:05Z (report 38c728a): 5 saves, 953 matches, 0 errors, nothing left after. languages.py changed in the same commit as this switch-off, so the monthly run keeps the format. Switched off.",
  "rules": [
   {
    "id": "c44-four-digit",

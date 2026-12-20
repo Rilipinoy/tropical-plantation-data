@@ -26,9 +26,12 @@ ORDER = ["ms", "id", "es", "fil"]
 
 # Thousands separator and decimal mark used in the text of each language, and the matching
 # locale for numbers the page scripts write. Malay and Filipino write numbers as English does.
+# Spanish (format approved 15 Dec 2026): decimal comma; thousands grouped with a no-break space from five digits
+# (14 320 000); four-digit numbers unspaced (1000). numbers() applies the four-digit rule; the page scripts use es-ES,
+# which leaves four digits unspaced and groups longer numbers with a point that run_js turns into a no-break space.
 GROUP = {"ms": ",", "fil": ",", "id": ".", "es": "\u00a0"}
 DECIMAL = {"ms": ".", "fil": ".", "id": ",", "es": ","}
-JSLOC = {"ms": "en-US", "fil": "en-US", "id": "id-ID", "es": "fr-FR"}
+JSLOC = {"ms": "en-US", "fil": "en-US", "id": "id-ID", "es": "es-ES"}
 
 EN_FULLM = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 EN_SHORT = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
@@ -786,6 +789,12 @@ def numbers(text, lang):
     def rep(m):
         if text[max(0, m.start() - 3):m.start()] == "BY ":
             return m.group(0)
+        if lang == "es":
+            ip, _, dp = m.group(1).partition(".")
+            ip = ip.replace(",", "")
+            if len(ip) > 4:
+                ip = GROUP[lang].join([ip[max(0, i - 3):i] for i in range(len(ip), 0, -3)][::-1])
+            return ip + (DECIMAL[lang] + dp if dp else "")
         return m.group(1).replace(",", "\0").replace(".", DECIMAL[lang]).replace("\0", GROUP[lang])
     return NUM_RE.sub(rep, text)
 
@@ -901,8 +910,8 @@ def run_js(js, key, lang, hits):
         js = js.replace(r["en"], r["t"][lang])
     js = js.replace("toLocaleString('en-US')", "toLocaleString('%s')" % JSLOC[lang])
     if lang == "es":
-        # the French locale groups with a narrow space, which many fonts draw with no width; use a plain no-break space as the text does
-        js = js.replace("toLocaleString('fr-FR')", "toLocaleString('fr-FR').split(String.fromCharCode(8239)).join(String.fromCharCode(160))")
+        # es-ES groups numbers of five digits or more with a point; write a no-break space instead, as the text does (20 Dec 2026)
+        js = js.replace("toLocaleString('es-ES')", "toLocaleString('es-ES').split('.').join(String.fromCharCode(160))")
     pre = ("var RT=(window.Shopify&&window.Shopify.routes&&window.Shopify.routes.root)||'/',CN0=%s,GN0=%s;"
            "function CN(n){return CN0[n]||n}function GN(n){return GN0[n]||n}function DP(v){return String(v).replace('.','%s')}"
            % (jsq({k: v[lang] for k, v in CROPS.items()}), jsq({k: v[lang] for k, v in GROUPS.items()}), DECIMAL[lang]))

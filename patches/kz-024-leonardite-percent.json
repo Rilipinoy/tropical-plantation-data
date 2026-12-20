@@ -1,13 +1,13 @@
 {
  "store": "kudzu",
- "active": true,
+ "active": false,
  "apply": true,
  "languages": [
   "fil",
   "es",
   "id"
  ],
- "status": "20 Dec 2026 (Kudzu translation pass): '100 percent' before Leonardite left on three pages (FAQ page, Leonardite page, field-evidence page) in English and every translation, 28 places. Shaharil's 16 Dec ruling: no '100%' before leonardite, in every language (kz-016 did the product page; the 16 Dec probe kz-015 looked only for the % sign). English body saved first, then fil, es and id registered against it, so nothing is left outdated. k24-probe reports any other '100 percent' wording near leonardite (articles, products, metafields) and changes nothing. Dry run first; apply only on Shaharil's yes. Dry run 20 Dec 06:03Z: 16 rows, 28 matches (7 per language), identical to the simulation; the probe found nothing else. Shaharil's yes 20 Dec 15:03 MYT: applying.",
+ "status": "20 Dec 2026 (Kudzu translation pass): '100 percent' before Leonardite left on three pages (FAQ page, Leonardite page, field-evidence page) in English and every translation, 28 places. Shaharil's 16 Dec ruling: no '100%' before leonardite, in every language (kz-016 did the product page; the 16 Dec probe kz-015 looked only for the % sign). English body saved first, then fil, es and id registered against it, so nothing is left outdated. k24-probe reports any other '100 percent' wording near leonardite (articles, products, metafields) and changes nothing. Dry run first; apply only on Shaharil's yes. Dry run 20 Dec 06:03Z: 16 rows, 28 matches (7 per language), identical to the simulation; the probe found nothing else. Shaharil's yes 20 Dec 15:03 MYT: applying. Applied 20 Dec 07:05Z (report 38c728a): 12 saves (3 English bodies, 9 translations), 28 matches, 0 errors, nothing left after, nothing left outdated. Switched off.",
  "rules": [
   {
    "id": "k24-01-en",
