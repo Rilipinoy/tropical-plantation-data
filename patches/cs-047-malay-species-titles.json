@@ -1,6 +1,6 @@
 {
  "store": "chemiseed",
- "active": true,
+ "active": false,
  "apply": true,
  "languages": [
   "ms",
@@ -10,7 +10,7 @@
   "th"
  ],
  "report_outdated": true,
- "status": "cs-047, 21 Dec 2026 (language readiness before the recrawl, item 7): the Malay search titles of three species pages use the Indonesian term 'Penutup Tanah'. Malay uses 'Penutup Bumi', as the other two species and all five Malay product titles already do. PJ 'Benih Pueraria javanica (PJ): Tanaman Penutup Tanah', CP 'Benih Centrosema pubescens (CP): Penutup Tanah' and CC 'Benih Calopogonium caeruleum (CC): Penutup Tanah' end in 'Penutup Bumi' instead. Read 21 Dec 2026: the phrase appears only in these three search titles in the Malay text of the five species products. The other languages are read only for the outdated list. Dry run first. Dry run 20 Dec 18:34Z (report aa15b02): 3 rows, 3 matches (the three Malay search titles), 0 errors. Shaharil's yes 21 Dec 2026 02:40 MYT, with publishing CS v70: applying.",
+ "status": "cs-047, 21 Dec 2026 (language readiness before the recrawl, item 7): the Malay search titles of three species pages use the Indonesian term 'Penutup Tanah'. Malay uses 'Penutup Bumi', as the other two species and all five Malay product titles already do. PJ 'Benih Pueraria javanica (PJ): Tanaman Penutup Tanah', CP 'Benih Centrosema pubescens (CP): Penutup Tanah' and CC 'Benih Calopogonium caeruleum (CC): Penutup Tanah' end in 'Penutup Bumi' instead. Read 21 Dec 2026: the phrase appears only in these three search titles in the Malay text of the five species products. The other languages are read only for the outdated list. Dry run first. Dry run 20 Dec 18:34Z (report aa15b02): 3 rows, 3 matches (the three Malay search titles), 0 errors. Shaharil's yes 21 Dec 2026 02:40 MYT, with publishing CS v70: applying. Applied 20 Dec 18:41Z (report f886d82): 3 matches, 3 saves, 0 errors, left_after 0, identical to the dry run. Switched off.",
  "rules": [
   {
    "id": "c47-1",
