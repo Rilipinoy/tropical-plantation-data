@@ -1,0 +1,153 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "fil",
+  "es",
+  "id"
+ ],
+ "status": "20 Dec 2026 (Kudzu translation pass): '100 percent' before Leonardite left on three pages (FAQ page, Leonardite page, field-evidence page) in English and every translation, 28 places. Shaharil's 16 Dec ruling: no '100%' before leonardite, in every language (kz-016 did the product page; the 16 Dec probe kz-015 looked only for the % sign). English body saved first, then fil, es and id registered against it, so nothing is left outdated. k24-probe reports any other '100 percent' wording near leonardite (articles, products, metafields) and changes nothing. Dry run first; apply only on Shaharil's yes.",
+ "rules": [
+  {
+   "id": "k24-01-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs",
+    "leonardite-humic-acid-soil-conditioner",
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "<td>100 percent [Ll]eonardite ore</td>",
+   "put": "<td>Leonardite ore</td>"
+  },
+  {
+   "id": "k24-02-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs",
+    "leonardite-humic-acid-soil-conditioner",
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "100 percent Leonardite ore",
+   "put": "Leonardite ore"
+  },
+  {
+   "id": "k24-03-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs",
+    "leonardite-humic-acid-soil-conditioner",
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "<td>Mineral de leonardita al 100 por ciento</td>",
+   "put": "<td>Mineral de leonardita</td>"
+  },
+  {
+   "id": "k24-04-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs",
+    "leonardite-humic-acid-soil-conditioner",
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "mineral de leonardita al 100 por ciento",
+   "put": "mineral de leonardita"
+  },
+  {
+   "id": "k24-05-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs",
+    "leonardite-humic-acid-soil-conditioner",
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "con 100 por ciento de mineral de leonardita",
+   "put": "con mineral de leonardita"
+  },
+  {
+   "id": "k24-06-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs",
+    "leonardite-humic-acid-soil-conditioner",
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "<td>100 porsiyentong [Ll]eonardite ore</td>",
+   "put": "<td>Leonardite ore</td>"
+  },
+  {
+   "id": "k24-07-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs",
+    "leonardite-humic-acid-soil-conditioner",
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "100 porsiyentong Leonardite ore",
+   "put": "Leonardite ore"
+  },
+  {
+   "id": "k24-08-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs",
+    "leonardite-humic-acid-soil-conditioner",
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "<td>100 persen bijih leonardit</td>",
+   "put": "<td>Bijih leonardit</td>"
+  },
+  {
+   "id": "k24-09-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs",
+    "leonardite-humic-acid-soil-conditioner",
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "100 persen bijih leonardit",
+   "put": "bijih leonardit"
+  },
+  {
+   "id": "k24-probe",
+   "locale": "*",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ],
+   "find": "(?i).{0,50}(?:100\\s*(?:%|percent|per cent|por ciento|porsiyento|porsyentong?|porsiyentong|persen)\\w*\\s+(?:de\\s+)?(?:mineral\\s+de\\s+)?(?:bijih\\s+)?l[e\u00e9]onardit\\w*|l[e\u00e9]onardit\\w*(?:\\s+ore)?\\s+(?:al\\s+)?100\\s*(?:%|percent|por ciento|persen)).{0,30}",
+   "put": "",
+   "note": true
+  }
+ ]
+}

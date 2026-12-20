@@ -1,0 +1,44 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "es",
+  "fr",
+  "id",
+  "ms",
+  "pt-BR",
+  "th"
+ ],
+ "status": "20 Dec 2026: report-only probe. The 16 Dec probe (cs-031) looked for '100%' with the sign; Kudzu's pages also write it as '100 percent' (kz-024). This looks for the word forms in every language (percent, peratus, persen, por ciento, pour cent, por cento, Thai). Changes nothing.",
+ "rules": [
+  {
+   "id": "p45-before",
+   "locale": "*",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ],
+   "find": "(?i).{0,50}\\b100\\s*(?:%|percent|per cent|peratus|persen|por ciento|pour cent|por cento|\u0e40\u0e1b\u0e2d\u0e23\u0e4c\u0e40\u0e0b\u0e47\u0e19\u0e15\u0e4c)\\w*[^<\"]{0,40}(?:l[e\u00e9]onardit|\u0e25\u0e35\u0e42\u0e2d\u0e19\u0e32\u0e23\u0e4c\u0e14).{0,30}",
+   "put": "",
+   "note": true
+  },
+  {
+   "id": "p45-after",
+   "locale": "*",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection",
+    "metafield"
+   ],
+   "find": "(?i).{0,50}(?:l[e\u00e9]onardit|\u0e25\u0e35\u0e42\u0e2d\u0e19\u0e32\u0e23\u0e4c\u0e14)[^<\"]{0,40}\\b100\\s*(?:%|percent|per cent|peratus|persen|por ciento|pour cent|por cento|\u0e40\u0e1b\u0e2d\u0e23\u0e4c\u0e40\u0e0b\u0e47\u0e19\u0e15\u0e4c).{0,30}",
+   "put": "",
+   "note": true
+  }
+ ]
+}
