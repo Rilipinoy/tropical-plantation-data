@@ -1,0 +1,162 @@
+{
+ "check": [],
+ "errors": [],
+ "left_after": [],
+ "mode": "applied",
+ "outdated": [],
+ "patch": "cs-044-data-pages-es-numbers",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "plantation-data",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "2 341"
+   ],
+   "n": 2,
+   "near": "><div class='qj'><h3>Índice de investigación sobre cultivos de cobertura</h3><p>2 341 artículos indexados sobre las cinco leguminosas de cobertura, los más recientes",
+   "note": false,
+   "rule": "c44-four-digit",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "plantation-data",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "toLocaleString('fr-FR').split(String.fromCharCode(8239)).join(String.fromCharCode(160))"
+   ],
+   "n": 1,
+   "near": "aset.k||''),kind:'country',c:l.dataset.c})});function f(v){return Math.round(v).toLocaleString('fr-FR').split(String.fromCharCode(8239)).join(String.fromCharCode(160))}function load(cb){if(P){cb();return}wait.push(cb);if(busy){return}busy=1;fetch(",
+   "note": false,
+   "rule": "c44-script-es-ES",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "plantation-area-by-country",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "1 071",
+    "1 161",
+    "1 175",
+    "1 180",
+    "1 200",
+    "1 211",
+    "1 307",
+    "1 367"
+   ],
+   "n": 87,
+   "near": "td><td class='qn'>+6%</td><td class='qn'>Oficial</td></tr><tr><td>Cacao</td><td>6 203</td><td>31 de 51</td><td>0,1%</td><td class='qn'>-61%</td><td class='qn'>Oficia",
+   "note": false,
+   "rule": "c44-four-digit",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "plantation-area-by-country",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "toLocaleString('fr-FR').split(String.fromCharCode(8239)).join(String.fromCharCode(160))"
+   ],
+   "n": 1,
+   "near": "},T=track('crop area'),QV=quote('crop area');function f(v){return Math.round(v).toLocaleString('fr-FR').split(String.fromCharCode(8239)).join(String.fromCharCode(160))}function sl(n){return fold(n).replace(/ /g,'-')}function disp(n){return n.repla",
+   "note": false,
+   "rule": "c44-script-es-ES",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "fertiliser-and-commodity-prices",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "1 013",
+    "1 064",
+    "1 086",
+    "1 125",
+    "1 132",
+    "1 133",
+    "1 142",
+    "1 167"
+   ],
+   "n": 30,
+   "near": "viembre de 2026, +1% respecto al año anterior, y el aceite de palma promedió US$1 086 por tonelada (+10%). Son los precios de referencia mundiales mensuales del Banc",
+   "note": false,
+   "rule": "c44-four-digit",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "tropical-rainfall-by-region",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "1 002",
+    "1 003",
+    "1 004",
+    "1 005",
+    "1 009",
+    "1 010",
+    "1 013",
+    "1 016"
+   ],
+   "n": 830,
+   "near": "ver sus doce meses. El lugar más lluvioso de la lista es Kuching, Malaysia, con 3 803 mm al año. El más seco es Iquique, Chile, con 10 mm.</p><p class='qh'>Cifras: c",
+   "note": false,
+   "rule": "c44-four-digit",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "tropical-rainfall-by-region",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "toLocaleString('fr-FR').split(String.fromCharCode(8239)).join(String.fromCharCode(160))"
+   ],
+   "n": 1,
+   "near": "entById('pd-rt').textContent);document.getElementById('pd-out').textContent=tot.toLocaleString('fr-FR').split(String.fromCharCode(8239)).join(String.fromCharCode(160))+' mm en un año promedio. Mes más lluvioso: '+M[hi]+' ('+v[hi]+' mm); más seco: ",
+   "note": false,
+   "rule": "c44-script-es-ES",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-research-index",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "2 341"
+   ],
+   "n": 1,
+   "near": "r(--a);outline-offset:2px}</style><div class='pd'><p class='qg'>OpenAlex indexa 2 341 artículos de revistas y revisiones que mencionan en el título o el resumen una ",
+   "note": false,
+   "rule": "c44-four-digit",
+   "type": "page"
+  }
+ ],
+ "saved": 5,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "c44-four-digit | es | page | change": {
+   "matches": 950,
+   "records": 5
+  },
+  "c44-script-es-ES | es | page | change": {
+   "matches": 3,
+   "records": 3
+  }
+ }
+}

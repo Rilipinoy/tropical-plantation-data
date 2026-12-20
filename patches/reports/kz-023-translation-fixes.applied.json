@@ -1,0 +1,1562 @@
+{
+ "check": [],
+ "errors": [],
+ "left_after": [],
+ "mode": "applied",
+ "outdated": [],
+ "patch": "kz-023-translation-fixes",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"description\": \"Philippine supplier of legume cover crop seed, soil conditioner and rhinoc"
+   ],
+   "n": 1,
+   "near": " \"url\": \"https://www.kudzuseeds.com\",\n      \"foundingDate\": \"2002-04-25\",\n      \"description\": \"Philippine supplier of legume cover crop seed, soil conditioner and rhinoceros beetle lures and traps to plantations since 2002. The Philippines-based sister company of Chemiseed Sdn. Bhd. Supplies buyers across the Philippines and, on request, worldwide from Davao City.\",\n      \"address\": { \"@type\": \"PostalAddress\", \"streetAddress\": \"Km. 8, Sitio Uy",
+   "note": false,
+   "rule": "k23j-072",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"knowsAbout\": [\"tropical cover crop seeds\", \"Pueraria javanica\", \"Mucuna bracteata\", \"Calo"
+   ],
+   "n": 1,
+   "near": "de\": \"8000\", \"addressCountry\": \"PH\" },\n      \"areaServed\": \"Philippines\",\n      \"knowsAbout\": [\"tropical cover crop seeds\", \"Pueraria javanica\", \"Mucuna bracteata\", \"Calopogonium mucunoides\", \"Centrosema pubescens\", \"Calopogonium caeruleum\", \"humic acid soil conditioner\", \"nitrogen fixation\", \"erosion control\", \"oil palm\", \"rubber\", \"coconut\"],\n      \"contactPoint\": [\n        { \"@type\": \"ContactPoint\", \"contactType\": \"sal",
+   "note": false,
+   "rule": "k23j-074",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"knowsAbout\": [\"tropical cover crop seeds\", \"Pueraria javanica\", \"Mucuna bracteata\", \"Calo"
+   ],
+   "n": 1,
+   "near": "de\": \"8000\", \"addressCountry\": \"PH\" },\n      \"areaServed\": \"Philippines\",\n      \"knowsAbout\": [\"tropical cover crop seeds\", \"Pueraria javanica\", \"Mucuna bracteata\", \"Calopogonium mucunoides\", \"Centrosema pubescens\", \"Calopogonium caeruleum\", \"humic acid soil conditioner\", \"nitrogen fixation\", \"erosion control\", \"oil palm\", \"rubber\", \"coconut\"],\n      \"contactPoint\": [\n        { \"@type\": \"ContactPoint\", \"contactType\": \"sal",
+   "note": false,
+   "rule": "k23j-073",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"knowsAbout\": [\"tropical cover crop seeds\", \"Pueraria javanica\", \"Mucuna bracteata\", \"Calo"
+   ],
+   "n": 1,
+   "near": "de\": \"8000\", \"addressCountry\": \"PH\" },\n      \"areaServed\": \"Philippines\",\n      \"knowsAbout\": [\"tropical cover crop seeds\", \"Pueraria javanica\", \"Mucuna bracteata\", \"Calopogonium mucunoides\", \"Centrosema pubescens\", \"Calopogonium caeruleum\", \"humic acid soil conditioner\", \"nitrogen fixation\", \"erosion control\", \"oil palm\", \"rubber\", \"coconut\"],\n      \"contactPoint\": [\n        { \"@type\": \"ContactPoint\", \"contactType\": \"sal",
+   "note": false,
+   "rule": "k23j-075",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "privacy-policy",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"contactType\":\"Data Protection Officer\""
+   ],
+   "n": 1,
+   "near": "stalCode\":\"8000\",\"addressCountry\":\"PH\"},\"contactPoint\":[{\"@type\":\"ContactPoint\",\"contactType\":\"Data Protection Officer\",\"name\":\"Shaharil Makol Abdul\",\"email\":\"shaharil@chemiseed.com\",\"areaServed\":\"PH",
+   "note": false,
+   "rule": "k23j-076",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "privacy-policy",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"contactType\":\"Data Protection Officer\""
+   ],
+   "n": 1,
+   "near": "stalCode\":\"8000\",\"addressCountry\":\"PH\"},\"contactPoint\":[{\"@type\":\"ContactPoint\",\"contactType\":\"Data Protection Officer\",\"name\":\"Shaharil Makol Abdul\",\"email\":\"shaharil@chemiseed.com\",\"areaServed\":\"PH",
+   "note": false,
+   "rule": "k23j-077",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-invasive-kudzu",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "r con más de unos 1.500 mm de llu"
+   ],
+   "n": 3,
+   "near": "\n<td><strong>Zona climática</strong></td>\n<td>Trópico húmedo; se desarrolla mejor con más de unos 1.500 mm de lluvia al año, aunque crece en zonas subhúmedas con 1.000 a 1.500 mm (Tropical Fora",
+   "note": false,
+   "rule": "k23n-014",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-invasive-kudzu",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "as subhúmedas con 1.000 a "
+   ],
+   "n": 3,
+   "near": "e desarrolla mejor con más de unos 1500 mm de lluvia al año, aunque crece en zonas subhúmedas con 1.000 a 1.500 mm (Tropical Forages)</td>\n<td>De templada a subtropical</td>\n</tr>\n<tr>\n<",
+   "note": false,
+   "rule": "k23n-015",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-invasive-kudzu",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " a 1.500 mm (Tropi"
+   ],
+   "n": 3,
+   "near": " más de unos 1500 mm de lluvia al año, aunque crece en zonas subhúmedas con 1000 a 1.500 mm (Tropical Forages)</td>\n<td>De templada a subtropical</td>\n</tr>\n<tr>\n<td><strong>Tole",
+   "note": false,
+   "rule": "k23n-016",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-durian-fruit-trees-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Solución de 500 a 1.000 ppm"
+   ],
+   "n": 1,
+   "near": " todo el lote antes de la siembra</td>\n</tr>\n<tr>\n<td>Aspersión foliar</td>\n<td>Solución de 500 a 1.000 ppm</td>\n<td>Refuerzo rápido entre aplicaciones al suelo</td>\n</tr>\n</tbody>\n</tabl",
+   "note": false,
+   "rule": "k23n-017",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "je). Alrededor de 1.400 mm de alt"
+   ],
+   "n": 1,
+   "near": "r blanco (268 mm de ancho en el borde, 200 mm de alto, con 21 orificios de drenaje). Alrededor de 1.400 mm de alto una vez armada. Las piezas se encajan entre sí sin herramientas. El cebo se su",
+   "note": false,
+   "rule": "k23n-018",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "rhinoceros-beetle-pheromone-trap-rb-lure",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Unos 1.400 mm (medid"
+   ],
+   "n": 1,
+   "near": "de panel</td>\n</tr>\n<tr>\n<td><strong>Altura total, ensamblada</strong></td>\n<td>Unos 1.400 mm (medida tomada del plano)</td>\n</tr>\n<tr>\n<td><strong>Paneles</strong></td>\n<td>2 pane",
+   "note": false,
+   "rule": "k23n-019",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "new Intl.NumberFormat(void 0,{maximumFractionDigits:dp??0}).format(n)}"
+   ],
+   "n": 1,
+   "near": "d\"},$=function(id){return document.getElementById(id)};function nf(n,dp){return new Intl.NumberFormat(void 0,{maximumFractionDigits:dp??0}).format(n)}function areaHa(){var a=parseFloat(state.area);return a>0?state.unit===\"ac\"?a*HA",
+   "note": false,
+   "rule": "k23c-060",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "new Intl.NumberFormat(void 0,{maximumFractionDigits:dp??0}).format(n)}"
+   ],
+   "n": 1,
+   "near": "d\"},$=function(id){return document.getElementById(id)};function nf(n,dp){return new Intl.NumberFormat(void 0,{maximumFractionDigits:dp??0}).format(n)}function areaHa(){var a=parseFloat(state.area);return a>0?state.unit===\"ac\"?a*HA",
+   "note": false,
+   "rule": "k23c-058",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "new Intl.NumberFormat(void 0,{maximumFractionDigits:dp??0}).format(n)}"
+   ],
+   "n": 1,
+   "near": "d\"},$=function(id){return document.getElementById(id)};function nf(n,dp){return new Intl.NumberFormat(void 0,{maximumFractionDigits:dp??0}).format(n)}function areaHa(){var a=parseFloat(state.area);return a>0?state.unit===\"ac\"?a*HA",
+   "note": false,
+   "rule": "k23c-059",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "new Intl.NumberFormat(void 0,{maximumFractionDigits:dp==null?0:dp}).format(n)}"
+   ],
+   "n": 1,
+   "near": ":1},$=function(id){return document.getElementById(id)};function nf(n,dp){return new Intl.NumberFormat(void 0,{maximumFractionDigits:dp==null?0:dp}).format(n)}function esc(s){return String(s).replace(/[<>&\"]/g,function(c){return{\"<\":\"&lt;\"",
+   "note": false,
+   "rule": "k23c-063",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " (aproximadamente 1.500 a "
+   ],
+   "n": 1,
+   "near": "el>\\n      <select id=\"ercRain\">\\n        <option value=\"9000\">Tropical moderada (aproximadamente 1.500 a 2.000 mm/año)</option>\\n        <option value=\"14000\" selected>Tropical alta (ap",
+   "note": false,
+   "rule": "k23n-020",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " a 2.000 mm/año)</"
+   ],
+   "n": 1,
+   "near": "\"ercRain\">\\n        <option value=\"9000\">Tropical moderada (aproximadamente 1500 a 2.000 mm/año)</option>\\n        <option value=\"14000\" selected>Tropical alta (aproximadamente 2",
+   "note": false,
+   "rule": "k23n-021",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " (aproximadamente 2.000 a "
+   ],
+   "n": 1,
+   "near": "00 a 2000 mm/año)</option>\\n        <option value=\"14000\" selected>Tropical alta (aproximadamente 2.000 a 3.000 mm/año)</option>\\n        <option value=\"20000\">Tropical muy alta (más de ",
+   "note": false,
+   "rule": "k23n-022",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " a 3.000 mm/año)</"
+   ],
+   "n": 1,
+   "near": "ion>\\n        <option value=\"14000\" selected>Tropical alta (aproximadamente 2000 a 3.000 mm/año)</option>\\n        <option value=\"20000\">Tropical muy alta (más de 3.000 mm/año)</",
+   "note": false,
+   "rule": "k23n-023",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " muy alta (más de 3.000 mm/año)</"
+   ],
+   "n": 1,
+   "near": "ximadamente 2000 a 3000 mm/año)</option>\\n        <option value=\"20000\">Tropical muy alta (más de 3.000 mm/año)</option>\\n      </select>\\n      <p class=\"erc-help\">Rangos de planificación para",
+   "note": false,
+   "rule": "k23n-024",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "uvias tropicales (9.000, "
+   ],
+   "n": 1,
+   "near": " <ul>\\n        <li>Erosividad de la lluvia: tres rangos de planificación para lluvias tropicales (9.000, 14.000 y 20.000 MJ mm por ha h año), no una lectura de su sitio.</li>\\n        <",
+   "note": false,
+   "rule": "k23n-025",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ", 14.000 y "
+   ],
+   "n": 1,
+   "near": "sividad de la lluvia: tres rangos de planificación para lluvias tropicales (9000, 14.000 y 20.000 MJ mm por ha h año), no una lectura de su sitio.</li>\\n        <li>Erodab",
+   "note": false,
+   "rule": "k23n-026",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " y 20.000 MJ mm por"
+   ],
+   "n": 1,
+   "near": " lluvia: tres rangos de planificación para lluvias tropicales (9000, 14\\u00a0000 y 20.000 MJ mm por ha h año), no una lectura de su sitio.</li>\\n        <li>Erodabilidad del suelo",
+   "note": false,
+   "rule": "k23n-027",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ad de la lluvia R 14.000 MJ mm por"
+   ],
+   "n": 1,
+   "near": "ién supuestos de planificación para condiciones de plantación tropical: erosividad de la lluvia R 14.000 MJ mm por ha h año, erodabilidad del suelo K 0,035, práctica de conservación P 1,0 y una ",
+   "note": false,
+   "rule": "k23n-028",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "new Intl.NumberFormat(void 0,{maximumFractionDigits:dp==null?0:dp}).format(n)}"
+   ],
+   "n": 1,
+   "near": ":1},$=function(id){return document.getElementById(id)};function nf(n,dp){return new Intl.NumberFormat(void 0,{maximumFractionDigits:dp==null?0:dp}).format(n)}function esc(s){return String(s).replace(/[<>&\"]/g,function(c){return{\"<\":\"&lt;\"",
+   "note": false,
+   "rule": "k23c-061",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-erosion-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "new Intl.NumberFormat(void 0,{maximumFractionDigits:dp==null?0:dp}).format(n)}"
+   ],
+   "n": 1,
+   "near": ":1},$=function(id){return document.getElementById(id)};function nf(n,dp){return new Intl.NumberFormat(void 0,{maximumFractionDigits:dp==null?0:dp}).format(n)}function esc(s){return String(s).replace(/[<>&\"]/g,function(c){return{\"<\":\"&lt;\"",
+   "note": false,
+   "rule": "k23c-062",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "new Intl.NumberFormat(void 0,{maximumFractionDigits:dp==null?0:dp}).format(n)}"
+   ],
+   "n": 1,
+   "near": "m\"},$=function(id){return document.getElementById(id)};function nf(n,dp){return new Intl.NumberFormat(void 0,{maximumFractionDigits:dp==null?0:dp}).format(n)}function effectiveRate(){var m=METHODS[state.method],c=CROPS[state.crop]||{},low",
+   "note": false,
+   "rule": "k23c-066",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "solución de 500 a 1.000 ppm; por "
+   ],
+   "n": 1,
+   "near": "is base por método: al voleo 50 a 100 kg/ha; fertirriego 10 a 15 kg/ha; foliar, solución de 500 a 1.000 ppm; por hoyo de siembra 20 a 50 g; refuerzo para árboles adultos 100 a 200 g por árbol; ",
+   "note": false,
+   "rule": "k23n-029",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ")\",help:\"De 500 a 1.000 ppm equiv"
+   ],
+   "n": 1,
+   "near": "00,high:1e3,unit:\"L\",amountLabel:\"Volumen total de solución de aspersión (litros)\",help:\"De 500 a 1.000 ppm equivale a 0,5 a 1,0 g de producto por litro de agua.\"},planting_hole:{label:\"Por hoy",
+   "note": false,
+   "rule": "k23n-030",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "500 a 1.000 ppm"
+   ],
+   "n": 1,
+   "near": "a aplicación de fertirriego</td>\n</tr>\n      <tr>\n<td>Aspersión foliar</td>\n<td>500 a 1.000 ppm</td>\n<td>0,5 a 1,0 g de producto por litro de solución de aspersión</td>\n</tr>\n",
+   "note": false,
+   "rule": "k23n-031",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "new Intl.NumberFormat(void 0,{maximumFractionDigits:dp==null?0:dp}).format(n)}"
+   ],
+   "n": 1,
+   "near": "m\"},$=function(id){return document.getElementById(id)};function nf(n,dp){return new Intl.NumberFormat(void 0,{maximumFractionDigits:dp==null?0:dp}).format(n)}function effectiveRate(){var m=METHODS[state.method],c=CROPS[state.crop]||{},low",
+   "note": false,
+   "rule": "k23c-064",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "new Intl.NumberFormat(void 0,{maximumFractionDigits:dp==null?0:dp}).format(n)}"
+   ],
+   "n": 1,
+   "near": "m\"},$=function(id){return document.getElementById(id)};function nf(n,dp){return new Intl.NumberFormat(void 0,{maximumFractionDigits:dp==null?0:dp}).format(n)}function effectiveRate(){var m=METHODS[state.method],c=CROPS[state.crop]||{},low",
+   "note": false,
+   "rule": "k23c-065",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "itud media (500 a 1.000 m)\",\"high"
+   ],
+   "n": 1,
+   "near": "\"Seleccione la elevación\",\"e\":{\"low\":\"Tierras bajas (menos de 500 m)\",\"mid\":\"Altitud media (500 a 1.000 m)\",\"high\":\"Tierras altas (más de 1.000 m)\"},\"rank\":\"Clasificar especies\",\"err\":\"Seleccio",
+   "note": false,
+   "rule": "k23n-032",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "ras altas (más de 1.000 m)\"},\"ran"
+   ],
+   "n": 1,
+   "near": "ierras bajas (menos de 500 m)\",\"mid\":\"Altitud media (500 a 1000 m)\",\"high\":\"Tierras altas (más de 1.000 m)\"},\"rank\":\"Clasificar especies\",\"err\":\"Seleccione una región y una elevación.\",\"ctaText",
+   "note": false,
+   "rule": "k23n-033",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "tas por encima de 1.000 m favorec"
+   ],
+   "n": 1,
+   "near": "les de tierras bajas son aptos para las cinco especies; los sitios de tierras altas por encima de 1.000 m favorecen a las especies más tolerantes al frío. Las calificaciones son una orientación",
+   "note": false,
+   "rule": "k23n-034",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "or encima de unos 1.000 m), mient"
+   ],
+   "n": 1,
+   "near": " bracteata recibe la calificación No recomendada para sitios de tierras altas (por encima de unos 1.000 m), mientras que Centrosema pubescens tolera elevaciones mayores y allí recibe la calific",
+   "note": false,
+   "rule": "k23n-035",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "or encima de unos 1.000 m)"
+   ],
+   "n": 1,
+   "near": ">Especie</th>\n<th>Tierras bajas</th>\n<th>Altitud media</th>\n<th>Tierras altas (por encima de unos 1.000 m)</th>\n<th>Notas</th>\n</tr></thead>\n    <tbody>\n      <tr>\n<td>Mucuna bracteata (",
+   "note": false,
+   "rule": "k23n-036",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "era por encima de 1.000 m; la dos"
+   ],
+   "n": 1,
+   "near": "<td>Excelente</td>\n<td>Buena</td>\n<td>Regular</td>\n<td>El crecimiento se desacelera por encima de 1.000 m; la dosis de siembra para un sitio de tierras altas se fija en la cotización</td>\n</tr>",
+   "note": false,
+   "rule": "k23n-037",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeding-rates-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "(Math.round(n*10)/10).toLocaleString();}"
+   ],
+   "n": 1,
+   "near": "etElementById('ks-out');\n  if(!sp||!area||!out)return;\n  function fmt(n){return (Math.round(n*10)/10).toLocaleString();}\n  function calc(){\n    var opt=sp.options[sp.selectedIndex],mix=opt.getAttribut",
+   "note": false,
+   "rule": "k23c-069",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeding-rates-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "= aproximadamente 1.770 kg."
+   ],
+   "n": 1,
+   "near": " 0,85 = 11,8 kg/ha, de modo que 150 ha de PJ sembrada sola necesitan 11,8 x 150 = aproximadamente 1.770 kg.</p>\n\n<h2>Cómo establecer un cultivo de cobertura en Filipinas</h2>\n<p>Un buen e",
+   "note": false,
+   "rule": "k23n-038",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeding-rates-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "(Math.round(n*10)/10).toLocaleString();}"
+   ],
+   "n": 1,
+   "near": "etElementById('ks-out');\n  if(!sp||!area||!out)return;\n  function fmt(n){return (Math.round(n*10)/10).toLocaleString();}\n  function calc(){\n    var opt=sp.options[sp.selectedIndex],mix=opt.getAttribut",
+   "note": false,
+   "rule": "k23c-067",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeding-rates-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "(Math.round(n*10)/10).toLocaleString();}"
+   ],
+   "n": 1,
+   "near": "etElementById('ks-out');\n  if(!sp||!area||!out)return;\n  function fmt(n){return (Math.round(n*10)/10).toLocaleString();}\n  function calc(){\n    var opt=sp.options[sp.selectedIndex],mix=opt.getAttribut",
+   "note": false,
+   "rule": "k23c-068",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "buy-rhinoceros-beetle-traps-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Unos 1.400 mm"
+   ],
+   "n": 1,
+   "near": "ctor.</figcaption></figure>\n<div class=\"kzl__facts\">\n<div class=\"kzl__fact\">\n<b>Unos 1.400 mm</b><span>Altura total ensamblada, medida tomada del plano</span>\n</div>\n<div cl",
+   "note": false,
+   "rule": "k23n-039",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-evidence",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"variableMeasured\":[\"plant height\",\"stem girth\",\"leaf count\",\"soil organic matter\",\"availa"
+   ],
+   "n": 1,
+   "near": "Language\":\"fil\",\"creator\":{\"@type\":\"Organization\",\"name\":\"Kudzu Seeds Trading\"},\"variableMeasured\":[\"plant height\",\"stem girth\",\"leaf count\",\"soil organic matter\",\"available phosphorus\",\"available potassium\",\"soil pH\",\"soil water-holding capacity\"]}\n</script>\n<script type=\"application/ld+json\">\n{\"@context\":\"https://schema.org\"",
+   "note": false,
+   "rule": "k23j-078",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "plantation-data",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "2 341"
+   ],
+   "n": 2,
+   "near": "><div class='qj'><h3>Índice de investigación sobre cultivos de cobertura</h3><p>2 341 artículos indexados sobre las cinco leguminosas de cobertura, los más recientes",
+   "note": false,
+   "rule": "k23d-070",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "plantation-data",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "toLocaleString('fr-FR').split(String.fromCharCode(8239)).join(String.fromCharCode(160))"
+   ],
+   "n": 1,
+   "near": "aset.k||''),kind:'country',c:l.dataset.c})});function f(v){return Math.round(v).toLocaleString('fr-FR').split(String.fromCharCode(8239)).join(String.fromCharCode(160))}function load(cb){if(P){cb();return}wait.push(cb);if(busy){return}busy=1;fetch(",
+   "note": false,
+   "rule": "k23d-071",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "plantation-area-by-country",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "1 071",
+    "1 161",
+    "1 175",
+    "1 180",
+    "1 200",
+    "1 211",
+    "1 307",
+    "1 367"
+   ],
+   "n": 86,
+   "near": "ado</td></tr><tr><td><span class='zg'>35</span>Guinea-Bissau</td><td class='qu'>9 570</td><td class='qu'>0,0%</td><td class='qu qn'>+1%</td><td class='qn'>Imputado</",
+   "note": false,
+   "rule": "k23d-070",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "plantation-area-by-country",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "toLocaleString('fr-FR').split(String.fromCharCode(8239)).join(String.fromCharCode(160))"
+   ],
+   "n": 1,
+   "near": "},T=track('crop area'),QV=quote('crop area');function f(v){return Math.round(v).toLocaleString('fr-FR').split(String.fromCharCode(8239)).join(String.fromCharCode(160))}function sl(n){return fold(n).replace(/ /g,'-')}function disp(n){return n.repla",
+   "note": false,
+   "rule": "k23d-071",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "fertilizer-and-commodity-prices",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "1 013",
+    "1 064",
+    "1 086",
+    "1 125",
+    "1 132",
+    "1 133",
+    "1 142",
+    "1 167"
+   ],
+   "n": 30,
+   "near": "viembre de 2026, +1% respecto al año anterior, y el aceite de palma promedió US$1 086 por tonelada (+10%). Son los precios de referencia mundiales mensuales del Banc",
+   "note": false,
+   "rule": "k23d-070",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "tropical-rainfall-by-region",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "1 002",
+    "1 003",
+    "1 004",
+    "1 005",
+    "1 009",
+    "1 010",
+    "1 013",
+    "1 016"
+   ],
+   "n": 830,
+   "near": "ver sus doce meses. El lugar más lluvioso de la lista es Kuching, Malaysia, con 3 803 mm al año. El más seco es Iquique, Chile, con 10 mm.</p><p class='qh'>Cifras: c",
+   "note": false,
+   "rule": "k23d-070",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "tropical-rainfall-by-region",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "toLocaleString('fr-FR').split(String.fromCharCode(8239)).join(String.fromCharCode(160))"
+   ],
+   "n": 1,
+   "near": "entById('pd-rt').textContent);document.getElementById('pd-out').textContent=tot.toLocaleString('fr-FR').split(String.fromCharCode(8239)).join(String.fromCharCode(160))+' mm en un año promedio. Mes más lluvioso: '+M[hi]+' ('+v[hi]+' mm); más seco: ",
+   "note": false,
+   "rule": "k23d-071",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-research-index",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "2 341"
+   ],
+   "n": 1,
+   "near": "r(--a);outline-offset:2px}</style><div class='pd'><p class='qg'>OpenAlex indexa 2 341 artículos de revistas y revisiones que mencionan en el título o el resumen una ",
+   "note": false,
+   "rule": "k23d-070",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "rice-after-legume-rotation-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "leguminosa-arroz (1.483 comparaci"
+   ],
+   "n": 1,
+   "near": " medir en sus propios arrozales. A escala global, un metaanálisis de rotaciones leguminosa-arroz (1.483 comparaciones pareadas de 96 publicaciones en 17 países) encontró que los rendimientos de",
+   "note": false,
+   "rule": "k23n-001",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-planting-guide-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "erras bajas hasta 1.000 m de alti"
+   ],
+   "n": 1,
+   "near": "00% después de 8 meses (PROSEA 11). Se adapta mejor a los trópicos húmedos de tierras bajas hasta 1.000 m de altitud con precipitación anual superior a 1.500 mm (PROSEA 11).</li>\n  <li>\n<strong",
+   "note": false,
+   "rule": "k23n-002",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-planting-guide-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " anual superior a 1.500 mm (PROSE"
+   ],
+   "n": 1,
+   "near": " los trópicos húmedos de tierras bajas hasta 1000 m de altitud con precipitación anual superior a 1.500 mm (PROSEA 11).</li>\n  <li>\n<strong>Fijación de nitrógeno:</strong> mediante simbiosis en",
+   "note": false,
+   "rule": "k23n-003",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-planting-guide-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " 60.000 a "
+   ],
+   "n": 1,
+   "near": "a cotización para su sitio.</li>\n  <li>\n<strong>Semillas por kilogramo:</strong> 60.000 a 90.000 semillas/kg (Tropical Forages)</li>\n  <li>\n<strong>Germinación:</strong> ",
+   "note": false,
+   "rule": "k23n-004",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-planting-guide-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " a 90.000 semillas/"
+   ],
+   "n": 1,
+   "near": "ación para su sitio.</li>\n  <li>\n<strong>Semillas por kilogramo:</strong> 60 000 a 90.000 semillas/kg (Tropical Forages)</li>\n  <li>\n<strong>Germinación:</strong> pida al proveedo",
+   "note": false,
+   "rule": "k23n-005",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "60.000 a "
+   ],
+   "n": 1,
+   "near": ">\n  </thead>\n  <tbody>\n    <tr>\n<td>PJ</td>\n<td>10 kg/ha sembrada sola</td>\n<td>60.000 a 90.000</td>\n<td>1.000 kg</td>\n</tr>\n    <tr>\n<td>MB</td>\n<td>1 kg/ha sembrada so",
+   "note": false,
+   "rule": "k23n-006",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " a 90.000"
+   ],
+   "n": 1,
+   "near": "thead>\n  <tbody>\n    <tr>\n<td>PJ</td>\n<td>10 kg/ha sembrada sola</td>\n<td>60 000 a 90.000</td>\n<td>1.000 kg</td>\n</tr>\n    <tr>\n<td>MB</td>\n<td>1 kg/ha sembrada sola, en",
+   "note": false,
+   "rule": "k23n-007",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "1.000 kg"
+   ],
+   "n": 3,
+   "near": "  <tr>\n<td>PJ</td>\n<td>10 kg/ha sembrada sola</td>\n<td>60 000 a 90 000</td>\n<td>1.000 kg</td>\n</tr>\n    <tr>\n<td>MB</td>\n<td>1 kg/ha sembrada sola, en surcos o en hoyos",
+   "note": false,
+   "rule": "k23n-008",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "50.000 a "
+   ],
+   "n": 1,
+   "near": "lántulas/ha</td>\n</tr>\n    <tr>\n<td>CM</td>\n<td>10 kg/ha sembrada sola</td>\n<td>50.000 a 100.000</td>\n<td>1000 kg</td>\n</tr>\n    <tr>\n<td>CP</td>\n<td>10 kg/ha sembrada s",
+   "note": false,
+   "rule": "k23n-009",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " a 100.000"
+   ],
+   "n": 1,
+   "near": "as/ha</td>\n</tr>\n    <tr>\n<td>CM</td>\n<td>10 kg/ha sembrada sola</td>\n<td>50 000 a 100.000</td>\n<td>1000 kg</td>\n</tr>\n    <tr>\n<td>CP</td>\n<td>10 kg/ha sembrada sola</td",
+   "note": false,
+   "rule": "k23n-010",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "20.000 a "
+   ],
+   "n": 1,
+   "near": "\n<td>1000 kg</td>\n</tr>\n    <tr>\n<td>CC</td>\n<td>5 kg/ha sembrada sola</td>\n<td>20.000 a 50.000</td>\n<td>500 kg</td>\n</tr>\n  </tbody>\n</table>\n\n<p>Fuente de las dosis re",
+   "note": false,
+   "rule": "k23n-011",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seed-buyers-guide-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " a 50.000"
+   ],
+   "n": 1,
+   "near": "000 kg</td>\n</tr>\n    <tr>\n<td>CC</td>\n<td>5 kg/ha sembrada sola</td>\n<td>20 000 a 50.000</td>\n<td>500 kg</td>\n</tr>\n  </tbody>\n</table>\n\n<p>Fuente de las dosis recomend",
+   "note": false,
+   "rule": "k23n-012",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "leguminosa-arroz (1.483 comparaci"
+   ],
+   "n": 1,
+   "near": " al. 2025). Esa cifra proviene de una síntesis sistemática global de rotaciones leguminosa-arroz (1.483 comparaciones pareadas), no de un ensayo de campo controlado solo en Filipinas. La legumi",
+   "note": false,
+   "rule": "k23n-001",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " et al. 2025), en 1.483 comparaci"
+   ],
+   "n": 1,
+   "near": " siguiente en un promedio de 15,7% a escala global, con una mediana de 8,8% (Yao et al. 2025), en 1.483 comparaciones pareadas de rotaciones leguminosa-arroz. Esa cifra es un promedio de muchos",
+   "note": false,
+   "rule": "k23n-013",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "5.848 kg/ha"
+   ],
+   "n": 1,
+   "near": "l\">Diferencia</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<th scope=\"row\">Primero</th>\n<td>5.848 kg/ha</td>\n<td>3.660 kg/ha</td>\n<td>+60%</td>\n</tr>\n<tr>\n<th scope=\"row\">Segundo</th>",
+   "note": false,
+   "rule": "k23n-044",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "3.660 kg/ha"
+   ],
+   "n": 1,
+   "near": "/tr>\n</thead>\n<tbody>\n<tr>\n<th scope=\"row\">Primero</th>\n<td>5848 kg/ha</td>\n<td>3.660 kg/ha</td>\n<td>+60%</td>\n</tr>\n<tr>\n<th scope=\"row\">Segundo</th>\n<td>6.392 kg/ha</td>",
+   "note": false,
+   "rule": "k23n-045",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "6.392 kg/ha"
+   ],
+   "n": 1,
+   "near": ">\n<td>3660 kg/ha</td>\n<td>+60%</td>\n</tr>\n<tr>\n<th scope=\"row\">Segundo</th>\n<td>6.392 kg/ha</td>\n<td>4.740 kg/ha</td>\n<td>+35%</td>\n</tr>\n<tr>\n<th scope=\"row\">Tercero</th>",
+   "note": false,
+   "rule": "k23n-046",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "4.740 kg/ha"
+   ],
+   "n": 1,
+   "near": ">\n<td>+60%</td>\n</tr>\n<tr>\n<th scope=\"row\">Segundo</th>\n<td>6392 kg/ha</td>\n<td>4.740 kg/ha</td>\n<td>+35%</td>\n</tr>\n<tr>\n<th scope=\"row\">Tercero</th>\n<td>8.024 kg/ha</td>",
+   "note": false,
+   "rule": "k23n-047",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "8.024 kg/ha"
+   ],
+   "n": 1,
+   "near": ">\n<td>4740 kg/ha</td>\n<td>+35%</td>\n</tr>\n<tr>\n<th scope=\"row\">Tercero</th>\n<td>8.024 kg/ha</td>\n<td>4.920 kg/ha</td>\n<td>+63%</td>\n</tr>\n</tbody>\n</table>\n<p>Estos son re",
+   "note": false,
+   "rule": "k23n-048",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "4.920 kg/ha"
+   ],
+   "n": 1,
+   "near": ">\n<td>+35%</td>\n</tr>\n<tr>\n<th scope=\"row\">Tercero</th>\n<td>8024 kg/ha</td>\n<td>4.920 kg/ha</td>\n<td>+63%</td>\n</tr>\n</tbody>\n</table>\n<p>Estos son rendimientos promedio i",
+   "note": false,
+   "rule": "k23n-049",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "kudzu-rb-lure",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Unos 1.400 mm de alt"
+   ],
+   "n": 1,
+   "near": "/b><span>Por sobre de cebo (especificación del fabricante)</span>\n</li>\n<li>\n<b>Unos 1.400 mm de alto</b><span>Trampa armada, medida sobre el plano</span>\n</li>\n<li>\n<b>Sin herrami",
+   "note": false,
+   "rule": "k23n-050",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "kudzu-rb-lure",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Unos 1.400 (según el"
+   ],
+   "n": 1,
+   "near": "te, picudo rojo de las palmas</td>\n</tr>\n<tr>\n<td>Altura total, armada</td>\n<td>Unos 1.400 (según el plano)</td>\n</tr>\n<tr>\n<td>Altura de los paneles</td>\n<td>850</td>\n</tr>\n<tr>\n<",
+   "note": false,
+   "rule": "k23n-051",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "kudzu-rb-lure",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "1.000"
+   ],
+   "n": 1,
+   "near": "uina</td>\n<td>354,4</td>\n</tr>\n<tr>\n<td>Curvatura de los lados (radio)</td>\n<td>1.000</td>\n</tr>\n<tr>\n<td>Redondeo de las esquinas (radio)</td>\n<td>7</td>\n</tr>\n<tr>",
+   "note": false,
+   "rule": "k23n-052",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cc",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "20.000 a "
+   ],
+   "n": 1,
+   "near": "eft;\"> </p>\n<p style=\"text-align: left;\"><strong>N.º DE SEMILLAS/KG</strong><br>20.000 a 50.000 semillas (Tropical Forages, CIAT e ILRI 2020)</p>\n\n<style>\n.crs-wrap{marg",
+   "note": false,
+   "rule": "k23n-011",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cc",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " a 50.000 semillas "
+   ],
+   "n": 1,
+   "near": " </p>\n<p style=\"text-align: left;\"><strong>N.º DE SEMILLAS/KG</strong><br>20 000 a 50.000 semillas (Tropical Forages, CIAT e ILRI 2020)</p>\n\n<style>\n.crs-wrap{margin:2.5rem 0;font",
+   "note": false,
+   "rule": "k23n-053",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\n50.000 a "
+   ],
+   "n": 1,
+   "near": "s, CIAT e ILRI 2020</a>)</p>\n<p> </p>\n<p><strong>N.º DE SEMILLAS/KG</strong><br>\n50.000 a 100.000 semillas (Tropical Forages, CIAT e ILRI 2020)</p>\n\n<style>\n.crs-wrap{mar",
+   "note": false,
+   "rule": "k23n-054",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " a 100.000 semillas "
+   ],
+   "n": 1,
+   "near": " e ILRI 2020</a>)</p>\n<p> </p>\n<p><strong>N.º DE SEMILLAS/KG</strong><br>\n50 000 a 100.000 semillas (Tropical Forages, CIAT e ILRI 2020)</p>\n\n<style>\n.crs-wrap{margin:2.5rem 0;font",
+   "note": false,
+   "rule": "k23n-055",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\n60.000 a "
+   ],
+   "n": 1,
+   "near": "nt-Dauphin et al. 2016).</p>\n<p> </p>\n<p><strong>N.º DE SEMILLAS/KG</strong><br>\n60.000 a 90.000 semillas (Tropical Forages, CIAT e ILRI 2020, donde figura como <em>Neust",
+   "note": false,
+   "rule": "k23n-056",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    " a 90.000 semillas "
+   ],
+   "n": 1,
+   "near": "hin et al. 2016).</p>\n<p> </p>\n<p><strong>N.º DE SEMILLAS/KG</strong><br>\n60 000 a 90.000 semillas (Tropical Forages, CIAT e ILRI 2020, donde figura como <em>Neustanthus phaseoloi",
+   "note": false,
+   "rule": "k23n-057",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "coconet",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "298 rollos (14.900 metros cu"
+   ],
+   "n": 1,
+   "near": "tenedor.</td>\n</tr>\n<tr>\n<th scope=\"row\">Carga por contenedor, 400 GSM</th>\n<td>298 rollos (14.900 metros cuadrados) en un contenedor de 20 pies, 596 rollos (29.800 metros cuadrados) en un",
+   "note": false,
+   "rule": "k23n-040",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "coconet",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "pies, 596 rollos (29.800 metros cu"
+   ],
+   "n": 1,
+   "near": "r, 400 GSM</th>\n<td>298 rollos (14 900 metros cuadrados) en un contenedor de 20 pies, 596 rollos (29.800 metros cuadrados) en un contenedor de 40 pies. Las cargas para 700 GSM y 900 GSM se confi",
+   "note": false,
+   "rule": "k23n-041",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "coconet",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "00 GSM, es decir, 14.900 metros cu"
+   ],
+   "n": 1,
+   "near": " combinar grados en él. Un contenedor de 20 pies contiene 298 rollos de red de 400 GSM, es decir, 14.900 metros cuadrados. Cada rollo cubre 50 metros cuadrados antes de los traslapes de borde. E",
+   "note": false,
+   "rule": "k23n-042",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "coconet",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "M. Eso equivale a 14.900 metros cu"
+   ],
+   "n": 2,
+   "near": "inar grados en él. Un contenedor de 20 pies contiene 298 rollos de red de 400 GSM. Eso equivale a 14.900 metros cuadrados, o cerca de 1,5 hectáreas antes de descontar los traslapes de borde. Un ",
+   "note": false,
+   "rule": "k23n-043",
+   "type": "product"
+  }
+ ],
+ "saved": 39,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "kudzu",
+ "tally": {
+  "k23c-058 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23c-059 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23c-060 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23c-061 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23c-062 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23c-063 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23c-064 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23c-065 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23c-066 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23c-067 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23c-068 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23c-069 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23d-070 | es | page | change": {
+   "matches": 949,
+   "records": 5
+  },
+  "k23d-071 | es | page | change": {
+   "matches": 3,
+   "records": 3
+  },
+  "k23j-072 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23j-073 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23j-074 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23j-075 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23j-076 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23j-077 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23j-078 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-001 | es | article | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "k23n-002 | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-003 | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-004 | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-005 | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-006 | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-007 | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-008 | es | article | change": {
+   "matches": 3,
+   "records": 1
+  },
+  "k23n-009 | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-010 | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-011 | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-011 | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-012 | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-013 | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-014 | es | page | change": {
+   "matches": 3,
+   "records": 1
+  },
+  "k23n-015 | es | page | change": {
+   "matches": 3,
+   "records": 1
+  },
+  "k23n-016 | es | page | change": {
+   "matches": 3,
+   "records": 1
+  },
+  "k23n-017 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-018 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-019 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-020 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-021 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-022 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-023 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-024 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-025 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-026 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-027 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-028 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-029 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-030 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-031 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-032 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-033 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-034 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-035 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-036 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-037 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-038 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-039 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-040 | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-041 | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-042 | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-043 | es | product | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "k23n-044 | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-045 | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-046 | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-047 | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-048 | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-049 | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-050 | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-051 | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-052 | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-053 | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-054 | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-055 | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-056 | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k23n-057 | es | product | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
