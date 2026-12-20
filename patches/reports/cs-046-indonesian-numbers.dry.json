@@ -1,0 +1,1267 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "outdated": [
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "summary_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_title",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "33212058632279",
+   "key": "value",
+   "locale": "id",
+   "type": "metafield"
+  }
+ ],
+ "patch": "cs-046-indonesian-numbers",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " 491, R² = 0.55."
+   ],
+   "n": 1,
+   "near": "sama-sama.</p>\n<p class=\"src\">Sumber: Pipai et al. 2023, <em>Plant and Soil</em> 491, R² = 0.55.</p>\n</div>\n</details>\n\n<details>\n<summary>Berapa banyak biomassa yang dihasilka",
+   "note": false,
+   "rule": "c46-063",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "(kadar air sampel 25.81%); "
+   ],
+   "n": 1,
+   "near": "lisis laboratorium</li>\n<li>\n<strong>Sulfur:</strong> 0.45% sebagaimana dikirim (kadar air sampel 25.81%); 0.61% atas dasar berat kering</li>\n<li>\n<strong>pH:</strong> 3.84</li>\n<li>\n<str",
+   "note": false,
+   "rule": "c46-036",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "%); 0.61% atas das"
+   ],
+   "n": 1,
+   "near": "\n<li>\n<strong>Sulfur:</strong> 0.45% sebagaimana dikirim (kadar air sampel 25,81%); 0.61% atas dasar berat kering</li>\n<li>\n<strong>pH:</strong> 3.84</li>\n<li>\n<strong>Sumber:</s",
+   "note": false,
+   "rule": "c46-037",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "eonardite; sulfur 0.45% sebagaim"
+   ],
+   "n": 2,
+   "near": "sam humat dijamin sedikitnya 82% berdasarkan analisis laboratorium. Bahan baku leonardite; sulfur 0.45% sebagaimana dikirim (kadar air sampel 25.81%) atau 0.61% atas dasar berat kering; pH 3.8",
+   "note": false,
+   "rule": "c46-040",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "(kadar air sampel 25.81%) atau "
+   ],
+   "n": 2,
+   "near": " analisis laboratorium. Bahan baku leonardite; sulfur 0,45% sebagaimana dikirim (kadar air sampel 25.81%) atau 0.61% atas dasar berat kering; pH 3.84. Selain kadar minimum asam humat yang dij",
+   "note": false,
+   "rule": "c46-041",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "%) atau 0.61% atas das"
+   ],
+   "n": 2,
+   "near": " Bahan baku leonardite; sulfur 0,45% sebagaimana dikirim (kadar air sampel 25,81%) atau 0.61% atas dasar berat kering; pH 3.84. Selain kadar minimum asam humat yang dijamin, angka-an",
+   "note": false,
+   "rule": "c46-042",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " berat kering; pH 3.84. Selain k"
+   ],
+   "n": 2,
+   "near": "sulfur 0,45% sebagaimana dikirim (kadar air sampel 25,81%) atau 0,61% atas dasar berat kering; pH 3.84. Selain kadar minimum asam humat yang dijamin, angka-angka ini adalah nilai tipikal, buka",
+   "note": false,
+   "rule": "c46-043",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "s tipikal: sulfur 0.45% sebagaim"
+   ],
+   "n": 1,
+   "near": "te. Asam humat dijamin sedikitnya 82% berdasarkan analisis laboratorium. Analisis tipikal: sulfur 0.45% sebagaimana dikirim, pH 3.84. Nilai sulfur dan pH bersifat tipikal, bukan dijamin; serti",
+   "note": false,
+   "rule": "c46-044",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " 0.45% sebagaim"
+   ],
+   "n": 1,
+   "near": "ikitnya 82% berdasarkan analisis laboratorium</li>\n<li>\n<strong>Sulfur:</strong> 0.45% sebagaimana dikirim (kadar air sampel 25,81%); 0,61% atas dasar berat kering</li>\n<li>\n<",
+   "note": false,
+   "rule": "c46-064",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " 3.84"
+   ],
+   "n": 2,
+   "near": "air sampel 25,81%); 0,61% atas dasar berat kering</li>\n<li>\n<strong>pH:</strong> 3.84</li>\n<li>\n<strong>Sumber:</strong> bijih leonardite</li>\n<li>\n<strong>Aplikasi:",
+   "note": false,
+   "rule": "c46-065",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "0.45% sebagaim"
+   ],
+   "n": 4,
+   "near": "laboratorium</dd>\n<dt>Sumber</dt>\n<dd>Bijih leonardite</dd>\n<dt>Sulfur</dt>\n<dd>0.45% sebagaimana dikirim (kadar air sampel 25.81%); 0.61% atas dasar berat kering</dd>\n<dt>pH",
+   "note": false,
+   "rule": "c46-035",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "(kadar air sampel 25.81%); "
+   ],
+   "n": 1,
+   "near": "er</dt>\n<dd>Bijih leonardite</dd>\n<dt>Sulfur</dt>\n<dd>0,45% sebagaimana dikirim (kadar air sampel 25.81%); 0.61% atas dasar berat kering</dd>\n<dt>pH</dt>\n<dd>3.84</dd>\n<dt>Bentuk</dt>\n<dd",
+   "note": false,
+   "rule": "c46-036",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "%); 0.61% atas das"
+   ],
+   "n": 1,
+   "near": "rdite</dd>\n<dt>Sulfur</dt>\n<dd>0,45% sebagaimana dikirim (kadar air sampel 25,81%); 0.61% atas dasar berat kering</dd>\n<dt>pH</dt>\n<dd>3.84</dd>\n<dt>Bentuk</dt>\n<dd>Butiran (gran",
+   "note": false,
+   "rule": "c46-037",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "3.84"
+   ],
+   "n": 4,
+   "near": "m (kadar air sampel 25,81%); 0,61% atas dasar berat kering</dd>\n<dt>pH</dt>\n<dd>3.84</dd>\n<dt>Bentuk</dt>\n<dd>Butiran (granul)</dd>\n<dt>Ukuran kemasan</dt>\n<dd>500 ",
+   "note": false,
+   "rule": "c46-038",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "500 sampai 1,000 ppm"
+   ],
+   "n": 1,
+   "near": " sepenuhnya, aplikasikan ke zona akar</td>\n</tr>\n<tr>\n<td>Semprot daun</td>\n<td>500 sampai 1,000 ppm</td>\n<td>Konsentrasi larutan, bukan berat per hektar</td>\n</tr>\n<tr>\n<td>Tanama",
+   "note": false,
+   "rule": "c46-039",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "(kadar air sampel 25.81%) atau "
+   ],
+   "n": 2,
+   "near": "oratorium. Bahan baku adalah bijih leonardite; sulfur 0,45% sebagaimana dikirim (kadar air sampel 25.81%) atau 0.61% atas dasar berat kering; pH 3,84. Selain kadar minimum asam humat yang dij",
+   "note": false,
+   "rule": "c46-041",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-distributor-borneo",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "%) atau 0.61% atas das"
+   ],
+   "n": 2,
+   "near": "dalah bijih leonardite; sulfur 0,45% sebagaimana dikirim (kadar air sampel 25,81%) atau 0.61% atas dasar berat kering; pH 3,84. Selain kadar minimum asam humat yang dijamin, angka-an",
+   "note": false,
+   "rule": "c46-042",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "terbuka; 1 hingga 1.5 di bawah "
+   ],
+   "n": 1,
+   "near": "gini (Pipai et al. 2023)</td>\n<td>Belum ditetapkan</td>\n<td>3 hingga 7 di lahan terbuka; 1 hingga 1.5 di bawah kelapa sawit dewasa pada sekitar 10% cahaya (Tropical Forages)</td>\n<td>Lambat; ",
+   "note": false,
+   "rule": "c46-046",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "n tanaman penutup 97.3 hingga "
+   ],
+   "n": 1,
+   "near": "M di kebun kelapa sawit di tanah mineral, bobot kering gulma pada semua perlakuan tanaman penutup 97.3 hingga 99.9% lebih rendah, dan kerapatan gulma 94.77 hingga 99.73% lebih rendah, diband",
+   "note": false,
+   "rule": "c46-047",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " hingga 99.9% lebih re"
+   ],
+   "n": 1,
+   "near": "t di tanah mineral, bobot kering gulma pada semua perlakuan tanaman penutup 97,3 hingga 99.9% lebih rendah, dan kerapatan gulma 94.77 hingga 99.73% lebih rendah, dibandingkan plot ya",
+   "note": false,
+   "rule": "c46-048",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "n kerapatan gulma 94.77 hingga "
+   ],
+   "n": 1,
+   "near": "ng gulma pada semua perlakuan tanaman penutup 97,3 hingga 99,9% lebih rendah, dan kerapatan gulma 94.77 hingga 99.73% lebih rendah, dibandingkan plot yang tidak disiangi, 9 hingga 24 bulan se",
+   "note": false,
+   "rule": "c46-049",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " hingga 99.73% lebih re"
+   ],
+   "n": 1,
+   "near": "lakuan tanaman penutup 97,3 hingga 99,9% lebih rendah, dan kerapatan gulma 94,77 hingga 99.73% lebih rendah, dibandingkan plot yang tidak disiangi, 9 hingga 24 bulan setelah tanam (Sa",
+   "note": false,
+   "rule": "c46-050",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "kan limpasan dari 30.8% menjadi "
+   ],
+   "n": 1,
+   "near": "ih menentukan: menumpuk pelepah mengikuti kontur, bukan menuruni lereng, menurunkan limpasan dari 30.8% menjadi 17.9%, dan menjadi 10.7% dengan rorak (Afandi et al. 2017, <em>Oil Palm Bulletin",
+   "note": false,
+   "rule": "c46-051",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "% menjadi 17.9%, dan men"
+   ],
+   "n": 1,
+   "near": "k pelepah mengikuti kontur, bukan menuruni lereng, menurunkan limpasan dari 30,8% menjadi 17.9%, dan menjadi 10.7% dengan rorak (Afandi et al. 2017, <em>Oil Palm Bulletin</em> 75). Tan",
+   "note": false,
+   "rule": "c46-052",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "%, dan menjadi 10.7% dengan r"
+   ],
+   "n": 1,
+   "near": "ikuti kontur, bukan menuruni lereng, menurunkan limpasan dari 30,8% menjadi 17,9%, dan menjadi 10.7% dengan rorak (Afandi et al. 2017, <em>Oil Palm Bulletin</em> 75). Tanaman penutup tanah ",
+   "note": false,
+   "rule": "c46-053",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "statistik (p &lt; 0.01)."
+   ],
+   "n": 1,
+   "near": "ngan program pupuk yang seimbang. Semua perbedaan pertumbuhan signifikan secara statistik (p &lt; 0.01).</p>\n\n<p><a href=\"/id/pages/soilboost-ea-banana-field-trial-fpa-3227\" style=\"col",
+   "note": false,
+   "rule": "c46-054",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " tipikal, sulfur: 0.45% dalam ko"
+   ],
+   "n": 1,
+   "near": " asam humat: dijamin sedikitnya 82% berdasarkan analisis laboratorium\n- Analisis tipikal, sulfur: 0.45% dalam kondisi saat dikirim, pada kadar air sampel 25.81%; 0.61% berdasarkan berat kering",
+   "note": false,
+   "rule": "c46-055",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " kadar air sampel 25.81%; "
+   ],
+   "n": 1,
+   "near": " laboratorium\n- Analisis tipikal, sulfur: 0,45% dalam kondisi saat dikirim, pada kadar air sampel 25.81%; 0.61% berdasarkan berat kering. Selalu nyatakan dasar perhitungannya.\n- Analisis",
+   "note": false,
+   "rule": "c46-056",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "%; 0.61% berdasar"
+   ],
+   "n": 1,
+   "near": "s tipikal, sulfur: 0,45% dalam kondisi saat dikirim, pada kadar air sampel 25,81%; 0.61% berdasarkan berat kering. Selalu nyatakan dasar perhitungannya.\n- Analisis tipikal, pH: ",
+   "note": false,
+   "rule": "c46-057",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "isis tipikal, pH: 3.84\n- Analisi"
+   ],
+   "n": 1,
+   "near": "1%; 0,61% berdasarkan berat kering. Selalu nyatakan dasar perhitungannya.\n- Analisis tipikal, pH: 3.84\n- Analisis tipikal, asam fulvat: 22.01% (sertifikat milik Chemiseed sendiri, April 2026)\n",
+   "note": false,
+   "rule": "c46-058",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "kal, asam fulvat: 22.01% (sertifi"
+   ],
+   "n": 1,
+   "near": "lalu nyatakan dasar perhitungannya.\n- Analisis tipikal, pH: 3,84\n- Analisis tipikal, asam fulvat: 22.01% (sertifikat milik Chemiseed sendiri, April 2026)\n- Variasi antar-batch: leonardit adalah",
+   "note": false,
+   "rule": "c46-059",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "57.9"
+   ],
+   "n": 1,
+   "near": "\"155\" y=\"151\" font-size=\"13\" fill=\"#333\" text-anchor=\"middle\" font-weight=\"700\">57.9</text><text x=\"155\" y=\"270\" font-size=\"11\" fill=\"#555\" text-anchor=\"middle\">Kon",
+   "note": false,
+   "rule": "c46-060",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "86.6"
+   ],
+   "n": 1,
+   "near": "\"320\" y=\"107\" font-size=\"13\" fill=\"#333\" text-anchor=\"middle\" font-weight=\"700\">86.6</text><text x=\"320\" y=\"270\" font-size=\"11\" fill=\"#555\" text-anchor=\"middle\">Soi",
+   "note": false,
+   "rule": "c46-061",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "131.0"
+   ],
+   "n": 1,
+   "near": "=\"485\" y=\"40\" font-size=\"13\" fill=\"#333\" text-anchor=\"middle\" font-weight=\"700\">131.0</text><text x=\"485\" y=\"270\" font-size=\"11\" fill=\"#555\" text-anchor=\"middle\">Pup",
+   "note": false,
+   "rule": "c46-062",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "uplai (kg N/ha) ÷ 0.46 = setara "
+   ],
+   "n": 1,
+   "near": ">kalkulator nitrogen</a> kami</li>\n\n  <li>Konversikan ke urea: nitrogen yang disuplai (kg N/ha) ÷ 0.46 = setara urea (kg/ha); kalikan dengan harga urea Anda per kg untuk penghematan per hektar",
+   "note": false,
+   "rule": "c46-001",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "gan harga urea RM 1,800 per ton, "
+   ],
+   "n": 1,
+   "near": "engubah program pemupukan</li>\n\n\n</ol>\n\n\n<p>Sebagai contoh perhitungan saja: dengan harga urea RM 1,800 per ton, setiap 100 kg nitrogen yang sampai ke tanaman bernilai sekitar RM 391 per hektar",
+   "note": false,
+   "rule": "c46-002",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Di tanah asam (pH 5.0-"
+   ],
+   "n": 1,
+   "near": "r. Setelah larut, urea terhidrolisis menjadi amonia dan CO₂, menghasilkan NH₄⁺. Di tanah asam (pH 5.0-5.5), NH₄⁺ adalah bentuk dominan, tetapi mudah tercuci di daerah bercurah hujan ",
+   "note": false,
+   "rule": "c46-003",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "-5.5), NH₄⁺ ad"
+   ],
+   "n": 1,
+   "near": "a terhidrolisis menjadi amonia dan CO₂, menghasilkan NH₄⁺. Di tanah asam (pH 5,0-5.5), NH₄⁺ adalah bentuk dominan, tetapi mudah tercuci di daerah bercurah hujan tinggi atau t",
+   "note": false,
+   "rule": "c46-004",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " pembagian dengan 0.46; tambahka"
+   ],
+   "n": 1,
+   "near": "Anda kurangi, dengan mengonversi kilogram nitrogen menjadi kilogram urea melalui pembagian dengan 0.46; tambahkan penghematan tenaga kerja aplikasi; lalu bandingkan keduanya sepanjang umur tan",
+   "note": false,
+   "rule": "c46-005",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reading-soil-test-reports-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "pH 4.5-"
+   ],
+   "n": 1,
+   "near": " (15-40 cm). Sebagian besar tanah di Malaysia bereaksi asam.</p>\n\n\n  <p><strong>pH 4.5-5.0:</strong> Sangat asam. Aluminium aktif (Al³⁺) dan dapat bersifat toksik bagi",
+   "note": false,
+   "rule": "c46-006",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reading-soil-test-reports-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "-5.0:"
+   ],
+   "n": 1,
+   "near": "0 cm). Sebagian besar tanah di Malaysia bereaksi asam.</p>\n\n\n  <p><strong>pH 4,5-5.0:</strong> Sangat asam. Aluminium aktif (Al³⁺) dan dapat bersifat toksik bagi aka",
+   "note": false,
+   "rule": "c46-007",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reading-soil-test-reports-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "pH 5.1-"
+   ],
+   "n": 1,
+   "near": "ain, jadi tetapkan target pH tanaman Anda bersama agronomis.</p>\n\n\n  <p><strong>pH 5.1-5.5:</strong> Keasaman sedang. Sebagian aluminium masih dapat dipertukarkan. Fos",
+   "note": false,
+   "rule": "c46-008",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reading-soil-test-reports-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "-5.5:"
+   ],
+   "n": 1,
+   "near": "adi tetapkan target pH tanaman Anda bersama agronomis.</p>\n\n\n  <p><strong>pH 5,1-5.5:</strong> Keasaman sedang. Sebagian aluminium masih dapat dipertukarkan. Fosfor ",
+   "note": false,
+   "rule": "c46-009",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reading-soil-test-reports-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "pH 5.6-"
+   ],
+   "n": 1,
+   "near": "s tanaman; tanyakan kepada laboratorium atau agronomis Anda.</p>\n\n\n  <p><strong>pH 5.6-6.5:</strong> Kisaran optimal untuk sebagian besar tanaman tropis. Aluminium ter",
+   "note": false,
+   "rule": "c46-010",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reading-soil-test-reports-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "-6.5:"
+   ],
+   "n": 1,
+   "near": "man; tanyakan kepada laboratorium atau agronomis Anda.</p>\n\n\n  <p><strong>pH 5,6-6.5:</strong> Kisaran optimal untuk sebagian besar tanaman tropis. Aluminium terteka",
+   "note": false,
+   "rule": "c46-011",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reading-soil-test-reports-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "pH 6.6-"
+   ],
+   "n": 1,
+   "near": "k perlu kapur. Fokus pada bahan organik dan KTK selanjutnya.</p>\n\n\n  <p><strong>pH 6.6-7.5:</strong> Sedikit hingga sedang basa. Ketersediaan fosfor mungkin berkurang ",
+   "note": false,
+   "rule": "c46-012",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reading-soil-test-reports-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "-7.5:"
+   ],
+   "n": 1,
+   "near": "u kapur. Fokus pada bahan organik dan KTK selanjutnya.</p>\n\n\n  <p><strong>pH 6,6-7.5:</strong> Sedikit hingga sedang basa. Ketersediaan fosfor mungkin berkurang (P m",
+   "note": false,
+   "rule": "c46-013",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reading-soil-test-reports-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "andingkan pada pH 6.0-"
+   ],
+   "n": 1,
+   "near": "n fosfor mungkin berkurang (P mengendap sebagai kalsium fosfat, kurang larut dibandingkan pada pH 6.0-6.5). Kalium dan kalsium tersedia. Seng dan tembaga mungkin defisien karena peng",
+   "note": false,
+   "rule": "c46-014",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reading-soil-test-reports-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "-6.5). Kalium "
+   ],
+   "n": 1,
+   "near": "urang (P mengendap sebagai kalsium fosfat, kurang larut dibandingkan pada pH 6,0-6.5). Kalium dan kalsium tersedia. Seng dan tembaga mungkin defisien karena pengendapan. pH i",
+   "note": false,
+   "rule": "c46-015",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reading-soil-test-reports-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " \"normal\" pada pH 4.5 tidak ber"
+   ],
+   "n": 1,
+   "near": "kan hasil nutrisi kimia. Ketersediaan nutrisi sangat tergantung pH; hasil fosfor \"normal\" pada pH 4.5 tidak berarti fosfor benar-benar tersedia bagi tanaman.</p>\n\n\n  <p><strong>Nitrogen:</str",
+   "note": false,
+   "rule": "c46-016",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reading-soil-test-reports-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "anah Anda sekitar 5.0, sebagian"
+   ],
+   "n": 1,
+   "near": "man tersebut. Kisaran ini juga mengasumsikan tanah tidak terlalu asam. Jika pH tanah Anda sekitar 5.0, sebagian besar P diikat oleh aluminium dan besi; meskipun hasilnya dinilai \"cukup\", P te",
+   "note": false,
+   "rule": "c46-017",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reading-soil-test-reports-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "san: Jika pH &lt; 5.5 dan uji P"
+   ],
+   "n": 1,
+   "near": "nilai \"cukup\", P tersebut mungkin tidak sepenuhnya tersedia bagi tanaman. Keputusan: Jika pH &lt; 5.5 dan uji P \"cukup\", diskusikan koreksi pH dengan agronomis Anda dan tempatkan pupuk fosfat",
+   "note": false,
+   "rule": "c46-018",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reading-soil-test-reports-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "tif. Jika pH &gt; 6.5 dan P ren"
+   ],
+   "n": 1,
+   "near": "n koreksi pH dengan agronomis Anda dan tempatkan pupuk fosfat dekat akar yang aktif. Jika pH &gt; 6.5 dan P rendah, aplikasikan fosfat yang larut (superfosfat, bukan batuan fosfat).</p>\n\n\n  <",
+   "note": false,
+   "rule": "c46-019",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reading-soil-test-reports-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "pi pH tanah bawah 4.5, tanaman "
+   ],
+   "n": 1,
+   "near": "lapa sawit, karet) dengan perakaran dalam. Jika pH lapisan olah tanah cukup tetapi pH tanah bawah 4.5, tanaman berakar dalam akan mencapai zona asam dan toksik; kapurilah seluruh profil atau ",
+   "note": false,
+   "rule": "c46-020",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "oil-palm-replanting-soil-structure-cec-whc",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "t EA (asam humat, 0.45% S, pH "
+   ],
+   "n": 1,
+   "near": "1kg\">SoilBoost EA</a>\n\n</h3>\n\n  <p>Produk asam humat leonardite seperti SoilBoost EA (asam humat, 0.45% S, pH 3.84) mengandung molekul humat yang mengikat kation nutrisi, tetapi hasil peneli",
+   "note": false,
+   "rule": "c46-021",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "oil-palm-replanting-soil-structure-cec-whc",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "% S, pH 3.84) mengandu"
+   ],
+   "n": 1,
+   "near": "\n</h3>\n\n  <p>Produk asam humat leonardite seperti SoilBoost EA (asam humat, 0,45% S, pH 3.84) mengandung molekul humat yang mengikat kation nutrisi, tetapi hasil penelitian yang dipu",
+   "note": false,
+   "rule": "c46-022",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "paddy-iron-deficiency-humic-acid-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "t EA (asam humat, 0.45% S, pH "
+   ],
+   "n": 1,
+   "near": " ditahan dalam larutan oleh ligan organik, melewati siklus pengendapan. SoilBoost EA (asam humat, 0.45% S, pH 3.84) yang diaplikasikan pada sawah pada fase anakan menyediakan ligan humat dan",
+   "note": false,
+   "rule": "c46-021",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "paddy-iron-deficiency-humic-acid-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "% S, pH 3.84) yang dia"
+   ],
+   "n": 1,
+   "near": " oleh ligan organik, melewati siklus pengendapan. SoilBoost EA (asam humat, 0,45% S, pH 3.84) yang diaplikasikan pada sawah pada fase anakan menyediakan ligan humat dan fulvat yang d",
+   "note": false,
+   "rule": "c46-023",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "durian-below-ph-5-acidic-soil-stem-canker-fix",
+   "key": "title",
+   "locale": "id",
+   "matched": [
+    "urian di bawah pH 5.0: bagaiman"
+   ],
+   "n": 1,
+   "near": "Durian di bawah pH 5.0: bagaimana tanah asam berhubungan dengan risiko busuk batang dan pengelolaan tanah",
+   "note": false,
+   "rule": "c46-024",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "liming-acid-soils-tropical-malaysia-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "engan pH di bawah 5.5 tidak mem"
+   ],
+   "n": 1,
+   "near": "kanlah kualitas produk atau dosis aplikasi. Penyebabnya adalah pH tanah. Tanah dengan pH di bawah 5.5 tidak membuat pupuk menghilang, tetapi membuat sebagian besar pupuk tidak dapat diakses o",
+   "note": false,
+   "rule": "c46-025",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "liming-acid-soils-tropical-malaysia-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "a tanah dengan pH 6.0 memberika"
+   ],
+   "n": 1,
+   "near": " tidak dapat diakses oleh tanaman. Kilogram NPK yang sama yang diaplikasikan pada tanah dengan pH 6.0 memberikan nilai agronomi yang lebih besar daripada kilogram yang sama yang diaplikasikan",
+   "note": false,
+   "rule": "c46-026",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "liming-acid-soils-tropical-malaysia-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "a tanah dengan pH 4.8."
+   ],
+   "n": 1,
+   "near": "lai agronomi yang lebih besar daripada kilogram yang sama yang diaplikasikan pada tanah dengan pH 4.8.</p>\n\n<h3><strong>Apa yang terjadi pada tanah di bawah pH 5.5</strong></h3>\n\n<p>",
+   "note": false,
+   "rule": "c46-027",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "liming-acid-soils-tropical-malaysia-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "tanah di bawah pH 5.5"
+   ],
+   "n": 1,
+   "near": " diaplikasikan pada tanah dengan pH 4,8.</p>\n\n<h3><strong>Apa yang terjadi pada tanah di bawah pH 5.5</strong></h3>\n\n<p>Di bawah pH 5.5, aluminium dan mangan menjadi semakin larut d",
+   "note": false,
+   "rule": "c46-028",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "liming-acid-soils-tropical-malaysia-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Di bawah pH 5.5, aluminiu"
+   ],
+   "n": 1,
+   "near": "</p>\n\n<h3><strong>Apa yang terjadi pada tanah di bawah pH 5,5</strong></h3>\n\n<p>Di bawah pH 5.5, aluminium dan mangan menjadi semakin larut dalam larutan tanah. Pada konsentrasi di atas",
+   "note": false,
+   "rule": "c46-029",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "liming-acid-soils-tropical-malaysia-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "tajam di bawah pH 5.5. Fosfor m"
+   ],
+   "n": 1,
+   "near": "pupuk yang diaplikasikan.</p>\n\n<p>Secara bersamaan, ketersediaan fosfor menurun tajam di bawah pH 5.5. Fosfor membentuk senyawa yang tidak larut dengan aluminium dan besi pada pH rendah, meng",
+   "note": false,
+   "rule": "c46-030",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "liming-acid-soils-tropical-malaysia-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " ke tanah pada pH 4.8 membuat s"
+   ],
+   "n": 1,
+   "near": "ggi, efek fiksasi fosfor ini sangat parah. Mengaplikasikan triple superphosphate ke tanah pada pH 4.8 membuat sebagian besar fosfor cepat menjadi tidak tersedia.</p>\n\n<h3><strong>Apa yang dil",
+   "note": false,
+   "rule": "c46-031",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "liming-acid-soils-tropical-malaysia-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "t pH naik di atas 5.5, aluminiu"
+   ],
+   "n": 1,
+   "near": "lkan keasaman tanah dengan bereaksi dengan ion hidrogen dalam larutan tanah. Saat pH naik di atas 5.5, aluminium dan mangan mengendap kembali menjadi bentuk yang tidak larut, menghilangkan ef",
+   "note": false,
+   "rule": "c46-032",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "liming-acid-soils-tropical-malaysia-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "H biasanya antara 3.5 dan "
+   ],
+   "n": 1,
+   "near": " gambut</strong></h3>\n\n<p>Tanah gambut di Malaysia secara inheren asam, dengan pH biasanya antara 3.5 dan 4.5. Pengapuran gambut efektif tetapi membutuhkan tingkat yang lebih tinggi dan ",
+   "note": false,
+   "rule": "c46-033",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "liming-acid-soils-tropical-malaysia-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " dan 4.5. Pengapur"
+   ],
+   "n": 1,
+   "near": "\n\n<p>Tanah gambut di Malaysia secara inheren asam, dengan pH biasanya antara 3,5 dan 4.5. Pengapuran gambut efektif tetapi membutuhkan tingkat yang lebih tinggi dan aplikasi ulan",
+   "note": false,
+   "rule": "c46-034",
+   "type": "article"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "c46-001 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-002 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-003 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-004 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-005 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-006 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-007 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-008 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-009 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-010 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-011 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-012 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-013 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-014 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-015 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-016 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-017 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-018 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-019 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-020 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-021 | id | article | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "c46-022 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-023 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-024 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-025 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-026 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-027 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-028 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-029 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-030 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-031 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-032 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-033 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-034 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-035 | id | page | change": {
+   "matches": 4,
+   "records": 1
+  },
+  "c46-036 | id | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "c46-037 | id | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "c46-038 | id | page | change": {
+   "matches": 4,
+   "records": 1
+  },
+  "c46-039 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-040 | id | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "c46-041 | id | page | change": {
+   "matches": 4,
+   "records": 2
+  },
+  "c46-042 | id | page | change": {
+   "matches": 4,
+   "records": 2
+  },
+  "c46-043 | id | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "c46-044 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-046 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-047 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-048 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-049 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-050 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-051 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-052 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-053 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-054 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-055 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-056 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-057 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-058 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-059 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-060 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-061 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-062 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-063 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-064 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "c46-065 | id | page | change": {
+   "matches": 2,
+   "records": 1
+  }
+ }
+}
