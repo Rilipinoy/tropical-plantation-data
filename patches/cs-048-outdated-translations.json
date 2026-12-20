@@ -1,0 +1,97 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es",
+  "fr",
+  "pt-BR",
+  "th"
+ ],
+ "report_outdated": true,
+ "status": "cs-048, 21 Dec 2026 (language readiness item 9, Shaharil's yes 02:54 MYT to starting on the translations Shopify marks outdated). Read 21 Dec against the current English, in full: the ms, id and es summary, search title and search description of the Bradyrhizobium inoculation article and the ms and id text of the PJ nitrogen field (metafield 33212058632279) already say what the English says; they are registered again unchanged (refresh) to clear the outdated mark. The es body of the soil health beginner's guide also matches the English block for block; rule c48-1 adds the full stop missing from its share heading, as in the other Spanish articles, and saving it clears the mark. The Indonesia-market search titles and descriptions are market translations, which this pipeline does not write; they go through the connector. Dry run first.",
+ "refresh": [
+  {
+   "type": "article",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "locale": "ms",
+   "key": "summary_html"
+  },
+  {
+   "type": "article",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "locale": "ms",
+   "key": "meta_title"
+  },
+  {
+   "type": "article",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "locale": "ms",
+   "key": "meta_description"
+  },
+  {
+   "type": "article",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "locale": "id",
+   "key": "summary_html"
+  },
+  {
+   "type": "article",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "locale": "id",
+   "key": "meta_title"
+  },
+  {
+   "type": "article",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "locale": "id",
+   "key": "meta_description"
+  },
+  {
+   "type": "article",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "locale": "es",
+   "key": "summary_html"
+  },
+  {
+   "type": "article",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "locale": "es",
+   "key": "meta_title"
+  },
+  {
+   "type": "article",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "locale": "es",
+   "key": "meta_description"
+  },
+  {
+   "type": "metafield",
+   "handle": "33212058632279",
+   "locale": "ms",
+   "key": "value"
+  },
+  {
+   "type": "metafield",
+   "handle": "33212058632279",
+   "locale": "id",
+   "key": "value"
+  }
+ ],
+ "rules": [
+  {
+   "id": "c48-1",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "the-science-behind-soil-health-a-beginners-guide-chemiseed"
+   ],
+   "find": "Compártalo con otros agricultores</h4>",
+   "put": "Compártalo con otros agricultores.</h4>"
+  }
+ ]
+}
