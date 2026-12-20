@@ -1,13 +1,13 @@
 {
  "store": "kudzu",
  "active": true,
- "apply": false,
+ "apply": true,
  "languages": [
   "fil",
   "es",
   "id"
  ],
- "status": "20 Dec 2026 (Kudzu translation pass; Shaharil 20 Dec 01:16 MYT: Kudzu's Spanish SoilBoost page and 'other translation issues'; Spanish number format approved 15 Dec 2026 for both sites). Dry run first. k23n: Spanish numbers written the English way or with the old Spanish point (5.848 kg/ha, 60.000 a 90.000, 1.400 mm, calculator option bands) to the approved format: decimal comma, four digits unspaced, five or more grouped with a no-break space (\\u00a0 escape inside script strings). k23c: the three calculators and the seeding-rate page write numbers in the page's language (es-ES with a no-break space for the group point, id-ID, en-US for Filipino) instead of the visitor's browser setting. k23d: Spanish data pages, four-digit numbers unspaced and es-ES in their scripts (same as languages.py, so the monthly run keeps it). k23j: structured data left in English: About description (fil), About knowsAbout (es, fil, id), privacy page contact type (es, id), field-evidence variableMeasured (fil). Translations only; English is not touched. Simulated on the stored text of 20 Dec: 39 fields in 28 records (27 es, 6 fil, 6 id), every rule matches, nothing else changes, no target field marked outdated.",
+ "status": "20 Dec 2026 (Kudzu translation pass; Shaharil 20 Dec 01:16 MYT: Kudzu's Spanish SoilBoost page and 'other translation issues'; Spanish number format approved 15 Dec 2026 for both sites). Dry run first. k23n: Spanish numbers written the English way or with the old Spanish point (5.848 kg/ha, 60.000 a 90.000, 1.400 mm, calculator option bands) to the approved format: decimal comma, four digits unspaced, five or more grouped with a no-break space (\\u00a0 escape inside script strings). k23c: the three calculators and the seeding-rate page write numbers in the page's language (es-ES with a no-break space for the group point, id-ID, en-US for Filipino) instead of the visitor's browser setting. k23d: Spanish data pages, four-digit numbers unspaced and es-ES in their scripts (same as languages.py, so the monthly run keeps it). k23j: structured data left in English: About description (fil), About knowsAbout (es, fil, id), privacy page contact type (es, id), field-evidence variableMeasured (fil). Translations only; English is not touched. Simulated on the stored text of 20 Dec: 39 fields in 28 records (27 es, 6 fil, 6 id), every rule matches, nothing else changes, no target field marked outdated. Dry run 20 Dec 06:03Z (report ae6f6cd): 86 rule rows, 1039 matches, 28 records, identical to the simulation, 0 errors. Shaharil's yes 20 Dec 15:03 MYT: applying.",
  "rules": [
   {
    "id": "k23n-001",
