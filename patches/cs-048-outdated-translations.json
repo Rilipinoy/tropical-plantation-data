@@ -1,6 +1,6 @@
 {
  "store": "chemiseed",
- "active": true,
+ "active": false,
  "apply": true,
  "languages": [
   "ms",
@@ -11,7 +11,7 @@
   "th"
  ],
  "report_outdated": true,
- "status": "cs-048, 21 Dec 2026 (language readiness item 9, Shaharil's yes 02:54 MYT to starting on the translations Shopify marks outdated). Read 21 Dec against the current English, in full: the ms, id and es summary, search title and search description of the Bradyrhizobium inoculation article and the ms and id text of the PJ nitrogen field (metafield 33212058632279) already say what the English says; they are registered again unchanged (refresh) to clear the outdated mark. The es body of the soil health beginner's guide also matches the English block for block; rule c48-1 adds the full stop missing from its share heading, as in the other Spanish articles, and saving it clears the mark. The Indonesia-market search titles and descriptions are market translations, which this pipeline does not write; they go through the connector. Dry run first. Dry run 21 Dec 2026 03:11 MYT (report commit 3f4f8bf): c48-1 1 match (es body), 11 refresh rows, 0 errors; the store's outdated list for ms, id, es, fr, pt-BR and th (pages, articles, products, collections, metafields) is exactly these 12 fields. Apply.",
+ "status": "cs-048, 21 Dec 2026 (language readiness item 9, Shaharil's yes 02:54 MYT to starting on the translations Shopify marks outdated). Read 21 Dec against the current English, in full: the ms, id and es summary, search title and search description of the Bradyrhizobium inoculation article and the ms and id text of the PJ nitrogen field (metafield 33212058632279) already say what the English says; they are registered again unchanged (refresh) to clear the outdated mark. The es body of the soil health beginner's guide also matches the English block for block; rule c48-1 adds the full stop missing from its share heading, as in the other Spanish articles, and saving it clears the mark. The Indonesia-market search titles and descriptions are market translations, which this pipeline does not write; they go through the connector. Dry run first. Dry run 21 Dec 2026 03:11 MYT (report commit 3f4f8bf): c48-1 1 match (es body), 11 refresh rows, 0 errors; the store's outdated list for ms, id, es, fr, pt-BR and th (pages, articles, products, collections, metafields) is exactly these 12 fields. Apply. Applied 21 Dec 2026 03:13 MYT (report commit 4fa302e): 12 saves, 0 errors, nothing left after. Switched off.",
  "refresh": [
   {
    "type": "article",
