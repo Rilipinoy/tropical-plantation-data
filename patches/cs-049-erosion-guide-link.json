@@ -1,0 +1,29 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es",
+  "fr",
+  "pt-BR",
+  "th"
+ ],
+ "report_outdated": true,
+ "status": "cs-049, 21 Dec 2026 (Shaharil 03:21 MYT: \"Fix ... the erosion calculator\"). The calculator's guide link went to the blog list in en, ms and id (and fr, pt, th, en-id, id-id, which use the en or id block); it now goes to the erosion control guide page in each language (es already did). New file uploaded in place (GenericFile 28617093382231, md5 afd681b7, 96468 bytes; tested on all 9 language versions of the live page: only the guide link changes). The CDN keeps serving the old file at the old ?v, so the pages that load it move to the new ?v. Dry run first.",
+ "rules": [
+  {
+   "id": "c49-1",
+   "locale": "*",
+   "types": [
+    "page",
+    "article",
+    "product",
+    "collection"
+   ],
+   "find": "erc-chemiseed-v4\\.js\\?v=1797701740",
+   "put": "erc-chemiseed-v4.js?v=1797795061"
+  }
+ ]
+}
