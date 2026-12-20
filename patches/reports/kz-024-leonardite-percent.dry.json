@@ -1,0 +1,280 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "outdated": [],
+ "patch": "kz-024-leonardite-percent",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "faqs",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "100 percent Leonardite ore"
+   ],
+   "n": 2,
+   "near": "n it?</summary><div>\n<p>SoilBoost EA is a humic acid soil conditioner made from 100 percent Leonardite ore and manufactured exclusively for Chemiseed Sdn. Bhd. and Kudzu Seeds Trading. I",
+   "note": false,
+   "rule": "k24-02-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "faqs",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "100 porsiyentong Leonardite ore"
+   ],
+   "n": 2,
+   "near": "mmary><div>\n<p>Ang SoilBoost EA ay isang humic acid soil conditioner na gawa sa 100 porsiyentong Leonardite ore at eksklusibong ginawa para sa Chemiseed Sdn. Bhd. at Kudzu Seeds Trading. Nagl",
+   "note": false,
+   "rule": "k24-07-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "faqs",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "con 100 por ciento de mineral de leonardita"
+   ],
+   "n": 2,
+   "near": "y><div>\n<p>SoilBoost EA es un acondicionador de suelo de ácido húmico elaborado con 100 por ciento de mineral de leonardita y fabricado exclusivamente para Chemiseed Sdn. Bhd. y Kudzu Seeds Trading. Cont",
+   "note": false,
+   "rule": "k24-05-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "faqs",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "100 persen bijih leonardit"
+   ],
+   "n": 2,
+   "near": "summary><div>\n<p>SoilBoost EA adalah pembenah tanah asam humat yang dibuat dari 100 persen bijih leonardit dan diproduksi secara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Tradi",
+   "note": false,
+   "rule": "k24-09-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<td>100 percent Leonardite ore</td>"
+   ],
+   "n": 1,
+   "near": "is not intended as a soil pH amendment</td>\n</tr>\n<tr>\n<td>Source material</td>\n<td>100 percent Leonardite ore</td>\n<td>One of the richest natural sources of humic and fulvic substances</td>\n</tr",
+   "note": false,
+   "rule": "k24-01-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "100 percent Leonardite ore"
+   ],
+   "n": 3,
+   "near": "om Leonardite to SoilBoost EA</h2>\n<p>SoilBoost EA is produced exclusively from 100 percent Leonardite ore. The humic and fulvic molecules are extracted and concentrated into a humic aci",
+   "note": false,
+   "rule": "k24-02-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<td>100 porsiyentong Leonardite ore</td>"
+   ],
+   "n": 1,
+   "near": " gamitin bilang soil pH amendment</td>\n</tr>\n<tr>\n<td>Pinagmulang materyal</td>\n<td>100 porsiyentong Leonardite ore</td>\n<td>Isa sa pinakamayamang natural na pinagmumulan ng humic at fulvic substances",
+   "note": false,
+   "rule": "k24-06-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "100 porsiyentong Leonardite ore"
+   ],
+   "n": 3,
+   "near": "hanggang SoilBoost EA</h2>\n<p>Ang SoilBoost EA ay eksklusibong ginagawa mula sa 100 porsiyentong Leonardite ore. Kinukuha at kinokonsentra ang mga humic at fulvic molecule upang maging isang ",
+   "note": false,
+   "rule": "k24-07-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<td>Mineral de leonardita al 100 por ciento</td>"
+   ],
+   "n": 1,
+   "near": "nado a ser una enmienda del pH del suelo</td>\n</tr>\n<tr>\n<td>Materia prima</td>\n<td>Mineral de leonardita al 100 por ciento</td>\n<td>Una de las fuentes naturales más ricas en sustancias húmicas y fúlvicas</td",
+   "note": false,
+   "rule": "k24-03-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "mineral de leonardita al 100 por ciento"
+   ],
+   "n": 3,
+   "near": "rdita a SoilBoost EA</h2>\n<p>SoilBoost EA se produce exclusivamente a partir de mineral de leonardita al 100 por ciento. Las moléculas húmicas y fúlvicas se extraen y se concentran en un acondicionad",
+   "note": false,
+   "rule": "k24-04-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<td>100 persen bijih leonardit</td>"
+   ],
+   "n": 1,
+   "near": "dimaksudkan sebagai bahan pembenah pH tanah</td>\n</tr>\n<tr>\n<td>Bahan baku</td>\n<td>100 persen bijih leonardit</td>\n<td>Salah satu sumber alami zat humat dan fulvat terkaya</td>\n</tr>\n</tbody>\n</",
+   "note": false,
+   "rule": "k24-08-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "100 persen bijih leonardit"
+   ],
+   "n": 3,
+   "near": "rdit menjadi SoilBoost EA</h2>\n<p>SoilBoost EA diproduksi secara eksklusif dari 100 persen bijih leonardit. Molekul humat dan fulvat diekstraksi dan dipekatkan menjadi pembenah tanah asa",
+   "note": false,
+   "rule": "k24-09-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-evidence",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<td>100 percent leonardite ore</td>"
+   ],
+   "n": 1,
+   "near": "roperty</th>\n<th>Value</th>\n</tr></thead>\n<tbody>\n<tr>\n<td>Source material</td>\n<td>100 percent leonardite ore</td>\n</tr>\n<tr>\n<td>Humic and fulvic content</td>\n<td>Leonardite-derived (qualitativ",
+   "note": false,
+   "rule": "k24-01-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-evidence",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<td>100 porsiyentong leonardite ore</td>"
+   ],
+   "n": 1,
+   "near": "n</th>\n<th>Halaga</th>\n</tr></thead>\n<tbody>\n<tr>\n<td>Pinagmulang materyal</td>\n<td>100 porsiyentong leonardite ore</td>\n</tr>\n<tr>\n<td>Nilalamang humic at fulvic</td>\n<td>Nagmula sa leonardite (quali",
+   "note": false,
+   "rule": "k24-06-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-evidence",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<td>Mineral de leonardita al 100 por ciento</td>"
+   ],
+   "n": 1,
+   "near": "Propiedad</th>\n<th>Valor</th>\n</tr></thead>\n<tbody>\n<tr>\n<td>Materia prima</td>\n<td>Mineral de leonardita al 100 por ciento</td>\n</tr>\n<tr>\n<td>Contenido húmico y fúlvico</td>\n<td>Derivado de leonardita (cual",
+   "note": false,
+   "rule": "k24-03-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-evidence",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<td>100 persen bijih leonardit</td>"
+   ],
+   "n": 1,
+   "near": "r>\n<th>Sifat</th>\n<th>Nilai</th>\n</tr></thead>\n<tbody>\n<tr>\n<td>Bahan baku</td>\n<td>100 persen bijih leonardit</td>\n</tr>\n<tr>\n<td>Kandungan humat dan fulvat</td>\n<td>Turunan leonardit (kualitati",
+   "note": false,
+   "rule": "k24-08-id",
+   "type": "page"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "kudzu",
+ "tally": {
+  "k24-01-en | en | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "k24-02-en | en | page | change": {
+   "matches": 5,
+   "records": 2
+  },
+  "k24-03-es | es | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "k24-04-es | es | page | change": {
+   "matches": 3,
+   "records": 1
+  },
+  "k24-05-es | es | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "k24-06-fil | fil | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "k24-07-fil | fil | page | change": {
+   "matches": 5,
+   "records": 2
+  },
+  "k24-08-id | id | page | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "k24-09-id | id | page | change": {
+   "matches": 5,
+   "records": 2
+  }
+ }
+}
