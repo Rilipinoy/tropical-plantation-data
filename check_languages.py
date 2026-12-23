@@ -54,6 +54,11 @@ def nums(text, lang):
         out.append(x.rstrip("."))
     return collections.Counter(out)
 
+def no_heights(t):
+    """The height of a phone-size chart follows where its wording wraps, so it differs by language.
+    It is layout, not a figure: take it out of the code to paste before the figures are compared."""
+    return re.sub(r"(&lt;source [^<>]*?height=&quot;)\d+", r"\1", t)
+
 def strip_text(o):
     if isinstance(o, dict):
         return {k: strip_text(v) for k, v in o.items() if k not in ("name", "description", "text", "inLanguage") or o.get("@type") == "Organization"}
@@ -97,7 +102,7 @@ for brand, pages in man.items():
             if wa(ha) != wa(hb):
                 hard.append("%s: links differ (%d vs %d)" % (tag, len(ha), len(hb)))
             # 3. every figure in the visible text and the structured data is the same
-            na, nb = nums(visible(en), "en"), nums(visible(tr), lang)
+            na, nb = nums(no_heights(visible(en)), "en"), nums(no_heights(visible(tr)), lang)
             if na != nb:
                 hard.append("%s: figures differ: only English %s; only %s %s" % (tag, dict(list((na - nb).items())[:12]), lang, dict(list((nb - na).items())[:12])))
             la, lb = lds(en), lds(tr)

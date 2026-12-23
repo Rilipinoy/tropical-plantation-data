@@ -311,6 +311,8 @@ R('>Palm oil and coconut oil prices over ten years</t', '>Harga minyak sawit dan
   '>Precios del aceite de palma y del aceite de coco en diez años</t', '>Presyo ng palm oil at langis ng niyog sa loob ng sampung taon</t')
 R('>US dollars a tonne</text>', '>Dolar AS setan</text>', '>Dolar AS per ton</text>', '>Dólares estadounidenses por tonelada</text>', '>US dollar bawat tonelada</text>')
 R('<tspan>{m}</tspan>', '<tspan>{1}</tspan>', '<tspan>{1}</tspan>', '<tspan>{1}</tspan>', '<tspan>{1}</tspan>')
+# phone-size charts: a short month and the year at each end of the time axis (optional: only a store named in build_pages.PHONE has them)
+R('<tspan>{S} {x}</tspan>', '<tspan>{1} {2}</tspan>', '<tspan>{1} {2}</tspan>', '<tspan>{1} {2}</tspan>', '<tspan>{1} {2}</tspan>', opt=True)
 R('>{C} area harvested: top ten countries, {n}</t', '>Keluasan {1l} dituai: sepuluh negara teratas, {2}</t', '>Luas panen {1l}: sepuluh negara teratas, {2}</t',
   '>Superficie cosechada de {1l}: los diez primeros países, {2}</t', '>Lawak na inanihan ng {1l}: nangungunang sampung bansa, {2}</t')
 R('>Hectares, and share of the world total of {n} hectares</text>', '>Hektar, dan bahagian daripada jumlah dunia sebanyak {1} hektar</text>', '>Hektare, dan pangsa dari total dunia sebesar {1} hektare</text>',

@@ -192,7 +192,7 @@ CSS = """<style>
 .pd.pd details>summary{margin:0 44px 0 16px}
 .pd.pd details>summary::after{right:-26px}
 .pd.pd .pd-emb p{margin:0 0 12px}
-.pd .pd-embimg{display:block;width:100%%;max-width:640px;height:auto;margin:0 0 12px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.pd .pd-embimg{display:block;width:100%%;max-width:640px;height:auto;margin:0 0 12px;border:1px solid var(--line);border-radius:8px;background:#fff}%(pcss)s
 .pd.pd .pd-emb textarea{display:block;width:100%%;max-width:100%%;box-sizing:border-box;min-height:120px;margin:0 0 12px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#0f172a;font:16px/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;resize:vertical;overflow-wrap:anywhere;box-shadow:none}
 .pd.pd .pd-emb textarea:focus-visible{outline:3px solid var(--a);outline-offset:2px}
 </style>"""
@@ -483,20 +483,155 @@ def svg_bars(B, title, sub, r, w, src):
                   % (y, e(name.replace(", mainland", " (mainland)")), y, n(v), v / w * 100, y + 8, B["tint"], y + 8, max(2, v / top * 592), B["b"]))
     return svg_doc(B, title, sub, inner, src, 560)
 
+# ------------------------------------------------------------------ the same charts in a phone size
+# The 640-unit charts above carry 12 to 15 unit text, which a phone shows at about 6 px. Each chart of a store named in
+# PHONE also comes as <name>-phone.svg: 320 units wide, no text under 18.5 units, so it reads at 16 px or more in any slot
+# from 280 px wide (the preview on a 360 px phone is 284 px inside its border). A page or an embed picks it with <picture><source media>.
+# The builders write the pieces in reading order and phone_fit() lays them out after translation, because the wording
+# decides where the lines break. A chart shown as an image cannot load a web font, so lines are measured with the widest
+# of Arial, Roboto and Atkinson Hyperlegible for each letter (hundredths of an em, regular then bold).
+PHONE = {"kudzu"}
+# On the page the phone-size preview is held to 360 px wide. The stores' themes set max-width:100%!important on every
+# image, which is also why the 640 px limit on the wide preview has no effect; this rule has to outrank that one.
+for _name, _brand in BRANDS.items():
+    _brand["pcss"] = "@media(max-width:699px){.pd.pd .pd-embimg{max-width:360px!important}}" if _name in PHONE else ""
+PH_W, PH_M, PH_T = 320, 14, 18.5   # canvas width, side margin, smallest text
+PW_CHARS = ' !"#$%&\'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~\xa0°·’‘“”…€ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿ'
+PW_REG = [int(x) for x in "29 29 36 66 60 93 71 20 35 35 44 61 28 37 28 42 65 57 57 58 62 59 60 57 62 60 28 28 59 61 59 56 102 67 67 73 73 67 62 78 73 42 56 67 56 88 73 78 67 78 73 67 62 73 67 95 67 67 62 32 42 32 56 56 34 56 57 53 57 56 35 57 56 28 26 51 25 88 56 58 57 58 34 52 33 56 50 76 50 50 50 34 26 34 69 29 40 34 24 24 40 40 100 67 67 67 67 67 67 67 100 73 67 67 67 67 42 42 42 42 73 73 78 78 78 78 78 78 73 73 73 73 67 67 62 56 56 56 56 56 56 89 53 56 56 56 56 28 28 28 28 59 56 58 58 58 58 58 62 56 56 56 56 50 58 50".split()]
+PW_BOLD = [int(x) for x in "32 34 48 79 62 98 73 24 37 37 46 62 28 40 30 45 66 58 59 61 63 62 64 58 63 58 34 34 59 62 59 62 98 73 73 73 73 67 62 78 73 46 57 73 62 88 73 78 67 79 73 67 62 73 67 95 70 69 63 34 45 34 59 56 34 56 62 56 62 57 37 62 62 32 28 57 32 89 62 62 62 62 39 56 38 62 56 78 56 56 52 39 28 39 65 32 41 34 28 28 50 50 100 68 73 73 73 73 73 73 102 73 67 67 67 67 46 46 46 46 78 73 78 78 78 78 78 78 73 73 73 73 69 67 64 56 56 56 56 56 56 89 56 57 57 57 57 31 31 31 31 62 62 62 62 62 62 62 62 62 62 62 62 56 62 56".split()]
+PW = {c: (PW_REG[i], PW_BOLD[i]) for i, c in enumerate(PW_CHARS)}
+
+def text_w(s, size, bold=False):
+    """Width of a line of text in chart units, never less than a phone would draw it."""
+    return sum((PW.get(c) or PW.get(unicodedata.normalize("NFD", c)[0]) or (100, 100))[1 if bold else 0] for c in html.unescape(s)) * size / 100.0
+
+def wrap(s, size, width, bold=False):
+    """Break escaped text into lines no wider than width. A no-break space never breaks."""
+    out, cur = [], ""
+    for w in s.split(" "):
+        if cur and text_w(cur + " " + w, size, bold) > width:
+            out.append(cur)
+            cur = w
+        else:
+            cur = (cur + " " + w).strip()
+    return out + [cur]
+
+def balance(s, size, width, bold=False):
+    """wrap(), then the break points that leave the lines most alike in length for the same number of lines,
+    so a heading does not end on one stray word."""
+    best = wrap(s, size, width, bold)
+    spread = lambda ls: max(text_w(x, size, bold) for x in ls) - min(text_w(x, size, bold) for x in ls)
+    w = width
+    while len(best) > 1 and w > 60:
+        w -= 4
+        ls = wrap(s, size, w, bold)
+        if len(ls) != len(best):
+            break
+        if spread(ls) < spread(best):
+            best = ls
+    return best
+
+def svg_phone(B, title, sub, body, src):
+    site = B["base"].split("//")[1].replace("www.", "")
+    return ('<svg xmlns="http://www.w3.org/2000/svg" data-phone="%s %s" font-family="%s"><title>%s</title>'
+            '<text data-r="t">%s</text><text data-r="s">%s</text>%s<text data-r="f">Source: %s.</text><text data-r="c">Chart: %s, %s</text></svg>'
+            % (B["b"], B["tint"], SVGFONT[B["name"]], e(title), e(title), e(sub), body, e(src), e(B["co"]), site))
+
+def svg_phone_lines(B, title, sub, rows, keys, labels, colors, src):
+    top = nicetop(max(r[k] for r in rows for k in keys if r[k] is not None))
+    ticks = [n(top * i / 4) for i in range(5)]
+    x0 = PH_M + int(math.ceil(max(text_w(t, PH_T) for t in ticks))) + 8
+    pw, ph = PH_W - PH_M - x0, 200
+    g = ""
+    for i, t in enumerate(ticks):
+        y = 10 + ph - ph * i / 4
+        g += '<line x1="%d" x2="%d" y1="%.1f" y2="%.1f" stroke="%s" stroke-width="1"/>' % (x0, x0 + pw, y, y, "#94a3b8" if i == 0 else "#e2e8f0")
+        g += '<text x="%d" y="%.1f" font-size="%g" fill="#475569" text-anchor="end">%s</text>' % (x0 - 8, y + 6, PH_T, t)
+    for k, c in zip(keys, colors):
+        pts = ["%.1f,%.1f" % (x0 + i * pw / (len(rows) - 1), 10 + ph - r[k] / top * ph) for i, r in enumerate(rows) if r[k] is not None]
+        g += '<polyline points="%s" fill="none" stroke="%s" stroke-width="2.5" stroke-linejoin="round"/>' % (" ".join(pts), c)
+    key = "".join('<text data-r="k" data-c="%s">%s</text>' % (c, e(lab)) for lab, c in zip(labels, colors))
+    short = lambda m: "%s %s" % (MONTHS[int(m[5:]) - 1], m[:4])
+    ax = ('<text data-r="x" data-x="%d"><tspan>%s</tspan></text><text data-r="x" data-x="%d"><tspan>%s</tspan></text>'
+          % (x0, short(rows[0]["month"]), x0 + pw, short(rows[-1]["month"])))
+    return svg_phone(B, title, sub, key + '<g data-r="p" data-h="%d">%s</g>' % (ph + 10, g) + ax, src)
+
+def svg_phone_bars(B, title, sub, r, w, src):
+    top = r[0][0]
+    rows = "".join('<text data-r="n">%s</text><text data-r="v">%s ha (%.1f%%)</text><rect data-r="b" width="%.1f"/>'
+                   % (e(name.replace(", mainland", " (mainland)")), n(v), v / w * 100, max(2, v / top * (PH_W - 2 * PH_M))) for v, name in r[:10])
+    return svg_phone(B, title, sub, rows, src)
+
+def phone_fit(svg):
+    """Lay out a phone-size chart from its pieces, top to bottom, once the wording is final."""
+    b, tint = re.search(r'data-phone="(\S+) (\S+)"', svg).groups()
+    head = re.search(r'font-family="[^"]*"><title>.*?</title>', svg, re.S).group(0)
+    inner = PH_W - 2 * PH_M
+    out, y, prev, keyrow = [], 5.0, "", None
+    def put(lines, base, size, step, fill, bold=False, x=PH_M, anchor=""):
+        for i, ln in enumerate(lines):
+            out.append('<text x="%d" y="%.0f" font-size="%g"%s fill="%s"%s>%s</text>'
+                       % (x, base + i * step, size, ' font-weight="700"' if bold else "", fill, ' text-anchor="%s"' % anchor if anchor else "", ln))
+        return base + (len(lines) - 1) * step
+    for kind, attr, body, bw, ph, plot in re.findall(r'<text data-r="(\w)"([^>]*)>(.*?)</text>|<rect data-r="b" width="([\d.]+)"/>|<g data-r="p" data-h="(\d+)">(.*?)</g>', svg, re.S):
+        if kind == "t":
+            y = put(balance(body, 20, inner, True), y + 28, 20, 25, b, True) + 7
+        elif kind == "s":
+            y = put(balance(body, PH_T, inner), y + 19, PH_T, 23, "#334155") + 7
+        elif kind == "k":
+            need = 29 + text_w(body, PH_T)
+            if keyrow is None or keyrow[0] + need > PH_W - PH_M:
+                y += 12 if keyrow is None else 6
+                keyrow = [PH_M, y + 15]
+                y += 20
+            c = re.search(r'data-c="([^"]*)"', attr).group(1)
+            out.append('<rect x="%.0f" y="%.0f" width="22" height="4" fill="%s"/>' % (keyrow[0], keyrow[1] - 8, c))
+            put([body], keyrow[1], PH_T, 0, "#0f172a", x=int(keyrow[0]) + 29)
+            keyrow[0] += need + 18
+        elif ph:
+            out.append('<g transform="translate(0,%.0f)">%s</g>' % (y + 8, plot))
+            y += 8 + int(ph)
+        elif kind == "x":
+            end = prev == "x"
+            if not end:
+                y += 30
+            put([body], y - 6, PH_T, 0, "#475569", x=int(re.search(r'data-x="(\d+)"', attr).group(1)), anchor="end" if end else "")
+        elif kind == "n":
+            y = put(balance(body, PH_T, inner, True), y + (36 if prev == "s" else 28), PH_T, 22, "#0f172a", True)
+        elif kind == "v":
+            y = put([body], y + 22, PH_T, 0, "#334155")
+        elif bw:
+            out.append('<rect x="%d" y="%.0f" width="%d" height="10" rx="2" fill="%s"/><rect x="%d" y="%.0f" width="%s" height="10" rx="2" fill="%s"/>'
+                       % (PH_M, y + 9, inner, tint, PH_M, y + 9, bw, b))
+            y += 19
+        elif kind == "f":
+            # the licence name stays on one line
+            y = put(balance(body.replace("CC BY ", "CC\u00a0BY\u00a0"), PH_T, inner), y + 40, PH_T, 23, "#475569")
+        elif kind == "c":
+            y = put(wrap(body, PH_T, inner, True), y + 23, PH_T, 23, b, True)
+        prev = kind or ("b" if bw else "p")
+    h = int(math.ceil(y + 16))
+    return ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 %d %d" width="%d" height="%d" %s<rect width="100%%" height="100%%" fill="#ffffff"/><rect width="%d" height="5" fill="%s"/>%s</svg>'
+            % (PH_W, h, PH_W, h, head, PH_W, b, "".join(out)))
+
 def embed(B, H, key, anchor, fname, alt, src, h, lab):
     """The "Embed this chart" fold: a preview, the code to paste, a copy button (embed_copy).
     @@LP@@ and @@EL@@ become the language path and chart folder when the page is written."""
     page = "%s@@LP@@/pages/%s#%s" % (B["base"], H[key], anchor)
     img = "%s%s/@@EL@@%s" % (EMB, B["name"], fname)
-    code = ('<figure style="margin:0"><img src="%s" alt="%s" width="640" height="%d" style="max-width:100%%;height:auto">'
-            '<figcaption>Chart: <a href="%s">%s</a>. Data: %s.</figcaption></figure>' % (img, alt, h, page, B["co"].rstrip("."), src))
+    # A store in PHONE also offers the phone-size file. @@PH:<file>@@ becomes that chart's height in the page's language.
+    pf = fname.replace(".svg", "-phone.svg")
+    p0, p1 = (('<picture><source media="(max-width:699px)" srcset="%s" width="%d" height="@@PH:%s@@">' % (img.replace(fname, pf), PH_W, pf), "</picture>")
+              if B["name"] in PHONE else ("", ""))
+    code = ('<figure style="margin:0">%s<img src="%s" alt="%s" width="640" height="%d" style="max-width:100%%;height:auto">%s'
+            '<figcaption>Chart: <a href="%s">%s</a>. Data: %s.</figcaption></figure>' % (p0, img, alt, h, p1, page, B["co"].rstrip("."), src))
     i = "pd-emb-" + anchor
     return ('<details class="pd-emb"><summary>Embed this chart</summary><div>'
             '<p>Show this chart on your own website: copy the code below into your page. The chart is redrawn when the source publishes new figures, and its caption links to this page.</p>'
-            '<img class="pd-embimg" src="%s" alt="%s" width="640" height="%d" loading="lazy">'
+            '%s<img class="pd-embimg" src="%s" alt="%s" width="640" height="%d" loading="lazy">%s'
             '<textarea id="%s" readonly rows="4" aria-label="Embed code" translate="no">%s</textarea>'
             '<p class="pd-cact" aria-live="polite"><button type="button" class="pd-copy" data-copy="%s" data-done="Copied" data-act="embed_copy" data-lab="%s">Copy the embed code</button></p></div></details>'
-            % (img, e(alt), h, i, e(code), i, lab))
+            % (p0, img, e(alt), h, p1, i, e(code), i, lab))
 
 LIB = """function fold(s){return String(s||'').normalize('NFD').split('').filter(function(c){var k=c.charCodeAt(0);return k<768||k>879}).join('').toLowerCase().replace(/đ/g,'d').replace(/[^a-z0-9]+/g,' ').trim()}
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
@@ -652,6 +787,9 @@ def page_area(brand):
                     '<div class="pd-scroll"><table class="pd-sort"><thead><tr>%s</tr></thead><tbody>%s</tbody></table></div></details>' % (k, len(r), e(nm), y, head, allrows))
         fname = "%s-area-top-ten.svg" % k
         EMBEDS.append((B["name"], "area", fname, svg_bars(B, "%s area harvested: top ten countries, %s" % (nm, y), "Hectares, and share of the world total of %s hectares" % n(w), r, w, "FAOSTAT, CC BY 4.0")))
+        if brand in PHONE:
+            EMBEDS.append((B["name"], "area", fname.replace(".svg", "-phone.svg"),
+                           svg_phone_bars(B, "%s area harvested: top ten countries, %s" % (nm, y), "Hectares, and share of the world total of %s hectares" % n(w), r, w, "FAOSTAT, CC BY 4.0")))
         body.append(embed(B, H, "area", k, fname, "%s area harvested: the ten largest countries in %s" % (nm, y), "FAOSTAT, CC BY 4.0", 560, "area_" + k))
         qa.append(("Which country has the largest %s area?" % nm.lower(),
                    "%s, with %s hectares harvested in %s, %.0f%% of the world total (FAOSTAT)." % (r[0][1], n(r[0][0]), y, r[0][0] / w * 100) + flag_note(c, r[0][1])))
@@ -733,6 +871,10 @@ def page_prices(brand):
     fname = "%s-prices.svg" % B["fert"]
     EMBEDS.append((B["name"], "prices", fname, svg_lines(B, "%s prices over ten years" % B["Fert"], "Urea, DAP and potash in US dollars a tonne",
                                                        ten, ["urea", "dap", "potash"], ["Urea", "DAP", "Potash (MOP)"], [B["b"], "#d97706", "#64748b"], "World Bank Commodity Price Data, CC BY 4.0")))
+    if brand in PHONE:
+        EMBEDS.append((B["name"], "prices", fname.replace(".svg", "-phone.svg"),
+                       svg_phone_lines(B, "%s prices over ten years" % B["Fert"], "Urea, DAP and potash in US dollars a tonne",
+                                       ten, ["urea", "dap", "potash"], ["Urea", "DAP", "Potash (MOP)"], [B["b"], "#d97706", "#64748b"], "World Bank Commodity Price Data, CC BY 4.0")))
     body.append(embed(B, H, "prices", B["fert"], fname, "%s prices over ten years: urea, DAP and potash in US dollars a tonne" % B["Fert"], "World Bank Commodity Price Data, CC BY 4.0", 420, "fertilizer_prices"))
     hi = max(ten, key=lambda r: r["urea"])
     body.append('<p>Over these ten years urea peaked at US$%s a tonne in %s. A legume cover crop supplies part of a young planting\'s nitrogen from the air, which is why growers watch this line. '
@@ -743,6 +885,10 @@ def page_prices(brand):
     fname = "palm-and-coconut-oil-prices.svg"
     EMBEDS.append((B["name"], "prices", fname, svg_lines(B, "Palm oil and coconut oil prices over ten years", "US dollars a tonne",
                                                        ten, ["palm_oil", "coconut_oil"], ["Palm oil", "Coconut oil"], [B["b"], "#d97706"], "World Bank Commodity Price Data, CC BY 4.0")))
+    if brand in PHONE:
+        EMBEDS.append((B["name"], "prices", fname.replace(".svg", "-phone.svg"),
+                       svg_phone_lines(B, "Palm oil and coconut oil prices over ten years", "US dollars a tonne",
+                                       ten, ["palm_oil", "coconut_oil"], ["Palm oil", "Coconut oil"], [B["b"], "#d97706"], "World Bank Commodity Price Data, CC BY 4.0")))
     body.append(embed(B, H, "prices", "crops", fname, "Palm oil and coconut oil prices over ten years in US dollars a tonne", "World Bank Commodity Price Data, CC BY 4.0", 420, "oil_prices"))
     trs = ""
     for r in reversed(rows[-12:]):
@@ -1126,10 +1272,29 @@ if __name__ == "__main__":
         os.makedirs(out, exist_ok=True)
         H = handles(brand)
         manifest[brand] = {}
+        charts = {}  # (language or "", file name) -> a finished chart file of this store
+
+        def draw():
+            for b2, ekey, fname, svg in EMBEDS:
+                if b2 != brand or ("", fname) in charts:
+                    continue
+                fit = phone_fit if fname.endswith("-phone.svg") else svg_fit
+                assert not any(c in svg for c in ("—", "–")), "dash in chart " + fname
+                # the English files of the Kudzu store use its American wording, as its pages do
+                charts[("", fname)] = fit(american(svg) if brand == "kudzu" else svg)
+                for lang in languages.LANGS[brand]:
+                    ts = languages.translate(svg, brand, ekey, lang, hits.setdefault((brand, lang), {}))
+                    assert not any(c in ts for c in ("—", "–")), "dash in chart %s %s" % (lang, fname)
+                    charts[(lang, fname)] = fit(ts)
+
+        def sized(body, lang):
+            return re.sub(r"@@PH:([\w.-]+)@@", lambda m: re.search(r'viewBox="0 0 \d+ (\d+)"', charts[(lang, m.group(1))]).group(1), body)
+
         for key, fn in (("hub", page_hub), ("area", page_area), ("prices", page_prices), ("rain", page_rain), ("papers", page_papers)):
             handle, body = fn(brand)
+            draw()
             raw = body
-            body = body.replace("@@LP@@", "").replace("@@EL@@", "")
+            body = sized(body.replace("@@LP@@", "").replace("@@EL@@", ""), "")
             body = shrink(themefit(body))
             if brand == "kudzu":
                 body = american(body)
@@ -1143,7 +1308,7 @@ if __name__ == "__main__":
             # The same page in the store's other languages (languages.py): only the fixed wording changes.
             manifest[brand][key]["languages"] = {}
             for lang in languages.LANGS[brand]:
-                tb = transit(shrink(themefit(languages.translate(raw.replace("@@LP@@", "/" + lang).replace("@@EL@@", lang + "/"), brand, key, lang, hits.setdefault((brand, lang), {})))))
+                tb = transit(shrink(themefit(languages.translate(sized(raw.replace("@@LP@@", "/" + lang).replace("@@EL@@", lang + "/"), lang), brand, key, lang, hits.setdefault((brand, lang), {})))))
                 bad = [c for c in ("—", "–") if c in tb]
                 assert not bad, "dash found in %s %s %s" % (brand, lang, key)
                 os.makedirs(os.path.join(out, lang), exist_ok=True)
@@ -1154,19 +1319,10 @@ if __name__ == "__main__":
                 manifest[brand][key]["languages"][lang] = {"title": lt, "seo_title": lst, "seo_description": lsd, "bytes": len(tb.encode("utf-8"))}
         # the chart files other sites embed: site/embed/<brand>/<file>.svg and site/embed/<brand>/<lang>/<file>.svg
         emb = os.path.join(HERE, "site", "embed", brand)
-        for b2, ekey, fname, svg in EMBEDS:
-            if b2 != brand:
-                continue
-            os.makedirs(emb, exist_ok=True)
-            assert not any(c in svg for c in ("—", "–")), "dash in chart " + fname
-            with open(os.path.join(emb, fname), "w", encoding="utf-8") as f:
-                f.write(svg_fit(svg))
-            for lang in languages.LANGS[brand]:
-                ts = languages.translate(svg, brand, ekey, lang, hits.setdefault((brand, lang), {}))
-                assert not any(c in ts for c in ("—", "–")), "dash in chart %s %s" % (lang, fname)
-                os.makedirs(os.path.join(emb, lang), exist_ok=True)
-                with open(os.path.join(emb, lang, fname), "w", encoding="utf-8") as f:
-                    f.write(svg_fit(ts))
+        for (lang, fname), svg in charts.items():
+            os.makedirs(os.path.join(emb, lang), exist_ok=True)
+            with open(os.path.join(emb, lang, fname), "w", encoding="utf-8") as f:
+                f.write(svg)
         missing = languages.unused(hits, brand)
         assert not missing, "wording not found, update languages.py:\n" + "\n".join(missing)
     with open(os.path.join(HERE, "site", "manifest.json"), "w", encoding="utf-8") as f:

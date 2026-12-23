@@ -35,6 +35,12 @@ A country that lies partly outside the tropics is listed for its tropical part o
 
 `data/rain_lookup.json` is a compact copy of the rainfall table for the search box on the page.
 
+## Chart files
+
+`build_pages.py` also writes the charts other sites can show, in `site/embed/<store>/` with one folder per language. The "Embed this chart" fold on the area and prices pages gives the code to paste.
+A store named in `PHONE` gets every chart in two sizes: the wide file (640 units, for screens from 700 px) and `<name>-phone.svg` (320 units wide, no text under 18.5 units, so it reads at 16 px or more on a phone). The page and the pasted code choose between them with `<picture>`.
+The phone file is laid out after translation (`phone_fit`), because the wording decides where the lines break. A chart shown as an image cannot load a web font, so lines are measured with a width table that covers Arial, Roboto and Atkinson Hyperlegible.
+
 ## Reuse
 
 You may reuse these tables under the licences above. Credit the original source named for each file. A link back to one of the pages above is appreciated.
