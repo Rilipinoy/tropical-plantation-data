@@ -1,0 +1,906 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "fil",
+  "es",
+  "id"
+ ],
+ "report_outdated": true,
+ "status": "23 Dec 2026, from the hostile audit of Kudzu (claude/KZ_Hostile_Audit_All_Work_2026-12-23.md) and Shaharil's answers of 17:49: 1 yes (bulk order page linked from How can we help), 3 follow best practices (the word free leaves tool wording in page text; it stays in the tools FAQ and in search descriptions, where it states a fact), 5 yes, dry run first (Word of Mouth option on two Filipino forms, a leftover role attribute on the Hyacinth Plus list tags, three rubber page descriptions over 160 characters, breadcrumb data on 12 regional and crop pages that pointed at the English home page). DRY RUN FIRST. Apply only if the dry run report shows exactly the expected rows and 0 errors. No figure, claim, price or product fact is changed.",
+ "rules": [
+  {
+   "id": "free-en-1",
+   "locale": "en",
+   "types": [
+    "collection"
+   ],
+   "handles": [
+    "kudzu-products"
+   ],
+   "find": "with\\ the\\ free\\ nitrogen\\ fixation\\ calculator",
+   "put": "with the nitrogen fixation calculator"
+  },
+  {
+   "id": "free-en-2",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "Free\\ planning\\ tools",
+   "put": "Planning tools"
+  },
+  {
+   "id": "free-en-3",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "with\\ our\\ free\\ plantation\\ calculators",
+   "put": "with our plantation calculators"
+  },
+  {
+   "id": "free-en-4",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "This\\ free\\ tool\\ ranks",
+   "put": "This tool ranks"
+  },
+  {
+   "id": "free-en-5",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "complete-guide-tropical-cover-crop-seeds"
+   ],
+   "find": "Plan\\ it\\ with\\ our\\ free\\ tools:",
+   "put": "Plan it with our tools:"
+  },
+  {
+   "id": "free-en-6",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "knowledge-hub"
+   ],
+   "find": "and\\ free\\ planning\\ tools\\.",
+   "put": "and planning tools."
+  },
+  {
+   "id": "free-en-7",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "nitrogen-fixation-calculator"
+   ],
+   "find": "This\\ free\\ calculator\\ covers",
+   "put": "This calculator covers"
+  },
+  {
+   "id": "free-en-8",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-philippines"
+   ],
+   "find": "with\\ our\\ free\\ SoilBoost\\ EA\\ Application\\ Rate\\ Calculator",
+   "put": "with our SoilBoost EA Application Rate Calculator"
+  },
+  {
+   "id": "free-en-9",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "with\\ the\\ free\\ SoilBoost\\ EA\\ application\\ rate\\ calculator",
+   "put": "with the SoilBoost EA application rate calculator"
+  },
+  {
+   "id": "free-en-10",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "tools"
+   ],
+   "find": "Free\\ planning\\ tools\\ from\\ Kudzu\\ Seeds\\ Trading",
+   "put": "Planning tools from Kudzu Seeds Trading"
+  },
+  {
+   "id": "free-en-11",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "tools"
+   ],
+   "find": "This\\ is\\ a\\ free\\ set\\ of\\ planning\\ tools",
+   "put": "This is a set of planning tools"
+  },
+  {
+   "id": "free-en-12",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "unit-converter"
+   ],
+   "find": "This\\ free\\ converter\\ handles",
+   "put": "This converter handles"
+  },
+  {
+   "id": "free-en-13",
+   "locale": "en",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cc",
+    "calopogonium-mucunoides-cm",
+    "centrosema-pubescens-cp",
+    "mucuna-bracteata-mb",
+    "pueraria-javanica-pj",
+    "soilboost-ea"
+   ],
+   "find": "Plan\\ with\\ our\\ free\\ calculators",
+   "put": "Plan with our calculators"
+  },
+  {
+   "id": "free-es-1",
+   "locale": "es",
+   "types": [
+    "collection"
+   ],
+   "handles": [
+    "kudzu-products"
+   ],
+   "find": "con\\ la\\ calculadora\\ de\\ fijación\\ de\\ nitrógeno\\ gratuita",
+   "put": "con la calculadora de fijación de nitrógeno"
+  },
+  {
+   "id": "free-es-2",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "Herramientas\\ de\\ planificación\\ gratuitas",
+   "put": "Herramientas de planificación"
+  },
+  {
+   "id": "free-es-3",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "con\\ nuestras\\ calculadoras\\ para\\ plantaciones\\ gratuitas",
+   "put": "con nuestras calculadoras para plantaciones"
+  },
+  {
+   "id": "free-es-4",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Esta\\ herramienta\\ gratuita\\ clasifica",
+   "put": "Esta herramienta clasifica"
+  },
+  {
+   "id": "free-es-5",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "complete-guide-tropical-cover-crop-seeds"
+   ],
+   "find": "Planifique\\ con\\ nuestras\\ herramientas\\ gratuitas:",
+   "put": "Planifique con nuestras herramientas:"
+  },
+  {
+   "id": "free-es-6",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "knowledge-hub"
+   ],
+   "find": "y\\ herramientas\\ gratuitas\\ de\\ planificación",
+   "put": "y herramientas de planificación"
+  },
+  {
+   "id": "free-es-7",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "nitrogen-fixation-calculator"
+   ],
+   "find": "Esta\\ calculadora\\ gratuita\\ abarca",
+   "put": "Esta calculadora abarca"
+  },
+  {
+   "id": "free-es-8",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-philippines",
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "calculadora\\ de\\ dosis\\ de\\ aplicación\\ de\\ SoilBoost\\ EA\\ gratuita",
+   "put": "calculadora de dosis de aplicación de SoilBoost EA"
+  },
+  {
+   "id": "free-es-9",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "tools"
+   ],
+   "find": "Herramientas\\ gratuitas\\ de\\ planificación\\ de\\ Kudzu\\ Seeds\\ Trading",
+   "put": "Herramientas de planificación de Kudzu Seeds Trading"
+  },
+  {
+   "id": "free-es-10",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "tools"
+   ],
+   "find": "Este\\ es\\ un\\ conjunto\\ gratuito\\ de\\ herramientas",
+   "put": "Este es un conjunto de herramientas"
+  },
+  {
+   "id": "free-es-11",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "unit-converter"
+   ],
+   "find": "Este\\ conversor\\ gratuito\\ maneja",
+   "put": "Este conversor maneja"
+  },
+  {
+   "id": "free-es-12",
+   "locale": "es",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cc",
+    "calopogonium-mucunoides-cm",
+    "centrosema-pubescens-cp",
+    "mucuna-bracteata-mb",
+    "pueraria-javanica-pj",
+    "soilboost-ea"
+   ],
+   "find": "Planifique\\ con\\ nuestras\\ calculadoras\\ gratuitas",
+   "put": "Planifique con nuestras calculadoras"
+  },
+  {
+   "id": "free-id-1",
+   "locale": "id",
+   "types": [
+    "collection"
+   ],
+   "handles": [
+    "kudzu-products"
+   ],
+   "find": "kalkulator\\ penambatan\\ nitrogen\\ gratis",
+   "put": "kalkulator penambatan nitrogen"
+  },
+  {
+   "id": "free-id-2",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "Alat\\ perencanaan\\ gratis",
+   "put": "Alat perencanaan"
+  },
+  {
+   "id": "free-id-3",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "dengan\\ kalkulator\\ perkebunan\\ gratis\\ kami",
+   "put": "dengan kalkulator perkebunan kami"
+  },
+  {
+   "id": "free-id-4",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Alat\\ gratis\\ ini\\ memeringkatkan",
+   "put": "Alat ini memeringkatkan"
+  },
+  {
+   "id": "free-id-5",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "complete-guide-tropical-cover-crop-seeds"
+   ],
+   "find": "Rencanakan\\ dengan\\ alat\\ gratis\\ kami:",
+   "put": "Rencanakan dengan alat kami:"
+  },
+  {
+   "id": "free-id-6",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "knowledge-hub"
+   ],
+   "find": "dan\\ alat\\ bantu\\ perencanaan\\ gratis\\.",
+   "put": "dan alat bantu perencanaan."
+  },
+  {
+   "id": "free-id-7",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "nitrogen-fixation-calculator"
+   ],
+   "find": "Kalkulator\\ gratis\\ ini\\ mencakup",
+   "put": "Kalkulator ini mencakup"
+  },
+  {
+   "id": "free-id-8",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-philippines"
+   ],
+   "find": "kalkulator\\ dosis\\ aplikasi\\ SoilBoost\\ EA\\ gratis\\ kami",
+   "put": "kalkulator dosis aplikasi SoilBoost EA kami"
+  },
+  {
+   "id": "free-id-9",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "kalkulator\\ dosis\\ aplikasi\\ SoilBoost\\ EA\\ gratis,",
+   "put": "kalkulator dosis aplikasi SoilBoost EA,"
+  },
+  {
+   "id": "free-id-10",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "tools"
+   ],
+   "find": "Alat\\ perencanaan\\ gratis\\ dari\\ Kudzu\\ Seeds\\ Trading\\ untuk\\ perkebunan\\ tropis",
+   "put": "Alat perencanaan dari Kudzu Seeds Trading untuk perkebunan tropis"
+  },
+  {
+   "id": "free-id-11",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "tools"
+   ],
+   "find": "seperangkat\\ alat\\ perencanaan\\ gratis\\ bagi",
+   "put": "seperangkat alat perencanaan bagi"
+  },
+  {
+   "id": "free-id-12",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "unit-converter"
+   ],
+   "find": "Konverter\\ gratis\\ ini\\ menangani",
+   "put": "Konverter ini menangani"
+  },
+  {
+   "id": "free-id-13",
+   "locale": "id",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cc",
+    "calopogonium-mucunoides-cm",
+    "centrosema-pubescens-cp",
+    "mucuna-bracteata-mb",
+    "pueraria-javanica-pj",
+    "soilboost-ea"
+   ],
+   "find": "Rencanakan\\ dengan\\ kalkulator\\ gratis\\ kami",
+   "put": "Rencanakan dengan kalkulator kami"
+  },
+  {
+   "id": "free-fil-1",
+   "locale": "fil",
+   "types": [
+    "collection"
+   ],
+   "handles": [
+    "kudzu-products"
+   ],
+   "find": "gamit\\ ang\\ libreng\\ nitrogen\\ fixation\\ calculator",
+   "put": "gamit ang nitrogen fixation calculator"
+  },
+  {
+   "id": "free-fil-2",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "Libreng\\ kagamitan\\ sa\\ pagpaplano",
+   "put": "Kagamitan sa pagpaplano"
+  },
+  {
+   "id": "free-fil-3",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "gamit\\ ang\\ aming\\ libreng\\ calculator\\ para\\ sa\\ plantasyon",
+   "put": "gamit ang aming calculator para sa plantasyon"
+  },
+  {
+   "id": "free-fil-4",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Niraranggo\\ ng\\ libreng\\ tool\\ na\\ ito",
+   "put": "Niraranggo ng tool na ito"
+  },
+  {
+   "id": "free-fil-5",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "complete-guide-tropical-cover-crop-seeds"
+   ],
+   "find": "gamit\\ ang\\ aming\\ mga\\ libreng\\ tool:",
+   "put": "gamit ang aming mga tool:"
+  },
+  {
+   "id": "free-fil-6",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "knowledge-hub"
+   ],
+   "find": "at\\ mga\\ libreng\\ tool\\ sa\\ pagpaplano",
+   "put": "at mga tool sa pagpaplano"
+  },
+  {
+   "id": "free-fil-7",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "nitrogen-fixation-calculator"
+   ],
+   "find": "Sakop\\ ng\\ libreng\\ calculator\\ na\\ ito",
+   "put": "Sakop ng calculator na ito"
+  },
+  {
+   "id": "free-fil-8",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-philippines"
+   ],
+   "find": "gamit\\ ang\\ aming\\ libreng\\ SoilBoost\\ EA\\ Application\\ Rate\\ Calculator",
+   "put": "gamit ang aming SoilBoost EA Application Rate Calculator"
+  },
+  {
+   "id": "free-fil-9",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "gamit\\ ang\\ libreng\\ SoilBoost\\ EA\\ application\\ rate\\ calculator",
+   "put": "gamit ang SoilBoost EA application rate calculator"
+  },
+  {
+   "id": "free-fil-10",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "tools"
+   ],
+   "find": "Libreng\\ tool\\ sa\\ pagpaplano\\ mula\\ sa\\ Kudzu\\ Seeds\\ Trading",
+   "put": "Mga tool sa pagpaplano mula sa Kudzu Seeds Trading"
+  },
+  {
+   "id": "free-fil-11",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "tools"
+   ],
+   "find": "Ito\\ ay\\ isang\\ libreng\\ set\\ ng\\ mga\\ tool",
+   "put": "Ito ay isang set ng mga tool"
+  },
+  {
+   "id": "free-fil-12",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "unit-converter"
+   ],
+   "find": "Ang\\ libreng\\ converter\\ na\\ ito",
+   "put": "Ang converter na ito"
+  },
+  {
+   "id": "free-fil-13",
+   "locale": "fil",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cc",
+    "calopogonium-mucunoides-cm",
+    "centrosema-pubescens-cp",
+    "mucuna-bracteata-mb",
+    "pueraria-javanica-pj",
+    "soilboost-ea"
+   ],
+   "find": "Magplano\\ gamit\\ ang\\ aming\\ mga\\ libreng\\ calculator",
+   "put": "Magplano gamit ang aming mga calculator"
+  },
+  {
+   "id": "free-fil-14",
+   "locale": "fil",
+   "types": [
+    "product",
+    "metafield"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cc",
+    "calopogonium-mucunoides-cm",
+    "centrosema-pubescens-cp",
+    "mucuna-bracteata-mb",
+    "pueraria-javanica-pj",
+    "soilboost-ea"
+   ],
+   "find": "Magplano\\ gamit\\ ang\\ aming\\ libreng\\ calculator",
+   "put": "Magplano gamit ang aming calculator"
+  },
+  {
+   "id": "wom-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "consultation-request",
+    "sample-request"
+   ],
+   "find": ">Word\\ of\\ Mouth\\ /\\ Referral</option>",
+   "put": ">Rekomendasyon ng Kakilala / Referral</option>"
+  },
+  {
+   "id": "hy-role-en",
+   "locale": "en",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "hyacinth-plus"
+   ],
+   "find": "(<(?:ul|ol|li)\\b[^>]*?)\\s+role=\"presentation\"",
+   "put": "\\1"
+  },
+  {
+   "id": "hy-role-fil",
+   "locale": "fil",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "hyacinth-plus"
+   ],
+   "find": "(<(?:ul|ol|li)\\b[^>]*?)\\s+role=\"presentation\"",
+   "put": "\\1"
+  },
+  {
+   "id": "hy-role-es",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "hyacinth-plus"
+   ],
+   "find": "(<(?:ul|ol|li)\\b[^>]*?)\\s+role=\"presentation\"",
+   "put": "\\1"
+  },
+  {
+   "id": "hy-role-id",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "hyacinth-plus"
+   ],
+   "find": "(<(?:ul|ol|li)\\b[^>]*?)\\s+role=\"presentation\"",
+   "put": "\\1"
+  },
+  {
+   "id": "rubber-desc-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ],
+   "find": "Tanaman\\ penutup\\ tanah\\ terbaik\\ untuk\\ karet\\ per\\ tahap\\ tajuk:\\ PJ\\ untuk\\ karet\\ muda\\ terbuka\\ \\(sekitar\\ 250\\ kg\\ N/ha/tahun\\ dalam\\ satu\\ uji\\),\\ CP\\ dan\\ CC\\ di\\ naungan\\ sebagian\\ hingga\\ berat\\.",
+   "put": "Penutup tanah terbaik untuk karet per tahap tajuk: PJ di karet muda terbuka (sekitar 250 kg N/ha/tahun, satu uji), CP dan CC di naungan sebagian hingga berat."
+  },
+  {
+   "id": "rubber-desc-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ],
+   "find": "Mejor\\ cultivo\\ de\\ cobertura\\ para\\ caucho\\ por\\ etapa\\ del\\ dosel:\\ PJ\\ en\\ caucho\\ inmaduro\\ abierto\\ \\(aproximadamente\\ 250\\ kg\\ N/ha/año\\ en\\ un\\ ensayo\\),\\ CP\\ y\\ CC\\ bajo\\ sombra\\ parcial\\ a\\ intensa\\.",
+   "put": "Mejor cobertura para caucho según el dosel: PJ en caucho joven abierto (unos 250 kg N/ha/año en un ensayo), CP y CC bajo sombra parcial a intensa."
+  },
+  {
+   "id": "rubber-desc-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ],
+   "find": "Pinakamahusay\\ na\\ cover\\ crop\\ sa\\ goma\\ ayon\\ sa\\ yugto\\ ng\\ canopy:\\ PJ\\ sa\\ bukas\\ na\\ batang\\ goma\\ \\(humigit\\-kumulang\\ 250\\ kg\\ N/ha/taon\\ sa\\ isang\\ trial\\),\\ CP\\ at\\ CC\\ sa\\ bahagya\\ hanggang\\ mabigat\\ na\\ lilim\\.",
+   "put": "Pinakamahusay na cover crop sa goma ayon sa canopy: PJ sa bukas na batang goma (mga 250 kg N/ha/taon, isang trial), CP at CC sa bahagya o mabigat na lilim."
+  },
+  {
+   "id": "bc-home-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-davao",
+    "cover-crop-seeds-luzon",
+    "cover-crop-seeds-mindanao",
+    "cover-crop-seeds-visayas",
+    "cover-crops-for-philippine-banana",
+    "cover-crops-for-philippine-cacao",
+    "cover-crops-for-philippine-coconut",
+    "cover-crops-for-philippine-durian",
+    "cover-crops-for-philippine-oil-palm",
+    "cover-crops-for-philippine-rice",
+    "cover-crops-for-philippine-rubber",
+    "cover-crops-for-philippine-sugarcane"
+   ],
+   "find": "(\"item\"\\s*:\\s*\")https://www\\.kudzuseeds\\.com/?(\")",
+   "put": "\\1https://www.kudzuseeds.com/fil\\2"
+  },
+  {
+   "id": "bc-home-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-davao",
+    "cover-crop-seeds-luzon",
+    "cover-crop-seeds-mindanao",
+    "cover-crop-seeds-visayas",
+    "cover-crops-for-philippine-banana",
+    "cover-crops-for-philippine-cacao",
+    "cover-crops-for-philippine-coconut",
+    "cover-crops-for-philippine-durian",
+    "cover-crops-for-philippine-oil-palm",
+    "cover-crops-for-philippine-rice",
+    "cover-crops-for-philippine-rubber",
+    "cover-crops-for-philippine-sugarcane"
+   ],
+   "find": "(\"item\"\\s*:\\s*\")https://www\\.kudzuseeds\\.com/?(\")",
+   "put": "\\1https://www.kudzuseeds.com/es\\2"
+  },
+  {
+   "id": "bc-home-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-davao",
+    "cover-crop-seeds-luzon",
+    "cover-crop-seeds-mindanao",
+    "cover-crop-seeds-visayas",
+    "cover-crops-for-philippine-banana",
+    "cover-crops-for-philippine-cacao",
+    "cover-crops-for-philippine-coconut",
+    "cover-crops-for-philippine-durian",
+    "cover-crops-for-philippine-oil-palm",
+    "cover-crops-for-philippine-rice",
+    "cover-crops-for-philippine-rubber",
+    "cover-crops-for-philippine-sugarcane"
+   ],
+   "find": "(\"item\"\\s*:\\s*\")https://www\\.kudzuseeds\\.com/?(\")",
+   "put": "\\1https://www.kudzuseeds.com/id\\2"
+  },
+  {
+   "id": "bc-links-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-davao",
+    "cover-crop-seeds-luzon",
+    "cover-crop-seeds-mindanao",
+    "cover-crop-seeds-visayas",
+    "cover-crops-for-philippine-banana",
+    "cover-crops-for-philippine-cacao",
+    "cover-crops-for-philippine-coconut",
+    "cover-crops-for-philippine-durian",
+    "cover-crops-for-philippine-oil-palm",
+    "cover-crops-for-philippine-rice",
+    "cover-crops-for-philippine-rubber",
+    "cover-crops-for-philippine-sugarcane"
+   ],
+   "find": "(\"item\"\\s*:\\s*\"https://www\\.kudzuseeds\\.com)/(collections/cover-crop-seeds|pages/best-cover-crop-seeds-coconut-oil-palm-philippines)(\")",
+   "put": "\\1/fil/\\2\\3"
+  },
+  {
+   "id": "bulk-card-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-can-we-help"
+   ],
+   "find": "(<a href=\"[^\"]*/pages/contact\"[^>]*>\\s*<h3[^>]*>General\\ Inquiry</h3>)",
+   "put": "<a href=\"/pages/bulk-order\" style=\"display:block;border:1px solid #d8d3c4;border-radius:8px;padding:20px;background:#fffefb;text-decoration:none;color:#1f2a1a;\">\n    <h3 style=\"margin:0 0 8px;color:#126232;font-size:19px;line-height:1.3;\">Bulk Order Inquiry</h3>\n    <p style=\"margin:0;font-size:16px;line-height:1.5;color:#333;\">For large-scale planting and plantation supply. Tell us the product, estimated quantity, planting area and delivery timeline on the bulk order form.</p>\n  </a>\n\n  \\1"
+  },
+  {
+   "id": "bulk-card-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-can-we-help"
+   ],
+   "find": "(<a href=\"[^\"]*/pages/contact\"[^>]*>\\s*<h3[^>]*>Pangkalahatang\\ Katanungan</h3>)",
+   "put": "<a href=\"/fil/pages/bulk-order\" style=\"display:block;border:1px solid #d8d3c4;border-radius:8px;padding:20px;background:#fffefb;text-decoration:none;color:#1f2a1a;\">\n    <h3 style=\"margin:0 0 8px;color:#126232;font-size:19px;line-height:1.3;\">Pagtatanong Tungkol sa Maramihang Order</h3>\n    <p style=\"margin:0;font-size:16px;line-height:1.5;color:#333;\">Para sa malawakang pagtatanim at suplay ng plantasyon. Ibigay ang produkto, tinatayang dami, lawak ng taniman at timeline ng paghahatid sa form para sa maramihang order.</p>\n  </a>\n\n  \\1"
+  },
+  {
+   "id": "bulk-card-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-can-we-help"
+   ],
+   "find": "(<a href=\"[^\"]*/pages/contact\"[^>]*>\\s*<h3[^>]*>Consulta\\ general</h3>)",
+   "put": "<a href=\"/es/pages/bulk-order\" style=\"display:block;border:1px solid #d8d3c4;border-radius:8px;padding:20px;background:#fffefb;text-decoration:none;color:#1f2a1a;\">\n    <h3 style=\"margin:0 0 8px;color:#126232;font-size:19px;line-height:1.3;\">Consulta para pedidos por volumen</h3>\n    <p style=\"margin:0;font-size:16px;line-height:1.5;color:#333;\">Para siembras a gran escala y el abastecimiento de plantaciones. Indique el producto, la cantidad estimada, la superficie de siembra y el plazo de entrega en el formulario de pedidos por volumen.</p>\n  </a>\n\n  \\1"
+  },
+  {
+   "id": "bulk-card-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-can-we-help"
+   ],
+   "find": "(<a href=\"[^\"]*/pages/contact\"[^>]*>\\s*<h3[^>]*>Pertanyaan\\ umum</h3>)",
+   "put": "<a href=\"/id/pages/bulk-order\" style=\"display:block;border:1px solid #d8d3c4;border-radius:8px;padding:20px;background:#fffefb;text-decoration:none;color:#1f2a1a;\">\n    <h3 style=\"margin:0 0 8px;color:#126232;font-size:19px;line-height:1.3;\">Permintaan pesanan partai besar</h3>\n    <p style=\"margin:0;font-size:16px;line-height:1.5;color:#333;\">Untuk penanaman skala besar dan pasokan perkebunan. Sampaikan produk, perkiraan jumlah, luas tanam, dan jadwal pengiriman melalui formulir pesanan partai besar.</p>\n  </a>\n\n  \\1"
+  }
+ ]
+}
