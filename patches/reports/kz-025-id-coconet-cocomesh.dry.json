@@ -1,0 +1,110 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "outdated": [],
+ "patch": "kz-025-id-coconet-cocomesh",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "coconet",
+   "key": "title",
+   "locale": "id",
+   "matched": [
+    "Coconet (jaring sabut kelapa) untuk perlindungan lereng"
+   ],
+   "n": 1,
+   "near": "Coconet (jaring sabut kelapa) untuk perlindungan lereng",
+   "note": false,
+   "rule": "k25t",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "coconet",
+   "key": "meta_description",
+   "locale": "id",
+   "matched": [
+    "Coconet, jaring sabut gulungan 1 m x 50 m untuk lereng dan tebing sungai, dengan benih pen"
+   ],
+   "n": 1,
+   "near": "Coconet, jaring sabut gulungan 1 m x 50 m untuk lereng dan tebing sungai, dengan benih penutup tanah. Dipasok di Filipina dan untuk ekspor. Minta penawaran.",
+   "note": false,
+   "rule": "k25m",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "coconet",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Coconet adalah jaring anyaman dari serat sabut kelapa (coir) yang dihamparkan"
+   ],
+   "n": 1,
+   "near": "<p><strong>Coconet adalah jaring anyaman dari serat sabut kelapa (coir) yang dihamparkan di atas lereng gundul, timbunan, galian jalan, dan tebing sungai. Jaring ini me",
+   "note": false,
+   "rule": "k25p",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "coconet",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<h3>Apakah coconet sama dengan selimut pengendali erosi?</h3>"
+   ],
+   "n": 1,
+   "near": "enang dan dianyam menjadi jaring terbuka. Bahannya 100 persen serat kelapa.</p>\n<h3>Apakah coconet sama dengan selimut pengendali erosi?</h3>\n<p>Tidak persis. Selimut pengendali erosi (erosion control blanket) adalah lemb",
+   "note": false,
+   "rule": "k25q",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "coconet",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "{\"@type\": \"Question\", \"name\": \"Apakah coconet sama dengan selimut pengendali erosi?\""
+   ],
+   "n": 1,
+   "near": "enang dan dianyam menjadi jaring terbuka. Bahannya 100 persen serat kelapa.\"}}, {\"@type\": \"Question\", \"name\": \"Apakah coconet sama dengan selimut pengendali erosi?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Tidak persis. Selimut pengendal",
+   "note": false,
+   "rule": "k25j",
+   "type": "product"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "kudzu",
+ "tally": {
+  "k25j | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k25m | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k25p | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k25q | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "k25t | id | product | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
