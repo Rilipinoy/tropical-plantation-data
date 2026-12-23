@@ -863,8 +863,9 @@
    "handles": [
     "how-can-we-help"
    ],
-   "find": "(<a href=\"[^\"]*/pages/contact\"[^>]*>\\s*<h3[^>]*>General\\ Inquiry</h3>)",
-   "put": "<a href=\"/pages/bulk-order\" style=\"display:block;border:1px solid #d8d3c4;border-radius:8px;padding:20px;background:#fffefb;text-decoration:none;color:#1f2a1a;\">\n    <h3 style=\"margin:0 0 8px;color:#126232;font-size:19px;line-height:1.3;\">Bulk Order Inquiry</h3>\n    <p style=\"margin:0;font-size:16px;line-height:1.5;color:#333;\">For large-scale planting and plantation supply. Tell us the product, estimated quantity, planting area and delivery timeline on the bulk order form.</p>\n  </a>\n\n  \\1"
+   "find": "(<a href=\"[^\"]*/pages/institutional-buyer-intake\"[^>]*>(?:(?!</a>).)*</a>\\s*)(<a href=\"[^\"]*/pages/contact\"[^>]*>\\s*<h3[^>]*>General\\ Inquiry</h3>)",
+   "put": "\\1<a href=\"/pages/bulk-order\" style=\"display:block;border:1px solid #d8d3c4;border-radius:8px;padding:20px;background:#fffefb;text-decoration:none;color:#1f2a1a;\">\n    <h3 style=\"margin:0 0 8px;color:#126232;font-size:19px;line-height:1.3;\">Bulk Order Inquiry</h3>\n    <p style=\"margin:0;font-size:16px;line-height:1.5;color:#333;\">For large-scale planting and plantation supply. Tell us the product, estimated quantity, planting area and delivery timeline on the bulk order form.</p>\n  </a>\n\n  \\2",
+   "dotall": true
   },
   {
    "id": "bulk-card-fil",
@@ -875,8 +876,9 @@
    "handles": [
     "how-can-we-help"
    ],
-   "find": "(<a href=\"[^\"]*/pages/contact\"[^>]*>\\s*<h3[^>]*>Pangkalahatang\\ Katanungan</h3>)",
-   "put": "<a href=\"/fil/pages/bulk-order\" style=\"display:block;border:1px solid #d8d3c4;border-radius:8px;padding:20px;background:#fffefb;text-decoration:none;color:#1f2a1a;\">\n    <h3 style=\"margin:0 0 8px;color:#126232;font-size:19px;line-height:1.3;\">Pagtatanong Tungkol sa Maramihang Order</h3>\n    <p style=\"margin:0;font-size:16px;line-height:1.5;color:#333;\">Para sa malawakang pagtatanim at suplay ng plantasyon. Ibigay ang produkto, tinatayang dami, lawak ng taniman at timeline ng paghahatid sa form para sa maramihang order.</p>\n  </a>\n\n  \\1"
+   "find": "(<a href=\"[^\"]*/pages/institutional-buyer-intake\"[^>]*>(?:(?!</a>).)*</a>\\s*)(<a href=\"[^\"]*/pages/contact\"[^>]*>\\s*<h3[^>]*>Pangkalahatang\\ Katanungan</h3>)",
+   "put": "\\1<a href=\"/fil/pages/bulk-order\" style=\"display:block;border:1px solid #d8d3c4;border-radius:8px;padding:20px;background:#fffefb;text-decoration:none;color:#1f2a1a;\">\n    <h3 style=\"margin:0 0 8px;color:#126232;font-size:19px;line-height:1.3;\">Pagtatanong Tungkol sa Maramihang Order</h3>\n    <p style=\"margin:0;font-size:16px;line-height:1.5;color:#333;\">Para sa malawakang pagtatanim at suplay ng plantasyon. Ibigay ang produkto, tinatayang dami, lawak ng taniman at timeline ng paghahatid sa form para sa maramihang order.</p>\n  </a>\n\n  \\2",
+   "dotall": true
   },
   {
    "id": "bulk-card-es",
@@ -887,8 +889,9 @@
    "handles": [
     "how-can-we-help"
    ],
-   "find": "(<a href=\"[^\"]*/pages/contact\"[^>]*>\\s*<h3[^>]*>Consulta\\ general</h3>)",
-   "put": "<a href=\"/es/pages/bulk-order\" style=\"display:block;border:1px solid #d8d3c4;border-radius:8px;padding:20px;background:#fffefb;text-decoration:none;color:#1f2a1a;\">\n    <h3 style=\"margin:0 0 8px;color:#126232;font-size:19px;line-height:1.3;\">Consulta para pedidos por volumen</h3>\n    <p style=\"margin:0;font-size:16px;line-height:1.5;color:#333;\">Para siembras a gran escala y el abastecimiento de plantaciones. Indique el producto, la cantidad estimada, la superficie de siembra y el plazo de entrega en el formulario de pedidos por volumen.</p>\n  </a>\n\n  \\1"
+   "find": "(<a href=\"[^\"]*/pages/institutional-buyer-intake\"[^>]*>(?:(?!</a>).)*</a>\\s*)(<a href=\"[^\"]*/pages/contact\"[^>]*>\\s*<h3[^>]*>Consulta\\ general</h3>)",
+   "put": "\\1<a href=\"/es/pages/bulk-order\" style=\"display:block;border:1px solid #d8d3c4;border-radius:8px;padding:20px;background:#fffefb;text-decoration:none;color:#1f2a1a;\">\n    <h3 style=\"margin:0 0 8px;color:#126232;font-size:19px;line-height:1.3;\">Consulta para pedidos por volumen</h3>\n    <p style=\"margin:0;font-size:16px;line-height:1.5;color:#333;\">Para siembras a gran escala y el abastecimiento de plantaciones. Indique el producto, la cantidad estimada, la superficie de siembra y el plazo de entrega en el formulario de pedidos por volumen.</p>\n  </a>\n\n  \\2",
+   "dotall": true
   },
   {
    "id": "bulk-card-id",
@@ -899,8 +902,9 @@
    "handles": [
     "how-can-we-help"
    ],
-   "find": "(<a href=\"[^\"]*/pages/contact\"[^>]*>\\s*<h3[^>]*>Pertanyaan\\ umum</h3>)",
-   "put": "<a href=\"/id/pages/bulk-order\" style=\"display:block;border:1px solid #d8d3c4;border-radius:8px;padding:20px;background:#fffefb;text-decoration:none;color:#1f2a1a;\">\n    <h3 style=\"margin:0 0 8px;color:#126232;font-size:19px;line-height:1.3;\">Permintaan pesanan partai besar</h3>\n    <p style=\"margin:0;font-size:16px;line-height:1.5;color:#333;\">Untuk penanaman skala besar dan pasokan perkebunan. Sampaikan produk, perkiraan jumlah, luas tanam, dan jadwal pengiriman melalui formulir pesanan partai besar.</p>\n  </a>\n\n  \\1"
+   "find": "(<a href=\"[^\"]*/pages/institutional-buyer-intake\"[^>]*>(?:(?!</a>).)*</a>\\s*)(<a href=\"[^\"]*/pages/contact\"[^>]*>\\s*<h3[^>]*>Pertanyaan\\ umum</h3>)",
+   "put": "\\1<a href=\"/id/pages/bulk-order\" style=\"display:block;border:1px solid #d8d3c4;border-radius:8px;padding:20px;background:#fffefb;text-decoration:none;color:#1f2a1a;\">\n    <h3 style=\"margin:0 0 8px;color:#126232;font-size:19px;line-height:1.3;\">Permintaan pesanan partai besar</h3>\n    <p style=\"margin:0;font-size:16px;line-height:1.5;color:#333;\">Untuk penanaman skala besar dan pasokan perkebunan. Sampaikan produk, perkiraan jumlah, luas tanam, dan jadwal pengiriman melalui formulir pesanan partai besar.</p>\n  </a>\n\n  \\2",
+   "dotall": true
   }
  ]
 }
