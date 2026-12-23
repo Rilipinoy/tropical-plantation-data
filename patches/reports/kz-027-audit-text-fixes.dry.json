@@ -432,6 +432,20 @@
    "action": "change",
    "handle": "about-us",
    "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "with our free <a href=\"/pages/tools\">"
+   ],
+   "n": 1,
+   "near": "Planning tools</h3>\n<p>Estimate nitrogen, erosion control and application rates with our free <a href=\"/pages/tools\">plantation calculators</a>.</p>\n</div>\n</div>\n\n<h2>Frequently asked questions</h",
+   "note": false,
+   "rule": "free-en-3",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
    "locale": "fil",
    "matched": [
     "Libreng kagamitan sa pagpaplano"
@@ -440,6 +454,20 @@
    "near": "ng <a href=\"/fil/pages/knowledge-hub\">knowledge hub</a>.</p>\n</div>\n  <div>\n<h3>Libreng kagamitan sa pagpaplano</h3>\n<p>Tantyahin ang nitrogen, ang pagkontrol sa pagguho at ang mga applicatio",
    "note": false,
    "rule": "free-fil-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "gamit ang aming libreng <a href=\"/fil/pages/tools\">"
+   ],
+   "n": 1,
+   "near": "p>Tantyahin ang nitrogen, ang pagkontrol sa pagguho at ang mga application rate gamit ang aming libreng <a href=\"/fil/pages/tools\">calculator para sa plantasyon</a>.</p>\n</div>\n</div>\n\n<h2>Mga madalas itanong</h",
+   "note": false,
+   "rule": "free-fil-3",
    "type": "page"
   },
   {
@@ -460,6 +488,20 @@
    "action": "change",
    "handle": "about-us",
    "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "calculadoras para plantaciones</a> gratuitas."
+   ],
+   "n": 1,
+   "near": " de la erosión y las dosis de aplicación con nuestras <a href=\"/es/pages/tools\">calculadoras para plantaciones</a> gratuitas.</p>\n</div>\n</div>\n\n<h2>Preguntas frecuentes</h2>\n<div class=\"ksab-faq\">\n  <deta",
+   "note": false,
+   "rule": "free-es-3",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
    "locale": "id",
    "matched": [
     "Alat perencanaan gratis"
@@ -468,6 +510,20 @@
    "near": "ef=\"/id/pages/knowledge-hub\">pusat pengetahuan</a> kami.</p>\n</div>\n  <div>\n<h3>Alat perencanaan gratis</h3>\n<p>Perkirakan nitrogen, pengendalian erosi, dan dosis aplikasi dengan <a h",
    "note": false,
    "rule": "free-id-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "kalkulator perkebunan</a> gratis kami."
+   ],
+   "n": 1,
+   "near": "trogen, pengendalian erosi, dan dosis aplikasi dengan <a href=\"/id/pages/tools\">kalkulator perkebunan</a> gratis kami.</p>\n</div>\n</div>\n\n<h2>Pertanyaan yang sering diajukan</h2>\n<div class=\"ksab-fa",
+   "note": false,
+   "rule": "free-id-3",
    "type": "page"
   },
   {
@@ -608,6 +664,62 @@
    "near": "ue=\"Social Media\">Social Media</option>\n<option value=\"Word of Mouth / Referral\">Word of Mouth / Referral</option>\n<option value=\"Industry Event / Trade Show\">Kaganapan sa Industriya / Trade Sho",
    "note": false,
    "rule": "wom-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-durian-fruit-trees-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "with our free <a href=\"/pages/soilboost-ea-application-rate-calculator\">"
+   ],
+   "n": 1,
+   "near": "A for your crop, area, and method (broadcast, fertigation, foliar, or per tree) with our free <a href=\"/pages/soilboost-ea-application-rate-calculator\">SoilBoost EA Application Rate Calculator</a>, or browse all our <a href=\"/pages/",
+   "note": false,
+   "rule": "free-en-8",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-durian-fruit-trees-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "gamit ang aming libreng <a href=\"/fil/pages/soilboost-ea-application-rate-calculator\">"
+   ],
+   "n": 1,
+   "near": "ong pananim, lugar at pamamaraan (broadcast, fertigation, foliar, o bawat puno) gamit ang aming libreng <a href=\"/fil/pages/soilboost-ea-application-rate-calculator\">SoilBoost EA Application Rate Calculator</a>, o tingnan ang lahat ng aming <a hr",
+   "note": false,
+   "rule": "free-fil-8",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-durian-fruit-trees-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "calculadora de dosis de aplicación de SoilBoost EA</a> gratuita,"
+   ],
+   "n": 1,
+   "near": "árbol) con nuestra <a href=\"/es/pages/soilboost-ea-application-rate-calculator\">calculadora de dosis de aplicación de SoilBoost EA</a> gratuita, o explore todas nuestras <a href=\"/es/pages/tools\">herramientas para plantacion",
+   "note": false,
+   "rule": "free-es-8",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-durian-fruit-trees-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "kalkulator dosis aplikasi SoilBoost EA</a> gratis kami,"
+   ],
+   "n": 1,
+   "near": " per pohon) dengan <a href=\"/id/pages/soilboost-ea-application-rate-calculator\">kalkulator dosis aplikasi SoilBoost EA</a> gratis kami, atau jelajahi semua <a href=\"/id/pages/tools\">alat bantu perkebunan</a> kami.</",
+   "note": false,
+   "rule": "free-id-8",
    "type": "page"
   },
   {
@@ -1606,6 +1718,62 @@
   },
   {
    "action": "change",
+   "handle": "soilboost-ea-field-evidence",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "with the free <a href=\"/pages/soilboost-ea-application-rate-calculator\">"
+   ],
+   "n": 1,
+   "near": "le></div>\n<p>Work out the quantity for your block, crop, and application method with the free <a href=\"/pages/soilboost-ea-application-rate-calculator\">SoilBoost EA application rate calculator</a>, or see the <a href=\"/products/soil",
+   "note": false,
+   "rule": "free-en-9",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-evidence",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "gamit ang libreng <a href=\"/fil/pages/soilboost-ea-application-rate-calculator\">"
+   ],
+   "n": 1,
+   "near": "iv>\n<p>Kalkulahin ang dami para sa iyong block, pananim at paraan ng aplikasyon gamit ang libreng <a href=\"/fil/pages/soilboost-ea-application-rate-calculator\">SoilBoost EA application rate calculator</a>, o tingnan ang <a href=\"/fil/produc",
+   "note": false,
+   "rule": "free-fil-9",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-evidence",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "calculadora de dosis de aplicación de SoilBoost EA</a> gratuita,"
+   ],
+   "n": 1,
+   "near": " aplicación con la <a href=\"/es/pages/soilboost-ea-application-rate-calculator\">calculadora de dosis de aplicación de SoilBoost EA</a> gratuita, o consulte la <a href=\"/es/products/soilboost-ea\">página del producto SoilBoost",
+   "note": false,
+   "rule": "free-es-8",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-evidence",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "kalkulator dosis aplikasi SoilBoost EA</a> gratis,"
+   ],
+   "n": 1,
+   "near": "likasi Anda dengan <a href=\"/id/pages/soilboost-ea-application-rate-calculator\">kalkulator dosis aplikasi SoilBoost EA</a> gratis, atau lihat <a href=\"/id/products/soilboost-ea\">halaman produk SoilBoost EA</a>.",
+   "note": false,
+   "rule": "free-id-9",
+   "type": "page"
+  },
+  {
+   "action": "change",
    "handle": "soilboost-ea",
    "key": "body_html",
    "locale": "en",
@@ -1999,6 +2167,62 @@
    "note": false,
    "rule": "hy-role-id",
    "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "kudzu-products",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "with the free <a href=\"/pages/nitrogen-fixation-calculator\">"
+   ],
+   "n": 1,
+   "near": " kg/ha, drilled or planted in holes (our recommendation). Size your requirement with the free <a href=\"/pages/nitrogen-fixation-calculator\">nitrogen fixation calculator</a>, check species fit with the <a href=\"/pages/cli",
+   "note": false,
+   "rule": "free-en-1",
+   "type": "collection"
+  },
+  {
+   "action": "change",
+   "handle": "kudzu-products",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "gamit ang libreng <a href=\"/fil/pages/nitrogen-fixation-calculator\">"
+   ],
+   "n": 1,
+   "near": "anim sa hilera o sa butas (ang aming rekomendasyon). Tantyahin ang kailangan mo gamit ang libreng <a href=\"/fil/pages/nitrogen-fixation-calculator\">nitrogen fixation calculator</a>, tingnan kung angkop ang species gamit ang <a h",
+   "note": false,
+   "rule": "free-fil-1",
+   "type": "collection"
+  },
+  {
+   "action": "change",
+   "handle": "kudzu-products",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "calculadora de fijación de nitrógeno</a> gratuita,"
+   ],
+   "n": 1,
+   "near": "). Calcule su necesidad con la <a href=\"/es/pages/nitrogen-fixation-calculator\">calculadora de fijación de nitrógeno</a> gratuita, verifique la aptitud de la especie con el <a href=\"/es/pages/climate-suitabilit",
+   "note": false,
+   "rule": "free-es-1",
+   "type": "collection"
+  },
+  {
+   "action": "change",
+   "handle": "kudzu-products",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "kalkulator penambatan nitrogen</a> gratis,"
+   ],
+   "n": 1,
+   "near": ". Hitung kebutuhan Anda dengan <a href=\"/id/pages/nitrogen-fixation-calculator\">kalkulator penambatan nitrogen</a> gratis, periksa kesesuaian spesies dengan <a href=\"/id/pages/climate-suitability-checke",
+   "note": false,
+   "rule": "free-id-1",
+   "type": "collection"
   }
  ],
  "saved": 0,
@@ -2043,6 +2267,10 @@
    "matches": 1,
    "records": 1
   },
+  "free-en-1 | en | collection | change": {
+   "matches": 1,
+   "records": 1
+  },
   "free-en-10 | en | page | change": {
    "matches": 1,
    "records": 1
@@ -2063,6 +2291,10 @@
    "matches": 1,
    "records": 1
   },
+  "free-en-3 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
   "free-en-4 | en | page | change": {
    "matches": 1,
    "records": 1
@@ -2076,6 +2308,18 @@
    "records": 1
   },
   "free-en-7 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-en-8 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-en-9 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-es-1 | es | collection | change": {
    "matches": 1,
    "records": 1
   },
@@ -2095,6 +2339,10 @@
    "matches": 1,
    "records": 1
   },
+  "free-es-3 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
   "free-es-4 | es | page | change": {
    "matches": 1,
    "records": 1
@@ -2111,7 +2359,15 @@
    "matches": 1,
    "records": 1
   },
+  "free-es-8 | es | page | change": {
+   "matches": 2,
+   "records": 2
+  },
   "free-es-9 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-fil-1 | fil | collection | change": {
    "matches": 1,
    "records": 1
   },
@@ -2139,6 +2395,10 @@
    "matches": 1,
    "records": 1
   },
+  "free-fil-3 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
   "free-fil-4 | fil | page | change": {
    "matches": 1,
    "records": 1
@@ -2152,6 +2412,18 @@
    "records": 1
   },
   "free-fil-7 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-fil-8 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-fil-9 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-id-1 | id | collection | change": {
    "matches": 1,
    "records": 1
   },
@@ -2175,6 +2447,10 @@
    "matches": 1,
    "records": 1
   },
+  "free-id-3 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
   "free-id-4 | id | page | change": {
    "matches": 1,
    "records": 1
@@ -2188,6 +2464,14 @@
    "records": 1
   },
   "free-id-7 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-id-8 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-id-9 | id | page | change": {
    "matches": 1,
    "records": 1
   },
