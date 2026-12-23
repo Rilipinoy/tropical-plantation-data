@@ -20,7 +20,7 @@ BRANDS = {
                   soft="#faf7f2", tint="#eef5f0", fert="fertilizer", Fert="Fertilizer", contact="/pages/contact",
                   seeds="/collections/all", tools="/pages/tools", ncalc="/pages/nitrogen-fixation-calculator",
                   ecalc="/pages/soil-erosion-calculator", climate="/pages/climate-suitability-checker",
-                  pj="/pages/about-pueraria-javanica", cta="Request a quote", home="PH", homefao="Philippines"),
+                  pj="/pages/pueraria-javanica-vs-invasive-kudzu", cta="Request a quote", home="PH", homefao="Philippines"),
     "chemiseed": dict(co="Chemiseed Sdn. Bhd.", base="https://chemiseed.com", b="#0f4c3a", a="#10b981", at="#ffffff", fb="#0f4c3a", ft="#ffffff", name="chemiseed",
                       soft="#f7fafc", tint="#f0f7f4", fert="fertiliser", Fert="Fertiliser", contact="/pages/contact-us",
                       seeds="/collections/cover-crop-seeds", tools="/pages/tools", ncalc="/pages/nitrogen-fixation-calculator",
@@ -491,10 +491,15 @@ def svg_bars(B, title, sub, r, w, src):
 # decides where the lines break. A chart shown as an image cannot load a web font, so lines are measured with the widest
 # of Arial, Roboto and Atkinson Hyperlegible for each letter (hundredths of an em, regular then bold).
 PHONE = {"kudzu"}
+# 23 Dec 2026 (Kudzu audit): stores whose tool wording does not use the word "free".
+NOFREE = {"kudzu"}
 # On the page the phone-size preview is held to 360 px wide. The stores' themes set max-width:100%!important on every
 # image, which is also why the 640 px limit on the wide preview has no effect; this rule has to outrank that one.
 for _name, _brand in BRANDS.items():
     _brand["pcss"] = "@media(max-width:699px){.pd.pd .pd-embimg{max-width:360px!important}}" if _name in PHONE else ""
+    # 23 Dec 2026 (Kudzu audit, B5): sort buttons and the short country links were under 44 px to tap.
+    if _name == "kudzu":
+        _brand["pcss"] += ".pd.pd th button{min-height:44px}.pd.pd .pd-ctry a{min-width:44px}"
 PH_W, PH_M, PH_T = 320, 14, 18.5   # canvas width, side margin, smallest text
 PW_CHARS = ' !"#$%&\'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~\xa0°·’‘“”…€ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿ'
 PW_REG = [int(x) for x in "29 29 36 66 60 93 71 20 35 35 44 61 28 37 28 42 65 57 57 58 62 59 60 57 62 60 28 28 59 61 59 56 102 67 67 73 73 67 62 78 73 42 56 67 56 88 73 78 67 78 73 67 62 73 67 95 67 67 62 32 42 32 56 56 34 56 57 53 57 56 35 57 56 28 26 51 25 88 56 58 57 58 34 52 33 56 50 76 50 50 50 34 26 34 69 29 40 34 24 24 40 40 100 67 67 67 67 67 67 67 100 73 67 67 67 67 42 42 42 42 73 73 78 78 78 78 78 78 73 73 73 73 67 67 62 56 56 56 56 56 56 89 53 56 56 56 56 28 28 28 28 59 56 58 58 58 58 58 62 56 56 56 56 50 58 50".split()]
@@ -1157,7 +1162,10 @@ def page_hub(brand):
                 '<tr><td>Research index</td><td><a href="https://openalex.org/" rel="noopener">OpenAlex</a></td><td>CC0</td><td class="pd-hide">Monthly</td></tr></tbody></table></div>')
     body.append('<p>The cleaned tables and the script that collects them are public at <a href="%s" rel="noopener">github.com/%s</a>. You may reuse them under the same licences, with credit to the original source.</p>' % (GH, REPO))
     body.append(cite(B, H, "hub", "Tropical plantation data", max(a["pulled"], p["pulled"], r["pulled"], s["pulled"]), reuse=False))
-    body.append('<h2>Planning tools</h2><p>The data pages sit beside our free calculators: the <a href="%s">Nitrogen Fixation Calculator</a>, the <a href="%s">Soil Erosion Calculator</a> and the <a href="%s">climate suitability tool</a>. <a href="%s">See all tools</a>.</p>' % (B["ncalc"], B["ecalc"], B["climate"], B["tools"]))
+    _tools = ('<h2>Planning tools</h2><p>The data pages sit beside our free calculators: the <a href="%s">Nitrogen Fixation Calculator</a>, the <a href="%s">Soil Erosion Calculator</a> and the <a href="%s">climate suitability tool</a>. <a href="%s">See all tools</a>.</p>' % (B["ncalc"], B["ecalc"], B["climate"], B["tools"]))
+    if B["name"] in NOFREE:
+        _tools = _tools.replace("our free calculators:", "our calculators:")
+    body.append(_tools)
     body.append(cta(B, "We supply legume cover crop seed for oil palm, coconut and rubber plantings. Tell us the crop, the area and the country and we will reply with a quotation.", "hub"))
     body.append("</div>")
     body.append(jsonld({"@context": "https://schema.org", "@type": "DataCatalog", "name": "Tropical plantation data", "url": url,

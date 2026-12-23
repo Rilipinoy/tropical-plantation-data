@@ -152,8 +152,9 @@ META = {
 
 RULES = []
 
-def R(en, ms=None, id=None, es=None, fil=None, opt=False):
-    RULES.append({"en": en, "t": {"ms": ms, "id": id, "es": es, "fil": fil}, "opt": opt})
+def R(en, ms=None, id=None, es=None, fil=None, opt=False, only=None):
+    # only: the stores a rule belongs to (23 Dec 2026). A rule for one store is not reported as unused on the other.
+    RULES.append({"en": en, "t": {"ms": ms, "id": id, "es": es, "fil": fil}, "opt": opt, "only": only})
 
 # ---------------------------------------------------------------- data hub
 R('<p class="pd-lead">Open figures for people who plan and manage tropical plantations: crop area, input and crop prices, rainfall and published research. Every number comes from a public source, carries its credit and is refreshed on a schedule.</p>',
@@ -219,7 +220,13 @@ R('<p>The data pages sit beside our free calculators: the <a href="{x}">Nitrogen
   '<p>Halaman data ini melengkapi kalkulator percuma kami: <a href="{1}">[[ncalc]]</a>, <a href="{2}">[[ecalc]]</a> dan <a href="{3}">[[climate]]</a>. <a href="{4}">Lihat semua alat</a>.</p>',
   '<p>Halaman data ini melengkapi kalkulator gratis kami: <a href="{1}">[[ncalc]]</a>, <a href="{2}">[[ecalc]]</a>, dan <a href="{3}">[[climate]]</a>. <a href="{4}">Lihat semua alat</a>.</p>',
   '<p>Las páginas de datos acompañan a nuestras calculadoras gratuitas: <a href="{1}">[[ncalc]]</a>, <a href="{2}">[[ecalc]]</a> y <a href="{3}">[[climate]]</a>. <a href="{4}">Ver todas las herramientas</a>.</p>',
-  '<p>Kasama ng mga pahina ng datos ang aming mga libreng calculator: ang <a href="{1}">[[ncalc]]</a>, ang <a href="{2}">[[ecalc]]</a> at ang <a href="{3}">[[climate]]</a>. <a href="{4}">Tingnan ang lahat ng tool</a>.</p>')
+  '<p>Kasama ng mga pahina ng datos ang aming mga libreng calculator: ang <a href="{1}">[[ncalc]]</a>, ang <a href="{2}">[[ecalc]]</a> at ang <a href="{3}">[[climate]]</a>. <a href="{4}">Tingnan ang lahat ng tool</a>.</p>', only=("chemiseed",))
+# 23 Dec 2026: the same sentence without the word "free", for a store in build_pages.NOFREE.
+R('<p>The data pages sit beside our calculators: the <a href="{x}">Nitrogen Fixation Calculator</a>, the <a href="{x}">Soil Erosion Calculator</a> and the <a href="{x}">climate suitability tool</a>. <a href="{x}">See all tools</a>.</p>',
+  '<p>Halaman data ini melengkapi kalkulator kami: <a href="{1}">[[ncalc]]</a>, <a href="{2}">[[ecalc]]</a> dan <a href="{3}">[[climate]]</a>. <a href="{4}">Lihat semua alat</a>.</p>',
+  '<p>Halaman data ini melengkapi kalkulator kami: <a href="{1}">[[ncalc]]</a>, <a href="{2}">[[ecalc]]</a>, dan <a href="{3}">[[climate]]</a>. <a href="{4}">Lihat semua alat</a>.</p>',
+  '<p>Las páginas de datos acompañan a nuestras calculadoras: <a href="{1}">[[ncalc]]</a>, <a href="{2}">[[ecalc]]</a> y <a href="{3}">[[climate]]</a>. <a href="{4}">Ver todas las herramientas</a>.</p>',
+  '<p>Kasama ng mga pahina ng datos ang aming mga calculator: ang <a href="{1}">[[ncalc]]</a>, ang <a href="{2}">[[ecalc]]</a> at ang <a href="{3}">[[climate]]</a>. <a href="{4}">Tingnan ang lahat ng tool</a>.</p>', only=("kudzu",))
 R('Tropical plantation data', 'Data perladangan tropika', 'Data perkebunan tropis', 'Datos de plantaciones tropicales', 'Datos ng tropikal na plantasyon')
 R('Open data on tropical plantation crops compiled from FAOSTAT, the World Bank, NASA POWER and OpenAlex.',
   'Data terbuka tentang tanaman ladang tropika yang disusun daripada FAOSTAT, Bank Dunia, NASA POWER dan OpenAlex.',
@@ -969,7 +976,7 @@ def unused(hits, brand):
     for lang in LANGS[brand]:
         h = hits.get((brand, lang), {})
         for i, r in enumerate(RULES):
-            if r["t"][lang] is not None and not r["opt"] and not h.get(i):
+            if r["t"][lang] is not None and not r["opt"] and not h.get(i) and (not r.get("only") or brand in r["only"]):
                 bad.append("%s %s: %s" % (brand, lang, r["en"][:90]))
         for i, r in enumerate(JS):
             for key in r["pages"]:
