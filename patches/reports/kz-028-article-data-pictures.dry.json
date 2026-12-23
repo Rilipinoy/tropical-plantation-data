@@ -1,0 +1,1797 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "outdated": [
+  {
+   "handle": "cover-crop-seeds-southeast-asia",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-southeast-asia",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-latin-america",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-latin-america",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-south-asia-india",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-africa",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "meta_description",
+   "locale": "fil",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "meta_description",
+   "locale": "es",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "fil",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "es",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "the-science-behind-soil-health-a-beginners-guide",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "from-crop-loss-to-crop-boss-conquering-acidic-soil-challenges",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "how-humic-acid-works-in-agriculture",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "from-bare-to-bountiful-cover-crops-for-healthy-soil",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "the-role-of-leguminous-plants-in-soil-fertility",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "benih-cover-crop-reklamasi-tambang-indonesia",
+   "key": "summary_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "title",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "summary_html",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_title",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_description",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "title",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "summary_html",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_title",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_description",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "title",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "summary_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_title",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "calopogonium-caeruleum-shaded-ph-plantations",
+   "key": "summary_html",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "calopogonium-caeruleum-shaded-ph-plantations",
+   "key": "summary_html",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "calopogonium-caeruleum-shaded-ph-plantations",
+   "key": "summary_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "pueraria-javanica-not-invasive-kudzu",
+   "key": "body_html",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "pueraria-javanica-not-invasive-kudzu",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "meta_description",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "summary_html",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "meta_description",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "summary_html",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "summary_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "pueraria-philippine-rubber-interrows",
+   "key": "body_html",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "pueraria-philippine-rubber-interrows",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "title",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "summary_html",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_title",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_description",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "title",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "summary_html",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_title",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_description",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "title",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "summary_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_title",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "humic-acid-soil-conditioner-evidence-tropical-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "humic-acid-soil-conditioner-evidence-tropical-plantations",
+   "key": "meta_title",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "cane-phorus",
+   "key": "body_html",
+   "locale": "id",
+   "type": "product"
+  },
+  {
+   "handle": "52631960158518",
+   "key": "value",
+   "locale": "fil",
+   "type": "metafield"
+  },
+  {
+   "handle": "52674273673526",
+   "key": "value",
+   "locale": "fil",
+   "type": "metafield"
+  },
+  {
+   "handle": "52674273673526",
+   "key": "value",
+   "locale": "es",
+   "type": "metafield"
+  },
+  {
+   "handle": "52674273673526",
+   "key": "value",
+   "locale": "id",
+   "type": "metafield"
+  },
+  {
+   "handle": "52821954199862",
+   "key": "value",
+   "locale": "fil",
+   "type": "metafield"
+  },
+  {
+   "handle": "52821954199862",
+   "key": "value",
+   "locale": "es",
+   "type": "metafield"
+  },
+  {
+   "handle": "52821954199862",
+   "key": "value",
+   "locale": "id",
+   "type": "metafield"
+  },
+  {
+   "handle": "190532374102326",
+   "key": "value",
+   "locale": "fil",
+   "type": "metafield"
+  },
+  {
+   "handle": "190532374102326",
+   "key": "value",
+   "locale": "es",
+   "type": "metafield"
+  },
+  {
+   "handle": "190532374102326",
+   "key": "value",
+   "locale": "id",
+   "type": "metafield"
+  }
+ ],
+ "patch": "kz-028-article-data-pictures",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica-comparison",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "\"@type\":\"Article\","
+   ],
+   "n": 1,
+   "near": "\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Article\",\"@id\":\"https://www.kudzuseeds.com/pages/mucuna-bracteata-vs-pueraria-javanica-co",
+   "note": false,
+   "rule": "art-img-10-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica-comparison",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"@type\":\"Article\","
+   ],
+   "n": 1,
+   "near": "\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Article\",\"@id\":\"https://www.kudzuseeds.com/pages/mucuna-bracteata-vs-pueraria-javanica-co",
+   "note": false,
+   "rule": "art-img-10-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica-comparison",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"@type\":\"Article\","
+   ],
+   "n": 1,
+   "near": "\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Article\",\"@id\":\"https://www.kudzuseeds.com/es/pages/mucuna-bracteata-vs-pueraria-javanica",
+   "note": false,
+   "rule": "art-img-10-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica-comparison",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"@type\":\"Article\","
+   ],
+   "n": 1,
+   "near": "\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Article\",\"@id\":\"https://www.kudzuseeds.com/id/pages/mucuna-bracteata-vs-pueraria-javanica",
+   "note": false,
+   "rule": "art-img-10-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "control-cogon-grass-imperata-cover-crops",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "\"@type\":\"Article\","
+   ],
+   "n": 1,
+   "near": "\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Article\",\"@id\":\"https://www.kudzuseeds.com/pages/control-cogon-grass-imperata-cover-crops",
+   "note": false,
+   "rule": "art-img-04-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "control-cogon-grass-imperata-cover-crops",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"@type\":\"Article\","
+   ],
+   "n": 1,
+   "near": "\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Article\",\"@id\":\"https://www.kudzuseeds.com/fil/pages/control-cogon-grass-imperata-cover-c",
+   "note": false,
+   "rule": "art-img-04-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "control-cogon-grass-imperata-cover-crops",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"@type\":\"Article\","
+   ],
+   "n": 1,
+   "near": "\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Article\",\"@id\":\"https://www.kudzuseeds.com/es/pages/control-cogon-grass-imperata-cover-cr",
+   "note": false,
+   "rule": "art-img-04-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "control-cogon-grass-imperata-cover-crops",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"@type\":\"Article\","
+   ],
+   "n": 1,
+   "near": "\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Article\",\"@id\":\"https://www.kudzuseeds.com/id/pages/control-cogon-grass-imperata-cover-cr",
+   "note": false,
+   "rule": "art-img-04-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/pages/evidence-hub#article\", \"headline\": \"Ev",
+   "note": false,
+   "rule": "art-img-08-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/pages/evidence-hub#article\", \"headline\": \"Hu",
+   "note": false,
+   "rule": "art-img-08-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/es/pages/evidence-hub#article\", \"headline\": ",
+   "note": false,
+   "rule": "art-img-08-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/id/pages/evidence-hub#article\", \"headline\": ",
+   "note": false,
+   "rule": "art-img-08-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-mb-pj-cm-cp-cc",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/pages/cover-crop-comparison-mb-pj-cm-cp-cc#a",
+   "note": false,
+   "rule": "art-img-05-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-mb-pj-cm-cp-cc",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/fil/pages/cover-crop-comparison-mb-pj-cm-cp-",
+   "note": false,
+   "rule": "art-img-05-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-mb-pj-cm-cp-cc",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/es/pages/cover-crop-comparison-mb-pj-cm-cp-c",
+   "note": false,
+   "rule": "art-img-05-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-comparison-mb-pj-cm-cp-cc",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/id/pages/cover-crop-comparison-mb-pj-cm-cp-c",
+   "note": false,
+   "rule": "art-img-05-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/pages/pueraria-javanica-vs-mucuna-bracteata-",
+   "note": false,
+   "rule": "art-img-12-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/pages/pueraria-javanica-vs-mucuna-bracteata-",
+   "note": false,
+   "rule": "art-img-12-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/es/pages/pueraria-javanica-vs-mucuna-bractea",
+   "note": false,
+   "rule": "art-img-12-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-vs-mucuna-bracteata-comparison",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/id/pages/pueraria-javanica-vs-mucuna-bractea",
+   "note": false,
+   "rule": "art-img-12-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/pages/best-cover-crop-for-oil-palm#article\",",
+   "note": false,
+   "rule": "art-img-01-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-oil-palm",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/fil/pages/best-cover-crop-for-oil-palm#artic",
+   "note": false,
+   "rule": "art-img-01-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/es/pages/best-cover-crop-for-oil-palm#articl",
+   "note": false,
+   "rule": "art-img-01-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/id/pages/best-cover-crop-for-oil-palm#articl",
+   "note": false,
+   "rule": "art-img-01-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/pages/best-cover-crop-for-rubber#article\", \"",
+   "note": false,
+   "rule": "art-img-02-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/fil/pages/best-cover-crop-for-rubber#article",
+   "note": false,
+   "rule": "art-img-02-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/es/pages/best-cover-crop-for-rubber#article\"",
+   "note": false,
+   "rule": "art-img-02-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/id/pages/best-cover-crop-for-rubber#article\"",
+   "note": false,
+   "rule": "art-img-02-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/pages/cover-crops-erosion-control-tropical-p",
+   "note": false,
+   "rule": "art-img-07-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/pages/cover-crops-erosion-control-tropical-p",
+   "note": false,
+   "rule": "art-img-07-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/es/pages/cover-crops-erosion-control-tropica",
+   "note": false,
+   "rule": "art-img-07-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-erosion-control-tropical-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/id/pages/cover-crops-erosion-control-tropica",
+   "note": false,
+   "rule": "art-img-07-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "complete-guide-tropical-cover-crop-seeds",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/pages/complete-guide-tropical-cover-crop-see",
+   "note": false,
+   "rule": "art-img-03-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "complete-guide-tropical-cover-crop-seeds",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/fil/pages/complete-guide-tropical-cover-crop",
+   "note": false,
+   "rule": "art-img-03-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "complete-guide-tropical-cover-crop-seeds",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/es/pages/complete-guide-tropical-cover-crop-",
+   "note": false,
+   "rule": "art-img-03-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "complete-guide-tropical-cover-crop-seeds",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/id/pages/complete-guide-tropical-cover-crop-",
+   "note": false,
+   "rule": "art-img-03-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "plantation-buyer-cover-crop-seeds",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/pages/plantation-buyer-cover-crop-seeds#arti",
+   "note": false,
+   "rule": "art-img-11-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "plantation-buyer-cover-crop-seeds",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/pages/plantation-buyer-cover-crop-seeds#arti",
+   "note": false,
+   "rule": "art-img-11-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "plantation-buyer-cover-crop-seeds",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/es/pages/plantation-buyer-cover-crop-seeds#a",
+   "note": false,
+   "rule": "art-img-11-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "plantation-buyer-cover-crop-seeds",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/id/pages/plantation-buyer-cover-crop-seeds#a",
+   "note": false,
+   "rule": "art-img-11-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-enhancer-vs-fertilizer",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/pages/soil-enhancer-vs-fertilizer#article\", ",
+   "note": false,
+   "rule": "art-img-13-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-enhancer-vs-fertilizer",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "\"dateModified\": \"2026-10-10\""
+   ],
+   "n": 1,
+   "near": "bPage\", \"@id\": \"https://www.kudzuseeds.com/pages/soil-enhancer-vs-fertilizer\"}, \"dateModified\": \"2026-10-10\", \"inLanguage\": \"en\", \"author\": {\"@id\": \"https://www.kudzuseeds.com/#organizatio",
+   "note": false,
+   "rule": "art-date-soil-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-enhancer-vs-fertilizer",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/pages/soil-enhancer-vs-fertilizer#article\", ",
+   "note": false,
+   "rule": "art-img-13-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-enhancer-vs-fertilizer",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"dateModified\": \"2026-10-10\""
+   ],
+   "n": 1,
+   "near": "e\", \"@id\": \"https://www.kudzuseeds.com/fil/pages/soil-enhancer-vs-fertilizer\"}, \"dateModified\": \"2026-10-10\", \"inLanguage\": \"fil\", \"author\": {\"@id\": \"https://www.kudzuseeds.com/#organizati",
+   "note": false,
+   "rule": "art-date-soil-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-enhancer-vs-fertilizer",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/es/pages/soil-enhancer-vs-fertilizer#article",
+   "note": false,
+   "rule": "art-img-13-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-enhancer-vs-fertilizer",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"dateModified\": \"2026-10-10\""
+   ],
+   "n": 1,
+   "near": "ge\", \"@id\": \"https://www.kudzuseeds.com/es/pages/soil-enhancer-vs-fertilizer\"}, \"dateModified\": \"2026-10-10\", \"inLanguage\": \"es\", \"author\": {\"@id\": \"https://www.kudzuseeds.com/#organizatio",
+   "note": false,
+   "rule": "art-date-soil-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-enhancer-vs-fertilizer",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/id/pages/soil-enhancer-vs-fertilizer#article",
+   "note": false,
+   "rule": "art-img-13-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-enhancer-vs-fertilizer",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"dateModified\": \"2026-10-10\""
+   ],
+   "n": 1,
+   "near": "ge\", \"@id\": \"https://www.kudzuseeds.com/id/pages/soil-enhancer-vs-fertilizer\"}, \"dateModified\": \"2026-10-10\", \"inLanguage\": \"id\", \"author\": {\"@id\": \"https://www.kudzuseeds.com/#organizatio",
+   "note": false,
+   "rule": "art-date-soil-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-vs-compost-humic",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/pages/soilboost-ea-vs-compost-humic#article\"",
+   "note": false,
+   "rule": "art-img-15-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-vs-compost-humic",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "\"dateModified\": \"2026-10-10\""
+   ],
+   "n": 1,
+   "near": "age\", \"@id\": \"https://www.kudzuseeds.com/pages/soilboost-ea-vs-compost-humic\"}, \"dateModified\": \"2026-10-10\", \"inLanguage\": \"en\", \"author\": {\"@id\": \"https://www.kudzuseeds.com/#organizatio",
+   "note": false,
+   "rule": "art-date-soilboost-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-vs-compost-humic",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/pages/soilboost-ea-vs-compost-humic#article\"",
+   "note": false,
+   "rule": "art-img-15-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-vs-compost-humic",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"dateModified\": \"2026-10-10\""
+   ],
+   "n": 1,
+   "near": ", \"@id\": \"https://www.kudzuseeds.com/fil/pages/soilboost-ea-vs-compost-humic\"}, \"dateModified\": \"2026-10-10\", \"inLanguage\": \"fil\", \"author\": {\"@id\": \"https://www.kudzuseeds.com/#organizati",
+   "note": false,
+   "rule": "art-date-soilboost-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-vs-compost-humic",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/es/pages/soilboost-ea-vs-compost-humic#artic",
+   "note": false,
+   "rule": "art-img-15-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-vs-compost-humic",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"dateModified\": \"2026-10-10\""
+   ],
+   "n": 1,
+   "near": "\", \"@id\": \"https://www.kudzuseeds.com/es/pages/soilboost-ea-vs-compost-humic\"}, \"dateModified\": \"2026-10-10\", \"inLanguage\": \"es\", \"author\": {\"@id\": \"https://www.kudzuseeds.com/#organizatio",
+   "note": false,
+   "rule": "art-date-soilboost-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-vs-compost-humic",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "ript type=\"application/ld+json\">\n{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Article\", \"@id\": \"https://www.kudzuseeds.com/id/pages/soilboost-ea-vs-compost-humic#artic",
+   "note": false,
+   "rule": "art-img-15-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-vs-compost-humic",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"dateModified\": \"2026-10-10\""
+   ],
+   "n": 1,
+   "near": "\", \"@id\": \"https://www.kudzuseeds.com/id/pages/soilboost-ea-vs-compost-humic\"}, \"dateModified\": \"2026-10-10\", \"inLanguage\": \"id\", \"author\": {\"@id\": \"https://www.kudzuseeds.com/#organizatio",
+   "note": false,
+   "rule": "art-date-soilboost-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeding-rates-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "e will confirm the exact rate and seed quantity.\"\n     }\n    }\n   ]\n  },\n  {\n   \"@type\": \"Article\",\n   \"@id\": \"https://www.kudzuseeds.com/pages/cover-crop-seeding-rates-philippine",
+   "note": false,
+   "rule": "art-img-06-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeding-rates-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "rmahin namin ang eksaktong rate at dami ng buto.\"\n     }\n    }\n   ]\n  },\n  {\n   \"@type\": \"Article\",\n   \"@id\": \"https://www.kudzuseeds.com/fil/pages/cover-crop-seeding-rates-philip",
+   "note": false,
+   "rule": "art-img-06-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeding-rates-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "aremos la dosis exacta y la cantidad de semilla.\"\n     }\n    }\n   ]\n  },\n  {\n   \"@type\": \"Article\",\n   \"@id\": \"https://www.kudzuseeds.com/es/pages/cover-crop-seeding-rates-philipp",
+   "note": false,
+   "rule": "art-img-06-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeding-rates-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"@type\": \"Article\","
+   ],
+   "n": 1,
+   "near": "mengonfirmasi dosis dan jumlah benih yang tepat.\"\n     }\n    }\n   ]\n  },\n  {\n   \"@type\": \"Article\",\n   \"@id\": \"https://www.kudzuseeds.com/id/pages/cover-crop-seeding-rates-philipp",
+   "note": false,
+   "rule": "art-img-06-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "\"@type\":\"Article\","
+   ],
+   "n": 1,
+   "near": "<script type=\"application/ld+json\">\n{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Article\",\"@id\":\"https://www.kudzuseeds.com/pages/leonardite-humic-acid-soil-conditioner#a",
+   "note": false,
+   "rule": "art-img-09-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "\"dateModified\":\"2026-10-10\""
+   ],
+   "n": 1,
+   "near": "is derived from Leonardite, what is in it, and how it works.\",\"inLanguage\":\"en\",\"dateModified\":\"2026-10-10\",\"author\":{\"@id\":\"https://www.kudzuseeds.com/#organization\"},\"publisher\":{\"@id\":",
+   "note": false,
+   "rule": "art-date-leonardite-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "\"@type\":\"Product\","
+   ],
+   "n": 1,
+   "near": "\":\"2881\",\"pageEnd\":\"2891\",\"url\":\"https://doi.org/10.1007/s11368-018-1916-4\"}]},{\"@type\":\"Product\",\"@id\":\"https://www.kudzuseeds.com/products/soilboost-ea#product\",\"name\":\"SoilBoo",
+   "note": false,
+   "rule": "prod-img-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"@type\":\"Article\","
+   ],
+   "n": 1,
+   "near": "<script type=\"application/ld+json\">\n{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Article\",\"@id\":\"https://www.kudzuseeds.com/fil/pages/leonardite-humic-acid-soil-condition",
+   "note": false,
+   "rule": "art-img-09-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"dateModified\":\"2026-10-10\""
+   ],
+   "n": 1,
+   "near": "conditioner, ano ang nilalaman nito, at paano ito gumagana.\",\"inLanguage\":\"fil\",\"dateModified\":\"2026-10-10\",\"author\":{\"@id\":\"https://www.kudzuseeds.com/#organization\"},\"publisher\":{\"@id\":",
+   "note": false,
+   "rule": "art-date-leonardite-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"@type\":\"Product\","
+   ],
+   "n": 1,
+   "near": "\":\"2881\",\"pageEnd\":\"2891\",\"url\":\"https://doi.org/10.1007/s11368-018-1916-4\"}]},{\"@type\":\"Product\",\"@id\":\"https://www.kudzuseeds.com/products/soilboost-ea#product\",\"name\":\"SoilBoo",
+   "note": false,
+   "rule": "prod-img-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"@type\":\"Article\","
+   ],
+   "n": 1,
+   "near": "<script type=\"application/ld+json\">\n{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Article\",\"@id\":\"https://www.kudzuseeds.com/es/pages/leonardite-humic-acid-soil-conditione",
+   "note": false,
+   "rule": "art-img-09-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"dateModified\":\"2026-10-10\""
+   ],
+   "n": 1,
+   "near": "o, se deriva de la leonardita, qué contiene y cómo funciona.\",\"inLanguage\":\"es\",\"dateModified\":\"2026-10-10\",\"author\":{\"@id\":\"https://www.kudzuseeds.com/#organization\"},\"publisher\":{\"@id\":",
+   "note": false,
+   "rule": "art-date-leonardite-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"@type\":\"Product\","
+   ],
+   "n": 1,
+   "near": "\":\"2881\",\"pageEnd\":\"2891\",\"url\":\"https://doi.org/10.1007/s11368-018-1916-4\"}]},{\"@type\":\"Product\",\"@id\":\"https://www.kudzuseeds.com/products/soilboost-ea#product\",\"name\":\"SoilBoo",
+   "note": false,
+   "rule": "prod-img-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"@type\":\"Article\","
+   ],
+   "n": 1,
+   "near": "<script type=\"application/ld+json\">\n{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Article\",\"@id\":\"https://www.kudzuseeds.com/id/pages/leonardite-humic-acid-soil-conditione",
+   "note": false,
+   "rule": "art-img-09-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"dateModified\":\"2026-10-10\""
+   ],
+   "n": 1,
+   "near": "berasal dari leonardit, apa kandungannya, dan cara kerjanya.\",\"inLanguage\":\"id\",\"dateModified\":\"2026-10-10\",\"author\":{\"@id\":\"https://www.kudzuseeds.com/#organization\"},\"publisher\":{\"@id\":",
+   "note": false,
+   "rule": "art-date-leonardite-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"@type\":\"Product\","
+   ],
+   "n": 1,
+   "near": "\":\"2881\",\"pageEnd\":\"2891\",\"url\":\"https://doi.org/10.1007/s11368-018-1916-4\"}]},{\"@type\":\"Product\",\"@id\":\"https://www.kudzuseeds.com/products/soilboost-ea#product\",\"name\":\"SoilBoo",
+   "note": false,
+   "rule": "prod-img-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-evidence",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "\"@type\":\"Article\","
+   ],
+   "n": 1,
+   "near": ">\n\n</div>\n\n<script type=\"application/ld+json\">\n{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"SoilBoost EA: What the Field Trial and Research Actually Show\",\"desc",
+   "note": false,
+   "rule": "art-img-14-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-evidence",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"@type\":\"Article\","
+   ],
+   "n": 1,
+   "near": ">\n\n</div>\n\n<script type=\"application/ld+json\">\n{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"SoilBoost EA: Ano Talaga ang Ipinapakita ng Field Trial at ng Panana",
+   "note": false,
+   "rule": "art-img-14-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-evidence",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"@type\":\"Article\","
+   ],
+   "n": 1,
+   "near": ">\n\n</div>\n\n<script type=\"application/ld+json\">\n{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"SoilBoost EA: lo que realmente muestran el ensayo de campo y la inve",
+   "note": false,
+   "rule": "art-img-14-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-evidence",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"@type\":\"Article\","
+   ],
+   "n": 1,
+   "near": ">\n\n</div>\n\n<script type=\"application/ld+json\">\n{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"headline\":\"SoilBoost EA: apa yang sebenarnya ditunjukkan uji lapangan dan penel",
+   "note": false,
+   "rule": "art-img-14-id",
+   "type": "page"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "kudzu",
+ "tally": {
+  "art-date-leonardite-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-date-leonardite-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-date-leonardite-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-date-leonardite-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-date-soil-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-date-soil-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-date-soil-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-date-soil-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-date-soilboost-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-date-soilboost-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-date-soilboost-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-date-soilboost-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-01-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-01-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-01-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-01-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-02-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-02-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-02-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-02-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-03-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-03-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-03-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-03-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-04-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-04-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-04-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-04-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-05-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-05-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-05-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-05-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-06-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-06-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-06-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-06-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-07-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-07-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-07-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-07-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-08-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-08-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-08-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-08-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-09-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-09-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-09-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-09-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-10-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-10-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-10-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-10-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-11-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-11-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-11-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-11-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-12-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-12-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-12-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-12-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-13-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-13-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-13-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-13-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-14-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-14-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-14-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-14-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-15-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-15-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-15-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "art-img-15-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "prod-img-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "prod-img-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "prod-img-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "prod-img-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
