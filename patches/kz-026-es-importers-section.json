@@ -1,0 +1,23 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "es"
+ ],
+ "status": "23 Dec 2026 (brought-forward plan, Latin America lane: 'Spanish page for importers and seed firms', claude/Hostile_Audit_Tropics_Full_2026-12-20.md, finding 8 and Part 5). Dry run first; apply only on Shaharil's yes. A separate importer page would compete with /es/pages/cover-crop-seeds-export, which already holds species, rates, terms and documents and took over the Latin America page on 26 Nov 2026 (redirect). So the Spanish export page gains ONE section, 'Para importadores y empresas semilleras', placed just before the closing request block. Every statement is already approved: past shipments to Ecuador and Peru (sentence copied from the live /es/pages/tropical-kudzu-seed; Shaharil, 16 Dec 2026); own shipping agents and papers confirmed with each quotation (order box wording of KS v70; Shaharil, 20 Dec 2026); no scarifying by the buyer (live sentence; Shaharil, 16 Dec 2026); packing depends on quantity and on how the buyer wants it packed (Shaharil, 12 Dec 2026); distributor enquiries welcome (sentence from the live Spanish supplier page). ICA, SENASA and Agrocalidad are named only as the plant health authorities of Colombia, Peru and Ecuador (IPPC country pages, read 23 Dec 2026); no import rule is stated. No figure, no price, no customs code. English, Filipino and Indonesian are not touched. Expected: 1 rule row, 1 match, 1 field of 1 record (page cover-crop-seeds-export, locale es, body_html). The section carries data-ks-placement=\"export-importers\" and its one link data-ks-cta, so assets/ks-links.js reports a click as ks_cta_click with that placement (no Tag Manager change).",
+ "rules": [
+  {
+   "id": "k26s",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "<div class=\"ks-cta\">\\s*<h2>Solicitar cotización de exportación</h2>",
+   "put": "<div class=\"ks-section\" data-ks-placement=\"export-importers\">\n<h2>Para importadores y empresas semilleras</h2>\n<p class=\"ks-lede\">Si su empresa importa semilla para revenderla o distribuirla en su país, esta sección es para usted. Cotizamos por especie, cantidad y puerto de destino.</p>\n<ul class=\"ks-list\">\n<li>\n<strong>Envíos anteriores:</strong> junto con nuestra empresa hermana, Chemiseed, hemos enviado pedidos pequeños a Ecuador, y pedidos pequeños y a granel a Perú.</li>\n<li>\n<strong>Documentos de su país:</strong> enviamos a través de nuestros propios agentes de carga y confirmamos con cada cotización los documentos que exige su país. Indíquenos lo que le pide su autoridad fitosanitaria, por ejemplo el ICA en Colombia, el SENASA en Perú o Agrocalidad en Ecuador.</li>\n<li>\n<strong>Escarificación:</strong> no hace falta escarificar la semilla que suministramos.</li>\n<li>\n<strong>Embalaje:</strong> depende de la cantidad y de cómo lo necesite su empresa, y se confirma en la cotización. Si la semilla es para reventa, indíquelo en su solicitud.</li>\n<li>\n<strong>Distribución:</strong> recibimos con gusto consultas de distribuidores y revendedores agrícolas. <a href=\"/es/pages/distributor-application\" data-ks-cta data-ks-target=\"distributor-application\">Envíe su solicitud de distribuidor</a>.</li>\n</ul>\n</div>\n<div class=\"ks-cta\">\n<h2>Solicitar cotización de exportación</h2>"
+  }
+ ]
+}

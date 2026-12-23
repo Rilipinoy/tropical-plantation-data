@@ -1,0 +1,71 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "id"
+ ],
+ "status": "23 Dec 2026 (brought-forward plan, Indonesia lane on Kudzu; Shaharil 23 Dec 02:11 MYT: 'let's bring forward all the tabled plans from next year to now'). Dry run first; apply only on his yes. Indonesian coconet product page only (product handle coconet, locale id): the page ranks for nothing on 'cocomesh', the word Indonesian buyers use (about 1,300 searches a month against 50 for 'jaring sabut kelapa', Semrush Indonesia, audit record of 20 Dec 2026, claude/Hostile_Audit_Tropics_Full_2026-12-20.md), and the word stood only in the search title. k25t: page heading (product title translation) gains 'cocomesh', matching the search title approved 20 Dec. k25p: first sentence of the description names cocomesh. k25q and k25j: one new question, 'Apakah coconet sama dengan cocomesh?', in the visible questions and in the FAQ data beside them (same words in both). k25m: search description names cocomesh and stays under 160 characters (154). No figure is added; the answer's grade wording (weight per square metre and mesh opening) is the page's own. English, Filipino and Spanish are not touched. Expected: 5 rule rows, one match each, 3 fields of 1 record (title, body_html, meta_description).",
+ "rules": [
+  {
+   "id": "k25t",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "coconet"
+   ],
+   "find": "^Coconet \\(jaring sabut kelapa\\) untuk perlindungan lereng$",
+   "put": "Coconet (cocomesh, jaring sabut kelapa) untuk perlindungan lereng"
+  },
+  {
+   "id": "k25p",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "coconet"
+   ],
+   "find": "Coconet adalah jaring anyaman dari serat sabut kelapa \\(coir\\) yang dihamparkan",
+   "put": "Coconet, yang di Indonesia juga disebut cocomesh atau jaring sabut kelapa, adalah jaring anyaman dari serat sabut kelapa (coir) yang dihamparkan"
+  },
+  {
+   "id": "k25q",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "coconet"
+   ],
+   "find": "<h3>Apakah\\ coconet\\ sama\\ dengan\\ selimut\\ pengendali\\ erosi\\?</h3>",
+   "put": "<h3>Apakah coconet sama dengan cocomesh?</h3>\n<p>Ya. Cocomesh adalah sebutan yang umum di Indonesia untuk jaring sabut kelapa, dan coconet adalah nama yang kami pakai untuk produk yang sama: jaring anyaman terbuka dari benang sabut kelapa untuk melindungi lereng sampai vegetasi tumbuh. Jaring yang satu berbeda dari yang lain pada kelasnya, yaitu berat per meter persegi dan bukaan jaring. Kirimkan kelas atau spesifikasi cocomesh yang diminta proyek Anda, dan kami akan mengonfirmasi kelas yang kami pasok sebelum Anda memesan.</p>\n<h3>Apakah coconet sama dengan selimut pengendali erosi?</h3>"
+  },
+  {
+   "id": "k25j",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "coconet"
+   ],
+   "find": "\\{\"@type\": \"Question\", \"name\": \"Apakah\\ coconet\\ sama\\ dengan\\ selimut\\ pengendali\\ erosi\\?\"",
+   "put": "{\"@type\": \"Question\", \"name\": \"Apakah coconet sama dengan cocomesh?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Ya. Cocomesh adalah sebutan yang umum di Indonesia untuk jaring sabut kelapa, dan coconet adalah nama yang kami pakai untuk produk yang sama: jaring anyaman terbuka dari benang sabut kelapa untuk melindungi lereng sampai vegetasi tumbuh. Jaring yang satu berbeda dari yang lain pada kelasnya, yaitu berat per meter persegi dan bukaan jaring. Kirimkan kelas atau spesifikasi cocomesh yang diminta proyek Anda, dan kami akan mengonfirmasi kelas yang kami pasok sebelum Anda memesan.\"}}, {\"@type\": \"Question\", \"name\": \"Apakah coconet sama dengan selimut pengendali erosi?\""
+  },
+  {
+   "id": "k25m",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "coconet"
+   ],
+   "find": "^Coconet, jaring sabut gulungan 1 m x 50 m untuk lereng dan tebing sungai, dengan benih penutup tanah\\. Dipasok di Filipina dan untuk ekspor\\. Minta penawaran\\.$",
+   "put": "Coconet (cocomesh): jaring sabut kelapa 1 m x 50 m untuk lereng dan tebing sungai, dengan benih penutup tanah. Untuk Filipina dan ekspor. Minta penawaran."
+  }
+ ]
+}
