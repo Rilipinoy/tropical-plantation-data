@@ -1,0 +1,2227 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "outdated": [
+  {
+   "handle": "cover-crop-seeds-southeast-asia",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-southeast-asia",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-latin-america",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-latin-america",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-south-asia-india",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-africa",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "meta_description",
+   "locale": "fil",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "meta_description",
+   "locale": "es",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "fil",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "es",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "the-science-behind-soil-health-a-beginners-guide",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "from-crop-loss-to-crop-boss-conquering-acidic-soil-challenges",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "how-humic-acid-works-in-agriculture",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "from-bare-to-bountiful-cover-crops-for-healthy-soil",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "the-role-of-leguminous-plants-in-soil-fertility",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "benih-cover-crop-reklamasi-tambang-indonesia",
+   "key": "summary_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "title",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "summary_html",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_title",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_description",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "title",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "summary_html",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_title",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_description",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "title",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "summary_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_title",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "calopogonium-caeruleum-shaded-ph-plantations",
+   "key": "summary_html",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "calopogonium-caeruleum-shaded-ph-plantations",
+   "key": "summary_html",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "calopogonium-caeruleum-shaded-ph-plantations",
+   "key": "summary_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "pueraria-javanica-not-invasive-kudzu",
+   "key": "body_html",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "pueraria-javanica-not-invasive-kudzu",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "meta_description",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "summary_html",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "meta_description",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "summary_html",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "summary_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "pueraria-philippine-rubber-interrows",
+   "key": "body_html",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "pueraria-philippine-rubber-interrows",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "title",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "summary_html",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_title",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_description",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "title",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "summary_html",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_title",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_description",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "title",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "summary_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_title",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "humic-acid-soil-conditioner-evidence-tropical-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "humic-acid-soil-conditioner-evidence-tropical-plantations",
+   "key": "meta_title",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "cane-phorus",
+   "key": "body_html",
+   "locale": "id",
+   "type": "product"
+  },
+  {
+   "handle": "52631960158518",
+   "key": "value",
+   "locale": "fil",
+   "type": "metafield"
+  },
+  {
+   "handle": "52674273673526",
+   "key": "value",
+   "locale": "fil",
+   "type": "metafield"
+  },
+  {
+   "handle": "52674273673526",
+   "key": "value",
+   "locale": "es",
+   "type": "metafield"
+  },
+  {
+   "handle": "52674273673526",
+   "key": "value",
+   "locale": "id",
+   "type": "metafield"
+  },
+  {
+   "handle": "52821954199862",
+   "key": "value",
+   "locale": "fil",
+   "type": "metafield"
+  },
+  {
+   "handle": "52821954199862",
+   "key": "value",
+   "locale": "es",
+   "type": "metafield"
+  },
+  {
+   "handle": "52821954199862",
+   "key": "value",
+   "locale": "id",
+   "type": "metafield"
+  },
+  {
+   "handle": "190532374102326",
+   "key": "value",
+   "locale": "fil",
+   "type": "metafield"
+  },
+  {
+   "handle": "190532374102326",
+   "key": "value",
+   "locale": "es",
+   "type": "metafield"
+  },
+  {
+   "handle": "190532374102326",
+   "key": "value",
+   "locale": "id",
+   "type": "metafield"
+  }
+ ],
+ "patch": "kz-027-audit-text-fixes",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Free planning tools"
+   ],
+   "n": 1,
+   "near": "re our <a href=\"/pages/knowledge-hub\">knowledge hub</a>.</p>\n</div>\n  <div>\n<h3>Free planning tools</h3>\n<p>Estimate nitrogen, erosion control and application rates with our free ",
+   "note": false,
+   "rule": "free-en-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Libreng kagamitan sa pagpaplano"
+   ],
+   "n": 1,
+   "near": "ng <a href=\"/fil/pages/knowledge-hub\">knowledge hub</a>.</p>\n</div>\n  <div>\n<h3>Libreng kagamitan sa pagpaplano</h3>\n<p>Tantyahin ang nitrogen, ang pagkontrol sa pagguho at ang mga applicatio",
+   "note": false,
+   "rule": "free-fil-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Herramientas de planificación gratuitas"
+   ],
+   "n": 1,
+   "near": "ef=\"/es/pages/knowledge-hub\">centro de conocimiento</a>.</p>\n</div>\n  <div>\n<h3>Herramientas de planificación gratuitas</h3>\n<p>Estime el nitrógeno, el control de la erosión y las dosis de aplicación",
+   "note": false,
+   "rule": "free-es-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Alat perencanaan gratis"
+   ],
+   "n": 1,
+   "near": "ef=\"/id/pages/knowledge-hub\">pusat pengetahuan</a> kami.</p>\n</div>\n  <div>\n<h3>Alat perencanaan gratis</h3>\n<p>Perkirakan nitrogen, pengendalian erosi, dan dosis aplikasi dengan <a h",
+   "note": false,
+   "rule": "free-id-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "tools",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Free planning tools from Kudzu Seeds Trading"
+   ],
+   "n": 1,
+   "near": "or:var(--g);font-weight:700;}\n</style>\n<div class=\"cht\">\n  <p class=\"cht-intro\">Free planning tools from Kudzu Seeds Trading for tropical plantations. Estimate the nitrogen a legume cover crop may contrib",
+   "note": false,
+   "rule": "free-en-10",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "tools",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "This is a free set of planning tools"
+   ],
+   "n": 1,
+   "near": "y a{color:#1b4332}\n  </style>\n\n  <h2>Plantation calculators and tools</h2>\n  <p>This is a free set of planning tools for Philippine plantation managers and agronomists working with tropical cover ",
+   "note": false,
+   "rule": "free-en-11",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "tools",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Libreng tool sa pagpaplano mula sa Kudzu Seeds Trading"
+   ],
+   "n": 1,
+   "near": "r:var(--g);font-weight:700;}\n</style>\n<div class=\"cht\">\n\n  <p class=\"cht-intro\">Libreng tool sa pagpaplano mula sa Kudzu Seeds Trading para sa mga tropikal na plantasyon. Tantiyahin ang nitrogen na maaaring iambag ",
+   "note": false,
+   "rule": "free-fil-10",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "tools",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Ito ay isang libreng set ng mga tool"
+   ],
+   "n": 1,
+   "near": "#1b4332}\n  </style>\n\n  <h2>Mga calculator at tool para sa plantasyon</h2>\n\n  <p>Ito ay isang libreng set ng mga tool sa pagpaplano para sa mga tagapamahala ng plantasyon at agronomist ng Pilipinas",
+   "note": false,
+   "rule": "free-fil-11",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "tools",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Herramientas gratuitas de planificación de Kudzu Seeds Trading"
+   ],
+   "n": 1,
+   "near": "or:var(--g);font-weight:700;}\n</style>\n<div class=\"cht\">\n  <p class=\"cht-intro\">Herramientas gratuitas de planificación de Kudzu Seeds Trading para plantaciones tropicales. Estime el nitrógeno que puede aportar una legumin",
+   "note": false,
+   "rule": "free-es-9",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "tools",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Este es un conjunto gratuito de herramientas"
+   ],
+   "n": 1,
+   "near": "4332}\n  </style>\n\n  <h2>Calculadoras y herramientas para plantaciones</h2>\n  <p>Este es un conjunto gratuito de herramientas de planificación para administradores de plantaciones y agrónomos de Filipinas ",
+   "note": false,
+   "rule": "free-es-10",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "tools",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Alat perencanaan gratis dari Kudzu Seeds Trading untuk perkebunan tropis"
+   ],
+   "n": 1,
+   "near": "or:var(--g);font-weight:700;}\n</style>\n<div class=\"cht\">\n  <p class=\"cht-intro\">Alat perencanaan gratis dari Kudzu Seeds Trading untuk perkebunan tropis. Perkirakan nitrogen yang dapat disumbangkan kacangan penutup tanah, modelkan e",
+   "note": false,
+   "rule": "free-id-10",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "tools",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "seperangkat alat perencanaan gratis bagi"
+   ],
+   "n": 1,
+   "near": ":#1b4332}\n  </style>\n\n  <h2>Kalkulator dan alat perkebunan</h2>\n  <p>Ini adalah seperangkat alat perencanaan gratis bagi manajer perkebunan dan agronom di Filipina yang bekerja dengan tanaman penutup ",
+   "note": false,
+   "rule": "free-id-11",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    ">Word of Mouth / Referral</option>"
+   ],
+   "n": 1,
+   "near": "ue=\"Social Media\">Social Media</option>\n<option value=\"Word of Mouth / Referral\">Word of Mouth / Referral</option>\n<option value=\"Industry Event / Trade Show\">Kaganapan sa Industriya / Trade Sho",
+   "note": false,
+   "rule": "wom-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "sample-request",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    ">Word of Mouth / Referral</option>"
+   ],
+   "n": 1,
+   "near": "ue=\"Social Media\">Social Media</option>\n<option value=\"Word of Mouth / Referral\">Word of Mouth / Referral</option>\n<option value=\"Industry Event / Trade Show\">Kaganapan sa Industriya / Trade Sho",
+   "note": false,
+   "rule": "wom-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "meta_description",
+   "locale": "fil",
+   "matched": [
+    "Pinakamahusay na cover crop sa goma ayon sa yugto ng canopy: PJ sa bukas na batang goma (h"
+   ],
+   "n": 1,
+   "near": "Pinakamahusay na cover crop sa goma ayon sa yugto ng canopy: PJ sa bukas na batang goma (humigit-kumulang 250 kg N/ha/taon sa isang trial), CP at CC sa bahagya hanggang mabigat na lilim.",
+   "note": false,
+   "rule": "rubber-desc-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "meta_description",
+   "locale": "es",
+   "matched": [
+    "Mejor cultivo de cobertura para caucho por etapa del dosel: PJ en caucho inmaduro abierto "
+   ],
+   "n": 1,
+   "near": "Mejor cultivo de cobertura para caucho por etapa del dosel: PJ en caucho inmaduro abierto (aproximadamente 250 kg N/ha/año en un ensayo), CP y CC bajo sombra parcial a intensa.",
+   "note": false,
+   "rule": "rubber-desc-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-for-rubber",
+   "key": "meta_description",
+   "locale": "id",
+   "matched": [
+    "Tanaman penutup tanah terbaik untuk karet per tahap tajuk: PJ untuk karet muda terbuka (se"
+   ],
+   "n": 1,
+   "near": "Tanaman penutup tanah terbaik untuk karet per tahap tajuk: PJ untuk karet muda terbuka (sekitar 250 kg N/ha/tahun dalam satu uji), CP dan CC di naungan sebagian hingga berat.",
+   "note": false,
+   "rule": "rubber-desc-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "complete-guide-tropical-cover-crop-seeds",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Plan it with our free tools:"
+   ],
+   "n": 1,
+   "near": "usiness day (Philippine time).</p>\n<p style=\"margin-top:12px;font-size:0.95em;\">Plan it with our free tools: <a href=\"/pages/nitrogen-fixation-calculator\">Nitrogen Fixation Calculator</a> ",
+   "note": false,
+   "rule": "free-en-5",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "complete-guide-tropical-cover-crop-seeds",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "gamit ang aming mga libreng tool:"
+   ],
+   "n": 1,
+   "near": "as sa Pilipinas).</p>\n<p style=\"margin-top:12px;font-size:0.95em;\">Planuhin ito gamit ang aming mga libreng tool: <a href=\"/fil/pages/nitrogen-fixation-calculator\">Nitrogen Fixation Calculator<",
+   "note": false,
+   "rule": "free-fil-5",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "complete-guide-tropical-cover-crop-seeds",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Planifique con nuestras herramientas gratuitas:"
+   ],
+   "n": 1,
+   "near": "día hábil (hora de Filipinas).</p>\n<p style=\"margin-top:12px;font-size:0.95em;\">Planifique con nuestras herramientas gratuitas: <a href=\"/es/pages/nitrogen-fixation-calculator\">Calculadora de fijación de nit",
+   "note": false,
+   "rule": "free-es-5",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "complete-guide-tropical-cover-crop-seeds",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rencanakan dengan alat gratis kami:"
+   ],
+   "n": 1,
+   "near": "u hari kerja (waktu Filipina).</p>\n<p style=\"margin-top:12px;font-size:0.95em;\">Rencanakan dengan alat gratis kami: <a href=\"/id/pages/nitrogen-fixation-calculator\">Kalkulator penambatan nitrogen",
+   "note": false,
+   "rule": "free-id-5",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "This free calculator covers"
+   ],
+   "n": 1,
+   "near": "r plantation each year, in kg N, from the annual nitrogen figure you plan with. This free calculator covers Mucuna bracteata, Pueraria, Calopogonium, and Centrosema for oil palm, rubber, ",
+   "note": false,
+   "rule": "free-en-7",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Sakop ng libreng calculator na ito"
+   ],
+   "n": 1,
+   "near": "aon, sa kg N, mula sa taunang bilang ng nitrogen na ginagamit mo sa pagpaplano. Sakop ng libreng calculator na ito ang Mucuna bracteata, Pueraria, Calopogonium, at Centrosema para sa oil palm, g",
+   "note": false,
+   "rule": "free-fil-7",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Esta calculadora gratuita abarca"
+   ],
+   "n": 1,
+   "near": "o, en kg N, a partir de la cifra anual de nitrógeno con la que usted planifica. Esta calculadora gratuita abarca Mucuna bracteata, Pueraria, Calopogonium y Centrosema para palma de aceite, cau",
+   "note": false,
+   "rule": "free-es-7",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-fixation-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kalkulator gratis ini mencakup"
+   ],
+   "n": 1,
+   "near": "m kg N, berdasarkan angka nitrogen tahunan yang Anda gunakan dalam perencanaan. Kalkulator gratis ini mencakup Mucuna bracteata, Pueraria, Calopogonium, dan Centrosema untuk kelapa sawit, ka",
+   "note": false,
+   "rule": "free-id-7",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "This free tool ranks"
+   ],
+   "n": 1,
+   "near": "olor:#1b4332}\n  </style>\n\n  <h2>About the climate suitability checker</h2>\n  <p>This free tool ranks the main tropical cover crops for your plantation by Philippine region and elev",
+   "note": false,
+   "rule": "free-en-4",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Niraranggo ng libreng tool na ito"
+   ],
+   "n": 1,
+   "near": "lor:#1b4332}\n  </style>\n\n  <h2>Tungkol sa climate suitability checker</h2>\n  <p>Niraranggo ng libreng tool na ito ang mga pangunahing tropical cover crop para sa iyong plantasyon ayon sa rehiyo",
+   "note": false,
+   "rule": "free-fil-4",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Esta herramienta gratuita clasifica"
+   ],
+   "n": 1,
+   "near": "1b4332}\n  </style>\n\n  <h2>Acerca del verificador de aptitud climática</h2>\n  <p>Esta herramienta gratuita clasifica los principales cultivos de cobertura tropicales para su plantación según la re",
+   "note": false,
+   "rule": "free-es-4",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "climate-suitability-checker",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Alat gratis ini memeringkatkan"
+   ],
+   "n": 1,
+   "near": "a{color:#1b4332}\n  </style>\n\n  <h2>Tentang pemeriksa kesesuaian iklim</h2>\n  <p>Alat gratis ini memeringkatkan tanaman penutup tanah tropis utama untuk perkebunan Anda menurut wilayah Filipi",
+   "note": false,
+   "rule": "free-id-4",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "unit-converter",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "This free converter handles"
+   ],
+   "n": 1,
+   "near": "olor:#1b4332}\n  </style>\n\n  <h2>About the agricultural unit converter</h2>\n  <p>This free converter handles the units plantation managers use every day: area in hectares and acres, seedin",
+   "note": false,
+   "rule": "free-en-12",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "unit-converter",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Ang libreng converter na ito"
+   ],
+   "n": 1,
+   "near": "332}\n  </style>\n  <h2>Tungkol sa converter ng yunit pang-agrikultura</h2>\n\n  <p>Ang libreng converter na ito ay humahawak sa mga yunit na ginagamit ng mga tagapamahala ng plantasyon araw-a",
+   "note": false,
+   "rule": "free-fil-12",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "unit-converter",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Este conversor gratuito maneja"
+   ],
+   "n": 1,
+   "near": "#1b4332}\n  </style>\n\n  <h2>Acerca del conversor de unidades agrícolas</h2>\n  <p>Este conversor gratuito maneja las unidades que los administradores de plantaciones usan a diario: área en hec",
+   "note": false,
+   "rule": "free-es-11",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "unit-converter",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Konverter gratis ini menangani"
+   ],
+   "n": 1,
+   "near": "a{color:#1b4332}\n  </style>\n\n  <h2>Tentang konverter satuan pertanian</h2>\n  <p>Konverter gratis ini menangani satuan yang digunakan pengelola perkebunan setiap hari: luas dalam hektare dan ",
+   "note": false,
+   "rule": "free-id-12",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "knowledge-hub",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "and free planning tools."
+   ],
+   "n": 1,
+   "near": "-case pages, soil-solution explainers, the evidence behind our recommendations, and free planning tools. Everything is grounded in published tropical agronomy and our field experience,",
+   "note": false,
+   "rule": "free-en-6",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "knowledge-hub",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "at mga libreng tool sa pagpaplano"
+   ],
+   "n": 1,
+   "near": "g tungkol sa soil solutions, ang ebidensya sa likod ng aming mga rekomendasyon, at mga libreng tool sa pagpaplano. Lahat ay nakabatay sa nailathalang tropical agronomy at sa aming karanasan sa ",
+   "note": false,
+   "rule": "free-fil-6",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "knowledge-hub",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "y herramientas gratuitas de planificación"
+   ],
+   "n": 1,
+   "near": "re soluciones para el suelo, la evidencia que respalda nuestras recomendaciones y herramientas gratuitas de planificación. Todo se basa en agronomía tropical publicada y en nuestra experiencia de campo",
+   "note": false,
+   "rule": "free-es-6",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "knowledge-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "dan alat bantu perencanaan gratis."
+   ],
+   "n": 1,
+   "near": "man kasus penggunaan, penjelasan solusi tanah, bukti di balik rekomendasi kami, dan alat bantu perencanaan gratis. Semuanya berpijak pada agronomi tropis yang telah dipublikasikan dan pengalaman",
+   "note": false,
+   "rule": "free-id-6",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-mindanao",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"item\": \"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "[\n    {\n     \"@type\": \"ListItem\",\n     \"position\": 1,\n     \"name\": \"Home\",\n     \"item\": \"https://www.kudzuseeds.com/\"\n    },\n    {\n     \"@type\": \"ListItem\",\n     \"position\": 2,\n     \"name\": \"Mga bu",
+   "note": false,
+   "rule": "bc-home-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-mindanao",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"item\": \"https://www.kudzuseeds.com/collections/cover-crop-seeds\""
+   ],
+   "n": 2,
+   "near": "e\": \"ListItem\",\n     \"position\": 2,\n     \"name\": \"Mga buto ng cover crop\",\n     \"item\": \"https://www.kudzuseeds.com/collections/cover-crop-seeds\"\n    },\n    {\n     \"@type\": \"ListItem\",\n     \"position\": 3,\n     \"name\": \"Mga re",
+   "note": false,
+   "rule": "bc-links-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-mindanao",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"item\": \"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "    {\n     \"@type\": \"ListItem\",\n     \"position\": 1,\n     \"name\": \"Inicio\",\n     \"item\": \"https://www.kudzuseeds.com/\"\n    },\n    {\n     \"@type\": \"ListItem\",\n     \"position\": 2,\n     \"name\": \"Semill",
+   "note": false,
+   "rule": "bc-home-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-mindanao",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"item\": \"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "   {\n     \"@type\": \"ListItem\",\n     \"position\": 1,\n     \"name\": \"Beranda\",\n     \"item\": \"https://www.kudzuseeds.com/\"\n    },\n    {\n     \"@type\": \"ListItem\",\n     \"position\": 2,\n     \"name\": \"Benih ",
+   "note": false,
+   "rule": "bc-home-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-visayas",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"item\": \"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "rumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://www.kudzuseeds.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Mga buto ng cover crop\", \"item\"",
+   "note": false,
+   "rule": "bc-home-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-visayas",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"item\": \"https://www.kudzuseeds.com/collections/cover-crop-seeds\""
+   ],
+   "n": 2,
+   "near": "m/fil\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Mga buto ng cover crop\", \"item\": \"https://www.kudzuseeds.com/collections/cover-crop-seeds\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Mga rehiyon\", \"item\": \"https://",
+   "note": false,
+   "rule": "bc-links-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-visayas",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"item\": \"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "mb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Inicio\", \"item\": \"https://www.kudzuseeds.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Semillas de cultivos de cobertu",
+   "note": false,
+   "rule": "bc-home-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-visayas",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"item\": \"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "b\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Beranda\", \"item\": \"https://www.kudzuseeds.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Benih tanaman penutup tanah\", \"",
+   "note": false,
+   "rule": "bc-home-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-luzon",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"item\": \"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "rumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://www.kudzuseeds.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Mga buto ng cover crop\", \"item\"",
+   "note": false,
+   "rule": "bc-home-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-luzon",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"item\": \"https://www.kudzuseeds.com/collections/cover-crop-seeds\""
+   ],
+   "n": 2,
+   "near": "m/fil\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Mga buto ng cover crop\", \"item\": \"https://www.kudzuseeds.com/collections/cover-crop-seeds\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Mga rehiyon\", \"item\": \"https://",
+   "note": false,
+   "rule": "bc-links-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-luzon",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"item\": \"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "mb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Inicio\", \"item\": \"https://www.kudzuseeds.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Semillas de cultivos de cobertu",
+   "note": false,
+   "rule": "bc-home-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-luzon",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"item\": \"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "b\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Beranda\", \"item\": \"https://www.kudzuseeds.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Benih tanaman penutup tanah\", \"",
+   "note": false,
+   "rule": "bc-home-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-davao",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"item\": \"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "rumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://www.kudzuseeds.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Mga buto ng cover crop\", \"item\"",
+   "note": false,
+   "rule": "bc-home-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-davao",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"item\": \"https://www.kudzuseeds.com/collections/cover-crop-seeds\""
+   ],
+   "n": 2,
+   "near": "m/fil\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Mga buto ng cover crop\", \"item\": \"https://www.kudzuseeds.com/collections/cover-crop-seeds\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Mga rehiyon\", \"item\": \"https://",
+   "note": false,
+   "rule": "bc-links-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-davao",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"item\": \"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "mb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Inicio\", \"item\": \"https://www.kudzuseeds.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Semillas de cultivos de cobertu",
+   "note": false,
+   "rule": "bc-home-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-davao",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"item\": \"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "b\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Beranda\", \"item\": \"https://www.kudzuseeds.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Benih tanaman penutup tanah\", \"",
+   "note": false,
+   "rule": "bc-home-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-oil-palm",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"item\": \"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "[\n    {\n     \"@type\": \"ListItem\",\n     \"position\": 1,\n     \"name\": \"Home\",\n     \"item\": \"https://www.kudzuseeds.com/\"\n    },\n    {\n     \"@type\": \"ListItem\",\n     \"position\": 2,\n     \"name\": \"Mga ga",
+   "note": false,
+   "rule": "bc-home-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"item\": \"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "    {\n     \"@type\": \"ListItem\",\n     \"position\": 1,\n     \"name\": \"Inicio\",\n     \"item\": \"https://www.kudzuseeds.com/\"\n    },\n    {\n     \"@type\": \"ListItem\",\n     \"position\": 2,\n     \"name\": \"Guías ",
+   "note": false,
+   "rule": "bc-home-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"item\": \"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "   {\n     \"@type\": \"ListItem\",\n     \"position\": 1,\n     \"name\": \"Beranda\",\n     \"item\": \"https://www.kudzuseeds.com/\"\n    },\n    {\n     \"@type\": \"ListItem\",\n     \"position\": 2,\n     \"name\": \"Pandua",
+   "note": false,
+   "rule": "bc-home-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-coconut",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"item\":\"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "t#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://www.kudzuseeds.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Mga gabay sa cover crop\",\"item\":\"http",
+   "note": false,
+   "rule": "bc-home-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-coconut",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"item\":\"https://www.kudzuseeds.com/pages/best-cover-crop-seeds-coconut-oil-palm-philippine"
+   ],
+   "n": 1,
+   "near": "eds.com/fil\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Mga gabay sa cover crop\",\"item\":\"https://www.kudzuseeds.com/pages/best-cover-crop-seeds-coconut-oil-palm-philippines\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Mga Cover Crop para sa mga Taniman ng",
+   "note": false,
+   "rule": "bc-links-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-coconut",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"item\":\"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Inicio\",\"item\":\"https://www.kudzuseeds.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Guías de cultivos de cobertura\",\"item",
+   "note": false,
+   "rule": "bc-home-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-coconut",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"item\":\"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "readcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Beranda\",\"item\":\"https://www.kudzuseeds.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Panduan tanaman penutup tanah\",\"item\"",
+   "note": false,
+   "rule": "bc-home-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-sugarcane",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"item\":\"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "e#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://www.kudzuseeds.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Mga gabay sa cover crop\",\"item\":\"http",
+   "note": false,
+   "rule": "bc-home-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-sugarcane",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"item\":\"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Inicio\",\"item\":\"https://www.kudzuseeds.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Guías de cultivos de cobertura\",\"item",
+   "note": false,
+   "rule": "bc-home-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-sugarcane",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"item\":\"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "readcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Beranda\",\"item\":\"https://www.kudzuseeds.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Panduan tanaman penutup tanah\",\"item\"",
+   "note": false,
+   "rule": "bc-home-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"item\":\"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "e#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://www.kudzuseeds.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Mga gabay sa cover crop\",\"item\":\"http",
+   "note": false,
+   "rule": "bc-home-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"item\":\"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Inicio\",\"item\":\"https://www.kudzuseeds.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Guías de cultivos de cobertura\",\"item",
+   "note": false,
+   "rule": "bc-home-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"item\":\"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "readcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Beranda\",\"item\":\"https://www.kudzuseeds.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Panduan tanaman penutup tanah\",\"item\"",
+   "note": false,
+   "rule": "bc-home-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-banana",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"item\":\"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "a#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://www.kudzuseeds.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Mga gabay sa cover crop\",\"item\":\"http",
+   "note": false,
+   "rule": "bc-home-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-banana",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"item\":\"https://www.kudzuseeds.com/pages/best-cover-crop-seeds-coconut-oil-palm-philippine"
+   ],
+   "n": 1,
+   "near": "eds.com/fil\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Mga gabay sa cover crop\",\"item\":\"https://www.kudzuseeds.com/pages/best-cover-crop-seeds-coconut-oil-palm-philippines\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Mga Cover Crop para sa mga Plantasyon",
+   "note": false,
+   "rule": "bc-links-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-banana",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"item\":\"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Inicio\",\"item\":\"https://www.kudzuseeds.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Guías de cultivos de cobertura\",\"item",
+   "note": false,
+   "rule": "bc-home-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-banana",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"item\":\"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "readcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Beranda\",\"item\":\"https://www.kudzuseeds.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Panduan tanaman penutup tanah\",\"item\"",
+   "note": false,
+   "rule": "bc-home-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-durian",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"item\":\"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "n#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://www.kudzuseeds.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Mga gabay sa cover crop\",\"item\":\"http",
+   "note": false,
+   "rule": "bc-home-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-durian",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"item\":\"https://www.kudzuseeds.com/pages/best-cover-crop-seeds-coconut-oil-palm-philippine"
+   ],
+   "n": 1,
+   "near": "eds.com/fil\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Mga gabay sa cover crop\",\"item\":\"https://www.kudzuseeds.com/pages/best-cover-crop-seeds-coconut-oil-palm-philippines\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Mga Cover Crop at Programa sa Lupa pa",
+   "note": false,
+   "rule": "bc-links-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-durian",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"item\":\"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Inicio\",\"item\":\"https://www.kudzuseeds.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Guías de cultivos de cobertura\",\"item",
+   "note": false,
+   "rule": "bc-home-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-durian",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"item\":\"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "readcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Beranda\",\"item\":\"https://www.kudzuseeds.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Panduan tanaman penutup tanah\",\"item\"",
+   "note": false,
+   "rule": "bc-home-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-cacao",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"item\": \"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "[\n    {\n     \"@type\": \"ListItem\",\n     \"position\": 1,\n     \"name\": \"Home\",\n     \"item\": \"https://www.kudzuseeds.com/\"\n    },\n    {\n     \"@type\": \"ListItem\",\n     \"position\": 2,\n     \"name\": \"Mga ga",
+   "note": false,
+   "rule": "bc-home-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-cacao",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"item\": \"https://www.kudzuseeds.com/pages/best-cover-crop-seeds-coconut-oil-palm-philippin"
+   ],
+   "n": 1,
+   "near": "\": \"ListItem\",\n     \"position\": 2,\n     \"name\": \"Mga gabay sa cover crop\",\n     \"item\": \"https://www.kudzuseeds.com/pages/best-cover-crop-seeds-coconut-oil-palm-philippines\"\n    },\n    {\n     \"@type\": \"ListItem\",\n     \"position\": 3,\n     \"name\": \"Cover ",
+   "note": false,
+   "rule": "bc-links-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-cacao",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"item\": \"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "    {\n     \"@type\": \"ListItem\",\n     \"position\": 1,\n     \"name\": \"Inicio\",\n     \"item\": \"https://www.kudzuseeds.com/\"\n    },\n    {\n     \"@type\": \"ListItem\",\n     \"position\": 2,\n     \"name\": \"Guías ",
+   "note": false,
+   "rule": "bc-home-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-cacao",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"item\": \"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "   {\n     \"@type\": \"ListItem\",\n     \"position\": 1,\n     \"name\": \"Beranda\",\n     \"item\": \"https://www.kudzuseeds.com/\"\n    },\n    {\n     \"@type\": \"ListItem\",\n     \"position\": 2,\n     \"name\": \"Pandua",
+   "note": false,
+   "rule": "bc-home-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rubber",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"item\": \"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "rumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://www.kudzuseeds.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Mga gabay sa cover crop\", \"item",
+   "note": false,
+   "rule": "bc-home-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rubber",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "\"item\": \"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "mb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Inicio\", \"item\": \"https://www.kudzuseeds.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Guías de cultivos de cobertura\"",
+   "note": false,
+   "rule": "bc-home-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rubber",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"item\": \"https://www.kudzuseeds.com/\""
+   ],
+   "n": 1,
+   "near": "b\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Beranda\", \"item\": \"https://www.kudzuseeds.com/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Panduan tanaman penutup tanah\",",
+   "note": false,
+   "rule": "bc-home-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "how-can-we-help",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<a href=\"/pages/contact\" style=\"display:block;border:1px solid #d8d3c4;border-radius:8px;p"
+   ],
+   "n": 1,
+   "near": "s or tender paperwork. For a price quotation, use the quote form.</p>\n  </a>\n\n  <a href=\"/pages/contact\" style=\"display:block;border:1px solid #d8d3c4;border-radius:8px;padding:20px;background:#fffefb;text-decoration:none;color:#1f2a1a;\">\n    <h3 style=\"margin:0 0 8px;color:#126232;font-size:19px;line-height:1.3;\">General Inquiry</h3>\n    <p style=\"margin:0;font-size:16px;line-height:1.5;color:#333;\">Not sure whe",
+   "note": false,
+   "rule": "bulk-card-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "how-can-we-help",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<a href=\"/fil/pages/contact\" style=\"display:block;border:1px solid #d8d3c4;border-radius:8"
+   ],
+   "n": 1,
+   "near": "a sa tender. Para sa quotation ng presyo, gamitin ang quote form.</p>\n  </a>\n\n  <a href=\"/fil/pages/contact\" style=\"display:block;border:1px solid #d8d3c4;border-radius:8px;padding:20px;background:#fffefb;text-decoration:none;color:#1f2a1a;\">\n    <h3 style=\"margin:0 0 8px;color:#126232;font-size:19px;line-height:1.3;\">Pangkalahatang Katanungan</h3>\n    <p style=\"margin:0;font-size:16px;line-height:1.5;color:#333;\">Hindi sigura",
+   "note": false,
+   "rule": "bulk-card-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "how-can-we-help",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<a href=\"/es/pages/contact\" style=\"display:block;border:1px solid #d8d3c4;border-radius:8p"
+   ],
+   "n": 1,
+   "near": " Para una cotización de precios, use el formulario de cotización.</p>\n  </a>\n\n  <a href=\"/es/pages/contact\" style=\"display:block;border:1px solid #d8d3c4;border-radius:8px;padding:20px;background:#fffefb;text-decoration:none;color:#1f2a1a;\">\n    <h3 style=\"margin:0 0 8px;color:#126232;font-size:19px;line-height:1.3;\">Consulta general</h3>\n    <p style=\"margin:0;font-size:16px;line-height:1.5;color:#333;\">¿No sabe en ",
+   "note": false,
+   "rule": "bulk-card-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "how-can-we-help",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<a href=\"/id/pages/contact\" style=\"display:block;border:1px solid #d8d3c4;border-radius:8p"
+   ],
+   "n": 1,
+   "near": "berkas tender. Untuk penawaran harga, gunakan formulir penawaran.</p>\n  </a>\n\n  <a href=\"/id/pages/contact\" style=\"display:block;border:1px solid #d8d3c4;border-radius:8px;padding:20px;background:#fffefb;text-decoration:none;color:#1f2a1a;\">\n    <h3 style=\"margin:0 0 8px;color:#126232;font-size:19px;line-height:1.3;\">Pertanyaan umum</h3>\n    <p style=\"margin:0;font-size:16px;line-height:1.5;color:#333;\">Belum yakin ",
+   "note": false,
+   "rule": "bulk-card-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Plan with our free calculators"
+   ],
+   "n": 1,
+   "near": "der-radius:8px;\">\n<h3 style=\"margin:0 0 .5rem;color:#1b4332;font-size:1.05rem;\">Plan with our free calculators</h3>\n<p style=\"margin:0;\">Estimate how much SoilBoost EA to apply by crop, area",
+   "note": false,
+   "rule": "free-en-13",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Magplano gamit ang aming mga libreng calculator"
+   ],
+   "n": 1,
+   "near": "der-radius:8px;\">\n<h3 style=\"margin:0 0 .5rem;color:#1b4332;font-size:1.05rem;\">Magplano gamit ang aming mga libreng calculator</h3>\n<p style=\"margin:0;\">Tantiyahin kung gaano karaming SoilBoost EA ang ia-ap",
+   "note": false,
+   "rule": "free-fil-13",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Planifique con nuestras calculadoras gratuitas"
+   ],
+   "n": 1,
+   "near": "der-radius:8px;\">\n<h3 style=\"margin:0 0 .5rem;color:#1b4332;font-size:1.05rem;\">Planifique con nuestras calculadoras gratuitas</h3>\n<p style=\"margin:0;\">Estime cuánto SoilBoost EA aplicar según el cultivo, ",
+   "note": false,
+   "rule": "free-es-12",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rencanakan dengan kalkulator gratis kami"
+   ],
+   "n": 1,
+   "near": "der-radius:8px;\">\n<h3 style=\"margin:0 0 .5rem;color:#1b4332;font-size:1.05rem;\">Rencanakan dengan kalkulator gratis kami</h3>\n<p style=\"margin:0;\">Perkirakan berapa banyak SoilBoost EA yang perlu diap",
+   "note": false,
+   "rule": "free-id-13",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cc",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Plan with our free calculators"
+   ],
+   "n": 1,
+   "near": "der-radius:8px;\">\n<h3 style=\"margin:0 0 .5rem;color:#1b4332;font-size:1.05rem;\">Plan with our free calculators</h3>\n<p style=\"margin:0;\">Estimate the nitrogen this cover crop can contribute ",
+   "note": false,
+   "rule": "free-en-13",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cc",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Magplano gamit ang aming libreng calculator"
+   ],
+   "n": 1,
+   "near": "er-radius:8px;\">\n\n<h3 style=\"margin:0 0 .5rem;color:#1b4332;font-size:1.05rem;\">Magplano gamit ang aming libreng calculators</h3>\n\n<p style=\"margin:0;\">Tantyahin ang nitrogen na maaaring ibigay ng cover ",
+   "note": false,
+   "rule": "free-fil-14",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cc",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Planifique con nuestras calculadoras gratuitas"
+   ],
+   "n": 1,
+   "near": "der-radius:8px;\">\n<h3 style=\"margin:0 0 .5rem;color:#1b4332;font-size:1.05rem;\">Planifique con nuestras calculadoras gratuitas</h3>\n<p style=\"margin:0;\">Estime el nitrógeno que este cultivo de cobertura pue",
+   "note": false,
+   "rule": "free-es-12",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cc",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rencanakan dengan kalkulator gratis kami"
+   ],
+   "n": 1,
+   "near": "der-radius:8px;\">\n<h3 style=\"margin:0 0 .5rem;color:#1b4332;font-size:1.05rem;\">Rencanakan dengan kalkulator gratis kami</h3>\n<p style=\"margin:0;\">Perkirakan nitrogen yang dapat disumbangkan tanaman p",
+   "note": false,
+   "rule": "free-id-13",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-mb",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Plan with our free calculators"
+   ],
+   "n": 1,
+   "near": "der-radius:8px;\">\n<h3 style=\"margin:0 0 .5rem;color:#1b4332;font-size:1.05rem;\">Plan with our free calculators</h3>\n<p style=\"margin:0;\">Estimate the nitrogen this cover crop can contribute ",
+   "note": false,
+   "rule": "free-en-13",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-mb",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Magplano gamit ang aming mga libreng calculator"
+   ],
+   "n": 1,
+   "near": "er-radius:8px;\">\n\n<h3 style=\"margin:0 0 .5rem;color:#1b4332;font-size:1.05rem;\">Magplano gamit ang aming mga libreng calculator</h3>\n\n<p style=\"margin:0;\">Tantyahin ang nitrogen na maaaring ibigay ng cover c",
+   "note": false,
+   "rule": "free-fil-13",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-mb",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Planifique con nuestras calculadoras gratuitas"
+   ],
+   "n": 1,
+   "near": "der-radius:8px;\">\n<h3 style=\"margin:0 0 .5rem;color:#1b4332;font-size:1.05rem;\">Planifique con nuestras calculadoras gratuitas</h3>\n<p style=\"margin:0;\">Estime el nitrógeno que este cultivo de cobertura pue",
+   "note": false,
+   "rule": "free-es-12",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-mb",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rencanakan dengan kalkulator gratis kami"
+   ],
+   "n": 1,
+   "near": "der-radius:8px;\">\n<h3 style=\"margin:0 0 .5rem;color:#1b4332;font-size:1.05rem;\">Rencanakan dengan kalkulator gratis kami</h3>\n<p style=\"margin:0;\">Perkirakan nitrogen yang dapat disumbangkan tanaman p",
+   "note": false,
+   "rule": "free-id-13",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Plan with our free calculators"
+   ],
+   "n": 1,
+   "near": "der-radius:8px;\">\n<h3 style=\"margin:0 0 .5rem;color:#1B4332;font-size:1.05rem;\">Plan with our free calculators</h3>\n<p style=\"margin:0;\">Estimate the nitrogen this cover crop can contribute ",
+   "note": false,
+   "rule": "free-en-13",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cm",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Magplano gamit ang aming libreng calculator"
+   ],
+   "n": 1,
+   "near": "der-radius:8px;\">\n<h3 style=\"margin:0 0 .5rem;color:#1B4332;font-size:1.05rem;\">Magplano gamit ang aming libreng calculators</h3>\n<p style=\"margin:0;\">Tantyahin ang nitrogen na maaaring iambag ng cover c",
+   "note": false,
+   "rule": "free-fil-14",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Planifique con nuestras calculadoras gratuitas"
+   ],
+   "n": 1,
+   "near": "der-radius:8px;\">\n<h3 style=\"margin:0 0 .5rem;color:#1B4332;font-size:1.05rem;\">Planifique con nuestras calculadoras gratuitas</h3>\n<p style=\"margin:0;\">Estime el nitrógeno que este cultivo de cobertura pue",
+   "note": false,
+   "rule": "free-es-12",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-mucunoides-cm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rencanakan dengan kalkulator gratis kami"
+   ],
+   "n": 1,
+   "near": "der-radius:8px;\">\n<h3 style=\"margin:0 0 .5rem;color:#1B4332;font-size:1.05rem;\">Rencanakan dengan kalkulator gratis kami</h3>\n<p style=\"margin:0;\">Perkirakan nitrogen yang dapat disumbangkan tanaman p",
+   "note": false,
+   "rule": "free-id-13",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Plan with our free calculators"
+   ],
+   "n": 1,
+   "near": "der-radius:8px;\">\n<h3 style=\"margin:0 0 .5rem;color:#1B4332;font-size:1.05rem;\">Plan with our free calculators</h3>\n<p style=\"margin:0;\">Estimate the nitrogen this cover crop can contribute ",
+   "note": false,
+   "rule": "free-en-13",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Magplano gamit ang aming libreng calculator"
+   ],
+   "n": 1,
+   "near": "der-radius:8px;\">\n<h3 style=\"margin:0 0 .5rem;color:#1B4332;font-size:1.05rem;\">Magplano gamit ang aming libreng calculator</h3>\n<p style=\"margin:0;\">Tantyahin ang nitrogen na maaaring iambag ng cover cr",
+   "note": false,
+   "rule": "free-fil-14",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Planifique con nuestras calculadoras gratuitas"
+   ],
+   "n": 1,
+   "near": "der-radius:8px;\">\n<h3 style=\"margin:0 0 .5rem;color:#1B4332;font-size:1.05rem;\">Planifique con nuestras calculadoras gratuitas</h3>\n<p style=\"margin:0;\">Estime el nitrógeno que este cultivo de cobertura pue",
+   "note": false,
+   "rule": "free-es-12",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "centrosema-pubescens-cp",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rencanakan dengan kalkulator gratis kami"
+   ],
+   "n": 1,
+   "near": "der-radius:8px;\">\n<h3 style=\"margin:0 0 .5rem;color:#1B4332;font-size:1.05rem;\">Rencanakan dengan kalkulator gratis kami</h3>\n<p style=\"margin:0;\">Perkirakan nitrogen yang dapat disumbangkan tanaman p",
+   "note": false,
+   "rule": "free-id-13",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Plan with our free calculators"
+   ],
+   "n": 1,
+   "near": "der-radius:8px;\">\n<h3 style=\"margin:0 0 .5rem;color:#1b4332;font-size:1.05rem;\">Plan with our free calculators</h3>\n<p style=\"margin:0;\">Estimate the nitrogen this cover crop can contribute ",
+   "note": false,
+   "rule": "free-en-13",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Magplano gamit ang aming mga libreng calculator"
+   ],
+   "n": 1,
+   "near": "der-radius:8px;\">\n<h3 style=\"margin:0 0 .5rem;color:#1b4332;font-size:1.05rem;\">Magplano gamit ang aming mga libreng calculator</h3>\n<p style=\"margin:0;\">Tantyahin ang nitrogen na maaaring iambag ng cover cr",
+   "note": false,
+   "rule": "free-fil-13",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Planifique con nuestras calculadoras gratuitas"
+   ],
+   "n": 1,
+   "near": "der-radius:8px;\">\n<h3 style=\"margin:0 0 .5rem;color:#1b4332;font-size:1.05rem;\">Planifique con nuestras calculadoras gratuitas</h3>\n<p style=\"margin:0;\">Estime el nitrógeno que este cultivo de cobertura pue",
+   "note": false,
+   "rule": "free-es-12",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "pueraria-javanica-pj",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Rencanakan dengan kalkulator gratis kami"
+   ],
+   "n": 1,
+   "near": "der-radius:8px;\">\n<h3 style=\"margin:0 0 .5rem;color:#1b4332;font-size:1.05rem;\">Rencanakan dengan kalkulator gratis kami</h3>\n<p style=\"margin:0;\">Perkirakan nitrogen yang dapat disumbangkan tanaman p",
+   "note": false,
+   "rule": "free-id-13",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "hyacinth-plus",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<li dir=\"ltr\" role=\"presentation\"",
+    "<li role=\"presentation\""
+   ],
+   "n": 25,
+   "near": "h Plus</span></h2>\n<h3 dir=\"ltr\"><span>Supports Soil Structure</span></h3>\n<ul>\n<li role=\"presentation\" dir=\"ltr\"><span>Adds organic matter that supports soil aeration and porosity</s",
+   "note": false,
+   "rule": "hy-role-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "hyacinth-plus",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<li dir=\"ltr\" role=\"presentation\"",
+    "<li role=\"presentation\""
+   ],
+   "n": 25,
+   "near": "n></h2>\n<h3 dir=\"ltr\"><span>Sumusuporta sa Istruktura ng Lupa</span></h3>\n<ul>\n\n<li role=\"presentation\" dir=\"ltr\"><span>Nagdaragdag ng organic matter na sumusuporta sa airasyon at por",
+   "note": false,
+   "rule": "hy-role-fil",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "hyacinth-plus",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<li dir=\"ltr\" role=\"presentation\"",
+    "<li role=\"presentation\""
+   ],
+   "n": 25,
+   "near": "</span></h2>\n<h3 dir=\"ltr\"><span>Apoya la estructura del suelo</span></h3>\n<ul>\n<li role=\"presentation\" dir=\"ltr\"><span>Aporta materia orgánica que apoya la aireación y la porosidad d",
+   "note": false,
+   "rule": "hy-role-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "hyacinth-plus",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<li dir=\"ltr\" role=\"presentation\"",
+    "<li role=\"presentation\""
+   ],
+   "n": 25,
+   "near": " Plus</span></h2>\n<h3 dir=\"ltr\"><span>Mendukung struktur tanah</span></h3>\n<ul>\n<li role=\"presentation\" dir=\"ltr\"><span>Menambah bahan organik yang mendukung aerasi dan porositas tana",
+   "note": false,
+   "rule": "hy-role-id",
+   "type": "product"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "kudzu",
+ "tally": {
+  "bc-home-es | es | page | change": {
+   "matches": 12,
+   "records": 12
+  },
+  "bc-home-fil | fil | page | change": {
+   "matches": 12,
+   "records": 12
+  },
+  "bc-home-id | id | page | change": {
+   "matches": 12,
+   "records": 12
+  },
+  "bc-links-fil | fil | page | change": {
+   "matches": 12,
+   "records": 8
+  },
+  "bulk-card-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "bulk-card-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "bulk-card-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "bulk-card-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-en-10 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-en-11 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-en-12 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-en-13 | en | product | change": {
+   "matches": 6,
+   "records": 6
+  },
+  "free-en-2 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-en-4 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-en-5 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-en-6 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-en-7 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-es-10 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-es-11 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-es-12 | es | product | change": {
+   "matches": 6,
+   "records": 6
+  },
+  "free-es-2 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-es-4 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-es-5 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-es-6 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-es-7 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-es-9 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-fil-10 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-fil-11 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-fil-12 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-fil-13 | fil | product | change": {
+   "matches": 3,
+   "records": 3
+  },
+  "free-fil-14 | fil | product | change": {
+   "matches": 3,
+   "records": 3
+  },
+  "free-fil-2 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-fil-4 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-fil-5 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-fil-6 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-fil-7 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-id-10 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-id-11 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-id-12 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-id-13 | id | product | change": {
+   "matches": 6,
+   "records": 6
+  },
+  "free-id-2 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-id-4 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-id-5 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-id-6 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "free-id-7 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hy-role-en | en | product | change": {
+   "matches": 25,
+   "records": 1
+  },
+  "hy-role-es | es | product | change": {
+   "matches": 25,
+   "records": 1
+  },
+  "hy-role-fil | fil | product | change": {
+   "matches": 25,
+   "records": 1
+  },
+  "hy-role-id | id | product | change": {
+   "matches": 25,
+   "records": 1
+  },
+  "rubber-desc-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "rubber-desc-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "rubber-desc-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "wom-fil | fil | page | change": {
+   "matches": 2,
+   "records": 2
+  }
+ }
+}
