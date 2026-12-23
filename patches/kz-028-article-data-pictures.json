@@ -1,0 +1,926 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "fil",
+  "es",
+  "id"
+ ],
+ "report_outdated": true,
+ "status": "23 Dec 2026, rest of audit finding B9 (claude/KZ_Hostile_Audit_All_Work_2026-12-23.md), covered by Shaharil's answer 5 of 17:49 (small store text fixes by the patch route, dry run first). Structured data only, no visible text: a picture on the Article data of 15 guide pages (the page's own sharing picture, or its own content picture where the sharing picture is the shop default), the publication date on 3 of them (admin publishedAt), a picture on the Product data of the leonardite page (the SoilBoost EA product picture). Every rule stops matching once its text is in place.",
+ "rules": [
+  {
+   "id": "art-img-01-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/legume-cover-crop-from-seed-to-soil-oil-palm.png?crop=region&crop_height=924&crop_left=0&crop_top=0&crop_width=1760&height=630&v=1797942584&width=1200\","
+  },
+  {
+   "id": "art-img-01-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/legume-cover-crop-mula-binhi-hanggang-lupa-oil-palm.png?crop=region&crop_height=924&crop_left=0&crop_top=0&crop_width=1760&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-01-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/leguminosa-de-cobertura-de-la-semilla-al-suelo-palma-aceitera.png?crop=region&crop_height=924&crop_left=0&crop_top=0&crop_width=1760&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-01-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/legum-penutup-tanah-dari-benih-ke-tanah-kelapa-sawit.png?crop=region&crop_height=924&crop_left=0&crop_top=0&crop_width=1760&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-02-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/legume-cover-crop-chooser-mb-pj-cm-cp-cc.png?crop=region&crop_height=693&crop_left=0&crop_top=0&crop_width=1320&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-02-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/pagpili-ng-legume-cover-crop-mb-pj-cm-cp-cc.png?crop=region&crop_height=693&crop_left=0&crop_top=0&crop_width=1320&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-02-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/elegir-leguminosa-de-cobertura-mb-pj-cm-cp-cc.png?crop=region&crop_height=693&crop_left=0&crop_top=0&crop_width=1320&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-02-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-rubber"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/memilih-legum-penutup-tanah-mb-pj-cm-cp-cc.png?crop=region&crop_height=693&crop_left=0&crop_top=0&crop_width=1320&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-03-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "complete-guide-tropical-cover-crop-seeds"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/legume-cover-crop-from-seed-to-soil-oil-palm.png?crop=region&crop_height=924&crop_left=0&crop_top=0&crop_width=1760&height=630&v=1797942584&width=1200\","
+  },
+  {
+   "id": "art-img-03-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "complete-guide-tropical-cover-crop-seeds"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/legume-cover-crop-mula-binhi-hanggang-lupa-oil-palm.png?crop=region&crop_height=924&crop_left=0&crop_top=0&crop_width=1760&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-03-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "complete-guide-tropical-cover-crop-seeds"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/leguminosa-de-cobertura-de-la-semilla-al-suelo-palma-aceitera.png?crop=region&crop_height=924&crop_left=0&crop_top=0&crop_width=1760&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-03-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "complete-guide-tropical-cover-crop-seeds"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/legum-penutup-tanah-dari-benih-ke-tanah-kelapa-sawit.png?crop=region&crop_height=924&crop_left=0&crop_top=0&crop_width=1760&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-04-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "control-cogon-grass-imperata-cover-crops"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/legume-cover-crop-from-seed-to-soil-oil-palm.png?crop=region&crop_height=924&crop_left=0&crop_top=0&crop_width=1760&height=630&v=1797942584&width=1200\","
+  },
+  {
+   "id": "art-img-04-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "control-cogon-grass-imperata-cover-crops"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/legume-cover-crop-mula-binhi-hanggang-lupa-oil-palm.png?crop=region&crop_height=924&crop_left=0&crop_top=0&crop_width=1760&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-04-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "control-cogon-grass-imperata-cover-crops"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/leguminosa-de-cobertura-de-la-semilla-al-suelo-palma-aceitera.png?crop=region&crop_height=924&crop_left=0&crop_top=0&crop_width=1760&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-04-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "control-cogon-grass-imperata-cover-crops"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/legum-penutup-tanah-dari-benih-ke-tanah-kelapa-sawit.png?crop=region&crop_height=924&crop_left=0&crop_top=0&crop_width=1760&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-05-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-mb-pj-cm-cp-cc"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/legume-cover-crop-chooser-mb-pj-cm-cp-cc.png?crop=region&crop_height=693&crop_left=0&crop_top=0&crop_width=1320&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-05-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-mb-pj-cm-cp-cc"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/pagpili-ng-legume-cover-crop-mb-pj-cm-cp-cc.png?crop=region&crop_height=693&crop_left=0&crop_top=0&crop_width=1320&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-05-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-mb-pj-cm-cp-cc"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/elegir-leguminosa-de-cobertura-mb-pj-cm-cp-cc.png?crop=region&crop_height=693&crop_left=0&crop_top=0&crop_width=1320&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-05-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-comparison-mb-pj-cm-cp-cc"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/memilih-legum-penutup-tanah-mb-pj-cm-cp-cc.png?crop=region&crop_height=693&crop_left=0&crop_top=0&crop_width=1320&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-06-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeding-rates-philippines"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/cover-crop-seeding-rate-per-hectare.png?crop=region&crop_height=693&crop_left=0&crop_top=0&crop_width=1320&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-06-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeding-rates-philippines"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/dami-ng-binhi-ng-cover-crop-kada-ektarya.png?crop=region&crop_height=693&crop_left=0&crop_top=0&crop_width=1320&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-06-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeding-rates-philippines"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/dosis-de-siembra-cultivo-de-cobertura-por-hectarea.png?crop=region&crop_height=693&crop_left=0&crop_top=0&crop_width=1320&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-06-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeding-rates-philippines"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/dosis-benih-tanaman-penutup-tanah-per-hektare.png?crop=region&crop_height=693&crop_left=0&crop_top=0&crop_width=1320&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-07-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-erosion-control-tropical-plantations"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/legume-cover-crop-from-seed-to-soil-oil-palm.png?crop=region&crop_height=924&crop_left=0&crop_top=0&crop_width=1760&height=630&v=1797942584&width=1200\","
+  },
+  {
+   "id": "art-img-07-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-erosion-control-tropical-plantations"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/legume-cover-crop-mula-binhi-hanggang-lupa-oil-palm.png?crop=region&crop_height=924&crop_left=0&crop_top=0&crop_width=1760&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-07-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-erosion-control-tropical-plantations"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/leguminosa-de-cobertura-de-la-semilla-al-suelo-palma-aceitera.png?crop=region&crop_height=924&crop_left=0&crop_top=0&crop_width=1760&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-07-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-erosion-control-tropical-plantations"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/legum-penutup-tanah-dari-benih-ke-tanah-kelapa-sawit.png?crop=region&crop_height=924&crop_left=0&crop_top=0&crop_width=1760&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-08-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/soil-analysis-pipette-blue-reagent-petri-dish.jpg?v=10526024611061204052&width=1200\","
+  },
+  {
+   "id": "art-img-08-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/soil-analysis-pipette-blue-reagent-petri-dish.jpg?v=10526024611061204052&width=1200\","
+  },
+  {
+   "id": "art-img-08-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/soil-analysis-pipette-blue-reagent-petri-dish.jpg?v=10526024611061204052&width=1200\","
+  },
+  {
+   "id": "art-img-08-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/soil-analysis-pipette-blue-reagent-petri-dish.jpg?v=10526024611061204052&width=1200\","
+  },
+  {
+   "id": "art-img-09-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/leonardite-humic-acid-soil-agronomist.jpg?v=3135341463682202877&width=1200\","
+  },
+  {
+   "id": "art-img-09-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/leonardite-humic-acid-soil-agronomist.jpg?v=3135341463682202877&width=1200\","
+  },
+  {
+   "id": "art-img-09-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/leonardite-humic-acid-soil-agronomist.jpg?v=3135341463682202877&width=1200\","
+  },
+  {
+   "id": "art-img-09-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/leonardite-humic-acid-soil-agronomist.jpg?v=3135341463682202877&width=1200\","
+  },
+  {
+   "id": "art-img-10-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica-comparison"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/legume-cover-crop-chooser-mb-pj-cm-cp-cc.png?crop=region&crop_height=693&crop_left=0&crop_top=0&crop_width=1320&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-10-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica-comparison"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/pagpili-ng-legume-cover-crop-mb-pj-cm-cp-cc.png?crop=region&crop_height=693&crop_left=0&crop_top=0&crop_width=1320&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-10-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica-comparison"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/elegir-leguminosa-de-cobertura-mb-pj-cm-cp-cc.png?crop=region&crop_height=693&crop_left=0&crop_top=0&crop_width=1320&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-10-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica-comparison"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/memilih-legum-penutup-tanah-mb-pj-cm-cp-cc.png?crop=region&crop_height=693&crop_left=0&crop_top=0&crop_width=1320&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-11-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "plantation-buyer-cover-crop-seeds"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/legume-cover-crop-chooser-mb-pj-cm-cp-cc.png?crop=region&crop_height=693&crop_left=0&crop_top=0&crop_width=1320&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-11-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "plantation-buyer-cover-crop-seeds"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/pagpili-ng-legume-cover-crop-mb-pj-cm-cp-cc.png?crop=region&crop_height=693&crop_left=0&crop_top=0&crop_width=1320&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-11-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "plantation-buyer-cover-crop-seeds"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/elegir-leguminosa-de-cobertura-mb-pj-cm-cp-cc.png?crop=region&crop_height=693&crop_left=0&crop_top=0&crop_width=1320&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-11-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "plantation-buyer-cover-crop-seeds"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/memilih-legum-penutup-tanah-mb-pj-cm-cp-cc.png?crop=region&crop_height=693&crop_left=0&crop_top=0&crop_width=1320&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-12-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/legume-cover-crop-chooser-mb-pj-cm-cp-cc.png?crop=region&crop_height=693&crop_left=0&crop_top=0&crop_width=1320&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-12-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/pagpili-ng-legume-cover-crop-mb-pj-cm-cp-cc.png?crop=region&crop_height=693&crop_left=0&crop_top=0&crop_width=1320&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-12-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/elegir-leguminosa-de-cobertura-mb-pj-cm-cp-cc.png?crop=region&crop_height=693&crop_left=0&crop_top=0&crop_width=1320&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-12-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "pueraria-javanica-vs-mucuna-bracteata-comparison"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/memilih-legum-penutup-tanah-mb-pj-cm-cp-cc.png?crop=region&crop_height=693&crop_left=0&crop_top=0&crop_width=1320&height=630&v=1797953630&width=1200\","
+  },
+  {
+   "id": "art-img-13-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/Kudzuseeds_SoilBoost_04.jpg?v=1931152138786258648&width=1200\","
+  },
+  {
+   "id": "art-img-13-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/Kudzuseeds_SoilBoost_04.jpg?v=1931152138786258648&width=1200\","
+  },
+  {
+   "id": "art-img-13-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/Kudzuseeds_SoilBoost_04.jpg?v=1931152138786258648&width=1200\","
+  },
+  {
+   "id": "art-img-13-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/Kudzuseeds_SoilBoost_04.jpg?v=1931152138786258648&width=1200\","
+  },
+  {
+   "id": "art-img-14-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/Kudzuseeds_SoilBoost_06.jpg?v=4339111547371787389&width=1200\","
+  },
+  {
+   "id": "art-img-14-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/Kudzuseeds_SoilBoost_06.jpg?v=4339111547371787389&width=1200\","
+  },
+  {
+   "id": "art-img-14-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/Kudzuseeds_SoilBoost_06.jpg?v=4339111547371787389&width=1200\","
+  },
+  {
+   "id": "art-img-14-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/Kudzuseeds_SoilBoost_06.jpg?v=4339111547371787389&width=1200\","
+  },
+  {
+   "id": "art-img-15-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/Kudzuseeds_SoilBoost_05.jpg?v=13409210847813901476&width=1200\","
+  },
+  {
+   "id": "art-img-15-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/Kudzuseeds_SoilBoost_05.jpg?v=13409210847813901476&width=1200\","
+  },
+  {
+   "id": "art-img-15-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/Kudzuseeds_SoilBoost_05.jpg?v=13409210847813901476&width=1200\","
+  },
+  {
+   "id": "art-img-15-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Article\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://www.kudzuseeds.com/cdn/shop/files/Kudzuseeds_SoilBoost_05.jpg?v=13409210847813901476&width=1200\","
+  },
+  {
+   "id": "art-date-leonardite-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(?<!\"datePublished\": \"2026-06-16\", )(\"dateModified\"\\s*:\\s*\"2026-10-10\")",
+   "put": "\"datePublished\": \"2026-06-16\", \\1"
+  },
+  {
+   "id": "art-date-leonardite-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(?<!\"datePublished\": \"2026-06-16\", )(\"dateModified\"\\s*:\\s*\"2026-10-10\")",
+   "put": "\"datePublished\": \"2026-06-16\", \\1"
+  },
+  {
+   "id": "art-date-leonardite-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(?<!\"datePublished\": \"2026-06-16\", )(\"dateModified\"\\s*:\\s*\"2026-10-10\")",
+   "put": "\"datePublished\": \"2026-06-16\", \\1"
+  },
+  {
+   "id": "art-date-leonardite-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(?<!\"datePublished\": \"2026-06-16\", )(\"dateModified\"\\s*:\\s*\"2026-10-10\")",
+   "put": "\"datePublished\": \"2026-06-16\", \\1"
+  },
+  {
+   "id": "art-date-soil-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer"
+   ],
+   "find": "(?<!\"datePublished\": \"2026-05-24\", )(\"dateModified\"\\s*:\\s*\"2026-10-10\")",
+   "put": "\"datePublished\": \"2026-05-24\", \\1"
+  },
+  {
+   "id": "art-date-soil-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer"
+   ],
+   "find": "(?<!\"datePublished\": \"2026-05-24\", )(\"dateModified\"\\s*:\\s*\"2026-10-10\")",
+   "put": "\"datePublished\": \"2026-05-24\", \\1"
+  },
+  {
+   "id": "art-date-soil-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer"
+   ],
+   "find": "(?<!\"datePublished\": \"2026-05-24\", )(\"dateModified\"\\s*:\\s*\"2026-10-10\")",
+   "put": "\"datePublished\": \"2026-05-24\", \\1"
+  },
+  {
+   "id": "art-date-soil-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer"
+   ],
+   "find": "(?<!\"datePublished\": \"2026-05-24\", )(\"dateModified\"\\s*:\\s*\"2026-10-10\")",
+   "put": "\"datePublished\": \"2026-05-24\", \\1"
+  },
+  {
+   "id": "art-date-soilboost-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic"
+   ],
+   "find": "(?<!\"datePublished\": \"2026-05-24\", )(\"dateModified\"\\s*:\\s*\"2026-10-10\")",
+   "put": "\"datePublished\": \"2026-05-24\", \\1"
+  },
+  {
+   "id": "art-date-soilboost-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic"
+   ],
+   "find": "(?<!\"datePublished\": \"2026-05-24\", )(\"dateModified\"\\s*:\\s*\"2026-10-10\")",
+   "put": "\"datePublished\": \"2026-05-24\", \\1"
+  },
+  {
+   "id": "art-date-soilboost-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic"
+   ],
+   "find": "(?<!\"datePublished\": \"2026-05-24\", )(\"dateModified\"\\s*:\\s*\"2026-10-10\")",
+   "put": "\"datePublished\": \"2026-05-24\", \\1"
+  },
+  {
+   "id": "art-date-soilboost-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic"
+   ],
+   "find": "(?<!\"datePublished\": \"2026-05-24\", )(\"dateModified\"\\s*:\\s*\"2026-10-10\")",
+   "put": "\"datePublished\": \"2026-05-24\", \\1"
+  },
+  {
+   "id": "prod-img-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Product\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://cdn.shopify.com/s/files/1/0676/3505/2854/files/soilboost-ea-25kg_0bbf79b2-c885-40a4-9a72-d00b85015630.jpg?v=1783110313\","
+  },
+  {
+   "id": "prod-img-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Product\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://cdn.shopify.com/s/files/1/0676/3505/2854/files/soilboost-ea-25kg_0bbf79b2-c885-40a4-9a72-d00b85015630.jpg?v=1783110313\","
+  },
+  {
+   "id": "prod-img-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Product\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://cdn.shopify.com/s/files/1/0676/3505/2854/files/soilboost-ea-25kg_0bbf79b2-c885-40a4-9a72-d00b85015630.jpg?v=1783110313\","
+  },
+  {
+   "id": "prod-img-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"@type\"\\s*:\\s*\"Product\"\\s*,)(?!\\s*\"image\")",
+   "put": "\\1 \"image\": \"https://cdn.shopify.com/s/files/1/0676/3505/2854/files/soilboost-ea-25kg_0bbf79b2-c885-40a4-9a72-d00b85015630.jpg?v=1783110313\","
+  }
+ ]
+}
