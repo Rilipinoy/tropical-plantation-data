@@ -245,7 +245,7 @@ QF = {
                   phone_h="Include your country code", pick="Please choose", qty="area_or_quantity", qty_l="Area (ha) or quantity", qty_h="For example 120 ha, 40 bags or 200 lures",
                   msg_l="Your message", msg_h="Crop, planting date and soil type all help us answer properly.",
                   optin='Send me occasional agronomy updates from Kudzu Seeds Trading. Optional, we will answer your inquiry either way. See our <a href="/pages/privacy-policy">privacy policy</a>.',
-                  btn="Send inquiry", note='We reply within one business day (Philippine time). We use what you send here only to answer your inquiry. We do not sell or share it. See our <a href="/pages/privacy-policy">privacy policy</a>.',
+                  btn="Send inquiry", note='We reply within one business day (Philippine time). We use what you send here only to answer your inquiry. We do not sell it. To see who handles it for us, read our <a href="/pages/privacy-policy">privacy policy</a>.',
                   ok_h="Thank you, your request is in.", ok_t='We reply within one business day (Philippine time). For anything urgent, message us on <a href="https://wa.me/60172374058">WhatsApp</a>.',
                   products=["mucuna-bracteata-mb=Mucuna bracteata (MB)", "pueraria-javanica-pj=Pueraria javanica (PJ)", "calopogonium-mucunoides-cm=Calopogonium mucunoides (CM)",
                             "calopogonium-caeruleum-cc=Calopogonium caeruleum (CC)", "centrosema-pubescens-cp=Centrosema pubescens (CP)", "soilboost-ea=SoilBoost EA soil conditioner",

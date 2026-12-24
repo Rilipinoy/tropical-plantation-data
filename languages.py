@@ -19,7 +19,7 @@ the names of the store's own calculators in that language.
 A rule that finds nothing on a store's pages stops the build (unless marked optional), so a
 change to the English text in build_pages.py cannot leave a page half translated without notice.
 """
-import json, re
+import json, os, re
 
 LANGS = {"kudzu": ["fil", "es", "id"], "chemiseed": ["ms", "id", "es"]}
 ORDER = ["ms", "id", "es", "fil"]
@@ -1064,10 +1064,10 @@ FORM = {
           "es": 'Deseo recibir ocasionalmente novedades de agronomía de Kudzu Seeds Trading. Es opcional; responderemos su consulta de todos modos. Consulte nuestra <a href="/pages/privacy-policy">política de privacidad</a>.',
           "id": 'Kirimi saya kabar agronomi sesekali dari Kudzu Seeds Trading. Opsional, kami tetap menjawab pertanyaan Anda. Lihat <a href="/pages/privacy-policy">kebijakan privasi</a> kami.'}),
         ("Send inquiry", {"fil": "Ipadala ang katanungan", "es": "Enviar consulta", "id": "Kirim pertanyaan"}),
-        ('We reply within one business day (Philippine time). We use what you send here only to answer your inquiry. We do not sell or share it. See our <a href="/pages/privacy-policy">privacy policy</a>.',
-         {"fil": 'Sasagot kami sa loob ng isang araw ng trabaho (oras sa Pilipinas). Ginagamit lamang namin ang ipinadala ninyo dito upang sagutin ang inyong katanungan. Hindi namin ito ibinebenta o ibinabahagi. Tingnan ang aming <a href="/pages/privacy-policy">privacy policy</a>.',
-          "es": 'Respondemos en el plazo de un día hábil (hora de Filipinas). Usamos lo que nos envíe aquí únicamente para responder su consulta. No lo vendemos ni lo compartimos. Consulte nuestra <a href="/pages/privacy-policy">política de privacidad</a>.',
-          "id": 'Kami membalas dalam satu hari kerja (waktu Filipina). Data yang Anda kirim di sini hanya kami gunakan untuk menjawab pertanyaan Anda. Kami tidak menjual atau membagikannya. Lihat <a href="/pages/privacy-policy">kebijakan privasi</a> kami.'}),
+        ('We reply within one business day (Philippine time). We use what you send here only to answer your inquiry. We do not sell it. To see who handles it for us, read our <a href="/pages/privacy-policy">privacy policy</a>.',
+         {"fil": 'Sasagot kami sa loob ng isang araw ng trabaho (oras sa Pilipinas). Ginagamit lamang namin ang ipinadala ninyo dito upang sagutin ang inyong katanungan. Hindi namin ito ibinebenta. Para malaman kung sino ang humahawak nito para sa amin, tingnan ang aming <a href="/pages/privacy-policy">privacy policy</a>.',
+          "es": 'Respondemos en el plazo de un día hábil (hora de Filipinas). Usamos lo que nos envíe aquí únicamente para responder su consulta. No lo vendemos. Para saber quién lo gestiona por nosotros, consulte nuestra <a href="/pages/privacy-policy">política de privacidad</a>.',
+          "id": 'Kami membalas dalam satu hari kerja (waktu Filipina). Data yang Anda kirim di sini hanya kami gunakan untuk menjawab pertanyaan Anda. Kami tidak menjualnya. Untuk mengetahui siapa yang menanganinya bagi kami, lihat <a href="/pages/privacy-policy">kebijakan privasi</a> kami.'}),
         ("Thank you, your request is in.", {"fil": "Salamat, natanggap na namin ang iyong kahilingan.", "es": "Gracias, recibimos su solicitud.", "id": "Terima kasih, permintaan Anda sudah kami terima."}),
         ('We reply within one business day (Philippine time). For anything urgent, message us on <a href="https://wa.me/60172374058">WhatsApp</a>.',
          {"fil": 'Sasagot kami sa loob ng isang araw ng trabaho (oras sa Pilipinas). Kung apurahan, i-message kami sa <a href="https://wa.me/60172374058">WhatsApp</a>.',
@@ -1075,6 +1075,8 @@ FORM = {
           "id": 'Kami membalas dalam satu hari kerja (waktu Filipina). Untuk hal mendesak, kirim pesan kepada kami di <a href="https://wa.me/60172374058">WhatsApp</a>.'}),
     ],
 }
+
+COUNTRY_NAMES = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "country_names.json"), encoding="utf-8"))
 
 def run_form(block, brand, lang, hits):
     """The form or its thank-you note with the visible wording in the language. Pieces are matched
@@ -1093,4 +1095,10 @@ def run_form(block, brand, lang, hits):
             n += block.count(en)
             block = block.replace(en, tr)
         hits[("form", i)] = hits.get(("form", i), 0) + n
+    # 24 Dec 2026: the country list reads in the page's language (as on the contact page); the form still sends the English name
+    # Kudzu only for now: Chemiseed's pages follow in its own round (its contact page has the names in ms, id, es)
+    for en, tr in (COUNTRY_NAMES.get(lang, {}) if brand == "kudzu" else {}).items():
+        q = en.replace("'", "&#x27;")
+        for a in {en, q}:
+            block = block.replace("<option>%s</option>" % a, '<option value="%s">%s</option>' % (a, tr.replace("'", "&#x27;")))
     return block
