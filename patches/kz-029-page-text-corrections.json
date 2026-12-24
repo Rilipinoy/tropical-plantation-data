@@ -1,7 +1,7 @@
 {
  "store": "kudzu",
- "active": true,
- "apply": true,
+ "active": false,
+ "apply": false,
  "languages": [
   "fil",
   "es",
@@ -10,7 +10,7 @@
   "fr"
  ],
  "report_outdated": true,
- "status": "APPLIED 24 Dec 2026, on Shaharil's yes of 21:32 MYT. Text corrections on 12 pages, 5 products and 1 article in up to six languages, from the points D1, D2, D4, D12, D13, D16, D17 and D18, and three Filipino screen reader labels (claude/English_Page_Points_Proposals_2026-12-24.md). Apply only if every rule reports exactly the number in its field expected, and 0 errors. No figure, price or product fact is changed.",
+ "status": "APPLIED 24 Dec 2026, 21:36 MYT, on Shaharil's yes of 21:32 (report 6106e9b: 72 texts, 201 corrections, 0 errors, nothing left). SWITCHED OFF. Text corrections on 12 pages, 5 products and 1 article in up to six languages, from the points D1, D2, D4, D12, D13, D16, D17 and D18, and three Filipino screen reader labels (claude/English_Page_Points_Proposals_2026-12-24.md). Apply only if every rule reports exactly the number in its field expected, and 0 errors. No figure, price or product fact is changed.",
  "rules": [
   {
    "id": "d17-about-us-en-1",
