@@ -1,0 +1,1297 @@
+{
+ "check": [],
+ "errors": [],
+ "left_after": [
+  {
+   "action": "change",
+   "handle": "tools",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<li>\n\n<a href=\"/fil/pages/unit-converter\">Converter ng yunit pang-agrikultura</a>: nagko-c"
+   ],
+   "n": 1,
+   "near": "produkto ang isang target rate ayon sa pananim, lugar, at pamamaraan.</li>\n\n    <li>\n\n<a href=\"/fil/pages/unit-converter\">Converter ng yunit pang-agrikultura</a>: nagko-convert ng lugar, timbang, at bawat-lugar na rate tulad ng kilo bawat ektarya.</li>\n<li>\n<a href=\"/fil/pages/plantation-data\">Datos ng plantasyon</a>: bukas na dat",
+   "note": false,
+   "rule": "list-tools-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "tools",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<li>\n<a href=\"/es/pages/unit-converter\">Conversor de unidades agrícolas</a>: convierte sup"
+   ],
+   "n": 1,
+   "near": "antidad total de producto según el cultivo, la superficie y el método.</li>\n    <li>\n<a href=\"/es/pages/unit-converter\">Conversor de unidades agrícolas</a>: convierte superficie, peso y dosis por superficie, como kilogramos por hectárea.</li>\n<li>\n<a href=\"/es/pages/plantation-data\">Datos de plantaciones</a>: cifras abie",
+   "note": false,
+   "rule": "list-tools-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "tools",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<li>\n<a href=\"/id/pages/unit-converter\">Konverter satuan pertanian</a>: mengonversi luas, "
+   ],
+   "n": 1,
+   "near": "n menjadi jumlah total produk menurut tanaman, luas lahan, dan metode.</li>\n    <li>\n<a href=\"/id/pages/unit-converter\">Konverter satuan pertanian</a>: mengonversi luas, berat, dan dosis per satuan luas seperti kilogram per hektare.</li>\n<li>\n<a href=\"/id/pages/plantation-data\">Data perkebunan</a>: angka terbuka unt",
+   "note": false,
+   "rule": "list-tools-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "trust",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<div class=\"kzq-cta\">"
+   ],
+   "n": 1,
+   "near": "e imported into the destination country remains the buyer's responsibility.</p>\n<div class=\"kzq-cta\">\n<h2>Ask for the paperwork before you order</h2>\n<p>Certificates of analysis, ph",
+   "note": false,
+   "rule": "faq-trust-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "trust",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<div class=\"kzq-cta\">"
+   ],
+   "n": 1,
+   "near": "irma na legal na maaaring i-import ang mga produkto sa bansang destinasyon.</p>\n<div class=\"kzq-cta\">\n<h2>Hingin ang mga papeles bago ka mag-order</h2>\n<p>Makukuha kapag hiniling an",
+   "note": false,
+   "rule": "faq-trust-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "trust",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<div class=\"kzq-cta\">"
+   ],
+   "n": 1,
+   "near": "egalmente en el país de destino sigue siendo responsabilidad del comprador.</p>\n<div class=\"kzq-cta\">\n<h2>Pida la documentación antes de hacer su pedido</h2>\n<p>Los certificados de ",
+   "note": false,
+   "rule": "faq-trust-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "trust",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<div class=\"kzq-cta\">"
+   ],
+   "n": 1,
+   "near": "h secara sah diimpor ke negara tujuan tetap menjadi tanggung jawab pembeli.</p>\n<div class=\"kzq-cta\">\n<h2>Minta dokumennya sebelum Anda memesan</h2>\n<p>Sertifikat analisis, dokumen ",
+   "note": false,
+   "rule": "faq-trust-id",
+   "type": "page"
+  }
+ ],
+ "mode": "applied",
+ "outdated": [
+  {
+   "handle": "cover-crop-seeds-southeast-asia",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-southeast-asia",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-latin-america",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-latin-america",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-south-asia-india",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-africa",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "knowledge-hub",
+   "key": "body_html",
+   "locale": "es",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "meta_description",
+   "locale": "fil",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "meta_description",
+   "locale": "es",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "fil",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "es",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "buy-rhinoceros-beetle-traps-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "type": "page"
+  },
+  {
+   "handle": "the-science-behind-soil-health-a-beginners-guide",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "from-crop-loss-to-crop-boss-conquering-acidic-soil-challenges",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "how-humic-acid-works-in-agriculture",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "from-bare-to-bountiful-cover-crops-for-healthy-soil",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "the-role-of-leguminous-plants-in-soil-fertility",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "benih-cover-crop-reklamasi-tambang-indonesia",
+   "key": "summary_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "title",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "summary_html",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_title",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_description",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "title",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "summary_html",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_title",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_description",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "title",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "summary_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_title",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "calopogonium-caeruleum-shaded-ph-plantations",
+   "key": "summary_html",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "calopogonium-caeruleum-shaded-ph-plantations",
+   "key": "summary_html",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "calopogonium-caeruleum-shaded-ph-plantations",
+   "key": "summary_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "pueraria-javanica-not-invasive-kudzu",
+   "key": "body_html",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "pueraria-javanica-not-invasive-kudzu",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "meta_description",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "summary_html",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "meta_description",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "summary_html",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "summary_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "pueraria-philippine-rubber-interrows",
+   "key": "body_html",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "pueraria-philippine-rubber-interrows",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "title",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "summary_html",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_title",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_description",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "title",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "summary_html",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_title",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_description",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "title",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "summary_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_title",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "humic-acid-soil-conditioner-evidence-tropical-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "humic-acid-soil-conditioner-evidence-tropical-plantations",
+   "key": "meta_title",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "cane-phorus",
+   "key": "body_html",
+   "locale": "id",
+   "type": "product"
+  },
+  {
+   "handle": "52631960158518",
+   "key": "value",
+   "locale": "fil",
+   "type": "metafield"
+  },
+  {
+   "handle": "52674273673526",
+   "key": "value",
+   "locale": "fil",
+   "type": "metafield"
+  },
+  {
+   "handle": "52674273673526",
+   "key": "value",
+   "locale": "es",
+   "type": "metafield"
+  },
+  {
+   "handle": "52674273673526",
+   "key": "value",
+   "locale": "id",
+   "type": "metafield"
+  },
+  {
+   "handle": "52821954199862",
+   "key": "value",
+   "locale": "fil",
+   "type": "metafield"
+  },
+  {
+   "handle": "52821954199862",
+   "key": "value",
+   "locale": "es",
+   "type": "metafield"
+  },
+  {
+   "handle": "52821954199862",
+   "key": "value",
+   "locale": "id",
+   "type": "metafield"
+  },
+  {
+   "handle": "190532374102326",
+   "key": "value",
+   "locale": "fil",
+   "type": "metafield"
+  },
+  {
+   "handle": "190532374102326",
+   "key": "value",
+   "locale": "es",
+   "type": "metafield"
+  },
+  {
+   "handle": "190532374102326",
+   "key": "value",
+   "locale": "id",
+   "type": "metafield"
+  }
+ ],
+ "patch": "kz-031-question-data",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "[\n        { \"@type\": \"Question\", \"name\": \"How is Kudzu Seeds Trading related to Chemiseed?"
+   ],
+   "n": 1,
+   "near": "com/#organization\" }\n    },\n    {\n      \"@type\": \"FAQPage\",\n      \"mainEntity\": [\n        { \"@type\": \"Question\", \"name\": \"How is Kudzu Seeds Trading related to Chemiseed?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"Kudzu Seeds Trading is the Philippines-based sister company of Chemiseed Sdn. Bhd. (Malaysia). It supplies buyers from Davao City, Philippines.\" } },\n        { \"@type\": \"Question\", \"name\": \"Where is Kudzu Seeds Trading based, and where do you ship?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"Kudzu Seeds Trading is headquartered in Davao City, Philippines. It supplies buyers across the Philippines and, on request, worldwide from Davao City. Every seed export consignment travels with a phytosanitary certificate issued by the Philippine Bureau of Plant Industry (BPI), the national plant protection organization. The certificate attests to inspection at origin and does not by itself authorize import, so import permits and admissibility remain the buyer’s responsibility.\" } },\n        { \"@type\": \"Question\", \"name\": \"What products does Kudzu Seeds Trading supply?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"Five tropical legume cover crop species (Mucuna bracteata, Pueraria javanica, Calopogonium mucunoides, Centrosema pubescens and Calopogonium caeruleum), the SoilBoost EA humic acid soil conditioner, the Hyacinth Plus organic soil amendment, RB Lure pheromone lures and traps for the rhinoceros beetle, oil palm harvesting poles and coconet (coco coir net) for slope protection.\" } },\n        { \"@type\": \"Question\", \"name\": \"Is Pueraria javanica the same as invasive kudzu?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"No. Pueraria javanica, tropical kudzu, is a cultivated leguminous cover crop grown in tropical plantations. It is a different species from the temperate invasive kudzu, Pueraria montana var. lobata, which is restricted in some countries.\" } },\n        { \"@type\": \"Question\", \"name\": \"Is SoilBoost EA certified organic?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"No, and Kudzu Seeds Trading does not claim it is. SoilBoost EA is derived from leonardite, a mined oxidized lignite. Hyacinth Plus is a separate product and is certified organic by BAFS and Control Union of the Philippines.\" } },\n        { \"@type\": \"Question\", \"name\": \"Do you supply plantations, governments and smallholder farmers?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"Yes. Kudzu Seeds Trading supplies plantation companies, government and institutional programs, agricultural distributors and individual smallholder farmers, with pricing by quotation.\" } }\n      ]\n    }\n  ]\n}\n</script>",
+   "note": false,
+   "rule": "faq-about-us-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "[\n        { \"@type\": \"Question\", \"name\": \"Ano ang ugnayan ng Kudzu Seeds Trading at ng Che"
+   ],
+   "n": 1,
+   "near": "com/#organization\" }\n    },\n    {\n      \"@type\": \"FAQPage\",\n      \"mainEntity\": [\n        { \"@type\": \"Question\", \"name\": \"Ano ang ugnayan ng Kudzu Seeds Trading at ng Chemiseed?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"Ang Kudzu Seeds Trading ang kapatid na kumpanya ng Chemiseed Sdn. Bhd. (Malaysia) na nakabase sa Pilipinas. Nagsusuplay ito sa mga mamimili mula sa Davao City, Pilipinas.\" } },\n        { \"@type\": \"Question\", \"name\": \"Saan nakabase ang Kudzu Seeds Trading, at saan kayo nagpapadala?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"Nasa Davao City, Pilipinas ang aming headquarters. Nagsusuplay kami sa mga mamimili sa buong Pilipinas at, kapag hiniling, sa buong mundo mula sa Davao City. Ang bawat export na kargamento ng binhi ay may kasamang phytosanitary certificate na inisyu ng Philippine Bureau of Plant Industry (BPI), ang national plant protection organization. Pinapatunayan ng certificate ang inspeksyon sa pinagmulan at hindi ito mismo nagbibigay ng pahintulot sa pag-import, kaya ang import permit at ang pagtanggap sa bansang pupuntahan ay responsibilidad ng mamimili.\" } },\n        { \"@type\": \"Question\", \"name\": \"Anong mga produkto ang sinu-supply ng Kudzu Seeds Trading?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"Limang species ng tropical legume cover crop (Mucuna bracteata, Pueraria javanica, Calopogonium mucunoides, Centrosema pubescens at Calopogonium caeruleum), ang SoilBoost EA humic acid soil conditioner, ang Hyacinth Plus organic na pampabuti ng lupa, ang RB Lure pheromone lure at trap para sa rhinoceros beetle, oil palm harvesting pole at coconet (coco coir net) para sa proteksyon ng dalisdis.\" } },\n        { \"@type\": \"Question\", \"name\": \"Ang Pueraria javanica ba ay kapareho ng invasive na kudzu?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"Hindi. Ang Pueraria javanica, o tropical kudzu, ay isang inaalagaang leguminous cover crop na itinatanim sa mga tropikal na plantasyon. Ibang species ito sa invasive na kudzu ng mga temperate na bansa, ang Pueraria montana var. lobata, na ipinagbabawal o nililimitahan sa ilang bansa.\" } },\n        { \"@type\": \"Question\", \"name\": \"Certified organic ba ang SoilBoost EA?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"Hindi, at hindi iyon sinasabi ng Kudzu Seeds Trading. Ang SoilBoost EA ay galing sa leonardite, isang minang oxidized lignite. Ang Hyacinth Plus ay hiwalay na produkto at certified organic ng BAFS at ng Control Union ng Pilipinas.\" } },\n        { \"@type\": \"Question\", \"name\": \"Nagsu-supply ba kayo sa mga plantasyon, gobyerno at maliliit na magsasaka?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"Oo. Nagsu-supply kami sa mga kumpanya ng plantasyon, mga programa ng gobyerno at institusyon, mga agricultural distributor at indibidwal na maliliit na magsasaka, na may presyong ibinibigay sa quotation.\" } }\n      ]\n    }\n  ]\n}\n</script>",
+   "note": false,
+   "rule": "faq-about-us-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "[\n        { \"@type\": \"Question\", \"name\": \"¿Qué relación tiene Kudzu Seeds Trading con Chem"
+   ],
+   "n": 1,
+   "near": "com/#organization\" }\n    },\n    {\n      \"@type\": \"FAQPage\",\n      \"mainEntity\": [\n        { \"@type\": \"Question\", \"name\": \"¿Qué relación tiene Kudzu Seeds Trading con Chemiseed?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"Kudzu Seeds Trading es la empresa hermana, con sede en Filipinas, de Chemiseed Sdn. Bhd. (Malasia). Abastece a los compradores desde la ciudad de Davao, Filipinas.\" } },\n        { \"@type\": \"Question\", \"name\": \"¿Dónde tiene su sede Kudzu Seeds Trading y a dónde envían?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"Kudzu Seeds Trading tiene su sede en la ciudad de Davao, Filipinas. Abastece a compradores en toda Filipinas y, a pedido, en todo el mundo desde la ciudad de Davao. Cada envío de exportación de semilla viaja con un certificado fitosanitario emitido por el Bureau of Plant Industry (BPI) de Filipinas, la organización nacional de protección fitosanitaria. El certificado da fe de la inspección en origen y no autoriza por sí solo la importación, por lo que los permisos de importación y la admisibilidad siguen siendo responsabilidad del comprador.\" } },\n        { \"@type\": \"Question\", \"name\": \"¿Qué productos suministra Kudzu Seeds Trading?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"Cinco especies tropicales de leguminosas de cobertura (Mucuna bracteata, Pueraria javanica, Calopogonium mucunoides, Centrosema pubescens y Calopogonium caeruleum), el acondicionador de suelo de ácido húmico SoilBoost EA, la enmienda orgánica de suelo Hyacinth Plus, los cebos y trampas de feromona RB Lure para escarabajo rinoceronte, varas de cosecha para palma de aceite y Coconet (malla de fibra de coco) para la protección de taludes.\" } },\n        { \"@type\": \"Question\", \"name\": \"¿Es Pueraria javanica lo mismo que el kudzu invasor?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"No. Pueraria javanica, el kudzu tropical, es una leguminosa de cobertura cultivada en plantaciones tropicales. Es una especie distinta del kudzu invasor de zonas templadas, Pueraria montana var. lobata, que está restringido en algunos países.\" } },\n        { \"@type\": \"Question\", \"name\": \"¿Tiene SoilBoost EA certificación orgánica?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"No, y Kudzu Seeds Trading no afirma que la tenga. SoilBoost EA se deriva de la leonardita, un lignito oxidado de origen minero. Hyacinth Plus es un producto aparte y está certificado como orgánico por BAFS y por Control Union de Filipinas.\" } },\n        { \"@type\": \"Question\", \"name\": \"¿Abastecen a plantaciones, gobiernos y pequeños productores?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"Sí. Kudzu Seeds Trading abastece a empresas de plantaciones, programas gubernamentales e institucionales, distribuidores agrícolas y pequeños productores individuales, con precios por cotización.\" } }\n      ]\n    }\n  ]\n}\n</script>",
+   "note": false,
+   "rule": "faq-about-us-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "[\n        { \"@type\": \"Question\", \"name\": \"Apa hubungan Kudzu Seeds Trading dengan Chemisee"
+   ],
+   "n": 1,
+   "near": "com/#organization\" }\n    },\n    {\n      \"@type\": \"FAQPage\",\n      \"mainEntity\": [\n        { \"@type\": \"Question\", \"name\": \"Apa hubungan Kudzu Seeds Trading dengan Chemiseed?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"Kudzu Seeds Trading adalah perusahaan saudara Chemiseed Sdn. Bhd. (Malaysia) yang berbasis di Filipina. Perusahaan ini memasok pembeli dari Davao City, Filipina.\" } },\n        { \"@type\": \"Question\", \"name\": \"Di mana Kudzu Seeds Trading berkantor, dan ke mana saja Anda mengirim?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"Kudzu Seeds Trading berkantor pusat di Davao City, Filipina. Perusahaan ini memasok pembeli di seluruh Filipina dan, atas permintaan, ke seluruh dunia dari Davao City. Setiap kiriman ekspor benih disertai sertifikat fitosanitari yang diterbitkan oleh Bureau of Plant Industry (BPI) Filipina, organisasi perlindungan tanaman nasional. Sertifikat tersebut menerangkan pemeriksaan di tempat asal dan tidak dengan sendirinya mengizinkan impor, sehingga izin impor dan kelayakan masuk tetap menjadi tanggung jawab pembeli.\" } },\n        { \"@type\": \"Question\", \"name\": \"Produk apa saja yang dipasok Kudzu Seeds Trading?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"Lima spesies kacangan penutup tanah tropis (Mucuna bracteata, Pueraria javanica, Calopogonium mucunoides, Centrosema pubescens, dan Calopogonium caeruleum), pembenah tanah asam humat SoilBoost EA, pembenah tanah organik Hyacinth Plus, feromon pemikat dan perangkap kumbang tanduk RB Lure, galah panen kelapa sawit, dan Coconet (jaring sabut kelapa) untuk perlindungan lereng.\" } },\n        { \"@type\": \"Question\", \"name\": \"Apakah Pueraria javanica sama dengan kudzu invasif?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"Tidak. Pueraria javanica, kudzu tropis, adalah kacangan penutup tanah budi daya yang ditanam di perkebunan tropis. Spesies ini berbeda dari kudzu invasif daerah beriklim sedang, Pueraria montana var. lobata, yang dibatasi di beberapa negara.\" } },\n        { \"@type\": \"Question\", \"name\": \"Apakah SoilBoost EA bersertifikat organik?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"Tidak, dan Kudzu Seeds Trading tidak mengklaim demikian. SoilBoost EA berasal dari leonardit, lignit teroksidasi hasil tambang. Hyacinth Plus adalah produk terpisah dan bersertifikat organik dari BAFS dan Control Union Filipina.\" } },\n        { \"@type\": \"Question\", \"name\": \"Apakah Anda memasok perkebunan, pemerintah, dan pekebun kecil?\", \"acceptedAnswer\": { \"@type\": \"Answer\", \"text\": \"Ya. Kudzu Seeds Trading memasok perusahaan perkebunan, program pemerintah dan lembaga, distributor pertanian, dan pekebun kecil perorangan, dengan harga berdasarkan penawaran.\" } }\n      ]\n    }\n  ]\n}\n</script>",
+   "note": false,
+   "rule": "faq-about-us-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "ar",
+   "matched": [
+    "[{\"@type\": \"Question\", \"name\": \"ما علاقة Kudzu Seeds Trading بـ Chemiseed؟\", \"acceptedAnsw"
+   ],
+   "n": 1,
+   "near": "https://www.kudzuseeds.com/#organization\"}}, {\"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"ما علاقة Kudzu Seeds Trading بـ Chemiseed؟\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Kudzu Seeds Trading هي الشركة الشقيقة في الفلبين لشركة Chemiseed Sdn. Bhd. (ماليزيا). وتورّد للمشترين من مدينة دافاو في الفلبين.\"}}, {\"@type\": \"Question\", \"name\": \"أين مقر Kudzu Seeds Trading، وإلى أين تشحنون؟\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"يقع المقر الرئيسي لـ Kudzu Seeds Trading في مدينة دافاو في الفلبين. وتورّد للمشترين في أنحاء الفلبين، وتشحن من مدينة دافاو إلى أنحاء العالم عند الطلب. وترافق كل شحنة تصدير بذور شهادة صحة نباتية صادرة عن مكتب الصناعة النباتية (Bureau of Plant Industry, BPI) في الفلبين، وهو المنظمة الوطنية لوقاية النباتات. وتشهد الشهادة بالفحص عند المنشأ ولا تجيز الاستيراد بذاتها، لذا تبقى تصاريح الاستيراد والسماح بدخول البضاعة مسؤولية المشتري.\"}}, {\"@type\": \"Question\", \"name\": \"ما المنتجات التي تورّدها Kudzu Seeds Trading؟\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"خمسة أنواع استوائية من محاصيل التغطية البقولية (Mucuna bracteata و Pueraria javanica و Calopogonium mucunoides و Centrosema pubescens و Calopogonium caeruleum)، ومحسّن التربة بحمض الهيوميك SoilBoost EA، ومحسّن التربة العضوي Hyacinth Plus، وجاذبات RB Lure الفرمونية ومصائدها لخنفساء وحيد القرن، وعصي حصاد نخيل الزيت، و Coconet (شبكة ألياف جوز الهند) لحماية المنحدرات.\"}}, {\"@type\": \"Question\", \"name\": \"هل Pueraria javanica هو نفسه الكودزو الغازي؟\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"لا. Pueraria javanica، أو الكودزو الاستوائي، محصول تغطية بقولي يُزرع في المزارع الاستوائية. وهو نوع مختلف عن الكودزو الغازي في المناطق المعتدلة، Pueraria montana var. lobata، المقيَّد في بعض الدول.\"}}, {\"@type\": \"Question\", \"name\": \"هل SoilBoost EA حاصل على شهادة الزراعة العضوية؟\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"لا، ولا تدّعي Kudzu Seeds Trading ذلك. SoilBoost EA مستخلص من الليونارديت، وهو ليغنيت مؤكسد يُستخرج من المناجم. أما Hyacinth Plus فمنتج مستقل حاصل على شهادة الزراعة العضوية من BAFS و Control Union في الفلبين.\"}}, {\"@type\": \"Question\", \"name\": \"هل تورّدون للمزارع والحكومات وصغار المزارعين؟\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"نعم. تورّد Kudzu Seeds Trading لشركات المزارع، والبرامج الحكومية والمؤسسية، وموزّعي المُدخلات الزراعية، وصغار المزارعين الأفراد، والتسعير بعرض سعر.\"}}]}]}\n</script>",
+   "note": false,
+   "rule": "faq-about-us-ar",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "[{\"@type\": \"Question\", \"name\": \"Quel est le lien entre Kudzu Seeds Trading et Chemiseed ?\""
+   ],
+   "n": 1,
+   "near": "https://www.kudzuseeds.com/#organization\"}}, {\"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Quel est le lien entre Kudzu Seeds Trading et Chemiseed ?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Kudzu Seeds Trading est la société sœur, basée aux Philippines, de Chemiseed Sdn. Bhd. (Malaisie). Elle fournit les acheteurs depuis Davao City, aux Philippines.\"}}, {\"@type\": \"Question\", \"name\": \"Où Kudzu Seeds Trading est-elle établie, et où expédiez-vous ?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Le siège de Kudzu Seeds Trading se trouve à Davao City, aux Philippines. Elle approvisionne des acheteurs dans toutes les Philippines et, sur demande, dans le monde entier depuis Davao City. Chaque envoi de semences à l'exportation voyage avec un certificat phytosanitaire délivré par le Bureau of Plant Industry (BPI) des Philippines, l'organisation nationale de la protection des végétaux. Le certificat atteste de l'inspection à l'origine et n'autorise pas à lui seul l'importation ; les permis d'importation et l'admissibilité restent donc de la responsabilité de l'acheteur.\"}}, {\"@type\": \"Question\", \"name\": \"Quels produits Kudzu Seeds Trading fournit-elle ?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Cinq espèces tropicales de légumineuses de couverture (Mucuna bracteata, Pueraria javanica, Calopogonium mucunoides, Centrosema pubescens et Calopogonium caeruleum), l'amendement du sol à l'acide humique SoilBoost EA, l'amendement organique du sol Hyacinth Plus, les leurres et pièges à phéromone RB Lure pour le scarabée rhinocéros, des perches de récolte pour palmier à huile et Coconet (filet en fibre de coco) pour la protection des talus.\"}}, {\"@type\": \"Question\", \"name\": \"Pueraria javanica est-il le même que le kudzu envahissant ?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Non. Pueraria javanica, le kudzu tropical, est une légumineuse de couverture cultivée dans les plantations tropicales. C'est une espèce différente du kudzu envahissant des régions tempérées, Pueraria montana var. lobata, qui est soumis à restriction dans certains pays.\"}}, {\"@type\": \"Question\", \"name\": \"SoilBoost EA est-il certifié biologique ?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Non, et Kudzu Seeds Trading ne le prétend pas. SoilBoost EA est issu de léonardite, un lignite oxydé extrait de mines. Hyacinth Plus est un produit distinct, certifié biologique par le BAFS et Control Union aux Philippines.\"}}, {\"@type\": \"Question\", \"name\": \"Fournissez-vous les plantations, les pouvoirs publics et les petits exploitants ?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Oui. Kudzu Seeds Trading fournit les sociétés de plantation, les programmes publics et institutionnels, les distributeurs agricoles et les petits exploitants individuels, avec des prix sur devis.\"}}]}]}\n</script>",
+   "note": false,
+   "rule": "faq-about-us-fr",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "faqs",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "[{\"@type\":\"Question\",\"name\":\"Who is Kudzu Seeds Trading?\",\"acceptedAnswer\":{\"@type\":\"Answe"
+   ],
+   "n": 1,
+   "near": "\",\"name\":\"Kudzu Seeds Trading\",\"url\":\"https://www.kudzuseeds.com\"},\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Who is Kudzu Seeds Trading?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Kudzu Seeds Trading is a Philippine supplier of legume cover crop seed, soil conditioner and rhinoceros beetle lures and traps to plantations since 2002, based in Davao City. It is the Philippines-based sister company of Chemiseed Sdn. Bhd.\"}},{\"@type\":\"Question\",\"name\":\"Is Kudzu Seeds' kudzu the invasive kudzu vine?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Kudzu Seeds Trading supplies Pueraria javanica, known as tropical kudzu, a cultivated leguminous cover crop. It is a different species from Pueraria montana var. lobata, the aggressive vine restricted in parts of North America.\"}},{\"@type\":\"Question\",\"name\":\"Which cover crop species does Kudzu Seeds supply?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Five tropical leguminous species: Pueraria javanica (PJ), Calopogonium mucunoides (CM), Centrosema pubescens (CP), Calopogonium caeruleum (CC) and Mucuna bracteata (MB).\"}},{\"@type\":\"Question\",\"name\":\"What is SoilBoost EA and what is in it?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"SoilBoost EA is a humic acid soil conditioner made from Leonardite ore and manufactured exclusively for Chemiseed Sdn. Bhd. and Kudzu Seeds Trading. It contains humic substances from Leonardite and approximately 0.45% sulfur, and has a pH of 3.84.\"}},{\"@type\":\"Question\",\"name\":\"How much SoilBoost EA do I apply?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Broadcast 50 to 100 kg per hectare and incorporate before planting, or apply 10 to 15 kg per hectare dissolved in water as a fertigation or soil drench. For tree crops, 20 to 50 g per planting hole, or 100 to 200 g per mature tree annually. Reapply every three to six months.\"}},{\"@type\":\"Question\",\"name\":\"Is SoilBoost EA a fertilizer?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. It is a soil conditioner and does not supply NPK. It is used to support soil structure and root-zone conditions alongside a fertilizer program, not instead of one.\"}},{\"@type\":\"Question\",\"name\":\"Is SoilBoost EA a fungicide or pesticide?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. SoilBoost EA is a soil conditioner. It is not a fungicide, pesticide, plant protection product, or standalone treatment for Fusarium TR4, Phytophthora, or any crop disease. It may support soil structure and root-zone conditions as part of a broader agronomy program, but disease management must follow local agronomist, regulatory, sanitation, drainage, and resistant-variety guidance.\"}},{\"@type\":\"Question\",\"name\":\"How does RB Lure work?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"RB Lure is an aggregation pheromone sachet using ethyl 4-methyloctanoate, used with a trap to monitor and mass-trap adult rhinoceros beetle (Oryctes rhinoceros) in oil palm and coconut. It is a monitoring and mass-trapping tool and contains no insecticide. Manufactured for Chemiseed Sdn. Bhd. by ChemTica International, S.A. (Costa Rica); supplied in the Philippines and for export by Kudzu Seeds Trading.\"}},{\"@type\":\"Question\",\"name\":\"How do I get a price from Kudzu Seeds?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Everything is supplied by quotation. Prices depend on species, quantity, destination and timing. Send your requirement through the quotation request form at https://www.kudzuseeds.com/pages/contact or on WhatsApp. We reply within one business day (Philippine time).\"}},{\"@type\":\"Question\",\"name\":\"What documents come with a Kudzu Seeds shipment?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Orders are shipped from Davao City, Philippines. Export shipments of seed and other plant products carry a phytosanitary certificate issued by the Bureau of Plant Industry (BPI). It attests to inspection at origin and does not by itself authorize import; import permits and admissibility remain the responsibility of the buyer. Germination and purity test results for the lot supplied are available on request.\"}}]}\n</script>",
+   "note": false,
+   "rule": "faq-faqs-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "faqs",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "[{\"@type\":\"Question\",\"name\":\"Sino ang Kudzu Seeds Trading?\",\"acceptedAnswer\":{\"@type\":\"Ans"
+   ],
+   "n": 1,
+   "near": "\",\"name\":\"Kudzu Seeds Trading\",\"url\":\"https://www.kudzuseeds.com\"},\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Sino ang Kudzu Seeds Trading?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ang Kudzu Seeds Trading ay tagapagtustos sa Pilipinas ng binhi ng legume cover crop, soil conditioner at pang-akit (lure) at trap para sa rhinoceros beetle sa mga plantasyon mula pa noong 2002, na nakabase sa Davao City. Ito ang kapatid na kumpanya ng Chemiseed Sdn. Bhd. na nakabase sa Pilipinas.\"}},{\"@type\":\"Question\",\"name\":\"Ang kudzu ba ng Kudzu Seeds ay ang invasive na kudzu vine?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Hindi. Nagsusuplay ang Kudzu Seeds Trading ng Pueraria javanica, na kilala bilang tropical kudzu, isang inaalagaang leguminous cover crop. Iba itong species sa Pueraria montana var. lobata, ang agresibong baging na pinaghihigpitan sa ilang bahagi ng North America.\"}},{\"@type\":\"Question\",\"name\":\"Aling mga cover crop species ang isinusuplay ng Kudzu Seeds?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Limang tropical na leguminous species: Pueraria javanica (PJ), Calopogonium mucunoides (CM), Centrosema pubescens (CP), Calopogonium caeruleum (CC) at Mucuna bracteata (MB).\"}},{\"@type\":\"Question\",\"name\":\"Ano ang SoilBoost EA at ano ang laman nito?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ang SoilBoost EA ay isang humic acid soil conditioner na gawa sa Leonardite ore at eksklusibong ginawa para sa Chemiseed Sdn. Bhd. at Kudzu Seeds Trading. Naglalaman ito ng humic substances mula sa Leonardite at humigit-kumulang 0.45% sulfur, at may pH na 3.84.\"}},{\"@type\":\"Question\",\"name\":\"Gaano karaming SoilBoost EA ang ilalagay ko?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Isabog ang 50 hanggang 100 kg bawat ektarya at ihalo sa lupa bago magtanim, o maglagay ng 10 hanggang 15 kg bawat ektarya na tinunaw sa tubig bilang fertigation o soil drench. Para sa mga punong pananim, 20 hanggang 50 g bawat butas na tataniman, o 100 hanggang 200 g bawat punong nasa hustong gulang taun-taon. Ulitin bawat tatlo hanggang anim na buwan.\"}},{\"@type\":\"Question\",\"name\":\"Pataba ba ang SoilBoost EA?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Hindi. Isa itong soil conditioner at hindi ito nagbibigay ng NPK. Ginagamit ito upang suportahan ang istruktura ng lupa at ang mga kondisyon sa root zone kasabay ng programa sa pataba, hindi kapalit nito.\"}},{\"@type\":\"Question\",\"name\":\"Fungicide o pesticide ba ang SoilBoost EA?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Hindi. Ang SoilBoost EA ay isang soil conditioner. Hindi ito fungicide, pesticide, plant protection product, o standalone na panggagamot para sa Fusarium TR4, Phytophthora, o anumang sakit ng pananim. Maaari nitong suportahan ang istruktura ng lupa at ang mga kondisyon sa root zone bilang bahagi ng mas malawak na programa sa agronomiya, ngunit ang pamamahala ng sakit ay dapat sumunod sa gabay ng lokal na agronomist, sa mga regulasyon, at sa gabay sa sanitasyon, drainage, at resistant variety.\"}},{\"@type\":\"Question\",\"name\":\"Paano gumagana ang RB Lure?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ang RB Lure ay isang aggregation pheromone sachet na gumagamit ng ethyl 4-methyloctanoate, na ginagamit kasama ng trap upang i-monitor at i-mass-trap ang mga adult na rhinoceros beetle (Oryctes rhinoceros) sa oil palm at niyog. Isa itong kasangkapan sa monitoring at mass trapping at walang insecticide. Ginawa para sa Chemiseed Sdn. Bhd. ng ChemTica International, S.A. (Costa Rica); isinusuplay sa Pilipinas at para sa export ng Kudzu Seeds Trading.\"}},{\"@type\":\"Question\",\"name\":\"Paano makakakuha ng presyo mula sa Kudzu Seeds?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Lahat ay isinusuplay sa pamamagitan ng quotation. Nakadepende ang presyo sa species, dami, destinasyon at panahon. Ipadala ang iyong kailangan sa pamamagitan ng form para sa quotation sa https://www.kudzuseeds.com/fil/pages/contact o sa WhatsApp. Sasagot kami sa loob ng isang araw ng trabaho (oras sa Pilipinas).\"}},{\"@type\":\"Question\",\"name\":\"Anong mga dokumento ang kasama ng shipment ng Kudzu Seeds?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ipinapadala ang mga order mula sa Davao City, Pilipinas. May kasamang phytosanitary certificate na inilalabas ng Bureau of Plant Industry (BPI) ang mga export shipment ng binhi at iba pang produktong halaman. Pinatutunayan nito ang inspeksiyon sa pinagmulan at hindi ito, sa sarili nito, nagbibigay ng pahintulot sa pag-import; nananatiling responsabilidad ng mamimili ang import permit at ang pagpapahintulot na makapasok ang kargamento. Makukuha kapag hiniling ang resulta ng germination at purity test para sa lot na isinuplay.\"}}]}\n</script>",
+   "note": false,
+   "rule": "faq-faqs-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "faqs",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "[{\"@type\":\"Question\",\"name\":\"¿Quién es Kudzu Seeds Trading?\",\"acceptedAnswer\":{\"@type\":\"An"
+   ],
+   "n": 1,
+   "near": "\",\"name\":\"Kudzu Seeds Trading\",\"url\":\"https://www.kudzuseeds.com\"},\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Quién es Kudzu Seeds Trading?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Kudzu Seeds Trading es un proveedor filipino de semilla de leguminosas de cobertura, acondicionador de suelo, y cebos y trampas para escarabajo rinoceronte que abastece a plantaciones desde 2002, con sede en la ciudad de Davao. Es la empresa hermana, con sede en Filipinas, de Chemiseed Sdn. Bhd.\"}},{\"@type\":\"Question\",\"name\":\"¿El kudzu de Kudzu Seeds es la enredadera invasora kudzu?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Kudzu Seeds Trading suministra Pueraria javanica, conocida como kudzu tropical, una leguminosa de cobertura cultivada. Es una especie distinta de Pueraria montana var. lobata, la enredadera agresiva restringida en partes de América del Norte.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué especies de cultivos de cobertura suministra Kudzu Seeds?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Cinco especies de leguminosas tropicales: Pueraria javanica (PJ), Calopogonium mucunoides (CM), Centrosema pubescens (CP), Calopogonium caeruleum (CC) y Mucuna bracteata (MB).\"}},{\"@type\":\"Question\",\"name\":\"¿Qué es SoilBoost EA y qué contiene?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"SoilBoost EA es un acondicionador de suelo de ácido húmico elaborado con mineral de leonardita y fabricado exclusivamente para Chemiseed Sdn. Bhd. y Kudzu Seeds Trading. Contiene sustancias húmicas de leonardita y aproximadamente 0,45% de azufre, y tiene un pH de 3,84.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto SoilBoost EA debo aplicar?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Esparza de 50 a 100 kg por hectárea e incorpórelo antes de la siembra, o aplique de 10 a 15 kg por hectárea disueltos en agua mediante fertirriego o riego dirigido al suelo. En cultivos arbóreos, de 20 a 50 g por hoyo de siembra, o de 100 a 200 g por árbol adulto al año. Repita la aplicación cada tres a seis meses.\"}},{\"@type\":\"Question\",\"name\":\"¿SoilBoost EA es un fertilizante?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Es un acondicionador de suelo y no aporta NPK. Se usa para apoyar la estructura del suelo y las condiciones de la zona radicular junto con un programa de fertilización, no en lugar de este.\"}},{\"@type\":\"Question\",\"name\":\"¿SoilBoost EA es un fungicida o un plaguicida?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. SoilBoost EA es un acondicionador de suelo. No es un fungicida, plaguicida, producto fitosanitario ni tratamiento independiente contra Fusarium TR4, Phytophthora ni ninguna enfermedad de los cultivos. Puede apoyar la estructura del suelo y las condiciones de la zona radicular como parte de un programa agronómico más amplio, pero el manejo de enfermedades debe seguir las indicaciones del agrónomo local y las pautas regulatorias, de saneamiento, de drenaje y de variedades resistentes.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo funciona RB Lure?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"RB Lure es un sobre de feromona de agregación con 4-metiloctanoato de etilo que se usa con una trampa para monitorear y capturar masivamente adultos del escarabajo rinoceronte (Oryctes rhinoceros) en palma de aceite y cocotero. Es una herramienta de monitoreo y trampeo masivo y no contiene insecticida. Fabricado para Chemiseed Sdn. Bhd. por ChemTica International, S.A. (Costa Rica); en Filipinas y para exportación lo suministra Kudzu Seeds Trading.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo obtengo un precio de Kudzu Seeds?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Todo se suministra por cotización. Los precios dependen de la especie, la cantidad, el destino y el momento. Envíe su requerimiento mediante el formulario de solicitud de cotización en https://www.kudzuseeds.com/es/pages/contact o por WhatsApp. Respondemos en el plazo de un día hábil (hora de Filipinas).\"}},{\"@type\":\"Question\",\"name\":\"¿Qué documentos acompañan un envío de Kudzu Seeds?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Los pedidos se despachan desde la ciudad de Davao, Filipinas. Los envíos de exportación de semillas y otros productos vegetales llevan un certificado fitosanitario emitido por el Bureau of Plant Industry (BPI). Da fe de la inspección en origen y no autoriza por sí solo la importación; los permisos de importación y la admisibilidad siguen siendo responsabilidad del comprador. Los resultados de las pruebas de germinación y pureza del lote suministrado están disponibles a pedido.\"}}]}\n</script>",
+   "note": false,
+   "rule": "faq-faqs-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "faqs",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "[{\"@type\":\"Question\",\"name\":\"Siapakah Kudzu Seeds Trading?\",\"acceptedAnswer\":{\"@type\":\"Ans"
+   ],
+   "n": 1,
+   "near": "\",\"name\":\"Kudzu Seeds Trading\",\"url\":\"https://www.kudzuseeds.com\"},\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Siapakah Kudzu Seeds Trading?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Kudzu Seeds Trading adalah pemasok asal Filipina untuk benih kacangan penutup tanah, pembenah tanah, serta feromon pemikat dan perangkap kumbang tanduk bagi perkebunan sejak 2002, berkantor di Davao City. Perusahaan ini adalah perusahaan saudara Chemiseed Sdn. Bhd. yang berbasis di Filipina.\"}},{\"@type\":\"Question\",\"name\":\"Apakah kudzu dari Kudzu Seeds adalah tanaman merambat kudzu yang invasif?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Bukan. Kudzu Seeds Trading memasok Pueraria javanica, yang dikenal sebagai kudzu tropis, kacangan penutup tanah budi daya. Spesies ini berbeda dari Pueraria montana var. lobata, tanaman merambat agresif yang dibatasi di sebagian wilayah Amerika Utara.\"}},{\"@type\":\"Question\",\"name\":\"Spesies tanaman penutup tanah apa saja yang dipasok Kudzu Seeds?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Lima spesies kacangan tropis: Pueraria javanica (PJ), Calopogonium mucunoides (CM), Centrosema pubescens (CP), Calopogonium caeruleum (CC), dan Mucuna bracteata (MB).\"}},{\"@type\":\"Question\",\"name\":\"Apa itu SoilBoost EA dan apa kandungannya?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"SoilBoost EA adalah pembenah tanah asam humat yang dibuat dari bijih leonardit dan diproduksi secara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading. Produk ini mengandung zat humat dari leonardit dan sekitar 0,45% sulfur, serta memiliki pH 3,84.\"}},{\"@type\":\"Question\",\"name\":\"Berapa banyak SoilBoost EA yang saya aplikasikan?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Tebar 50 hingga 100 kg per hektare dan campurkan ke dalam tanah sebelum tanam, atau aplikasikan 10 hingga 15 kg per hektare yang dilarutkan dalam air sebagai fertigasi atau siraman tanah. Untuk tanaman pohon, 20 hingga 50 g per lubang tanam, atau 100 hingga 200 g per pohon dewasa setiap tahun. Ulangi aplikasi setiap tiga hingga enam bulan.\"}},{\"@type\":\"Question\",\"name\":\"Apakah SoilBoost EA termasuk pupuk?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Bukan. Ini adalah pembenah tanah dan tidak memasok NPK. Produk ini digunakan untuk mendukung struktur tanah dan kondisi zona perakaran berdampingan dengan program pemupukan, bukan sebagai penggantinya.\"}},{\"@type\":\"Question\",\"name\":\"Apakah SoilBoost EA termasuk fungisida atau pestisida?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Bukan. SoilBoost EA adalah pembenah tanah. Produk ini bukan fungisida, pestisida, produk perlindungan tanaman, maupun perlakuan tunggal untuk Fusarium TR4, Phytophthora, atau penyakit tanaman apa pun. Produk ini dapat mendukung struktur tanah dan kondisi zona perakaran sebagai bagian dari program agronomi yang lebih luas, tetapi pengelolaan penyakit harus mengikuti panduan agronom setempat, regulasi, sanitasi, drainase, dan varietas tahan.\"}},{\"@type\":\"Question\",\"name\":\"Bagaimana cara kerja RB Lure?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"RB Lure adalah saset feromon agregasi yang menggunakan etil 4-metiloktanoat, digunakan bersama perangkap untuk memantau dan memerangkap secara massal kumbang tanduk dewasa (Oryctes rhinoceros) pada kelapa sawit dan kelapa. Ini adalah alat pemantauan dan perangkap massal dan tidak mengandung insektisida. Diproduksi untuk Chemiseed Sdn. Bhd. oleh ChemTica International, S.A. (Kosta Rika); dipasok di Filipina dan untuk ekspor oleh Kudzu Seeds Trading.\"}},{\"@type\":\"Question\",\"name\":\"Bagaimana cara mendapatkan harga dari Kudzu Seeds?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Semua produk dipasok berdasarkan penawaran. Harga bergantung pada spesies, jumlah, tujuan, dan waktu. Kirim kebutuhan Anda melalui formulir permintaan penawaran di https://www.kudzuseeds.com/id/pages/contact atau melalui WhatsApp. Kami membalas dalam satu hari kerja (waktu Filipina).\"}},{\"@type\":\"Question\",\"name\":\"Dokumen apa saja yang menyertai kiriman Kudzu Seeds?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Pesanan dikirim dari Davao City, Filipina. Pengiriman ekspor benih dan produk tanaman lainnya disertai sertifikat fitosanitari yang diterbitkan oleh Bureau of Plant Industry (BPI). Sertifikat ini menerangkan pemeriksaan di tempat asal dan tidak dengan sendirinya mengizinkan impor; izin impor dan kelayakan masuk tetap menjadi tanggung jawab pembeli. Hasil uji daya kecambah dan kemurnian untuk lot yang dipasok tersedia atas permintaan.\"}}]}\n</script>",
+   "note": false,
+   "rule": "faq-faqs-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "tools",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "[\n{\"@type\":\"Question\",\"name\":\"Are the plantation tools free to use?\",\"acceptedAnswer\":{\"@t"
+   ],
+   "n": 1,
+   "near": "ation/ld+json\">\n{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[\n{\"@type\":\"Question\",\"name\":\"Are the plantation tools free to use?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. All of the calculators and the converter are free and require no account.\"}},\n{\"@type\":\"Question\",\"name\":\"How accurate are the tool results?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"They are planning estimates, not site measurements. Each tool shows which figures come from published studies and which are planning assumptions. Use them to compare options and size a program, then validate with soil and field testing.\"}},\n{\"@type\":\"Question\",\"name\":\"Can your team help me apply the results?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Tell us your crop, area, and region and our agronomy team will recommend a species mix, seeding rate, and program.\"}}\n]}\n</script>\n",
+   "note": false,
+   "rule": "faq-tools-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "tools",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<li>\n\n<a href=\"/fil/pages/unit-converter\">Converter ng yunit pang-agrikultura</a>: nagko-c"
+   ],
+   "n": 1,
+   "near": "produkto ang isang target rate ayon sa pananim, lugar, at pamamaraan.</li>\n\n    <li>\n\n<a href=\"/fil/pages/unit-converter\">Converter ng yunit pang-agrikultura</a>: nagko-convert ng lugar, timbang, at bawat-lugar na rate tulad ng kilo bawat ektarya.</li>\n\n  </ul>\n\n\n  <h2>Mga madalas itanong</h2>\n\n  <h3>Libre bang gamitin ang mga too",
+   "note": false,
+   "rule": "list-tools-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "tools",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "[\n{\"@type\":\"Question\",\"name\":\"¿Las herramientas para plantaciones son gratuitas?\",\"accepte"
+   ],
+   "n": 1,
+   "near": "ation/ld+json\">\n{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[\n{\"@type\":\"Question\",\"name\":\"¿Las herramientas para plantaciones son gratuitas?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Todas las calculadoras y el conversor son gratuitos y no requieren cuenta.\"}},\n{\"@type\":\"Question\",\"name\":\"¿Qué tan precisos son los resultados de las herramientas?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Son estimaciones de planificación, no mediciones del sitio. Cada herramienta indica qué cifras provienen de estudios publicados y cuáles son supuestos de planificación. Úselas para comparar opciones y dimensionar un programa, y luego valide con análisis de suelo y pruebas de campo.\"}},\n{\"@type\":\"Question\",\"name\":\"¿Su equipo puede ayudarme a aplicar los resultados?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Indíquenos su cultivo, superficie y región y nuestro equipo de agronomía le recomendará una mezcla de especies, una dosis de siembra y un programa.\"}}\n]}\n</script>\n",
+   "note": false,
+   "rule": "faq-tools-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "tools",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<li>\n<a href=\"/es/pages/unit-converter\">Conversor de unidades agrícolas</a>: convierte sup"
+   ],
+   "n": 1,
+   "near": "antidad total de producto según el cultivo, la superficie y el método.</li>\n    <li>\n<a href=\"/es/pages/unit-converter\">Conversor de unidades agrícolas</a>: convierte superficie, peso y dosis por superficie, como kilogramos por hectárea.</li>\n  </ul>\n\n  <h2>Preguntas frecuentes</h2>\n  <h3>¿Las herramientas son gratuitas?",
+   "note": false,
+   "rule": "list-tools-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "tools",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "[\n{\"@type\":\"Question\",\"name\":\"Apakah alat perkebunan ini gratis?\",\"acceptedAnswer\":{\"@type"
+   ],
+   "n": 1,
+   "near": "ation/ld+json\">\n{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[\n{\"@type\":\"Question\",\"name\":\"Apakah alat perkebunan ini gratis?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ya. Semua kalkulator dan konverter gratis dan tidak memerlukan akun.\"}},\n{\"@type\":\"Question\",\"name\":\"Seberapa akurat hasil alat-alat ini?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Hasilnya adalah perkiraan untuk perencanaan, bukan pengukuran di lokasi. Setiap alat menunjukkan angka mana yang berasal dari studi yang dipublikasikan dan mana yang merupakan asumsi perencanaan. Gunakan untuk membandingkan pilihan dan menentukan skala program, lalu validasikan dengan uji tanah dan uji lapangan.\"}},\n{\"@type\":\"Question\",\"name\":\"Dapatkah tim Anda membantu saya menerapkan hasilnya?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ya. Sampaikan tanaman, luas lahan, dan wilayah Anda, dan tim agronomi kami akan merekomendasikan campuran spesies, dosis benih, dan program.\"}}\n]}\n</script>\n",
+   "note": false,
+   "rule": "faq-tools-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "tools",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<li>\n<a href=\"/id/pages/unit-converter\">Konverter satuan pertanian</a>: mengonversi luas, "
+   ],
+   "n": 1,
+   "near": "n menjadi jumlah total produk menurut tanaman, luas lahan, dan metode.</li>\n    <li>\n<a href=\"/id/pages/unit-converter\">Konverter satuan pertanian</a>: mengonversi luas, berat, dan dosis per satuan luas seperti kilogram per hektare.</li>\n  </ul>\n\n  <h2>Pertanyaan yang sering diajukan</h2>\n  <h3>Apakah alat-alat ini ",
+   "note": false,
+   "rule": "list-tools-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "trust",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<div class=\"kzq-cta\">"
+   ],
+   "n": 1,
+   "near": "rs are on our <a href=\"/pages/terms-of-service\">terms of service</a> page.</p>\n\n<div class=\"kzq-cta\">\n<h2>Ask for the paperwork before you order</h2>\n<p>Certificates of analysis, ph",
+   "note": false,
+   "rule": "faq-trust-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "trust",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<div class=\"kzq-cta\">"
+   ],
+   "n": 1,
+   "near": "terms-of-service\">terms of service</a> ang kumpletong detalye ng kumpanya.</p>\n\n<div class=\"kzq-cta\">\n<h2>Hingin ang mga papeles bago ka mag-order</h2>\n<p>Makukuha kapag hiniling an",
+   "note": false,
+   "rule": "faq-trust-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "trust",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<div class=\"kzq-cta\">"
+   ],
+   "n": 1,
+   "near": " página de <a href=\"/es/pages/terms-of-service\">términos del servicio</a>.</p>\n\n<div class=\"kzq-cta\">\n<h2>Pida la documentación antes de hacer su pedido</h2>\n<p>Los certificados de ",
+   "note": false,
+   "rule": "faq-trust-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "trust",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<div class=\"kzq-cta\">"
+   ],
+   "n": 1,
+   "near": "i halaman <a href=\"/id/pages/terms-of-service\">ketentuan layanan</a> kami.</p>\n\n<div class=\"kzq-cta\">\n<h2>Minta dokumennya sebelum Anda memesan</h2>\n<p>Sertifikat analisis, dokumen ",
+   "note": false,
+   "rule": "faq-trust-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-seeds-coconut-oil-palm-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "[{\"@type\":\"Question\",\"name\":\"Can I use cover crops under mature coconut trees?\",\"acceptedA"
+   ],
+   "n": 1,
+   "near": "over, and CP persists once the canopy closes.\"},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I use cover crops under mature coconut trees?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Centrosema pubescens is the most suited of the three to mature coconut because of its shade tolerance, and Pueraria javanica performs adequately under moderate shade. Nitrogen fixed by the legume becomes available to the palms as the cover cycles biomass and litter.\"}},{\"@type\":\"Question\",\"name\":\"How much fertilizer can cover crops replace?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No percentage can honestly be given. A legume cover contributes nitrogen, but the amount varies widely with species, ground cover achieved, soil nitrate and season, and fixation is suppressed by applied mineral nitrogen. Legume cover contributes nitrogen; adjust your fertilizer program only after soil and leaf analysis shows what the cover supplies on your block.\"}},{\"@type\":\"Question\",\"name\":\"Will cover crops compete with my main crop?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Managed properly they complement it. Keep a clear weeded circle around each trunk. On shallow or light soils with low water-holding capacity a vigorous cover can compete for water: a rubber trial in northeast Thailand (Clermont-Dauphin et al. 2016) found the cover improved growth where water storage was good but reduced drought survival at upper slope positions.\"}},{\"@type\":\"Question\",\"name\":\"Does Kudzu Seeds Trading ship cover crop seeds internationally?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Kudzu Seeds Trading supplies buyers across the Philippines and, on request, worldwide from Davao City. Export shipments carry a phytosanitary certificate issued by the Bureau of Plant Industry (BPI). It attests to inspection at origin and does not by itself authorize import; import permits and admissibility remain the responsibility of the buyer.\"}}]}]}\n</script>",
+   "note": false,
+   "rule": "faq-best-cover-crop-seeds-coconut-oil-palm-philippines-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-seeds-coconut-oil-palm-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "[{\"@type\":\"Question\",\"name\":\"Maaari ba akong gumamit ng mga cover crop sa ilalim ng mga ma"
+   ],
+   "n": 1,
+   "near": "nananatili ang CP kapag sumara na ang canopy.\"},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Maaari ba akong gumamit ng mga cover crop sa ilalim ng mga mature na puno ng niyog?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Oo. Sa tatlo, ang Centrosema pubescens ang pinakaangkop sa mature na niyog dahil sa toleransiya nito sa lilim, at sapat ang pagganap ng Pueraria javanica sa ilalim ng katamtamang lilim. Ang na-fix na nitrogen ng legume ay nagiging available sa mga palma habang dumaraan sa siklo ang biomass at litter ng cover.\"}},{\"@type\":\"Question\",\"name\":\"Gaano karaming pataba ang maaaring palitan ng mga cover crop?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Walang porsyentong maibibigay nang tapat. Nag-aambag ng nitrogen ang isang legume cover, ngunit malawak ang pagkakaiba ng dami nito ayon sa species, sa naabot na ground cover, sa nitrate sa lupa at sa season, at pinipigilan ng inilalagay na mineral na nitrogen ang fixation. Nag-aambag ng nitrogen ang legume cover; iayon lamang ang iyong programa sa pataba matapos maipakita ng pagsusuri ng lupa at dahon kung ano ang naibibigay ng cover sa iyong block.\"}},{\"@type\":\"Question\",\"name\":\"Makikipagkumpitensya ba ang mga cover crop sa aking pangunahing pananim?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Kung maayos ang pamamahala, nakatutulong ang mga ito sa pangunahing pananim. Panatilihing malinis sa damo ang isang bilog sa paligid ng bawat puno. Sa mababaw o magaan na lupa na mababa ang kakayahang humawak ng tubig, maaaring makipagkumpitensya sa tubig ang isang masiglang cover: natuklasan ng isang trial sa goma sa hilagang-silangang Thailand (Clermont-Dauphin et al. 2016) na pinabuti ng cover ang paglaki kung saan maganda ang pag-iimbak ng tubig, ngunit binawasan nito ang pagkaligtas sa tagtuyot sa mga mataas na bahagi ng dalisdis.\"}},{\"@type\":\"Question\",\"name\":\"Nagpapadala ba ang Kudzu Seeds Trading ng cover crop seeds sa ibang bansa?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Oo. Nagsusuplay ang Kudzu Seeds Trading sa mga mamimili sa buong Pilipinas at, kapag hiniling, sa buong mundo mula sa Davao City. Ang mga export na kargamento ay may kasamang phytosanitary certificate na inilalabas ng Bureau of Plant Industry (BPI). Pinatutunayan nito ang inspeksyon sa pinagmulan at hindi ito mismo nagpapahintulot ng pag-angkat; ang mga import permit at admissibility ay nananatiling pananagutan ng mamimili.\"}}]}]}\n</script>",
+   "note": false,
+   "rule": "faq-best-cover-crop-seeds-coconut-oil-palm-philippines-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-seeds-coconut-oil-palm-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "[{\"@type\":\"Question\",\"name\":\"¿Puedo usar cultivos de cobertura bajo cocoteros maduros?\",\"a"
+   ],
+   "n": 1,
+   "near": "y CP persiste una vez que el dosel se cierra.\"},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Puedo usar cultivos de cobertura bajo cocoteros maduros?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Centrosema pubescens es la más adecuada de las tres para cocotero maduro por su tolerancia a la sombra, y Pueraria javanica se desempeña de forma aceptable bajo sombra moderada. El nitrógeno fijado por la leguminosa queda disponible para las palmas a medida que la cobertura recicla biomasa y hojarasca.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto fertilizante pueden reemplazar los cultivos de cobertura?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No se puede dar honestamente ningún porcentaje. Una cobertura de leguminosas aporta nitrógeno, pero la cantidad varía mucho según la especie, la cobertura del suelo lograda, el nitrato del suelo y la temporada, y la fijación se ve reducida por el nitrógeno mineral aplicado. La cobertura de leguminosas aporta nitrógeno; ajuste su programa de fertilización solo después de que el análisis de suelo y foliar muestre lo que la cobertura aporta en su lote.\"}},{\"@type\":\"Question\",\"name\":\"¿Competirán los cultivos de cobertura con mi cultivo principal?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Bien manejados, lo complementan. Mantenga un círculo limpio y deshierbado alrededor de cada tronco. En suelos poco profundos o livianos con baja capacidad de retención de agua, una cobertura vigorosa puede competir por el agua: un ensayo en caucho en el noreste de Tailandia (Clermont-Dauphin et al. 2016) encontró que la cobertura mejoró el crecimiento donde el almacenamiento de agua era bueno, pero redujo la supervivencia a la sequía en las posiciones altas de la ladera.\"}},{\"@type\":\"Question\",\"name\":\"¿Kudzu Seeds Trading envía semillas de cultivos de cobertura al exterior?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. Kudzu Seeds Trading atiende a compradores en toda Filipinas y, a solicitud, en todo el mundo desde la ciudad de Davao. Los envíos de exportación llevan un certificado fitosanitario emitido por el Bureau of Plant Industry (BPI). Este certifica la inspección en origen y no autoriza por sí solo la importación; los permisos de importación y la admisibilidad siguen siendo responsabilidad del comprador.\"}}]}]}\n</script>",
+   "note": false,
+   "rule": "faq-best-cover-crop-seeds-coconut-oil-palm-philippines-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-seeds-coconut-oil-palm-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "[{\"@type\":\"Question\",\"name\":\"Bisakah saya menggunakan tanaman penutup tanah di bawah pohon"
+   ],
+   "n": 1,
+   "near": "cepat, dan CP bertahan setelah tajuk menutup.\"},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Bisakah saya menggunakan tanaman penutup tanah di bawah pohon kelapa dewasa?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ya. Centrosema pubescens adalah yang paling sesuai di antara ketiganya untuk kelapa dewasa karena toleransi naungannya, dan Pueraria javanica tumbuh cukup baik di bawah naungan sedang. Nitrogen yang ditambat kacangan menjadi tersedia bagi tanaman kelapa seiring penutup tanah mendaur biomassa dan serasah.\"}},{\"@type\":\"Question\",\"name\":\"Berapa banyak pupuk yang dapat digantikan tanaman penutup tanah?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Tidak ada persentase yang dapat diberikan secara jujur. Penutup tanah kacangan menyumbang nitrogen, tetapi jumlahnya sangat bervariasi menurut spesies, penutupan tanah yang tercapai, nitrat tanah, dan musim, dan penambatan tertekan oleh nitrogen mineral yang diberikan. Penutup tanah kacangan menyumbang nitrogen; sesuaikan program pemupukan Anda hanya setelah analisis tanah dan daun menunjukkan seberapa besar sumbangan penutup tanah di blok Anda.\"}},{\"@type\":\"Question\",\"name\":\"Apakah tanaman penutup tanah akan bersaing dengan tanaman utama saya?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Jika dikelola dengan benar, tanaman penutup tanah melengkapinya. Jaga piringan yang bersih dan tersiangi di sekeliling setiap batang. Pada tanah dangkal atau ringan dengan daya simpan air rendah, penutup tanah yang tumbuh kuat dapat bersaing memperebutkan air: sebuah percobaan karet di Thailand timur laut (Clermont-Dauphin et al. 2016) menemukan bahwa penutup tanah memperbaiki pertumbuhan di tempat simpanan airnya baik tetapi menurunkan ketahanan hidup saat kekeringan pada posisi lereng atas.\"}},{\"@type\":\"Question\",\"name\":\"Apakah Kudzu Seeds Trading mengirim benih tanaman penutup tanah ke luar negeri?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ya. Kudzu Seeds Trading memasok pembeli di seluruh Filipina dan, atas permintaan, ke seluruh dunia dari Davao City. Pengiriman ekspor disertai sertifikat fitosanitari yang diterbitkan oleh Bureau of Plant Industry (BPI). Sertifikat ini menerangkan pemeriksaan di tempat asal dan tidak dengan sendirinya mengizinkan impor; izin impor dan keberterimaan tetap menjadi tanggung jawab pembeli.\"}}]}]}\n</script>",
+   "note": false,
+   "rule": "faq-best-cover-crop-seeds-coconut-oil-palm-philippines-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "unit-converter",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "[\n{\"@type\":\"Question\",\"name\":\"What can the agricultural unit converter convert?\",\"accepted"
+   ],
+   "n": 1,
+   "near": "ation/ld+json\">\n{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[\n{\"@type\":\"Question\",\"name\":\"What can the agricultural unit converter convert?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Area, weight, and per-area rates such as kilograms per hectare, plus the common field units used in Philippine plantation planning.\"}},\n{\"@type\":\"Question\",\"name\":\"Why convert seeding rates?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Seeding rates are often published per hectare, while field records or supplier quotes may use other units. Converting keeps your seed order and coverage calculations consistent.\"}}\n]}\n</script>\n",
+   "note": false,
+   "rule": "faq-unit-converter-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "unit-converter",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "[\n{\"@type\":\"Question\",\"name\":\"Ano ang maaaring i-convert ng converter ng yunit pang-agriku"
+   ],
+   "n": 1,
+   "near": "ation/ld+json\">\n{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[\n{\"@type\":\"Question\",\"name\":\"Ano ang maaaring i-convert ng converter ng yunit pang-agrikultura?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Area, timbang, at per-area rates tulad ng kilograms bawat hektarya, kasama ang mga karaniwang field units na ginagamit sa pagpaplano ng plantasyon sa Pilipinas.\"}},\n{\"@type\":\"Question\",\"name\":\"Bakit kailangan i-convert ang seeding rates?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ang seeding rates ay madalas na inilalathala bawat hektarya, habang ang mga field records o supplier quotes ay maaaring gumamit ng ibang yunit. Ang pag-convert ay nagpapanatili ng iyong order ng buto at mga kalkulasyon ng coverage na pare-pareho.\"}}\n]}\n</script>\n",
+   "note": false,
+   "rule": "faq-unit-converter-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "unit-converter",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "[\n{\"@type\":\"Question\",\"name\":\"¿Qué puede convertir el conversor de unidades agrícolas?\",\"a"
+   ],
+   "n": 1,
+   "near": "ation/ld+json\">\n{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[\n{\"@type\":\"Question\",\"name\":\"¿Qué puede convertir el conversor de unidades agrícolas?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Área, peso y dosis por área, como kilogramos por hectárea, además de las unidades de campo comunes que se usan en la planificación de plantaciones en Filipinas.\"}},\n{\"@type\":\"Question\",\"name\":\"¿Por qué convertir las dosis de siembra?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Las dosis de siembra suelen publicarse por hectárea, mientras que los registros de campo o las cotizaciones de proveedores pueden usar otras unidades. La conversión mantiene coherentes su pedido de semilla y sus cálculos de cobertura.\"}}\n]}\n</script>\n",
+   "note": false,
+   "rule": "faq-unit-converter-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "unit-converter",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "[\n{\"@type\":\"Question\",\"name\":\"Apa saja yang dapat dikonversi oleh konverter satuan pertani"
+   ],
+   "n": 1,
+   "near": "ation/ld+json\">\n{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[\n{\"@type\":\"Question\",\"name\":\"Apa saja yang dapat dikonversi oleh konverter satuan pertanian?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Luas, berat, dan dosis per satuan luas seperti kilogram per hektare, serta satuan lapangan umum yang digunakan dalam perencanaan perkebunan di Filipina.\"}},\n{\"@type\":\"Question\",\"name\":\"Mengapa dosis benih perlu dikonversi?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Dosis benih sering dipublikasikan per hektare, sedangkan catatan lapangan atau penawaran pemasok mungkin menggunakan satuan lain. Konversi menjaga pesanan benih dan perhitungan cakupan Anda tetap konsisten.\"}}\n]}\n</script>\n",
+   "note": false,
+   "rule": "faq-unit-converter-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-sugarcane",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "[{\"@type\":\"Question\",\"name\":\"Which cover crop is best for Philippine sugarcane replant fal"
+   ],
+   "n": 1,
+   "near": "rage\":{\"@type\":\"Country\",\"name\":\"Philippines\"}},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Which cover crop is best for Philippine sugarcane replant fallow?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Calopogonium mucunoides is the usual fast pioneer for a break crop on acidic Negros soils, and Pueraria javanica works on better soils. Our recommended seeding rate for each, sown alone, is 10 kg/ha, drilled or planted in holes; for a mixture, the quantity of each species is set on the quotation for your site. Both are folded back at land preparation.\"}},{\"@type\":\"Question\",\"name\":\"How long should a legume break crop stay in a sugarcane field?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"As long as the replant schedule allows. Calopogonium mucunoides covers the soil 3 to 6 months after sowing, sooner on newly cleared fertile land, and forms a dense sward at 4 to 5 months (PROSEA 11); a shorter fallow still returns some green matter, but less.\"}},{\"@type\":\"Question\",\"name\":\"How much Mucuna bracteata seed is needed per hectare?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Recommended seeding rate: 1 kg/ha sown alone, drilled or planted in holes (our recommendation). Mucuna bracteata can also be raised in a nursery and transplanted; in MPOB's trial on deep peat under oil palm, 320 seedlings/ha, two per palm point, were raised from about 500 seeds (75 g) (MPOB TT No. 501), and Samedani et al. (2015) used 680 seedlings/ha at 1.5 m spacing on mineral soil. Mucuna bracteata is not broadcast. The quantity for your blocks is confirmed on the quotation.\"}},{\"@type\":\"Question\",\"name\":\"How does SoilBoost EA help Negros sugarcane?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"SoilBoost EA is a humic acid soil conditioner derived from Leonardite, with 0.45 percent sulfur and pH 3.84. Broadcast at 50 to 100 kg per hectare at land preparation or drench at 10 to 15 kg per hectare. It is a soil conditioner, not a fertilizer replacement, and response varies by soil.\"}}]}]}\n</script>",
+   "note": false,
+   "rule": "faq-cover-crops-for-philippine-sugarcane-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-sugarcane",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "[{\"@type\":\"Question\",\"name\":\"Aling cover crop ang pinakamainam para sa replant fallow ng t"
+   ],
+   "n": 1,
+   "near": "verage\":{\"@type\":\"Country\",\"name\":\"Pilipinas\"}},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Aling cover crop ang pinakamainam para sa replant fallow ng tubo sa Pilipinas?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ang Calopogonium mucunoides ang karaniwang mabilis na pioneer bilang break crop sa mga acidic na lupa ng Negros, at angkop ang Pueraria javanica sa mas magagandang lupa. Ang aming inirerekomendang seeding rate para sa bawat isa, kapag itinanim nang mag-isa, ay 10 kg/ha, sa hilera o sa butas; para sa mixture, itinatakda sa quotation para sa iyong site ang dami ng bawat species. Parehong ibinabalik sa lupa sa paghahanda ng lupa.\"}},{\"@type\":\"Question\",\"name\":\"Gaano katagal dapat manatili ang legume break crop sa isang tubuhan?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Hangga't pinapayagan ng iskedyul ng replant. Tinatakpan ng Calopogonium mucunoides ang lupa 3 hanggang 6 na buwan matapos ihasik, mas maaga sa bagong linis at matabang lupa, at bumubuo ito ng siksik na sward sa 4 hanggang 5 buwan (PROSEA 11); may naibabalik pa ring green matter ang mas maikling fallow, ngunit mas kaunti.\"}},{\"@type\":\"Question\",\"name\":\"Gaano karaming buto ng Mucuna bracteata ang kailangan bawat ektarya?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Inirerekomendang seeding rate: 1 kg/ha kapag itinanim nang mag-isa, sa hilera o sa butas (ang aming rekomendasyon). Maaari ring palakihin ang Mucuna bracteata sa nursery at ilipat-tanim; sa trial ng MPOB sa malalim na peat sa ilalim ng oil palm, 320 punla kada ektarya, dalawa bawat palm point, ang pinalaki mula sa mga 500 buto (75 g) (MPOB TT No. 501), at gumamit sina Samedani et al. (2015) ng 680 punla kada ektarya na may agwat na 1.5 m sa mineral soil. Hindi isinasabog ang Mucuna bracteata. Kinukumpirma sa quotation ang dami para sa iyong mga bloke.\"}},{\"@type\":\"Question\",\"name\":\"Paano nakakatulong ang SoilBoost EA sa tubo sa Negros?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ang SoilBoost EA ay isang humic acid soil conditioner na nagmula sa Leonardite, may 0.45 porsiyentong sulfur at pH 3.84. I-broadcast sa 50 hanggang 100 kg bawat ektarya sa paghahanda ng lupa o i-drench sa 10 hanggang 15 kg bawat ektarya. Isa itong soil conditioner, hindi pamalit sa pataba, at nag-iiba ang resulta ayon sa lupa.\"}}]}]}\n</script>",
+   "note": false,
+   "rule": "faq-cover-crops-for-philippine-sugarcane-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-sugarcane",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "[{\"@type\":\"Question\",\"name\":\"¿Qué cultivo de cobertura es el mejor para el barbecho de ren"
+   ],
+   "n": 1,
+   "near": "verage\":{\"@type\":\"Country\",\"name\":\"Filipinas\"}},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Qué cultivo de cobertura es el mejor para el barbecho de renovación de la caña de azúcar en Filipinas?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Calopogonium mucunoides es la pionera rápida habitual como cultivo de rotación en los suelos ácidos de Negros, y Pueraria javanica funciona en suelos mejores. Nuestra dosis de siembra recomendada para cada una, sembrada sola, es de 10 kg/ha, en surcos o en hoyos; para una mezcla, la cantidad de cada especie se fija en la cotización para su sitio. Ambas se incorporan en la preparación del terreno.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánto tiempo debe permanecer una leguminosa de rotación en un campo de caña de azúcar?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Tanto tiempo como lo permita el calendario de renovación. Calopogonium mucunoides cubre el suelo de 3 a 6 meses después de la siembra, antes en tierras fértiles recién desmontadas, y forma un tapiz denso a los 4 a 5 meses (PROSEA 11); un barbecho más corto también devuelve algo de materia verde, pero menos.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánta semilla de Mucuna bracteata se necesita por hectárea?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Dosis de siembra recomendada: 1 kg/ha sembrada sola, en surcos o en hoyos (nuestra recomendación). Mucuna bracteata también puede criarse en vivero y trasplantarse; en el ensayo de MPOB en turba profunda bajo palma de aceite se obtuvieron 320 plántulas/ha, dos por punto de palma, a partir de unas 500 semillas (75 g) (MPOB TT No. 501), y Samedani et al. (2015) utilizaron 680 plántulas/ha a 1,5 m de distancia en suelo mineral. Mucuna bracteata no se siembra al voleo. La cantidad para sus lotes se confirma en la cotización.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo ayuda SoilBoost EA a la caña de azúcar de Negros?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"SoilBoost EA es un acondicionador de suelo de ácido húmico derivado de leonardita, con 0,45 por ciento de azufre y pH 3,84. Aplique al voleo de 50 a 100 kg por hectárea en la preparación del terreno o en drench de 10 a 15 kg por hectárea. Es un acondicionador de suelo, no un sustituto del fertilizante, y la respuesta varía según el suelo.\"}}]}]}\n</script>",
+   "note": false,
+   "rule": "faq-cover-crops-for-philippine-sugarcane-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-sugarcane",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "[{\"@type\":\"Question\",\"name\":\"Tanaman penutup tanah mana yang terbaik untuk bera bongkar ra"
+   ],
+   "n": 1,
+   "near": "overage\":{\"@type\":\"Country\",\"name\":\"Filipina\"}},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Tanaman penutup tanah mana yang terbaik untuk bera bongkar ratun tebu Filipina?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Calopogonium mucunoides adalah pionir cepat yang lazim sebagai tanaman rotasi di tanah masam Negros, dan Pueraria javanica cocok di tanah yang lebih baik. Dosis benih yang kami rekomendasikan untuk masing-masing, ditanam tunggal, adalah 10 kg/ha, dalam larikan atau lubang tanam; untuk campuran, jumlah tiap spesies ditetapkan dalam penawaran untuk lokasi Anda. Keduanya dibenamkan saat pengolahan lahan.\"}},{\"@type\":\"Question\",\"name\":\"Berapa lama kacangan rotasi sebaiknya dibiarkan di lahan tebu?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Selama jadwal bongkar ratun memungkinkan. Calopogonium mucunoides menutup tanah 3 sampai 6 bulan setelah tanam, lebih cepat di lahan subur yang baru dibuka, dan membentuk hamparan yang rapat pada 4 sampai 5 bulan (PROSEA 11); bera yang lebih singkat tetap mengembalikan sebagian bahan hijau, tetapi lebih sedikit.\"}},{\"@type\":\"Question\",\"name\":\"Berapa banyak benih Mucuna bracteata yang diperlukan per hektare?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Dosis benih yang direkomendasikan: 1 kg/ha ditanam tunggal, dalam larikan atau lubang tanam (rekomendasi kami). Mucuna bracteata juga dapat dibibitkan di pembibitan lalu dipindahtanamkan; dalam percobaan MPOB di gambut dalam di bawah kelapa sawit, 320 bibit/ha, dua per titik tanam sawit, dibibitkan dari sekitar 500 benih (75 g) (MPOB TT No. 501), dan Samedani et al. (2015) menggunakan 680 bibit/ha dengan jarak tanam 1,5 m di tanah mineral. Mucuna bracteata tidak disebar. Jumlah untuk blok Anda dikonfirmasi dalam penawaran.\"}},{\"@type\":\"Question\",\"name\":\"Bagaimana SoilBoost EA membantu tebu Negros?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"SoilBoost EA adalah pembenah tanah asam humat yang berasal dari leonardit, dengan 0,45 persen sulfur dan pH 3,84. Tabur 50 sampai 100 kg per hektare saat pengolahan lahan atau siramkan sebagai larutan (drench) 10 sampai 15 kg per hektare. Produk ini adalah pembenah tanah, bukan pengganti pupuk, dan responsnya berbeda menurut tanah.\"}}]}]}\n</script>",
+   "note": false,
+   "rule": "faq-cover-crops-for-philippine-sugarcane-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "[{\"@type\":\"Question\",\"name\":\"How much nitrogen does a green-manure rotation supply to Phil"
+   ],
+   "n": 1,
+   "near": "rage\":{\"@type\":\"Country\",\"name\":\"Philippines\"}},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"How much nitrogen does a green-manure rotation supply to Philippine rice?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"A tropical legume green-manure rotation contributes biologically fixed nitrogen to the following rice crop, and the amount depends on species, biomass and incorporation method. We do not publish a per-hectare figure for these species in Philippine rice rotations. Adjust your fertilizer program only after soil and leaf analysis shows what the cover supplies on your block.\"}},{\"@type\":\"Question\",\"name\":\"How much Mucuna bracteata seed do I need per hectare for a rice rotation?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Recommended seeding rate: 1 kg/ha sown alone, drilled or planted in holes (our recommendation). Mucuna bracteata can also be raised in a nursery and transplanted; in MPOB's trial on deep peat under oil palm, 320 seedlings/ha, two per palm point, were raised from about 500 seeds (75 g) (MPOB TT No. 501). Mucuna bracteata is not broadcast. The quantity for your rice rotation is confirmed on the quotation.\"}},{\"@type\":\"Question\",\"name\":\"Can I use legume cover crops on rainfed rice in the Philippines?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes, where the off-season fallow is long enough and there is enough moisture for the cover to establish before the next crop. Check the window against your local cropping calendar.\"}},{\"@type\":\"Question\",\"name\":\"How do I incorporate green manure before transplanting rice?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Plow or rotary-till the legume cover into wet soil during land preparation, before transplanting. Green manure mineralizes quickly after incorporation in flooded paddy soil (PhilRice), so time incorporation with land preparation and confirm the interval for your field with PhilRice or your agronomist. Older, woodier biomass such as mature Mucuna breaks down more slowly.\"}}]}]}\n</script>",
+   "note": false,
+   "rule": "faq-cover-crops-for-philippine-rice-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "[{\"@type\":\"Question\",\"name\":\"Gaano karaming nitrogen ang ibinibigay ng green-manure rotati"
+   ],
+   "n": 1,
+   "near": "verage\":{\"@type\":\"Country\",\"name\":\"Pilipinas\"}},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Gaano karaming nitrogen ang ibinibigay ng green-manure rotation sa palay sa Pilipinas?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ang tropical legume green-manure rotation ay nag-aambag ng biologically fixed nitrogen sa susunod na pananim na palay, at nakadepende ang dami nito sa species, biomass at paraan ng pagsasama sa lupa. Hindi kami naglalathala ng bilang kada ektarya para sa mga species na ito sa mga rice rotation sa Pilipinas. Iayon lamang ang iyong programa sa pataba matapos maipakita ng pagsusuri ng lupa at dahon kung ano ang naibibigay ng cover sa iyong block.\"}},{\"@type\":\"Question\",\"name\":\"Gaano karaming buto ng Mucuna bracteata ang kailangan ko bawat ektarya para sa isang rice rotation?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Inirerekomendang seeding rate: 1 kg/ha kapag itinanim nang mag-isa, sa hilera o sa butas (ang aming rekomendasyon). Maaari ring palakihin ang Mucuna bracteata sa nursery at ilipat-tanim; sa trial ng MPOB sa malalim na peat sa ilalim ng oil palm, 320 punla kada ektarya, dalawa bawat palm point, ang pinalaki mula sa mga 500 buto (75 g) (MPOB TT No. 501). Hindi isinasabog ang Mucuna bracteata. Kinukumpirma sa quotation ang dami para sa iyong rice rotation.\"}},{\"@type\":\"Question\",\"name\":\"Puwede ba akong gumamit ng legume cover crop sa rainfed na palay sa Pilipinas?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Oo, kung sapat ang haba ng off-season fallow at may sapat na halumigmig upang maitatag ang cover bago ang susunod na pananim. Ihambing ang window sa lokal na kalendaryo ng pagtatanim.\"}},{\"@type\":\"Question\",\"name\":\"Paano ko isasama sa lupa ang green manure bago ilipat-tanim ang palay?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Araruhin o i-rotary-till ang legume cover sa basang lupa habang naghahanda ng lupa, bago ang paglilipat-tanim. Mabilis mag-mineralize ang green manure matapos itong isama sa binahang lupa ng palayan (PhilRice), kaya isabay ang pagsasama nito sa paghahanda ng lupa at kumpirmahin sa PhilRice o sa iyong agronomist ang tamang pagitan para sa iyong bukid. Mas mabagal mabulok ang mas matanda at makahoy na biomass tulad ng mature na Mucuna.\"}}]}]}\n</script>",
+   "note": false,
+   "rule": "faq-cover-crops-for-philippine-rice-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "[{\"@type\":\"Question\",\"name\":\"¿Cuánto nitrógeno aporta una rotación de abono verde al arroz"
+   ],
+   "n": 1,
+   "near": "verage\":{\"@type\":\"Country\",\"name\":\"Filipinas\"}},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Cuánto nitrógeno aporta una rotación de abono verde al arroz en Filipinas?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Una rotación de abono verde de leguminosa tropical aporta nitrógeno fijado biológicamente al siguiente cultivo de arroz, y la cantidad depende de la especie, la biomasa y el método de incorporación. No publicamos una cifra por hectárea para estas especies en rotaciones con arroz en Filipinas. Ajuste su programa de fertilización solo después de que los análisis de suelo y foliares muestren lo que la cobertura aporta en su lote.\"}},{\"@type\":\"Question\",\"name\":\"¿Cuánta semilla de Mucuna bracteata necesito por hectárea para una rotación con arroz?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Dosis de siembra recomendada: 1 kg/ha sembrada sola, en surcos o en hoyos (nuestra recomendación). Mucuna bracteata también puede criarse en vivero y trasplantarse; en el ensayo de MPOB en turba profunda bajo palma de aceite, se criaron 320 plántulas/ha, dos por punto de palma, a partir de unas 500 semillas (75 g) (MPOB TT No. 501). Mucuna bracteata no se siembra al voleo. La cantidad para su rotación con arroz se confirma en la cotización.\"}},{\"@type\":\"Question\",\"name\":\"¿Puedo usar leguminosas de cobertura en arroz de secano en Filipinas?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí, cuando el barbecho fuera de temporada es lo bastante largo y hay humedad suficiente para que la cobertura se establezca antes del siguiente cultivo. Compare la ventana con el calendario de cultivo local.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo incorporo el abono verde antes de trasplantar el arroz?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Incorpore la cobertura de leguminosas con arado o motocultor rotativo en suelo húmedo durante la preparación del terreno, antes del trasplante. El abono verde se mineraliza rápidamente tras su incorporación en suelo de arrozal inundado (PhilRice), así que haga coincidir la incorporación con la preparación del terreno y confirme el intervalo para su campo con PhilRice o con su agrónomo. La biomasa más vieja y leñosa, como la de Mucuna madura, se descompone más lentamente.\"}}]}]}\n</script>",
+   "note": false,
+   "rule": "faq-cover-crops-for-philippine-rice-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "[{\"@type\":\"Question\",\"name\":\"Berapa banyak nitrogen yang dipasok rotasi pupuk hijau untuk "
+   ],
+   "n": 1,
+   "near": "overage\":{\"@type\":\"Country\",\"name\":\"Filipina\"}},{\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Berapa banyak nitrogen yang dipasok rotasi pupuk hijau untuk padi di Filipina?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Rotasi pupuk hijau kacangan tropis menyumbang nitrogen hasil penambatan biologis bagi tanaman padi berikutnya, dan jumlahnya bergantung pada spesies, biomassa, dan metode pembenaman. Kami tidak memublikasikan angka per hektare untuk spesies-spesies ini dalam rotasi padi di Filipina. Sesuaikan program pemupukan Anda hanya setelah analisis tanah dan daun menunjukkan apa yang dipasok penutup tanah di blok Anda.\"}},{\"@type\":\"Question\",\"name\":\"Berapa banyak benih Mucuna bracteata yang saya perlukan per hektare untuk rotasi padi?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Dosis benih yang direkomendasikan: 1 kg/ha ditanam tunggal, dalam larikan atau lubang tanam (rekomendasi kami). Mucuna bracteata juga dapat dibesarkan di pembibitan lalu dipindahtanamkan; dalam uji coba MPOB di gambut dalam di bawah kelapa sawit, 320 bibit/ha, dua per titik tanam sawit, dibesarkan dari sekitar 500 benih (75 g) (MPOB TT No. 501). Mucuna bracteata tidak disebar. Jumlah untuk rotasi padi Anda dikonfirmasi dalam penawaran.\"}},{\"@type\":\"Question\",\"name\":\"Bisakah saya menggunakan kacangan penutup tanah pada padi tadah hujan di Filipina?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ya, bila masa bera di luar musim cukup panjang dan kelengasan cukup agar penutup tanah mapan sebelum tanaman berikutnya. Cocokkan jendelanya dengan kalender tanam setempat.\"}},{\"@type\":\"Question\",\"name\":\"Bagaimana cara membenamkan pupuk hijau sebelum tanam pindah padi?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Bajak atau olah dengan rotari penutup tanah kacangan ke dalam tanah basah saat pengolahan tanah, sebelum tanam pindah. Pupuk hijau termineralisasi dengan cepat setelah dibenamkan di tanah sawah tergenang (PhilRice), jadi sesuaikan waktu pembenaman dengan pengolahan tanah dan konfirmasikan selang waktunya untuk lahan Anda dengan PhilRice atau agronom Anda. Biomassa yang lebih tua dan berkayu seperti Mucuna dewasa terurai lebih lambat.\"}}]}]}\n</script>",
+   "note": false,
+   "rule": "faq-cover-crops-for-philippine-rice-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rubber",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "[{\"@type\": \"Question\", \"name\": \"¿Qué cultivo de cobertura es mejor para el caucho inmaduro"
+   ],
+   "n": 1,
+   "near": "zuseeds.com/es/pages/cover-crops-for-philippine-rubber#webpage\"}, \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"¿Qué cultivo de cobertura es mejor para el caucho inmaduro en Filipinas?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Pueraria javanica (PJ) es la principal leguminosa de establecimiento para caucho inmaduro. Da una cobertura vigorosa del suelo y supresión de malezas, y fija nitrógeno: bajo caucho en Tailandia, Clermont-Dauphin et al. (2016) midieron aproximadamente 250 kg N/ha/año en la biomasa aérea con 85 a 93 por ciento de Ndfa en una cobertura bien establecida. Considérelo un punto de referencia superior medido en un solo ensayo y no un valor de diseño, y tenga en cuenta que el mismo estudio encontró que la cobertura redujo la resiliencia a la sequía del caucho joven donde el agua era limitante. PJ suele mezclarse con Calopogonium mucunoides (CM) para una cobertura temprana rápida. Nuestra dosis de siembra recomendada para PJ sembrada sola es de 10 kg/ha, en surcos o en hoyos; para una mezcla, la cantidad de cada especie se fija en la cotización para su sitio.\"}}, {\"@type\": \"Question\", \"name\": \"¿Cuánto nitrógeno fija Pueraria javanica en caucho?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"La respuesta mejor medida proviene de Clermont-Dauphin et al. (2016), un estudio de campo de Pueraria phaseoloides bajo Hevea brasiliensis sobre una toposecuencia en el noreste de Tailandia. Una cobertura bien establecida acumuló aproximadamente 250 kg de nitrógeno por hectárea por año en la biomasa aérea, a partir de aproximadamente 8 Mg/ha/año de materia seca, con 85 a 93 por ciento de ese nitrógeno derivado de la atmósfera (Ndfa), y entre 39 y 46 por ciento del nitrógeno de las hojas del caucho se rastreó hasta la leguminosa. Considere 250 kg N/ha/año como un punto de referencia superior medido en un solo ensayo en condiciones favorables, no como un valor de diseño ni una promesa: las cifras publicadas varían ampliamente según el sitio, la edad de la cobertura y el manejo, y una cobertura rala o joven fija mucho menos. El mismo estudio también encontró que la cobertura redujo la resiliencia a la sequía de los árboles jóvenes en la parte de la pendiente con limitación de agua. La cobertura de leguminosas aporta nitrógeno; ajuste su programa de fertilización solo después de que los análisis de suelo y foliares muestren lo que la cobertura aporta en su lote.\"}}, {\"@type\": \"Question\", \"name\": \"¿Puede una cobertura de leguminosas hacer al caucho joven más vulnerable a la sequía?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí, en sitios con limitación de agua, y vale la pena planificarlo. Clermont-Dauphin et al. (2016) encontraron que, si bien la cobertura de Pueraria mejoró el crecimiento del caucho joven donde el agua no era limitante, en la parte alta de la pendiente, con limitación de agua, redujo la resiliencia de los árboles a la sequía, porque la cobertura y los árboles compiten por el agua del suelo. La cobertura sigue siendo la decisión correcta en la mayor parte del caucho inmaduro por el control de la erosión, la supresión de malezas y el nitrógeno, pero en lotes propensos a la sequía, partes altas de las pendientes y suelos poco profundos o de drenaje libre, mantenga un anillo amplio y despejado alrededor de la base de cada árbol, corte o repliegue la cobertura de la entrelínea durante la temporada seca y no busque la máxima biomasa de leguminosas donde el factor limitante es el agua y no el nitrógeno.\"}}, {\"@type\": \"Question\", \"name\": \"¿Cómo se establece Mucuna bracteata en caucho?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Nuestra dosis de siembra recomendada para Mucuna bracteata es de 1 kg/ha sembrada sola, en surcos o en hoyos. MB también puede criarse en vivero y trasplantarse: el ensayo de MPOB en turba profunda bajo palma de aceite (MPOB TT No. 501) utilizó unas 320 plántulas por hectárea, dos por punto de palma, criadas a partir de unas 500 semillas (75 g), y Samedani et al. (2015) utilizaron 680 plántulas por hectárea en suelo mineral. MB no se siembra al voleo. En un estudio con 15N bajo palma de aceite (Cheah et al. 2010), MB obtuvo aproximadamente del 67 al 84 por ciento de su nitrógeno de la atmósfera (Ndfa).\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué cultivo de cobertura funciona cuando se cierra el dosel del caucho?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"A medida que el dosel se cierra y disminuye la luz a nivel del suelo, las coberturas que requieren sol se ralean. Centrosema pubescens (CP) y Calopogonium caeruleum (CC) son tolerantes a la sombra y persisten bajo sombra intensa, manteniendo el aporte de nitrógeno en la fase posterior. Nuestras dosis de siembra recomendadas, cada una para una especie sembrada sola y en surcos o en hoyos, son 10 kg/ha para CP y 5 kg/ha para CC; para una mezcla, la cantidad de cada especie se fija en la cotización para su sitio.\"}}, {\"@type\": \"Question\", \"name\": \"¿Suministran semilla de cultivos de cobertura a productores de caucho de todo Mindanao?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sí. Kudzu Seeds Trading suministra semilla de cultivos de cobertura a fincas y pequeños productores de toda la franja cauchera de Mindanao, incluidos Zamboanga Sibugay, North Cotabato, Bukidnon y BARMM. La semilla cuenta con germinación y pureza analizadas según los métodos ISTA y AOSA. Los envíos de exportación llevan un certificado fitosanitario emitido por el Bureau of Plant Industry (BPI); los documentos para envíos entre islas se confirman en la cotización.\"}}, {\"@type\": \"Question\", \"name\": \"¿Qué es SoilBoost EA y cómo se usa en suelos de caucho?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"SoilBoost EA es un acondicionador de suelo de ácido húmico derivado de leonardita (0,45 por ciento de azufre, pH 3,84) fabricado exclusivamente para Chemiseed Sdn. Bhd. y Kudzu Seeds Trading y suministrado en Filipinas y para exportación por Kudzu Seeds Trading. Aplique al voleo de 50 a 100 kg/ha o en aplicación líquida al suelo (drench) de 10 a 15 kg/ha alrededor de la base de los árboles. Es un acondicionador de suelo, no un fertilizante ni un sustituto de este, y no es un fungicida ni un plaguicida. Apoya la estructura y la biología del suelo junto con su programa de fertilización y la cobertura de leguminosas.\"}}]}]}\n</script>",
+   "note": false,
+   "rule": "faq-cover-crops-for-philippine-rubber-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-for-philippine-rubber",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "[{\"@type\": \"Question\", \"name\": \"Tanaman penutup tanah mana yang terbaik untuk karet belum "
+   ],
+   "n": 1,
+   "near": "zuseeds.com/id/pages/cover-crops-for-philippine-rubber#webpage\"}, \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Tanaman penutup tanah mana yang terbaik untuk karet belum menghasilkan di Filipina?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Pueraria javanica (PJ) adalah kacangan pemapanan utama untuk karet belum menghasilkan. Tanaman ini memberikan penutupan tanah yang kuat dan penekanan gulma serta menambat nitrogen: di bawah karet di Thailand, Clermont-Dauphin et al. (2016) mengukur sekitar 250 kg N/ha/tahun dalam biomassa di atas tanah dengan 85 hingga 93 persen Ndfa pada tegakan yang mapan dengan baik. Perlakukan angka itu sebagai titik acuan atas yang terukur dari satu uji coba, bukan nilai rancangan, dan perhatikan bahwa studi yang sama menemukan bahwa penutup tanah menurunkan ketahanan karet muda terhadap kekeringan di tempat yang airnya terbatas. PJ sering dicampur dengan Calopogonium mucunoides (CM) untuk penutupan awal yang cepat. Dosis benih yang kami rekomendasikan untuk PJ ditanam tunggal adalah 10 kg/ha, dalam larikan atau lubang tanam; untuk campuran, jumlah setiap spesies ditetapkan dalam penawaran untuk lokasi Anda.\"}}, {\"@type\": \"Question\", \"name\": \"Berapa banyak nitrogen yang ditambat Pueraria javanica pada karet?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Jawaban yang terukur paling baik berasal dari Clermont-Dauphin et al. (2016), sebuah studi lapangan Pueraria phaseoloides di bawah Hevea brasiliensis pada suatu toposekuen di Thailand timur laut. Tegakan yang mapan dengan baik mengakumulasi sekitar 250 kg nitrogen per hektare per tahun dalam biomassa di atas tanah, dari sekitar 8 Mg/ha/tahun bahan kering, dengan 85 hingga 93 persen nitrogen tersebut berasal dari atmosfer (Ndfa), dan 39 hingga 46 persen nitrogen di daun karet terlacak berasal dari kacangan. Perlakukan 250 kg N/ha/tahun sebagai titik acuan atas yang terukur dari satu uji coba dalam kondisi yang menguntungkan, bukan nilai rancangan dan bukan janji: angka yang dipublikasikan sangat bervariasi menurut lokasi, umur tegakan, dan pengelolaan, dan tegakan yang tipis atau muda menambat jauh lebih sedikit. Studi yang sama juga menemukan bahwa penutup tanah menurunkan ketahanan pohon muda terhadap kekeringan di bagian lereng yang airnya terbatas. Penutup tanah kacangan menyumbang nitrogen; sesuaikan program pemupukan Anda hanya setelah analisis tanah dan daun menunjukkan apa yang dipasok penutup tanah di blok Anda.\"}}, {\"@type\": \"Question\", \"name\": \"Dapatkah penutup tanah kacangan membuat karet muda lebih rentan terhadap kekeringan?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Ya, di lokasi yang airnya terbatas, dan hal itu layak direncanakan. Clermont-Dauphin et al. (2016) menemukan bahwa meskipun penutup tanah Pueraria memperbaiki pertumbuhan karet muda di tempat yang airnya tidak terbatas, di bagian atas lereng yang airnya terbatas penutup tanah itu menurunkan ketahanan pohon terhadap kekeringan, karena penutup tanah dan pohon bersaing memperebutkan air tanah. Penutup tanah tetap merupakan pilihan yang tepat pada sebagian besar karet belum menghasilkan untuk pengendalian erosi, penekanan gulma, dan nitrogen, tetapi di blok yang rawan kekeringan, lereng bagian atas, dan tanah yang dangkal atau berdrainase cepat, pertahankan piringan bersih yang lebar di sekitar pangkal setiap pohon, tebas atau gulung mundur penutup tanah gawangan sepanjang musim kemarau, dan jangan mengejar biomassa kacangan maksimum di tempat yang faktor pembatasnya adalah air, bukan nitrogen.\"}}, {\"@type\": \"Question\", \"name\": \"Bagaimana Mucuna bracteata dimapankan pada karet?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Dosis benih yang kami rekomendasikan untuk Mucuna bracteata adalah 1 kg/ha ditanam tunggal, dalam larikan atau lubang tanam. MB juga dapat dibesarkan di pembibitan lalu dipindahtanamkan: uji coba MPOB di gambut dalam di bawah kelapa sawit (MPOB TT No. 501) menggunakan sekitar 320 bibit per hektare, dua per titik tanam sawit, yang dibesarkan dari sekitar 500 benih (75 g), dan Samedani et al. (2015) menggunakan 680 bibit per hektare di tanah mineral. MB tidak disebar. Dalam satu studi 15N di bawah kelapa sawit (Cheah et al. 2010), MB memperoleh sekitar 67 hingga 84 persen nitrogennya dari atmosfer (Ndfa).\"}}, {\"@type\": \"Question\", \"name\": \"Tanaman penutup tanah apa yang cocok setelah tajuk karet menutup?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Seiring tajuk menutup dan cahaya di lantai kebun berkurang, penutup tanah yang menyukai sinar matahari menipis. Centrosema pubescens (CP) dan Calopogonium caeruleum (CC) tahan naungan dan bertahan di bawah naungan berat, sehingga melanjutkan masukan nitrogen hingga fase lanjut. Dosis benih yang kami rekomendasikan, masing-masing untuk satu spesies yang ditanam tunggal dan dalam larikan atau lubang tanam, adalah 10 kg/ha untuk CP dan 5 kg/ha untuk CC; untuk campuran, jumlah setiap spesies ditetapkan dalam penawaran untuk lokasi Anda.\"}}, {\"@type\": \"Question\", \"name\": \"Apakah Anda memasok benih tanaman penutup tanah kepada pekebun karet di seluruh Mindanao?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Ya. Kudzu Seeds Trading memasok benih tanaman penutup tanah kepada perkebunan besar dan pekebun kecil di seluruh sabuk karet Mindanao, termasuk Zamboanga Sibugay, North Cotabato, Bukidnon, dan BARMM. Benih diuji daya kecambah dan kemurniannya menurut metode ISTA dan AOSA. Kiriman ekspor disertai sertifikat fitosanitari yang diterbitkan oleh Bureau of Plant Industry (BPI); dokumen untuk pengiriman antarpulau dikonfirmasi dalam penawaran.\"}}, {\"@type\": \"Question\", \"name\": \"Apa itu SoilBoost EA dan bagaimana penggunaannya pada tanah karet?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"SoilBoost EA adalah pembenah tanah asam humat yang berasal dari leonardit (0,45 persen belerang, pH 3,84) yang diproduksi secara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading dan dipasok di Filipina dan untuk ekspor oleh Kudzu Seeds Trading. Sebar 50 hingga 100 kg/ha atau siramkan ke tanah (drench) 10 hingga 15 kg/ha di sekitar pangkal pohon. Produk ini adalah pembenah tanah, bukan pupuk dan bukan pengganti pupuk, serta bukan fungisida atau pestisida. Produk ini mendukung struktur dan biologi tanah di samping program pemupukan Anda dan penutup tanah kacangan.\"}}]}]}\n</script>",
+   "note": false,
+   "rule": "faq-cover-crops-for-philippine-rubber-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-evidence",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "[{\"@type\":\"Question\",\"name\":\"Is SoilBoost EA a fertilizer?\",\"acceptedAnswer\":{\"@type\":\"Ans"
+   ],
+   "n": 1,
+   "near": "@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"inLanguage\":\"en\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Is SoilBoost EA a fertilizer?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. It is a soil conditioner, not a fertilizer, pesticide or plant protection product. It does not supply NPK itself and is used alongside a balanced fertilizer program.\"}},{\"@type\":\"Question\",\"name\":\"Who ran the SoilBoost EA trial?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The trial was commissioned by Kudzu Seeds Trading for Philippine product registration and run by an FPA-accredited researcher at the PCA-Davao Research Center under FPA Experimental Use Permit No. 3227, following Good Agricultural Practices. It is an unpublished, company-commissioned registration trial, not a peer-reviewed study.\"}},{\"@type\":\"Question\",\"name\":\"Who makes SoilBoost EA?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"SoilBoost EA is manufactured exclusively for Chemiseed Sdn. Bhd. and Kudzu Seeds Trading. Kudzu Seeds Trading, the Philippines-based sister company of Chemiseed Sdn. Bhd., supplies it to buyers across the Philippines and, on request, worldwide from Davao City.\"}},{\"@type\":\"Question\",\"name\":\"Which crops is SoilBoost EA for?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Tropical plantation and tree crops including oil palm, rubber, coconut, cacao, durian, and banana, used alongside a balanced fertilizer program.\"}}]}\n</script>",
+   "note": false,
+   "rule": "faq-soilboost-ea-field-evidence-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-evidence",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "[{\"@type\":\"Question\",\"name\":\"Pataba ba ang SoilBoost EA?\",\"acceptedAnswer\":{\"@type\":\"Answe"
+   ],
+   "n": 1,
+   "near": "context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"inLanguage\":\"fil\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Pataba ba ang SoilBoost EA?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Hindi. Isa itong soil conditioner, hindi pataba, pesticide o plant protection product. Hindi ito nagbibigay ng NPK at ginagamit ito kasabay ng balanseng programa sa pataba.\"}},{\"@type\":\"Question\",\"name\":\"Sino ang nagsagawa ng pagsubok sa SoilBoost EA?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ipinagawa ng Kudzu Seeds Trading ang pagsubok para sa pagpaparehistro ng produkto sa Pilipinas, at isinagawa ito ng isang FPA-accredited na mananaliksik sa PCA-Davao Research Center sa ilalim ng FPA Experimental Use Permit No. 3227, alinsunod sa Good Agricultural Practices. Isa itong hindi nailathalang registration trial na ipinagawa ng kumpanya, hindi isang peer-reviewed na pag-aaral.\"}},{\"@type\":\"Question\",\"name\":\"Sino ang gumagawa ng SoilBoost EA?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ang SoilBoost EA ay eksklusibong ginawa para sa Chemiseed Sdn. Bhd. at Kudzu Seeds Trading. Ang Kudzu Seeds Trading, ang kapatid na kumpanya ng Chemiseed Sdn. Bhd. na nakabase sa Pilipinas, ang nagsusuplay nito sa mga mamimili sa buong Pilipinas at, kapag hiniling, sa buong mundo mula sa Davao City.\"}},{\"@type\":\"Question\",\"name\":\"Para sa aling mga pananim ang SoilBoost EA?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Mga pananim sa tropikal na plantasyon at punongkahoy, kabilang ang oil palm, goma, niyog, cacao, durian at saging, kasabay ng balanseng programa sa pataba.\"}}]}\n</script>",
+   "note": false,
+   "rule": "faq-soilboost-ea-field-evidence-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-evidence",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "[{\"@type\":\"Question\",\"name\":\"¿SoilBoost EA es un fertilizante?\",\"acceptedAnswer\":{\"@type\":"
+   ],
+   "n": 1,
+   "near": "@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"inLanguage\":\"es\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿SoilBoost EA es un fertilizante?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Es un acondicionador de suelo, no un fertilizante, plaguicida ni producto de protección vegetal. Por sí mismo no aporta NPK y se usa junto con un programa de fertilización equilibrado.\"}},{\"@type\":\"Question\",\"name\":\"¿Quién condujo el ensayo de SoilBoost EA?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"El ensayo fue encargado por Kudzu Seeds Trading para el registro del producto en Filipinas y lo condujo un investigador acreditado por la FPA en el PCA-Davao Research Center, bajo el Permiso de Uso Experimental n.º 3227 de la FPA, siguiendo las Buenas Prácticas Agrícolas. Es un ensayo de registro no publicado, encargado por la empresa, no un estudio revisado por pares.\"}},{\"@type\":\"Question\",\"name\":\"¿Quién fabrica SoilBoost EA?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"SoilBoost EA se fabrica exclusivamente para Chemiseed Sdn. Bhd. y Kudzu Seeds Trading. Kudzu Seeds Trading, la empresa hermana de Chemiseed Sdn. Bhd. con sede en Filipinas, lo suministra a compradores de toda Filipinas y, a pedido, a todo el mundo desde la ciudad de Davao.\"}},{\"@type\":\"Question\",\"name\":\"¿Para qué cultivos es SoilBoost EA?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Cultivos tropicales de plantación y arbóreos, entre ellos palma de aceite, caucho, cocotero, cacao, durián y banano, usado junto con un programa de fertilización equilibrado.\"}}]}\n</script>",
+   "note": false,
+   "rule": "faq-soilboost-ea-field-evidence-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-evidence",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "[{\"@type\":\"Question\",\"name\":\"Apakah SoilBoost EA pupuk?\",\"acceptedAnswer\":{\"@type\":\"Answer"
+   ],
+   "n": 1,
+   "near": "@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"inLanguage\":\"id\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Apakah SoilBoost EA pupuk?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Bukan. SoilBoost EA adalah pembenah tanah, bukan pupuk, pestisida, atau produk perlindungan tanaman. Produk ini sendiri tidak memasok NPK dan digunakan bersama program pemupukan berimbang.\"}},{\"@type\":\"Question\",\"name\":\"Siapa yang melaksanakan uji SoilBoost EA?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Uji ini dilakukan atas pesanan Kudzu Seeds Trading untuk pendaftaran produk di Filipina dan dilaksanakan oleh peneliti terakreditasi FPA di PCA-Davao Research Center berdasarkan Izin Penggunaan Eksperimental FPA No. 3227, mengikuti Praktik Pertanian yang Baik. Uji ini adalah uji pendaftaran yang tidak dipublikasikan dan atas pesanan perusahaan, bukan penelitian bertelaah sejawat.\"}},{\"@type\":\"Question\",\"name\":\"Siapa yang membuat SoilBoost EA?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"SoilBoost EA diproduksi secara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading. Kudzu Seeds Trading, perusahaan saudara Chemiseed Sdn. Bhd. yang berbasis di Filipina, memasoknya kepada pembeli di seluruh Filipina dan, atas permintaan, ke seluruh dunia dari Davao City.\"}},{\"@type\":\"Question\",\"name\":\"Untuk tanaman apa SoilBoost EA?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Tanaman perkebunan dan tanaman pohon tropis termasuk kelapa sawit, karet, kelapa, kakao, durian, dan pisang, digunakan bersama program pemupukan berimbang.\"}}]}\n</script>",
+   "note": false,
+   "rule": "faq-soilboost-ea-field-evidence-id",
+   "type": "page"
+  }
+ ],
+ "saved": 40,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "kudzu",
+ "tally": {
+  "faq-about-us-ar | ar | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-about-us-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-about-us-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-about-us-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-about-us-fr | fr | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-about-us-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-best-cover-crop-seeds-coconut-oil-palm-philippines-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-best-cover-crop-seeds-coconut-oil-palm-philippines-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-best-cover-crop-seeds-coconut-oil-palm-philippines-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-best-cover-crop-seeds-coconut-oil-palm-philippines-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-cover-crops-for-philippine-rice-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-cover-crops-for-philippine-rice-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-cover-crops-for-philippine-rice-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-cover-crops-for-philippine-rice-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-cover-crops-for-philippine-rubber-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-cover-crops-for-philippine-rubber-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-cover-crops-for-philippine-sugarcane-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-cover-crops-for-philippine-sugarcane-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-cover-crops-for-philippine-sugarcane-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-cover-crops-for-philippine-sugarcane-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-faqs-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-faqs-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-faqs-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-faqs-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-soilboost-ea-field-evidence-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-soilboost-ea-field-evidence-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-soilboost-ea-field-evidence-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-soilboost-ea-field-evidence-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-tools-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-tools-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-tools-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-trust-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-trust-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-trust-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-trust-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-unit-converter-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-unit-converter-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-unit-converter-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-unit-converter-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "list-tools-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "list-tools-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "list-tools-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
