@@ -1,0 +1,1425 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "fil",
+  "es",
+  "id",
+  "ar",
+  "fr"
+ ],
+ "report_outdated": true,
+ "status": "Approved by Shaharil on 25 Dec 2026, 02:30 MYT: \"Yes\", to the question whether to put the Filipino corrections live on Kudzu Seeds by pushing kz-032 (56 texts) from his Mac with a dry run first. Filipino words left from the June machine translation that say something else than the English (vaccination for inoculation, Bermuda sword for vetiver, property for estate, palms of the hand for palm trees), two English lines in four languages, and the marks \"outdated\" cleared on translations that were read and are current. DRY RUN FIRST: apply only if every rule reports exactly the number in its field expected, and 0 errors.",
+ "rules": [
+  {
+   "id": "t-inoculation",
+   "locale": "fil",
+   "types": [
+    "article",
+    "page"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph",
+    "knowledge-hub"
+   ],
+   "find": "Pagbabakuna\\ para\\ sa\\ mga\\ lupaing\\ may\\ asido:\\ bakit\\ mahalaga\\ ang\\ tamang\\ rhizobia",
+   "put": "Inokulasyon para sa maasidong lupa: bakit mahalaga ang tamang rhizobia",
+   "expected": 2
+  },
+  {
+   "id": "t-elnino",
+   "locale": "fil",
+   "types": [
+    "article",
+    "page"
+   ],
+   "handles": [
+    "el-nino-dry-spell-cover-crop-management",
+    "knowledge-hub"
+   ],
+   "find": "El\\ Niño\\ Dry\\ Spell:\\ Pamamahala\\ ng\\ Haláman\\ na\\ Pantabing",
+   "put": "Pamamahala ng Cover Crop sa Tagtuyot ng El Niño",
+   "expected": 2
+  },
+  {
+   "id": "t-vetiver",
+   "locale": "fil",
+   "types": [
+    "article",
+    "page"
+   ],
+   "handles": [
+    "vetiver-hedgerows-typhoon-slopes-ph",
+    "knowledge-hub"
+   ],
+   "find": "Mga\\ hilera\\ ng\\ bermudang\\-espada\\ para\\ sa\\ mga\\ dalisdis\\ sa\\ Pilipinas\\ na\\ binabayo\\ ng\\ bagyo",
+   "put": "Vetiver hedgerows para sa mga dalisdis sa Pilipinas na madalas tamaan ng bagyo",
+   "expected": 2
+  },
+  {
+   "id": "t-phosphorus",
+   "locale": "fil",
+   "types": [
+    "article",
+    "page"
+   ],
+   "handles": [
+    "sugarcane-phosphorus-mobilization-negros",
+    "knowledge-hub"
+   ],
+   "find": "May\\ Phosphorus\\ ang\\ tubo:\\ hindi\\ lang\\ ito\\ maabot\\ ng\\ iyong\\ tubo\\.",
+   "put": "Nasa Lupa na ang Phosphorus para sa Tubo: Hindi Lang Ito Maabot ng Iyong Tanim",
+   "expected": 2
+  },
+  {
+   "id": "t-soilboost",
+   "locale": "fil",
+   "types": [
+    "article",
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-rates-timing-ph-crops",
+    "knowledge-hub"
+   ],
+   "find": "SoilBoost\\ EA\\ Mga\\ Rate\\ ng\\ Aplikasyon\\ at\\ Panahon\\ para\\ sa\\ Mga\\ Pananim\\ na\\ PH",
+   "put": "Dami at Panahon ng Paglalagay ng SoilBoost EA sa mga Pananim sa Pilipinas",
+   "expected": 2
+  },
+  {
+   "id": "t-banana",
+   "locale": "fil",
+   "types": [
+    "article",
+    "page"
+   ],
+   "handles": [
+    "banana-nutrition-soil-beyond-fusarium",
+    "knowledge-hub"
+   ],
+   "find": "Nutrisyon\\ ng\\ Saging\\ at\\ Kalusugan\\ ng\\ Lupa\\ Maliban\\ sa\\ Fusarium",
+   "put": "Nutrisyon ng Saging at Kalusugan ng Lupa Higit Pa sa Fusarium",
+   "expected": 3
+  },
+  {
+   "id": "t-amino",
+   "locale": "fil",
+   "types": [
+    "article",
+    "page"
+   ],
+   "handles": [
+    "amino-acid-yield-remobilization-philippines",
+    "knowledge-hub"
+   ],
+   "find": "Bago\\ ang\\ Pag\\-ani,\\ Isang\\ Huling\\ Pagpupunyagi:\\ Muling\\ Pagpapakilos\\ ng\\ Produksyon\\ ng\\ Amino\\ Acid",
+   "put": "Bago ang Pag-ani, Isa Pang Tulak: Remobilization ng Amino Acid para sa Ani",
+   "expected": 2
+  },
+  {
+   "id": "t-amino-search",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "amino-acid-yield-remobilization-philippines"
+   ],
+   "find": "Gabay\\ sa\\ Pagpapalipat\\ ng\\ Ani\\ ng\\ Amino\\ Acid",
+   "put": "Gabay sa Amino Acid Remobilization Bago ang Pag-ani",
+   "expected": 1
+  },
+  {
+   "id": "t-eudr",
+   "locale": "fil",
+   "types": [
+    "article",
+    "page"
+   ],
+   "handles": [
+    "eudr-philippine-exporters",
+    "knowledge-hub"
+   ],
+   "find": "EUDR\\ para\\ sa\\ mga\\ exporter\\ ng\\ Pilipinas:\\ ano\\ ang\\ napatunayan\\ ng\\ mga\\ cover\\ crop",
+   "put": "EUDR para sa mga exporter ng Pilipinas: ano ang pinapatunayan ng mga cover crop",
+   "expected": 2
+  },
+  {
+   "id": "t-typhoon",
+   "locale": "fil",
+   "types": [
+    "article",
+    "page"
+   ],
+   "handles": [
+    "after-typhoon-soil-recovery-program",
+    "knowledge-hub"
+   ],
+   "find": "Pagkatapos\\ ng\\ Bagyo:\\ Isang\\ Programa\\ sa\\ Pagpapagaling\\ ng\\ Lupa",
+   "put": "Pagkatapos ng Bagyo: Isang Programa sa Pagbawi ng Lupa",
+   "expected": 2
+  },
+  {
+   "id": "h-rice-trial",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soil-biology-philippine-rice"
+   ],
+   "find": "Dalawang\\ Palayan\\ na\\ Pagsusuri\\ na\\ Protokol",
+   "put": "Protokol ng Trial sa Dalawang Palayan",
+   "expected": 1
+  },
+  {
+   "id": "h-document",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "annual-soil-program-philippine-farms"
+   ],
+   "find": "Dokumento\\ at\\ Ayusin\\ \\(Patuloy\\)",
+   "put": "Idokumento at Iayos (Patuloy)",
+   "expected": 1
+  },
+  {
+   "id": "h-water-stress",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "banana-potassium-stress-tolerance-philippines"
+   ],
+   "find": "Potassium\\ at\\ Pagpapahintulot\\ sa\\ Stress\\ sa\\ Tubig",
+   "put": "Potassium at Pagtitiis sa Kakulangan ng Tubig",
+   "expected": 1
+  },
+  {
+   "id": "h-quality",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-philippines"
+   ],
+   "find": "Mga\\ Hindi\\ Mapagkakasunduang\\ Parameter\\ ng\\ Kalidad",
+   "put": "Mga Kinakailangan sa Kalidad na Hindi Dapat Palampasin",
+   "expected": 1
+  },
+  {
+   "id": "w-estate-start",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "start-cover-crop-program-philippine-estate"
+   ],
+   "find": "Isang\\ gabay\\ sa\\ pagpapatupad\\ nang\\ paunti\\-unti\\ para\\ sa\\ mga\\ tagapamahala\\ ng\\ ari\\-arian\\ sa\\ Pilipinas",
+   "put": "Isang hakbang-hakbang na gabay para sa mga tagapamahala ng plantasyon sa Pilipinas",
+   "expected": 1
+  },
+  {
+   "id": "w-estate-pj",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-javanica-not-invasive-kudzu"
+   ],
+   "find": "para\\ sa\\ iyong\\ ari\\-arian",
+   "put": "para sa iyong plantasyon",
+   "expected": 1
+  },
+  {
+   "id": "w-estate-eudr1",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "eudr-philippine-exporters"
+   ],
+   "find": "sa\\ aking\\ ari\\-arian\\?",
+   "put": "sa aking plantasyon?",
+   "expected": 1
+  },
+  {
+   "id": "w-estate-eudr2",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "eudr-philippine-exporters"
+   ],
+   "find": "upang\\ talakayin\\ ang\\ iyong\\ ari\\-arian",
+   "put": "upang pag-usapan ang iyong plantasyon",
+   "expected": 1
+  },
+  {
+   "id": "w-estate-mb1",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-philippine-oil-palm"
+   ],
+   "find": "kaya\\ pinahahalagahan\\ ito\\ ng\\ mga\\ ari\\-arian\\ sa\\ mga\\ batang\\ oil\\ palm",
+   "put": "kaya pinahahalagahan ito ng mga plantasyon para sa mga batang oil palm",
+   "expected": 2
+  },
+  {
+   "id": "w-estate-mb2",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-philippine-oil-palm"
+   ],
+   "find": "ang\\ nababagay\\ sa\\ iyong\\ ari\\-arian",
+   "put": "ang nababagay sa iyong plantasyon",
+   "expected": 1
+  },
+  {
+   "id": "w-estate-rubber",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-philippine-rubber-interrows"
+   ],
+   "find": "Para\\ sa\\ mga\\ malalaking\\ ari\\-arian\\ at\\ maliliit\\ na\\ magsasaka",
+   "put": "Para sa malalaking plantasyon at maliliit na magsasaka",
+   "expected": 1
+  },
+  {
+   "id": "w-stand-1",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-philippines"
+   ],
+   "find": "ay\\ nagbubunga\\ ng\\ pantay\\ na\\ tindig",
+   "put": "ay nagbibigay ng pantay na tanim",
+   "expected": 1
+  },
+  {
+   "id": "w-stand-2",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-buyers-guide-philippines"
+   ],
+   "find": "ang\\ parehong\\ density\\ ng\\ tindig\\ gaya\\ ng\\ 85%\\ lot",
+   "put": "ang parehong kapal ng tanim gaya ng sa 85% lot",
+   "expected": 1
+  },
+  {
+   "id": "w-stand-3",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "inoculation-bradyrhizobium-acid-soils-ph"
+   ],
+   "find": "Kung\\ may\\ malusog\\ na\\ tindig\\ ng\\ parehong\\ legume\\ na\\ tumubo\\ sa\\ lugar\\ kamakailan,\\ maaaring\\ mayroon\\ nang\\ katugmang\\ rhizobia\\ sa\\ kapaki\\-pakinabang\\ na\\ populasyon\\.",
+   "put": "Kung kamakailan ay may tumubo sa lugar na parehong legume na maraming nodule, maaaring sapat na ang katugmang rhizobia roon.",
+   "expected": 1
+  },
+  {
+   "id": "w-palms",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "intercropping-cover-crops-young-coconut"
+   ],
+   "find": "\\bpalad\\b",
+   "put": "palma",
+   "expected": 4
+  },
+  {
+   "id": "w-shade-101",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crops-101-tropical-plantations-philippines"
+   ],
+   "find": "dahil\\ sa\\ pagpapaubaya\\ nito\\ sa\\ lilim\\ at\\ pagpapatuloy\\ nito\\ sa\\ mga\\ lumang\\ kapaligiran\\ ng\\ plantasyon",
+   "put": "dahil sa pagtitiis nito sa lilim at sa pananatili nito sa mga matagal nang plantasyon",
+   "expected": 1
+  },
+  {
+   "id": "w-shade-elnino",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "el-nino-dry-spell-cover-crop-management"
+   ],
+   "find": "ay\\ pinahahalagahan\\ para\\ sa\\ pagpapaubaya\\ sa\\ lilim\\ at\\ pagpapatuloy\\ sa\\ ilalim\\ ng\\ mature\\ na\\ canopy",
+   "put": "ay pinahahalagahan dahil matibay ito sa lilim at nananatili sa ilalim ng mature na canopy",
+   "expected": 1
+  },
+  {
+   "id": "w-shade-cp1",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-shade-tolerant-ph"
+   ],
+   "find": "Ang\\ centro\\ ay\\ nagkakaroon\\ ng\\ lugar\\ dahil\\ sa\\ tatlong\\ katangian:\\ pagiging\\ matibay,\\ pagpapaubaya\\ sa\\ lilim,\\ at\\ pag\\-fix\\ ng\\ nitrogen\\.",
+   "put": "Tatlong katangian ang dahilan para itanim ang centro: pangmatagalan ito, matibay sa lilim, at nagfi-fix ng nitrogen.",
+   "expected": 1
+  },
+  {
+   "id": "w-shade-cp2",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-shade-tolerant-ph"
+   ],
+   "find": "Gaano\\ katindi\\ ang\\ pagpapaubaya\\ sa\\ lilim\\ ng\\ Centrosema\\ pubescens\\?",
+   "put": "Gaano katibay sa lilim ang Centrosema pubescens?",
+   "expected": 1
+  },
+  {
+   "id": "w-shade-cp3",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-shade-tolerant-ph"
+   ],
+   "find": "Ang\\ Centro\\ ay\\ may\\ mataas\\ na\\ pagpapaubaya\\ sa\\ lilim,\\ kasama\\ ang\\ mabigat\\ na\\ lilim,\\ at\\ nananatili\\ sa\\ ilalim",
+   "put": "Matibay ang Centro sa lilim, pati sa mabigat na lilim, at nananatili ito sa ilalim",
+   "expected": 1
+  },
+  {
+   "id": "w-cm-1",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-first-year-cover-ph"
+   ],
+   "find": "Kapag\\ nililinis\\ o\\ muling\\ itinatamin\\ mo\\ ang\\ isang\\ bloke",
+   "put": "Kapag nililinis o muling tinatamnan mo ang isang bloke",
+   "expected": 1
+  },
+  {
+   "id": "w-cm-2",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-first-year-cover-ph"
+   ],
+   "find": "Hindi\\ ito\\ gaanong\\ mapagparaya\\ sa\\ lilim\\ kumpara\\ sa\\ mas\\ matagal\\ na\\ nabubuhay\\ na\\ understorey\\ legumes,\\ kaya\\ ito\\ ay\\ lumalabas\\ habang\\ tumatanda\\ ang\\ plantasyon\\.",
+   "put": "Hindi ito gaanong matibay sa lilim kumpara sa mas matagal na nabubuhay na understorey legumes, kaya numinipis ito habang tumatanda ang plantasyon.",
+   "expected": 1
+  },
+  {
+   "id": "w-cm-3",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-first-year-cover-ph"
+   ],
+   "find": "ipares\\ ito\\ sa\\ mga\\ species\\ na\\ mapagparaya\\ sa\\ lilim",
+   "put": "ipares ito sa mga species na matibay sa lilim",
+   "expected": 1
+  },
+  {
+   "id": "w-cm-4",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-first-year-cover-ph"
+   ],
+   "find": "Hindi\\ ito\\ nanalo\\ bilang\\ pangmatagalang\\ understorey,\\ kung\\ saan\\ ang\\ kakulangan\\ nito\\ sa\\ pagiging\\ mapagparaya\\ sa\\ lilim\\ at\\ maikling\\ buhay\\ ay\\ laban\\ dito\\.",
+   "put": "Hindi ito angkop bilang pangmatagalang understorey, dahil mahina ito sa lilim at maikli ang buhay nito.",
+   "expected": 1
+  },
+  {
+   "id": "w-cm-5",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-first-year-cover-ph"
+   ],
+   "find": "Ang\\ CM\\ ay\\ maikli\\ ang\\ buhay\\ at\\ hindi\\ mapagparaya\\ sa\\ lilim,\\ kaya\\ ito\\ ay\\ bumababa\\ habang\\ nagsasara\\ ang\\ takip\\.",
+   "put": "Maikli ang buhay ng CM at hindi ito matibay sa lilim, kaya numinipis ito habang nagsasara ang canopy.",
+   "expected": 1
+  },
+  {
+   "id": "w-cm-6",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-first-year-cover-ph"
+   ],
+   "find": "Ang\\ eksaktong\\ kg\\ N/ha\\ ay\\ nakasalalay\\ sa\\ lugar\\ at\\ tindig\\ at\\ hindi\\ isang\\ nag\\-iisang\\ nakapirming\\ pigura\\.",
+   "put": "Nakasalalay ang eksaktong kg N/ha sa lugar at sa kapal ng tanim, at hindi ito iisang nakapirming bilang.",
+   "expected": 1
+  },
+  {
+   "id": "w-cm-7",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-first-year-cover-ph"
+   ],
+   "find": "ang\\ mabilis\\ na\\ unang\\ tagatugon\\ na\\ bumibili\\ ng\\ oras\\ para\\ sa\\ mga\\ persistent\\ covers\\ na\\ pumalit\\.",
+   "put": "ang mabilis na panakip sa simula, na nagbibigay ng panahon para makapalit ang mga pangmatagalang panakip.",
+   "expected": 1
+  },
+  {
+   "id": "w-cm-8",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-first-year-cover-ph"
+   ],
+   "find": "Saan\\ nanalo\\ ang\\ CM,\\ at\\ saan\\ hindi",
+   "put": "Kung saan mahusay ang CM, at kung saan hindi",
+   "expected": 1
+  },
+  {
+   "id": "w-cm-9",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-first-year-cover-ph"
+   ],
+   "find": "Nanalo\\ ang\\ CM\\ sa\\ bukas\\ na\\ lupa,\\ buong\\ sikat\\ ng\\ araw\\ na\\ yugto:",
+   "put": "Mahusay ang CM sa yugtong bukas ang lupa at buo ang sikat ng araw:",
+   "expected": 1
+  },
+  {
+   "id": "w-bake",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "annual-soil-program-philippine-farms"
+   ],
+   "find": "\\(huwag\\ iihaw\\)",
+   "put": "(huwag painitan sa oven)",
+   "expected": 1
+  },
+  {
+   "id": "w-senesce",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "amino-acid-yield-remobilization-philippines"
+   ],
+   "find": "\\(ang\\ mga\\ ugat\\ ay\\ nagsasenesc,\\ o\\ ang\\ N\\ ng\\ lupa\\ ay\\ nauubos\\)",
+   "put": "(tumatanda na ang mga ugat, o nauubos ang N ng lupa)",
+   "expected": 1
+  },
+  {
+   "id": "w-collar",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "durian-phytophthora-davao-soil"
+   ],
+   "find": "problema\\ sa\\ ugat,\\ kuwelyo,\\ at\\ patch\\-canker",
+   "put": "problema sa ugat, sa leeg ng puno, at patch canker",
+   "expected": 1
+  },
+  {
+   "id": "w-invasive",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "hyacinth-plus-water-hyacinth-green-manure-ph"
+   ],
+   "find": "hindi\\ inililipat\\ ang\\ isang\\ nagsasalakay\\ na\\ halaman",
+   "put": "hindi inililipat ang isang invasive na halaman",
+   "expected": 1
+  },
+  {
+   "id": "w-smell-1",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "coconut-rhinoceros-beetle-lure-ph"
+   ],
+   "find": "ay\\ nagpapabango\\ sa\\ bitag\\ na\\ parang\\ isang\\ pagtitipon\\ ng\\ mga\\ salagubang",
+   "put": "ay nagbibigay sa bitag ng amoy na parang nagtitipong mga salagubang",
+   "expected": 1
+  },
+  {
+   "id": "w-smell-2",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "sugarcane-weevil-negros-lures"
+   ],
+   "find": "ang\\ pheromone\\ ay\\ nagpapabango\\ sa\\ bitag\\ na\\ parang\\ isang\\ kumpol",
+   "put": "ang pheromone ay nagbibigay sa bitag ng amoy na parang nagtitipong mga weevil",
+   "expected": 1
+  },
+  {
+   "id": "w-deplete-1",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cassava-soil-conservation-cover-crops"
+   ],
+   "find": "Talaga\\ bang\\ nagpapauubos\\ ng\\ lupa\\ ang\\ kamoteng\\ kahoy\\?",
+   "put": "Talaga bang inuubos ng kamoteng kahoy ang sustansya ng lupa?",
+   "expected": 1
+  },
+  {
+   "id": "w-deplete-2",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cassava-soil-conservation-cover-crops"
+   ],
+   "find": "reputasyon\\ ng\\ kamoteng\\ kahoy\\ sa\\ pagpapauubos\\ ng\\ lupa",
+   "put": "reputasyon ng kamoteng kahoy na umuubos ng sustansya ng lupa",
+   "expected": 1
+  },
+  {
+   "id": "w-scour-1",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "after-typhoon-soil-recovery-program"
+   ],
+   "find": "Sa\\ mga\\ dalisdis\\ na\\ masyadong\\ matarik\\ o\\ masyadong\\ nalinis\\ upang\\ muling\\ matamnan\\ kaagad",
+   "put": "Sa mga dalisdis na masyadong matarik o labis na naguho para matamnan muli kaagad",
+   "expected": 1
+  },
+  {
+   "id": "w-scour-2",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "after-typhoon-soil-recovery-program"
+   ],
+   "find": "sa\\ mga\\ dalisdis\\ na\\ nalinis\\ ng\\ bagyo\\?",
+   "put": "sa mga dalisdis na naguho dahil sa bagyo?",
+   "expected": 1
+  },
+  {
+   "id": "w-scour-3",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "after-typhoon-soil-recovery-program"
+   ],
+   "find": "sa\\ pinakamatatarik\\ at\\ pinakanalinis\\ na\\ dalisdis",
+   "put": "sa pinakamatatarik at pinakanaguhong dalisdis",
+   "expected": 1
+  },
+  {
+   "id": "w-pineapple-1",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pineapple-nutrition-bukidnon"
+   ],
+   "find": "Ang\\ pinya\\ ay\\ isang\\ mabigat\\ na\\ kumakain\\ ng\\ potassium\\ na\\ nagpapalaki\\ ng\\ laki\\ ng\\ prutas\\ at\\ kalidad\\ batay\\ sa\\ potassium\\ at\\ nitrogen,\\ habang",
+   "put": "Malakas kumuha ng potassium ang pinya, at nakasalalay sa potassium at nitrogen ang laki at kalidad ng bunga nito, habang",
+   "expected": 1
+  },
+  {
+   "id": "w-pineapple-2",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pineapple-nutrition-bukidnon"
+   ],
+   "find": "natutunaw\\ na\\ aluminyo\\ at\\ manganese,\\ mahigpit\\ na\\ posporus,\\ at",
+   "put": "natutunaw na aluminyo at manganese, phosphorus na mahirap makuha, at",
+   "expected": 1
+  },
+  {
+   "id": "w-cc-summary",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-shaded-ph-plantations"
+   ],
+   "find": "karamihan\\ sa\\ mga\\ pananim\\ na\\ panakip\\ ay\\ manipis\\ at\\ namamatay",
+   "put": "karamihan sa mga pananim na panakip ay numinipis at namamatay",
+   "expected": 1
+  },
+  {
+   "id": "w-banana-air",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "banana-nutrition-soil-beyond-fusarium"
+   ],
+   "find": "ay\\ nagugutom\\ sa\\ mga\\ ugat\\ ng\\ oxygen",
+   "put": "ay nagkakait ng oxygen sa mga ugat",
+   "expected": 1
+  },
+  {
+   "id": "w-banana-cure",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "banana-nutrition-soil-beyond-fusarium"
+   ],
+   "find": "o\\ soil\\ amendment\\ ang\\ gumagaling\\ o\\ pumipigil\\ dito",
+   "put": "o soil amendment ang nagpapagaling o pumipigil dito",
+   "expected": 1
+  },
+  {
+   "id": "w-run-1",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "intercropping-cover-crops-young-coconut"
+   ],
+   "find": "ay\\ maaaring\\ tumakbo\\ sa\\ tabi\\ nila\\ kung",
+   "put": "ay maaaring itanim sa tabi nila kung",
+   "expected": 1
+  },
+  {
+   "id": "w-run-2",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "intercropping-cover-crops-young-coconut"
+   ],
+   "find": "patakbuhin\\ ang\\ cover\\ sa\\ mga\\ strip",
+   "put": "ilagay ang cover sa mga strip",
+   "expected": 1
+  },
+  {
+   "id": "w-train-1",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "intercropping-cover-crops-young-coconut"
+   ],
+   "find": "sanayin\\ ang\\ mga\\ gumagapang\\ na\\ legume\\ palayo",
+   "put": "gabayan ang mga gumagapang na legume palayo",
+   "expected": 1
+  },
+  {
+   "id": "w-train-2",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "intercropping-cover-crops-young-coconut"
+   ],
+   "find": "sanayin\\ ang\\ Pueraria\\ at\\ iba\\ pang",
+   "put": "gabayan ang Pueraria at iba pang",
+   "expected": 1
+  },
+  {
+   "id": "w-train-3",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-replanting-soil-palawan-agusan"
+   ],
+   "find": "sanayin\\ ang\\ legume\\ sa\\ pagitan\\ ng\\ mga\\ hanay",
+   "put": "gabayan ang legume sa pagitan ng mga hanay",
+   "expected": 1
+  },
+  {
+   "id": "w-train-4",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-philippine-rubber-interrows"
+   ],
+   "find": "Sanayin\\ at\\ putulin\\ ang\\ takip",
+   "put": "Gabayan at putulin ang takip",
+   "expected": 1
+  },
+  {
+   "id": "w-form",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "consultation-request"
+   ],
+   "find": "ang\\ pinakangkop\\?",
+   "put": "ang pinakaangkop?",
+   "expected": 1
+  },
+  {
+   "id": "n-window-1",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-cover-crop-pairing-guide"
+   ],
+   "find": "sa\\ panahon\\ ng\\ bintana\\ ng\\ pagtatatag",
+   "put": "sa panahon ng pagtatatag",
+   "expected": 1
+  },
+  {
+   "id": "n-window-2",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-cover-crop-pairing-guide"
+   ],
+   "find": "Ang\\ pinakamahalagang\\ bintana\\ ng\\ aplikasyon\\ ay\\ sa\\ o\\ bago\\ pa\\ ang\\ paghahasik\\ ng\\ cover\\ crop\\.",
+   "put": "Ang pinakamahalagang panahon ng paglalagay ay sa mismong paghahasik ng cover crop o bago pa ito.",
+   "expected": 1
+  },
+  {
+   "id": "n-window-3",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-rates-timing-ph-crops"
+   ],
+   "find": "sa\\ paligid\\ ng\\ aktibong\\ paglago\\ at\\ mga\\ bintana\\ ng\\ aplikasyon\\ ng\\ pataba",
+   "put": "sa panahon ng aktibong paglago at ng paglalagay ng pataba",
+   "expected": 1
+  },
+  {
+   "id": "n-young-1",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-philippine-rubber-interrows"
+   ],
+   "find": "at\\ gastos\\ sa\\ pagputol\\ sa\\ mga\\ taon\\ ng\\ pagkabata",
+   "put": "at gastos sa pagtabas habang bata pa ang goma",
+   "expected": 1
+  },
+  {
+   "id": "n-young-2",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-soil-zamboanga-basilan"
+   ],
+   "find": "ang\\ mahabang\\ panahon\\ ng\\ pagkabata\\ ay\\ naglalantad",
+   "put": "ang mahabang panahon na bata pa ang mga puno ay naglalantad",
+   "expected": 1
+  },
+  {
+   "id": "n-anchor",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "vetiver-hedgerows-typhoon-slopes-ph"
+   ],
+   "find": "pagkakapulupot",
+   "put": "pagkakakapit",
+   "expected": 3
+  },
+  {
+   "id": "n-face",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "after-typhoon-soil-recovery-program"
+   ],
+   "find": "patibayin\\ ang\\ mukha\\ ng\\ dalisdis",
+   "put": "patibayin ang dalisdis",
+   "expected": 1
+  },
+  {
+   "id": "n-pull",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "coconut-rhinoceros-beetle-lure-ph"
+   ],
+   "find": "ay\\ nagdaragdag\\ sa\\ paghila",
+   "put": "ay nagdaragdag sa pang-akit",
+   "expected": 1
+  },
+  {
+   "id": "n-hands",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "annual-soil-program-philippine-farms"
+   ],
+   "find": "bilangin\\ ang\\ mga\\ kamay\\ at\\ timbangin\\ ang\\ mga\\ buwig\\ \\(saging\\)",
+   "put": "bilangin ang mga piling at timbangin ang mga buwig (saging)",
+   "expected": 1
+  },
+  {
+   "id": "n-shade-rubber",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pueraria-philippine-rubber-interrows"
+   ],
+   "find": "lumalaban\\ sa\\ lilim",
+   "put": "matibay sa lilim",
+   "expected": 2
+  },
+  {
+   "id": "n-dibble",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-establishment-problems-philippines-diagnosis-solutions"
+   ],
+   "find": "Kapag\\ nagdidibble\\ ng\\ kamay,\\ gumamit",
+   "put": "Kapag mano-mano ang pagdidibble, gumamit",
+   "expected": 1
+  },
+  {
+   "id": "n-purity",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "seed-testing-ista-aosa-bpi-ph"
+   ],
+   "find": "ang\\ pigura\\ ng\\ kalinisan",
+   "put": "ang antas ng kalinisan",
+   "expected": 2
+  },
+  {
+   "id": "n-figure",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-philippine-oil-palm",
+    "carbon-project-readiness-checklist-ph",
+    "coffee-shade-cover-crops-benguet",
+    "rubber-soil-zamboanga-basilan",
+    "seed-testing-ista-aosa-bpi-ph"
+   ],
+   "find": "\\bpigura\\b(?! ng kalinisan)",
+   "put": "bilang",
+   "expected": 10
+  },
+  {
+   "id": "x-mb-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-mindanao"
+   ],
+   "find": "Once\\ palms\\ close\\ canopy,\\ MB\\ and\\ PJ\\ thin\\ out\\.",
+   "put": "Once palms close canopy, PJ thins out first and MB loses biomass.",
+   "expected": 1
+  },
+  {
+   "id": "x-mb-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-mindanao"
+   ],
+   "find": "Kapag\\ nagsara\\ na\\ ang\\ canopy\\ ng\\ mga\\ palma,\\ numinipis\\ ang\\ MB\\ at\\ PJ\\.",
+   "put": "Kapag nagsara na ang canopy ng mga palma, unang numinipis ang PJ at nababawasan ang biomass ng MB.",
+   "expected": 1
+  },
+  {
+   "id": "x-mb-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-mindanao"
+   ],
+   "find": "Cuando\\ las\\ palmas\\ cierran\\ el\\ dosel,\\ MB\\ y\\ PJ\\ pierden\\ densidad\\.",
+   "put": "Cuando las palmas cierran el dosel, PJ es la primera en perder densidad y MB pierde biomasa.",
+   "expected": 1
+  },
+  {
+   "id": "x-mb-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-mindanao"
+   ],
+   "find": "Setelah\\ tajuk\\ sawit\\ menutup,\\ MB\\ dan\\ PJ\\ menipis\\.",
+   "put": "Setelah tajuk sawit menutup, PJ menipis lebih dulu dan biomassa MB berkurang.",
+   "expected": 1
+  },
+  {
+   "id": "x-spring-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "annual-soil-program-philippine-farms"
+   ],
+   "find": "Not\\ next\\ month\\.\\ Not\\ spring\\.\\ Not\\ after\\ next\\ planting\\.\\ Now\\.",
+   "put": "Not next month. Not next quarter. Not after next planting. Now.",
+   "expected": 1
+  },
+  {
+   "id": "x-spring-fil",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "annual-soil-program-philippine-farms"
+   ],
+   "find": "Hindi\\ sa\\ susunod\\ na\\ buwan\\.\\ Hindi\\ sa\\ tagsibol\\.\\ Hindi\\ pagkatapos",
+   "put": "Hindi sa susunod na buwan. Hindi sa susunod na quarter. Hindi pagkatapos",
+   "expected": 1
+  },
+  {
+   "id": "x-spring-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "annual-soil-program-philippine-farms"
+   ],
+   "find": "No\\ el\\ mes\\ que\\ viene\\.\\ No\\ en\\ primavera\\.\\ No\\ después",
+   "put": "No el mes que viene. No el próximo trimestre. No después",
+   "expected": 1
+  },
+  {
+   "id": "x-spring-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "annual-soil-program-philippine-farms"
+   ],
+   "find": "Bukan\\ bulan\\ depan\\.\\ Bukan\\ musim\\ semi\\.\\ Bukan\\ setelah",
+   "put": "Bukan bulan depan. Bukan kuartal depan. Bukan setelah",
+   "expected": 1
+  }
+ ],
+ "refresh": [
+  {
+   "type": "page",
+   "handle": "knowledge-hub",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-for-philippine-rice",
+   "locale": "fil",
+   "key": "meta_description"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-for-philippine-rice",
+   "locale": "es",
+   "key": "meta_description"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-for-philippine-rice",
+   "locale": "id",
+   "key": "meta_description"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-soil-glossary",
+   "locale": "fil",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-soil-glossary",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-soil-glossary",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "buy-rhinoceros-beetle-traps-philippines",
+   "locale": "fil",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "locale": "fil",
+   "key": "summary_html"
+  },
+  {
+   "type": "article",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "locale": "fil",
+   "key": "meta_title"
+  },
+  {
+   "type": "article",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "locale": "fil",
+   "key": "meta_description"
+  },
+  {
+   "type": "article",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "locale": "es",
+   "key": "title"
+  },
+  {
+   "type": "article",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "locale": "es",
+   "key": "summary_html"
+  },
+  {
+   "type": "article",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "locale": "es",
+   "key": "meta_title"
+  },
+  {
+   "type": "article",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "locale": "es",
+   "key": "meta_description"
+  },
+  {
+   "type": "article",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "locale": "id",
+   "key": "title"
+  },
+  {
+   "type": "article",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "locale": "id",
+   "key": "summary_html"
+  },
+  {
+   "type": "article",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "locale": "id",
+   "key": "meta_title"
+  },
+  {
+   "type": "article",
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "locale": "id",
+   "key": "meta_description"
+  },
+  {
+   "type": "article",
+   "handle": "calopogonium-caeruleum-shaded-ph-plantations",
+   "locale": "es",
+   "key": "summary_html"
+  },
+  {
+   "type": "article",
+   "handle": "calopogonium-caeruleum-shaded-ph-plantations",
+   "locale": "id",
+   "key": "summary_html"
+  },
+  {
+   "type": "article",
+   "handle": "pueraria-javanica-not-invasive-kudzu",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "locale": "fil",
+   "key": "meta_description"
+  },
+  {
+   "type": "article",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "locale": "fil",
+   "key": "summary_html"
+  },
+  {
+   "type": "article",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "locale": "es",
+   "key": "meta_description"
+  },
+  {
+   "type": "article",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "locale": "es",
+   "key": "summary_html"
+  },
+  {
+   "type": "article",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "locale": "id",
+   "key": "meta_description"
+  },
+  {
+   "type": "article",
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "locale": "id",
+   "key": "summary_html"
+  },
+  {
+   "type": "article",
+   "handle": "pueraria-philippine-rubber-interrows",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "legume-before-rice-ph-paddy",
+   "locale": "fil",
+   "key": "title"
+  },
+  {
+   "type": "article",
+   "handle": "legume-before-rice-ph-paddy",
+   "locale": "fil",
+   "key": "summary_html"
+  },
+  {
+   "type": "article",
+   "handle": "legume-before-rice-ph-paddy",
+   "locale": "fil",
+   "key": "meta_title"
+  },
+  {
+   "type": "article",
+   "handle": "legume-before-rice-ph-paddy",
+   "locale": "fil",
+   "key": "meta_description"
+  },
+  {
+   "type": "article",
+   "handle": "legume-before-rice-ph-paddy",
+   "locale": "es",
+   "key": "title"
+  },
+  {
+   "type": "article",
+   "handle": "legume-before-rice-ph-paddy",
+   "locale": "es",
+   "key": "summary_html"
+  },
+  {
+   "type": "article",
+   "handle": "legume-before-rice-ph-paddy",
+   "locale": "es",
+   "key": "meta_title"
+  },
+  {
+   "type": "article",
+   "handle": "legume-before-rice-ph-paddy",
+   "locale": "es",
+   "key": "meta_description"
+  },
+  {
+   "type": "article",
+   "handle": "legume-before-rice-ph-paddy",
+   "locale": "id",
+   "key": "title"
+  },
+  {
+   "type": "article",
+   "handle": "legume-before-rice-ph-paddy",
+   "locale": "id",
+   "key": "summary_html"
+  },
+  {
+   "type": "article",
+   "handle": "legume-before-rice-ph-paddy",
+   "locale": "id",
+   "key": "meta_title"
+  },
+  {
+   "type": "article",
+   "handle": "legume-before-rice-ph-paddy",
+   "locale": "id",
+   "key": "meta_description"
+  },
+  {
+   "type": "metafield",
+   "handle": "52631960158518",
+   "locale": "fil",
+   "key": "value"
+  },
+  {
+   "type": "metafield",
+   "handle": "52674273673526",
+   "locale": "fil",
+   "key": "value"
+  },
+  {
+   "type": "metafield",
+   "handle": "52674273673526",
+   "locale": "es",
+   "key": "value"
+  },
+  {
+   "type": "metafield",
+   "handle": "52674273673526",
+   "locale": "id",
+   "key": "value"
+  },
+  {
+   "type": "metafield",
+   "handle": "52821954199862",
+   "locale": "fil",
+   "key": "value"
+  },
+  {
+   "type": "metafield",
+   "handle": "52821954199862",
+   "locale": "es",
+   "key": "value"
+  },
+  {
+   "type": "metafield",
+   "handle": "52821954199862",
+   "locale": "id",
+   "key": "value"
+  },
+  {
+   "type": "metafield",
+   "handle": "190532374102326",
+   "locale": "fil",
+   "key": "value"
+  },
+  {
+   "type": "metafield",
+   "handle": "190532374102326",
+   "locale": "es",
+   "key": "value"
+  },
+  {
+   "type": "metafield",
+   "handle": "190532374102326",
+   "locale": "id",
+   "key": "value"
+  }
+ ]
+}
