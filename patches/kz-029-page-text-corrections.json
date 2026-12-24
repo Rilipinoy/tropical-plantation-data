@@ -1,0 +1,2135 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "fil",
+  "es",
+  "id",
+  "ar",
+  "fr"
+ ],
+ "report_outdated": true,
+ "status": "DRY RUN 24 Dec 2026, on Shaharil's yes of 21:32 MYT. Text corrections on 12 pages, 5 products and 1 article in up to six languages, from the points D1, D2, D4, D12, D13, D16, D17 and D18, and three Filipino screen reader labels (claude/English_Page_Points_Proposals_2026-12-24.md). Apply only if every rule reports exactly the number in its field expected, and 0 errors. No figure, price or product fact is changed.",
+ "rules": [
+  {
+   "id": "d17-about-us-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "Hyacinth\\ Plus\\ organic\\ supplement",
+   "put": "Hyacinth Plus organic soil amendment",
+   "expected": 4
+  },
+  {
+   "id": "d17-about-us-en-2",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "soil\\ conditioners,\\ organic\\ supplements,\\ pest\\-monitoring\\ lures",
+   "put": "soil conditioners, an organic soil amendment, pest-monitoring lures",
+   "expected": 1
+  },
+  {
+   "id": "d17-about-us-en-3",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "A\\ plant\\ supplement\\ and\\ soil\\ amendment\\ derived\\ from\\ water\\ hyacinth,",
+   "put": "An organic soil amendment made from fully decomposed water hyacinth,",
+   "expected": 1
+  },
+  {
+   "id": "d2-about-us-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "RB\\ Lure\\ rhinoceros\\ beetle\\ pheromone\\ traps",
+   "put": "RB Lure pheromone lures and traps for the rhinoceros beetle",
+   "expected": 2
+  },
+  {
+   "id": "d2-about-us-en-2",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "RB\\ Lure\\ pheromone\\ traps",
+   "put": "RB Lure pheromone lures and traps",
+   "expected": 2
+  },
+  {
+   "id": "d12-about-us-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "and\\ export\\ shipments\\ carry\\ a\\ phytosanitary\\ certificate",
+   "put": "and export shipments of seed and other plant products carry a phytosanitary certificate",
+   "expected": 1
+  },
+  {
+   "id": "d13-about-us-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "Not\\ a\\ pesticide\\ and\\ not\\ an\\ eradication\\ method\\.",
+   "put": "The lure contains no insecticide, and trapping is not an eradication method.",
+   "expected": 1
+  },
+  {
+   "id": "d17-about-us-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "el\\ suplemento\\ orgánico\\ Hyacinth\\ Plus",
+   "put": "la enmienda orgánica de suelo Hyacinth Plus",
+   "expected": 3
+  },
+  {
+   "id": "d17-about-us-es-2",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "Suplemento\\ orgánico\\ Hyacinth\\ Plus",
+   "put": "Enmienda orgánica de suelo Hyacinth Plus",
+   "expected": 1
+  },
+  {
+   "id": "d17-about-us-es-3",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "acondicionadores\\ de\\ suelo,\\ suplementos\\ orgánicos,\\ cebos",
+   "put": "acondicionadores de suelo, una enmienda orgánica de suelo, cebos",
+   "expected": 1
+  },
+  {
+   "id": "d17-about-us-es-4",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "Un\\ suplemento\\ para\\ plantas\\ y\\ enmienda\\ de\\ suelo\\ derivado\\ del\\ jacinto\\ de\\ agua,\\ certificado\\ como\\ orgánico",
+   "put": "Una enmienda orgánica de suelo elaborada con jacinto de agua totalmente descompuesto, certificada como orgánica",
+   "expected": 1
+  },
+  {
+   "id": "d2-about-us-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "las\\ trampas\\ de\\ feromona\\ RB\\ Lure",
+   "put": "los cebos y trampas de feromona RB Lure",
+   "expected": 3
+  },
+  {
+   "id": "d2-about-us-es-2",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "Trampas\\ de\\ feromona\\ RB\\ Lure",
+   "put": "Cebos y trampas de feromona RB Lure",
+   "expected": 1
+  },
+  {
+   "id": "d12-about-us-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "y\\ los\\ envíos\\ de\\ exportación\\ llevan\\ un\\ certificado\\ fitosanitario",
+   "put": "y los envíos de exportación de semillas y otros productos vegetales llevan un certificado fitosanitario",
+   "expected": 1
+  },
+  {
+   "id": "d13-about-us-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "No\\ es\\ un\\ plaguicida\\ ni\\ un\\ método\\ de\\ erradicación\\.",
+   "put": "El cebo no contiene insecticida y el trampeo no es un método de erradicación.",
+   "expected": 1
+  },
+  {
+   "id": "d17-about-us-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "Hyacinth\\ Plus\\ organic\\ na\\ suplemento",
+   "put": "Hyacinth Plus organic na pampabuti ng lupa",
+   "expected": 4
+  },
+  {
+   "id": "d17-about-us-fil-2",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "soil\\ conditioner,\\ organic\\ na\\ suplemento,\\ lure",
+   "put": "soil conditioner, organic na pampabuti ng lupa, lure",
+   "expected": 1
+  },
+  {
+   "id": "d17-about-us-fil-3",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "Isang\\ suplemento\\ para\\ sa\\ halaman\\ at\\ pampabuti\\ ng\\ lupa\\ na\\ galing\\ sa\\ water\\ hyacinth",
+   "put": "Isang organic na pampabuti ng lupa na gawa sa ganap na nabulok na water hyacinth",
+   "expected": 1
+  },
+  {
+   "id": "d2-about-us-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "RB\\ Lure\\ pheromone\\ trap",
+   "put": "RB Lure pheromone lure at trap",
+   "expected": 4
+  },
+  {
+   "id": "d12-about-us-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "ang\\ mga\\ export\\ na\\ kargamento\\.",
+   "put": "ang mga export na kargamento ng binhi at iba pang produktong halaman.",
+   "expected": 1
+  },
+  {
+   "id": "d13-about-us-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "Hindi\\ ito\\ pesticide\\ at\\ hindi\\ paraan\\ ng\\ tuluyang\\ pagpuksa\\.",
+   "put": "Walang insecticide ang lure, at hindi paraan ng tuluyang pagpuksa ang pag-trap.",
+   "expected": 1
+  },
+  {
+   "id": "d17-about-us-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "suplemen\\ organik\\ Hyacinth\\ Plus",
+   "put": "pembenah tanah organik Hyacinth Plus",
+   "expected": 3
+  },
+  {
+   "id": "d17-about-us-id-2",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "Suplemen\\ organik\\ Hyacinth\\ Plus",
+   "put": "Pembenah tanah organik Hyacinth Plus",
+   "expected": 1
+  },
+  {
+   "id": "d17-about-us-id-3",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "pembenah\\ tanah,\\ suplemen\\ organik,\\ feromon\\ pemikat",
+   "put": "pembenah tanah (termasuk yang organik), feromon pemikat",
+   "expected": 1
+  },
+  {
+   "id": "d17-about-us-id-4",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "Suplemen\\ tanaman\\ dan\\ bahan\\ pembenah\\ tanah\\ yang\\ berasal\\ dari\\ eceng\\ gondok,",
+   "put": "Pembenah tanah organik yang dibuat dari eceng gondok yang telah terdekomposisi sempurna,",
+   "expected": 1
+  },
+  {
+   "id": "d2-about-us-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "perangkap\\ feromon\\ kumbang\\ tanduk\\ RB\\ Lure",
+   "put": "feromon pemikat dan perangkap kumbang tanduk RB Lure",
+   "expected": 2
+  },
+  {
+   "id": "d2-about-us-id-2",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "perangkap\\ feromon\\ RB\\ Lure",
+   "put": "feromon pemikat dan perangkap RB Lure",
+   "expected": 1
+  },
+  {
+   "id": "d2-about-us-id-3",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "Perangkap\\ feromon\\ RB\\ Lure",
+   "put": "Feromon pemikat dan perangkap RB Lure",
+   "expected": 1
+  },
+  {
+   "id": "d12-about-us-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "dan\\ pengiriman\\ ekspor\\ disertai\\ sertifikat\\ fitosanitari",
+   "put": "dan pengiriman ekspor benih dan produk tanaman lainnya disertai sertifikat fitosanitari",
+   "expected": 1
+  },
+  {
+   "id": "d13-about-us-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "Bukan\\ pestisida\\ dan\\ bukan\\ metode\\ pemberantasan\\.",
+   "put": "Pemikatnya tidak mengandung insektisida, dan penangkapan dengan perangkap bukan metode pemberantasan.",
+   "expected": 1
+  },
+  {
+   "id": "d17-about-us-ar-1",
+   "locale": "ar",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "والمكمّل\\ العضوي\\ Hyacinth\\ Plus",
+   "put": "ومحسّن التربة العضوي Hyacinth Plus",
+   "expected": 3
+  },
+  {
+   "id": "d17-about-us-ar-2",
+   "locale": "ar",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": ">المكمّل\\ العضوي\\ Hyacinth\\ Plus<",
+   "put": ">محسّن التربة العضوي Hyacinth Plus<",
+   "expected": 1
+  },
+  {
+   "id": "d17-about-us-ar-3",
+   "locale": "ar",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "ومحسّنات\\ التربة،\\ والمكمّلات\\ العضوية،\\ وجاذبات",
+   "put": "ومحسّنات التربة، ومنها محسّن عضوي، وجاذبات",
+   "expected": 1
+  },
+  {
+   "id": "d17-about-us-ar-4",
+   "locale": "ar",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "مكمّل\\ للنبات\\ ومحسّن\\ تربة\\ مصنوع\\ من\\ ورد\\ النيل،",
+   "put": "محسّن تربة عضوي مصنوع من ورد النيل المتحلل تماماً،",
+   "expected": 1
+  },
+  {
+   "id": "d2-about-us-ar-1",
+   "locale": "ar",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "ومصائد\\ RB\\ Lure\\ الفرمونية",
+   "put": "وجاذبات RB Lure الفرمونية ومصائدها",
+   "expected": 3
+  },
+  {
+   "id": "d2-about-us-ar-2",
+   "locale": "ar",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": ">مصائد\\ RB\\ Lure\\ الفرمونية<",
+   "put": ">جاذبات RB Lure الفرمونية ومصائدها<",
+   "expected": 1
+  },
+  {
+   "id": "d12-about-us-ar-1",
+   "locale": "ar",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "وتحمل\\ شحنات\\ التصدير\\ شهادة\\ صحة\\ نباتية",
+   "put": "وتحمل شحنات تصدير البذور وغيرها من المنتجات النباتية شهادة صحة نباتية",
+   "expected": 1
+  },
+  {
+   "id": "d13-about-us-ar-1",
+   "locale": "ar",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "ليست\\ مبيد\\ آفات\\ وليست\\ وسيلة\\ استئصال\\.",
+   "put": "لا تحتوي الجاذبات على مبيد حشري، والاصطياد ليس وسيلة استئصال.",
+   "expected": 1
+  },
+  {
+   "id": "d17-about-us-fr-1",
+   "locale": "fr",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "le\\ complément\\ organique\\ Hyacinth\\ Plus",
+   "put": "l'amendement organique du sol Hyacinth Plus",
+   "expected": 3
+  },
+  {
+   "id": "d17-about-us-fr-2",
+   "locale": "fr",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "Complément\\ organique\\ Hyacinth\\ Plus",
+   "put": "Amendement organique du sol Hyacinth Plus",
+   "expected": 1
+  },
+  {
+   "id": "d17-about-us-fr-3",
+   "locale": "fr",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "amendements\\ du\\ sol,\\ compléments\\ organiques,\\ leurres",
+   "put": "amendements du sol, dont un amendement organique, leurres",
+   "expected": 1
+  },
+  {
+   "id": "d17-about-us-fr-4",
+   "locale": "fr",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "Un\\ complément\\ pour\\ les\\ plantes\\ et\\ amendement\\ du\\ sol\\ issu\\ de\\ la\\ jacinthe\\ d'eau,",
+   "put": "Un amendement organique du sol fabriqué à partir de jacinthe d'eau entièrement décomposée,",
+   "expected": 1
+  },
+  {
+   "id": "d2-about-us-fr-1",
+   "locale": "fr",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "les\\ pièges\\ à\\ phéromone\\ RB\\ Lure",
+   "put": "les leurres et pièges à phéromone RB Lure",
+   "expected": 3
+  },
+  {
+   "id": "d2-about-us-fr-2",
+   "locale": "fr",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "Pièges\\ à\\ phéromone\\ RB\\ Lure",
+   "put": "Leurres et pièges à phéromone RB Lure",
+   "expected": 1
+  },
+  {
+   "id": "d12-about-us-fr-1",
+   "locale": "fr",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "et\\ les\\ envois\\ à\\ l'exportation\\ sont\\ accompagnés",
+   "put": "et les envois à l'exportation de semences et autres produits végétaux sont accompagnés",
+   "expected": 1
+  },
+  {
+   "id": "d13-about-us-fr-1",
+   "locale": "fr",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "Ce\\ n'est\\ ni\\ un\\ pesticide\\ ni\\ une\\ méthode\\ d'éradication\\.",
+   "put": "Le leurre ne contient pas d'insecticide et le piégeage n'est pas une méthode d'éradication.",
+   "expected": 1
+  },
+  {
+   "id": "d1-contact-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ],
+   "find": "We\\ do\\ not\\ sell\\ or\\ share\\ it\\.\\ See\\ our",
+   "put": "We do not sell it. To see who handles it for us, read our",
+   "expected": 1
+  },
+  {
+   "id": "d1-contact-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ],
+   "find": "No\\ lo\\ vendemos\\ ni\\ lo\\ compartimos\\.\\ Consulte\\ nuestra",
+   "put": "No lo vendemos. Para saber quién lo gestiona por nosotros, consulte nuestra",
+   "expected": 1
+  },
+  {
+   "id": "d1-contact-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ],
+   "find": "Hindi\\ namin\\ ito\\ ibinebenta\\ o\\ ibinabahagi\\.\\ Tingnan\\ ang\\ aming",
+   "put": "Hindi namin ito ibinebenta. Para malaman kung sino ang humahawak nito para sa amin, tingnan ang aming",
+   "expected": 1
+  },
+  {
+   "id": "d1-contact-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ],
+   "find": "Kami\\ tidak\\ menjual\\ atau\\ membagikannya\\.\\ Lihat",
+   "put": "Kami tidak menjualnya. Untuk mengetahui siapa yang menanganinya bagi kami, lihat",
+   "expected": 1
+  },
+  {
+   "id": "d1-contact-ar-1",
+   "locale": "ar",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ],
+   "find": "ولا\\ نبيعه\\ ولا\\ نشاركه\\.\\ راجعوا",
+   "put": "ولا نبيعه. ولمعرفة من يتعامل معه نيابةً عنا، راجعوا",
+   "expected": 1
+  },
+  {
+   "id": "d1-contact-fr-1",
+   "locale": "fr",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ],
+   "find": "Nous\\ ne\\ le\\ vendons\\ pas\\ et\\ ne\\ le\\ partageons\\ pas\\.\\ Voir\\ notre",
+   "put": "Nous ne le vendons pas. Pour savoir qui le traite pour nous, voir notre",
+   "expected": 1
+  },
+  {
+   "id": "d12-contact-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ],
+   "find": "Export\\ orders\\ are\\ shipped\\ from\\ Davao\\ City,\\ Philippines,\\ with\\ a\\ phytosanitary\\ certificate\\ issued\\ by",
+   "put": "Export orders are shipped from Davao City, Philippines. Seed and other plant products travel with a phytosanitary certificate issued by",
+   "expected": 1
+  },
+  {
+   "id": "d12-contact-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ],
+   "find": "Filipinas,\\ con\\ un\\ certificado\\ fitosanitario\\ emitido\\ por",
+   "put": "Filipinas. Las semillas y otros productos vegetales viajan con un certificado fitosanitario emitido por",
+   "expected": 1
+  },
+  {
+   "id": "d12-contact-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ],
+   "find": "Pilipinas,\\ kasama\\ ang\\ phytosanitary\\ certificate\\ na\\ inilalabas\\ ng",
+   "put": "Pilipinas. Ang binhi at iba pang produktong halaman ay may kasamang phytosanitary certificate na inilalabas ng",
+   "expected": 1
+  },
+  {
+   "id": "d12-contact-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ],
+   "find": "Filipina,\\ dengan\\ sertifikat\\ fitosanitari\\ yang\\ diterbitkan\\ oleh",
+   "put": "Filipina. Benih dan produk tanaman lainnya disertai sertifikat fitosanitari yang diterbitkan oleh",
+   "expected": 1
+  },
+  {
+   "id": "d12-contact-ar-1",
+   "locale": "ar",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ],
+   "find": "في\\ الفلبين،\\ مع\\ شهادة\\ صحة\\ نباتية\\ صادرة",
+   "put": "في الفلبين. وترافق البذور وغيرها من المنتجات النباتية شهادة صحة نباتية صادرة",
+   "expected": 1
+  },
+  {
+   "id": "d12-contact-fr-1",
+   "locale": "fr",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact"
+   ],
+   "find": "aux\\ Philippines,\\ avec\\ un\\ certificat\\ phytosanitaire\\ délivré\\ par",
+   "put": "aux Philippines. Les semences et autres produits végétaux voyagent avec un certificat phytosanitaire délivré par",
+   "expected": 1
+  },
+  {
+   "id": "d2-faqs-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs"
+   ],
+   "find": ">RB\\ Lure\\ pheromone\\ traps<",
+   "put": ">RB Lure pheromone lures and traps<",
+   "expected": 1
+  },
+  {
+   "id": "d2-faqs-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs"
+   ],
+   "find": ">Trampas\\ de\\ feromona\\ RB\\ Lure<",
+   "put": ">Cebos y trampas de feromona RB Lure<",
+   "expected": 1
+  },
+  {
+   "id": "d2-faqs-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs"
+   ],
+   "find": ">RB\\ Lure\\ pheromone\\ trap<",
+   "put": ">RB Lure pheromone lure at trap<",
+   "expected": 1
+  },
+  {
+   "id": "d2-faqs-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs"
+   ],
+   "find": ">Perangkap\\ feromon\\ RB\\ Lure<",
+   "put": ">Feromon pemikat dan perangkap RB Lure<",
+   "expected": 1
+  },
+  {
+   "id": "d12-faqs-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs"
+   ],
+   "find": "Export\\ shipments\\ carry\\ a\\ phytosanitary\\ certificate",
+   "put": "Export shipments of seed and other plant products carry a phytosanitary certificate",
+   "expected": 2
+  },
+  {
+   "id": "d12-faqs-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs"
+   ],
+   "find": "Los\\ envíos\\ de\\ exportación\\ llevan\\ un\\ certificado\\ fitosanitario",
+   "put": "Los envíos de exportación de semillas y otros productos vegetales llevan un certificado fitosanitario",
+   "expected": 2
+  },
+  {
+   "id": "d12-faqs-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs"
+   ],
+   "find": "\\(BPI\\)\\ ang\\ mga\\ export\\ shipment\\.",
+   "put": "(BPI) ang mga export shipment ng binhi at iba pang produktong halaman.",
+   "expected": 2
+  },
+  {
+   "id": "d12-faqs-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs"
+   ],
+   "find": "Pengiriman\\ ekspor\\ disertai\\ sertifikat\\ fitosanitari",
+   "put": "Pengiriman ekspor benih dan produk tanaman lainnya disertai sertifikat fitosanitari",
+   "expected": 2
+  },
+  {
+   "id": "d13-faqs-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs"
+   ],
+   "find": "It\\ is\\ not\\ a\\ pesticide\\.",
+   "put": "It contains no insecticide.",
+   "expected": 1
+  },
+  {
+   "id": "d13-faqs-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs"
+   ],
+   "find": "No\\ es\\ un\\ plaguicida\\.",
+   "put": "No contiene insecticida.",
+   "expected": 1
+  },
+  {
+   "id": "d13-faqs-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs"
+   ],
+   "find": "Hindi\\ ito\\ pesticide\\.",
+   "put": "Wala itong insecticide.",
+   "expected": 1
+  },
+  {
+   "id": "d13-faqs-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs"
+   ],
+   "find": "Ini\\ bukan\\ pestisida\\.",
+   "put": "Produk ini tidak mengandung insektisida.",
+   "expected": 1
+  },
+  {
+   "id": "d13-faqs-en-2",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs"
+   ],
+   "find": "mass\\-trapping\\ tool,\\ not\\ a\\ pesticide\\.",
+   "put": "mass-trapping tool and contains no insecticide.",
+   "expected": 1
+  },
+  {
+   "id": "d13-faqs-es-2",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs"
+   ],
+   "find": "trampeo\\ masivo,\\ no\\ un\\ plaguicida\\.",
+   "put": "trampeo masivo y no contiene insecticida.",
+   "expected": 1
+  },
+  {
+   "id": "d13-faqs-fil-2",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs"
+   ],
+   "find": "mass\\ trapping,\\ hindi\\ pesticide\\.",
+   "put": "mass trapping at walang insecticide.",
+   "expected": 1
+  },
+  {
+   "id": "d13-faqs-id-2",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs"
+   ],
+   "find": "perangkap\\ massal,\\ bukan\\ pestisida\\.",
+   "put": "perangkap massal dan tidak mengandung insektisida.",
+   "expected": 1
+  },
+  {
+   "id": "d13-trust-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "trust"
+   ],
+   "find": "It\\ is\\ not\\ a\\ pesticide\\.",
+   "put": "It contains no insecticide.",
+   "expected": 1
+  },
+  {
+   "id": "d13-trust-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "trust"
+   ],
+   "find": "No\\ es\\ un\\ plaguicida\\.",
+   "put": "No contiene insecticida.",
+   "expected": 1
+  },
+  {
+   "id": "d13-trust-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "trust"
+   ],
+   "find": "Hindi\\ ito\\ pesticide\\.",
+   "put": "Wala itong insecticide.",
+   "expected": 1
+  },
+  {
+   "id": "d13-trust-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "trust"
+   ],
+   "find": "Ini\\ bukan\\ pestisida\\.",
+   "put": "Produk ini tidak mengandung insektisida.",
+   "expected": 1
+  },
+  {
+   "id": "d13-best-cover-crop-seeds-coconut-oil-palm-philippines-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ],
+   "find": ",\\ not\\ a\\ pesticide\\ and\\ not\\ an\\ eradication\\ method\\.",
+   "put": ". The lure contains no insecticide, and trapping is not an eradication method.",
+   "expected": 1
+  },
+  {
+   "id": "d13-best-cover-crop-seeds-coconut-oil-palm-philippines-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ],
+   "find": ",\\ no\\ un\\ plaguicida\\ ni\\ un\\ método\\ de\\ erradicación\\.",
+   "put": ". El cebo no contiene insecticida y el trampeo no es un método de erradicación.",
+   "expected": 1
+  },
+  {
+   "id": "d13-best-cover-crop-seeds-coconut-oil-palm-philippines-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ],
+   "find": ",\\ hindi\\ pesticide\\ at\\ hindi\\ paraan\\ ng\\ tuluyang\\ pagpuksa\\.",
+   "put": ". Walang insecticide ang lure, at hindi paraan ng tuluyang pagpuksa ang pag-trap.",
+   "expected": 1
+  },
+  {
+   "id": "d13-best-cover-crop-seeds-coconut-oil-palm-philippines-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-seeds-coconut-oil-palm-philippines"
+   ],
+   "find": ",\\ bukan\\ pestisida\\ dan\\ bukan\\ metode\\ pemberantasan\\.",
+   "put": ". Pemikatnya tidak mengandung insektisida, dan penangkapan dengan perangkap bukan metode pemberantasan.",
+   "expected": 1
+  },
+  {
+   "id": "d13-become-a-distributor-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "become-a-distributor"
+   ],
+   "find": "</em>\\)\\.\\ Not\\ a\\ pesticide\\.",
+   "put": "</em>). Contains no insecticide.",
+   "expected": 1
+  },
+  {
+   "id": "d13-become-a-distributor-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "become-a-distributor"
+   ],
+   "find": "</em>\\)\\.\\ No\\ es\\ un\\ plaguicida\\.",
+   "put": "</em>). No contiene insecticida.",
+   "expected": 1
+  },
+  {
+   "id": "d13-become-a-distributor-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "become-a-distributor"
+   ],
+   "find": "</em>\\)\\.\\ Hindi\\ ito\\ pesticide\\.",
+   "put": "</em>). Wala itong insecticide.",
+   "expected": 1
+  },
+  {
+   "id": "d13-become-a-distributor-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "become-a-distributor"
+   ],
+   "find": "</em>\\)\\.\\ Bukan\\ pestisida\\.",
+   "put": "</em>). Tidak mengandung insektisida.",
+   "expected": 1
+  },
+  {
+   "id": "d12-become-a-distributor-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "become-a-distributor"
+   ],
+   "find": "and\\ export\\ shipments\\ carry\\ a\\ phytosanitary\\ certificate",
+   "put": "and export shipments of seed and other plant products carry a phytosanitary certificate",
+   "expected": 1
+  },
+  {
+   "id": "d12-become-a-distributor-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "become-a-distributor"
+   ],
+   "find": "y\\ los\\ envíos\\ de\\ exportación\\ llevan\\ un\\ certificado\\ fitosanitario",
+   "put": "y los envíos de exportación de semillas y otros productos vegetales llevan un certificado fitosanitario",
+   "expected": 1
+  },
+  {
+   "id": "d12-become-a-distributor-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "become-a-distributor"
+   ],
+   "find": "ang\\ mga\\ export\\ na\\ kargamento\\.",
+   "put": "ang mga export na kargamento ng binhi at iba pang produktong halaman.",
+   "expected": 1
+  },
+  {
+   "id": "d12-become-a-distributor-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "become-a-distributor"
+   ],
+   "find": "dan\\ pengiriman\\ ekspor\\ disertai\\ sertifikat\\ fitosanitari",
+   "put": "dan pengiriman ekspor benih dan produk tanaman lainnya disertai sertifikat fitosanitari",
+   "expected": 1
+  },
+  {
+   "id": "d13-llms-txt-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "coconut\\ rhinoceros\\ beetle\\ \\(Oryctes\\ rhinoceros\\)\\.\\ It\\ is\\ not\\ a\\ pesticide\\.",
+   "put": "coconut rhinoceros beetle (Oryctes rhinoceros). It contains no insecticide.",
+   "expected": 1
+  },
+  {
+   "id": "d13-llms-txt-en-2",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "used\\ with\\ RB\\ Lure\\.\\ It\\ is\\ not\\ a\\ pesticide\\.",
+   "put": "used with RB Lure. It works without insecticide.",
+   "expected": 1
+  },
+  {
+   "id": "d13-llms-txt-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "cocotero\\ \\(Oryctes\\ rhinoceros\\)\\.\\ No\\ es\\ un\\ plaguicida\\.",
+   "put": "cocotero (Oryctes rhinoceros). No contiene insecticida.",
+   "expected": 1
+  },
+  {
+   "id": "d13-llms-txt-es-2",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "que\\ se\\ usa\\ con\\ RB\\ Lure\\.\\ No\\ es\\ un\\ plaguicida\\.",
+   "put": "que se usa con RB Lure. Funciona sin insecticida.",
+   "expected": 1
+  },
+  {
+   "id": "d13-llms-txt-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "beetle\\ \\(Oryctes\\ rhinoceros\\)\\.\\ Hindi\\ ito\\ pesticide\\.",
+   "put": "beetle (Oryctes rhinoceros). Wala itong insecticide.",
+   "expected": 1
+  },
+  {
+   "id": "d13-llms-txt-fil-2",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "kasama\\ ng\\ RB\\ Lure\\.\\ Hindi\\ ito\\ pesticide\\.",
+   "put": "kasama ng RB Lure. Gumagana ito nang walang insecticide.",
+   "expected": 1
+  },
+  {
+   "id": "d13-llms-txt-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "kelapa\\ \\(Oryctes\\ rhinoceros\\)\\.\\ Bukan\\ pestisida\\.",
+   "put": "kelapa (Oryctes rhinoceros). Tidak mengandung insektisida.",
+   "expected": 1
+  },
+  {
+   "id": "d13-llms-txt-id-2",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "bersama\\ RB\\ Lure\\.\\ Bukan\\ pestisida\\.",
+   "put": "bersama RB Lure. Bekerja tanpa insektisida.",
+   "expected": 1
+  },
+  {
+   "id": "d13-plantation-buyer-cover-crop-seeds-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "plantation-buyer-cover-crop-seeds"
+   ],
+   "find": "in\\ oil\\ palm\\ and\\ coconut;\\ it\\ is\\ not\\ a\\ pesticide\\.",
+   "put": "in oil palm and coconut; it contains no insecticide.",
+   "expected": 1
+  },
+  {
+   "id": "d13-plantation-buyer-cover-crop-seeds-en-2",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "plantation-buyer-cover-crop-seeds"
+   ],
+   "find": "for\\ adult\\ beetles,\\ not\\ a\\ pesticide\\.",
+   "put": "for adult beetles and contains no insecticide.",
+   "expected": 2
+  },
+  {
+   "id": "d13-plantation-buyer-cover-crop-seeds-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "plantation-buyer-cover-crop-seeds"
+   ],
+   "find": "y\\ cocotero;\\ no\\ es\\ un\\ plaguicida\\.",
+   "put": "y cocotero; no contiene insecticida.",
+   "expected": 1
+  },
+  {
+   "id": "d13-plantation-buyer-cover-crop-seeds-es-2",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "plantation-buyer-cover-crop-seeds"
+   ],
+   "find": "de\\ escarabajos\\ adultos,\\ no\\ un\\ plaguicida\\.",
+   "put": "de escarabajos adultos y no contiene insecticida.",
+   "expected": 2
+  },
+  {
+   "id": "d13-plantation-buyer-cover-crop-seeds-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "plantation-buyer-cover-crop-seeds"
+   ],
+   "find": "at\\ niyog;\\ hindi\\ ito\\ pesticide\\.",
+   "put": "at niyog; wala itong insecticide.",
+   "expected": 1
+  },
+  {
+   "id": "d13-plantation-buyer-cover-crop-seeds-fil-2",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "plantation-buyer-cover-crop-seeds"
+   ],
+   "find": "na\\ salagubang,\\ hindi\\ pesticide\\.",
+   "put": "na salagubang at walang insecticide.",
+   "expected": 2
+  },
+  {
+   "id": "d13-plantation-buyer-cover-crop-seeds-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "plantation-buyer-cover-crop-seeds"
+   ],
+   "find": "produk\\ ini\\ bukan\\ pestisida\\.",
+   "put": "produk ini tidak mengandung insektisida.",
+   "expected": 1
+  },
+  {
+   "id": "d13-plantation-buyer-cover-crop-seeds-id-2",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "plantation-buyer-cover-crop-seeds"
+   ],
+   "find": "untuk\\ kumbang\\ dewasa,\\ bukan\\ pestisida\\.",
+   "put": "untuk kumbang dewasa dan tidak mengandung insektisida.",
+   "expected": 2
+  },
+  {
+   "id": "d13-e-catalogue-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "e-catalogue"
+   ],
+   "find": "It\\ is\\ not\\ a\\ pesticide\\.",
+   "put": "It contains no insecticide.",
+   "expected": 1
+  },
+  {
+   "id": "d13-e-catalogue-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "e-catalogue"
+   ],
+   "find": "cocotero\\.\\ No\\ es\\ un\\ plaguicida\\.",
+   "put": "cocotero. No contiene insecticida.",
+   "expected": 1
+  },
+  {
+   "id": "d13-e-catalogue-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "e-catalogue"
+   ],
+   "find": "Hindi\\ ito\\ pesticide\\.",
+   "put": "Wala itong insecticide.",
+   "expected": 1
+  },
+  {
+   "id": "d13-e-catalogue-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "e-catalogue"
+   ],
+   "find": "Produk\\ ini\\ bukan\\ pestisida\\.",
+   "put": "Produk ini tidak mengandung insektisida.",
+   "expected": 1
+  },
+  {
+   "id": "d16-oil-palm-harvesting-pole-en-1",
+   "locale": "en",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "oil-palm-harvesting-pole"
+   ],
+   "find": "6\\ mm\\ bolt\\ and\\ nut\\ lock\\ the\\ sickle\\ firmly\\ to\\ the\\ pole\\ to\\ prevent\\ loosening\\.",
+   "put": "A 6 mm bolt and nut hold the sickle to the pole. Check that they are tight before each use.",
+   "expected": 1
+  },
+  {
+   "id": "d16-oil-palm-harvesting-pole-en-2",
+   "locale": "en",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "oil-palm-harvesting-pole"
+   ],
+   "find": "Shields\\ against\\ accidental\\ cuts,\\ preserves\\ blade\\ sharpness,\\ and\\ enhances\\ safety\\ during\\ transport/storage",
+   "put": "Covers the blade during transport and storage and helps keep it sharp",
+   "expected": 1
+  },
+  {
+   "id": "d16-oil-palm-harvesting-pole-es-1",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "oil-palm-harvesting-pole"
+   ],
+   "find": "Un\\ perno\\ y\\ una\\ tuerca\\ de\\ 6\\ mm\\ fijan\\ firmemente\\ la\\ hoz\\ a\\ la\\ vara\\ para\\ evitar\\ que\\ se\\ afloje\\.",
+   "put": "Un perno y una tuerca de 6 mm sujetan la hoz a la vara. Compruebe que estén bien apretados antes de cada uso.",
+   "expected": 1
+  },
+  {
+   "id": "d16-oil-palm-harvesting-pole-es-2",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "oil-palm-harvesting-pole"
+   ],
+   "find": "Protege\\ contra\\ cortes\\ accidentales,\\ conserva\\ el\\ filo\\ de\\ la\\ cuchilla\\ y\\ mejora\\ la\\ seguridad\\ durante\\ el\\ transporte/almacenamiento",
+   "put": "Cubre la cuchilla durante el transporte y el almacenamiento y ayuda a conservar el filo",
+   "expected": 1
+  },
+  {
+   "id": "d16-oil-palm-harvesting-pole-fil-1",
+   "locale": "fil",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "oil-palm-harvesting-pole"
+   ],
+   "find": "6\\ mm\\ na\\ bolt\\ at\\ nut\\ na\\ mahigpit\\ na\\ nagla\\-lock\\ ng\\ karit\\ sa\\ pole\\ upang\\ hindi\\ ito\\ lumuwag\\.",
+   "put": "Isang 6 mm na bolt at nut ang humahawak sa karit sa pole. Tiyaking mahigpit ang mga ito bago ang bawat paggamit.",
+   "expected": 1
+  },
+  {
+   "id": "d16-oil-palm-harvesting-pole-fil-2",
+   "locale": "fil",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "oil-palm-harvesting-pole"
+   ],
+   "find": "Nagpoprotekta\\ laban\\ sa\\ aksidenteng\\ hiwa,\\ pinapanatili\\ ang\\ talim,\\ at\\ nagpapahusay\\ sa\\ kaligtasan\\ sa\\ panahon\\ ng\\ transportasyon/imbakan",
+   "put": "Tinatakpan ang talim habang ibinibiyahe at iniimbak, at tumutulong na mapanatili ang talas nito",
+   "expected": 1
+  },
+  {
+   "id": "d16-oil-palm-harvesting-pole-id-1",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "oil-palm-harvesting-pole"
+   ],
+   "find": "Baut\\ dan\\ mur\\ 6\\ mm\\ mengunci\\ egrek\\ dengan\\ kuat\\ pada\\ galah\\ agar\\ tidak\\ longgar\\.",
+   "put": "Baut dan mur 6 mm memasang egrek pada galah. Pastikan keduanya kencang sebelum setiap pemakaian.",
+   "expected": 1
+  },
+  {
+   "id": "d16-oil-palm-harvesting-pole-id-2",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "oil-palm-harvesting-pole"
+   ],
+   "find": "Melindungi\\ dari\\ luka\\ sayat\\ yang\\ tidak\\ disengaja,\\ menjaga\\ ketajaman\\ pisau,\\ dan\\ meningkatkan\\ keselamatan\\ selama\\ pengangkutan/penyimpanan",
+   "put": "Menutup mata pisau selama pengangkutan dan penyimpanan serta membantu menjaga ketajamannya",
+   "expected": 1
+  },
+  {
+   "id": "d16-oil-palm-harvesting-pole-ar-1",
+   "locale": "ar",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "oil-palm-harvesting-pole"
+   ],
+   "find": "برغي\\ وصامولة\\ بقطر\\ 6\\ مم\\ يثبّتان\\ المنجل\\ في\\ العصا\\ بإحكام\\ لمنع\\ ارتخائه\\.",
+   "put": "برغي وصامولة بقطر 6 مم يثبّتان المنجل في العصا. تأكدوا من إحكام شدّهما قبل كل استخدام.",
+   "expected": 1
+  },
+  {
+   "id": "d16-oil-palm-harvesting-pole-ar-2",
+   "locale": "ar",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "oil-palm-harvesting-pole"
+   ],
+   "find": "يقي\\ من\\ الجروح\\ العرضية،\\ ويحافظ\\ على\\ حدة\\ النصل،\\ ويزيد\\ السلامة\\ أثناء\\ النقل\\ والتخزين",
+   "put": "يغطي النصل أثناء النقل والتخزين ويساعد على الحفاظ على حدّته",
+   "expected": 1
+  },
+  {
+   "id": "d16-oil-palm-harvesting-pole-fr-1",
+   "locale": "fr",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "oil-palm-harvesting-pole"
+   ],
+   "find": "un\\ boulon\\ et\\ un\\ écrou\\ de\\ 6\\ mm\\ bloquent\\ fermement\\ la\\ faucille\\ sur\\ la\\ perche\\ pour\\ éviter\\ tout\\ desserrage\\.",
+   "put": "un boulon et un écrou de 6 mm fixent la faucille à la perche. Vérifiez qu'ils sont bien serrés avant chaque utilisation.",
+   "expected": 1
+  },
+  {
+   "id": "d16-oil-palm-harvesting-pole-fr-2",
+   "locale": "fr",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "oil-palm-harvesting-pole"
+   ],
+   "find": "prévient\\ les\\ coupures\\ accidentelles,\\ préserve\\ le\\ tranchant\\ de\\ la\\ lame\\ et\\ renforce\\ la\\ sécurité\\ pendant\\ le\\ transport\\ et\\ le\\ stockage",
+   "put": "recouvre la lame pendant le transport et le stockage et aide à préserver son tranchant",
+   "expected": 1
+  },
+  {
+   "id": "d18-soilboost-ea-en-1",
+   "locale": "en",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "Humic\\ acid\\ supports\\ soil\\ structure,\\ while\\ the\\ more\\ mobile\\ fulvic\\ fraction\\ carries\\ micronutrients\\ to\\ the\\ plant\\.",
+   "put": "Humic acid may support soil structure, while the more mobile fulvic fraction may help carry micronutrients to the plant.",
+   "expected": 1
+  },
+  {
+   "id": "d18-soilboost-ea-es-1",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "El\\ ácido\\ húmico\\ apoya\\ la\\ estructura\\ del\\ suelo,\\ mientras\\ que\\ la\\ fracción\\ fúlvica,\\ más\\ móvil,\\ transporta\\ micronutrientes\\ hacia\\ la\\ planta\\.",
+   "put": "El ácido húmico puede apoyar la estructura del suelo, mientras que la fracción fúlvica, más móvil, puede ayudar a transportar micronutrientes hacia la planta.",
+   "expected": 1
+  },
+  {
+   "id": "d18-soilboost-ea-fil-1",
+   "locale": "fil",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "Sinusuportahan\\ ng\\ humic\\ acid\\ ang\\ istruktura\\ ng\\ lupa,\\ habang\\ ang\\ mas\\ gumagalaw\\ na\\ fulvic\\ fraction\\ ay\\ nagdadala\\ ng\\ micronutrients\\ sa\\ halaman\\.",
+   "put": "Maaaring suportahan ng humic acid ang istruktura ng lupa, habang ang mas gumagalaw na fulvic fraction ay maaaring tumulong na magdala ng micronutrients sa halaman.",
+   "expected": 1
+  },
+  {
+   "id": "d18-soilboost-ea-id-1",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "Asam\\ humat\\ mendukung\\ struktur\\ tanah,\\ sedangkan\\ fraksi\\ fulvat\\ yang\\ lebih\\ mudah\\ bergerak\\ membawa\\ unsur\\ hara\\ mikro\\ ke\\ tanaman\\.",
+   "put": "Asam humat dapat mendukung struktur tanah, sedangkan fraksi fulvat yang lebih mudah bergerak dapat membantu membawa unsur hara mikro ke tanaman.",
+   "expected": 1
+  },
+  {
+   "id": "d18-soilboost-ea-ar-1",
+   "locale": "ar",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "يدعم\\ حمض\\ الهيوميك\\ بنية\\ التربة،\\ بينما\\ يحمل\\ الجزء\\ الفولفي\\ الأكثر\\ حركة\\ العناصر\\ الصغرى\\ إلى\\ النبات\\.",
+   "put": "قد يدعم حمض الهيوميك بنية التربة، بينما قد يساعد الجزء الفولفي الأكثر حركة على نقل العناصر الصغرى إلى النبات.",
+   "expected": 1
+  },
+  {
+   "id": "d18-soilboost-ea-fr-1",
+   "locale": "fr",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "L'acide\\ humique\\ soutient\\ la\\ structure\\ du\\ sol,\\ tandis\\ que\\ la\\ fraction\\ fulvique,\\ plus\\ mobile,\\ transporte\\ les\\ oligo\\-éléments\\ vers\\ la\\ plante\\.",
+   "put": "L'acide humique peut contribuer à la structure du sol, tandis que la fraction fulvique, plus mobile, peut aider à transporter les oligo-éléments vers la plante.",
+   "expected": 1
+  },
+  {
+   "id": "d4-soilboost-ea-en-1",
+   "locale": "en",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": ">Research\\-backed\\ performance<",
+   "put": ">What research on humic acid shows<",
+   "expected": 1
+  },
+  {
+   "id": "d4-soilboost-ea-es-1",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": ">Desempeño\\ respaldado\\ por\\ la\\ investigación<",
+   "put": ">Lo que muestra la investigación sobre el ácido húmico<",
+   "expected": 1
+  },
+  {
+   "id": "d4-soilboost-ea-fil-1",
+   "locale": "fil",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": ">Research\\-backed\\ na\\ pagganap<",
+   "put": ">Ano ang ipinapakita ng pananaliksik sa humic acid<",
+   "expected": 1
+  },
+  {
+   "id": "d4-soilboost-ea-id-1",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": ">Kinerja\\ yang\\ didukung\\ penelitian<",
+   "put": ">Apa yang ditunjukkan penelitian tentang asam humat<",
+   "expected": 1
+  },
+  {
+   "id": "d4-soilboost-ea-ar-1",
+   "locale": "ar",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": ">أداء\\ مدعوم\\ بالأبحاث<",
+   "put": ">ما تُظهره الأبحاث عن حمض الهيوميك<",
+   "expected": 1
+  },
+  {
+   "id": "d4-soilboost-ea-fr-1",
+   "locale": "fr",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": ">Des\\ performances\\ étayées\\ par\\ la\\ recherche<",
+   "put": ">Ce que montre la recherche sur l'acide humique<",
+   "expected": 1
+  },
+  {
+   "id": "d2-our-team-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "our-team"
+   ],
+   "find": "<p>RB\\ Lure\\ pheromone\\ traps\\ for\\ monitoring",
+   "put": "<p>RB Lure pheromone lures and traps for monitoring",
+   "expected": 1
+  },
+  {
+   "id": "d2-our-team-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "our-team"
+   ],
+   "find": "<p>Trampas\\ de\\ feromona\\ RB\\ Lure\\ para",
+   "put": "<p>Cebos y trampas de feromona RB Lure para",
+   "expected": 1
+  },
+  {
+   "id": "d2-our-team-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "our-team"
+   ],
+   "find": "<p>Mga\\ pheromone\\ trap\\ na\\ may\\ RB\\ Lure\\ para",
+   "put": "<p>RB Lure pheromone lure at trap para",
+   "expected": 1
+  },
+  {
+   "id": "d2-our-team-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "our-team"
+   ],
+   "find": "<p>Perangkap\\ feromon\\ RB\\ Lure\\ untuk",
+   "put": "<p>Feromon pemikat dan perangkap RB Lure untuk",
+   "expected": 1
+  },
+  {
+   "id": "d12-our-team-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "our-team"
+   ],
+   "find": "Export\\ shipments\\ carry\\ a\\ phytosanitary\\ certificate",
+   "put": "Export shipments of seed and other plant products carry a phytosanitary certificate",
+   "expected": 2
+  },
+  {
+   "id": "d12-our-team-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "our-team"
+   ],
+   "find": "Los\\ envíos\\ de\\ exportación\\ llevan\\ un\\ certificado\\ fitosanitario",
+   "put": "Los envíos de exportación de semillas y otros productos vegetales llevan un certificado fitosanitario",
+   "expected": 2
+  },
+  {
+   "id": "d12-our-team-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "our-team"
+   ],
+   "find": "\\(BPI\\)\\ ang\\ bawat\\ export\\ na\\ kargamento\\.",
+   "put": "(BPI) ang bawat export na kargamento ng binhi at iba pang produktong halaman.",
+   "expected": 2
+  },
+  {
+   "id": "d12-our-team-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "our-team"
+   ],
+   "find": "Pengiriman\\ ekspor\\ disertai\\ sertifikat\\ fitosanitari",
+   "put": "Pengiriman ekspor benih dan produk tanaman lainnya disertai sertifikat fitosanitari",
+   "expected": 2
+  },
+  {
+   "id": "d17-our-team-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "our-team"
+   ],
+   "find": "a\\ certified\\ organic\\ plant\\ and\\ soil\\ supplement\\.",
+   "put": "a certified organic soil amendment.",
+   "expected": 1
+  },
+  {
+   "id": "d17-our-team-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "our-team"
+   ],
+   "find": "un\\ suplemento\\ para\\ plantas\\ y\\ suelo\\ con\\ certificación\\ orgánica\\.",
+   "put": "una enmienda de suelo con certificación orgánica.",
+   "expected": 1
+  },
+  {
+   "id": "d17-our-team-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "our-team"
+   ],
+   "find": "isang\\ certified\\ organic\\ na\\ suplemento\\ para\\ sa\\ halaman\\ at\\ lupa\\.",
+   "put": "isang certified organic na pampabuti ng lupa.",
+   "expected": 1
+  },
+  {
+   "id": "d17-our-team-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "our-team"
+   ],
+   "find": "suplemen\\ tanaman\\ dan\\ tanah\\ bersertifikat\\ organik\\.",
+   "put": "pembenah tanah bersertifikat organik.",
+   "expected": 1
+  },
+  {
+   "id": "d2-knowledge-hub-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "knowledge-hub"
+   ],
+   "find": "How\\ RB\\ Lure\\ pheromone\\ traps\\ work\\.",
+   "put": "How pheromone traps with RB Lure work.",
+   "expected": 1
+  },
+  {
+   "id": "d2-knowledge-hub-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "knowledge-hub"
+   ],
+   "find": "Paano\\ gumagana\\ ang\\ RB\\ Lure\\ pheromone\\ traps\\.",
+   "put": "Paano gumagana ang mga pheromone trap na may RB Lure.",
+   "expected": 1
+  },
+  {
+   "id": "d2-knowledge-hub-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "knowledge-hub"
+   ],
+   "find": "Cara\\ kerja\\ perangkap\\ feromon\\ RB\\ Lure\\.",
+   "put": "Cara kerja perangkap feromon dengan RB Lure.",
+   "expected": 1
+  },
+  {
+   "id": "d2-buy-rhinoceros-beetle-traps-philippines-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "buy-rhinoceros-beetle-traps-philippines"
+   ],
+   "find": "where\\ Kudzu\\ RB\\ Lure\\ pheromone\\ traps\\ are\\ used",
+   "put": "where pheromone traps with Kudzu RB Lure are used",
+   "expected": 1
+  },
+  {
+   "id": "d2-buy-rhinoceros-beetle-traps-philippines-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "buy-rhinoceros-beetle-traps-philippines"
+   ],
+   "find": "donde\\ las\\ trampas\\ de\\ feromona\\ Kudzu\\ RB\\ Lure\\ se\\ usan",
+   "put": "donde las trampas de feromona con Kudzu RB Lure se usan",
+   "expected": 1
+  },
+  {
+   "id": "d2-buy-rhinoceros-beetle-traps-philippines-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "buy-rhinoceros-beetle-traps-philippines"
+   ],
+   "find": "tempat\\ perangkap\\ feromon\\ Kudzu\\ RB\\ Lure\\ digunakan",
+   "put": "tempat perangkap feromon dengan Kudzu RB Lure digunakan",
+   "expected": 1
+  },
+  {
+   "id": "d13-coconut-rhinoceros-beetle-lure-ph-en-1",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "coconut-rhinoceros-beetle-lure-ph"
+   ],
+   "find": "not\\ a\\ stand\\-alone\\ answer\\.\\ It\\ is\\ not\\ a\\ pesticide\\.",
+   "put": "not a stand-alone answer. It contains no insecticide.",
+   "expected": 1
+  },
+  {
+   "id": "d13-coconut-rhinoceros-beetle-lure-ph-es-1",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "coconut-rhinoceros-beetle-lure-ph"
+   ],
+   "find": "por\\ sí\\ sola\\.\\ No\\ es\\ un\\ plaguicida\\.",
+   "put": "por sí sola. No contiene insecticida.",
+   "expected": 1
+  },
+  {
+   "id": "d13-coconut-rhinoceros-beetle-lure-ph-fil-1",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "coconut-rhinoceros-beetle-lure-ph"
+   ],
+   "find": "sapat\\ nang\\ mag\\-isa\\.\\ Hindi\\ ito\\ pesticide\\.",
+   "put": "sapat nang mag-isa. Wala itong insecticide.",
+   "expected": 1
+  },
+  {
+   "id": "d13-coconut-rhinoceros-beetle-lure-ph-id-1",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "coconut-rhinoceros-beetle-lure-ph"
+   ],
+   "find": "Feromon\\ pemikat\\ bukan\\ pestisida\\.",
+   "put": "Feromon pemikat tidak mengandung insektisida.",
+   "expected": 1
+  },
+  {
+   "id": "lbl-soilboost-ea-fil-1",
+   "locale": "fil",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "aria\\-label=\"Research\\ statistics\\ for\\ SoilBoost\\ EA,\\ Humic\\ Acid\\ Soil\\ Conditioner\"",
+   "put": "aria-label=\"Mga istatistika ng pananaliksik para sa SoilBoost EA, humic acid soil conditioner\"",
+   "expected": 1
+  },
+  {
+   "id": "lbl-calopogonium-caeruleum-cc-fil-1",
+   "locale": "fil",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cc"
+   ],
+   "find": "aria\\-label=\"Research\\ statistics\\ for\\ Calopogonium\\ caeruleum\\ Seeds,\\ Kudzu\\ Seeds\\ Trading\"",
+   "put": "aria-label=\"Mga istatistika ng pananaliksik para sa buto ng Calopogonium caeruleum, Kudzu Seeds Trading\"",
+   "expected": 1
+  },
+  {
+   "id": "lbl-mucuna-bracteata-mb-fil-1",
+   "locale": "fil",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "mucuna-bracteata-mb"
+   ],
+   "find": "aria\\-label=\"Research\\ statistics\\ for\\ Mucuna\\ bracteata\\ Seeds\"",
+   "put": "aria-label=\"Mga istatistika ng pananaliksik para sa buto ng Mucuna bracteata\"",
+   "expected": 1
+  },
+  {
+   "id": "d13-kudzu-rb-lure-en-1",
+   "locale": "en",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "kudzu-rb-lure"
+   ],
+   "find": "mass\\-trapping\\ tool,\\ not\\ a\\ pesticide\\.",
+   "put": "mass-trapping tool and contains no insecticide.",
+   "expected": 1
+  },
+  {
+   "id": "d13-kudzu-rb-lure-es-1",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "kudzu-rb-lure"
+   ],
+   "find": "trampeo\\ masivo,\\ no\\ un\\ plaguicida\\.",
+   "put": "trampeo masivo y no contiene insecticida.",
+   "expected": 1
+  },
+  {
+   "id": "d13-kudzu-rb-lure-fil-1",
+   "locale": "fil",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "kudzu-rb-lure"
+   ],
+   "find": "mass\\ trapping,\\ hindi\\ pesticide\\.",
+   "put": "mass trapping at walang insecticide.",
+   "expected": 1
+  },
+  {
+   "id": "d13-kudzu-rb-lure-id-1",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "kudzu-rb-lure"
+   ],
+   "find": "perangkap\\ massal,\\ bukan\\ pestisida\\.",
+   "put": "perangkap massal dan tidak mengandung insektisida.",
+   "expected": 1
+  }
+ ]
+}
