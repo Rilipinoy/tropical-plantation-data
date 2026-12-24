@@ -1,0 +1,3375 @@
+{
+ "check": [
+  {
+   "handle": "knowledge-hub",
+   "locale": "es",
+   "type": "page"
+  },
+  {
+   "handle": "buy-rhinoceros-beetle-traps-philippines",
+   "locale": "fil",
+   "type": "page"
+  }
+ ],
+ "errors": [],
+ "left_after": [],
+ "mode": "applied",
+ "outdated": [
+  {
+   "handle": "cover-crop-seeds-southeast-asia",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-southeast-asia",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-latin-america",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-latin-america",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-south-asia-india",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-africa",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "meta_description",
+   "locale": "fil",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "meta_description",
+   "locale": "es",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-for-philippine-rice",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "fil",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "es",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crops-soil-glossary",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "the-science-behind-soil-health-a-beginners-guide",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "from-crop-loss-to-crop-boss-conquering-acidic-soil-challenges",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "how-humic-acid-works-in-agriculture",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "from-bare-to-bountiful-cover-crops-for-healthy-soil",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "the-role-of-leguminous-plants-in-soil-fertility",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "benih-cover-crop-reklamasi-tambang-indonesia",
+   "key": "summary_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "title",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "summary_html",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_title",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_description",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "title",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "summary_html",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_title",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_description",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "title",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "summary_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_title",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "inoculation-bradyrhizobium-acid-soils-ph",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "calopogonium-caeruleum-shaded-ph-plantations",
+   "key": "summary_html",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "calopogonium-caeruleum-shaded-ph-plantations",
+   "key": "summary_html",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "calopogonium-caeruleum-shaded-ph-plantations",
+   "key": "summary_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "pueraria-javanica-not-invasive-kudzu",
+   "key": "body_html",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "pueraria-javanica-not-invasive-kudzu",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "meta_description",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "summary_html",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "meta_description",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "summary_html",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "cover-crop-seed-mix-ph-estates",
+   "key": "summary_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "pueraria-philippine-rubber-interrows",
+   "key": "body_html",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "pueraria-philippine-rubber-interrows",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "title",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "summary_html",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_title",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_description",
+   "locale": "fil",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "title",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "summary_html",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_title",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_description",
+   "locale": "es",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "title",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "summary_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_title",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "legume-before-rice-ph-paddy",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "humic-acid-soil-conditioner-evidence-tropical-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "humic-acid-soil-conditioner-evidence-tropical-plantations",
+   "key": "meta_title",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "cane-phorus",
+   "key": "body_html",
+   "locale": "id",
+   "type": "product"
+  },
+  {
+   "handle": "52631960158518",
+   "key": "value",
+   "locale": "fil",
+   "type": "metafield"
+  },
+  {
+   "handle": "52674273673526",
+   "key": "value",
+   "locale": "fil",
+   "type": "metafield"
+  },
+  {
+   "handle": "52674273673526",
+   "key": "value",
+   "locale": "es",
+   "type": "metafield"
+  },
+  {
+   "handle": "52674273673526",
+   "key": "value",
+   "locale": "id",
+   "type": "metafield"
+  },
+  {
+   "handle": "52821954199862",
+   "key": "value",
+   "locale": "fil",
+   "type": "metafield"
+  },
+  {
+   "handle": "52821954199862",
+   "key": "value",
+   "locale": "es",
+   "type": "metafield"
+  },
+  {
+   "handle": "52821954199862",
+   "key": "value",
+   "locale": "id",
+   "type": "metafield"
+  },
+  {
+   "handle": "190532374102326",
+   "key": "value",
+   "locale": "fil",
+   "type": "metafield"
+  },
+  {
+   "handle": "190532374102326",
+   "key": "value",
+   "locale": "es",
+   "type": "metafield"
+  },
+  {
+   "handle": "190532374102326",
+   "key": "value",
+   "locale": "id",
+   "type": "metafield"
+  }
+ ],
+ "patch": "kz-029-page-text-corrections",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "We do not sell or share it. See our"
+   ],
+   "n": 1,
+   "near": "s day (Philippine time). We use what you send here only to answer your inquiry. We do not sell or share it. See our <a href=\"/pages/privacy-policy\">privacy policy</a>.</p>\n</form>\n</div>\n<div>\n<d",
+   "note": false,
+   "rule": "d1-contact-en-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Export orders are shipped from Davao City, Philippines, with a phytosanitary certificate i"
+   ],
+   "n": 1,
+   "near": " lets us tell you what documentation will be needed before anyone spends money. Export orders are shipped from Davao City, Philippines, with a phytosanitary certificate issued by the Bureau of Plant Industry (BPI).</p>\n</div>\n</div>\n\n<!-- ks-lead-confirm v2 ",
+   "note": false,
+   "rule": "d12-contact-en-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Hindi namin ito ibinebenta o ibinabahagi. Tingnan ang aming"
+   ],
+   "n": 1,
+   "near": "amit lamang namin ang ipinadala ninyo dito upang sagutin ang inyong katanungan. Hindi namin ito ibinebenta o ibinabahagi. Tingnan ang aming <a href=\"/fil/pages/privacy-policy\">privacy policy</a>.</p>\n</form>\n</div>\n<div",
+   "note": false,
+   "rule": "d1-contact-fil-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Pilipinas, kasama ang phytosanitary certificate na inilalabas ng"
+   ],
+   "n": 1,
+   "near": "a gumastos ang sinuman. Ang mga export order ay ipinapadala mula sa Davao City, Pilipinas, kasama ang phytosanitary certificate na inilalabas ng Bureau of Plant Industry (BPI).</p>\n</div>\n</div>\n\n<!-- ks-lead-confirm v2 -->\n",
+   "note": false,
+   "rule": "d12-contact-fil-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "No lo vendemos ni lo compartimos. Consulte nuestra"
+   ],
+   "n": 1,
+   "near": "Filipinas). Usamos lo que nos envíe aquí únicamente para responder su consulta. No lo vendemos ni lo compartimos. Consulte nuestra <a href=\"/es/pages/privacy-policy\">política de privacidad</a>.</p>\n</form>\n</di",
+   "note": false,
+   "rule": "d1-contact-es-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Filipinas, con un certificado fitosanitario emitido por"
+   ],
+   "n": 1,
+   "near": "gaste dinero. Los pedidos de exportación se despachan desde la ciudad de Davao, Filipinas, con un certificado fitosanitario emitido por el Bureau of Plant Industry (BPI), la Oficina de Industria Vegetal de Filipinas",
+   "note": false,
+   "rule": "d12-contact-es-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kami tidak menjual atau membagikannya. Lihat"
+   ],
+   "n": 1,
+   "near": "Data yang Anda kirim di sini hanya kami gunakan untuk menjawab pertanyaan Anda. Kami tidak menjual atau membagikannya. Lihat <a href=\"/id/pages/privacy-policy\">kebijakan privasi</a> kami.</p>\n</form>\n</di",
+   "note": false,
+   "rule": "d1-contact-id-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Filipina, dengan sertifikat fitosanitari yang diterbitkan oleh"
+   ],
+   "n": 1,
+   "near": "elum ada pihak yang mengeluarkan biaya. Pesanan ekspor dikirim dari Davao City, Filipina, dengan sertifikat fitosanitari yang diterbitkan oleh Bureau of Plant Industry (BPI), Biro Industri Tanaman Filipina.</p>\n</div>\n</di",
+   "note": false,
+   "rule": "d12-contact-id-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "ar",
+   "matched": [
+    "ولا نبيعه ولا نشاركه. راجعوا"
+   ],
+   "n": 1,
+   "near": "ال يوم عمل واحد (بتوقيت الفلبين). نستخدم ما ترسلونه هنا للرد على استفساركم فقط. ولا نبيعه ولا نشاركه. راجعوا <a href=\"/ar/pages/privacy-policy\">سياسة الخصوصية</a> لدينا.</p>\n</form>\n</div>",
+   "note": false,
+   "rule": "d1-contact-ar-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "ar",
+   "matched": [
+    "في الفلبين، مع شهادة صحة نباتية صادرة"
+   ],
+   "n": 1,
+   "near": "كم بالمستندات اللازمة قبل أن ينفق أحد مالاً. تُشحن طلبات التصدير من مدينة دافاو في الفلبين، مع شهادة صحة نباتية صادرة عن مكتب الصناعة النباتية (Bureau of Plant Industry, BPI).</p>\n</div>\n</div>\n\n<!",
+   "note": false,
+   "rule": "d12-contact-ar-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "Nous ne le vendons pas et ne le partageons pas. Voir notre"
+   ],
+   "n": 1,
+   "near": "s). Nous n'utilisons ce que vous envoyez ici que pour répondre à votre demande. Nous ne le vendons pas et ne le partageons pas. Voir notre <a href=\"/fr/pages/politique-de-confidentialite\">politique de confidentialité</",
+   "note": false,
+   "rule": "d1-contact-fr-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "contact",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "aux Philippines, avec un certificat phytosanitaire délivré par"
+   ],
+   "n": 1,
+   "near": "ge de dépenses. Les commandes à l'exportation sont expédiées depuis Davao City, aux Philippines, avec un certificat phytosanitaire délivré par le Bureau of Plant Industry (BPI).</p>\n</div>\n</div>\n\n<!-- ks-lead-confirm v2 -",
+   "note": false,
+   "rule": "d12-contact-fr-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Hyacinth Plus organic supplement"
+   ],
+   "n": 4,
+   "near": "ia). We supply five tropical cover crop species, SoilBoost EA soil conditioner, Hyacinth Plus organic supplement, RB Lure pheromone traps and plantation tools to plantation companies, governme",
+   "note": false,
+   "rule": "d17-about-us-en-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "soil conditioners, organic supplements, pest-monitoring lures"
+   ],
+   "n": 1,
+   "near": "ical plantations and land-rehabilitation programs: leguminous cover crop seeds, soil conditioners, organic supplements, pest-monitoring lures and plantation tools.</p>\n<div class=\"ksab-grid\">\n  <div class=\"ksab-card\">\n   ",
+   "note": false,
+   "rule": "d17-about-us-en-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "A plant supplement and soil amendment derived from water hyacinth,"
+   ],
+   "n": 1,
+   "near": "div class=\"ksab-card\">\n    <h3>Hyacinth Plus organic soil amendment</h3>\n    <p>A plant supplement and soil amendment derived from water hyacinth, certified organic by BAFS and Control Union of the Philippines. That certificat",
+   "note": false,
+   "rule": "d17-about-us-en-3",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "RB Lure rhinoceros beetle pheromone traps"
+   ],
+   "n": 2,
+   "near": "Boost EA humic acid soil conditioner, the Hyacinth Plus organic soil amendment, RB Lure rhinoceros beetle pheromone traps, oil palm harvesting poles and coconet (coco coir net) for slope protection.</d",
+   "note": false,
+   "rule": "d2-about-us-en-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "RB Lure pheromone traps"
+   ],
+   "n": 2,
+   "near": "p species, SoilBoost EA soil conditioner, Hyacinth Plus organic soil amendment, RB Lure pheromone traps and plantation tools to plantation companies, government agencies, distributors",
+   "note": false,
+   "rule": "d2-about-us-en-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "and export shipments carry a phytosanitary certificate"
+   ],
+   "n": 1,
+   "near": "st, worldwide from Davao City. Orders are shipped from Davao City, Philippines, and export shipments carry a phytosanitary certificate issued by the Bureau of Plant Industry (BPI).</p>\n<p>Import permits and admissi",
+   "note": false,
+   "rule": "d12-about-us-en-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Not a pesticide and not an eradication method."
+   ],
+   "n": 1,
+   "near": "Oryctes rhinoceros</em>) in oil palm and coconut, within an integrated program. Not a pesticide and not an eradication method.</p>\n    <a href=\"/pages/rhinoceros-beetle-pheromone-trap-rb-lure\">Learn about R",
+   "note": false,
+   "rule": "d13-about-us-en-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Hyacinth Plus organic na suplemento"
+   ],
+   "n": 4,
+   "near": " ng limang species ng tropical cover crop, ng SoilBoost EA soil conditioner, ng Hyacinth Plus organic na suplemento, ng RB Lure pheromone trap at ng mga kagamitan sa plantasyon sa mga kumpanya ng",
+   "note": false,
+   "rule": "d17-about-us-fil-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "soil conditioner, organic na suplemento, lure"
+   ],
+   "n": 1,
+   "near": "syon at mga programa sa rehabilitasyon ng lupa: binhi ng leguminous cover crop, soil conditioner, organic na suplemento, lure para sa pagmo-monitor ng peste at mga kagamitan sa plantasyon.</p>\n<div class=\"",
+   "note": false,
+   "rule": "d17-about-us-fil-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Isang suplemento para sa halaman at pampabuti ng lupa na galing sa water hyacinth"
+   ],
+   "n": 1,
+   "near": "ass=\"ksab-card\">\n    <h3>Hyacinth Plus organic na pampabuti ng lupa</h3>\n    <p>Isang suplemento para sa halaman at pampabuti ng lupa na galing sa water hyacinth, certified organic ng BAFS at ng Control Union ng Pilipinas. Ang certification ",
+   "note": false,
+   "rule": "d17-about-us-fil-3",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "RB Lure pheromone trap"
+   ],
+   "n": 4,
+   "near": "oilBoost EA soil conditioner, ng Hyacinth Plus organic na pampabuti ng lupa, ng RB Lure pheromone trap at ng mga kagamitan sa plantasyon sa mga kumpanya ng plantasyon, ahensya ng gob",
+   "note": false,
+   "rule": "d2-about-us-fil-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "ang mga export na kargamento."
+   ],
+   "n": 1,
+   "near": " kasamang phytosanitary certificate na inisyu ng Bureau of Plant Industry (BPI) ang mga export na kargamento.</p>\n<p>Ang import permit at ang pagtanggap sa bansang pupuntahan ay responsibil",
+   "note": false,
+   "rule": "d12-about-us-fil-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Hindi ito pesticide at hindi paraan ng tuluyang pagpuksa."
+   ],
+   "n": 1,
+   "near": "rhinoceros</em>) sa oil palm at niyog, bilang bahagi ng integrated na programa. Hindi ito pesticide at hindi paraan ng tuluyang pagpuksa.</p>\n    <a href=\"/fil/pages/rhinoceros-beetle-pheromone-trap-rb-lure\">Alamin an",
+   "note": false,
+   "rule": "d13-about-us-fil-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "el suplemento orgánico Hyacinth Plus"
+   ],
+   "n": 3,
+   "near": "s tropicales de cultivos de cobertura, el acondicionador de suelo SoilBoost EA, el suplemento orgánico Hyacinth Plus, las trampas de feromona RB Lure y herramientas de plantación a empresas de pla",
+   "note": false,
+   "rule": "d17-about-us-es-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Suplemento orgánico Hyacinth Plus"
+   ],
+   "n": 1,
+   "near": "s/soilboost-ea\">Ver SoilBoost EA</a>\n  </div>\n  <div class=\"ksab-card\">\n    <h3>Suplemento orgánico Hyacinth Plus</h3>\n    <p>Un suplemento para plantas y enmienda de suelo derivado del jacinto",
+   "note": false,
+   "rule": "d17-about-us-es-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "acondicionadores de suelo, suplementos orgánicos, cebos"
+   ],
+   "n": 1,
+   "near": "y programas de rehabilitación de tierras: semillas de leguminosas de cobertura, acondicionadores de suelo, suplementos orgánicos, cebos para el monitoreo de plagas y herramientas de plantación.</p>\n<div class=\"ksab-",
+   "note": false,
+   "rule": "d17-about-us-es-3",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Un suplemento para plantas y enmienda de suelo derivado del jacinto de agua, certificado c"
+   ],
+   "n": 1,
+   "near": "class=\"ksab-card\">\n    <h3>Enmienda orgánica de suelo Hyacinth Plus</h3>\n    <p>Un suplemento para plantas y enmienda de suelo derivado del jacinto de agua, certificado como orgánico por BAFS y por Control Union de Filipinas. Esa certificación corresponde únicam",
+   "note": false,
+   "rule": "d17-about-us-es-4",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "las trampas de feromona RB Lure"
+   ],
+   "n": 3,
+   "near": "ndicionador de suelo SoilBoost EA, la enmienda orgánica de suelo Hyacinth Plus, las trampas de feromona RB Lure y herramientas de plantación a empresas de plantaciones, organismos gubernament",
+   "note": false,
+   "rule": "d2-about-us-es-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Trampas de feromona RB Lure"
+   ],
+   "n": 1,
+   "near": "hyacinth-plus\">Ver Hyacinth Plus</a>\n  </div>\n  <div class=\"ksab-card\">\n    <h3>Trampas de feromona RB Lure</h3>\n    <p>Cebos de feromona para el monitoreo y el trampeo masivo del escarab",
+   "note": false,
+   "rule": "d2-about-us-es-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "y los envíos de exportación llevan un certificado fitosanitario"
+   ],
+   "n": 1,
+   "near": " ciudad de Davao. Los pedidos se despachan desde la ciudad de Davao, Filipinas, y los envíos de exportación llevan un certificado fitosanitario emitido por el Bureau of Plant Industry (BPI), la Oficina de Industria Vegetal ",
+   "note": false,
+   "rule": "d12-about-us-es-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "No es un plaguicida ni un método de erradicación."
+   ],
+   "n": 1,
+   "near": "hinoceros</em>) en palma de aceite y cocotero, dentro de un programa integrado. No es un plaguicida ni un método de erradicación.</p>\n    <a href=\"/es/pages/rhinoceros-beetle-pheromone-trap-rb-lure\">Conozca RB",
+   "note": false,
+   "rule": "d13-about-us-es-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "suplemen organik Hyacinth Plus"
+   ],
+   "n": 3,
+   "near": "memasok lima spesies tanaman penutup tanah tropis, pembenah tanah SoilBoost EA, suplemen organik Hyacinth Plus, perangkap feromon RB Lure, dan peralatan perkebunan kepada perusahaan perkebun",
+   "note": false,
+   "rule": "d17-about-us-id-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Suplemen organik Hyacinth Plus"
+   ],
+   "n": 1,
+   "near": "soilboost-ea\">Lihat SoilBoost EA</a>\n  </div>\n  <div class=\"ksab-card\">\n    <h3>Suplemen organik Hyacinth Plus</h3>\n    <p>Suplemen tanaman dan bahan pembenah tanah yang berasal dari eceng g",
+   "note": false,
+   "rule": "d17-about-us-id-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "pembenah tanah, suplemen organik, feromon pemikat"
+   ],
+   "n": 1,
+   "near": "perkebunan tropis dan program rehabilitasi lahan: benih kacangan penutup tanah, pembenah tanah, suplemen organik, feromon pemikat untuk pemantauan hama, dan peralatan perkebunan.</p>\n<div class=\"ksab-grid\">\n  ",
+   "note": false,
+   "rule": "d17-about-us-id-3",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Suplemen tanaman dan bahan pembenah tanah yang berasal dari eceng gondok,"
+   ],
+   "n": 1,
+   "near": "div class=\"ksab-card\">\n    <h3>Pembenah tanah organik Hyacinth Plus</h3>\n    <p>Suplemen tanaman dan bahan pembenah tanah yang berasal dari eceng gondok, bersertifikat organik dari BAFS dan Control Union Filipina. Sertifikasi tersebu",
+   "note": false,
+   "rule": "d17-about-us-id-4",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "perangkap feromon kumbang tanduk RB Lure"
+   ],
+   "n": 2,
+   "near": ", pembenah tanah asam humat SoilBoost EA, pembenah tanah organik Hyacinth Plus, perangkap feromon kumbang tanduk RB Lure, galah panen kelapa sawit, dan Coconet (jaring sabut kelapa) untuk perlindungan",
+   "note": false,
+   "rule": "d2-about-us-id-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "perangkap feromon RB Lure"
+   ],
+   "n": 1,
+   "near": "anah tropis, pembenah tanah SoilBoost EA, pembenah tanah organik Hyacinth Plus, perangkap feromon RB Lure, dan peralatan perkebunan kepada perusahaan perkebunan, instansi pemerintah, di",
+   "note": false,
+   "rule": "d2-about-us-id-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Perangkap feromon RB Lure"
+   ],
+   "n": 1,
+   "near": "acinth-plus\">Lihat Hyacinth Plus</a>\n  </div>\n  <div class=\"ksab-card\">\n    <h3>Perangkap feromon RB Lure</h3>\n    <p>Feromon pemikat untuk pemantauan dan perangkap massal kumbang tandu",
+   "note": false,
+   "rule": "d2-about-us-id-3",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "dan pengiriman ekspor disertai sertifikat fitosanitari"
+   ],
+   "n": 1,
+   "near": "n, ke seluruh dunia dari Davao City. Pesanan dikirim dari Davao City, Filipina, dan pengiriman ekspor disertai sertifikat fitosanitari yang diterbitkan oleh Bureau of Plant Industry (BPI), Biro Industri Tanaman Fil",
+   "note": false,
+   "rule": "d12-about-us-id-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Bukan pestisida dan bukan metode pemberantasan."
+   ],
+   "n": 1,
+   "near": "tes rhinoceros</em>) pada kelapa sawit dan kelapa, dalam suatu program terpadu. Bukan pestisida dan bukan metode pemberantasan.</p>\n    <a href=\"/id/pages/rhinoceros-beetle-pheromone-trap-rb-lure\">Pelajari R",
+   "note": false,
+   "rule": "d13-about-us-id-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "ar",
+   "matched": [
+    "والمكمّل العضوي Hyacinth Plus"
+   ],
+   "n": 3,
+   "near": "مسة أنواع من محاصيل التغطية الاستوائية، ومحسّن التربة SoilBoost EA (سويل بوست)، والمكمّل العضوي Hyacinth Plus (هاياسينث بلس)، ومصائد RB Lure الفرمونية، وأدوات المزارع، لشركات المزارع والجها",
+   "note": false,
+   "rule": "d17-about-us-ar-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "ar",
+   "matched": [
+    ">المكمّل العضوي Hyacinth Plus<"
+   ],
+   "n": 1,
+   "near": "oost-ea\">اطّلعوا على SoilBoost EA</a>\n  </div>\n  <div class=\"ksab-card\">\n    <h3>المكمّل العضوي Hyacinth Plus</h3>\n    <p>مكمّل للنبات ومحسّن تربة مصنوع من ورد النيل، حاصل على شهادة الزراعة ",
+   "note": false,
+   "rule": "d17-about-us-ar-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "ar",
+   "matched": [
+    "ومحسّنات التربة، والمكمّلات العضوية، وجاذبات"
+   ],
+   "n": 1,
+   "near": "رة للمزارع الاستوائية وبرامج إعادة تأهيل الأراضي: بذور محاصيل التغطية البقولية، ومحسّنات التربة، والمكمّلات العضوية، وجاذبات رصد الآفات، وأدوات المزارع.</p>\n<div class=\"ksab-grid\">\n  <div class=\"ksab-card",
+   "note": false,
+   "rule": "d17-about-us-ar-3",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "ar",
+   "matched": [
+    "مكمّل للنبات ومحسّن تربة مصنوع من ورد النيل،"
+   ],
+   "n": 1,
+   "near": "  <div class=\"ksab-card\">\n    <h3>محسّن التربة العضوي Hyacinth Plus</h3>\n    <p>مكمّل للنبات ومحسّن تربة مصنوع من ورد النيل، حاصل على شهادة الزراعة العضوية من مكتب معايير الزراعة ومصايد الأسماك (BAFS) و C",
+   "note": false,
+   "rule": "d17-about-us-ar-4",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "ar",
+   "matched": [
+    "ومصائد RB Lure الفرمونية"
+   ],
+   "n": 3,
+   "near": "بة SoilBoost EA (سويل بوست)، ومحسّن التربة العضوي Hyacinth Plus (هاياسينث بلس)، ومصائد RB Lure الفرمونية، وأدوات المزارع، لشركات المزارع والجهات الحكومية والموزّعين وصغار المزارعين. نو",
+   "note": false,
+   "rule": "d2-about-us-ar-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "ar",
+   "matched": [
+    ">مصائد RB Lure الفرمونية<"
+   ],
+   "n": 1,
+   "near": "h-plus\">اطّلعوا على Hyacinth Plus</a>\n  </div>\n  <div class=\"ksab-card\">\n    <h3>مصائد RB Lure الفرمونية</h3>\n    <p>جاذبات فرمونية للرصد والاصطياد الجماعي لخنفساء وحيد القرن (<em>Oryct",
+   "note": false,
+   "rule": "d2-about-us-ar-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "ar",
+   "matched": [
+    "وتحمل شحنات التصدير شهادة صحة نباتية"
+   ],
+   "n": 1,
+   "near": "دينة دافاو إلى أنحاء العالم عند الطلب. تُشحن الطلبات من مدينة دافاو في الفلبين، وتحمل شحنات التصدير شهادة صحة نباتية صادرة عن مكتب الصناعة النباتية (Bureau of Plant Industry, BPI).</p>\n<p>تصاريح ا",
+   "note": false,
+   "rule": "d12-about-us-ar-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "ar",
+   "matched": [
+    "ليست مبيد آفات وليست وسيلة استئصال."
+   ],
+   "n": 1,
+   "near": "لقرن (<em>Oryctes rhinoceros</em>) في نخيل الزيت وجوز الهند، ضمن برنامج متكامل. ليست مبيد آفات وليست وسيلة استئصال.</p>\n    <a href=\"/pages/rhinoceros-beetle-pheromone-trap-rb-lure\" hreflang=\"en\"",
+   "note": false,
+   "rule": "d13-about-us-ar-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "le complément organique Hyacinth Plus"
+   ],
+   "n": 3,
+   "near": " espèces de plantes de couverture tropicales, l'amendement du sol SoilBoost EA, le complément organique Hyacinth Plus, les pièges à phéromone RB Lure et des outils pour plantations aux sociétés de ",
+   "note": false,
+   "rule": "d17-about-us-fr-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "Complément organique Hyacinth Plus"
+   ],
+   "n": 1,
+   "near": "/soilboost-ea\">Voir SoilBoost EA</a>\n  </div>\n  <div class=\"ksab-card\">\n    <h3>Complément organique Hyacinth Plus</h3>\n    <p>Un complément pour les plantes et amendement du sol issu de la jaci",
+   "note": false,
+   "rule": "d17-about-us-fr-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "amendements du sol, compléments organiques, leurres"
+   ],
+   "n": 1,
+   "near": "ogrammes de réhabilitation des terres : semences de légumineuses de couverture, amendements du sol, compléments organiques, leurres de surveillance des ravageurs et outils pour plantations.</p>\n<div class=\"ksab-",
+   "note": false,
+   "rule": "d17-about-us-fr-3",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "Un complément pour les plantes et amendement du sol issu de la jacinthe d'eau,"
+   ],
+   "n": 1,
+   "near": "lass=\"ksab-card\">\n    <h3>Amendement organique du sol Hyacinth Plus</h3>\n    <p>Un complément pour les plantes et amendement du sol issu de la jacinthe d'eau, certifié biologique par le BAFS et Control Union aux Philippines. Cette certifi",
+   "note": false,
+   "rule": "d17-about-us-fr-4",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "les pièges à phéromone RB Lure"
+   ],
+   "n": 3,
+   "near": " l'amendement du sol SoilBoost EA, l'amendement organique du sol Hyacinth Plus, les pièges à phéromone RB Lure et des outils pour plantations aux sociétés de plantation, aux organismes publi",
+   "note": false,
+   "rule": "d2-about-us-fr-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "Pièges à phéromone RB Lure"
+   ],
+   "n": 1,
+   "near": "yacinth-plus\">Voir Hyacinth Plus</a>\n  </div>\n  <div class=\"ksab-card\">\n    <h3>Pièges à phéromone RB Lure</h3>\n    <p>Des leurres à phéromone pour la surveillance et le piégeage de mass",
+   "note": false,
+   "rule": "d2-about-us-fr-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "et les envois à l'exportation sont accompagnés"
+   ],
+   "n": 1,
+   "near": "is Davao City. Les commandes sont expédiées depuis Davao City, aux Philippines, et les envois à l'exportation sont accompagnés d'un certificat phytosanitaire délivré par le Bureau of Plant Industry (BPI).</",
+   "note": false,
+   "rule": "d12-about-us-fr-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "Ce n'est ni un pesticide ni une méthode d'éradication."
+   ],
+   "n": 1,
+   "near": "os</em>) sur palmier à huile et cocotier, dans le cadre d'un programme intégré. Ce n'est ni un pesticide ni une méthode d'éradication.</p>\n    <a href=\"/fr/pages/piege-a-pheromone-scarabee-rhinoceros-rb-lure\">En sa",
+   "note": false,
+   "rule": "d13-about-us-fr-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "faqs",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ">RB Lure pheromone traps<"
+   ],
+   "n": 1,
+   "near": "a-vs-compost-humic\">Full comparison</a>.</p></div></details>\n\n<h2 id=\"kz-rblure\">RB Lure pheromone traps</h2>\n\n<details class=\"kzfaq-item\"><summary>How does RB Lure work?</summary><div>",
+   "note": false,
+   "rule": "d2-faqs-en-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "faqs",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Export shipments carry a phytosanitary certificate"
+   ],
+   "n": 2,
+   "near": " a shipment?</summary><div>\n<p>Orders are shipped from Davao City, Philippines. Export shipments carry a phytosanitary certificate issued by the Bureau of Plant Industry (BPI). The certificate attests to inspec",
+   "note": false,
+   "rule": "d12-faqs-en-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "faqs",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "It is not a pesticide."
+   ],
+   "n": 1,
+   "near": "oring and mass-trapping tool used within an integrated pest management program. It is not a pesticide. Manufactured for Chemiseed Sdn. Bhd. by ChemTica International, S.A. (Costa Ric",
+   "note": false,
+   "rule": "d13-faqs-en-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "faqs",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "mass-trapping tool, not a pesticide."
+   ],
+   "n": 1,
+   "near": "ros beetle (Oryctes rhinoceros) in oil palm and coconut. It is a monitoring and mass-trapping tool, not a pesticide. Manufactured for Chemiseed Sdn. Bhd. by ChemTica International, S.A. (Costa Ric",
+   "note": false,
+   "rule": "d13-faqs-en-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "faqs",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    ">RB Lure pheromone trap<"
+   ],
+   "n": 1,
+   "near": "s-compost-humic\">Buong paghahambing</a>.</p></div></details>\n\n<h2 id=\"kz-rblure\">RB Lure pheromone trap</h2>\n\n<details class=\"kzfaq-item\"><summary>Paano gumagana ang RB Lure?</summary>",
+   "note": false,
+   "rule": "d2-faqs-fil-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "faqs",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "(BPI) ang mga export shipment."
+   ],
+   "n": 2,
+   "near": "ay kasamang phytosanitary certificate na inilalabas ng Bureau of Plant Industry (BPI) ang mga export shipment. Pinatutunayan ng certificate ang inspeksiyon sa pinagmulan at hindi ito, sa sar",
+   "note": false,
+   "rule": "d12-faqs-fil-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "faqs",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Hindi ito pesticide."
+   ],
+   "n": 1,
+   "near": "t mass trapping na ginagamit sa loob ng integrated pest management na programa. Hindi ito pesticide. Ginawa para sa Chemiseed Sdn. Bhd. ng ChemTica International, S.A. (Costa Rica)",
+   "note": false,
+   "rule": "d13-faqs-fil-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "faqs",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "mass trapping, hindi pesticide."
+   ],
+   "n": 1,
+   "near": "ryctes rhinoceros) sa oil palm at niyog. Isa itong kasangkapan sa monitoring at mass trapping, hindi pesticide. Ginawa para sa Chemiseed Sdn. Bhd. ng ChemTica International, S.A. (Costa Rica)",
+   "note": false,
+   "rule": "d13-faqs-fil-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "faqs",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ">Trampas de feromona RB Lure<"
+   ],
+   "n": 1,
+   "near": "compost-humic\">Comparación completa</a>.</p></div></details>\n\n<h2 id=\"kz-rblure\">Trampas de feromona RB Lure</h2>\n\n<details class=\"kzfaq-item\"><summary>¿Cómo funciona RB Lure?</summary><div",
+   "note": false,
+   "rule": "d2-faqs-es-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "faqs",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Los envíos de exportación llevan un certificado fitosanitario"
+   ],
+   "n": 2,
+   "near": "/summary><div>\n<p>Los pedidos se despachan desde la ciudad de Davao, Filipinas. Los envíos de exportación llevan un certificado fitosanitario emitido por el Bureau of Plant Industry (BPI), la Oficina de Industria Vegetal ",
+   "note": false,
+   "rule": "d12-faqs-es-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "faqs",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "No es un plaguicida."
+   ],
+   "n": 1,
+   "near": "mpeo masivo que se utiliza dentro de un programa de manejo integrado de plagas. No es un plaguicida. Fabricado para Chemiseed Sdn. Bhd. por ChemTica International, S.A. (Costa Rica",
+   "note": false,
+   "rule": "d13-faqs-es-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "faqs",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "trampeo masivo, no un plaguicida."
+   ],
+   "n": 1,
+   "near": "es rhinoceros) en palma de aceite y cocotero. Es una herramienta de monitoreo y trampeo masivo, no un plaguicida. Fabricado para Chemiseed Sdn. Bhd. por ChemTica International, S.A. (Costa Rica",
+   "note": false,
+   "rule": "d13-faqs-es-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "faqs",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ">Perangkap feromon RB Lure<"
+   ],
+   "n": 1,
+   "near": "compost-humic\">Perbandingan lengkap</a>.</p></div></details>\n\n<h2 id=\"kz-rblure\">Perangkap feromon RB Lure</h2>\n\n<details class=\"kzfaq-item\"><summary>Bagaimana cara kerja RB Lure?</summar",
+   "note": false,
+   "rule": "d2-faqs-id-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "faqs",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Pengiriman ekspor disertai sertifikat fitosanitari"
+   ],
+   "n": 2,
+   "near": "menyertai kiriman?</summary><div>\n<p>Pesanan dikirim dari Davao City, Filipina. Pengiriman ekspor disertai sertifikat fitosanitari yang diterbitkan oleh Bureau of Plant Industry (BPI), Biro Industri Tanaman Fil",
+   "note": false,
+   "rule": "d12-faqs-id-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "faqs",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Ini bukan pestisida."
+   ],
+   "n": 1,
+   "near": "an dan perangkap massal yang digunakan dalam program pengendalian hama terpadu. Ini bukan pestisida. Diproduksi untuk Chemiseed Sdn. Bhd. oleh ChemTica International, S.A. (Kosta R",
+   "note": false,
+   "rule": "d13-faqs-id-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "faqs",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "perangkap massal, bukan pestisida."
+   ],
+   "n": 1,
+   "near": "ryctes rhinoceros) pada kelapa sawit dan kelapa. Ini adalah alat pemantauan dan perangkap massal, bukan pestisida. Diproduksi untuk Chemiseed Sdn. Bhd. oleh ChemTica International, S.A. (Kosta R",
+   "note": false,
+   "rule": "d13-faqs-id-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "trust",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "It is not a pesticide."
+   ],
+   "n": 1,
+   "near": "t rhinoceros beetle (<em>Oryctes rhinoceros</em>) within an integrated program. It is not a pesticide.</li>\n</ul>\n<p>Every figure on this site names its source or is labeled as a pla",
+   "note": false,
+   "rule": "d13-trust-en-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "trust",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Hindi ito pesticide."
+   ],
+   "n": 1,
+   "near": "s beetle (<em>Oryctes rhinoceros</em>) sa loob ng isang integrated na programa. Hindi ito pesticide.</li>\n</ul>\n<p>May nakasaad na pinagmulan ang bawat bilang sa site na ito, o may",
+   "note": false,
+   "rule": "d13-trust-fil-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "trust",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "No es un plaguicida."
+   ],
+   "n": 1,
+   "near": "nte del cocotero (<em>Oryctes rhinoceros</em>) dentro de un programa integrado. No es un plaguicida.</li>\n</ul>\n<p>Cada cifra de este sitio nombra su fuente o está identificada com",
+   "note": false,
+   "rule": "d13-trust-es-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "trust",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Ini bukan pestisida."
+   ],
+   "n": 1,
+   "near": "umbang tanduk kelapa (<em>Oryctes rhinoceros</em>) dalam suatu program terpadu. Ini bukan pestisida.</li>\n</ul>\n<p>Setiap angka di situs ini menyebutkan sumbernya atau diberi label",
+   "note": false,
+   "rule": "d13-trust-id-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-seeds-coconut-oil-palm-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ", not a pesticide and not an eradication method."
+   ],
+   "n": 1,
+   "near": "one trapping is a monitoring and mass-trapping tool within an integrated program, not a pesticide and not an eradication method.</p>\n<figure style=\"margin:20px auto 24px;max-width:640px;\"><img src=\"https://cd",
+   "note": false,
+   "rule": "d13-best-cover-crop-seeds-coconut-oil-palm-philippines-en-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-seeds-coconut-oil-palm-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    ", hindi pesticide at hindi paraan ng tuluyang pagpuksa."
+   ],
+   "n": 1,
+   "near": "gkapan sa pagmo-monitor at mass trapping sa loob ng isang integrated na programa, hindi pesticide at hindi paraan ng tuluyang pagpuksa.</p>\n<figure style=\"margin:20px auto 24px;max-width:640px;\"><img src=\"https://cd",
+   "note": false,
+   "rule": "d13-best-cover-crop-seeds-coconut-oil-palm-philippines-fil-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-seeds-coconut-oil-palm-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ", no un plaguicida ni un método de erradicación."
+   ],
+   "n": 1,
+   "near": "una herramienta de monitoreo y de trampeo masivo dentro de un programa integrado, no un plaguicida ni un método de erradicación.</p>\n<figure style=\"margin:20px auto 24px;max-width:640px;\"><img src=\"https://cd",
+   "note": false,
+   "rule": "d13-best-cover-crop-seeds-coconut-oil-palm-philippines-es-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-seeds-coconut-oil-palm-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ", bukan pestisida dan bukan metode pemberantasan."
+   ],
+   "n": 1,
+   "near": " feromon adalah alat pemantauan dan perangkap massal dalam suatu program terpadu, bukan pestisida dan bukan metode pemberantasan.</p>\n<figure style=\"margin:20px auto 24px;max-width:640px;\"><img src=\"https://cd",
+   "note": false,
+   "rule": "d13-best-cover-crop-seeds-coconut-oil-palm-philippines-id-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "become-a-distributor",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "</em>). Not a pesticide."
+   ],
+   "n": 1,
+   "near": "oring and mass trapping of the coconut rhinoceros beetle (<em>Oryctes rhinoceros</em>). Not a pesticide. Manufactured for Chemiseed Sdn. Bhd. by ChemTica International, S.A. (Costa Ric",
+   "note": false,
+   "rule": "d13-become-a-distributor-en-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "become-a-distributor",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "and export shipments carry a phytosanitary certificate"
+   ],
+   "n": 1,
+   "near": "company of Chemiseed Sdn. Bhd. Orders are shipped from Davao City, Philippines, and export shipments carry a phytosanitary certificate issued by the Bureau of Plant Industry (BPI). Availability and landed costs are",
+   "note": false,
+   "rule": "d12-become-a-distributor-en-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "become-a-distributor",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "</em>). Hindi ito pesticide."
+   ],
+   "n": 1,
+   "near": "mo-monitor at mass trapping ng coconut rhinoceros beetle (<em>Oryctes rhinoceros</em>). Hindi ito pesticide. Ginawa para sa Chemiseed Sdn. Bhd. ng ChemTica International, S.A. (Costa Rica)",
+   "note": false,
+   "rule": "d13-become-a-distributor-fil-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "become-a-distributor",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "ang mga export na kargamento."
+   ],
+   "n": 1,
+   "near": " kasamang phytosanitary certificate na inisyu ng Bureau of Plant Industry (BPI) ang mga export na kargamento. Ang availability at ang landed cost ay kinukuwota bawat order.</p> </div> <div ",
+   "note": false,
+   "rule": "d12-become-a-distributor-fil-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "become-a-distributor",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "</em>). No es un plaguicida."
+   ],
+   "n": 1,
+   "near": "l trampeo masivo del escarabajo rinoceronte del cocotero (<em>Oryctes rhinoceros</em>). No es un plaguicida. Fabricado para Chemiseed Sdn. Bhd. por ChemTica International, S.A. (Costa Rica",
+   "note": false,
+   "rule": "d13-become-a-distributor-es-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "become-a-distributor",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "y los envíos de exportación llevan un certificado fitosanitario"
+   ],
+   "n": 1,
+   "near": "ede en Filipinas. Los pedidos se despachan desde la ciudad de Davao, Filipinas, y los envíos de exportación llevan un certificado fitosanitario emitido por el Bureau of Plant Industry (BPI, la Oficina de Industria Vegetal d",
+   "note": false,
+   "rule": "d12-become-a-distributor-es-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "become-a-distributor",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "</em>). Bukan pestisida."
+   ],
+   "n": 1,
+   "near": "uk pemantauan dan perangkap massal kumbang tanduk kelapa (<em>Oryctes rhinoceros</em>). Bukan pestisida. Diproduksi untuk Chemiseed Sdn. Bhd. oleh ChemTica International, S.A. (Kosta R",
+   "note": false,
+   "rule": "d13-become-a-distributor-id-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "become-a-distributor",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "dan pengiriman ekspor disertai sertifikat fitosanitari"
+   ],
+   "n": 1,
+   "near": "Sdn. Bhd. yang berbasis di Filipina. Pesanan dikirim dari Davao City, Filipina, dan pengiriman ekspor disertai sertifikat fitosanitari yang diterbitkan oleh Bureau of Plant Industry (BPI, Biro Industri Tanaman Fili",
+   "note": false,
+   "rule": "d12-become-a-distributor-id-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "coconut rhinoceros beetle (Oryctes rhinoceros). It is not a pesticide."
+   ],
+   "n": 1,
+   "near": "pheromone lure)\n- Category: Pheromone lure for monitoring and mass-trapping the coconut rhinoceros beetle (Oryctes rhinoceros). It is not a pesticide.\n- Supplier: Kudzu Seeds Trading\n- Supply: RB Lure is manufactured for Chemiseed",
+   "note": false,
+   "rule": "d13-llms-txt-en-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "used with RB Lure. It is not a pesticide."
+   ],
+   "n": 1,
+   "near": " Cross-vane funnel trap for the coconut rhinoceros beetle (Oryctes rhinoceros), used with RB Lure. It is not a pesticide.\n- Design: Kudzu Seeds Trading's own trap design.\n- Description: Two black vanes",
+   "note": false,
+   "rule": "d13-llms-txt-en-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "beetle (Oryctes rhinoceros). Hindi ito pesticide."
+   ],
+   "n": 1,
+   "near": "ne lure para sa pagmamanman (monitoring) at mass trapping ng coconut rhinoceros beetle (Oryctes rhinoceros). Hindi ito pesticide.\n- Supplier: Kudzu Seeds Trading\n- Suplay: Ang RB Lure ay ginawa para sa Chemise",
+   "note": false,
+   "rule": "d13-llms-txt-fil-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "kasama ng RB Lure. Hindi ito pesticide."
+   ],
+   "n": 1,
+   "near": "unnel trap para sa coconut rhinoceros beetle (Oryctes rhinoceros), na ginagamit kasama ng RB Lure. Hindi ito pesticide.\n- Disenyo: Sariling disenyo ng trap ng Kudzu Seeds Trading.\n- Paglalarawan: Dal",
+   "note": false,
+   "rule": "d13-llms-txt-fil-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "cocotero (Oryctes rhinoceros). No es un plaguicida."
+   ],
+   "n": 1,
+   "near": "e feromona para el monitoreo y el trampeo masivo del escarabajo rinoceronte del cocotero (Oryctes rhinoceros). No es un plaguicida.\n- Proveedor: Kudzu Seeds Trading\n- Suministro: RB Lure es fabricado para Chemis",
+   "note": false,
+   "rule": "d13-llms-txt-es-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "que se usa con RB Lure. No es un plaguicida."
+   ],
+   "n": 1,
+   "near": "eles cruzados para el escarabajo rinoceronte del cocotero (Oryctes rhinoceros), que se usa con RB Lure. No es un plaguicida.\n- Diseño: Diseño de trampa propio de Kudzu Seeds Trading.\n- Descripción: Dos pa",
+   "note": false,
+   "rule": "d13-llms-txt-es-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "kelapa (Oryctes rhinoceros). Bukan pestisida."
+   ],
+   "n": 1,
+   "near": " Kategori: Feromon pemikat untuk pemantauan dan perangkap massal kumbang tanduk kelapa (Oryctes rhinoceros). Bukan pestisida.\n- Pemasok: Kudzu Seeds Trading\n- Pasokan: RB Lure diproduksi untuk Chemiseed Sd",
+   "note": false,
+   "rule": "d13-llms-txt-id-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "llms-txt",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "bersama RB Lure. Bukan pestisida."
+   ],
+   "n": 1,
+   "near": "ong berpanel silang untuk kumbang tanduk kelapa (Oryctes rhinoceros), digunakan bersama RB Lure. Bukan pestisida.\n- Desain: Desain perangkap milik Kudzu Seeds Trading sendiri.\n- Deskripsi: Dua ",
+   "note": false,
+   "rule": "d13-llms-txt-id-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "plantation-buyer-cover-crop-seeds",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "in oil palm and coconut; it is not a pesticide."
+   ],
+   "n": 1,
+   "near": "monitoring and mass-trapping the coconut rhinoceros beetle (Oryctes rhinoceros) in oil palm and coconut; it is not a pesticide. RB Lure is manufactured for Chemiseed Sdn. Bhd. by ChemTica International, S.A.",
+   "note": false,
+   "rule": "d13-plantation-buyer-cover-crop-seeds-en-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "plantation-buyer-cover-crop-seeds",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "for adult beetles, not a pesticide."
+   ],
+   "n": 2,
+   "near": "ure\" style=\"color: #1B4332;\">RB Lure</a> is a monitoring and mass-trapping tool for adult beetles, not a pesticide. We supply both products.</p>\n</div>\n\n<!-- FAQ Schema -->\n\n<!-- Attribution -->\n",
+   "note": false,
+   "rule": "d13-plantation-buyer-cover-crop-seeds-en-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "plantation-buyer-cover-crop-seeds",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "at niyog; hindi ito pesticide."
+   ],
+   "n": 1,
+   "near": " at mass-trapping ng coconut rhinoceros beetle (Oryctes rhinoceros) sa oil palm at niyog; hindi ito pesticide. Ang RB Lure ay ginawa para sa Chemiseed Sdn. Bhd. ng ChemTica International, S.",
+   "note": false,
+   "rule": "d13-plantation-buyer-cover-crop-seeds-fil-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "plantation-buyer-cover-crop-seeds",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "na salagubang, hindi pesticide."
+   ],
+   "n": 2,
+   "near": "1B4332;\">RB Lure</a> ay kasangkapan sa monitoring at mass-trapping ng mga adult na salagubang, hindi pesticide. Pareho naming ibinibigay ang dalawang produkto.</p>\n</div>\n\n<!-- FAQ Schema -->",
+   "note": false,
+   "rule": "d13-plantation-buyer-cover-crop-seeds-fil-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "plantation-buyer-cover-crop-seeds",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "y cocotero; no es un plaguicida."
+   ],
+   "n": 1,
+   "near": "del escarabajo rinoceronte del cocotero (Oryctes rhinoceros) en palma de aceite y cocotero; no es un plaguicida. RB Lure es fabricado para Chemiseed Sdn. Bhd. por ChemTica International, S.A. ",
+   "note": false,
+   "rule": "d13-plantation-buyer-cover-crop-seeds-es-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "plantation-buyer-cover-crop-seeds",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "de escarabajos adultos, no un plaguicida."
+   ],
+   "n": 2,
+   "near": "=\"color: #1B4332;\">RB Lure</a> es una herramienta de monitoreo y trampeo masivo de escarabajos adultos, no un plaguicida. Suministramos ambos productos.</p>\n</div>\n\n<!-- FAQ Schema -->\n\n<!-- Attributio",
+   "note": false,
+   "rule": "d13-plantation-buyer-cover-crop-seeds-es-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "plantation-buyer-cover-crop-seeds",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "produk ini bukan pestisida."
+   ],
+   "n": 1,
+   "near": "massal kumbang tanduk kelapa (Oryctes rhinoceros) pada kelapa sawit dan kelapa; produk ini bukan pestisida. RB Lure diproduksi untuk Chemiseed Sdn. Bhd. oleh ChemTica International, S.A. ",
+   "note": false,
+   "rule": "d13-plantation-buyer-cover-crop-seeds-id-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "plantation-buyer-cover-crop-seeds",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "untuk kumbang dewasa, bukan pestisida."
+   ],
+   "n": 2,
+   "near": "style=\"color: #1B4332;\">RB Lure</a> adalah alat pemantauan dan perangkap massal untuk kumbang dewasa, bukan pestisida. Kami memasok kedua produk tersebut.</p>\n</div>\n\n<!-- FAQ Schema -->\n\n<!-- Attri",
+   "note": false,
+   "rule": "d13-plantation-buyer-cover-crop-seeds-id-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "our-team",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<p>RB Lure pheromone traps for monitoring"
+   ],
+   "n": 1,
+   "near": "ing.</p>\n</div>\n  <div class=\"ksab-card\">\n<h3>Rhinoceros beetle monitoring</h3>\n<p>RB Lure pheromone traps for monitoring and mass-trapping the coconut rhinoceros beetle (<em>Oryctes rhinoceros</em>) i",
+   "note": false,
+   "rule": "d2-our-team-en-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "our-team",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Export shipments carry a phytosanitary certificate"
+   ],
+   "n": 2,
+   "near": "City, Philippines, to buyers across the Philippines and, on request, worldwide. Export shipments carry a phytosanitary certificate issued by the Bureau of Plant Industry (BPI).</p>\n</div>\n  <div class=\"ksab-car",
+   "note": false,
+   "rule": "d12-our-team-en-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "our-team",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "a certified organic plant and soil supplement."
+   ],
+   "n": 1,
+   "near": "exclusively for Chemiseed Sdn. Bhd. and Kudzu Seeds Trading, and Hyacinth Plus, a certified organic plant and soil supplement. That organic certification, from BAFS and Control Union, applies to Hyacinth Pl",
+   "note": false,
+   "rule": "d17-our-team-en-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "our-team",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<p>Mga pheromone trap na may RB Lure para"
+   ],
+   "n": 1,
+   "near": "</p>\n</div>\n  <div class=\"ksab-card\">\n<h3>Pagsubaybay sa rhinoceros beetle</h3>\n<p>Mga pheromone trap na may RB Lure para sa pagsubaybay (monitoring) at mass-trapping ng coconut rhinoceros beetle (<em>",
+   "note": false,
+   "rule": "d2-our-team-fil-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "our-team",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "(BPI) ang bawat export na kargamento."
+   ],
+   "n": 2,
+   "near": " mundo. May kasamang phytosanitary certificate mula sa Bureau of Plant Industry (BPI) ang bawat export na kargamento.</p>\n</div>\n  <div class=\"ksab-card\">\n<h3>Mga dealer at distributor</h3>\n<p>Impo",
+   "note": false,
+   "rule": "d12-our-team-fil-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "our-team",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "isang certified organic na suplemento para sa halaman at lupa."
+   ],
+   "n": 1,
+   "near": "inawa para sa Chemiseed Sdn. Bhd. at Kudzu Seeds Trading, at ang Hyacinth Plus, isang certified organic na suplemento para sa halaman at lupa. Ang organic certification na iyon, mula sa BAFS at Control Union, ay para laman",
+   "note": false,
+   "rule": "d17-our-team-fil-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "our-team",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<p>Trampas de feromona RB Lure para"
+   ],
+   "n": 1,
+   "near": "\n</div>\n  <div class=\"ksab-card\">\n<h3>Monitoreo del escarabajo rinoceronte</h3>\n<p>Trampas de feromona RB Lure para el monitoreo y el trampeo masivo del escarabajo rinoceronte del cocotero (<em>O",
+   "note": false,
+   "rule": "d2-our-team-es-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "our-team",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Los envíos de exportación llevan un certificado fitosanitario"
+   ],
+   "n": 2,
+   "near": "avao, Filipinas, a compradores en toda Filipinas y, a pedido, en todo el mundo. Los envíos de exportación llevan un certificado fitosanitario emitido por el Bureau of Plant Industry (BPI), la Oficina de Industria Vegetal ",
+   "note": false,
+   "rule": "d12-our-team-es-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "our-team",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "un suplemento para plantas y suelo con certificación orgánica."
+   ],
+   "n": 1,
+   "near": "exclusivamente para Chemiseed Sdn. Bhd. y Kudzu Seeds Trading, y Hyacinth Plus, un suplemento para plantas y suelo con certificación orgánica. Esa certificación orgánica, de BAFS y Control Union, corresponde únicamente a H",
+   "note": false,
+   "rule": "d17-our-team-es-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "our-team",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<p>Perangkap feromon RB Lure untuk"
+   ],
+   "n": 1,
+   "near": " sipil.</p>\n</div>\n  <div class=\"ksab-card\">\n<h3>Pemantauan kumbang tanduk</h3>\n<p>Perangkap feromon RB Lure untuk pemantauan dan perangkap massal kumbang tanduk kelapa (<em>Oryctes rhinoceros</",
+   "note": false,
+   "rule": "d2-our-team-id-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "our-team",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Pengiriman ekspor disertai sertifikat fitosanitari"
+   ],
+   "n": 2,
+   "near": "ina, kepada pembeli di seluruh Filipina dan, atas permintaan, ke seluruh dunia. Pengiriman ekspor disertai sertifikat fitosanitari yang diterbitkan oleh Bureau of Plant Industry (BPI), Biro Industri Tanaman Fil",
+   "note": false,
+   "rule": "d12-our-team-id-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "our-team",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "suplemen tanaman dan tanah bersertifikat organik."
+   ],
+   "n": 1,
+   "near": "sklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading, serta Hyacinth Plus, suplemen tanaman dan tanah bersertifikat organik. Sertifikasi organik tersebut, dari BAFS dan Control Union, hanya berlaku untuk ",
+   "note": false,
+   "rule": "d17-our-team-id-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "e-catalogue",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "It is not a pesticide."
+   ],
+   "n": 1,
+   "near": "ure for monitoring and mass-trapping rhinoceros beetle in oil palm and coconut. It is not a pesticide. Manufactured for Chemiseed Sdn. Bhd. by ChemTica International, S.A. (Costa Ric",
+   "note": false,
+   "rule": "d13-e-catalogue-en-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "e-catalogue",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Hindi ito pesticide."
+   ],
+   "n": 1,
+   "near": "para sa pagsubaybay at mass-trapping ng rhinoceros beetle sa oil palm at niyog. Hindi ito pesticide. Ginawa para sa Chemiseed Sdn. Bhd. ng ChemTica International, S.A. (Costa Rica)",
+   "note": false,
+   "rule": "d13-e-catalogue-fil-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "e-catalogue",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "cocotero. No es un plaguicida."
+   ],
+   "n": 1,
+   "near": "l monitoreo y el trampeo masivo del escarabajo rinoceronte en palma de aceite y cocotero. No es un plaguicida. Fabricado para Chemiseed Sdn. Bhd. por ChemTica International, S.A. (Costa Rica",
+   "note": false,
+   "rule": "d13-e-catalogue-es-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "e-catalogue",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Produk ini bukan pestisida."
+   ],
+   "n": 1,
+   "near": "uk pemantauan dan perangkap massal kumbang tanduk pada kelapa sawit dan kelapa. Produk ini bukan pestisida. Diproduksi untuk Chemiseed Sdn. Bhd. oleh ChemTica International, S.A. (Kosta R",
+   "note": false,
+   "rule": "d13-e-catalogue-id-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "knowledge-hub",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "How RB Lure pheromone traps work."
+   ],
+   "n": 1,
+   "near": "etle-pheromone-trap-rb-lure\"><strong>Rhinoceros beetle monitoring</strong><span>How RB Lure pheromone traps work.</span></a>\n</div>\n\n<h2>Soil solutions explained</h2>\n\n<div class=\"ks-kh-grid\">\n",
+   "note": false,
+   "rule": "d2-knowledge-hub-en-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "knowledge-hub",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Paano gumagana ang RB Lure pheromone traps."
+   ],
+   "n": 1,
+   "near": "heromone-trap-rb-lure\"><strong>Pagmo-monitor ng rhinoceros beetle</strong><span>Paano gumagana ang RB Lure pheromone traps.</span></a>\n</div>\n\n<h2>Paliwanag sa soil solutions</h2>\n\n<div class=\"ks-kh-grid",
+   "note": false,
+   "rule": "d2-knowledge-hub-fil-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "knowledge-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Cara kerja perangkap feromon RB Lure."
+   ],
+   "n": 1,
+   "near": "-beetle-pheromone-trap-rb-lure\"><strong>Pemantauan kumbang tanduk</strong><span>Cara kerja perangkap feromon RB Lure.</span></a>\n</div>\n\n<h2>Penjelasan solusi tanah</h2>\n\n<div class=\"ks-kh-grid\">\n<",
+   "note": false,
+   "rule": "d2-knowledge-hub-id-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "buy-rhinoceros-beetle-traps-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "where Kudzu RB Lure pheromone traps are used"
+   ],
+   "n": 1,
+   "near": "725\" alt=\"Aerial view of a tropical coconut palm plantation, the kind of estate where Kudzu RB Lure pheromone traps are used to monitor and trap the coconut rhinoceros beetle\" width=\"1200\" height=\"340\" lo",
+   "note": false,
+   "rule": "d2-buy-rhinoceros-beetle-traps-philippines-en-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "buy-rhinoceros-beetle-traps-philippines",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "donde las trampas de feromona Kudzu RB Lure se usan"
+   ],
+   "n": 1,
+   "near": "725\" alt=\"Vista aérea de una plantación tropical de cocoteros, el tipo de finca donde las trampas de feromona Kudzu RB Lure se usan para monitorear y atrapar el escarabajo rinoceronte del cocotero\" width=\"1200\" ",
+   "note": false,
+   "rule": "d2-buy-rhinoceros-beetle-traps-philippines-es-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "buy-rhinoceros-beetle-traps-philippines",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "tempat perangkap feromon Kudzu RB Lure digunakan"
+   ],
+   "n": 1,
+   "near": ".jpg?v=1783021725\" alt=\"Pemandangan udara perkebunan kelapa tropis, jenis kebun tempat perangkap feromon Kudzu RB Lure digunakan untuk memantau dan memerangkap kumbang tanduk kelapa\" width=\"1200\" height=\"340\"",
+   "note": false,
+   "rule": "d2-buy-rhinoceros-beetle-traps-philippines-id-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "coconut-rhinoceros-beetle-lure-ph",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "not a stand-alone answer. It is not a pesticide."
+   ],
+   "n": 1,
+   "near": "is a monitoring and mass-trapping tool used alongside breeding-site sanitation, not a stand-alone answer. It is not a pesticide.</p>\n<h2>How does the lure actually work?</h2>\n<p>The trap exploits the beetle's",
+   "note": false,
+   "rule": "d13-coconut-rhinoceros-beetle-lure-ph-en-1",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "coconut-rhinoceros-beetle-lure-ph",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "sapat nang mag-isa. Hindi ito pesticide."
+   ],
+   "n": 1,
+   "near": "mass-trapping na ginagamit kasabay ng sanitasyon ng breeding site, at hindi ito sapat nang mag-isa. Hindi ito pesticide.</p>\n<h2>Paano gumagana ang pain?</h2>\n<p>Ginagamit ng bitag ang sariling kemika",
+   "note": false,
+   "rule": "d13-coconut-rhinoceros-beetle-lure-ph-fil-1",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "coconut-rhinoceros-beetle-lure-ph",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "por sí sola. No es un plaguicida."
+   ],
+   "n": 1,
+   "near": "ivo que se usa junto con el saneamiento de los sitios de cría, no una respuesta por sí sola. No es un plaguicida.</p>\n<h2>¿Cómo funciona realmente el cebo?</h2>\n<p>La trampa aprovecha la propia",
+   "note": false,
+   "rule": "d13-coconut-rhinoceros-beetle-lure-ph-es-1",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "coconut-rhinoceros-beetle-lure-ph",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Feromon pemikat bukan pestisida."
+   ],
+   "n": 1,
+   "near": "an bersama sanitasi tempat berkembang biak, bukan jawaban yang berdiri sendiri. Feromon pemikat bukan pestisida.</p>\n<h2>Bagaimana sebenarnya cara kerja feromon pemikat?</h2>\n<p>Perangkap mema",
+   "note": false,
+   "rule": "d13-coconut-rhinoceros-beetle-lure-ph-id-1",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Humic acid supports soil structure, while the more mobile fulvic fraction carries micronut"
+   ],
+   "n": 1,
+   "near": "ately 0.45% sulfur, pH 3.84, plus chelated micronutrients (iron, zinc, copper). Humic acid supports soil structure, while the more mobile fulvic fraction carries micronutrients to the plant. <a href=\"/pages/leonardite-humic-acid-soil-conditioner\">Learn how Leonardite hu",
+   "note": false,
+   "rule": "d18-soilboost-ea-en-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ">Research-backed performance<"
+   ],
+   "n": 1,
+   "near": "ntent:'';flex:1;height:1px;background:#c2ddc8}\n</style>\n<div class=\"crs-divider\">Research-backed performance</div>\n\n<p><strong>MANUFACTURED EXCLUSIVELY FOR CHEMISEED AND KUDZU SEEDS TRADING",
+   "note": false,
+   "rule": "d4-soilboost-ea-en-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Sinusuportahan ng humic acid ang istruktura ng lupa, habang ang mas gumagalaw na fulvic fr"
+   ],
+   "n": 1,
+   "near": "umulang 0.45% sulfur, pH 3.84, at chelated micronutrients (iron, zinc, copper). Sinusuportahan ng humic acid ang istruktura ng lupa, habang ang mas gumagalaw na fulvic fraction ay nagdadala ng micronutrients sa halaman. <a href=\"/fil/pages/leonardite-humic-acid-soil-conditioner\">Alamin kung paano g",
+   "note": false,
+   "rule": "d18-soilboost-ea-fil-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    ">Research-backed na pagganap<"
+   ],
+   "n": 1,
+   "near": "ntent:'';flex:1;height:1px;background:#c2ddc8}\n</style>\n<div class=\"crs-divider\">Research-backed na pagganap</div>\n\n<p><strong>EKSKLUSIBONG GINAWA PARA SA CHEMISEED AT KUDZU SEEDS TRADING</",
+   "note": false,
+   "rule": "d4-soilboost-ea-fil-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "aria-label=\"Research statistics for SoilBoost EA, Humic Acid Soil Conditioner\""
+   ],
+   "n": 1,
+   "near": "irma sa quotation ang minimum order at lead time.</p>\n<section class=\"crs-wrap\" aria-label=\"Research statistics for SoilBoost EA, Humic Acid Soil Conditioner\">\n  <div class=\"crs-header\">\n    <div class=\"crs-badge\">\n      <svg viewbox=\"0 0",
+   "note": false,
+   "rule": "lbl-soilboost-ea-fil-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "El ácido húmico apoya la estructura del suelo, mientras que la fracción fúlvica, más móvil"
+   ],
+   "n": 1,
+   "near": "de azufre, pH 3,84, además de micronutrientes quelatados (hierro, zinc, cobre). El ácido húmico apoya la estructura del suelo, mientras que la fracción fúlvica, más móvil, transporta micronutrientes hacia la planta. <a href=\"/es/pages/leonardite-humic-acid-soil-conditioner\">Conozca cómo actúa e",
+   "note": false,
+   "rule": "d18-soilboost-ea-es-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ">Desempeño respaldado por la investigación<"
+   ],
+   "n": 1,
+   "near": "ntent:'';flex:1;height:1px;background:#c2ddc8}\n</style>\n<div class=\"crs-divider\">Desempeño respaldado por la investigación</div>\n\n<p><strong>FABRICADO EXCLUSIVAMENTE PARA CHEMISEED Y KUDZU SEEDS TRADING<",
+   "note": false,
+   "rule": "d4-soilboost-ea-es-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Asam humat mendukung struktur tanah, sedangkan fraksi fulvat yang lebih mudah bergerak mem"
+   ],
+   "n": 1,
+   "near": "0,45% belerang, pH 3,84, serta unsur hara mikro terkelat (besi, seng, tembaga). Asam humat mendukung struktur tanah, sedangkan fraksi fulvat yang lebih mudah bergerak membawa unsur hara mikro ke tanaman. <a href=\"/id/pages/leonardite-humic-acid-soil-conditioner\">Pelajari cara kerja ",
+   "note": false,
+   "rule": "d18-soilboost-ea-id-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ">Kinerja yang didukung penelitian<"
+   ],
+   "n": 1,
+   "near": "ntent:'';flex:1;height:1px;background:#c2ddc8}\n</style>\n<div class=\"crs-divider\">Kinerja yang didukung penelitian</div>\n\n<p><strong>DIPRODUKSI SECARA EKSKLUSIF UNTUK CHEMISEED DAN KUDZU SEEDS TR",
+   "note": false,
+   "rule": "d4-soilboost-ea-id-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "ar",
+   "matched": [
+    "يدعم حمض الهيوميك بنية التربة، بينما يحمل الجزء الفولفي الأكثر حركة العناصر الصغرى إلى الن"
+   ],
+   "n": 1,
+   "near": "حو 0.45%، والرقم الهيدروجيني (pH) 3.84، مع عناصر صغرى مخلبية (حديد، زنك، نحاس). يدعم حمض الهيوميك بنية التربة، بينما يحمل الجزء الفولفي الأكثر حركة العناصر الصغرى إلى النبات. <a href=\"/pages/leonardite-humic-acid-soil-conditioner\" hreflang=\"en\">تعرّفوا ع",
+   "note": false,
+   "rule": "d18-soilboost-ea-ar-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "ar",
+   "matched": [
+    ">أداء مدعوم بالأبحاث<"
+   ],
+   "n": 1,
+   "near": "ntent:'';flex:1;height:1px;background:#c2ddc8}\n</style>\n<div class=\"crs-divider\">أداء مدعوم بالأبحاث</div>\n\n<p><strong>يُصنَّع حصرياً لصالح Chemiseed و Kudzu Seeds Trading</strong><",
+   "note": false,
+   "rule": "d4-soilboost-ea-ar-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "L'acide humique soutient la structure du sol, tandis que la fraction fulvique, plus mobile"
+   ],
+   "n": 1,
+   "near": " de soufre, pH 3,84, ainsi que des oligo-éléments chélatés (fer, zinc, cuivre). L'acide humique soutient la structure du sol, tandis que la fraction fulvique, plus mobile, transporte les oligo-éléments vers la plante. <a href=\"/pages/leonardite-humic-acid-soil-conditioner\" hreflang=\"en\">Découvrir",
+   "note": false,
+   "rule": "d18-soilboost-ea-fr-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    ">Des performances étayées par la recherche<"
+   ],
+   "n": 1,
+   "near": "ntent:'';flex:1;height:1px;background:#c2ddc8}\n</style>\n<div class=\"crs-divider\">Des performances étayées par la recherche</div>\n\n<p><strong>FABRIQUÉ EXCLUSIVEMENT POUR CHEMISEED ET KUDZU SEEDS TRADING</",
+   "note": false,
+   "rule": "d4-soilboost-ea-fr-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "kudzu-rb-lure",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "mass-trapping tool, not a pesticide."
+   ],
+   "n": 1,
+   "near": " supports low-chemical, pheromone-based pest management. It is a monitoring and mass-trapping tool, not a pesticide.</p>\n<p>Manufactured for <a href=\"https://chemiseed.com\" target=\"_blank\" rel=\"no",
+   "note": false,
+   "rule": "d13-kudzu-rb-lure-en-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "kudzu-rb-lure",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "mass trapping, hindi pesticide."
+   ],
+   "n": 1,
+   "near": "y sa pheromone na may mababang kemikal. Isa itong kasangkapan sa pagsubaybay at mass trapping, hindi pesticide.</p><p>Ginawa para sa <a href='https://chemiseed.com' target='_blank' rel='noope",
+   "note": false,
+   "rule": "d13-kudzu-rb-lure-fil-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "kudzu-rb-lure",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "trampeo masivo, no un plaguicida."
+   ],
+   "n": 1,
+   "near": "romonas y con bajo uso de productos químicos. Es una herramienta de monitoreo y trampeo masivo, no un plaguicida.</p>\n<p>Fabricado para <a href=\"https://chemiseed.com\" target=\"_blank\" rel=\"noop",
+   "note": false,
+   "rule": "d13-kudzu-rb-lure-es-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "kudzu-rb-lure",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "perangkap massal, bukan pestisida."
+   ],
+   "n": 1,
+   "near": "engan penggunaan bahan kimia yang rendah. Produk ini adalah alat pemantauan dan perangkap massal, bukan pestisida.</p>\n<p>Diproduksi untuk <a href=\"https://chemiseed.com\" target=\"_blank\" rel=\"no",
+   "note": false,
+   "rule": "d13-kudzu-rb-lure-id-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "calopogonium-caeruleum-cc",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "aria-label=\"Research statistics for Calopogonium caeruleum Seeds, Kudzu Seeds Trading\""
+   ],
+   "n": 1,
+   "near": "divider\">Suportado ng pananaliksik na pagganap</div>\n\n<section class=\"crs-wrap\" aria-label=\"Research statistics for Calopogonium caeruleum Seeds, Kudzu Seeds Trading\">\n  <div class=\"crs-header\">\n\n    <div class=\"crs-badge\">\n\n      <svg viewbox=\"0",
+   "note": false,
+   "rule": "lbl-calopogonium-caeruleum-cc-fil-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-mb",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "aria-label=\"Research statistics for Mucuna bracteata Seeds\""
+   ],
+   "n": 1,
+   "near": "\">Performans na sinusuportahan ng pananaliksik</div>\n\n<section class=\"crs-wrap\" aria-label=\"Research statistics for Mucuna bracteata Seeds\">\n  <div class=\"crs-header\">\n\n    <div class=\"crs-badge\">\n\n      <svg viewbox=\"0",
+   "note": false,
+   "rule": "lbl-mucuna-bracteata-mb-fil-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "oil-palm-harvesting-pole",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "6 mm bolt and nut lock the sickle firmly to the pole to prevent loosening."
+   ],
+   "n": 1,
+   "near": "h3 dir=\"ltr\"><span>5. Blade Cover</span></h3>\n<ul>\n<li dir=\"ltr\"><span>Feature: 6 mm bolt and nut lock the sickle firmly to the pole to prevent loosening.</span></li>\n<li dir=\"ltr\"><span>Protective Cover: Shields against accidental cu",
+   "note": false,
+   "rule": "d16-oil-palm-harvesting-pole-en-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "oil-palm-harvesting-pole",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Shields against accidental cuts, preserves blade sharpness, and enhances safety during tra"
+   ],
+   "n": 1,
+   "near": "ey are tight before each use.</span></li>\n<li dir=\"ltr\"><span>Protective Cover: Shields against accidental cuts, preserves blade sharpness, and enhances safety during transport/storage</span></li>\n</ul>\n<div style=\"margin-top: 2rem; padding: 1.5rem; background: #f",
+   "note": false,
+   "rule": "d16-oil-palm-harvesting-pole-en-2",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "oil-palm-harvesting-pole",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "6 mm na bolt at nut na mahigpit na nagla-lock ng karit sa pole upang hindi ito lumuwag."
+   ],
+   "n": 1,
+   "near": "ltr\"><span>5. Pantakip ng Talim</span></h3>\n\n<ul>\n\n\n<li dir=\"ltr\"><span>Tampok: 6 mm na bolt at nut na mahigpit na nagla-lock ng karit sa pole upang hindi ito lumuwag.</span></li>\n\n\n<li dir=\"ltr\"><span>Protektibong Takip: Nagpoprotekta laban sa ak",
+   "note": false,
+   "rule": "d16-oil-palm-harvesting-pole-fil-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "oil-palm-harvesting-pole",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Nagpoprotekta laban sa aksidenteng hiwa, pinapanatili ang talim, at nagpapahusay sa kaligt"
+   ],
+   "n": 1,
+   "near": " bago ang bawat paggamit.</span></li>\n\n\n<li dir=\"ltr\"><span>Protektibong Takip: Nagpoprotekta laban sa aksidenteng hiwa, pinapanatili ang talim, at nagpapahusay sa kaligtasan sa panahon ng transportasyon/imbakan</span></li>\n\n\n</ul>\n\n<div style=\"margin-top: 2rem; padding: 1.5rem; background:",
+   "note": false,
+   "rule": "d16-oil-palm-harvesting-pole-fil-2",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "oil-palm-harvesting-pole",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Un perno y una tuerca de 6 mm fijan firmemente la hoz a la vara para evitar que se afloje."
+   ],
+   "n": 1,
+   "near": "5. Cubierta de la cuchilla</span></h3>\n<ul>\n<li dir=\"ltr\"><span>Característica: Un perno y una tuerca de 6 mm fijan firmemente la hoz a la vara para evitar que se afloje.</span></li>\n<li dir=\"ltr\"><span>Cubierta protectora: Protege contra cortes acci",
+   "note": false,
+   "rule": "d16-oil-palm-harvesting-pole-es-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "oil-palm-harvesting-pole",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Protege contra cortes accidentales, conserva el filo de la cuchilla y mejora la seguridad "
+   ],
+   "n": 1,
+   "near": "retados antes de cada uso.</span></li>\n<li dir=\"ltr\"><span>Cubierta protectora: Protege contra cortes accidentales, conserva el filo de la cuchilla y mejora la seguridad durante el transporte/almacenamiento</span></li>\n</ul>\n<div style=\"margin-top: 2rem; padding: 1.5rem; background: #f",
+   "note": false,
+   "rule": "d16-oil-palm-harvesting-pole-es-2",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "oil-palm-harvesting-pole",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Baut dan mur 6 mm mengunci egrek dengan kuat pada galah agar tidak longgar."
+   ],
+   "n": 1,
+   "near": "h3 dir=\"ltr\"><span>5. Penutup pisau</span></h3>\n<ul>\n<li dir=\"ltr\"><span>Fitur: Baut dan mur 6 mm mengunci egrek dengan kuat pada galah agar tidak longgar.</span></li>\n<li dir=\"ltr\"><span>Penutup pelindung: Melindungi dari luka sayat y",
+   "note": false,
+   "rule": "d16-oil-palm-harvesting-pole-id-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "oil-palm-harvesting-pole",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Melindungi dari luka sayat yang tidak disengaja, menjaga ketajaman pisau, dan meningkatkan"
+   ],
+   "n": 1,
+   "near": "ng sebelum setiap pemakaian.</span></li>\n<li dir=\"ltr\"><span>Penutup pelindung: Melindungi dari luka sayat yang tidak disengaja, menjaga ketajaman pisau, dan meningkatkan keselamatan selama pengangkutan/penyimpanan</span></li>\n</ul>\n<div style=\"margin-top: 2rem; padding: 1.5rem; background: #f",
+   "note": false,
+   "rule": "d16-oil-palm-harvesting-pole-id-2",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "oil-palm-harvesting-pole",
+   "key": "body_html",
+   "locale": "ar",
+   "matched": [
+    "برغي وصامولة بقطر 6 مم يثبّتان المنجل في العصا بإحكام لمنع ارتخائه."
+   ],
+   "n": 1,
+   "near": "pan></li>\n</ul>\n<h3><span>5. غطاء واقٍ للنصل</span></h3>\n<ul>\n<li><span>الميزة: برغي وصامولة بقطر 6 مم يثبّتان المنجل في العصا بإحكام لمنع ارتخائه.</span></li>\n<li><span>الغطاء الواقي: يقي من الجروح العرضية، ويحافظ على حدة النص",
+   "note": false,
+   "rule": "d16-oil-palm-harvesting-pole-ar-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "oil-palm-harvesting-pole",
+   "key": "body_html",
+   "locale": "ar",
+   "matched": [
+    "يقي من الجروح العرضية، ويحافظ على حدة النصل، ويزيد السلامة أثناء النقل والتخزين"
+   ],
+   "n": 1,
+   "near": "صا. تأكدوا من إحكام شدّهما قبل كل استخدام.</span></li>\n<li><span>الغطاء الواقي: يقي من الجروح العرضية، ويحافظ على حدة النصل، ويزيد السلامة أثناء النقل والتخزين</span></li>\n</ul>\n<div style=\"margin-top: 2rem; padding: 1.5rem; background: #f",
+   "note": false,
+   "rule": "d16-oil-palm-harvesting-pole-ar-2",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "oil-palm-harvesting-pole",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "un boulon et un écrou de 6 mm bloquent fermement la faucille sur la perche pour éviter tou"
+   ],
+   "n": 1,
+   "near": "r\"><span>5. Protège-lame</span></h3>\n<ul>\n<li dir=\"ltr\"><span>Caractéristique : un boulon et un écrou de 6 mm bloquent fermement la faucille sur la perche pour éviter tout desserrage.</span></li>\n<li dir=\"ltr\"><span>Protège-lame : prévient les coupures accidentel",
+   "note": false,
+   "rule": "d16-oil-palm-harvesting-pole-fr-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "oil-palm-harvesting-pole",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "prévient les coupures accidentelles, préserve le tranchant de la lame et renforce la sécur"
+   ],
+   "n": 1,
+   "near": "serrés avant chaque utilisation.</span></li>\n<li dir=\"ltr\"><span>Protège-lame : prévient les coupures accidentelles, préserve le tranchant de la lame et renforce la sécurité pendant le transport et le stockage</span></li>\n</ul>\n<div style=\"margin-top: 2rem; padding: 1.5rem; background: #f",
+   "note": false,
+   "rule": "d16-oil-palm-harvesting-pole-fr-2",
+   "type": "product"
+  }
+ ],
+ "saved": 72,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "kudzu",
+ "tally": {
+  "d1-contact-ar-1 | ar | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d1-contact-en-1 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d1-contact-es-1 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d1-contact-fil-1 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d1-contact-fr-1 | fr | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d1-contact-id-1 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d12-about-us-ar-1 | ar | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d12-about-us-en-1 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d12-about-us-es-1 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d12-about-us-fil-1 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d12-about-us-fr-1 | fr | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d12-about-us-id-1 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d12-become-a-distributor-en-1 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d12-become-a-distributor-es-1 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d12-become-a-distributor-fil-1 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d12-become-a-distributor-id-1 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d12-contact-ar-1 | ar | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d12-contact-en-1 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d12-contact-es-1 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d12-contact-fil-1 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d12-contact-fr-1 | fr | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d12-contact-id-1 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d12-faqs-en-1 | en | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "d12-faqs-es-1 | es | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "d12-faqs-fil-1 | fil | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "d12-faqs-id-1 | id | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "d12-our-team-en-1 | en | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "d12-our-team-es-1 | es | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "d12-our-team-fil-1 | fil | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "d12-our-team-id-1 | id | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "d13-about-us-ar-1 | ar | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-about-us-en-1 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-about-us-es-1 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-about-us-fil-1 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-about-us-fr-1 | fr | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-about-us-id-1 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-become-a-distributor-en-1 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-become-a-distributor-es-1 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-become-a-distributor-fil-1 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-become-a-distributor-id-1 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-best-cover-crop-seeds-coconut-oil-palm-philippines-en-1 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-best-cover-crop-seeds-coconut-oil-palm-philippines-es-1 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-best-cover-crop-seeds-coconut-oil-palm-philippines-fil-1 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-best-cover-crop-seeds-coconut-oil-palm-philippines-id-1 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-coconut-rhinoceros-beetle-lure-ph-en-1 | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-coconut-rhinoceros-beetle-lure-ph-es-1 | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-coconut-rhinoceros-beetle-lure-ph-fil-1 | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-coconut-rhinoceros-beetle-lure-ph-id-1 | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-e-catalogue-en-1 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-e-catalogue-es-1 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-e-catalogue-fil-1 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-e-catalogue-id-1 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-faqs-en-1 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-faqs-en-2 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-faqs-es-1 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-faqs-es-2 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-faqs-fil-1 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-faqs-fil-2 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-faqs-id-1 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-faqs-id-2 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-kudzu-rb-lure-en-1 | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-kudzu-rb-lure-es-1 | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-kudzu-rb-lure-fil-1 | fil | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-kudzu-rb-lure-id-1 | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-llms-txt-en-1 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-llms-txt-en-2 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-llms-txt-es-1 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-llms-txt-es-2 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-llms-txt-fil-1 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-llms-txt-fil-2 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-llms-txt-id-1 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-llms-txt-id-2 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-plantation-buyer-cover-crop-seeds-en-1 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-plantation-buyer-cover-crop-seeds-en-2 | en | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "d13-plantation-buyer-cover-crop-seeds-es-1 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-plantation-buyer-cover-crop-seeds-es-2 | es | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "d13-plantation-buyer-cover-crop-seeds-fil-1 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-plantation-buyer-cover-crop-seeds-fil-2 | fil | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "d13-plantation-buyer-cover-crop-seeds-id-1 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-plantation-buyer-cover-crop-seeds-id-2 | id | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "d13-trust-en-1 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-trust-es-1 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-trust-fil-1 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d13-trust-id-1 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d16-oil-palm-harvesting-pole-ar-1 | ar | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d16-oil-palm-harvesting-pole-ar-2 | ar | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d16-oil-palm-harvesting-pole-en-1 | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d16-oil-palm-harvesting-pole-en-2 | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d16-oil-palm-harvesting-pole-es-1 | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d16-oil-palm-harvesting-pole-es-2 | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d16-oil-palm-harvesting-pole-fil-1 | fil | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d16-oil-palm-harvesting-pole-fil-2 | fil | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d16-oil-palm-harvesting-pole-fr-1 | fr | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d16-oil-palm-harvesting-pole-fr-2 | fr | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d16-oil-palm-harvesting-pole-id-1 | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d16-oil-palm-harvesting-pole-id-2 | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d17-about-us-ar-1 | ar | page | change": {
+   "matches": 3,
+   "records": 1
+  },
+  "d17-about-us-ar-2 | ar | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d17-about-us-ar-3 | ar | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d17-about-us-ar-4 | ar | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d17-about-us-en-1 | en | page | change": {
+   "matches": 4,
+   "records": 1
+  },
+  "d17-about-us-en-2 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d17-about-us-en-3 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d17-about-us-es-1 | es | page | change": {
+   "matches": 3,
+   "records": 1
+  },
+  "d17-about-us-es-2 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d17-about-us-es-3 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d17-about-us-es-4 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d17-about-us-fil-1 | fil | page | change": {
+   "matches": 4,
+   "records": 1
+  },
+  "d17-about-us-fil-2 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d17-about-us-fil-3 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d17-about-us-fr-1 | fr | page | change": {
+   "matches": 3,
+   "records": 1
+  },
+  "d17-about-us-fr-2 | fr | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d17-about-us-fr-3 | fr | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d17-about-us-fr-4 | fr | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d17-about-us-id-1 | id | page | change": {
+   "matches": 3,
+   "records": 1
+  },
+  "d17-about-us-id-2 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d17-about-us-id-3 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d17-about-us-id-4 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d17-our-team-en-1 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d17-our-team-es-1 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d17-our-team-fil-1 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d17-our-team-id-1 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d18-soilboost-ea-ar-1 | ar | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d18-soilboost-ea-en-1 | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d18-soilboost-ea-es-1 | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d18-soilboost-ea-fil-1 | fil | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d18-soilboost-ea-fr-1 | fr | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d18-soilboost-ea-id-1 | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d2-about-us-ar-1 | ar | page | change": {
+   "matches": 3,
+   "records": 1
+  },
+  "d2-about-us-ar-2 | ar | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d2-about-us-en-1 | en | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "d2-about-us-en-2 | en | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "d2-about-us-es-1 | es | page | change": {
+   "matches": 3,
+   "records": 1
+  },
+  "d2-about-us-es-2 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d2-about-us-fil-1 | fil | page | change": {
+   "matches": 4,
+   "records": 1
+  },
+  "d2-about-us-fr-1 | fr | page | change": {
+   "matches": 3,
+   "records": 1
+  },
+  "d2-about-us-fr-2 | fr | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d2-about-us-id-1 | id | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "d2-about-us-id-2 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d2-about-us-id-3 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d2-buy-rhinoceros-beetle-traps-philippines-en-1 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d2-buy-rhinoceros-beetle-traps-philippines-es-1 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d2-buy-rhinoceros-beetle-traps-philippines-id-1 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d2-faqs-en-1 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d2-faqs-es-1 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d2-faqs-fil-1 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d2-faqs-id-1 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d2-knowledge-hub-en-1 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d2-knowledge-hub-fil-1 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d2-knowledge-hub-id-1 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d2-our-team-en-1 | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d2-our-team-es-1 | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d2-our-team-fil-1 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d2-our-team-id-1 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d4-soilboost-ea-ar-1 | ar | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d4-soilboost-ea-en-1 | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d4-soilboost-ea-es-1 | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d4-soilboost-ea-fil-1 | fil | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d4-soilboost-ea-fr-1 | fr | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "d4-soilboost-ea-id-1 | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "lbl-calopogonium-caeruleum-cc-fil-1 | fil | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "lbl-mucuna-bracteata-mb-fil-1 | fil | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "lbl-soilboost-ea-fil-1 | fil | product | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
