@@ -1,0 +1,2941 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "fil",
+  "es",
+  "id",
+  "ar",
+  "fr"
+ ],
+ "report_outdated": true,
+ "status": "Pushed on Shaharil's yes of 24 Dec 2026, 23:08 MYT. Kudzu points F2, F6, F13, F14 and F23 of the FAQ audit (claude/Product_FAQs_By_Market_and_Agronomist_Questions_2026-12-24.md), the 82% line (his ruling of 24 Dec 22:04), the significance and certificate wording of the banana trial (read in the terminal report EUP 3227), Arabic and French on the AI page, one Arabic search word. DRY RUN FIRST: apply only if every rule reports exactly the number in its field expected, and 0 errors.",
+ "rules": [
+  {
+   "id": "f2-kudzu-rb-lure-en-1",
+   "locale": "en",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "kudzu-rb-lure"
+   ],
+   "find": "rhinoceros\\ beetle\\ \\(<em>Oryctes\\ rhinoceros</em>\\)\\ and\\ red\\ palm\\ weevil\\ \\(<em>Rhynchophorus\\ ferrugineus</em>\\)\\ in\\ oil\\ palm\\ and\\ coconut\\.",
+   "put": "rhinoceros beetle (<em>Oryctes rhinoceros</em>) in oil palm and coconut.",
+   "expected": 1
+  },
+  {
+   "id": "f2-kudzu-rb-lure-en-2",
+   "locale": "en",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "kudzu-rb-lure"
+   ],
+   "find": "For\\ red\\ palm\\ weevil,\\ ask\\ us\\ which\\ lure\\ suits\\ your\\ pest\\.",
+   "put": "It does not attract red palm weevil, which follows a different pheromone.",
+   "expected": 1
+  },
+  {
+   "id": "f2-kudzu-rb-lure-en-3",
+   "locale": "en",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "kudzu-rb-lure"
+   ],
+   "find": "<td>Rhinoceros\\ beetle,\\ red\\ palm\\ weevil</td>",
+   "put": "<td>Rhinoceros beetle (<em>Oryctes rhinoceros</em>)</td>",
+   "expected": 1
+  },
+  {
+   "id": "f2-kudzu-rb-lure-es-1",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "kudzu-rb-lure"
+   ],
+   "find": "del\\ escarabajo\\ rinoceronte\\ \\(<em>Oryctes\\ rhinoceros</em>\\)\\ y\\ del\\ picudo\\ rojo\\ de\\ las\\ palmas\\ \\(<em>Rhynchophorus\\ ferrugineus</em>\\)\\ en\\ palma\\ de\\ aceite\\ y\\ cocotero\\.",
+   "put": "del escarabajo rinoceronte (<em>Oryctes rhinoceros</em>) en palma de aceite y cocotero.",
+   "expected": 1
+  },
+  {
+   "id": "f2-kudzu-rb-lure-es-2",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "kudzu-rb-lure"
+   ],
+   "find": "Para\\ el\\ picudo\\ rojo\\ de\\ las\\ palmas,\\ consúltenos\\ qué\\ cebo\\ conviene\\ a\\ su\\ plaga\\.",
+   "put": "No atrae al picudo rojo de las palmas, que responde a otra feromona.",
+   "expected": 1
+  },
+  {
+   "id": "f2-kudzu-rb-lure-es-3",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "kudzu-rb-lure"
+   ],
+   "find": "<td>Escarabajo\\ rinoceronte,\\ picudo\\ rojo\\ de\\ las\\ palmas</td>",
+   "put": "<td>Escarabajo rinoceronte (<em>Oryctes rhinoceros</em>)</td>",
+   "expected": 1
+  },
+  {
+   "id": "f2-kudzu-rb-lure-fil-1",
+   "locale": "fil",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "kudzu-rb-lure"
+   ],
+   "find": "rhinoceros\\ beetle\\ \\(<em>Oryctes\\ rhinoceros</em>\\)\\ at\\ red\\ palm\\ weevil\\ \\(<em>Rhynchophorus\\ ferrugineus</em>\\)\\ sa\\ oil\\ palm\\ at\\ niyog\\.",
+   "put": "rhinoceros beetle (<em>Oryctes rhinoceros</em>) sa oil palm at niyog.",
+   "expected": 1
+  },
+  {
+   "id": "f2-kudzu-rb-lure-fil-2",
+   "locale": "fil",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "kudzu-rb-lure"
+   ],
+   "find": "Para\\ sa\\ red\\ palm\\ weevil,\\ itanong\\ sa\\ amin\\ kung\\ aling\\ lure\\ ang\\ angkop\\ sa\\ inyong\\ peste\\.",
+   "put": "Hindi nito naaakit ang red palm weevil, na ibang pheromone ang sinusundan.",
+   "expected": 1
+  },
+  {
+   "id": "f2-kudzu-rb-lure-fil-3",
+   "locale": "fil",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "kudzu-rb-lure"
+   ],
+   "find": "<td>Rhinoceros\\ beetle,\\ red\\ palm\\ weevil</td>",
+   "put": "<td>Rhinoceros beetle (<em>Oryctes rhinoceros</em>)</td>",
+   "expected": 1
+  },
+  {
+   "id": "f2-kudzu-rb-lure-id-1",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "kudzu-rb-lure"
+   ],
+   "find": "kumbang\\ tanduk\\ \\(<em>Oryctes\\ rhinoceros</em>\\)\\ dan\\ kumbang\\ sagu\\ \\(<em>Rhynchophorus\\ ferrugineus</em>\\)\\ pada\\ kelapa\\ sawit\\ dan\\ kelapa\\.",
+   "put": "kumbang tanduk (<em>Oryctes rhinoceros</em>) pada kelapa sawit dan kelapa.",
+   "expected": 1
+  },
+  {
+   "id": "f2-kudzu-rb-lure-id-2",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "kudzu-rb-lure"
+   ],
+   "find": "Untuk\\ kumbang\\ sagu,\\ tanyakan\\ kepada\\ kami\\ pemikat\\ yang\\ sesuai\\ dengan\\ hama\\ Anda\\.",
+   "put": "Pemikat ini tidak menarik kumbang sagu, yang mengikuti feromon lain.",
+   "expected": 1
+  },
+  {
+   "id": "f2-kudzu-rb-lure-id-3",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "kudzu-rb-lure"
+   ],
+   "find": "<td>Kumbang\\ tanduk,\\ kumbang\\ sagu</td>",
+   "put": "<td>Kumbang tanduk (<em>Oryctes rhinoceros</em>)</td>",
+   "expected": 1
+  },
+  {
+   "id": "f6-soilboost-ea-en-1",
+   "locale": "en",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "available\\ phosphorus\\ and\\ potassium,\\ lifted\\ soil\\ pH,\\ and\\ improved",
+   "put": "available phosphorus and potassium, and improved",
+   "expected": 1
+  },
+  {
+   "id": "f6-soilboost-ea-es-1",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "el\\ fósforo\\ y\\ el\\ potasio\\ disponibles,\\ elevó\\ el\\ pH\\ del\\ suelo\\ y\\ mejoró\\ la\\ capacidad",
+   "put": "el fósforo y el potasio disponibles, y mejoró la capacidad",
+   "expected": 1
+  },
+  {
+   "id": "f6-soilboost-ea-fil-1",
+   "locale": "fil",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "available\\ phosphorus\\ at\\ potassium,\\ pinataas\\ ang\\ pH\\ ng\\ lupa,\\ at\\ pinabuti",
+   "put": "available phosphorus at potassium, at pinabuti",
+   "expected": 1
+  },
+  {
+   "id": "f6-soilboost-ea-id-1",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "fosfor\\ dan\\ kalium\\ tersedia,\\ menaikkan\\ pH\\ tanah,\\ serta\\ memperbaiki",
+   "put": "fosfor dan kalium tersedia, serta memperbaiki",
+   "expected": 1
+  },
+  {
+   "id": "f6-soilboost-ea-ar-1",
+   "locale": "ar",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "والفوسفور\\ والبوتاسيوم\\ المتاحين،\\ ورفع\\ الرقم\\ الهيدروجيني\\ للتربة\\ \\(pH\\)،\\ وحسّن",
+   "put": "والفوسفور والبوتاسيوم المتاحين، وحسّن",
+   "expected": 1
+  },
+  {
+   "id": "f6-soilboost-ea-fr-1",
+   "locale": "fr",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "le\\ phosphore\\ et\\ le\\ potassium\\ disponibles,\\ relevé\\ le\\ pH\\ du\\ sol\\ et\\ amélioré\\ la\\ capacité",
+   "put": "le phosphore et le potassium disponibles, et a amélioré la capacité",
+   "expected": 1
+  },
+  {
+   "id": "f6-soilboost-ea-field-evidence-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "Raised\\ soil\\ organic\\ matter,\\ available\\ phosphorus\\ and\\ potassium,\\ and\\ lifted\\ soil\\ pH",
+   "put": "Raised soil organic matter and available phosphorus and potassium",
+   "expected": 1
+  },
+  {
+   "id": "f6-soilboost-ea-field-evidence-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "Aumentó\\ la\\ materia\\ orgánica\\ del\\ suelo,\\ el\\ fósforo\\ y\\ el\\ potasio\\ disponibles,\\ y\\ elevó\\ el\\ pH\\ del\\ suelo",
+   "put": "Aumentó la materia orgánica del suelo y el fósforo y el potasio disponibles",
+   "expected": 1
+  },
+  {
+   "id": "f6-soilboost-ea-field-evidence-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "Tumaas\\ ang\\ organic\\ matter\\ ng\\ lupa,\\ ang\\ available\\ na\\ phosphorus\\ at\\ potassium,\\ at\\ ang\\ pH\\ ng\\ lupa",
+   "put": "Tumaas ang organic matter ng lupa at ang available na phosphorus at potassium",
+   "expected": 1
+  },
+  {
+   "id": "f6-soilboost-ea-field-evidence-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "Menaikkan\\ bahan\\ organik\\ tanah,\\ fosfor\\ dan\\ kalium\\ tersedia,\\ serta\\ menaikkan\\ pH\\ tanah",
+   "put": "Menaikkan bahan organik tanah serta fosfor dan kalium tersedia",
+   "expected": 1
+  },
+  {
+   "id": "f6-evidence-hub-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "available\\ phosphorus\\ and\\ exchangeable\\ potassium,\\ a\\ higher\\ soil\\ pH\\ \\(5\\.8\\ against\\ 5\\.1\\ in\\ the\\ control\\),\\ and\\ improved\\ water\\-holding\\ capacity\\ \\(88\\.7%\\ against\\ 80\\.0%\\)\\ with\\ slower\\ soil\\ drying\\.",
+   "put": "available phosphorus and exchangeable potassium, and improved water-holding capacity (88.7% against 80.0%) with slower soil drying. Soil pH was higher only where no fertilizer was applied (5.8 against 5.1 in the control). With fertilizer it was 4.4 to 4.5, with or without SoilBoost EA, so we do not claim that it raises soil pH.",
+   "expected": 1
+  },
+  {
+   "id": "f6-evidence-hub-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "fósforo\\ disponible\\ y\\ potasio\\ intercambiable,\\ un\\ pH\\ del\\ suelo\\ más\\ alto\\ \\(5,8\\ frente\\ a\\ 5,1\\ en\\ el\\ testigo\\)\\ y\\ una\\ mejor\\ capacidad\\ de\\ retención\\ de\\ agua\\ \\(88,7%\\ frente\\ a\\ 80,0%\\),\\ con\\ un\\ secado\\ más\\ lento\\ del\\ suelo\\.",
+   "put": "fósforo disponible y potasio intercambiable, y una mejor capacidad de retención de agua (88,7% frente a 80,0%), con un secado más lento del suelo. El pH del suelo fue más alto solo donde no se aplicó fertilizante (5,8 frente a 5,1 en el testigo). Con fertilizante fue de 4,4 a 4,5, con o sin SoilBoost EA, por lo que no afirmamos que eleve el pH del suelo.",
+   "expected": 1
+  },
+  {
+   "id": "f6-evidence-hub-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "available\\ phosphorus\\ at\\ exchangeable\\ potassium,\\ mas\\ mataas\\ na\\ soil\\ pH\\ \\(5\\.8\\ laban\\ sa\\ 5\\.1\\ sa\\ kontrol\\),\\ at\\ mas\\ mahusay\\ na\\ water\\-holding\\ capacity\\ \\(88\\.7%\\ laban\\ sa\\ 80\\.0%\\)\\ na\\ may\\ mas\\ mabagal\\ na\\ pagkatuyo\\ ng\\ lupa\\.",
+   "put": "available phosphorus at exchangeable potassium, at mas mahusay na water-holding capacity (88.7% laban sa 80.0%) na may mas mabagal na pagkatuyo ng lupa. Mas mataas lamang ang soil pH kung saan walang inilagay na pataba (5.8 laban sa 5.1 sa kontrol). Kapag may pataba, 4.4 hanggang 4.5 ito, mayroon man o walang SoilBoost EA, kaya hindi namin sinasabing pinatataas nito ang pH ng lupa.",
+   "expected": 1
+  },
+  {
+   "id": "f6-evidence-hub-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "fosfor\\ tersedia,\\ dan\\ kalium\\ dapat\\ ditukar\\ yang\\ lebih\\ tinggi,\\ pH\\ tanah\\ yang\\ lebih\\ tinggi\\ \\(5,8\\ dibandingkan\\ 5,1\\ pada\\ kontrol\\),\\ dan\\ kapasitas\\ menahan\\ air\\ yang\\ lebih\\ baik\\ \\(88,7%\\ dibandingkan\\ 80,0%\\)\\ dengan\\ pengeringan\\ tanah\\ yang\\ lebih\\ lambat\\.",
+   "put": "fosfor tersedia, dan kalium dapat ditukar yang lebih tinggi, serta kapasitas menahan air yang lebih baik (88,7% dibandingkan 80,0%) dengan pengeringan tanah yang lebih lambat. pH tanah lebih tinggi hanya pada tanah yang tidak dipupuk (5,8 dibandingkan 5,1 pada kontrol). Dengan pupuk, pH tanah 4,4 sampai 4,5, dengan atau tanpa SoilBoost EA, sehingga kami tidak menyatakan bahwa produk ini menaikkan pH tanah.",
+   "expected": 1
+  },
+  {
+   "id": "p82-soilboost-ea-field-evidence-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "Leonardite\\-derived\\ \\(qualitative;\\ we\\ do\\ not\\ publish\\ a\\ percentage\\ figure\\)",
+   "put": "Guaranteed at least 82% humic acid, derived from Leonardite; no fulvic acid percentage is declared",
+   "expected": 1
+  },
+  {
+   "id": "p82-soilboost-ea-field-evidence-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "Derivado\\ de\\ leonardita\\ \\(cualitativo;\\ no\\ publicamos\\ una\\ cifra\\ porcentual\\)",
+   "put": "Mínimo garantizado del 82% de ácido húmico, derivado de leonardita; no se declara ningún porcentaje de ácido fúlvico",
+   "expected": 1
+  },
+  {
+   "id": "p82-soilboost-ea-field-evidence-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "Nagmula\\ sa\\ leonardite\\ \\(qualitative;\\ hindi\\ kami\\ naglalathala\\ ng\\ porsiyento\\)",
+   "put": "Garantisadong hindi bababa sa 82% humic acid, mula sa Leonardite; walang idinedeklarang porsiyento ng fulvic acid",
+   "expected": 1
+  },
+  {
+   "id": "p82-soilboost-ea-field-evidence-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "Turunan\\ leonardit\\ \\(kualitatif;\\ kami\\ tidak\\ memublikasikan\\ angka\\ persentase\\)",
+   "put": "Dijamin sedikitnya 82% asam humat, turunan leonardit; tidak ada persentase asam fulvat yang dinyatakan",
+   "expected": 1
+  },
+  {
+   "id": "d15-evidence-hub-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "12\\ seedlings\\ per\\ treatment\\)\\ and\\ certified\\ as\\ following\\ Good\\ Agricultural\\ Practices\\.",
+   "put": "12 seedlings per treatment), and the researcher certified that it followed Good Agricultural Practices.",
+   "expected": 1
+  },
+  {
+   "id": "d15-evidence-hub-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "12\\ plántulas\\ por\\ tratamiento\\)\\ y\\ certificado\\ como\\ conforme\\ con\\ las\\ Buenas\\ Prácticas\\ Agrícolas\\.",
+   "put": "12 plántulas por tratamiento), y quien condujo el ensayo certificó que siguió las Buenas Prácticas Agrícolas.",
+   "expected": 1
+  },
+  {
+   "id": "d15-evidence-hub-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "at\\ sertipikadong\\ sumunod\\ sa\\ Good\\ Agricultural\\ Practices\\.",
+   "put": "at pinatunayan ng mananaliksik na sumunod ito sa Good Agricultural Practices.",
+   "expected": 1
+  },
+  {
+   "id": "d15-evidence-hub-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "dan\\ disertifikasi\\ mengikuti\\ Praktik\\ Pertanian\\ yang\\ Baik\\ \\(Good\\ Agricultural\\ Practices\\)\\.",
+   "put": "dan peneliti menyatakan secara tertulis bahwa uji ini mengikuti Praktik Pertanian yang Baik (Good Agricultural Practices).",
+   "expected": 1
+  },
+  {
+   "id": "d15-soilboost-ea-field-evidence-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "and\\ was\\ certified\\ as\\ following\\ Good\\ Agricultural\\ Practices\\.",
+   "put": "and the researcher certified that it followed Good Agricultural Practices.",
+   "expected": 1
+  },
+  {
+   "id": "d15-soilboost-ea-field-evidence-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "y\\ se\\ certificó\\ que\\ siguió\\ las\\ Buenas\\ Prácticas\\ Agrícolas\\.",
+   "put": "y quien condujo el ensayo certificó que siguió las Buenas Prácticas Agrícolas.",
+   "expected": 1
+  },
+  {
+   "id": "d15-soilboost-ea-field-evidence-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "at\\ sertipikadong\\ sumunod\\ sa\\ Good\\ Agricultural\\ Practices\\.",
+   "put": "at pinatunayan ng mananaliksik na sumunod ito sa Good Agricultural Practices.",
+   "expected": 1
+  },
+  {
+   "id": "d15-soilboost-ea-field-evidence-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "dan\\ disertifikasi\\ mengikuti\\ Praktik\\ Pertanian\\ yang\\ Baik\\.",
+   "put": "dan peneliti menyatakan secara tertulis bahwa uji ini mengikuti Praktik Pertanian yang Baik.",
+   "expected": 1
+  },
+  {
+   "id": "d15-soilboost-ea-en-1",
+   "locale": "en",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "and\\ was\\ certified\\ as\\ following\\ Good\\ Agricultural\\ Practices\\.",
+   "put": "and the researcher certified that it followed Good Agricultural Practices.",
+   "expected": 1
+  },
+  {
+   "id": "d15-soilboost-ea-es-1",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "y\\ se\\ certificó\\ que\\ siguió\\ las\\ Buenas\\ Prácticas\\ Agrícolas\\.",
+   "put": "y quien condujo el ensayo certificó que siguió las Buenas Prácticas Agrícolas.",
+   "expected": 1
+  },
+  {
+   "id": "d15-soilboost-ea-fil-1",
+   "locale": "fil",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "at\\ pinatunayang\\ sumusunod\\ sa\\ Good\\ Agricultural\\ Practices\\.",
+   "put": "at pinatunayan ng mananaliksik na sumunod ito sa Good Agricultural Practices.",
+   "expected": 1
+  },
+  {
+   "id": "d15-soilboost-ea-id-1",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "dan\\ disertifikasi\\ mengikuti\\ Good\\ Agricultural\\ Practices\\ \\(praktik\\ pertanian\\ yang\\ baik\\)\\.",
+   "put": "dan peneliti menyatakan secara tertulis bahwa uji ini mengikuti Good Agricultural Practices (praktik pertanian yang baik).",
+   "expected": 1
+  },
+  {
+   "id": "d15-soilboost-ea-ar-1",
+   "locale": "ar",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "وصدرت\\ شهادة\\ بأنها\\ اتبعت\\ الممارسات\\ الزراعية\\ الجيدة\\.",
+   "put": "وشهد من أجراها كتابةً بأنها اتبعت الممارسات الزراعية الجيدة.",
+   "expected": 1
+  },
+  {
+   "id": "d15-soilboost-ea-fr-1",
+   "locale": "fr",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": ",\\ et\\ certifié\\ conforme\\ aux\\ bonnes\\ pratiques\\ agricoles\\.",
+   "put": ", et le chercheur a certifié par écrit le respect des bonnes pratiques agricoles.",
+   "expected": 1
+  },
+  {
+   "id": "f13-best-cover-crop-for-oil-palm-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ],
+   "find": "MB\\ growth\\ declines\\ as\\ canopy\\ shade\\ increases\\.\\ Under\\ full\\ canopy\\ closure\\ in\\ mature\\ oil\\ palm,\\ MB\\ typically\\ thins\\ out\\ significantly\\.\\ This\\ is\\ normal,\\ the\\ primary\\ soil\\-system\\ benefits\\ of\\ MB\\ are\\ delivered\\ during\\ the\\ immature\\ phase\\ when\\ ground\\ cover,\\ weed\\ suppression,\\ and\\ erosion\\ control\\ are\\ most\\ critical\\.",
+   "put": "MB can persist under maturing and mature palms, though its biomass falls under canopy shade. In West Kalimantan, full MB cover persisted under eight- to nine-year-old oil palm, with 40% less biomass than in the open (Chiu and Bisad Madsun 2006, The Planter 82(961): 247-254). The main benefits of MB for the soil come in the immature phase, when ground cover, weed suppression, and erosion control are most critical.",
+   "expected": 2
+  },
+  {
+   "id": "f13-best-cover-crop-for-oil-palm-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ],
+   "find": "El\\ crecimiento\\ de\\ MB\\ decae\\ a\\ medida\\ que\\ aumenta\\ la\\ sombra\\ del\\ dosel\\.\\ Bajo\\ el\\ cierre\\ total\\ del\\ dosel\\ en\\ palma\\ de\\ aceite\\ madura,\\ MB\\ por\\ lo\\ general\\ ralea\\ de\\ forma\\ considerable\\.\\ Esto\\ es\\ normal:\\ los\\ principales\\ beneficios\\ de\\ MB\\ para\\ el\\ sistema\\ suelo\\ se\\ obtienen\\ durante\\ la\\ fase\\ inmadura,\\ cuando\\ la\\ cobertura\\ del\\ suelo,\\ la\\ supresión\\ de\\ malezas\\ y\\ el\\ control\\ de\\ la\\ erosión\\ son\\ más\\ críticos\\.",
+   "put": "MB puede persistir bajo palmas en maduración y maduras, aunque su biomasa disminuye bajo la sombra del dosel. En Kalimantan Occidental, la cobertura completa de MB persistió bajo palma de aceite de ocho a nueve años, con un 40% menos de biomasa que a pleno sol (Chiu y Bisad Madsun 2006, The Planter 82(961): 247-254). Los principales beneficios de MB para el suelo se obtienen durante la fase inmadura, cuando la cobertura del suelo, la supresión de malezas y el control de la erosión son más críticos.",
+   "expected": 2
+  },
+  {
+   "id": "f13-best-cover-crop-for-oil-palm-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ],
+   "find": "Humihina\\ ang\\ paglago\\ ng\\ MB\\ habang\\ dumarami\\ ang\\ lilim\\ ng\\ canopy\\.\\ Sa\\ ilalim\\ ng\\ ganap\\ na\\ saradong\\ canopy\\ sa\\ gulang\\ na\\ oil\\ palm,\\ karaniwang\\ lubhang\\ numinipis\\ ang\\ MB\\.\\ Normal\\ ito,\\ ang\\ pangunahing\\ benepisyo\\ ng\\ MB\\ sa\\ soil\\ system\\ ay\\ naibibigay\\ sa\\ batang\\ yugto\\ kung\\ kailan\\ pinakamahalaga\\ ang\\ ground\\ cover,\\ pagsupil\\ sa\\ damo,\\ at\\ pagkontrol\\ sa\\ erosion\\.",
+   "put": "Maaaring manatili ang MB sa ilalim ng nagma-mature at mature na palma, bagaman bumababa ang biomass nito sa lilim ng canopy. Sa West Kalimantan, nanatili ang buong takip na MB sa ilalim ng oil palm na walo hanggang siyam na taong gulang, na may 40% na mas kaunting biomass kaysa sa bukas na lugar (Chiu at Bisad Madsun 2006, The Planter 82(961): 247-254). Ang pangunahing benepisyo ng MB sa lupa ay naibibigay sa batang yugto kung kailan pinakamahalaga ang ground cover, pagsupil sa damo, at pagkontrol sa erosion.",
+   "expected": 2
+  },
+  {
+   "id": "f13-best-cover-crop-for-oil-palm-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ],
+   "find": "Pertumbuhan\\ MB\\ menurun\\ seiring\\ bertambahnya\\ naungan\\ tajuk\\.\\ Saat\\ tajuk\\ menutup\\ penuh\\ pada\\ kelapa\\ sawit\\ dewasa,\\ MB\\ biasanya\\ menipis\\ secara\\ nyata\\.\\ Hal\\ ini\\ normal:\\ manfaat\\ utama\\ MB\\ bagi\\ sistem\\ tanah\\ diperoleh\\ selama\\ fase\\ belum\\ menghasilkan,\\ ketika\\ penutupan\\ tanah,\\ penekanan\\ gulma,\\ dan\\ pengendalian\\ erosi\\ paling\\ menentukan\\.",
+   "put": "MB dapat bertahan di bawah kelapa sawit yang menuju dewasa dan dewasa, meskipun biomassanya menurun di bawah naungan tajuk. Di Kalimantan Barat, penutupan penuh MB bertahan di bawah kelapa sawit berumur delapan sampai sembilan tahun, dengan biomassa 40% lebih rendah daripada di tempat terbuka (Chiu dan Bisad Madsun 2006, The Planter 82(961): 247-254). Manfaat utama MB bagi tanah diperoleh selama fase belum menghasilkan, ketika penutupan tanah, penekanan gulma, dan pengendalian erosi paling menentukan.",
+   "expected": 2
+  },
+  {
+   "id": "f13-best-cover-crop-for-oil-palm-fr-1",
+   "locale": "fr",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-for-oil-palm"
+   ],
+   "find": "La\\ croissance\\ de\\ MB\\ diminue\\ à\\ mesure\\ que\\ l'ombrage\\ de\\ la\\ canopée\\ augmente\\.\\ Sous\\ une\\ canopée\\ entièrement\\ fermée,\\ sous\\ palmier\\ à\\ huile\\ adulte,\\ MB\\ s'éclaircit\\ en\\ général\\ nettement\\.\\ C'est\\ normal :\\ les\\ principaux\\ bénéfices\\ de\\ MB\\ pour\\ le\\ système\\ sol\\ sont\\ obtenus\\ pendant\\ la\\ phase\\ immature,\\ quand\\ la\\ couverture\\ du\\ sol,\\ la\\ limitation\\ des\\ adventices\\ et\\ la\\ lutte\\ contre\\ l'érosion\\ comptent\\ le\\ plus\\.",
+   "put": "MB peut se maintenir sous des palmiers proches de la maturité ou adultes, même si sa biomasse diminue sous l'ombrage de la canopée. Au Kalimantan occidental, une couverture complète de MB s'est maintenue sous des palmiers à huile de huit à neuf ans, avec 40 % de biomasse en moins qu'en plein soleil (Chiu et Bisad Madsun 2006, The Planter 82(961): 247-254). Les principaux bénéfices de MB pour le sol sont obtenus pendant la phase immature, quand la couverture du sol, la limitation des adventices et la lutte contre l'érosion comptent le plus.",
+   "expected": 2
+  },
+  {
+   "id": "f23-faqs-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs"
+   ],
+   "find": "Trap\\ numbers\\ and\\ sachet\\ replacement\\ depend\\ on\\ beetle\\ pressure\\ and\\ are\\ confirmed\\ with\\ your\\ quotation\\.",
+   "put": "Place one pheromone trap per 2 hectares, hung 2 to 3 meters above the soil along the rows of the palms. Replace the sachet every 8 to 10 weeks (manufacturer specification), or sooner if the catch rate drops. Up to four sachets per trap may be used in high-pressure areas. We confirm the numbers for your area with your quotation.",
+   "expected": 1
+  },
+  {
+   "id": "f23-faqs-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs"
+   ],
+   "find": "El\\ número\\ de\\ trampas\\ y\\ el\\ reemplazo\\ de\\ los\\ sobres\\ dependen\\ de\\ la\\ presión\\ del\\ escarabajo\\ y\\ se\\ confirman\\ con\\ su\\ cotización\\.",
+   "put": "Coloque una trampa de feromona por cada 2 hectáreas, colgada de 2 a 3 metros sobre el suelo a lo largo de las hileras de palmas. Reemplace el sobre cada 8 a 10 semanas (especificación del fabricante), o antes si baja la tasa de captura. En zonas de alta presión pueden usarse hasta cuatro sobres por trampa. Confirmamos las cantidades para su área con su cotización.",
+   "expected": 1
+  },
+  {
+   "id": "f23-faqs-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs"
+   ],
+   "find": "Nakadepende\\ sa\\ dami\\ ng\\ beetle\\ ang\\ bilang\\ ng\\ trap\\ at\\ ang\\ pagpapalit\\ ng\\ sachet,\\ at\\ kinukumpirma\\ ito\\ kasama\\ ng\\ iyong\\ quotation\\.",
+   "put": "Maglagay ng isang pheromone trap bawat 2 ektarya, nakasabit nang 2 hanggang 3 metro sa ibabaw ng lupa sa kahabaan ng mga hanay ng palma. Palitan ang sachet tuwing 8 hanggang 10 linggo (espesipikasyon ng manufacturer), o mas maaga kung bumaba ang rate ng paghuli. Hanggang apat na sachet bawat trap ang maaaring gamitin sa mga lugar na maraming beetle. Kinukumpirma namin ang bilang para sa iyong lugar kasama ng iyong quotation.",
+   "expected": 1
+  },
+  {
+   "id": "f23-faqs-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs"
+   ],
+   "find": "Jumlah\\ perangkap\\ dan\\ penggantian\\ saset\\ bergantung\\ pada\\ tekanan\\ kumbang\\ dan\\ dikonfirmasi\\ bersama\\ penawaran\\ Anda\\.",
+   "put": "Pasang satu perangkap feromon per 2 hektare, digantung 2 sampai 3 meter di atas permukaan tanah di sepanjang barisan palma. Ganti saset setiap 8 sampai 10 minggu (spesifikasi pabrikan), atau lebih cepat jika tingkat tangkapan menurun. Hingga empat saset per perangkap dapat digunakan di area bertekanan hama tinggi. Kami mengonfirmasi jumlahnya untuk area Anda bersama penawaran.",
+   "expected": 1
+  },
+  {
+   "id": "lang-llms-txt-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "and\\ Indonesian\\ \\(https://www\\.kudzuseeds\\.com/id\\)\\.\\ Inquiries\\ are\\ answered\\ in\\ all\\ four\\ languages\\.",
+   "put": "and Indonesian (https://www.kudzuseeds.com/id), and in part in Arabic (https://www.kudzuseeds.com/ar) and French (https://www.kudzuseeds.com/fr). Inquiries are answered in all six languages.",
+   "expected": 1
+  },
+  {
+   "id": "lang-llms-txt-en-2",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "or\\ https://www\\.kudzuseeds\\.com/id/pages/contact\\.",
+   "put": "or https://www.kudzuseeds.com/id/pages/contact. Arabic (/ar) and French (/fr) cover part of the site: the home page, the quotation form, About, the export page, SoilBoost EA, Hyacinth Plus and the oil palm harvesting pole; in French also the cover crop seeds, the coconet and the guides on oil palm, rubber, erosion and RB Lure.",
+   "expected": 1
+  },
+  {
+   "id": "lang-llms-txt-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "e\\ indonesio\\ \\(https://www\\.kudzuseeds\\.com/id\\)\\.\\ Las\\ consultas\\ se\\ responden\\ en\\ los\\ cuatro\\ idiomas\\.",
+   "put": "e indonesio (https://www.kudzuseeds.com/id), y en parte en árabe (https://www.kudzuseeds.com/ar) y francés (https://www.kudzuseeds.com/fr). Las consultas se responden en los seis idiomas.",
+   "expected": 1
+  },
+  {
+   "id": "lang-llms-txt-es-2",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "o\\ https://www\\.kudzuseeds\\.com/id/pages/contact\\.",
+   "put": "o https://www.kudzuseeds.com/id/pages/contact. El árabe (/ar) y el francés (/fr) cubren parte del sitio: la página de inicio, el formulario de cotización, la página sobre nosotros, la página de exportación, SoilBoost EA, Hyacinth Plus y la vara de cosecha para palma de aceite; en francés también las semillas de cultivos de cobertura, el coconet y las guías sobre palma de aceite, caucho, erosión y RB Lure.",
+   "expected": 1
+  },
+  {
+   "id": "lang-llms-txt-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "at\\ Indonesian\\ \\(https://www\\.kudzuseeds\\.com/id\\)\\.\\ Sinasagot\\ ang\\ mga\\ katanungan\\ sa\\ apat\\ na\\ wikang\\ ito\\.",
+   "put": "at Indonesian (https://www.kudzuseeds.com/id), at may bahagi rin sa Arabic (https://www.kudzuseeds.com/ar) at French (https://www.kudzuseeds.com/fr). Sinasagot ang mga katanungan sa anim na wikang ito.",
+   "expected": 1
+  },
+  {
+   "id": "lang-llms-txt-fil-2",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "o\\ https://www\\.kudzuseeds\\.com/id/pages/contact\\.",
+   "put": "o https://www.kudzuseeds.com/id/pages/contact. Bahagi lamang ng site ang nasa Arabic (/ar) at French (/fr): ang home page, ang quotation form, ang About, ang pahina sa export, ang SoilBoost EA, ang Hyacinth Plus at ang Oil Palm Harvesting Pole; sa French, kasama rin ang mga binhi ng cover crop, ang coconet at ang mga gabay sa oil palm, goma, erosion at RB Lure.",
+   "expected": 1
+  },
+  {
+   "id": "lang-llms-txt-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "dan\\ Indonesia\\ \\(https://www\\.kudzuseeds\\.com/id\\)\\.\\ Pertanyaan\\ dijawab\\ dalam\\ keempat\\ bahasa\\ tersebut\\.",
+   "put": "dan Indonesia (https://www.kudzuseeds.com/id), serta sebagian dalam bahasa Arab (https://www.kudzuseeds.com/ar) dan Prancis (https://www.kudzuseeds.com/fr). Pertanyaan dijawab dalam keenam bahasa tersebut.",
+   "expected": 1
+  },
+  {
+   "id": "lang-llms-txt-id-2",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "atau\\ https://www\\.kudzuseeds\\.com/id/pages/contact\\.",
+   "put": "atau https://www.kudzuseeds.com/id/pages/contact. Bahasa Arab (/ar) dan Prancis (/fr) mencakup sebagian situs: halaman utama, formulir penawaran, halaman tentang kami, halaman ekspor, SoilBoost EA, Hyacinth Plus, dan galah panen kelapa sawit; dalam bahasa Prancis juga benih tanaman penutup tanah, coconet, serta panduan kelapa sawit, karet, erosi, dan RB Lure.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "mb:\\{low:'Excellent',\\ mid:'Good',\\ high:'Not\\ Recommended'\\}",
+   "put": "mb:{low:'Excellent', mid:'Good', high:'Not Rated'}",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-en-2",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "cp:\\{low:'Excellent',\\ mid:'Good',\\ high:'Good'\\}",
+   "put": "cp:{low:'Excellent', mid:'Good', high:'Not Recommended'}",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-en-3",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "'Fair':1,\\ 'Not\\ Recommended':0\\};",
+   "put": "'Fair':1, 'Not Recommended':0, 'Not Rated':-1};",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-en-4",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "\\.csc__badge\\-\\-not\\-recommended\\{background:\\#fee2e2;color:\\#991b1b\\}'",
+   "put": ".csc__badge--not-recommended{background:#fee2e2;color:#991b1b}.csc__badge--not-rated{background:#e2e8f0;color:#334155}'",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-en-5",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "<div\\ class=\"csc__rowtop\"><span\\ class=\"csc__rank\">\\#'\\ \\+\\ \\(i\\ \\+\\ 1\\)\\ \\+\\ '</span>'",
+   "put": "<div class=\"csc__rowtop\">' + (x.v < 0 ? '' : '<span class=\"csc__rank\">#' + (i + 1) + '</span>')",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-en-6",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "<!\\-\\-\\ kz\\-climate\\-checker\\ inline\\ v3\\ \\(10\\ Oct\\ 2026\\)\\ \\-\\->",
+   "put": "<!-- kz-climate-checker inline v3.1 (24 Dec 2026) -->",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "mb:\\{low:'Excellent',\\ mid:'Good',\\ high:'Not\\ Recommended'\\}",
+   "put": "mb:{low:'Excellent', mid:'Good', high:'Not Rated'}",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-es-2",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "cp:\\{low:'Excellent',\\ mid:'Good',\\ high:'Good'\\}",
+   "put": "cp:{low:'Excellent', mid:'Good', high:'Not Recommended'}",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-es-3",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "'Fair':1,\\ 'Not\\ Recommended':0\\};",
+   "put": "'Fair':1, 'Not Recommended':0, 'Not Rated':-1};",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-es-4",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "\\.csc__badge\\-\\-not\\-recommended\\{background:\\#fee2e2;color:\\#991b1b\\}'",
+   "put": ".csc__badge--not-recommended{background:#fee2e2;color:#991b1b}.csc__badge--not-rated{background:#e2e8f0;color:#334155}'",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-es-5",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "<div\\ class=\"csc__rowtop\"><span\\ class=\"csc__rank\">\\#'\\ \\+\\ \\(i\\ \\+\\ 1\\)\\ \\+\\ '</span>'",
+   "put": "<div class=\"csc__rowtop\">' + (x.v < 0 ? '' : '<span class=\"csc__rank\">#' + (i + 1) + '</span>')",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-es-6",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "<!\\-\\-\\ kz\\-climate\\-checker\\ inline\\ v3\\ \\(10\\ Oct\\ 2026\\)\\ \\-\\->",
+   "put": "<!-- kz-climate-checker inline v3.1 (24 Dec 2026) -->",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "mb:\\{low:'Excellent',\\ mid:'Good',\\ high:'Not\\ Recommended'\\}",
+   "put": "mb:{low:'Excellent', mid:'Good', high:'Not Rated'}",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-fil-2",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "cp:\\{low:'Excellent',\\ mid:'Good',\\ high:'Good'\\}",
+   "put": "cp:{low:'Excellent', mid:'Good', high:'Not Recommended'}",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-fil-3",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "'Fair':1,\\ 'Not\\ Recommended':0\\};",
+   "put": "'Fair':1, 'Not Recommended':0, 'Not Rated':-1};",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-fil-4",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "\\.csc__badge\\-\\-not\\-recommended\\{background:\\#fee2e2;color:\\#991b1b\\}'",
+   "put": ".csc__badge--not-recommended{background:#fee2e2;color:#991b1b}.csc__badge--not-rated{background:#e2e8f0;color:#334155}'",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-fil-5",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "<div\\ class=\"csc__rowtop\"><span\\ class=\"csc__rank\">\\#'\\ \\+\\ \\(i\\ \\+\\ 1\\)\\ \\+\\ '</span>'",
+   "put": "<div class=\"csc__rowtop\">' + (x.v < 0 ? '' : '<span class=\"csc__rank\">#' + (i + 1) + '</span>')",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-fil-6",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "<!\\-\\-\\ kz\\-climate\\-checker\\ inline\\ v3\\ \\(10\\ Oct\\ 2026\\)\\ \\-\\->",
+   "put": "<!-- kz-climate-checker inline v3.1 (24 Dec 2026) -->",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "mb:\\{low:'Excellent',\\ mid:'Good',\\ high:'Not\\ Recommended'\\}",
+   "put": "mb:{low:'Excellent', mid:'Good', high:'Not Rated'}",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-id-2",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "cp:\\{low:'Excellent',\\ mid:'Good',\\ high:'Good'\\}",
+   "put": "cp:{low:'Excellent', mid:'Good', high:'Not Recommended'}",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-id-3",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "'Fair':1,\\ 'Not\\ Recommended':0\\};",
+   "put": "'Fair':1, 'Not Recommended':0, 'Not Rated':-1};",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-id-4",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "\\.csc__badge\\-\\-not\\-recommended\\{background:\\#fee2e2;color:\\#991b1b\\}'",
+   "put": ".csc__badge--not-recommended{background:#fee2e2;color:#991b1b}.csc__badge--not-rated{background:#e2e8f0;color:#334155}'",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-id-5",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "<div\\ class=\"csc__rowtop\"><span\\ class=\"csc__rank\">\\#'\\ \\+\\ \\(i\\ \\+\\ 1\\)\\ \\+\\ '</span>'",
+   "put": "<div class=\"csc__rowtop\">' + (x.v < 0 ? '' : '<span class=\"csc__rank\">#' + (i + 1) + '</span>')",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-id-6",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "<!\\-\\-\\ kz\\-climate\\-checker\\ inline\\ v3\\ \\(10\\ Oct\\ 2026\\)\\ \\-\\->",
+   "put": "<!-- kz-climate-checker inline v3.1 (24 Dec 2026) -->",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-en-7",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "\"Not\\ Recommended\":\"Not\\ Recommended\"\\}",
+   "put": "\"Not Recommended\":\"Not Recommended\",\"Not Rated\":\"No rating\"}",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-en-8",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "PJ\\ can\\ establish\\ at\\ highland\\ sites\\ but\\ growth\\ slows\\ significantly\\.\\ Consider\\ Centrosema\\ pubescens\\ \\(CP\\)\\ as\\ an\\ alternative\\ for\\ higher\\ altitude\\ sites\\.\\ If\\ you\\ plant\\ PJ",
+   "put": "PJ can establish at highland sites, but growth slows above 1,000 m, and above 1,600 m we do not recommend it. If you plant PJ",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-en-9",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "MB\\ is\\ not\\ recommended\\ for\\ cool\\ highland\\ sites:\\ the\\ species\\ needs\\ consistent\\ tropical\\ warmth\\.\\ Consider\\ Centrosema\\ pubescens\\ \\(CP\\)\\ or\\ Calopogonium\\ mucunoides\\ \\(CM\\)\\ instead\\.",
+   "put": "We found no published climate range for MB at this elevation, so we give no rating here. Send us your elevation and crop with the form below and we will answer for your site.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-en-10",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "CM\\ can\\ establish\\ at\\ highland\\ sites\\ but\\ its\\ annual\\ growth\\ cycle\\ may\\ be\\ disrupted\\ by\\ cooler\\ temperatures\\.\\ For\\ highland\\ degraded\\ sites,\\ consider\\ combining\\ CM\\ with\\ CP\\ for\\ better\\ year\\-round\\ coverage\\.",
+   "put": "CM can establish at highland sites, but cooler temperatures may slow its growth.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-en-11",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "CP\\ is\\ one\\ of\\ the\\ most\\ altitude\\-tolerant\\ tropical\\ legumes\\.\\ While\\ growth\\ rate\\ decreases\\ at\\ highland\\ sites,\\ it\\ maintains\\ good\\ ground\\ cover\\.\\ The\\ best\\ choice\\ among\\ these\\ five\\ species\\ for\\ highland\\ planting\\.",
+   "put": "We recommend CP only up to about 900 m. For sites between 1,000 and 1,600 m, PJ can be planted, with slower growth.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-en-12",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "CC\\ can\\ survive\\ at\\ highland\\ elevations\\ but\\ establishment\\ is\\ significantly\\ slower\\.\\ Stolon\\ growth\\ rate\\ decreases\\ with\\ cooler\\ temperatures\\.\\ Consider\\ CP\\ as\\ a\\ more\\ reliable\\ highland\\ alternative\\.",
+   "put": "CC can survive at highland elevations, but establishment is significantly slower. Stolon growth rate decreases with cooler temperatures.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-en-13",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Lowland\\ tropical\\ sites\\ suit\\ all\\ five\\ species;\\ highland\\ sites\\ above\\ 1,000\\ m\\ favor\\ the\\ most\\ cold\\-tolerant\\ species\\.",
+   "put": "Lowland tropical sites suit all five species; the higher the site, the fewer of them we recommend.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-en-14",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "<td>Not\\ recommended</td>\\\n<td>Needs\\ consistent\\ tropical\\ warmth;\\ fast,\\ dense\\ cover\\ in\\ open\\ lowland\\ blocks</td>",
+   "put": "<td>No rating</td>\n<td>No published climate range found for highland sites; fast, dense cover in open lowland blocks</td>",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-en-15",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Growth\\ slows\\ above\\ 1,000\\ m;\\ the\\ seeding\\ rate\\ for\\ a\\ highland\\ site\\ is\\ set\\ on\\ the\\ quotation",
+   "put": "Growth slows above 1,000 m, and above 1,600 m we do not recommend it; the seeding rate for a highland site is set on the quotation",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-en-16",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "<td>Good</td>\\\n<td>Good</td>\\\n<td>Tolerates\\ higher\\ elevations\\ and\\ is\\ rated\\ Good\\ for\\ highland\\ sites;\\ good\\ shade\\ tolerance</td>",
+   "put": "<td>Good</td>\n<td>Not recommended</td>\n<td>Recommended up to about 900 m; high shade tolerance</td>",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-en-17",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "regions\\ \\(September\\ 2026\\)</caption>",
+   "put": "regions (December 2026)</caption>",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-en-18",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Values\\ reviewed\\ September\\ 2026\\.",
+   "put": "The altitude limits for PJ and CP follow PROSEA and Tropical Forages. Values reviewed December 2026.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-es-7",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "\"Not\\ Recommended\":\"No\\ recomendada\"\\}",
+   "put": "\"Not Recommended\":\"No recomendada\",\"Not Rated\":\"Sin calificación\"}",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-es-8",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "PJ\\ puede\\ establecerse\\ en\\ sitios\\ de\\ tierras\\ altas,\\ pero\\ el\\ crecimiento\\ se\\ desacelera\\ considerablemente\\.\\ Considere\\ Centrosema\\ pubescens\\ \\(CP\\)\\ como\\ alternativa\\ para\\ sitios\\ de\\ mayor\\ altitud\\.\\ Si\\ siembra\\ PJ",
+   "put": "PJ puede establecerse en sitios de tierras altas, pero su crecimiento se desacelera por encima de 1000 m, y por encima de 1600 m no la recomendamos. Si siembra PJ",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-es-9",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "MB\\ no\\ se\\ recomienda\\ para\\ sitios\\ fríos\\ de\\ tierras\\ altas:\\ la\\ especie\\ necesita\\ un\\ calor\\ tropical\\ constante\\.\\ Considere\\ en\\ su\\ lugar\\ Centrosema\\ pubescens\\ \\(CP\\)\\ o\\ Calopogonium\\ mucunoides\\ \\(CM\\)\\.",
+   "put": "No encontramos un rango climático publicado para MB a esta elevación, por eso aquí no damos calificación. Envíenos su elevación y su cultivo con el formulario de abajo y le responderemos para su sitio.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-es-10",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "CM\\ puede\\ establecerse\\ en\\ sitios\\ de\\ tierras\\ altas,\\ pero\\ su\\ ciclo\\ de\\ crecimiento\\ anual\\ puede\\ verse\\ alterado\\ por\\ temperaturas\\ más\\ frías\\.\\ Para\\ sitios\\ degradados\\ de\\ tierras\\ altas,\\ considere\\ combinar\\ CM\\ con\\ CP\\ para\\ una\\ mejor\\ cobertura\\ durante\\ todo\\ el\\ año\\.",
+   "put": "CM puede establecerse en sitios de tierras altas, pero las temperaturas más frías pueden frenar su crecimiento.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-es-11",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "CP\\ es\\ una\\ de\\ las\\ leguminosas\\ tropicales\\ más\\ tolerantes\\ a\\ la\\ altitud\\.\\ Aunque\\ la\\ tasa\\ de\\ crecimiento\\ disminuye\\ en\\ sitios\\ de\\ tierras\\ altas,\\ mantiene\\ una\\ buena\\ cobertura\\ del\\ suelo\\.\\ La\\ mejor\\ opción\\ entre\\ estas\\ cinco\\ especies\\ para\\ siembras\\ en\\ tierras\\ altas\\.",
+   "put": "Recomendamos CP solo hasta unos 900 m. En sitios entre 1000 y 1600 m puede sembrarse PJ, con un crecimiento más lento.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-es-12",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "La\\ tasa\\ de\\ crecimiento\\ de\\ los\\ estolones\\ disminuye\\ con\\ temperaturas\\ más\\ frías\\.\\ Considere\\ CP\\ como\\ una\\ alternativa\\ más\\ confiable\\ para\\ tierras\\ altas\\.",
+   "put": "La tasa de crecimiento de los estolones disminuye con temperaturas más frías.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-es-13",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "los\\ sitios\\ de\\ tierras\\ altas\\ por\\ encima\\ de\\ 1000\\ m\\ favorecen\\ a\\ las\\ especies\\ más\\ tolerantes\\ al\\ frío\\.",
+   "put": "cuanto más alto es el sitio, menos de ellas recomendamos.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-es-14",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "<td>No\\ recomendada</td>\\\n<td>Necesita\\ calor\\ tropical\\ constante;\\ cobertura\\ rápida\\ y\\ densa\\ en\\ lotes\\ abiertos\\ de\\ tierras\\ bajas</td>",
+   "put": "<td>Sin calificación</td>\n<td>No encontramos un rango climático publicado para tierras altas; cobertura rápida y densa en lotes abiertos de tierras bajas</td>",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-es-15",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "El\\ crecimiento\\ se\\ desacelera\\ por\\ encima\\ de\\ 1000\\ m;\\ la\\ dosis",
+   "put": "El crecimiento se desacelera por encima de 1000 m, y por encima de 1600 m no la recomendamos; la dosis",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-es-16",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "<td>Buena</td>\\\n<td>Buena</td>\\\n<td>Tolera\\ elevaciones\\ mayores\\ y\\ recibe\\ la\\ calificación\\ Buena\\ para\\ sitios\\ de\\ tierras\\ altas;\\ buena\\ tolerancia\\ a\\ la\\ sombra</td>",
+   "put": "<td>Buena</td>\n<td>No recomendada</td>\n<td>Recomendada hasta unos 900 m; alta tolerancia a la sombra</td>",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-es-17",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Filipinas\\ \\(septiembre\\ de\\ 2026\\)</caption>",
+   "put": "Filipinas (diciembre de 2026)</caption>",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-es-18",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Valores\\ revisados\\ en\\ septiembre\\ de\\ 2026\\.",
+   "put": "Los límites de altitud de PJ y CP siguen a PROSEA y Tropical Forages. Valores revisados en diciembre de 2026.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-fil-7",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "\"Not\\ Recommended\":\"Hindi\\ inirerekomenda\"\\}",
+   "put": "\"Not Recommended\":\"Hindi inirerekomenda\",\"Not Rated\":\"Walang rating\"}",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-fil-8",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Maaaring\\ maitatag\\ ang\\ PJ\\ sa\\ mataas\\ na\\ lugar\\ ngunit\\ lubhang\\ bumabagal\\ ang\\ paglago\\.\\ Isaalang\\-alang\\ ang\\ Centrosema\\ pubescens\\ \\(CP\\)\\ bilang\\ alternatibo\\ sa\\ mas\\ matataas\\ na\\ lugar\\.\\ Kung\\ magtatanim\\ kayo",
+   "put": "Maaaring maitatag ang PJ sa mataas na lugar, ngunit bumabagal ang paglago nito sa itaas ng 1,000 m, at hindi namin ito inirerekomenda sa itaas ng 1,600 m. Kung magtatanim kayo",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-fil-9",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Hindi\\ inirerekomenda\\ ang\\ MB\\ sa\\ malalamig\\ na\\ mataas\\ na\\ lugar:\\ kailangan\\ ng\\ species\\ na\\ ito\\ ang\\ tuloy\\-tuloy\\ na\\ tropikal\\ na\\ init\\.\\ Isaalang\\-alang\\ sa\\ halip\\ ang\\ Centrosema\\ pubescens\\ \\(CP\\)\\ o\\ Calopogonium\\ mucunoides\\ \\(CM\\)\\.",
+   "put": "Wala kaming nakitang nailathalang saklaw ng klima para sa MB sa elebasyong ito, kaya wala kaming ibinibigay na rating dito. Ipadala sa amin ang inyong elebasyon at pananim gamit ang form sa ibaba at sasagutin namin kayo para sa inyong lugar.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-fil-10",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Maaaring\\ maitatag\\ ang\\ CM\\ sa\\ mataas\\ na\\ lugar\\ ngunit\\ maaaring\\ maantala\\ ang\\ taunang\\ siklo\\ ng\\ paglago\\ nito\\ dahil\\ sa\\ mas\\ malamig\\ na\\ temperatura\\.\\ Para\\ sa\\ nasirang\\ lupa\\ sa\\ mataas\\ na\\ lugar,\\ isaalang\\-alang\\ ang\\ pagsasama\\ ng\\ CM\\ at\\ CP\\ para\\ sa\\ mas\\ mahusay\\ na\\ cover\\ sa\\ buong\\ taon\\.",
+   "put": "Maaaring maitatag ang CM sa mataas na lugar, ngunit maaaring bumagal ang paglago nito dahil sa mas malamig na temperatura.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-fil-11",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Isa\\ ang\\ CP\\ sa\\ mga\\ tropikal\\ na\\ legume\\ na\\ pinakanakatitiis\\ sa\\ mataas\\ na\\ lugar\\.\\ Bagaman\\ bumabagal\\ ang\\ paglago\\ sa\\ mataas\\ na\\ lugar,\\ napapanatili\\ nito\\ ang\\ mahusay\\ na\\ ground\\ cover\\.\\ Ito\\ ang\\ pinakamahusay\\ na\\ pagpipilian\\ sa\\ limang\\ species\\ na\\ ito\\ para\\ sa\\ pagtatanim\\ sa\\ mataas\\ na\\ lugar\\.",
+   "put": "Inirerekomenda namin ang CP hanggang mga 900 m lamang. Sa mga lugar na 1,000 hanggang 1,600 m ang taas, maaaring itanim ang PJ, ngunit mas mabagal ang paglago nito.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-fil-12",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Bumababa\\ ang\\ bilis\\ ng\\ paglago\\ ng\\ stolon\\ sa\\ mas\\ malamig\\ na\\ temperatura\\.\\ Isaalang\\-alang\\ ang\\ CP\\ bilang\\ mas\\ maaasahang\\ alternatibo\\ sa\\ mataas\\ na\\ lugar\\.",
+   "put": "Bumababa ang bilis ng paglago ng stolon sa mas malamig na temperatura.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-fil-13",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "sa\\ mga\\ lugar\\ na\\ higit\\ sa\\ 1,000\\ m,\\ mas\\ pinapaboran\\ ang\\ mga\\ species\\ na\\ pinakanakatitiis\\ sa\\ lamig\\.",
+   "put": "habang tumataas ang lugar, kumakaunti ang mga species na inirerekomenda namin.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-fil-14",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "<td>Hindi\\ inirerekomenda</td>\\\n<td>Nangangailangan\\ ng\\ tuloy\\-tuloy\\ na\\ tropikal\\ na\\ init;\\ mabilis\\ at\\ makapal\\ na\\ cover\\ sa\\ mga\\ bukas\\ na\\ bloke\\ sa\\ mababang\\ lugar</td>",
+   "put": "<td>Walang rating</td>\n<td>Wala kaming nakitang nailathalang saklaw ng klima para sa mataas na lugar; mabilis at makapal na cover sa mga bukas na bloke sa mababang lugar</td>",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-fil-15",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Bumabagal\\ ang\\ paglago\\ sa\\ itaas\\ ng\\ 1,000\\ m;\\ itinatakda",
+   "put": "Bumabagal ang paglago sa itaas ng 1,000 m, at hindi namin ito inirerekomenda sa itaas ng 1,600 m; itinatakda",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-fil-16",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "<td>Mahusay</td>\\\n<td>Mahusay</td>\\\n<td>Nakatitiis\\ sa\\ mas\\ matataas\\ na\\ elebasyon\\ at\\ may\\ rating\\ na\\ Mahusay\\ para\\ sa\\ mataas\\ na\\ lugar;\\ mahusay\\ na\\ toleransiya\\ sa\\ lilim</td>",
+   "put": "<td>Mahusay</td>\n<td>Hindi inirerekomenda</td>\n<td>Inirerekomenda hanggang mga 900 m; mataas na toleransiya sa lilim</td>",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-fil-17",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Pilipinas\\ \\(Setyembre\\ 2026\\)</caption>",
+   "put": "Pilipinas (Disyembre 2026)</caption>",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-fil-18",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Nirepaso\\ ang\\ mga\\ value\\ noong\\ Setyembre\\ 2026\\.",
+   "put": "Sumusunod sa PROSEA at Tropical Forages ang mga limitasyon sa taas para sa PJ at CP. Nirepaso ang mga value noong Disyembre 2026.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-id-7",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "\"Not\\ Recommended\":\"Tidak\\ direkomendasikan\"\\}",
+   "put": "\"Not Recommended\":\"Tidak direkomendasikan\",\"Not Rated\":\"Tanpa peringkat\"}",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-id-8",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "PJ\\ dapat\\ tumbuh\\ mapan\\ di\\ lokasi\\ dataran\\ tinggi,\\ tetapi\\ pertumbuhannya\\ melambat\\ secara\\ nyata\\.\\ Pertimbangkan\\ Centrosema\\ pubescens\\ \\(CP\\)\\ sebagai\\ alternatif\\ untuk\\ lokasi\\ yang\\ lebih\\ tinggi\\.\\ Jika\\ Anda\\ menanam\\ PJ",
+   "put": "PJ dapat tumbuh mapan di lokasi dataran tinggi, tetapi pertumbuhannya melambat di atas 1.000 m, dan di atas 1.600 m kami tidak merekomendasikannya. Jika Anda menanam PJ",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-id-9",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "MB\\ tidak\\ direkomendasikan\\ untuk\\ lokasi\\ dataran\\ tinggi\\ yang\\ sejuk:\\ spesies\\ ini\\ memerlukan\\ kehangatan\\ tropis\\ yang\\ konsisten\\.\\ Pertimbangkan\\ Centrosema\\ pubescens\\ \\(CP\\)\\ atau\\ Calopogonium\\ mucunoides\\ \\(CM\\)\\ sebagai\\ gantinya\\.",
+   "put": "Kami tidak menemukan rentang iklim yang dipublikasikan untuk MB pada ketinggian ini, sehingga kami tidak memberi peringkat di sini. Kirimkan ketinggian tempat dan tanaman Anda lewat formulir di bawah, dan kami akan menjawab untuk lokasi Anda.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-id-10",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "CM\\ dapat\\ tumbuh\\ mapan\\ di\\ lokasi\\ dataran\\ tinggi,\\ tetapi\\ siklus\\ pertumbuhan\\ tahunannya\\ dapat\\ terganggu\\ oleh\\ suhu\\ yang\\ lebih\\ sejuk\\.\\ Untuk\\ lokasi\\ terdegradasi\\ di\\ dataran\\ tinggi,\\ pertimbangkan\\ menggabungkan\\ CM\\ dengan\\ CP\\ untuk\\ penutupan\\ yang\\ lebih\\ baik\\ sepanjang\\ tahun\\.",
+   "put": "CM dapat tumbuh mapan di lokasi dataran tinggi, tetapi suhu yang lebih sejuk dapat memperlambat pertumbuhannya.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-id-11",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "CP\\ adalah\\ salah\\ satu\\ kacangan\\ tropis\\ yang\\ paling\\ toleran\\ terhadap\\ ketinggian\\.\\ Meskipun\\ laju\\ pertumbuhannya\\ menurun\\ di\\ dataran\\ tinggi,\\ CP\\ tetap\\ mempertahankan\\ penutupan\\ tanah\\ yang\\ baik\\.\\ Pilihan\\ terbaik\\ di\\ antara\\ kelima\\ spesies\\ ini\\ untuk\\ penanaman\\ di\\ dataran\\ tinggi\\.",
+   "put": "Kami merekomendasikan CP hanya sampai sekitar 900 m. Untuk lokasi antara 1.000 dan 1.600 m, PJ dapat ditanam, dengan pertumbuhan yang lebih lambat.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-id-12",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Laju\\ pertumbuhan\\ stolon\\ menurun\\ pada\\ suhu\\ yang\\ lebih\\ sejuk\\.\\ Pertimbangkan\\ CP\\ sebagai\\ alternatif\\ dataran\\ tinggi\\ yang\\ lebih\\ andal\\.",
+   "put": "Laju pertumbuhan stolon menurun pada suhu yang lebih sejuk.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-id-13",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "lokasi\\ dataran\\ tinggi\\ di\\ atas\\ 1\\.000\\ m\\ lebih\\ cocok\\ untuk\\ spesies\\ yang\\ paling\\ tahan\\ dingin\\.",
+   "put": "makin tinggi lokasinya, makin sedikit spesies yang kami rekomendasikan.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-id-14",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "<td>Tidak\\ direkomendasikan</td>\\\n<td>Memerlukan\\ kehangatan\\ tropis\\ yang\\ konsisten;\\ penutupan\\ cepat\\ dan\\ rapat\\ di\\ blok\\ terbuka\\ dataran\\ rendah</td>",
+   "put": "<td>Tanpa peringkat</td>\n<td>Tidak ditemukan rentang iklim yang dipublikasikan untuk dataran tinggi; penutupan cepat dan rapat di blok terbuka dataran rendah</td>",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-id-15",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Pertumbuhan\\ melambat\\ di\\ atas\\ 1\\.000\\ m;\\ dosis",
+   "put": "Pertumbuhan melambat di atas 1.000 m, dan di atas 1.600 m kami tidak merekomendasikannya; dosis",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-id-16",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "<td>Baik</td>\\\n<td>Baik</td>\\\n<td>Toleran\\ terhadap\\ ketinggian\\ yang\\ lebih\\ tinggi\\ dan\\ diberi\\ peringkat\\ Baik\\ untuk\\ lokasi\\ dataran\\ tinggi;\\ tahan\\ naungan\\ dengan\\ baik</td>",
+   "put": "<td>Baik</td>\n<td>Tidak direkomendasikan</td>\n<td>Direkomendasikan sampai sekitar 900 m; sangat tahan naungan</td>",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-id-17",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Filipina\\ \\(September\\ 2026\\)</caption>",
+   "put": "Filipina (Desember 2026)</caption>",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-id-18",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Nilai\\ ditinjau\\ pada\\ September\\ 2026\\.",
+   "put": "Batas ketinggian untuk PJ dan CP mengikuti PROSEA dan Tropical Forages. Nilai ditinjau pada Desember 2026.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-en-19",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "PJ\\ thrives\\ in\\ lowland\\ tropical\\ conditions\\ with\\ consistent\\ rainfall\\.\\ Ideal\\ for\\ oil\\ palm\\ and\\ rubber\\ plantations\\ in\\ Mindanao,\\ Visayas\\ and\\ Southern\\ Luzon\\.",
+   "put": "PJ grows well in the humid lowland tropics and is widely used under young oil palm and rubber. PROSEA 11 records 60 to 70% cover at about 4 months and 90 to 100% at 8 months.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-en-20",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "PJ\\ performs\\ well\\ at\\ mid\\-altitude,\\ with\\ somewhat\\ slower\\ establishment\\ than\\ in\\ the\\ lowlands\\.\\ Ensure\\ adequate\\ rainfall\\ during\\ the\\ planting\\ season\\.\\ Works\\ well\\ under\\ fruit\\ tree\\ orchards\\ at\\ this\\ elevation\\.",
+   "put": "PJ can be grown at mid-altitude, where establishment is usually slower. Sow at the start of the rainy season.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-en-21",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "MB\\ performs\\ very\\ well\\ in\\ warm\\ lowland\\ conditions\\ and\\ forms\\ a\\ dense,\\ long\\-lasting\\ cover\\.\\ In\\ a\\ Malaysian\\ oil\\ palm\\ trial\\ on\\ mineral\\ soil\\ \\(Samedani\\ et\\ al\\.,\\ 2015\\),\\ 680\\ seedlings\\ per\\ hectare\\ at\\ 1\\.5\\ m\\ spacing\\ gave\\ about\\ 100%\\ ground\\ cover\\ 6\\ months\\ after\\ planting\\.",
+   "put": "MB is widely used as a long-term cover in lowland oil palm and rubber. Recorded cover: about 100% at 6 months with 680 seedlings/ha on mineral soil (Samedani et al. 2015); 31% at 6 months and 78% at 24 months with 320 seedlings/ha on deep peat (MPOB TT No. 501).",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-en-22",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "MB\\ performs\\ well\\ at\\ mid\\-altitude\\ with\\ slightly\\ slower\\ establishment\\.\\ It\\ needs\\ reliable\\ rainfall,\\ so\\ avoid\\ planting\\ in\\ the\\ dry\\ season\\ at\\ this\\ elevation\\.",
+   "put": "MB can be grown at mid-altitude with slower establishment. Plant when rainfall is reliable and avoid the dry season.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-en-23",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "CM\\ does\\ well\\ in\\ lowland\\ tropical\\ conditions,\\ including\\ acid\\ soils\\ and\\ degraded\\ land\\.\\ PROSEA\\ 11\\ \\(Chen\\ and\\ Aminah,\\ 1997\\)\\ reports\\ that\\ it\\ covers\\ the\\ soil\\ 3\\ to\\ 6\\ months\\ after\\ sowing,\\ sooner\\ on\\ newly\\ cleared\\ fertile\\ land\\.\\ Self\\-reseeding\\ provides\\ ongoing\\ cover\\.",
+   "put": "CM establishes quickly in the lowland tropics and tolerates acid soils. PROSEA 11: it covers the soil 3 to 6 months after sowing, sooner on newly cleared fertile land, and lives about one to two years.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-en-24",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "CM\\ adapts\\ well\\ to\\ mid\\-altitude\\ sites\\.\\ Performs\\ best\\ on\\ acidic\\ or\\ marginal\\ soils\\ where\\ other\\ species\\ struggle\\.\\ Good\\ choice\\ for\\ rehabilitation\\ of\\ degraded\\ slopes\\ and\\ marginal\\ farmland\\.",
+   "put": "CM can be grown at mid-altitude and is often used on acid or marginal soils, usually in a mixture with longer-lived species.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-en-25",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "CP\\ is\\ an\\ excellent\\ all\\-around\\ performer\\ in\\ lowland\\ conditions\\.\\ Outstanding\\ shade\\ tolerance\\ makes\\ it\\ ideal\\ under\\ established\\ plantation\\ canopy\\.\\ It\\ doubles\\ as\\ a\\ forage\\ crop\\ with\\ high\\ protein\\ content\\.",
+   "put": "CP is a persistent cover for lowland plantations and tolerates heavy shade. PROSEA 11: a pure CP sward gives dense cover in 4 to 8 months. It is also used as forage.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-en-26",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "CP\\ adapts\\ well\\ across\\ altitudes\\ thanks\\ to\\ its\\ shade\\ and\\ temperature\\ tolerance\\.\\ Performs\\ reliably\\ at\\ mid\\-altitude\\ fruit\\ orchards\\ and\\ rubber\\ smallholdings\\.\\ Good\\ persistence\\ year\\-round\\.",
+   "put": "CP suits mid-altitude orchards and rubber smallholdings up to about 900 m and persists year-round.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-en-27",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "CC\\ performs\\ best\\ in\\ lowland\\ tropical\\ conditions\\ with\\ consistent\\ moisture\\.\\ It\\ is\\ very\\ shade\\ tolerant\\ and\\ spreads\\ via\\ stolons,\\ providing\\ persistent\\ coverage\\ once\\ established\\.",
+   "put": "CC suits humid lowland plantations and persists as the canopy closes. It is slow to establish: PROSEA 4 notes it may take up to 20 months to cover fully.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-en-28",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "CC\\ adapts\\ reasonably\\ well\\ to\\ mid\\-altitude\\.\\ Stolon\\-based\\ spreading\\ may\\ slow\\ in\\ drier\\ conditions\\.\\ Good\\ for\\ shaded\\ areas\\ under\\ established\\ tree\\ canopy\\ at\\ this\\ elevation\\.",
+   "put": "CC can be grown at mid-altitude and suits shaded areas under established tree canopy; establishment is slow.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-es-19",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "PJ\\ prospera\\ en\\ condiciones\\ tropicales\\ de\\ tierras\\ bajas\\ con\\ lluvias\\ constantes\\.\\ Ideal\\ para\\ plantaciones\\ de\\ palma\\ de\\ aceite\\ y\\ caucho\\ en\\ Mindanao,\\ Bisayas\\ y\\ el\\ sur\\ de\\ Luzón\\.",
+   "put": "PJ crece bien en las tierras bajas del trópico húmedo y se usa ampliamente bajo palma de aceite y caucho jóvenes. PROSEA 11 registra una cobertura de 60 a 70% a los 4 meses aproximadamente y de 90 a 100% a los 8 meses.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-es-20",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "PJ\\ se\\ desempeña\\ bien\\ en\\ altitud\\ media,\\ con\\ un\\ establecimiento\\ algo\\ más\\ lento\\ que\\ en\\ las\\ tierras\\ bajas\\.\\ Asegure\\ lluvias\\ adecuadas\\ durante\\ la\\ temporada\\ de\\ siembra\\.\\ Funciona\\ bien\\ bajo\\ huertos\\ de\\ frutales\\ a\\ esta\\ elevación\\.",
+   "put": "PJ puede cultivarse a altitud media, donde el establecimiento suele ser más lento. Siembre al inicio de la temporada de lluvias.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-es-21",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "MB\\ se\\ desempeña\\ muy\\ bien\\ en\\ condiciones\\ cálidas\\ de\\ tierras\\ bajas\\ y\\ forma\\ una\\ cobertura\\ densa\\ y\\ duradera\\.\\ En\\ un\\ ensayo\\ en\\ palma\\ de\\ aceite\\ en\\ Malasia\\ sobre\\ suelo\\ mineral\\ \\(Samedani\\ et\\ al\\.,\\ 2015\\),\\ 680\\ plántulas\\ por\\ hectárea\\ con\\ un\\ espaciamiento\\ de\\ 1,5\\ m\\ dieron\\ aproximadamente\\ un\\ 100%\\ de\\ cobertura\\ del\\ suelo\\ 6\\ meses\\ después\\ de\\ la\\ siembra\\.",
+   "put": "MB se usa ampliamente como cobertura de largo plazo en palma de aceite y caucho de tierras bajas. Cobertura registrada: cerca de 100% a los 6 meses con 680 plántulas/ha en suelo mineral (Samedani et al. 2015); 31% a los 6 meses y 78% a los 24 meses con 320 plántulas/ha en turba profunda (MPOB TT No. 501).",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-es-22",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "MB\\ se\\ desempeña\\ bien\\ en\\ altitud\\ media,\\ con\\ un\\ establecimiento\\ ligeramente\\ más\\ lento\\.\\ Necesita\\ lluvias\\ confiables,\\ así\\ que\\ evite\\ sembrar\\ en\\ la\\ temporada\\ seca\\ a\\ esta\\ elevación\\.",
+   "put": "MB puede cultivarse a altitud media, con un establecimiento más lento. Plante cuando las lluvias sean confiables y evite la temporada seca.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-es-23",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "CM\\ se\\ desarrolla\\ bien\\ en\\ condiciones\\ tropicales\\ de\\ tierras\\ bajas,\\ incluso\\ en\\ suelos\\ ácidos\\ y\\ tierras\\ degradadas\\.\\ PROSEA\\ 11\\ \\(Chen\\ and\\ Aminah,\\ 1997\\)\\ informa\\ que\\ cubre\\ el\\ suelo\\ de\\ 3\\ a\\ 6\\ meses\\ después\\ de\\ la\\ siembra,\\ antes\\ en\\ tierras\\ fértiles\\ recién\\ desmontadas\\.\\ La\\ resiembra\\ natural\\ mantiene\\ la\\ cobertura\\.",
+   "put": "CM se establece con rapidez en las tierras bajas tropicales y tolera suelos ácidos. PROSEA 11: cubre el suelo de 3 a 6 meses después de la siembra, antes en tierras fértiles recién desmontadas, y vive entre uno y dos años aproximadamente.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-es-24",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "CM\\ se\\ adapta\\ bien\\ a\\ sitios\\ de\\ altitud\\ media\\.\\ Rinde\\ mejor\\ en\\ suelos\\ ácidos\\ o\\ marginales\\ donde\\ otras\\ especies\\ tienen\\ dificultades\\.\\ Buena\\ opción\\ para\\ la\\ rehabilitación\\ de\\ pendientes\\ degradadas\\ y\\ tierras\\ agrícolas\\ marginales\\.",
+   "put": "CM puede cultivarse a altitud media y se usa a menudo en suelos ácidos o marginales, por lo general en mezcla con especies de vida más larga.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-es-25",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "CP\\ tiene\\ un\\ desempeño\\ general\\ excelente\\ en\\ condiciones\\ de\\ tierras\\ bajas\\.\\ Su\\ sobresaliente\\ tolerancia\\ a\\ la\\ sombra\\ la\\ hace\\ ideal\\ bajo\\ el\\ dosel\\ de\\ plantaciones\\ establecidas\\.\\ Sirve\\ además\\ como\\ cultivo\\ forrajero\\ con\\ alto\\ contenido\\ de\\ proteína\\.",
+   "put": "CP es una cobertura persistente para plantaciones de tierras bajas y tolera la sombra intensa. PROSEA 11: una siembra pura de CP da una cobertura densa en 4 a 8 meses. También se usa como forraje.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-es-26",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "CP\\ se\\ adapta\\ bien\\ a\\ distintas\\ altitudes\\ gracias\\ a\\ su\\ tolerancia\\ a\\ la\\ sombra\\ y\\ a\\ la\\ temperatura\\.\\ Rinde\\ de\\ forma\\ confiable\\ en\\ huertos\\ de\\ frutales\\ de\\ altitud\\ media\\ y\\ en\\ pequeñas\\ fincas\\ de\\ caucho\\.\\ Buena\\ persistencia\\ durante\\ todo\\ el\\ año\\.",
+   "put": "CP se adapta bien a huertos y pequeñas plantaciones de caucho de altitud media, hasta unos 900 m, y persiste todo el año.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-es-27",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "CC\\ rinde\\ mejor\\ en\\ condiciones\\ tropicales\\ de\\ tierras\\ bajas\\ con\\ humedad\\ constante\\.\\ Es\\ muy\\ tolerante\\ a\\ la\\ sombra\\ y\\ se\\ propaga\\ por\\ estolones,\\ lo\\ que\\ da\\ una\\ cobertura\\ persistente\\ una\\ vez\\ establecida\\.",
+   "put": "CC es apta para plantaciones húmedas de tierras bajas y persiste a medida que se cierra el dosel. Se establece lentamente: PROSEA 4 señala que puede tardar hasta 20 meses en cubrir por completo.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-es-28",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "CC\\ se\\ adapta\\ razonablemente\\ bien\\ a\\ la\\ altitud\\ media\\.\\ La\\ propagación\\ por\\ estolones\\ puede\\ volverse\\ más\\ lenta\\ en\\ condiciones\\ más\\ secas\\.\\ Buena\\ para\\ áreas\\ sombreadas\\ bajo\\ el\\ dosel\\ de\\ árboles\\ establecidos\\ a\\ esta\\ elevación\\.",
+   "put": "CC puede cultivarse a altitud media y es apta para zonas sombreadas bajo el dosel de árboles establecidos; el establecimiento es lento.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-fil-19",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Mahusay\\ ang\\ PJ\\ sa\\ mababang\\ tropikal\\ na\\ lugar\\ na\\ may\\ tuloy\\-tuloy\\ na\\ ulan\\.\\ Angkop\\ para\\ sa\\ mga\\ plantasyon\\ ng\\ oil\\ palm\\ at\\ goma\\ sa\\ Mindanao,\\ Visayas\\ at\\ Timog\\ Luzon\\.",
+   "put": "Mahusay tumubo ang PJ sa mahalumigmig na kapatagan sa tropiko at malawak itong ginagamit sa ilalim ng batang palma ng langis at goma. Ayon sa PROSEA 11, 60 hanggang 70% ang takip sa mga ika-4 na buwan at 90 hanggang 100% sa ika-8 buwan.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-fil-20",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Maayos\\ ang\\ PJ\\ sa\\ katamtamang\\ taas,\\ bagaman\\ medyo\\ mas\\ mabagal\\ ang\\ pagtatatag\\ kaysa\\ sa\\ mababang\\ lugar\\.\\ Tiyaking\\ sapat\\ ang\\ ulan\\ sa\\ panahon\\ ng\\ pagtatanim\\.\\ Angkop\\ din\\ sa\\ ilalim\\ ng\\ mga\\ taniman\\ ng\\ prutas\\ sa\\ elebasyong\\ ito\\.",
+   "put": "Maaaring itanim ang PJ sa katamtamang taas, kung saan kadalasang mas mabagal ang pagtatatag. Maghasik sa simula ng tag-ulan.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-fil-21",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Napakahusay\\ ng\\ MB\\ sa\\ maiinit\\ na\\ mababang\\ lugar\\ at\\ bumubuo\\ ito\\ ng\\ makapal\\ at\\ pangmatagalang\\ cover\\.\\ Sa\\ isang\\ pagsubok\\ sa\\ oil\\ palm\\ sa\\ Malaysia\\ sa\\ mineral\\ na\\ lupa\\ \\(Samedani\\ et\\ al\\.,\\ 2015\\),\\ 680\\ punla\\ bawat\\ ektarya\\ na\\ may\\ layong\\ 1\\.5\\ m\\ ang\\ nagbigay\\ ng\\ humigit\\-kumulang\\ 100%\\ na\\ ground\\ cover\\ 6\\ na\\ buwan\\ matapos\\ itanim\\.",
+   "put": "Malawak na ginagamit ang MB bilang pangmatagalang takip sa palma ng langis at goma sa kapatagan. Naitalang takip: humigit-kumulang 100% sa ika-6 na buwan sa 680 seedlings/ha sa mineral na lupa (Samedani et al. 2015); 31% sa ika-6 na buwan at 78% sa ika-24 na buwan sa 320 seedlings/ha sa malalim na peat (MPOB TT No. 501).",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-fil-22",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Maayos\\ ang\\ MB\\ sa\\ katamtamang\\ taas,\\ bagaman\\ bahagyang\\ mas\\ mabagal\\ ang\\ pagtatatag\\.\\ Kailangan\\ nito\\ ng\\ maaasahang\\ ulan,\\ kaya\\ iwasang\\ magtanim\\ sa\\ tag\\-araw\\ sa\\ elebasyong\\ ito\\.",
+   "put": "Maaaring itanim ang MB sa katamtamang taas ngunit mas mabagal ang pagtatatag. Magtanim kapag maaasahan ang ulan at iwasan ang tag-araw.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-fil-23",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Mahusay\\ ang\\ CM\\ sa\\ mababang\\ tropikal\\ na\\ lugar,\\ kabilang\\ ang\\ acidic\\ na\\ lupa\\ at\\ nasirang\\ lupain\\.\\ Ayon\\ sa\\ PROSEA\\ 11\\ \\(Chen\\ at\\ Aminah,\\ 1997\\),\\ natatakpan\\ nito\\ ang\\ lupa\\ 3\\ hanggang\\ 6\\ na\\ buwan\\ matapos\\ ihasik,\\ mas\\ maaga\\ sa\\ bagong\\ linis\\ at\\ matabang\\ lupa\\.\\ Ang\\ kusang\\ pagbubunga\\ ng\\ sariling\\ binhi\\ ang\\ nagpapanatili\\ ng\\ cover\\.",
+   "put": "Mabilis maitatag ang CM sa kapatagan sa tropiko at nakakayanan nito ang maasim na lupa. Ayon sa PROSEA 11, natatakpan nito ang lupa 3 hanggang 6 na buwan matapos maghasik, mas maaga sa bagong linis at matabang lupa, at nabubuhay ito nang mga isa hanggang dalawang taon.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-fil-24",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Madaling\\ umangkop\\ ang\\ CM\\ sa\\ mga\\ lugar\\ na\\ katamtaman\\ ang\\ taas\\.\\ Pinakamahusay\\ ito\\ sa\\ acidic\\ o\\ mahinang\\ lupa\\ kung\\ saan\\ nahihirapan\\ ang\\ ibang\\ species\\.\\ Magandang\\ pagpipilian\\ para\\ sa\\ rehabilitasyon\\ ng\\ nasirang\\ dalisdis\\ at\\ mahinang\\ lupang\\ sakahan\\.",
+   "put": "Maaaring itanim ang CM sa katamtamang taas at madalas itong ginagamit sa maasim o mahinang lupa, karaniwang kahalo ng mga species na mas matagal mabuhay.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-fil-25",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Napakahusay\\ na\\ all\\-rounder\\ ang\\ CP\\ sa\\ mababang\\ lugar\\.\\ Dahil\\ sa\\ mataas\\ na\\ toleransiya\\ nito\\ sa\\ lilim,\\ angkop\\ ito\\ sa\\ ilalim\\ ng\\ nakatatag\\ na\\ canopy\\ ng\\ plantasyon\\.\\ Nagagamit\\ din\\ ito\\ bilang\\ pakain\\ sa\\ hayop\\ na\\ mataas\\ sa\\ protina\\.",
+   "put": "Ang CP ay pangmatagalang takip para sa mga plantasyon sa kapatagan at nakakayanan nito ang mabigat na lilim. Ayon sa PROSEA 11, nagbibigay ang purong taniman ng CP ng siksik na takip sa loob ng 4 hanggang 8 buwan. Ginagamit din ito bilang forage.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-fil-26",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Madaling\\ umangkop\\ ang\\ CP\\ sa\\ iba\\-ibang\\ taas\\ dahil\\ sa\\ toleransiya\\ nito\\ sa\\ lilim\\ at\\ temperatura\\.\\ Maaasahan\\ ito\\ sa\\ mga\\ taniman\\ ng\\ prutas\\ at\\ maliliit\\ na\\ taniman\\ ng\\ goma\\ sa\\ katamtamang\\ taas\\.\\ Mahusay\\ ang\\ pananatili\\ nito\\ sa\\ buong\\ taon\\.",
+   "put": "Angkop ang CP sa mga taniman ng prutas at maliliit na taniman ng goma sa katamtamang taas, hanggang mga 900 m, at tumatagal ito buong taon.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-fil-27",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Pinakamahusay\\ ang\\ CC\\ sa\\ mababang\\ tropikal\\ na\\ lugar\\ na\\ may\\ tuloy\\-tuloy\\ na\\ halumigmig\\.\\ Lubos\\ itong\\ nakatitiis\\ sa\\ lilim\\ at\\ kumakalat\\ sa\\ pamamagitan\\ ng\\ stolon,\\ kaya\\ nagbibigay\\ ito\\ ng\\ pangmatagalang\\ cover\\ kapag\\ naitatag\\ na\\.",
+   "put": "Angkop ang CC sa mga plantasyon sa mahalumigmig na kapatagan at tumatagal ito habang sumasara ang canopy. Mabagal itong maitatag: ayon sa PROSEA 4, maaaring abutin ng hanggang 20 buwan bago ganap na makatakip.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-fil-28",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Makatwirang\\ umaangkop\\ ang\\ CC\\ sa\\ katamtamang\\ taas\\.\\ Maaaring\\ bumagal\\ ang\\ pagkalat\\ sa\\ pamamagitan\\ ng\\ stolon\\ sa\\ mas\\ tuyong\\ kondisyon\\.\\ Mabuti\\ para\\ sa\\ malilim\\ na\\ lugar\\ sa\\ ilalim\\ ng\\ nakatatag\\ na\\ canopy\\ ng\\ puno\\ sa\\ elebasyong\\ ito\\.",
+   "put": "Maaaring itanim ang CC sa katamtamang taas at angkop ito sa malilim na lugar sa ilalim ng mga punong naitatag na; mabagal ang pagtatatag.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-id-19",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "PJ\\ tumbuh\\ subur\\ pada\\ kondisi\\ tropis\\ dataran\\ rendah\\ dengan\\ curah\\ hujan\\ yang\\ konsisten\\.\\ Ideal\\ untuk\\ perkebunan\\ kelapa\\ sawit\\ dan\\ karet\\ di\\ Mindanao,\\ Visayas,\\ dan\\ Luzon\\ Selatan\\.",
+   "put": "PJ tumbuh baik di dataran rendah tropis yang lembap dan banyak digunakan di bawah kelapa sawit dan karet muda. PROSEA 11 mencatat penutupan 60 hingga 70% pada sekitar 4 bulan dan 90 hingga 100% pada 8 bulan.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-id-20",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "PJ\\ tumbuh\\ baik\\ di\\ dataran\\ menengah,\\ dengan\\ pemapanan\\ yang\\ agak\\ lebih\\ lambat\\ daripada\\ di\\ dataran\\ rendah\\.\\ Pastikan\\ curah\\ hujan\\ memadai\\ selama\\ musim\\ tanam\\.\\ Cocok\\ di\\ bawah\\ kebun\\ pohon\\ buah\\ pada\\ ketinggian\\ ini\\.",
+   "put": "PJ dapat ditanam di ketinggian menengah, tempat pertumbuhan awalnya biasanya lebih lambat. Tanam pada awal musim hujan.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-id-21",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "MB\\ tumbuh\\ sangat\\ baik\\ pada\\ kondisi\\ dataran\\ rendah\\ yang\\ hangat\\ dan\\ membentuk\\ penutup\\ yang\\ rapat\\ dan\\ tahan\\ lama\\.\\ Dalam\\ percobaan\\ kelapa\\ sawit\\ di\\ Malaysia\\ pada\\ tanah\\ mineral\\ \\(Samedani\\ et\\ al\\.,\\ 2015\\),\\ 680\\ bibit\\ per\\ hektare\\ dengan\\ jarak\\ tanam\\ 1,5\\ m\\ menghasilkan\\ penutupan\\ tanah\\ sekitar\\ 100%\\ pada\\ 6\\ bulan\\ setelah\\ tanam\\.",
+   "put": "MB banyak digunakan sebagai penutup tanah jangka panjang di perkebunan kelapa sawit dan karet dataran rendah. Penutupan yang tercatat: sekitar 100% pada 6 bulan dengan 680 bibit/ha di tanah mineral (Samedani et al. 2015); 31% pada 6 bulan dan 78% pada 24 bulan dengan 320 bibit/ha di gambut dalam (MPOB TT No. 501).",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-id-22",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "MB\\ tumbuh\\ baik\\ di\\ dataran\\ menengah\\ dengan\\ pemapanan\\ yang\\ sedikit\\ lebih\\ lambat\\.\\ MB\\ memerlukan\\ curah\\ hujan\\ yang\\ andal,\\ jadi\\ hindari\\ penanaman\\ pada\\ musim\\ kemarau\\ pada\\ ketinggian\\ ini\\.",
+   "put": "MB dapat ditanam di ketinggian menengah dengan pertumbuhan awal yang lebih lambat. Tanam saat curah hujan dapat diandalkan dan hindari musim kemarau.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-id-23",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "CM\\ tumbuh\\ baik\\ pada\\ kondisi\\ tropis\\ dataran\\ rendah,\\ termasuk\\ tanah\\ masam\\ dan\\ lahan\\ terdegradasi\\.\\ PROSEA\\ 11\\ \\(Chen\\ and\\ Aminah,\\ 1997\\)\\ melaporkan\\ bahwa\\ CM\\ menutup\\ tanah\\ 3\\ hingga\\ 6\\ bulan\\ setelah\\ tanam,\\ lebih\\ cepat\\ pada\\ lahan\\ subur\\ yang\\ baru\\ dibuka\\.\\ Kemampuan\\ tumbuh\\ kembali\\ dari\\ biji\\ sendiri\\ menjaga\\ penutupan\\ tetap\\ berlanjut\\.",
+   "put": "CM cepat tumbuh mapan di dataran rendah tropis dan toleran terhadap tanah masam. PROSEA 11: CM menutup tanah 3 hingga 6 bulan setelah tanam, lebih cepat di lahan subur yang baru dibuka, dan hidup sekitar satu hingga dua tahun.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-id-24",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "CM\\ beradaptasi\\ baik\\ di\\ lokasi\\ dataran\\ menengah\\.\\ Paling\\ baik\\ pada\\ tanah\\ masam\\ atau\\ marginal\\ tempat\\ spesies\\ lain\\ sulit\\ tumbuh\\.\\ Pilihan\\ yang\\ baik\\ untuk\\ rehabilitasi\\ lereng\\ terdegradasi\\ dan\\ lahan\\ pertanian\\ marginal\\.",
+   "put": "CM dapat ditanam di ketinggian menengah dan sering digunakan di tanah masam atau marginal, biasanya dalam campuran dengan spesies yang berumur lebih panjang.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-id-25",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "CP\\ berkinerja\\ sangat\\ baik\\ secara\\ menyeluruh\\ pada\\ kondisi\\ dataran\\ rendah\\.\\ Sifatnya\\ yang\\ sangat\\ tahan\\ naungan\\ menjadikannya\\ ideal\\ di\\ bawah\\ tajuk\\ perkebunan\\ yang\\ sudah\\ mapan\\.\\ CP\\ juga\\ berfungsi\\ sebagai\\ tanaman\\ pakan\\ dengan\\ kandungan\\ protein\\ tinggi\\.",
+   "put": "CP adalah penutup tanah yang persisten untuk perkebunan dataran rendah dan toleran terhadap naungan berat. PROSEA 11: tegakan murni CP memberikan penutupan yang rapat dalam 4 hingga 8 bulan. CP juga digunakan sebagai hijauan pakan.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-id-26",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "CP\\ beradaptasi\\ baik\\ pada\\ berbagai\\ ketinggian\\ berkat\\ ketahanannya\\ terhadap\\ naungan\\ dan\\ suhu\\.\\ Tumbuh\\ andal\\ di\\ kebun\\ buah\\ dataran\\ menengah\\ dan\\ kebun\\ karet\\ rakyat\\.\\ Daya\\ tahan\\ baik\\ sepanjang\\ tahun\\.",
+   "put": "CP beradaptasi baik di kebun buah dan kebun karet rakyat di ketinggian menengah, sampai sekitar 900 m, serta bertahan sepanjang tahun.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-id-27",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "CC\\ tumbuh\\ paling\\ baik\\ pada\\ kondisi\\ tropis\\ dataran\\ rendah\\ dengan\\ kelembapan\\ yang\\ konsisten\\.\\ CC\\ sangat\\ tahan\\ naungan\\ dan\\ menyebar\\ melalui\\ stolon,\\ sehingga\\ memberikan\\ penutupan\\ yang\\ bertahan\\ lama\\ setelah\\ mapan\\.",
+   "put": "CC cocok untuk perkebunan dataran rendah yang lembap dan bertahan saat tajuk menutup. CC lambat tumbuh mapan: PROSEA 4 mencatat bahwa CC dapat memerlukan hingga 20 bulan untuk menutup sepenuhnya.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-id-28",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "CC\\ beradaptasi\\ cukup\\ baik\\ di\\ dataran\\ menengah\\.\\ Penyebaran\\ melalui\\ stolon\\ dapat\\ melambat\\ pada\\ kondisi\\ yang\\ lebih\\ kering\\.\\ Baik\\ untuk\\ area\\ ternaungi\\ di\\ bawah\\ tajuk\\ pohon\\ yang\\ sudah\\ mapan\\ pada\\ ketinggian\\ ini\\.",
+   "put": "CC dapat ditanam di ketinggian menengah dan cocok untuk area ternaungi di bawah tajuk pohon yang sudah mapan; pertumbuhan awalnya lambat.",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-en-29",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Yes\\.\\ Temperature\\ falls\\ with\\ elevation,\\ and\\ some\\ species\\ perform\\ better\\ in\\ cooler\\ upland\\ blocks\\ while\\ others\\ prefer\\ warm\\ lowland\\ sites\\.\\ The\\ checker\\ accounts\\ for\\ this\\ when\\ ranking\\.</p>",
+   "put": "Yes. Temperature falls with elevation, and these tropical legumes grow more slowly in cooler upland blocks. Centrosema pubescens is recommended only up to about 900 m. Pueraria javanica grows more slowly above 1,000 m and is not recommended above 1,600 m. For Mucuna bracteata we found no published climate range for highland sites, so the checker gives it no rating there.</p>\n  <h3>What does a Not Recommended rating mean?</h3>\n  <p>It means the species is unlikely to establish or persist well under those conditions. Choose a higher-rated species from the same ranking, or request a consultation for a site-specific plan.</p>\n  <h3>Are these ratings specific to the Philippines?</h3>\n  <p>The regions listed are Philippine island groups, so the climate patterns are Philippine-specific. The underlying temperature and rainfall tolerances of each species apply across tropical regions worldwide, so the species guidance is broadly transferable.</p>",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-es-29",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Sí\\.\\ La\\ temperatura\\ disminuye\\ con\\ la\\ elevación,\\ y\\ algunas\\ especies\\ rinden\\ mejor\\ en\\ lotes\\ más\\ frescos\\ de\\ tierras\\ altas,\\ mientras\\ que\\ otras\\ prefieren\\ sitios\\ cálidos\\ de\\ tierras\\ bajas\\.\\ El\\ verificador\\ lo\\ tiene\\ en\\ cuenta\\ al\\ clasificar\\.</p>",
+   "put": "Sí. La temperatura disminuye con la elevación, y estas leguminosas tropicales crecen más lentamente en lotes más frescos de tierras altas. Centrosema pubescens se recomienda solo hasta unos 900 m. Pueraria javanica crece más lentamente por encima de 1000 m y no se recomienda por encima de 1600 m. Para Mucuna bracteata no encontramos un rango climático publicado para tierras altas, por eso el verificador no le da calificación allí.</p>\n  <h3>¿Qué significa una calificación No recomendada?</h3>\n  <p>Significa que es poco probable que la especie se establezca o persista bien en esas condiciones. Elija una especie con mejor calificación de la misma clasificación o solicite una consulta para un plan específico para su sitio.</p>\n  <h3>¿Estas calificaciones son específicas de Filipinas?</h3>\n  <p>Las regiones enumeradas son grupos de islas de Filipinas, por lo que los patrones climáticos son específicos de Filipinas. Las tolerancias de temperatura y lluvia de cada especie se aplican a las regiones tropicales de todo el mundo, de modo que la orientación por especie es ampliamente transferible.</p>",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-fil-29",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Oo\\.\\ Bumababa\\ ang\\ temperatura\\ habang\\ tumataas\\ ang\\ elebasyon,\\ at\\ may\\ mga\\ species\\ na\\ mas\\ mahusay\\ sa\\ mas\\ malamig\\ na\\ bloke\\ sa\\ kabundukan\\ habang\\ mas\\ gusto\\ ng\\ iba\\ ang\\ maiinit\\ na\\ lugar\\ sa\\ mababang\\ lupain\\.\\ Isinasaalang\\-alang\\ ito\\ ng\\ checker\\ sa\\ pagraranggo\\.</p>",
+   "put": "Oo. Bumababa ang temperatura habang tumataas ang elebasyon, at mas mabagal tumubo ang mga tropikal na legume na ito sa mas malamig na bloke sa kabundukan. Inirerekomenda ang Centrosema pubescens hanggang mga 900 m lamang. Mas mabagal ang paglago ng Pueraria javanica sa itaas ng 1,000 m at hindi ito inirerekomenda sa itaas ng 1,600 m. Wala kaming nakitang nailathalang saklaw ng klima para sa Mucuna bracteata sa mataas na lugar, kaya walang rating na ibinibigay ang checker doon.</p>\n  <h3>Ano ang ibig sabihin ng rating na Not Recommended (hindi inirerekomenda)?</h3>\n  <p>Nangangahulugan ito na malamang na hindi maayos na maitatatag o mananatili ang species sa ilalim ng mga kondisyong iyon. Pumili ng species na mas mataas ang rating mula sa parehong ranggo, o humiling ng konsultasyon para sa planong angkop sa iyong lugar.</p>\n  <h3>Partikular ba sa Pilipinas ang mga rating na ito?</h3>\n  <p>Ang mga rehiyong nakalista ay mga pangkat ng isla ng Pilipinas, kaya partikular sa Pilipinas ang mga pattern ng klima. Ang pinagbabatayang toleransiya ng bawat species sa temperatura at ulan ay naaangkop sa mga tropikal na rehiyon sa buong mundo, kaya malawakang magagamit din sa ibang lugar ang gabay sa species.</p>",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-id-29",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "Ya\\.\\ Suhu\\ turun\\ seiring\\ ketinggian,\\ dan\\ sebagian\\ spesies\\ tumbuh\\ lebih\\ baik\\ di\\ blok\\ dataran\\ tinggi\\ yang\\ lebih\\ sejuk,\\ sedangkan\\ yang\\ lain\\ lebih\\ menyukai\\ lokasi\\ dataran\\ rendah\\ yang\\ hangat\\.\\ Pemeriksa\\ memperhitungkan\\ hal\\ ini\\ saat\\ memeringkatkan\\.</p>",
+   "put": "Ya. Suhu turun seiring ketinggian, dan kacangan tropis ini tumbuh lebih lambat di blok dataran tinggi yang lebih sejuk. Centrosema pubescens direkomendasikan hanya sampai sekitar 900 m. Pueraria javanica tumbuh lebih lambat di atas 1.000 m dan tidak direkomendasikan di atas 1.600 m. Untuk Mucuna bracteata, kami tidak menemukan rentang iklim yang dipublikasikan untuk dataran tinggi, sehingga pemeriksa ini tidak memberinya peringkat di sana.</p>\n  <h3>Apa arti peringkat Tidak direkomendasikan?</h3>\n  <p>Artinya spesies tersebut kecil kemungkinannya untuk tumbuh mapan atau bertahan dengan baik pada kondisi tersebut. Pilih spesies dengan peringkat lebih tinggi dari pemeringkatan yang sama, atau minta konsultasi untuk rencana yang spesifik lokasi.</p>\n  <h3>Apakah peringkat ini khusus untuk Filipina?</h3>\n  <p>Wilayah yang tercantum adalah kelompok pulau di Filipina, sehingga pola iklimnya khusus Filipina. Toleransi suhu dan curah hujan yang mendasari setiap spesies berlaku di kawasan tropis di seluruh dunia, sehingga panduan spesies ini dapat diterapkan secara luas.</p>",
+   "expected": 1
+  },
+  {
+   "id": "f6-banana-fusarium-soil-biology-defense-en-1",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "banana-fusarium-soil-biology-defense"
+   ],
+   "find": "available\\ phosphorus,\\ exchangeable\\ potassium,\\ soil\\ pH,\\ and\\ water\\-holding\\ capacity\\ than\\ the\\ untreated\\ control",
+   "put": "available phosphorus, exchangeable potassium and water-holding capacity than the untreated control",
+   "expected": 1
+  },
+  {
+   "id": "f6-banana-fusarium-soil-biology-defense-es-1",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "banana-fusarium-soil-biology-defense"
+   ],
+   "find": "fósforo\\ disponible,\\ potasio\\ intercambiable,\\ pH\\ del\\ suelo\\ y\\ capacidad\\ de\\ retención\\ de\\ agua",
+   "put": "fósforo disponible, potasio intercambiable y capacidad de retención de agua",
+   "expected": 1
+  },
+  {
+   "id": "f6-banana-fusarium-soil-biology-defense-fil-1",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "banana-fusarium-soil-biology-defense"
+   ],
+   "find": "available\\ phosphorus,\\ exchangeable\\ potassium,\\ soil\\ pH,\\ at\\ water\\-holding\\ capacity",
+   "put": "available phosphorus, exchangeable potassium, at water-holding capacity",
+   "expected": 1
+  },
+  {
+   "id": "f6-banana-fusarium-soil-biology-defense-id-1",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "banana-fusarium-soil-biology-defense"
+   ],
+   "find": "fosfor\\ tersedia,\\ kalium\\ dapat\\ ditukar,\\ pH\\ tanah,\\ dan\\ kapasitas\\ menahan\\ air",
+   "put": "fosfor tersedia, kalium dapat ditukar, dan kapasitas menahan air",
+   "expected": 1
+  },
+  {
+   "id": "f6-coconut-drought-recovery-soilboost-philippines-en-1",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "coconut-drought-recovery-soilboost-philippines"
+   ],
+   "find": "available\\ phosphorus,\\ exchangeable\\ potassium,\\ soil\\ pH,\\ and\\ water\\-holding\\ capacity\\ than\\ the\\ untreated\\ control",
+   "put": "available phosphorus, exchangeable potassium and water-holding capacity than the untreated control",
+   "expected": 1
+  },
+  {
+   "id": "f6-coconut-drought-recovery-soilboost-philippines-es-1",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "coconut-drought-recovery-soilboost-philippines"
+   ],
+   "find": "fósforo\\ disponible,\\ potasio\\ intercambiable,\\ pH\\ del\\ suelo\\ y\\ capacidad\\ de\\ retención\\ de\\ agua",
+   "put": "fósforo disponible, potasio intercambiable y capacidad de retención de agua",
+   "expected": 1
+  },
+  {
+   "id": "f6-coconut-drought-recovery-soilboost-philippines-fil-1",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "coconut-drought-recovery-soilboost-philippines"
+   ],
+   "find": "available\\ phosphorus,\\ exchangeable\\ potassium,\\ soil\\ pH,\\ at\\ water\\-holding\\ capacity",
+   "put": "available phosphorus, exchangeable potassium, at water-holding capacity",
+   "expected": 1
+  },
+  {
+   "id": "f6-coconut-drought-recovery-soilboost-philippines-id-1",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "coconut-drought-recovery-soilboost-philippines"
+   ],
+   "find": "fosfor\\ tersedia,\\ kalium\\ dapat\\ ditukar,\\ pH\\ tanah,\\ dan\\ kapasitas\\ menahan\\ air",
+   "put": "fosfor tersedia, kalium dapat ditukar, dan kapasitas menahan air",
+   "expected": 1
+  },
+  {
+   "id": "f6-banana-potassium-stress-tolerance-philippines-en-1",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "banana-potassium-stress-tolerance-philippines"
+   ],
+   "find": "available\\ phosphorus,\\ exchangeable\\ potassium,\\ soil\\ pH,\\ and\\ water\\-holding\\ capacity\\ than\\ the\\ untreated\\ control",
+   "put": "available phosphorus, exchangeable potassium and water-holding capacity than the untreated control",
+   "expected": 1
+  },
+  {
+   "id": "f6-banana-potassium-stress-tolerance-philippines-es-1",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "banana-potassium-stress-tolerance-philippines"
+   ],
+   "find": "fósforo\\ disponible,\\ potasio\\ intercambiable,\\ pH\\ del\\ suelo\\ y\\ capacidad\\ de\\ retención\\ de\\ agua",
+   "put": "fósforo disponible, potasio intercambiable y capacidad de retención de agua",
+   "expected": 1
+  },
+  {
+   "id": "f6-banana-potassium-stress-tolerance-philippines-fil-1",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "banana-potassium-stress-tolerance-philippines"
+   ],
+   "find": "available\\ phosphorus,\\ exchangeable\\ potassium,\\ soil\\ pH,\\ at\\ water\\-holding\\ capacity",
+   "put": "available phosphorus, exchangeable potassium, at water-holding capacity",
+   "expected": 1
+  },
+  {
+   "id": "f6-banana-potassium-stress-tolerance-philippines-id-1",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "banana-potassium-stress-tolerance-philippines"
+   ],
+   "find": "fosfor\\ tersedia,\\ kalium\\ dapat\\ ditukar,\\ pH\\ tanah,\\ dan\\ kapasitas\\ menahan\\ air",
+   "put": "fosfor tersedia, kalium dapat ditukar, dan kapasitas menahan air",
+   "expected": 1
+  },
+  {
+   "id": "f6-fusarium-soil-microbiology-defense-philippines-en-1",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "fusarium-soil-microbiology-defense-philippines"
+   ],
+   "find": "available\\ phosphorus,\\ exchangeable\\ potassium,\\ soil\\ pH,\\ and\\ water\\-holding\\ capacity\\ than\\ the\\ untreated\\ control",
+   "put": "available phosphorus, exchangeable potassium and water-holding capacity than the untreated control",
+   "expected": 1
+  },
+  {
+   "id": "f6-fusarium-soil-microbiology-defense-philippines-es-1",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "fusarium-soil-microbiology-defense-philippines"
+   ],
+   "find": "fósforo\\ disponible,\\ potasio\\ intercambiable,\\ pH\\ del\\ suelo\\ y\\ capacidad\\ de\\ retención\\ de\\ agua",
+   "put": "fósforo disponible, potasio intercambiable y capacidad de retención de agua",
+   "expected": 1
+  },
+  {
+   "id": "f6-fusarium-soil-microbiology-defense-philippines-fil-1",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "fusarium-soil-microbiology-defense-philippines"
+   ],
+   "find": "available\\ phosphorus,\\ exchangeable\\ potassium,\\ soil\\ pH,\\ at\\ water\\-holding\\ capacity",
+   "put": "available phosphorus, exchangeable potassium, at water-holding capacity",
+   "expected": 1
+  },
+  {
+   "id": "f6-fusarium-soil-microbiology-defense-philippines-id-1",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "fusarium-soil-microbiology-defense-philippines"
+   ],
+   "find": "fosfor\\ tersedia,\\ kalium\\ dapat\\ ditukar,\\ pH\\ tanah,\\ dan\\ kapasitas\\ menahan\\ air",
+   "put": "fosfor tersedia, kalium dapat ditukar, dan kapasitas menahan air",
+   "expected": 1
+  },
+  {
+   "id": "sig-soilboost-ea-en-1",
+   "locale": "en",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "\\(3\\ months\\ after\\ application,\\ all\\ differences\\ statistically\\ significant\\ at\\ p\\ \\&lt;\\ 0\\.01\\):",
+   "put": "(3 months after application; the growth differences are statistically significant at p &lt; 0.01, and the report gives no test for the soil results):",
+   "expected": 1
+  },
+  {
+   "id": "sig-soilboost-ea-es-1",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "\\(3\\ meses\\ después\\ de\\ la\\ aplicación,\\ todas\\ las\\ diferencias\\ estadísticamente\\ significativas\\ con\\ p\\ \\&lt;\\ 0,01\\):",
+   "put": "(3 meses después de la aplicación; las diferencias de crecimiento son estadísticamente significativas con p &lt; 0,01, y el informe no da una prueba estadística para los resultados del suelo):",
+   "expected": 1
+  },
+  {
+   "id": "sig-soilboost-ea-fil-1",
+   "locale": "fil",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "\\(3\\ buwan\\ pagkatapos\\ ng\\ aplikasyon,\\ lahat\\ ng\\ pagkakaiba\\ ay\\ statistically\\ significant\\ sa\\ p\\ \\&lt;\\ 0\\.01\\):",
+   "put": "(3 buwan pagkatapos ng aplikasyon; statistically significant ang mga pagkakaiba sa paglaki sa p &lt; 0.01, at walang statistical test ang ulat para sa mga resulta sa lupa):",
+   "expected": 1
+  },
+  {
+   "id": "sig-soilboost-ea-id-1",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "\\(3\\ bulan\\ setelah\\ aplikasi,\\ semua\\ perbedaan\\ signifikan\\ secara\\ statistik\\ pada\\ p\\ \\&lt;\\ 0,01\\):",
+   "put": "(3 bulan setelah aplikasi; perbedaan pertumbuhan signifikan secara statistik pada p &lt; 0,01, dan laporan tidak memuat uji statistik untuk hasil tanah):",
+   "expected": 1
+  },
+  {
+   "id": "sig-soilboost-ea-ar-1",
+   "locale": "ar",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "\\(بعد\\ 3\\ أشهر\\ من\\ الإضافة،\\ وجميع\\ الفروق\\ ذات\\ دلالة\\ إحصائية\\ عند\\ <bdi\\ dir=\"ltr\">p \\&lt; 0\\.01</bdi>\\):",
+   "put": "(بعد 3 أشهر من الإضافة؛ فروق النمو ذات دلالة إحصائية عند <bdi dir=\"ltr\">p &lt; 0.01</bdi>، ولا يتضمن التقرير اختباراً إحصائياً لنتائج التربة):",
+   "expected": 1
+  },
+  {
+   "id": "sig-soilboost-ea-fr-1",
+   "locale": "fr",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "\\(3\\ mois\\ après\\ l'application,\\ toutes\\ les\\ différences\\ étant\\ statistiquement\\ significatives\\ à\\ p\\ \\&lt;\\ 0,01\\)",
+   "put": "(3 mois après l'application ; les différences de croissance sont statistiquement significatives à p &lt; 0,01, et le rapport ne donne pas de test statistique pour les résultats du sol)",
+   "expected": 1
+  },
+  {
+   "id": "sig-soilboost-ea-field-evidence-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "the\\ trial\\ report\\ gives\\ these\\ differences\\ as\\ significant\\ at\\ p\\ less\\ than\\ 0\\.01\\.",
+   "put": "the trial report gives the growth differences as significant at p less than 0.01 and no statistical test for the soil.",
+   "expected": 1
+  },
+  {
+   "id": "sig-soilboost-ea-field-evidence-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "el\\ informe\\ del\\ ensayo\\ indica\\ que\\ estas\\ diferencias\\ son\\ significativas\\ con\\ p\\ menor\\ que\\ 0,01\\.",
+   "put": "el informe del ensayo indica que las diferencias de crecimiento son significativas con p menor que 0,01 y no da una prueba estadística para el suelo.",
+   "expected": 1
+  },
+  {
+   "id": "sig-soilboost-ea-field-evidence-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "ayon\\ sa\\ ulat\\ ng\\ pagsubok,\\ makabuluhan\\ ang\\ mga\\ pagkakaibang\\ ito\\ sa\\ p\\ na\\ mas\\ mababa\\ sa\\ 0\\.01\\.",
+   "put": "ayon sa ulat ng pagsubok, makabuluhan ang mga pagkakaiba sa paglaki sa p na mas mababa sa 0.01, at walang statistical test para sa lupa.",
+   "expected": 1
+  },
+  {
+   "id": "sig-soilboost-ea-field-evidence-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "laporan\\ uji\\ menyatakan\\ perbedaan\\ ini\\ signifikan\\ pada\\ p\\ kurang\\ dari\\ 0,01\\.",
+   "put": "laporan uji menyatakan perbedaan pertumbuhan signifikan pada p kurang dari 0,01 dan tidak memuat uji statistik untuk tanah.",
+   "expected": 1
+  },
+  {
+   "id": "sig-soilboost-ea-field-evidence-en-2",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "3\\ months\\ after\\ application,\\ reported\\ as\\ significant\\ at\\ p<0\\.01:\\ taller\\ plants\\ with\\ more\\ leaves;\\ raised\\ soil\\ organic\\ matter,\\ available\\ P\\ and\\ K,\\ and\\ pH;",
+   "put": "3 months after application: taller plants with more leaves (growth differences reported as significant at p<0.01); raised soil organic matter and available P and K;",
+   "expected": 1
+  },
+  {
+   "id": "sig-soilboost-ea-field-evidence-es-2",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "3\\ meses\\ después\\ de\\ la\\ aplicación,\\ reportados\\ como\\ significativos\\ con\\ p<0,01:\\ plantas\\ más\\ altas\\ y\\ con\\ más\\ hojas;\\ aumento\\ de\\ la\\ materia\\ orgánica\\ del\\ suelo,\\ del\\ P\\ y\\ K\\ disponibles\\ y\\ del\\ pH;",
+   "put": "3 meses después de la aplicación: plantas más altas y con más hojas (diferencias de crecimiento reportadas como significativas con p<0,01); aumento de la materia orgánica del suelo y del P y K disponibles;",
+   "expected": 1
+  },
+  {
+   "id": "sig-soilboost-ea-field-evidence-fil-2",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "3\\ buwan\\ matapos\\ ilapat,\\ iniulat\\ na\\ makabuluhan\\ sa\\ p<0\\.01:\\ mas\\ matataas\\ na\\ halaman\\ na\\ mas\\ maraming\\ dahon;\\ tumaas\\ na\\ organic\\ matter\\ ng\\ lupa,\\ available\\ na\\ P\\ at\\ K,\\ at\\ pH;",
+   "put": "3 buwan matapos ilapat: mas matataas na halaman na mas maraming dahon (iniulat na makabuluhan ang mga pagkakaiba sa paglaki sa p<0.01); tumaas na organic matter ng lupa at available na P at K;",
+   "expected": 1
+  },
+  {
+   "id": "sig-soilboost-ea-field-evidence-id-2",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "3\\ bulan\\ setelah\\ aplikasi,\\ dilaporkan\\ signifikan\\ pada\\ p<0,01:\\ tanaman\\ lebih\\ tinggi\\ dengan\\ daun\\ lebih\\ banyak;\\ kenaikan\\ bahan\\ organik\\ tanah,\\ P\\ dan\\ K\\ tersedia,\\ serta\\ pH;",
+   "put": "3 bulan setelah aplikasi: tanaman lebih tinggi dengan daun lebih banyak (perbedaan pertumbuhan dilaporkan signifikan pada p<0,01); kenaikan bahan organik tanah serta P dan K tersedia;",
+   "expected": 1
+  },
+  {
+   "id": "sig-soilboost-ea-field-evidence-en-3",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "Last\\ reviewed\\ 10\\ October\\ 2026\\.",
+   "put": "Last reviewed 24 December 2026.",
+   "expected": 1
+  },
+  {
+   "id": "sig-soilboost-ea-field-evidence-es-3",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "Última\\ revisión:\\ 10\\ de\\ octubre\\ de\\ 2026\\.",
+   "put": "Última revisión: 24 de diciembre de 2026.",
+   "expected": 1
+  },
+  {
+   "id": "sig-soilboost-ea-field-evidence-fil-3",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "Huling\\ nirepaso\\ noong\\ 10\\ Oktubre\\ 2026\\.",
+   "put": "Huling nirepaso noong 24 Disyembre 2026.",
+   "expected": 1
+  },
+  {
+   "id": "sig-soilboost-ea-field-evidence-id-3",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "Terakhir\\ ditinjau\\ 10\\ Oktober\\ 2026\\.",
+   "put": "Terakhir ditinjau 24 Desember 2026.",
+   "expected": 1
+  },
+  {
+   "id": "sig-soilboost-ea-field-evidence-en-4",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "\"dateModified\":\"2026\\-10\\-10\"",
+   "put": "\"dateModified\":\"2026-12-24\"",
+   "expected": 1
+  },
+  {
+   "id": "sig-soilboost-ea-field-evidence-es-4",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "\"dateModified\":\"2026\\-10\\-10\"",
+   "put": "\"dateModified\":\"2026-12-24\"",
+   "expected": 1
+  },
+  {
+   "id": "sig-soilboost-ea-field-evidence-fil-4",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "\"dateModified\":\"2026\\-10\\-10\"",
+   "put": "\"dateModified\":\"2026-12-24\"",
+   "expected": 1
+  },
+  {
+   "id": "sig-soilboost-ea-field-evidence-id-4",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "\"dateModified\":\"2026\\-10\\-10\"",
+   "put": "\"dateModified\":\"2026-12-24\"",
+   "expected": 1
+  },
+  {
+   "id": "ar1-about-us-ar-1",
+   "locale": "ar",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "Kudzu\\ Seeds\\ Trading\\ مورّد\\ فلبيني\\ لبذور\\ محاصيل\\ التغطية\\ البقولية\\ ومحسّنات\\ التربة",
+   "put": "Kudzu Seeds Trading مورّد فلبيني لبذور محاصيل التغطية البقولية (المحاصيل الغطائية) ومحسّنات التربة",
+   "expected": 1
+  },
+  {
+   "id": "ar1-cover-crop-seeds-export-ar-1",
+   "locale": "ar",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "Kudzu\\ Seeds\\ Trading\\ مورّد\\ فلبيني\\ لبذور\\ محاصيل\\ التغطية\\ البقولية\\ ومحسّنات\\ التربة",
+   "put": "Kudzu Seeds Trading مورّد فلبيني لبذور محاصيل التغطية البقولية (المحاصيل الغطائية) ومحسّنات التربة",
+   "expected": 1
+  },
+  {
+   "id": "gap-climate-suitability-checker-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "\\.csc__form\\{flex\\-direction:column;align\\-items:stretch\\}",
+   "put": ".csc__form{flex-direction:column;align-items:stretch}.csc__field{flex:0 0 auto}",
+   "expected": 1
+  },
+  {
+   "id": "gap-climate-suitability-checker-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "\\.csc__form\\{flex\\-direction:column;align\\-items:stretch\\}",
+   "put": ".csc__form{flex-direction:column;align-items:stretch}.csc__field{flex:0 0 auto}",
+   "expected": 1
+  },
+  {
+   "id": "gap-climate-suitability-checker-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "\\.csc__form\\{flex\\-direction:column;align\\-items:stretch\\}",
+   "put": ".csc__form{flex-direction:column;align-items:stretch}.csc__field{flex:0 0 auto}",
+   "expected": 1
+  },
+  {
+   "id": "gap-climate-suitability-checker-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "\\.csc__form\\{flex\\-direction:column;align\\-items:stretch\\}",
+   "put": ".csc__form{flex-direction:column;align-items:stretch}.csc__field{flex:0 0 auto}",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-en-30",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "\\[\\{\"@type\":\"Question\",\"name\":\"Which\\ cover\\ crop\\ species\\ is\\ best\\ for\\ my\\ plantation\\?\",\"acceptedAnswer\":\\{\"@type\":\"Answer\",\"text\":\"It\\ depends\\ on\\ your\\ region\\ and\\ elevation\\.\\ The\\ checker\\ ranks\\ all\\ five\\ species\\ \\(Mucuna\\ bracteata,\\ Pueraria\\ javanica,\\ Calopogonium\\ mucunoides,\\ Centrosema\\ pubescens,\\ Calopogonium\\ caeruleum\\)\\ for\\ your\\ site\\ and\\ explains\\ why\\ each\\ is\\ rated\\ Excellent,\\ Good,\\ Fair,\\ or\\ Not\\ Recommended\\.\"\\}\\},\\{\"@type\":\"Question\",\"name\":\"Does\\ elevation\\ change\\ the\\ recommendation\\?\",\"acceptedAnswer\":\\{\"@type\":\"Answer\",\"text\":\"Yes\\.\\ Most\\ species\\ are\\ excellent\\ in\\ lowland\\ tropical\\ conditions,\\ but\\ performance\\ shifts\\ with\\ altitude\\.\\ In\\ the\\ checker,\\ Mucuna\\ bracteata\\ is\\ rated\\ Not\\ Recommended\\ for\\ highland\\ sites\\ \\(above\\ about\\ 1,000\\ m\\),\\ while\\ Centrosema\\ pubescens\\ tolerates\\ higher\\ elevations\\ and\\ is\\ rated\\ Good\\ there\\.\"\\}\\},\\{\"@type\":\"Question\",\"name\":\"Are\\ these\\ ratings\\ specific\\ to\\ the\\ Philippines\\?\",\"acceptedAnswer\":\\{\"@type\":\"Answer\",\"text\":\"The\\ regions\\ listed\\ are\\ Philippine\\ island\\ groups,\\ so\\ the\\ climate\\ patterns\\ are\\ Philippine\\-specific\\.\\ The\\ underlying\\ temperature\\ and\\ rainfall\\ tolerances\\ of\\ each\\ species\\ apply\\ across\\ tropical\\ regions\\ worldwide,\\ so\\ the\\ species\\ guidance\\ is\\ broadly\\ transferable\\.\"\\}\\},\\{\"@type\":\"Question\",\"name\":\"What\\ does\\ a\\ Not\\ Recommended\\ rating\\ mean\\?\",\"acceptedAnswer\":\\{\"@type\":\"Answer\",\"text\":\"It\\ means\\ the\\ species\\ is\\ unlikely\\ to\\ establish\\ or\\ persist\\ well\\ under\\ those\\ conditions\\.\\ Choose\\ a\\ higher\\-rated\\ species\\ from\\ the\\ same\\ ranking,\\ or\\ request\\ a\\ consultation\\ for\\ a\\ site\\-specific\\ plan\\.\"\\}\\}\\]",
+   "put": "[{\"@type\":\"Question\",\"name\":\"Which species does it compare?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Mucuna bracteata, Pueraria javanica, Calopogonium, and Centrosema, the tropical legumes most used under Philippine plantation crops.\"}},{\"@type\":\"Question\",\"name\":\"Does elevation really matter?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Temperature falls with elevation, and these tropical legumes grow more slowly in cooler upland blocks. Centrosema pubescens is recommended only up to about 900 m. Pueraria javanica grows more slowly above 1,000 m and is not recommended above 1,600 m. For Mucuna bracteata we found no published climate range for highland sites, so the checker gives it no rating there.\"}},{\"@type\":\"Question\",\"name\":\"What does a Not Recommended rating mean?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"It means the species is unlikely to establish or persist well under those conditions. Choose a higher-rated species from the same ranking, or request a consultation for a site-specific plan.\"}},{\"@type\":\"Question\",\"name\":\"Are these ratings specific to the Philippines?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"The regions listed are Philippine island groups, so the climate patterns are Philippine-specific. The underlying temperature and rainfall tolerances of each species apply across tropical regions worldwide, so the species guidance is broadly transferable.\"}},{\"@type\":\"Question\",\"name\":\"Can I plant more than one species?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Most plantations do. A mix can combine fast early cover with longer-term persistence and shade tolerance. The ranking helps you choose which species to combine.\"}},{\"@type\":\"Question\",\"name\":\"How do I get seed and a recommendation?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Share your region, crop, and stage and we will recommend a species mix and seeding rate. You can request a consultation or request a quote. We reply within one business day (Philippine time).\"}}]",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-es-30",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "\\[\\{\"@type\":\"Question\",\"name\":\"¿Qué\\ especie\\ de\\ cultivo\\ de\\ cobertura\\ es\\ la\\ mejor\\ para\\ mi\\ plantación\\?\",\"acceptedAnswer\":\\{\"@type\":\"Answer\",\"text\":\"Depende\\ de\\ su\\ región\\ y\\ elevación\\.\\ El\\ verificador\\ clasifica\\ las\\ cinco\\ especies\\ \\(Mucuna\\ bracteata,\\ Pueraria\\ javanica,\\ Calopogonium\\ mucunoides,\\ Centrosema\\ pubescens,\\ Calopogonium\\ caeruleum\\)\\ para\\ su\\ sitio\\ y\\ explica\\ por\\ qué\\ cada\\ una\\ recibe\\ la\\ calificación\\ Excelente,\\ Buena,\\ Regular\\ o\\ No\\ recomendada\\.\"\\}\\},\\{\"@type\":\"Question\",\"name\":\"¿La\\ elevación\\ cambia\\ la\\ recomendación\\?\",\"acceptedAnswer\":\\{\"@type\":\"Answer\",\"text\":\"Sí\\.\\ La\\ mayoría\\ de\\ las\\ especies\\ son\\ excelentes\\ en\\ condiciones\\ tropicales\\ de\\ tierras\\ bajas,\\ pero\\ el\\ desempeño\\ cambia\\ con\\ la\\ altitud\\.\\ En\\ el\\ verificador,\\ Mucuna\\ bracteata\\ recibe\\ la\\ calificación\\ No\\ recomendada\\ para\\ sitios\\ de\\ tierras\\ altas\\ \\(por\\ encima\\ de\\ unos\\ 1000\\ m\\),\\ mientras\\ que\\ Centrosema\\ pubescens\\ tolera\\ elevaciones\\ mayores\\ y\\ allí\\ recibe\\ la\\ calificación\\ Buena\\.\"\\}\\},\\{\"@type\":\"Question\",\"name\":\"¿Estas\\ calificaciones\\ son\\ específicas\\ de\\ Filipinas\\?\",\"acceptedAnswer\":\\{\"@type\":\"Answer\",\"text\":\"Las\\ regiones\\ enumeradas\\ son\\ grupos\\ de\\ islas\\ de\\ Filipinas,\\ por\\ lo\\ que\\ los\\ patrones\\ climáticos\\ son\\ específicos\\ de\\ Filipinas\\.\\ Las\\ tolerancias\\ de\\ temperatura\\ y\\ lluvia\\ de\\ cada\\ especie\\ se\\ aplican\\ a\\ las\\ regiones\\ tropicales\\ de\\ todo\\ el\\ mundo,\\ de\\ modo\\ que\\ la\\ orientación\\ por\\ especie\\ es\\ ampliamente\\ transferible\\.\"\\}\\},\\{\"@type\":\"Question\",\"name\":\"¿Qué\\ significa\\ una\\ calificación\\ No\\ recomendada\\?\",\"acceptedAnswer\":\\{\"@type\":\"Answer\",\"text\":\"Significa\\ que\\ es\\ poco\\ probable\\ que\\ la\\ especie\\ se\\ establezca\\ o\\ persista\\ bien\\ en\\ esas\\ condiciones\\.\\ Elija\\ una\\ especie\\ con\\ mejor\\ calificación\\ de\\ la\\ misma\\ clasificación\\ o\\ solicite\\ una\\ consulta\\ para\\ un\\ plan\\ específico\\ para\\ su\\ sitio\\.\"\\}\\}\\]",
+   "put": "[{\"@type\":\"Question\",\"name\":\"¿Qué especies compara?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Mucuna bracteata, Pueraria javanica, Calopogonium y Centrosema, las leguminosas tropicales más usadas bajo los cultivos de plantación de Filipinas.\"}},{\"@type\":\"Question\",\"name\":\"¿De verdad importa la elevación?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sí. La temperatura disminuye con la elevación, y estas leguminosas tropicales crecen más lentamente en lotes más frescos de tierras altas. Centrosema pubescens se recomienda solo hasta unos 900 m. Pueraria javanica crece más lentamente por encima de 1000 m y no se recomienda por encima de 1600 m. Para Mucuna bracteata no encontramos un rango climático publicado para tierras altas, por eso el verificador no le da calificación allí.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué significa una calificación No recomendada?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Significa que es poco probable que la especie se establezca o persista bien en esas condiciones. Elija una especie con mejor calificación de la misma clasificación o solicite una consulta para un plan específico para su sitio.\"}},{\"@type\":\"Question\",\"name\":\"¿Estas calificaciones son específicas de Filipinas?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Las regiones enumeradas son grupos de islas de Filipinas, por lo que los patrones climáticos son específicos de Filipinas. Las tolerancias de temperatura y lluvia de cada especie se aplican a las regiones tropicales de todo el mundo, de modo que la orientación por especie es ampliamente transferible.\"}},{\"@type\":\"Question\",\"name\":\"¿Puedo sembrar más de una especie?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"La mayoría de las plantaciones lo hace. Una mezcla puede combinar una cobertura temprana rápida con persistencia a más largo plazo y tolerancia a la sombra. La clasificación le ayuda a elegir qué especies combinar.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo obtengo semillas y una recomendación?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Comparta su región, cultivo y etapa, y le recomendaremos una mezcla de especies y una dosis de siembra. Puede solicitar una consulta o solicitar cotización. Respondemos en un día hábil (hora de Filipinas).\"}}]",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-fil-30",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "\\[\\{\"@type\":\"Question\",\"name\":\"Aling\\ cover\\ crop\\ species\\ ang\\ pinakamahusay\\ para\\ sa\\ aking\\ plantasyon\\?\",\"acceptedAnswer\":\\{\"@type\":\"Answer\",\"text\":\"Nakadepende\\ ito\\ sa\\ iyong\\ rehiyon\\ at\\ elebasyon\\.\\ Niraranggo\\ ng\\ checker\\ ang\\ lahat\\ ng\\ limang\\ species\\ \\(Mucuna\\ bracteata,\\ Pueraria\\ javanica,\\ Calopogonium\\ mucunoides,\\ Centrosema\\ pubescens,\\ Calopogonium\\ caeruleum\\)\\ para\\ sa\\ iyong\\ lugar\\ at\\ ipinapaliwanag\\ kung\\ bakit\\ ang\\ bawat\\ isa\\ ay\\ may\\ rating\\ na\\ Excellent\\ \\(napakahusay\\),\\ Good\\ \\(mahusay\\),\\ Fair\\ \\(katamtaman\\),\\ o\\ Not\\ Recommended\\ \\(hindi\\ inirerekomenda\\)\\.\"\\}\\},\\{\"@type\":\"Question\",\"name\":\"Binabago\\ ba\\ ng\\ elebasyon\\ ang\\ rekomendasyon\\?\",\"acceptedAnswer\":\\{\"@type\":\"Answer\",\"text\":\"Oo\\.\\ Napakahusay\\ ng\\ karamihan\\ sa\\ mga\\ species\\ sa\\ mababang\\ tropikal\\ na\\ lugar,\\ ngunit\\ nagbabago\\ ang\\ performance\\ habang\\ tumataas\\ ang\\ altitude\\.\\ Sa\\ checker,\\ may\\ rating\\ na\\ Not\\ Recommended\\ \\(hindi\\ inirerekomenda\\)\\ ang\\ Mucuna\\ bracteata\\ para\\ sa\\ mataas\\ na\\ lugar\\ \\(higit\\ sa\\ humigit\\-kumulang\\ 1,000\\ m\\),\\ samantalang\\ nakatitiis\\ ang\\ Centrosema\\ pubescens\\ sa\\ mas\\ matataas\\ na\\ elebasyon\\ at\\ may\\ rating\\ na\\ Good\\ \\(mahusay\\)\\ doon\\.\"\\}\\},\\{\"@type\":\"Question\",\"name\":\"Partikular\\ ba\\ sa\\ Pilipinas\\ ang\\ mga\\ rating\\ na\\ ito\\?\",\"acceptedAnswer\":\\{\"@type\":\"Answer\",\"text\":\"Ang\\ mga\\ rehiyong\\ nakalista\\ ay\\ mga\\ pangkat\\ ng\\ isla\\ ng\\ Pilipinas,\\ kaya\\ partikular\\ sa\\ Pilipinas\\ ang\\ mga\\ pattern\\ ng\\ klima\\.\\ Ang\\ pinagbabatayang\\ toleransiya\\ ng\\ bawat\\ species\\ sa\\ temperatura\\ at\\ ulan\\ ay\\ naaangkop\\ sa\\ mga\\ tropikal\\ na\\ rehiyon\\ sa\\ buong\\ mundo,\\ kaya\\ malawakang\\ magagamit\\ din\\ sa\\ ibang\\ lugar\\ ang\\ gabay\\ sa\\ species\\.\"\\}\\},\\{\"@type\":\"Question\",\"name\":\"Ano\\ ang\\ ibig\\ sabihin\\ ng\\ rating\\ na\\ Not\\ Recommended\\ \\(hindi\\ inirerekomenda\\)\\?\",\"acceptedAnswer\":\\{\"@type\":\"Answer\",\"text\":\"Nangangahulugan\\ ito\\ na\\ malamang\\ na\\ hindi\\ maayos\\ na\\ maitatatag\\ o\\ mananatili\\ ang\\ species\\ sa\\ ilalim\\ ng\\ mga\\ kondisyong\\ iyon\\.\\ Pumili\\ ng\\ species\\ na\\ mas\\ mataas\\ ang\\ rating\\ mula\\ sa\\ parehong\\ ranggo,\\ o\\ humiling\\ ng\\ konsultasyon\\ para\\ sa\\ planong\\ angkop\\ sa\\ iyong\\ lugar\\.\"\\}\\}\\]",
+   "put": "[{\"@type\":\"Question\",\"name\":\"Aling mga species ang ikinukumpara nito?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Mucuna bracteata, Pueraria javanica, Calopogonium, at Centrosema, ang mga tropikal na legume na pinakaginagamit sa ilalim ng mga pananim sa plantasyon sa Pilipinas.\"}},{\"@type\":\"Question\",\"name\":\"Mahalaga ba talaga ang elebasyon?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Oo. Bumababa ang temperatura habang tumataas ang elebasyon, at mas mabagal tumubo ang mga tropikal na legume na ito sa mas malamig na bloke sa kabundukan. Inirerekomenda ang Centrosema pubescens hanggang mga 900 m lamang. Mas mabagal ang paglago ng Pueraria javanica sa itaas ng 1,000 m at hindi ito inirerekomenda sa itaas ng 1,600 m. Wala kaming nakitang nailathalang saklaw ng klima para sa Mucuna bracteata sa mataas na lugar, kaya walang rating na ibinibigay ang checker doon.\"}},{\"@type\":\"Question\",\"name\":\"Ano ang ibig sabihin ng rating na Not Recommended (hindi inirerekomenda)?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Nangangahulugan ito na malamang na hindi maayos na maitatatag o mananatili ang species sa ilalim ng mga kondisyong iyon. Pumili ng species na mas mataas ang rating mula sa parehong ranggo, o humiling ng konsultasyon para sa planong angkop sa iyong lugar.\"}},{\"@type\":\"Question\",\"name\":\"Partikular ba sa Pilipinas ang mga rating na ito?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ang mga rehiyong nakalista ay mga pangkat ng isla ng Pilipinas, kaya partikular sa Pilipinas ang mga pattern ng klima. Ang pinagbabatayang toleransiya ng bawat species sa temperatura at ulan ay naaangkop sa mga tropikal na rehiyon sa buong mundo, kaya malawakang magagamit din sa ibang lugar ang gabay sa species.\"}},{\"@type\":\"Question\",\"name\":\"Maaari ba akong magtanim ng higit sa isang species?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ganoon ang ginagawa ng karamihan sa mga plantasyon. Maaaring pagsamahin ng isang halo ang mabilis na maagang cover at ang mas pangmatagalang pananatili at toleransiya sa lilim. Tinutulungan ka ng ranggo na pumili kung aling mga species ang pagsasamahin.\"}},{\"@type\":\"Question\",\"name\":\"Paano ako makakakuha ng buto at rekomendasyon?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ibahagi ang iyong rehiyon, pananim, at yugto, at magrerekomenda kami ng halo ng species at seeding rate. Maaari kang humiling ng konsultasyon o humingi ng quote. Sasagot kami sa loob ng isang araw ng trabaho (oras sa Pilipinas).\"}}]",
+   "expected": 1
+  },
+  {
+   "id": "f14-climate-suitability-checker-id-30",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-checker"
+   ],
+   "find": "\\[\\{\"@type\":\"Question\",\"name\":\"Spesies\\ tanaman\\ penutup\\ tanah\\ mana\\ yang\\ terbaik\\ untuk\\ perkebunan\\ saya\\?\",\"acceptedAnswer\":\\{\"@type\":\"Answer\",\"text\":\"Tergantung\\ pada\\ wilayah\\ dan\\ ketinggian\\ tempat\\ Anda\\.\\ Pemeriksa\\ ini\\ memeringkatkan\\ kelima\\ spesies\\ \\(Mucuna\\ bracteata,\\ Pueraria\\ javanica,\\ Calopogonium\\ mucunoides,\\ Centrosema\\ pubescens,\\ Calopogonium\\ caeruleum\\)\\ untuk\\ lokasi\\ Anda\\ dan\\ menjelaskan\\ mengapa\\ masing\\-masing\\ diberi\\ peringkat\\ Sangat\\ baik,\\ Baik,\\ Cukup,\\ atau\\ Tidak\\ direkomendasikan\\.\"\\}\\},\\{\"@type\":\"Question\",\"name\":\"Apakah\\ ketinggian\\ tempat\\ mengubah\\ rekomendasi\\?\",\"acceptedAnswer\":\\{\"@type\":\"Answer\",\"text\":\"Ya\\.\\ Sebagian\\ besar\\ spesies\\ sangat\\ baik\\ pada\\ kondisi\\ tropis\\ dataran\\ rendah,\\ tetapi\\ kinerjanya\\ berubah\\ menurut\\ ketinggian\\.\\ Dalam\\ pemeriksa\\ ini,\\ Mucuna\\ bracteata\\ diberi\\ peringkat\\ Tidak\\ direkomendasikan\\ untuk\\ lokasi\\ dataran\\ tinggi\\ \\(di\\ atas\\ sekitar\\ 1\\.000\\ m\\),\\ sedangkan\\ Centrosema\\ pubescens\\ toleran\\ terhadap\\ ketinggian\\ yang\\ lebih\\ tinggi\\ dan\\ diberi\\ peringkat\\ Baik\\ di\\ sana\\.\"\\}\\},\\{\"@type\":\"Question\",\"name\":\"Apakah\\ peringkat\\ ini\\ khusus\\ untuk\\ Filipina\\?\",\"acceptedAnswer\":\\{\"@type\":\"Answer\",\"text\":\"Wilayah\\ yang\\ tercantum\\ adalah\\ kelompok\\ pulau\\ di\\ Filipina,\\ sehingga\\ pola\\ iklimnya\\ khusus\\ Filipina\\.\\ Toleransi\\ suhu\\ dan\\ curah\\ hujan\\ yang\\ mendasari\\ setiap\\ spesies\\ berlaku\\ di\\ kawasan\\ tropis\\ di\\ seluruh\\ dunia,\\ sehingga\\ panduan\\ spesies\\ ini\\ dapat\\ diterapkan\\ secara\\ luas\\.\"\\}\\},\\{\"@type\":\"Question\",\"name\":\"Apa\\ arti\\ peringkat\\ Tidak\\ direkomendasikan\\?\",\"acceptedAnswer\":\\{\"@type\":\"Answer\",\"text\":\"Artinya\\ spesies\\ tersebut\\ kecil\\ kemungkinannya\\ untuk\\ tumbuh\\ mapan\\ atau\\ bertahan\\ dengan\\ baik\\ pada\\ kondisi\\ tersebut\\.\\ Pilih\\ spesies\\ dengan\\ peringkat\\ lebih\\ tinggi\\ dari\\ pemeringkatan\\ yang\\ sama,\\ atau\\ minta\\ konsultasi\\ untuk\\ rencana\\ yang\\ spesifik\\ lokasi\\.\"\\}\\}\\]",
+   "put": "[{\"@type\":\"Question\",\"name\":\"Spesies apa saja yang dibandingkan?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Mucuna bracteata, Pueraria javanica, Calopogonium, dan Centrosema, kacangan tropis yang paling banyak digunakan di bawah tanaman perkebunan Filipina.\"}},{\"@type\":\"Question\",\"name\":\"Apakah ketinggian tempat benar-benar berpengaruh?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ya. Suhu turun seiring ketinggian, dan kacangan tropis ini tumbuh lebih lambat di blok dataran tinggi yang lebih sejuk. Centrosema pubescens direkomendasikan hanya sampai sekitar 900 m. Pueraria javanica tumbuh lebih lambat di atas 1.000 m dan tidak direkomendasikan di atas 1.600 m. Untuk Mucuna bracteata, kami tidak menemukan rentang iklim yang dipublikasikan untuk dataran tinggi, sehingga pemeriksa ini tidak memberinya peringkat di sana.\"}},{\"@type\":\"Question\",\"name\":\"Apa arti peringkat Tidak direkomendasikan?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Artinya spesies tersebut kecil kemungkinannya untuk tumbuh mapan atau bertahan dengan baik pada kondisi tersebut. Pilih spesies dengan peringkat lebih tinggi dari pemeringkatan yang sama, atau minta konsultasi untuk rencana yang spesifik lokasi.\"}},{\"@type\":\"Question\",\"name\":\"Apakah peringkat ini khusus untuk Filipina?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Wilayah yang tercantum adalah kelompok pulau di Filipina, sehingga pola iklimnya khusus Filipina. Toleransi suhu dan curah hujan yang mendasari setiap spesies berlaku di kawasan tropis di seluruh dunia, sehingga panduan spesies ini dapat diterapkan secara luas.\"}},{\"@type\":\"Question\",\"name\":\"Bolehkah saya menanam lebih dari satu spesies?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sebagian besar perkebunan melakukannya. Campuran dapat memadukan penutupan awal yang cepat dengan daya tahan jangka panjang dan ketahanan terhadap naungan. Peringkat membantu Anda memilih spesies mana yang akan digabungkan.\"}},{\"@type\":\"Question\",\"name\":\"Bagaimana cara mendapatkan benih dan rekomendasi?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sampaikan wilayah, tanaman, dan tahap penanaman Anda, dan kami akan merekomendasikan campuran spesies dan dosis benih. Anda dapat meminta konsultasi atau minta penawaran. Kami membalas dalam satu hari kerja (waktu Filipina).\"}}]",
+   "expected": 1
+  }
+ ]
+}
