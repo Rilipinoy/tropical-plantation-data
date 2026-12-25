@@ -1,0 +1,183 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "outdated": [
+  {
+   "handle": "cover-crop-seeds-southeast-asia",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-southeast-asia",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-latin-america",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-latin-america",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-south-asia-india",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-africa",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "the-science-behind-soil-health-a-beginners-guide",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "from-crop-loss-to-crop-boss-conquering-acidic-soil-challenges",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "how-humic-acid-works-in-agriculture",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "from-bare-to-bountiful-cover-crops-for-healthy-soil",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "the-role-of-leguminous-plants-in-soil-fertility",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "benih-cover-crop-reklamasi-tambang-indonesia",
+   "key": "summary_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "humic-acid-soil-conditioner-evidence-tropical-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "humic-acid-soil-conditioner-evidence-tropical-plantations",
+   "key": "meta_title",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "cane-phorus",
+   "key": "body_html",
+   "locale": "id",
+   "type": "product"
+  }
+ ],
+ "patch": "kz-034-trial-statistics",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Differences below were reported as statistically significant (p &lt; 0.01)."
+   ],
+   "n": 1,
+   "near": "on, on seedlings. This is a seedling growth trial, not a harvested-yield trial. Differences below were reported as statistically significant (p &lt; 0.01).</p>\n<div class=\"ev-table-wrap\">\n<table>\n<thead><tr>\n<th>Growth measure</th>\n<th",
+   "note": false,
+   "rule": "below-hub-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Iniulat na statistically significant ang mga pagkakaiba sa ibaba (p &lt; 0.01)."
+   ],
+   "n": 1,
+   "near": "a mga seedling. Ito ay isang seedling growth trial, hindi trial ng inaning ani. Iniulat na statistically significant ang mga pagkakaiba sa ibaba (p &lt; 0.01).</p>\n<div class=\"ev-table-wrap\">\n<table>\n<thead><tr>\n<th>Sukatan ng paglaki</th>",
+   "note": false,
+   "rule": "below-hub-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Las diferencias que aparecen a continuación se reportaron como estadísticamente significat"
+   ],
+   "n": 1,
+   "near": "s un ensayo de crecimiento de plántulas, no un ensayo de rendimiento cosechado. Las diferencias que aparecen a continuación se reportaron como estadísticamente significativas (p &lt; 0,01).</p>\n<div class=\"ev-table-wrap\">\n<table>\n<thead><tr>\n<th>Variable de crecimiento",
+   "note": false,
+   "rule": "below-hub-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Perbedaan di bawah ini dilaporkan signifikan secara statistik (p &lt; 0,01)."
+   ],
+   "n": 1,
+   "near": "ada bibit. Ini adalah percobaan pertumbuhan bibit, bukan percobaan hasil panen. Perbedaan di bawah ini dilaporkan signifikan secara statistik (p &lt; 0,01).</p>\n<div class=\"ev-table-wrap\">\n<table>\n<thead><tr>\n<th>Ukuran pertumbuhan</th>",
+   "note": false,
+   "rule": "below-hub-id",
+   "type": "page"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "kudzu",
+ "tally": {
+  "below-hub-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "below-hub-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "below-hub-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "below-hub-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}

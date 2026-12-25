@@ -1,0 +1,452 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "outdated": [],
+ "patch": "cs-053-pembenah-tanah",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kondisioner Tanah"
+   ],
+   "n": 1,
+   "near": " #d4e6f0; border-radius: 8px;\">\n\n<h4 style=\"color: #0F4C3A; margin: 0 0 8px 0;\">Kondisioner Tanah SoilBoost EA (Diproduksi Secara Eksklusif untuk Chemiseed dan Kudzu Seeds Tradi",
+   "note": false,
+   "rule": "id-a-about-us",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-us",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "kondisioner tanah"
+   ],
+   "n": 1,
+   "near": "style=\"margin: 0 0 8px 0;\"><strong>Industri:</strong> Pasokan pertanian: benih, kondisioner tanah, dan pengelolaan hama</p>\n\n<p style=\"margin: 0;\"><strong>Situs web:</strong> <a",
+   "note": false,
+   "rule": "id-c-about-us",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "best-cover-crop-oil-palm-southeast-asia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "kondisioner tanah"
+   ],
+   "n": 2,
+   "near": "nah Anda</h3>\n\n  <p>Padukan tanaman penutup tanah biologis dengan SoilBoost EA, kondisioner tanah asam humat, untuk mendukung kondisi tanah dan siklus nutrisi. Ini adalah kondis",
+   "note": false,
+   "rule": "id-c-best-cover-crop-oil-palm-southeast",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-indonesian-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kondisioner tanah"
+   ],
+   "n": 1,
+   "near": " Calopogonium mucunoides (CM)</a></li>\n<li><a href=\"/products/soilboost-ea-1kg\">Kondisioner tanah SoilBoost EA 1kg</a></li>\n</ul>\n<p><small>Referensi: Rekomendasi Chemiseed (kat",
+   "note": false,
+   "rule": "id-b-cover-crops-indonesian-oil-palm",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-indonesian-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "antara kondisioner dan"
+   ],
+   "n": 1,
+   "near": "s/humic-acid-for-plantations\">asam humat untuk perkebunan tropis</a>, perbedaan antara kondisioner dan <a href=\"/pages/humic-acid-vs-biofertiliser\">pupuk hayati</a>, dan bagaimana ia",
+   "note": false,
+   "rule": "id-e-cover-crops-indonesian-oil-palm",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-kalimantan-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kondisioner tanah"
+   ],
+   "n": 1,
+   "near": ">Benih Pueraria javanica (PJ)</a></li>\n<li><a href=\"/products/soilboost-ea-1kg\">Kondisioner tanah SoilBoost EA 1kg</a></li>\n<li><a href=\"/pages/soilboost-distributor-borneo\">Dis",
+   "note": false,
+   "rule": "id-b-cover-crops-kalimantan-oil-palm",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-oil-palm-replanting-indonesia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kondisioner tanah"
+   ],
+   "n": 1,
+   "near": ">Benih Pueraria javanica (PJ)</a></li>\n<li><a href=\"/products/soilboost-ea-1kg\">Kondisioner tanah SoilBoost EA 1kg</a></li>\n</ul>\n<p><small>Referensi: Angka nitrogen Pueraria ja",
+   "note": false,
+   "rule": "id-b-cover-crops-oil-palm-replanting-in",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-indonesian-smallholders",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kondisioner tanah"
+   ],
+   "n": 1,
+   "near": ">Benih Pueraria javanica (PJ)</a></li>\n<li><a href=\"/products/soilboost-ea-1kg\">Kondisioner tanah SoilBoost EA 1kg</a></li>\n</ul>\n<p><small>Referensi: Angka nitrogen Pueraria ja",
+   "note": false,
+   "rule": "id-b-cover-crops-indonesian-smallholder",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kondisioner Tanah"
+   ],
+   "n": 1,
+   "near": "chemiseed.com/pages/leonardite-humic-acid-soil-conditioner#article\",\"headline\":\"Kondisioner Tanah Asam Humat Leonardit: Sumber, Komposisi, dan Cara Kerjanya\",\"description\":\"Apa ",
+   "note": false,
+   "rule": "id-a-leonardite-humic-acid-soil-conditi",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "durian-fruit-set-humic-acid-drought-resilience",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "kondisioner tanah"
+   ],
+   "n": 1,
+   "near": "ost-ea-vs-compost-humic-acid-comparison\">SoilBoost EA vs kompos dan asam humat: kondisioner tanah mana yang terbaik?</a>\n</li>\n  <li>\n<a href=\"https://chemiseed.com/pages/soilbo",
+   "note": false,
+   "rule": "id-c-durian-fruit-set-humic-acid-drough",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "kondisioner tanah"
+   ],
+   "n": 1,
+   "near": "emisahkan ketiganya.</p>\n<p>Kami menjual benih Mucuna bracteata (Chemiseed) dan kondisioner tanah asam humat (<a href=\"/products/soilboost-ea-1kg\">SoilBoost EA</a>, diproduksi s",
+   "note": false,
+   "rule": "id-c-mucuna-bracteata-in-oil-palm-a-fie",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "eudr-compliance-malaysia-traceability-2026",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kondisioner Tanah"
+   ],
+   "n": 1,
+   "near": "\">\n<a href=\"/products/soilboost-ea-1kg\" style=\"color:#1a5276;font-weight:bold;\">Kondisioner Tanah SoilBoost EA</a>: <a href=\"/pages/contact-us?product=soilboost-ea-1kg\" style=\"c",
+   "note": false,
+   "rule": "id-a-eudr-compliance-malaysia-traceabil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rspo-ish-2024-standard-changes-smallholder-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kondisioner Tanah"
+   ],
+   "n": 1,
+   "near": ">\n\n<a href=\"/products/soilboost-ea-1kg\" style=\"color:#1a5276;font-weight:bold;\">Kondisioner Tanah SoilBoost EA</a>: <a href=\"/pages/contact-us?product=soilboost-ea-1kg\" style=\"c",
+   "note": false,
+   "rule": "id-a-rspo-ish-2024-standard-changes-sma",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "iron-toxicity-rice-paddy-soil-management-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kondisioner Tanah"
+   ],
+   "n": 1,
+   "near": ">\n\n<a href=\"/products/soilboost-ea-1kg\" style=\"color:#1a5276;font-weight:bold;\">Kondisioner Tanah SoilBoost EA</a>: <a href=\"/pages/contact-us?product=soilboost-ea-1kg\" style=\"c",
+   "note": false,
+   "rule": "id-a-iron-toxicity-rice-paddy-soil-mana",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "liming-acid-soils-tropical-malaysia-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kondisioner Tanah"
+   ],
+   "n": 1,
+   "near": ">\n\n<a href=\"/products/soilboost-ea-1kg\" style=\"color:#1a5276;font-weight:bold;\">Kondisioner Tanah SoilBoost EA</a>: <a href=\"/pages/contact-us?product=soilboost-ea-1kg\" style=\"c",
+   "note": false,
+   "rule": "id-a-liming-acid-soils-tropical-malaysi",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "kcl-potassium-chloride-oil-palm-fertiliser-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kondisioner Tanah"
+   ],
+   "n": 1,
+   "near": ">\n\n<a href=\"/products/soilboost-ea-1kg\" style=\"color:#1a5276;font-weight:bold;\">Kondisioner Tanah SoilBoost EA</a>: <a href=\"/pages/contact-us?product=soilboost-ea-1kg\" style=\"c",
+   "note": false,
+   "rule": "id-a-kcl-potassium-chloride-oil-palm-fe",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "pineapple-nutrition-management-site-specific-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kondisioner Tanah"
+   ],
+   "n": 1,
+   "near": ">\n\n<a href=\"/products/soilboost-ea-1kg\" style=\"color:#1a5276;font-weight:bold;\">Kondisioner Tanah SoilBoost EA</a>: <a href=\"/pages/contact-us?product=soilboost-ea-1kg\" style=\"c",
+   "note": false,
+   "rule": "id-a-pineapple-nutrition-management-sit",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "rubber-ccru-2024-controlled-release-urea-hevea",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kondisioner Tanah"
+   ],
+   "n": 1,
+   "near": ">\n\n<a href=\"/products/soilboost-ea-1kg\" style=\"color:#1a5276;font-weight:bold;\">Kondisioner Tanah SoilBoost EA</a>: <a href=\"/pages/contact-us?product=soilboost-ea-1kg\" style=\"c",
+   "note": false,
+   "rule": "id-a-rubber-ccru-2024-controlled-releas",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "oil-palm-planting-density-research-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kondisioner Tanah"
+   ],
+   "n": 1,
+   "near": ">\n\n<a href=\"/products/soilboost-ea-1kg\" style=\"color:#1a5276;font-weight:bold;\">Kondisioner Tanah SoilBoost EA</a>: <a href=\"/pages/contact-us?product=soilboost-ea-1kg\" style=\"c",
+   "note": false,
+   "rule": "id-a-oil-palm-planting-density-research",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "kondisioner biologis"
+   ],
+   "n": 1,
+   "near": "2>\n\n<p>Nitrogen organik, dari kompos, biomassa tanaman penutup tanah, POME, dan kondisioner biologis, berperilaku sangat berbeda dari urea anorganik. Nitrogen organik dimineralisas",
+   "note": false,
+   "rule": "id-f-nitrogen-volatilisation-urea-oil-p",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "oil-palm-trunk-recycling-replanting-zero-burn-malaysia-soil-organic-matter",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "kondisioner tanah"
+   ],
+   "n": 1,
+   "near": " akses mikroba ke bahan organik.</p>\n\n<h2>Mempercepat dekomposisi batang dengan kondisioner tanah</h2>\n\n<p>Batang kelapa sawit utuh memiliki rasio karbon terhadap nitrogen (C:N)",
+   "note": false,
+   "rule": "id-c-oil-palm-trunk-recycling-replantin",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "potassium-deficiency-oil-palm-smallholder",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kondisioner tanah"
+   ],
+   "n": 1,
+   "near": "t yang memungkinkan tanah menahan kalium dan kation lainnya terhadap pencucian. Kondisioner tanah asam humat seperti <a href=\"/products/soilboost-ea-1kg\">SoilBoost EA</a> (asam ",
+   "note": false,
+   "rule": "id-b-potassium-deficiency-oil-palm-smal",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "potassium-deficiency-oil-palm-smallholder",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "kondisioner tanah"
+   ],
+   "n": 2,
+   "near": "lepah dan tanah sebelum mengeluarkan biaya untuk koreksi.</p>\n<p><strong>Apakah kondisioner tanah akan memperbaiki kekurangan kalium dengan sendirinya?</strong>\nTidak. SoilBoost",
+   "note": false,
+   "rule": "id-c-potassium-deficiency-oil-palm-smal",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "potassium-deficiency-oil-palm-smallholder",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kondisioner dapat membantu"
+   ],
+   "n": 1,
+   "near": ", tetapi kalium harus diganti dengan pupuk kalium yang sesuai dengan blok Anda. Kondisioner dapat membantu kalium yang diaplikasikan tetap berada di mana akar dapat menggunakannya di tan",
+   "note": false,
+   "rule": "id-d-potassium-deficiency-oil-palm-smal",
+   "type": "article"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "id-a-about-us | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "id-a-eudr-compliance-malaysia-traceabil | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "id-a-iron-toxicity-rice-paddy-soil-mana | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "id-a-kcl-potassium-chloride-oil-palm-fe | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "id-a-leonardite-humic-acid-soil-conditi | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "id-a-liming-acid-soils-tropical-malaysi | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "id-a-oil-palm-planting-density-research | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "id-a-pineapple-nutrition-management-sit | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "id-a-rspo-ish-2024-standard-changes-sma | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "id-a-rubber-ccru-2024-controlled-releas | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "id-b-cover-crops-indonesian-oil-palm | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "id-b-cover-crops-indonesian-smallholder | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "id-b-cover-crops-kalimantan-oil-palm | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "id-b-cover-crops-oil-palm-replanting-in | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "id-b-potassium-deficiency-oil-palm-smal | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "id-c-about-us | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "id-c-best-cover-crop-oil-palm-southeast | id | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "id-c-durian-fruit-set-humic-acid-drough | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "id-c-mucuna-bracteata-in-oil-palm-a-fie | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "id-c-oil-palm-trunk-recycling-replantin | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "id-c-potassium-deficiency-oil-palm-smal | id | article | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "id-d-potassium-deficiency-oil-palm-smal | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "id-e-cover-crops-indonesian-oil-palm | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "id-f-nitrogen-volatilisation-urea-oil-p | id | article | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
