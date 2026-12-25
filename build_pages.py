@@ -188,7 +188,7 @@ CSS = """<style>
 .pd .pd-copy:focus-visible{outline:3px solid var(--a);outline-offset:2px}
 @media(max-width:599px){.pd .pd-copy{width:100%%}}
 .pd .pd-emb{margin:8px 0 28px}
-.pd.pd .pd-emb>div{border-top:1px solid var(--line);margin:0 16px;padding:14px 0 16px}
+.pd.pd .pd-emb>div{border-top:1px solid var(--line);margin:0 16px;padding:14px 0 16px!important}
 .pd.pd details>summary{margin:0 44px 0 16px}
 .pd.pd details>summary::after{right:-26px}
 .pd.pd .pd-emb p{margin:0 0 12px}
@@ -260,7 +260,7 @@ QF = {
                       ok_h="Thank you, your enquiry has been sent.", ok_t='We reply within one business day (Malaysia time). If it is urgent, message us on <a href="https://wa.me/60172374058?text=Hello%20Chemiseed%2C%20I%20just%20sent%20an%20enquiry%20through%20your%20website">WhatsApp</a>.',
                       products=["Mucuna bracteata (MB)", "Pueraria javanica (PJ)", "Calopogonium mucunoides (CM)", "Calopogonium caeruleum (CC)", "Centrosema pubescens (CP)",
                                 "Cover crop seeds=Cover crop seeds, species not decided yet", "Coconut Fibre Net=Coconut fibre net (coir netting)", "SoilBoost EA=SoilBoost EA soil conditioner",
-                                "Rootlife biostimulant", "Seed Activator", "CSB Organico", "Hyacinth Plus", "RB Lure=RB Lure pheromone trap", "Eggplant Long Purple", "Squash Extra Maligat",
+                                "Rootlife biostimulant", "Seed Activator", "CSB Organico", "Hyacinth Plus", "RB Lure=RB Lure pheromone lure", "Eggplant Long Purple", "Squash Extra Maligat",
                                 "Okra Smooth Green", "Pechay Black Behi", "Pole Sitao Super Green XL", "More than one - see message=More than one (described in my message)", "Not sure yet"]),
 }
 QPAGE = {"hub": ("Data hub", "hub"), "area": ("Crop area", "crop-area"), "prices": ("Prices", "prices"), "rain": ("Rainfall", "rainfall"), "papers": ("Research index", "research-index")}
@@ -490,15 +490,15 @@ def svg_bars(B, title, sub, r, w, src):
 # The builders write the pieces in reading order and phone_fit() lays them out after translation, because the wording
 # decides where the lines break. A chart shown as an image cannot load a web font, so lines are measured with the widest
 # of Arial, Roboto and Atkinson Hyperlegible for each letter (hundredths of an em, regular then bold).
-PHONE = {"kudzu"}
+PHONE = {"kudzu", "chemiseed"}
 # 23 Dec 2026 (Kudzu audit): stores whose tool wording does not use the word "free".
-NOFREE = {"kudzu"}
+NOFREE = {"kudzu", "chemiseed"}
 # On the page the phone-size preview is held to 360 px wide. The stores' themes set max-width:100%!important on every
 # image, which is also why the 640 px limit on the wide preview has no effect; this rule has to outrank that one.
 for _name, _brand in BRANDS.items():
     _brand["pcss"] = "@media(max-width:699px){.pd.pd .pd-embimg{max-width:360px!important}}" if _name in PHONE else ""
     # 23 Dec 2026 (Kudzu audit, B5): sort buttons and the short country links were under 44 px to tap.
-    if _name == "kudzu":
+    if _name in ("kudzu", "chemiseed"):   # Chemiseed since 25 Dec 2026
         _brand["pcss"] += ".pd.pd th button{min-height:44px}.pd.pd .pd-ctry a{min-width:44px}"
 PH_W, PH_M, PH_T = 320, 14, 18.5   # canvas width, side margin, smallest text
 PW_CHARS = ' !"#$%&\'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~\xa0°·’‘“”…€ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞßàáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿ'

@@ -216,17 +216,12 @@ R('<p>The cleaned tables and the script that collects them are public at <a href
   '<p>Las tablas depuradas y el script que las recopila son públicos en <a href="{1}" rel="noopener">{2}</a>. Puede reutilizarlos con las mismas licencias, citando la fuente original.</p>',
   '<p>Pampubliko ang nilinis na mga talahanayan at ang script na kumukuha ng mga ito sa <a href="{1}" rel="noopener">{2}</a>. Maaari mong gamitin muli ang mga ito sa ilalim ng parehong lisensya, basta bigyan ng credit ang orihinal na pinagmulan.</p>')
 R('<h2>Planning tools</h2>', '<h2>Alat perancangan</h2>', '<h2>Alat perencanaan</h2>', '<h2>Herramientas de planificación</h2>', '<h2>Mga tool sa pagpaplano</h2>')
-R('<p>The data pages sit beside our free calculators: the <a href="{x}">Nitrogen Fixation Calculator</a>, the <a href="{x}">Soil Erosion Calculator</a> and the <a href="{x}">climate suitability tool</a>. <a href="{x}">See all tools</a>.</p>',
-  '<p>Halaman data ini melengkapi kalkulator percuma kami: <a href="{1}">[[ncalc]]</a>, <a href="{2}">[[ecalc]]</a> dan <a href="{3}">[[climate]]</a>. <a href="{4}">Lihat semua alat</a>.</p>',
-  '<p>Halaman data ini melengkapi kalkulator gratis kami: <a href="{1}">[[ncalc]]</a>, <a href="{2}">[[ecalc]]</a>, dan <a href="{3}">[[climate]]</a>. <a href="{4}">Lihat semua alat</a>.</p>',
-  '<p>Las páginas de datos acompañan a nuestras calculadoras gratuitas: <a href="{1}">[[ncalc]]</a>, <a href="{2}">[[ecalc]]</a> y <a href="{3}">[[climate]]</a>. <a href="{4}">Ver todas las herramientas</a>.</p>',
-  '<p>Kasama ng mga pahina ng datos ang aming mga libreng calculator: ang <a href="{1}">[[ncalc]]</a>, ang <a href="{2}">[[ecalc]]</a> at ang <a href="{3}">[[climate]]</a>. <a href="{4}">Tingnan ang lahat ng tool</a>.</p>', only=("chemiseed",))
-# 23 Dec 2026: the same sentence without the word "free", for a store in build_pages.NOFREE.
+# 23 Dec 2026 (Kudzu), 24 Dec 2026 (Chemiseed): the sentence without the word "free" (build_pages.NOFREE).
 R('<p>The data pages sit beside our calculators: the <a href="{x}">Nitrogen Fixation Calculator</a>, the <a href="{x}">Soil Erosion Calculator</a> and the <a href="{x}">climate suitability tool</a>. <a href="{x}">See all tools</a>.</p>',
   '<p>Halaman data ini melengkapi kalkulator kami: <a href="{1}">[[ncalc]]</a>, <a href="{2}">[[ecalc]]</a> dan <a href="{3}">[[climate]]</a>. <a href="{4}">Lihat semua alat</a>.</p>',
   '<p>Halaman data ini melengkapi kalkulator kami: <a href="{1}">[[ncalc]]</a>, <a href="{2}">[[ecalc]]</a>, dan <a href="{3}">[[climate]]</a>. <a href="{4}">Lihat semua alat</a>.</p>',
   '<p>Las páginas de datos acompañan a nuestras calculadoras: <a href="{1}">[[ncalc]]</a>, <a href="{2}">[[ecalc]]</a> y <a href="{3}">[[climate]]</a>. <a href="{4}">Ver todas las herramientas</a>.</p>',
-  '<p>Kasama ng mga pahina ng datos ang aming mga calculator: ang <a href="{1}">[[ncalc]]</a>, ang <a href="{2}">[[ecalc]]</a> at ang <a href="{3}">[[climate]]</a>. <a href="{4}">Tingnan ang lahat ng tool</a>.</p>', only=("kudzu",))
+  '<p>Kasama ng mga pahina ng datos ang aming mga calculator: ang <a href="{1}">[[ncalc]]</a>, ang <a href="{2}">[[ecalc]]</a> at ang <a href="{3}">[[climate]]</a>. <a href="{4}">Tingnan ang lahat ng tool</a>.</p>')
 R('Tropical plantation data', 'Data perladangan tropika', 'Data perkebunan tropis', 'Datos de plantaciones tropicales', 'Datos ng tropikal na plantasyon')
 R('Open data on tropical plantation crops compiled from FAOSTAT, the World Bank, NASA POWER and OpenAlex.',
   'Data terbuka tentang tanaman ladang tropika yang disusun daripada FAOSTAT, Bank Dunia, NASA POWER dan OpenAlex.',
@@ -1011,7 +1006,7 @@ FORM = {
         ("Coconut fibre net (coir netting)", {"ms": "Jaring sabut kelapa (coir netting)", "id": "Cocomesh (jaring sabut kelapa)", "es": "Red de fibra de coco (malla de coco)"}),
         ("SoilBoost EA soil conditioner", {"ms": "Perapi tanah SoilBoost EA", "id": "Pembenah tanah SoilBoost EA", "es": "Acondicionador de suelo SoilBoost EA"}),
         ("Rootlife biostimulant", {"ms": "Biostimulan Rootlife", "id": "Biostimulan Rootlife", "es": "Bioestimulante Rootlife"}),
-        ("RB Lure pheromone trap", {"ms": "Perangkap feromon RB Lure", "id": "Perangkap feromon RB Lure", "es": "Trampa de feromona RB Lure"}),
+        ("RB Lure pheromone lure", {"ms": "Umpan feromon RB Lure", "id": "Umpan feromon RB Lure", "es": "Cebo de feromona RB Lure"}),
         ("More than one (described in my message)", {"ms": "Lebih daripada satu (diterangkan dalam mesej saya)", "id": "Lebih dari satu (dijelaskan dalam pesan saya)", "es": "Más de uno (descrito en mi mensaje)"}),
         ("Not sure yet", {"ms": "Belum pasti", "id": "Belum pasti", "es": "Aún no lo sé"}),
         ("Area (ha) or quantity needed", {"ms": "Keluasan (ha) atau kuantiti diperlukan", "id": "Luas (ha) atau jumlah yang dibutuhkan", "es": "Superficie (ha) o cantidad necesaria"}),
@@ -1096,8 +1091,7 @@ def run_form(block, brand, lang, hits):
             block = block.replace(en, tr)
         hits[("form", i)] = hits.get(("form", i), 0) + n
     # 24 Dec 2026: the country list reads in the page's language (as on the contact page); the form still sends the English name
-    # Kudzu only for now: Chemiseed's pages follow in its own round (its contact page has the names in ms, id, es)
-    for en, tr in (COUNTRY_NAMES.get(lang, {}) if brand == "kudzu" else {}).items():
+    for en, tr in (COUNTRY_NAMES.get(lang, {}) if brand == "kudzu" else COUNTRY_NAMES["chemiseed"].get(lang, {})).items():
         q = en.replace("'", "&#x27;")
         for a in {en, q}:
             block = block.replace("<option>%s</option>" % a, '<option value="%s">%s</option>' % (a, tr.replace("'", "&#x27;")))

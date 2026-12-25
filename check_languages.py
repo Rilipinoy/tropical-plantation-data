@@ -36,7 +36,7 @@ def skeleton(b):
     b = re.sub(r"<option>([^<]*)</option>", lambda m: "<option value='%s'></option>" % html.unescape(m.group(1)), b)
     b = re.sub(r"(<option value='[^']*'[^>]*>)[^<]*", r"\1", b)
     b = re.sub(r"(wa\.me/\d+)\?text=[^'\"]*", r"\1", b)
-    return re.findall(r"<[^>]+>", b)
+    return [html.unescape(x) for x in re.findall(r"<[^>]+>", b)]   # a value written with &#x27; is the same value
 
 def nums(text, lang):
     text = html.unescape(re.sub(r"<[^>]+>", " ", text))
