@@ -1,7 +1,7 @@
 {
  "store": "chemiseed",
  "active": true,
- "apply": false,
+ "apply": true,
  "languages": ["ms", "id", "es", "fr", "pt-BR", "th"],
  "report_outdated": true,
  "status": "PUSHED 25 Dec 2026 on Shaharil's yes of 25 Dec, 08:11 MYT (\"yes\" to the five Chemiseed points, number 2). PREPARED 25 Dec 2026. Malay, Indonesian, one Spanish and two Portuguese texts of Chemiseed: words left from a machine translation that say something else than the English (price per tonne written as a word that means devil, weevil called borer, bagworm called nettle caterpillar, orange fronds called yellow, colonisation written as colonial rule, water-holding capacity written as electrical conductivity). No figure, price or claim is changed. Waits for the Chemiseed phase and Shaharil's yes. DRY RUN FIRST: apply only if every rule reports exactly the number in its field expected, and 0 errors.",
