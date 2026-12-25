@@ -1,14 +1,14 @@
 {
  "store": "chemiseed",
  "active": true,
- "apply": false,
+ "apply": true,
  "languages": [
   "ms",
   "id",
   "es"
  ],
  "report_outdated": true,
- "status": "His yes of 25 Dec 2026, 19:50 MYT ('yes to all', point 8). Banana trial: \"all differences were statistically significant\" was not right for one of them: leaves produced, control 9.1 b and SoilBoost EA alone 10.8 b, share a letter in the Duncan test. The sentences now say what the report says. Source: terminal report of the trial (FPA EUP 3227), Table 1 and the analysis tables, read on Shaharil's Mac 25 Dec 2026. DRY RUN FIRST: apply only if every rule reports exactly the number in its field expected, and 0 errors.",
+ "status": "His yes of 25 Dec 2026, 19:50 MYT ('yes to all', point 8). Banana trial: \"all differences were statistically significant\" was not right for one of them: leaves produced, control 9.1 b and SoilBoost EA alone 10.8 b, share a letter in the Duncan test. The sentences now say what the report says. Source: terminal report of the trial (FPA EUP 3227), Table 1 and the analysis tables, read on Shaharil's Mac 25 Dec 2026. DRY RUN FIRST: apply only if every rule reports exactly the number in its field expected, and 0 errors. Dry run 25 Dec 20:20: every rule exact, 0 errors.",
  "refresh": [
   {
    "type": "page",
