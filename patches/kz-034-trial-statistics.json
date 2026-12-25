@@ -1,0 +1,86 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "fil",
+  "es",
+  "id"
+ ],
+ "report_outdated": true,
+ "status": "His yes of 25 Dec 2026, 19:50 MYT ('yes to all', point 8). Evidence Hub, banana trial: same correction as cs-054. Source: terminal report of the trial (FPA EUP 3227), Table 1 and the analysis tables, read on Shaharil's Mac 25 Dec 2026. DRY RUN FIRST.",
+ "refresh": [
+  {
+   "type": "page",
+   "handle": "evidence-hub",
+   "locale": "fil",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "evidence-hub",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "evidence-hub",
+   "locale": "id",
+   "key": "body_html"
+  }
+ ],
+ "rules": [
+  {
+   "id": "below-hub-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "Differences\\ below\\ were\\ reported\\ as\\ statistically\\ significant\\ \\(p\\ \\&lt;\\ 0\\.01\\)\\.",
+   "put": "Growth differed significantly between the treatments in all four measures (p &lt; 0.01). For the number of leaves produced, SoilBoost EA alone and the control do not differ significantly (Duncan's multiple range test).",
+   "expected": 1
+  },
+  {
+   "id": "below-hub-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "Iniulat\\ na\\ statistically\\ significant\\ ang\\ mga\\ pagkakaiba\\ sa\\ ibaba\\ \\(p\\ \\&lt;\\ 0\\.01\\)\\.",
+   "put": "Statistically significant ang pagkakaiba ng paglaki sa pagitan ng mga treatment sa lahat ng apat na sukat (p &lt; 0.01). Sa bilang ng mga dahong nailabas, walang significant na pagkakaiba ang SoilBoost EA lamang at ang kontrol (Duncan's multiple range test).",
+   "expected": 1
+  },
+  {
+   "id": "below-hub-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "Las\\ diferencias\\ que\\ aparecen\\ a\\ continuación\\ se\\ reportaron\\ como\\ estadísticamente\\ significativas\\ \\(p\\ \\&lt;\\ 0,01\\)\\.",
+   "put": "El crecimiento difirió significativamente entre los tratamientos en las cuatro medidas (p &lt; 0,01). En el número de hojas producidas, SoilBoost EA solo y el testigo no difieren significativamente (prueba de rango múltiple de Duncan).",
+   "expected": 1
+  },
+  {
+   "id": "below-hub-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "Perbedaan\\ di\\ bawah\\ ini\\ dilaporkan\\ signifikan\\ secara\\ statistik\\ \\(p\\ \\&lt;\\ 0,01\\)\\.",
+   "put": "Pertumbuhan berbeda nyata antarperlakuan pada keempat ukuran (p &lt; 0,01). Untuk jumlah daun yang dihasilkan, SoilBoost EA saja dan kontrol tidak berbeda nyata (uji jarak berganda Duncan).",
+   "expected": 1
+  }
+ ]
+}

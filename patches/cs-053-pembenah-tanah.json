@@ -1,0 +1,350 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "id"
+ ],
+ "report_outdated": true,
+ "status": "His yes of 25 Dec 2026, 19:50 MYT ('yes to all', point 7). Indonesian texts of Chemiseed: the word 'kondisioner' (28 places in the texts of 8 pages and 13 articles) becomes 'pembenah tanah', the official term (Permentan 01/2019) and the word our own Indonesian pages use 750 times. No figure, price or claim is changed. The names of the collection, two products, one page and one article change through the connector in the same step (stage 2 table, claude/Indonesia_Fold_Preflight_Results_2026-12-25.md). DRY RUN FIRST: apply only if every rule reports exactly the number in its field expected, and 0 errors.",
+ "rules": [
+  {
+   "id": "id-c-durian-fruit-set-humic-acid-drough",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "durian-fruit-set-humic-acid-drought-resilience"
+   ],
+   "find": "\\bkondisioner\\ tanah",
+   "put": "pembenah tanah",
+   "expected": 1
+  },
+  {
+   "id": "id-a-eudr-compliance-malaysia-traceabil",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "eudr-compliance-malaysia-traceability-2026"
+   ],
+   "find": "Kondisioner\\ Tanah",
+   "put": "Pembenah Tanah",
+   "expected": 1
+  },
+  {
+   "id": "id-a-iron-toxicity-rice-paddy-soil-mana",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "iron-toxicity-rice-paddy-soil-management-malaysia"
+   ],
+   "find": "Kondisioner\\ Tanah",
+   "put": "Pembenah Tanah",
+   "expected": 1
+  },
+  {
+   "id": "id-a-kcl-potassium-chloride-oil-palm-fe",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "kcl-potassium-chloride-oil-palm-fertiliser-guide"
+   ],
+   "find": "Kondisioner\\ Tanah",
+   "put": "Pembenah Tanah",
+   "expected": 1
+  },
+  {
+   "id": "id-a-liming-acid-soils-tropical-malaysi",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "liming-acid-soils-tropical-malaysia-guide"
+   ],
+   "find": "Kondisioner\\ Tanah",
+   "put": "Pembenah Tanah",
+   "expected": 1
+  },
+  {
+   "id": "id-c-mucuna-bracteata-in-oil-palm-a-fie",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ],
+   "find": "\\bkondisioner\\ tanah",
+   "put": "pembenah tanah",
+   "expected": 1
+  },
+  {
+   "id": "id-f-nitrogen-volatilisation-urea-oil-p",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic"
+   ],
+   "find": "\\bkondisioner\\ biologis",
+   "put": "pembenah tanah biologis",
+   "expected": 1
+  },
+  {
+   "id": "id-a-oil-palm-planting-density-research",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-planting-density-research-malaysia"
+   ],
+   "find": "Kondisioner\\ Tanah",
+   "put": "Pembenah Tanah",
+   "expected": 1
+  },
+  {
+   "id": "id-c-oil-palm-trunk-recycling-replantin",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-trunk-recycling-replanting-zero-burn-malaysia-soil-organic-matter"
+   ],
+   "find": "\\bkondisioner\\ tanah",
+   "put": "pembenah tanah",
+   "expected": 1
+  },
+  {
+   "id": "id-a-pineapple-nutrition-management-sit",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pineapple-nutrition-management-site-specific-malaysia"
+   ],
+   "find": "Kondisioner\\ Tanah",
+   "put": "Pembenah Tanah",
+   "expected": 1
+  },
+  {
+   "id": "id-b-potassium-deficiency-oil-palm-smal",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "potassium-deficiency-oil-palm-smallholder"
+   ],
+   "find": "Kondisioner\\ tanah",
+   "put": "Pembenah tanah",
+   "expected": 1
+  },
+  {
+   "id": "id-c-potassium-deficiency-oil-palm-smal",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "potassium-deficiency-oil-palm-smallholder"
+   ],
+   "find": "\\bkondisioner\\ tanah",
+   "put": "pembenah tanah",
+   "expected": 2
+  },
+  {
+   "id": "id-d-potassium-deficiency-oil-palm-smal",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "potassium-deficiency-oil-palm-smallholder"
+   ],
+   "find": "Kondisioner\\ dapat\\ membantu",
+   "put": "Pembenah tanah dapat membantu",
+   "expected": 1
+  },
+  {
+   "id": "id-a-rspo-ish-2024-standard-changes-sma",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rspo-ish-2024-standard-changes-smallholder-guide"
+   ],
+   "find": "Kondisioner\\ Tanah",
+   "put": "Pembenah Tanah",
+   "expected": 1
+  },
+  {
+   "id": "id-a-rubber-ccru-2024-controlled-releas",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-ccru-2024-controlled-release-urea-hevea"
+   ],
+   "find": "Kondisioner\\ Tanah",
+   "put": "Pembenah Tanah",
+   "expected": 1
+  },
+  {
+   "id": "id-a-about-us",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "Kondisioner\\ Tanah",
+   "put": "Pembenah Tanah",
+   "expected": 1
+  },
+  {
+   "id": "id-c-about-us",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us"
+   ],
+   "find": "\\bkondisioner\\ tanah",
+   "put": "pembenah tanah",
+   "expected": 1
+  },
+  {
+   "id": "id-c-best-cover-crop-oil-palm-southeast",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "best-cover-crop-oil-palm-southeast-asia"
+   ],
+   "find": "\\bkondisioner\\ tanah",
+   "put": "pembenah tanah",
+   "expected": 2
+  },
+  {
+   "id": "id-a-knowledge-hub",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "knowledge-hub"
+   ],
+   "find": "Kondisioner\\ Tanah",
+   "put": "Pembenah Tanah",
+   "expected": 1
+  },
+  {
+   "id": "id-b-knowledge-hub",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "knowledge-hub"
+   ],
+   "find": "Kondisioner\\ tanah",
+   "put": "Pembenah tanah",
+   "expected": 1
+  },
+  {
+   "id": "id-a-leonardite-humic-acid-soil-conditi",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "Kondisioner\\ Tanah",
+   "put": "Pembenah Tanah",
+   "expected": 1
+  },
+  {
+   "id": "id-b-cover-crops-oil-palm-replanting-in",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-oil-palm-replanting-indonesia"
+   ],
+   "find": "Kondisioner\\ tanah",
+   "put": "Pembenah tanah",
+   "expected": 1
+  },
+  {
+   "id": "id-b-cover-crops-indonesian-smallholder",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-indonesian-smallholders"
+   ],
+   "find": "Kondisioner\\ tanah",
+   "put": "Pembenah tanah",
+   "expected": 1
+  },
+  {
+   "id": "id-b-cover-crops-indonesian-oil-palm",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-indonesian-oil-palm"
+   ],
+   "find": "Kondisioner\\ tanah",
+   "put": "Pembenah tanah",
+   "expected": 1
+  },
+  {
+   "id": "id-e-cover-crops-indonesian-oil-palm",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-indonesian-oil-palm"
+   ],
+   "find": "antara\\ kondisioner\\ dan",
+   "put": "antara pembenah tanah dan",
+   "expected": 1
+  },
+  {
+   "id": "id-b-cover-crops-kalimantan-oil-palm",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-kalimantan-oil-palm"
+   ],
+   "find": "Kondisioner\\ tanah",
+   "put": "Pembenah tanah",
+   "expected": 1
+  }
+ ]
+}

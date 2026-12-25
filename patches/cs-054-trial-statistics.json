@@ -1,0 +1,260 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es"
+ ],
+ "report_outdated": true,
+ "status": "His yes of 25 Dec 2026, 19:50 MYT ('yes to all', point 8). Banana trial: \"all differences were statistically significant\" was not right for one of them: leaves produced, control 9.1 b and SoilBoost EA alone 10.8 b, share a letter in the Duncan test. The sentences now say what the report says. Source: terminal report of the trial (FPA EUP 3227), Table 1 and the analysis tables, read on Shaharil's Mac 25 Dec 2026. DRY RUN FIRST: apply only if every rule reports exactly the number in its field expected, and 0 errors.",
+ "refresh": [
+  {
+   "type": "page",
+   "handle": "evidence-hub",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "evidence-hub",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "evidence-hub",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "locale": "es",
+   "key": "body_html"
+  }
+ ],
+ "rules": [
+  {
+   "id": "all-growth-hub-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "All\\ growth\\ differences\\ were\\ statistically\\ significant\\ \\(p\\ \\&lt;\\ 0\\.01\\)\\.",
+   "put": "Growth differed significantly between the treatments (p &lt; 0.01).",
+   "expected": 1
+  },
+  {
+   "id": "all-growth-trial-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "All\\ growth\\ differences\\ were\\ statistically\\ significant\\ \\(p\\ \\&lt;\\ 0\\.01\\)\\.",
+   "put": "Growth differed significantly between the treatments (p &lt; 0.01).",
+   "expected": 1
+  },
+  {
+   "id": "below-trial-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "All\\ differences\\ below\\ were\\ statistically\\ significant\\ \\(p\\ \\&lt;\\ 0\\.01\\)\\.",
+   "put": "Growth differed significantly between the treatments in all four measures (p &lt; 0.01). For the number of leaves produced, SoilBoost EA alone and the control do not differ significantly (Duncan's multiple range test).",
+   "expected": 1
+  },
+  {
+   "id": "caption-trial-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "Differences\\ significant\\ at\\ p\\ \\&lt;\\ 0\\.01\\.",
+   "put": "The treatments shown differ significantly.",
+   "expected": 1
+  },
+  {
+   "id": "all-growth-hub-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "Semua\\ perbezaan\\ pertumbuhan\\ adalah\\ signifikan\\ secara\\ statistik\\ \\(p\\ \\&lt;\\ 0\\.01\\)\\.",
+   "put": "Pertumbuhan berbeza secara signifikan antara rawatan (p &lt; 0.01).",
+   "expected": 1
+  },
+  {
+   "id": "all-growth-trial-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "Semua\\ perbezaan\\ pertumbuhan\\ adalah\\ signifikan\\ secara\\ statistik\\ \\(p\\ \\&lt;\\ 0\\.01\\)\\.",
+   "put": "Pertumbuhan berbeza secara signifikan antara rawatan (p &lt; 0.01).",
+   "expected": 1
+  },
+  {
+   "id": "below-trial-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "Semua\\ perbezaan\\ di\\ bawah\\ adalah\\ signifikan\\ secara\\ statistik\\ \\(p\\ \\&lt;\\ 0\\.01\\)\\.",
+   "put": "Pertumbuhan berbeza secara signifikan antara rawatan bagi keempat-empat ukuran (p &lt; 0.01). Bagi bilangan daun yang dihasilkan, SoilBoost EA sahaja dan kawalan tidak berbeza secara signifikan (ujian julat berganda Duncan).",
+   "expected": 1
+  },
+  {
+   "id": "caption-trial-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "Perbezaan\\ signifikan\\ pada\\ p\\ \\&lt;\\ 0\\.01\\.",
+   "put": "Rawatan yang ditunjukkan berbeza secara signifikan.",
+   "expected": 1
+  },
+  {
+   "id": "all-growth-hub-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "Semua\\ perbedaan\\ pertumbuhan\\ signifikan\\ secara\\ statistik\\ \\(p\\ \\&lt;\\ 0,01\\)\\.",
+   "put": "Pertumbuhan berbeda nyata antarperlakuan (p &lt; 0,01).",
+   "expected": 1
+  },
+  {
+   "id": "all-growth-trial-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "Semua\\ perbedaan\\ pertumbuhan\\ signifikan\\ secara\\ statistik\\ \\(p\\ \\&lt;\\ 0,01\\)\\.",
+   "put": "Pertumbuhan berbeda nyata antarperlakuan (p &lt; 0,01).",
+   "expected": 1
+  },
+  {
+   "id": "below-trial-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "Semua\\ perbedaan\\ di\\ bawah\\ ini\\ signifikan\\ secara\\ statistik\\ \\(p\\ \\&lt;\\ 0,01\\)\\.",
+   "put": "Pertumbuhan berbeda nyata antarperlakuan pada keempat ukuran (p &lt; 0,01). Untuk jumlah daun yang dihasilkan, SoilBoost EA saja dan kontrol tidak berbeda nyata (uji jarak berganda Duncan).",
+   "expected": 1
+  },
+  {
+   "id": "caption-trial-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "Perbedaan\\ signifikan\\ pada\\ p\\ \\&lt;\\ 0,01\\.",
+   "put": "Perlakuan yang ditampilkan berbeda nyata.",
+   "expected": 1
+  },
+  {
+   "id": "all-growth-hub-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "Todas\\ las\\ diferencias\\ de\\ crecimiento\\ fueron\\ estadísticamente\\ significativas\\ \\(p\\ \\&lt;\\ 0,01\\)\\.",
+   "put": "El crecimiento difirió significativamente entre los tratamientos (p &lt; 0,01).",
+   "expected": 1
+  },
+  {
+   "id": "all-growth-trial-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "Todas\\ las\\ diferencias\\ de\\ crecimiento\\ fueron\\ estadísticamente\\ significativas\\ \\(p\\ \\&lt;\\ 0,01\\)\\.",
+   "put": "El crecimiento difirió significativamente entre los tratamientos (p &lt; 0,01).",
+   "expected": 1
+  },
+  {
+   "id": "below-trial-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "Todas\\ las\\ diferencias\\ siguientes\\ fueron\\ estadísticamente\\ significativas\\ \\(p\\ \\&lt;\\ 0,01\\)\\.",
+   "put": "El crecimiento difirió significativamente entre los tratamientos en las cuatro medidas (p &lt; 0,01). En el número de hojas producidas, SoilBoost EA solo y el testigo no difieren significativamente (prueba de rango múltiple de Duncan).",
+   "expected": 1
+  },
+  {
+   "id": "caption-trial-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "Diferencias\\ significativas\\ con\\ p\\ \\&lt;\\ 0,01\\.",
+   "put": "Los tratamientos mostrados difieren significativamente.",
+   "expected": 1
+  }
+ ]
+}
