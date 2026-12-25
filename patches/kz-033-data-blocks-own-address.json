@@ -1,0 +1,364 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": ["fil", "es", "id", "ar", "fr"],
+ "report_outdated": true,
+ "status": "PREPARED 25 Dec 2026, NOT PUSHED: data blocks inside translated texts name the page address in that language and carry the translated headline; Indonesian words around the lure say pest management. Needs his yes.",
+ "rules": [
+  {
+   "id": "own-cover-crop-seeds-southeast-asia-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-southeast-asia"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://www\\.kudzuseeds\\.com/pages/cover\\-crop\\-seeds\\-southeast\\-asia\"",
+   "put": "\\1\"https://www.kudzuseeds.com/fil/pages/cover-crop-seeds-southeast-asia\"",
+   "expected": 1
+  },
+  {
+   "id": "own-cover-crop-seeds-southeast-asia-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-southeast-asia"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://www\\.kudzuseeds\\.com/pages/cover\\-crop\\-seeds\\-southeast\\-asia\"",
+   "put": "\\1\"https://www.kudzuseeds.com/id/pages/cover-crop-seeds-southeast-asia\"",
+   "expected": 1
+  },
+  {
+   "id": "own-cover-crop-seeds-southeast-asia-id-b",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-southeast-asia"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://kudzuseeds\\.com/pages/cover\\-crop\\-seeds\\-southeast\\-asia\"",
+   "put": "\\1\"https://kudzuseeds.com/id/pages/cover-crop-seeds-southeast-asia\"",
+   "expected": 1
+  },
+  {
+   "id": "own-cover-crop-seeds-latin-america-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-latin-america"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://www\\.kudzuseeds\\.com/pages/cover\\-crop\\-seeds\\-latin\\-america\"",
+   "put": "\\1\"https://www.kudzuseeds.com/fil/pages/cover-crop-seeds-latin-america\"",
+   "expected": 1
+  },
+  {
+   "id": "own-cover-crop-seeds-latin-america-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-latin-america"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://www\\.kudzuseeds\\.com/pages/cover\\-crop\\-seeds\\-latin\\-america\"",
+   "put": "\\1\"https://www.kudzuseeds.com/id/pages/cover-crop-seeds-latin-america\"",
+   "expected": 1
+  },
+  {
+   "id": "own-cover-crop-seeds-latin-america-id-b",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-latin-america"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://kudzuseeds\\.com/pages/cover\\-crop\\-seeds\\-latin\\-america\"",
+   "put": "\\1\"https://kudzuseeds.com/id/pages/cover-crop-seeds-latin-america\"",
+   "expected": 1
+  },
+  {
+   "id": "words-cover-crop-seeds-latin-america-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-latin-america"
+   ],
+   "find": "(\"name\":\\s*)\"Cover\\ Crop\\ Seeds\\ Supplier\\ for\\ Latin\\ America\"",
+   "put": "\\1\"Pemasok benih tanaman penutup tanah untuk Amerika Latin\"",
+   "expected": 1
+  },
+  {
+   "id": "words-cover-crop-seeds-latin-america-id-2",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-latin-america"
+   ],
+   "find": "(\"headline\":\\s*)\"Cover\\ Crop\\ Seeds\\ for\\ Latin\\ American\\ Plantations\"",
+   "put": "\\1\"Pemasok benih tanaman penutup tanah untuk Amerika Latin\"",
+   "expected": 1
+  },
+  {
+   "id": "own-cover-crop-seeds-south-asia-india-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-south-asia-india"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://www\\.kudzuseeds\\.com/pages/cover\\-crop\\-seeds\\-south\\-asia\\-india\"",
+   "put": "\\1\"https://www.kudzuseeds.com/fil/pages/cover-crop-seeds-south-asia-india\"",
+   "expected": 1
+  },
+  {
+   "id": "own-cover-crop-seeds-south-asia-india-id-b",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-south-asia-india"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://kudzuseeds\\.com/pages/cover\\-crop\\-seeds\\-south\\-asia\\-india\"",
+   "put": "\\1\"https://kudzuseeds.com/id/pages/cover-crop-seeds-south-asia-india\"",
+   "expected": 1
+  },
+  {
+   "id": "own-cover-crop-seeds-south-asia-india-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-south-asia-india"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://www\\.kudzuseeds\\.com/pages/cover\\-crop\\-seeds\\-south\\-asia\\-india\"",
+   "put": "\\1\"https://www.kudzuseeds.com/id/pages/cover-crop-seeds-south-asia-india\"",
+   "expected": 1
+  },
+  {
+   "id": "words-cover-crop-seeds-south-asia-in-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-south-asia-india"
+   ],
+   "find": "(\"name\":\\s*)\"Cover\\ Crop\\ Seeds\\ Supplier\\ for\\ India\\ and\\ South\\ Asia\"",
+   "put": "\\1\"Pemasok benih tanaman penutup tanah untuk India dan Asia Selatan\"",
+   "expected": 1
+  },
+  {
+   "id": "words-cover-crop-seeds-south-asia-in-id-2",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-south-asia-india"
+   ],
+   "find": "(\"headline\":\\s*)\"Cover\\ Crop\\ Seeds\\ for\\ South\\ Asian\\ Plantations\"",
+   "put": "\\1\"Pemasok benih tanaman penutup tanah untuk India dan Asia Selatan\"",
+   "expected": 1
+  },
+  {
+   "id": "own-cover-crop-seeds-africa-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-africa"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://www\\.kudzuseeds\\.com/pages/cover\\-crop\\-seeds\\-africa\"",
+   "put": "\\1\"https://www.kudzuseeds.com/fil/pages/cover-crop-seeds-africa\"",
+   "expected": 3
+  },
+  {
+   "id": "own-cover-crop-seeds-africa-id-b",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-africa"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://kudzuseeds\\.com/pages/cover\\-crop\\-seeds\\-africa\"",
+   "put": "\\1\"https://kudzuseeds.com/id/pages/cover-crop-seeds-africa\"",
+   "expected": 1
+  },
+  {
+   "id": "own-cover-crop-seeds-africa-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-africa"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://www\\.kudzuseeds\\.com/pages/cover\\-crop\\-seeds\\-africa\"",
+   "put": "\\1\"https://www.kudzuseeds.com/id/pages/cover-crop-seeds-africa\"",
+   "expected": 1
+  },
+  {
+   "id": "words-cover-crop-seeds-africa-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-africa"
+   ],
+   "find": "(\"name\":\\s*)\"Cover\\ Crop\\ Seeds\\ Supplier\\ for\\ Africa\\ \\|\\ Nigeria,\\ Ghana,\\ Cameroon,\\ Ivory\\ Coast,\\ Tanzania\"",
+   "put": "\\1\"Pemasok benih tanaman penutup tanah untuk Afrika\"",
+   "expected": 1
+  },
+  {
+   "id": "words-cover-crop-seeds-africa-id-2",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-africa"
+   ],
+   "find": "(\"headline\":\\s*)\"Cover\\ Crop\\ Seeds\\ for\\ African\\ Plantations\"",
+   "put": "\\1\"Pemasok benih tanaman penutup tanah untuk Afrika\"",
+   "expected": 1
+  },
+  {
+   "id": "own-about-pueraria-javanica-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-pueraria-javanica"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://www\\.kudzuseeds\\.com/pages/about\\-pueraria\\-javanica\"",
+   "put": "\\1\"https://www.kudzuseeds.com/fil/pages/about-pueraria-javanica\"",
+   "expected": 1
+  },
+  {
+   "id": "words-about-pueraria-javanica-fil-1",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-pueraria-javanica"
+   ],
+   "find": "(\"headline\":\\s*)\"Pueraria\\ javanica\\ vs\\ Invasive\\ Kudzu:\\ About\\ Our\\ Name\"",
+   "put": "\\1\"Pueraria javanica vs. agresibong kudzu: tungkol sa aming pangalan\"",
+   "expected": 1
+  },
+  {
+   "id": "words-about-pueraria-javanica-fil-2",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-pueraria-javanica"
+   ],
+   "find": "(\"description\":\\s*)\"Both\\ plants\\ belong\\ to\\ the\\ genus\\ Pueraria,\\ but\\ they\\ are\\ distinct\\ species\\ adapted\\ to\\ very\\ different\\ climates\\ and\\ used\\ for\\ very\\ different\\ purposes\\.\\ Given\\ our\\ company\\ name,\\ the\\ confusion\\ is\\ understandable,\\ so\\ here\\ is\\ a\\ clear\\ comparison\\.\"",
+   "put": "\\1\"Ang Pueraria javanica (PJ) ay isang hindi sumasalakay na tropikal na forage legume, hindi ang mapanirang temperate kudzu (P. montana). Alamin ang pagkakaiba.\"",
+   "expected": 1
+  },
+  {
+   "id": "own-about-pueraria-javanica-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-pueraria-javanica"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://www\\.kudzuseeds\\.com/pages/about\\-pueraria\\-javanica\"",
+   "put": "\\1\"https://www.kudzuseeds.com/id/pages/about-pueraria-javanica\"",
+   "expected": 1
+  },
+  {
+   "id": "words-about-pueraria-javanica-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-pueraria-javanica"
+   ],
+   "find": "(\"headline\":\\s*)\"Pueraria\\ javanica\\ vs\\ Invasive\\ Kudzu:\\ About\\ Our\\ Name\"",
+   "put": "\\1\"Pueraria javanica vs kudzu invasif: tentang nama kami\"",
+   "expected": 1
+  },
+  {
+   "id": "words-about-pueraria-javanica-id-2",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-pueraria-javanica"
+   ],
+   "find": "(\"description\":\\s*)\"Both\\ plants\\ belong\\ to\\ the\\ genus\\ Pueraria,\\ but\\ they\\ are\\ distinct\\ species\\ adapted\\ to\\ very\\ different\\ climates\\ and\\ used\\ for\\ very\\ different\\ purposes\\.\\ Given\\ our\\ company\\ name,\\ the\\ confusion\\ is\\ understandable,\\ so\\ here\\ is\\ a\\ clear\\ comparison\\.\"",
+   "put": "\\1\"Pueraria javanica (PJ) adalah legum forbs tropis yang tidak invasif, bukan kudzu temperata (P. montana) yang invasif. Pelajari perbedaannya.\"",
+   "expected": 1
+  },
+  {
+   "id": "hama-1",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "kudzu-rb-lure",
+    "cane-phorus"
+   ],
+   "find": "Pengendalian Hama",
+   "put": "Pengelolaan Hama",
+   "expected": 2
+  },
+  {
+   "id": "hama-2",
+   "locale": "id",
+   "types": [
+    "collection"
+   ],
+   "handles": [
+    "pest-management"
+   ],
+   "find": "Pengendalian hama",
+   "put": "Pengelolaan hama",
+   "expected": 2
+  },
+  {
+   "id": "hama-3",
+   "locale": "id",
+   "types": [
+    "collection"
+   ],
+   "handles": [
+    "frontpage",
+    "cover-crop-seeds",
+    "pest-management"
+   ],
+   "find": "pengendalian hama(?! terpadu)",
+   "put": "pengelolaan hama",
+   "expected": 4
+  }
+ ]
+}
