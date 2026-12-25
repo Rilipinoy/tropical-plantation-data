@@ -1,0 +1,309 @@
+{
+ "check": [],
+ "errors": [],
+ "left_after": [],
+ "mode": "applied",
+ "outdated": [],
+ "patch": "cs-054-trial-statistics",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "All growth differences were statistically significant (p &lt; 0.01)."
+   ],
+   "n": 1,
+   "near": " with the strongest results when combined with a balanced fertiliser programme. All growth differences were statistically significant (p &lt; 0.01).</p>\n<p><a href=\"/pages/soilboost-ea-banana-field-trial-fpa-3227\" style=\"color:#",
+   "note": false,
+   "rule": "all-growth-hub-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Semua perbezaan pertumbuhan adalah signifikan secara statistik (p &lt; 0.01)."
+   ],
+   "n": 1,
+   "near": "i tanah, dengan hasil terkuat apabila digabungkan dengan program baja seimbang. Semua perbezaan pertumbuhan adalah signifikan secara statistik (p &lt; 0.01).</p>\n\n<p><a href=\"/ms/pages/soilboost-ea-banana-field-trial-fpa-3227\" style=\"col",
+   "note": false,
+   "rule": "all-growth-hub-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Semua perbedaan pertumbuhan signifikan secara statistik (p &lt; 0,01)."
+   ],
+   "n": 1,
+   "near": " dengan hasil terkuat ketika dikombinasikan dengan program pupuk yang seimbang. Semua perbedaan pertumbuhan signifikan secara statistik (p &lt; 0,01).</p>\n\n<p><a href=\"/id/pages/soilboost-ea-banana-field-trial-fpa-3227\" style=\"col",
+   "note": false,
+   "rule": "all-growth-hub-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Todas las diferencias de crecimiento fueron estadísticamente significativas (p &lt; 0,01)."
+   ],
+   "n": 1,
+   "near": "jores resultados cuando se combinó con un programa de fertilización balanceado. Todas las diferencias de crecimiento fueron estadísticamente significativas (p &lt; 0,01).</p>\n<p><a href=\"/es/pages/ensayo-campo-soilboost-ea-banano-fpa-3227\" style=\"col",
+   "note": false,
+   "rule": "all-growth-hub-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "All growth differences were statistically significant (p &lt; 0.01)."
+   ],
+   "n": 1,
+   "near": "ced fertiliser programme (girth and height roughly doubled versus the control). All growth differences were statistically significant (p &lt; 0.01). SoilBoost EA is a humic-acid soil conditioner that helps fertiliser work harder",
+   "note": false,
+   "rule": "all-growth-trial-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "All differences below were statistically significant (p &lt; 0.01)."
+   ],
+   "n": 1,
+   "near": "</tbody>\n</table></div>\n<h2>Growth results (3 months after application)</h2>\n<p>All differences below were statistically significant (p &lt; 0.01). The best combination shown is T4 (full fertiliser plus SoilBoost EA at 100% rat",
+   "note": false,
+   "rule": "below-trial-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Differences significant at p &lt; 0.01."
+   ],
+   "n": 1,
+   "near": "ption>Lacatan banana seedling height, 3 months after application. FPA EUP 3227. Differences significant at p &lt; 0.01.</figcaption>\n</figure>\n<h2>Soil and nutrition findings</h2>\n<ul>\n<li>\n<strong>N",
+   "note": false,
+   "rule": "caption-trial-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Semua perbezaan pertumbuhan adalah signifikan secara statistik (p &lt; 0.01)."
+   ],
+   "n": 1,
+   "near": " seimbang (lilitan dan ketinggian kira-kira dua kali ganda berbanding kawalan). Semua perbezaan pertumbuhan adalah signifikan secara statistik (p &lt; 0.01). SoilBoost EA ialah perapi tanah asid humik yang membantu baja berfungsi dengan ",
+   "note": false,
+   "rule": "all-growth-trial-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Semua perbezaan di bawah adalah signifikan secara statistik (p &lt; 0.01)."
+   ],
+   "n": 1,
+   "near": "body>\n\n\n</table>\n\n<h2>Keputusan pertumbuhan (3 bulan selepas aplikasi)</h2>\n\n<p>Semua perbezaan di bawah adalah signifikan secara statistik (p &lt; 0.01). Kombinasi terbaik yang ditunjukkan ialah T4 (baja penuh ditambah SoilBoost EA p",
+   "note": false,
+   "rule": "below-trial-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Perbezaan signifikan pada p &lt; 0.01."
+   ],
+   "n": 1,
+   "near": "n>Ketinggian anak benih pisang Lacatan, 3 bulan selepas aplikasi. FPA EUP 3227. Perbezaan signifikan pada p &lt; 0.01.</figcaption>\n</figure>\n<h2>Penemuan tanah dan nutrisi</h2>\n\n<ul>\n\n<li>\n\n<strong",
+   "note": false,
+   "rule": "caption-trial-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Semua perbedaan pertumbuhan signifikan secara statistik (p &lt; 0,01)."
+   ],
+   "n": 1,
+   "near": "an seimbang (lingkar dan tinggi kira-kira dua kali lipat dibandingkan kontrol). Semua perbedaan pertumbuhan signifikan secara statistik (p &lt; 0,01). SoilBoost EA adalah pembenah tanah asam humat yang membantu pupuk bekerja lebih",
+   "note": false,
+   "rule": "all-growth-trial-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Semua perbedaan di bawah ini signifikan secara statistik (p &lt; 0,01)."
+   ],
+   "n": 1,
+   "near": "\n</tbody>\n\n\n</table>\n\n<h2>Hasil pertumbuhan (3 bulan setelah aplikasi)</h2>\n\n<p>Semua perbedaan di bawah ini signifikan secara statistik (p &lt; 0,01). Kombinasi terbaik yang ditunjukkan adalah T4 (pupuk lengkap ditambah SoilBoost ",
+   "note": false,
+   "rule": "below-trial-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Perbedaan signifikan pada p &lt; 0,01."
+   ],
+   "n": 1,
+   "near": "figcaption>Tinggi bibit pisang Lacatan, 3 bulan setelah aplikasi. FPA EUP 3227. Perbedaan signifikan pada p &lt; 0,01.</figcaption>\n</figure>\n<h2>Temuan tanah dan nutrisi</h2>\n\n<ul>\n\n<li>\n\n<strong>P",
+   "note": false,
+   "rule": "caption-trial-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Todas las diferencias de crecimiento fueron estadísticamente significativas (p &lt; 0,01)."
+   ],
+   "n": 1,
+   "near": "ado (el perímetro y la altura aproximadamente se duplicaron frente al testigo). Todas las diferencias de crecimiento fueron estadísticamente significativas (p &lt; 0,01). SoilBoost EA es un acondicionador de suelo a base de ácido húmico que ayuda a q",
+   "note": false,
+   "rule": "all-growth-trial-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Todas las diferencias siguientes fueron estadísticamente significativas (p &lt; 0,01)."
+   ],
+   "n": 1,
+   "near": "</div>\n<h2>Resultados de crecimiento (3 meses después de la aplicación)</h2>\n<p>Todas las diferencias siguientes fueron estadísticamente significativas (p &lt; 0,01). La mejor combinación que se muestra es T4 (fertilización completa más SoilBoost",
+   "note": false,
+   "rule": "below-trial-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Diferencias significativas con p &lt; 0,01."
+   ],
+   "n": 1,
+   "near": "de plántulas de banano Lacatan, 3 meses después de la aplicación. FPA EUP 3227. Diferencias significativas con p &lt; 0,01.</figcaption>\n</figure>\n<h2>Resultados sobre el suelo y la nutrición</h2>\n<ul>\n<",
+   "note": false,
+   "rule": "caption-trial-es",
+   "type": "page"
+  }
+ ],
+ "saved": 8,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "all-growth-hub-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "all-growth-hub-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "all-growth-hub-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "all-growth-hub-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "all-growth-trial-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "all-growth-trial-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "all-growth-trial-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "all-growth-trial-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "below-trial-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "below-trial-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "below-trial-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "below-trial-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "caption-trial-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "caption-trial-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "caption-trial-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "caption-trial-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
