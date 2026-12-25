@@ -1,0 +1,524 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "outdated": [],
+ "patch": "cs-055-trial-fertiliser-alone",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<th>SoilBoost EA alone (T6)</th>"
+   ],
+   "n": 1,
+   "near": "><table>\n<thead><tr>\n<th>Growth measure</th>\n<th>Unfertilised control (T1)</th>\n<th>SoilBoost EA alone (T6)</th>\n<th>Full fertiliser + SoilBoost EA (T4)</th>\n</tr></thead>\n<tbody>\n<tr>\n<td>Gir",
+   "note": false,
+   "rule": "head-trial-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<td>10.5</td>\n<td>13.6</td>\n<td>21.5</td>"
+   ],
+   "n": 1,
+   "near": "er + SoilBoost EA (T4)</th>\n</tr></thead>\n<tbody>\n<tr>\n<td>Girth size (cm)</td>\n<td>10.5</td>\n<td>13.6</td>\n<td>21.5</td>\n</tr>\n<tr>\n<td>Plant height (cm)</td>\n<td>57.9</td>\n<td>86.6</td>\n<td>131.0</td",
+   "note": false,
+   "rule": "row-girth-trial-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<td>57.9</td>\n<td>86.6</td>\n<td>131.0</td>"
+   ],
+   "n": 1,
+   "near": ".6 c</td>\n<td>19.7 b</td>\n<td>21.5 a</td>\n</tr>\n<tr>\n<td>Plant height (cm)</td>\n<td>57.9</td>\n<td>86.6</td>\n<td>131.0</td>\n</tr>\n<tr>\n<td>Living fronds (no.)</td>\n<td>9.3</td>\n<td>10.7</td>\n<td>12.4</td",
+   "note": false,
+   "rule": "row-height-trial-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<td>9.3</td>\n<td>10.7</td>\n<td>12.4</td>"
+   ],
+   "n": 1,
+   "near": "</td>\n<td>112.2 b</td>\n<td>131.0 a</td>\n</tr>\n<tr>\n<td>Living fronds (no.)</td>\n<td>9.3</td>\n<td>10.7</td>\n<td>12.4</td>\n</tr>\n<tr>\n<td>Leaves produced (no.)</td>\n<td>9.1</td>\n<td>10.8</td>\n<td>13.1</",
+   "note": false,
+   "rule": "row-fronds-trial-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<td>9.1</td>\n<td>10.8</td>\n<td>13.1</td>"
+   ],
+   "n": 1,
+   "near": "/td>\n<td>12.0 ab</td>\n<td>12.4 a</td>\n</tr>\n<tr>\n<td>Leaves produced (no.)</td>\n<td>9.1</td>\n<td>10.8</td>\n<td>13.1</td>\n</tr>\n</tbody>\n</table></div>\n<figure class=\"ev-card\" style=\"text-align:center\"",
+   "note": false,
+   "rule": "row-leaves-trial-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "The best combination shown is T4 (full fertiliser plus SoilBoost EA at 100% rate)."
+   ],
+   "n": 1,
+   "near": "one and the control do not differ significantly (Duncan's multiple range test). The best combination shown is T4 (full fertiliser plus SoilBoost EA at 100% rate).</p>\n<div class=\"cs-tw\"><table>\n<thead><tr>\n<th>Growth measure</th>\n<th>Unfertil",
+   "note": false,
+   "rule": "best-trial-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<div style=\"margin:0 0 14px\"><div style=\"display:flex;justify-content:space-between;gap:16"
+   ],
+   "n": 1,
+   "near": "n:4px 0 0;width:44.2%;background:#6F8379;border-radius:0 4px 4px 0\"></div></div><div style=\"margin:0 0 14px\"><div style=\"display:flex;justify-content:space-between;gap:16px\"><span>SoilBoost EA alone</span><strong>86.6</strong></div><div style=\"display:block;height:18px;margin:4px 0 0;width:66.1%;background:#3A8A5E;border-radius:0 4px 4px 0\"></div></div><div style=\"margin:0 0 14px\"><div style=\"display:flex;justify-content:space-betw",
+   "note": false,
+   "rule": "bar-trial-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<th>SoilBoost EA sahaja (T6)</th>"
+   ],
+   "n": 1,
+   "near": "\n\n<thead><tr>\n\n<th>Ukuran pertumbuhan</th>\n\n<th>Kawalan tidak dibaja (T1)</th>\n\n<th>SoilBoost EA sahaja (T6)</th>\n\n<th>Baja penuh + SoilBoost EA (T4)</th>\n\n\n</tr></thead>\n\n<tbody>\n\n<tr>\n\n<td>Sa",
+   "note": false,
+   "rule": "head-trial-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<td>10.5</td>\n\n<td>13.6</td>\n\n<td>21.5</td>"
+   ],
+   "n": 1,
+   "near": "lBoost EA (T4)</th>\n\n\n</tr></thead>\n\n<tbody>\n\n<tr>\n\n<td>Saiz lilitan (cm)</td>\n\n<td>10.5</td>\n\n<td>13.6</td>\n\n<td>21.5</td>\n\n\n</tr>\n\n<tr>\n\n<td>Ketinggian tumbuhan (cm)</td>\n\n<td>57.9</td>\n\n<td>86.6</td>\n",
+   "note": false,
+   "rule": "row-girth-trial-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<td>57.9</td>\n\n<td>86.6</td>\n\n<td>131.0</td>"
+   ],
+   "n": 1,
+   "near": ">19.7 b</td>\n\n<td>21.5 a</td>\n\n\n</tr>\n\n<tr>\n\n<td>Ketinggian tumbuhan (cm)</td>\n\n<td>57.9</td>\n\n<td>86.6</td>\n\n<td>131.0</td>\n\n\n</tr>\n\n<tr>\n\n<td>Pelepah hidup (bil.)</td>\n\n<td>9.3</td>\n\n<td>10.7</td>\n\n<td>",
+   "note": false,
+   "rule": "row-height-trial-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<td>9.3</td>\n\n<td>10.7</td>\n\n<td>12.4</td>"
+   ],
+   "n": 1,
+   "near": "td>112.2 b</td>\n\n<td>131.0 a</td>\n\n\n</tr>\n\n<tr>\n\n<td>Pelepah hidup (bil.)</td>\n\n<td>9.3</td>\n\n<td>10.7</td>\n\n<td>12.4</td>\n\n\n</tr>\n\n<tr>\n\n<td>Daun yang dihasilkan (bil.)</td>\n\n<td>9.1</td>\n\n<td>10.8</td",
+   "note": false,
+   "rule": "row-fronds-trial-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<td>9.1</td>\n\n<td>10.8</td>\n\n<td>13.1</td>"
+   ],
+   "n": 1,
+   "near": "0 ab</td>\n\n<td>12.4 a</td>\n\n\n</tr>\n\n<tr>\n\n<td>Daun yang dihasilkan (bil.)</td>\n\n<td>9.1</td>\n\n<td>10.8</td>\n\n<td>13.1</td>\n\n\n</tr>\n\n\n</tbody>\n\n\n</table>\n\n<figure class=\"ev-card\" style=\"text-align:center",
+   "note": false,
+   "rule": "row-leaves-trial-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Kombinasi terbaik yang ditunjukkan ialah T4 (baja penuh ditambah SoilBoost EA pada kadar 1"
+   ],
+   "n": 1,
+   "near": "haja dan kawalan tidak berbeza secara signifikan (ujian julat berganda Duncan). Kombinasi terbaik yang ditunjukkan ialah T4 (baja penuh ditambah SoilBoost EA pada kadar 100%).</p>\n\n<table>\n\n<thead><tr>\n\n<th>Ukuran pertumbuhan</th>\n\n<th>Kawalan tidak dibaj",
+   "note": false,
+   "rule": "best-trial-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<div style=\"margin:0 0 14px\"><div style=\"display:flex;justify-content:space-between;gap:16"
+   ],
+   "n": 1,
+   "near": "n:4px 0 0;width:44.2%;background:#6F8379;border-radius:0 4px 4px 0\"></div></div><div style=\"margin:0 0 14px\"><div style=\"display:flex;justify-content:space-between;gap:16px\"><span>SoilBoost EA sahaja</span><strong>86.6</strong></div><div style=\"display:block;height:18px;margin:4px 0 0;width:66.1%;background:#3A8A5E;border-radius:0 4px 4px 0\"></div></div><div style=\"margin:0 0 14px\"><div style=\"display:flex;justify-content:space-betw",
+   "note": false,
+   "rule": "bar-trial-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<th>SoilBoost EA saja (T6)</th>"
+   ],
+   "n": 1,
+   "near": ">\n\n<thead><tr>\n\n<th>Ukuran pertumbuhan</th>\n\n<th>Kontrol tanpa pupuk (T1)</th>\n\n<th>SoilBoost EA saja (T6)</th>\n\n<th>Pupuk lengkap + SoilBoost EA (T4)</th>\n\n\n</tr></thead>\n\n<tbody>\n\n<tr>\n\n<td",
+   "note": false,
+   "rule": "head-trial-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<td>10,5</td>\n\n<td>13,6</td>\n\n<td>21,5</td>"
+   ],
+   "n": 1,
+   "near": "oost EA (T4)</th>\n\n\n</tr></thead>\n\n<tbody>\n\n<tr>\n\n<td>Ukuran lingkar (cm)</td>\n\n<td>10,5</td>\n\n<td>13,6</td>\n\n<td>21,5</td>\n\n\n</tr>\n\n<tr>\n\n<td>Tinggi tanaman (cm)</td>\n\n<td>57,9</td>\n\n<td>86,6</td>\n\n<td>",
+   "note": false,
+   "rule": "row-girth-trial-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<td>57,9</td>\n\n<td>86,6</td>\n\n<td>131,0</td>"
+   ],
+   "n": 1,
+   "near": "\n\n<td>19,7 b</td>\n\n<td>21,5 a</td>\n\n\n</tr>\n\n<tr>\n\n<td>Tinggi tanaman (cm)</td>\n\n<td>57,9</td>\n\n<td>86,6</td>\n\n<td>131,0</td>\n\n\n</tr>\n\n<tr>\n\n<td>Pelepah hidup (no.)</td>\n\n<td>9,3</td>\n\n<td>10,7</td>\n\n<td>1",
+   "note": false,
+   "rule": "row-height-trial-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<td>9,3</td>\n\n<td>10,7</td>\n\n<td>12,4</td>"
+   ],
+   "n": 1,
+   "near": "<td>112,2 b</td>\n\n<td>131,0 a</td>\n\n\n</tr>\n\n<tr>\n\n<td>Pelepah hidup (no.)</td>\n\n<td>9,3</td>\n\n<td>10,7</td>\n\n<td>12,4</td>\n\n\n</tr>\n\n<tr>\n\n<td>Daun yang dihasilkan (no.)</td>\n\n<td>9,1</td>\n\n<td>10,8</td>",
+   "note": false,
+   "rule": "row-fronds-trial-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<td>9,1</td>\n\n<td>10,8</td>\n\n<td>13,1</td>"
+   ],
+   "n": 1,
+   "near": ",0 ab</td>\n\n<td>12,4 a</td>\n\n\n</tr>\n\n<tr>\n\n<td>Daun yang dihasilkan (no.)</td>\n\n<td>9,1</td>\n\n<td>10,8</td>\n\n<td>13,1</td>\n\n\n</tr>\n\n\n</tbody>\n\n\n</table>\n\n<figure class=\"ev-card\" style=\"text-align:center",
+   "note": false,
+   "rule": "row-leaves-trial-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Kombinasi terbaik yang ditunjukkan adalah T4 (pupuk lengkap ditambah SoilBoost EA dengan t"
+   ],
+   "n": 1,
+   "near": " SoilBoost EA saja dan kontrol tidak berbeda nyata (uji jarak berganda Duncan). Kombinasi terbaik yang ditunjukkan adalah T4 (pupuk lengkap ditambah SoilBoost EA dengan tingkat 100%).</p>\n\n<table>\n\n<thead><tr>\n\n<th>Ukuran pertumbuhan</th>\n\n<th>Kontrol tanpa pupuk",
+   "note": false,
+   "rule": "best-trial-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<div style=\"margin:0 0 14px\"><div style=\"display:flex;justify-content:space-between;gap:16"
+   ],
+   "n": 1,
+   "near": "n:4px 0 0;width:44.2%;background:#6F8379;border-radius:0 4px 4px 0\"></div></div><div style=\"margin:0 0 14px\"><div style=\"display:flex;justify-content:space-between;gap:16px\"><span>SoilBoost EA saja</span><strong>86,6</strong></div><div style=\"display:block;height:18px;margin:4px 0 0;width:66.1%;background:#3A8A5E;border-radius:0 4px 4px 0\"></div></div><div style=\"margin:0 0 14px\"><div style=\"display:flex;justify-content:space-betw",
+   "note": false,
+   "rule": "bar-trial-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<th>SoilBoost EA solo (T6)</th>"
+   ],
+   "n": 1,
+   "near": "<thead><tr>\n<th>Medida de crecimiento</th>\n<th>Testigo sin fertilizar (T1)</th>\n<th>SoilBoost EA solo (T6)</th>\n<th>Fertilización completa + SoilBoost EA (T4)</th>\n</tr></thead>\n<tbody>\n<tr>\n",
+   "note": false,
+   "rule": "head-trial-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<td>10,5</td>\n<td>13,6</td>\n<td>21,5</td>"
+   ],
+   "n": 1,
+   "near": "EA (T4)</th>\n</tr></thead>\n<tbody>\n<tr>\n<td>Perímetro del pseudotallo (cm)</td>\n<td>10,5</td>\n<td>13,6</td>\n<td>21,5</td>\n</tr>\n<tr>\n<td>Altura de la planta (cm)</td>\n<td>57,9</td>\n<td>86,6</td>\n<td>13",
+   "note": false,
+   "rule": "row-girth-trial-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<td>57,9</td>\n<td>86,6</td>\n<td>131,0</td>"
+   ],
+   "n": 1,
+   "near": "d>\n<td>19,7 b</td>\n<td>21,5 a</td>\n</tr>\n<tr>\n<td>Altura de la planta (cm)</td>\n<td>57,9</td>\n<td>86,6</td>\n<td>131,0</td>\n</tr>\n<tr>\n<td>Hojas (frondas) vivas (n.º)</td>\n<td>9,3</td>\n<td>10,7</td>\n<td>",
+   "note": false,
+   "rule": "row-height-trial-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<td>9,3</td>\n<td>10,7</td>\n<td>12,4</td>"
+   ],
+   "n": 1,
+   "near": "d>112,2 b</td>\n<td>131,0 a</td>\n</tr>\n<tr>\n<td>Hojas (frondas) vivas (n.º)</td>\n<td>9,3</td>\n<td>10,7</td>\n<td>12,4</td>\n</tr>\n<tr>\n<td>Hojas producidas (n.º)</td>\n<td>9,1</td>\n<td>10,8</td>\n<td>13,1<",
+   "note": false,
+   "rule": "row-fronds-trial-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<td>9,1</td>\n<td>10,8</td>\n<td>13,1</td>"
+   ],
+   "n": 1,
+   "near": "td>\n<td>12,0 ab</td>\n<td>12,4 a</td>\n</tr>\n<tr>\n<td>Hojas producidas (n.º)</td>\n<td>9,1</td>\n<td>10,8</td>\n<td>13,1</td>\n</tr>\n</tbody>\n</table></div>\n<figure class=\"ev-card\" style=\"text-align:center\"",
+   "note": false,
+   "rule": "row-leaves-trial-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "La mejor combinación que se muestra es T4 (fertilización completa más SoilBoost EA al 100%"
+   ],
+   "n": 1,
+   "near": "el testigo no difieren significativamente (prueba de rango múltiple de Duncan). La mejor combinación que se muestra es T4 (fertilización completa más SoilBoost EA al 100% de la dosis).</p>\n<div class=\"cs-tw\"><table>\n<thead><tr>\n<th>Medida de crecimiento</th>\n<th>T",
+   "note": false,
+   "rule": "best-trial-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<div style=\"margin:0 0 14px\"><div style=\"display:flex;justify-content:space-between;gap:16"
+   ],
+   "n": 1,
+   "near": "n:4px 0 0;width:44.2%;background:#6F8379;border-radius:0 4px 4px 0\"></div></div><div style=\"margin:0 0 14px\"><div style=\"display:flex;justify-content:space-between;gap:16px\"><span>SoilBoost EA solo</span><strong>86,6</strong></div><div style=\"display:block;height:18px;margin:4px 0 0;width:66.1%;background:#3A8A5E;border-radius:0 4px 4px 0\"></div></div><div style=\"margin:0 0 14px\"><div style=\"display:flex;justify-content:space-betw",
+   "note": false,
+   "rule": "bar-trial-es",
+   "type": "page"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "bar-trial-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "bar-trial-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "bar-trial-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "bar-trial-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "best-trial-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "best-trial-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "best-trial-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "best-trial-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "head-trial-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "head-trial-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "head-trial-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "head-trial-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-fronds-trial-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-fronds-trial-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-fronds-trial-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-fronds-trial-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-girth-trial-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-girth-trial-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-girth-trial-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-girth-trial-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-height-trial-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-height-trial-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-height-trial-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-height-trial-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-leaves-trial-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-leaves-trial-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-leaves-trial-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-leaves-trial-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}

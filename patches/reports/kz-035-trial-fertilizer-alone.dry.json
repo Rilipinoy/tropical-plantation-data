@@ -1,0 +1,543 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "outdated": [
+  {
+   "handle": "cover-crop-seeds-southeast-asia",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-southeast-asia",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-latin-america",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-latin-america",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-south-asia-india",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-africa",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "the-science-behind-soil-health-a-beginners-guide",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "from-crop-loss-to-crop-boss-conquering-acidic-soil-challenges",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "how-humic-acid-works-in-agriculture",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "from-bare-to-bountiful-cover-crops-for-healthy-soil",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "the-role-of-leguminous-plants-in-soil-fertility",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "benih-cover-crop-reklamasi-tambang-indonesia",
+   "key": "summary_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "humic-acid-soil-conditioner-evidence-tropical-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "humic-acid-soil-conditioner-evidence-tropical-plantations",
+   "key": "meta_title",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "cane-phorus",
+   "key": "body_html",
+   "locale": "id",
+   "type": "product"
+  }
+ ],
+ "patch": "kz-035-trial-fertilizer-alone",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<th>SoilBoost EA alone</th>"
+   ],
+   "n": 1,
+   "near": "rap\">\n<table>\n<thead><tr>\n<th>Growth measure</th>\n<th>Unfertilized control</th>\n<th>SoilBoost EA alone</th>\n<th>Full fertilizer + SoilBoost EA</th>\n</tr></thead>\n<tbody>\n<tr>\n<td>Girth si",
+   "note": false,
+   "rule": "head-hub-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<td>10.5</td>\n<td>13.6</td>\n<td>21.5</td>"
+   ],
+   "n": 1,
+   "near": "tilizer + SoilBoost EA</th>\n</tr></thead>\n<tbody>\n<tr>\n<td>Girth size (cm)</td>\n<td>10.5</td>\n<td>13.6</td>\n<td>21.5</td>\n</tr>\n<tr>\n<td>Plant height (cm)</td>\n<td>57.9</td>\n<td>86.6</td>\n<td>131.0</td",
+   "note": false,
+   "rule": "row-girth-hub-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<td>57.9</td>\n<td>86.6</td>\n<td>131.0</td>"
+   ],
+   "n": 1,
+   "near": ".6 c</td>\n<td>19.7 b</td>\n<td>21.5 a</td>\n</tr>\n<tr>\n<td>Plant height (cm)</td>\n<td>57.9</td>\n<td>86.6</td>\n<td>131.0</td>\n</tr>\n<tr>\n<td>Living fronds (no.)</td>\n<td>9.3</td>\n<td>10.7</td>\n<td>12.4</td",
+   "note": false,
+   "rule": "row-height-hub-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<td>9.3</td>\n<td>10.7</td>\n<td>12.4</td>"
+   ],
+   "n": 1,
+   "near": "</td>\n<td>112.2 b</td>\n<td>131.0 a</td>\n</tr>\n<tr>\n<td>Living fronds (no.)</td>\n<td>9.3</td>\n<td>10.7</td>\n<td>12.4</td>\n</tr>\n<tr>\n<td>Leaves produced (no.)</td>\n<td>9.1</td>\n<td>10.8</td>\n<td>13.1</",
+   "note": false,
+   "rule": "row-fronds-hub-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<td>9.1</td>\n<td>10.8</td>\n<td>13.1</td>"
+   ],
+   "n": 1,
+   "near": "/td>\n<td>12.0 ab</td>\n<td>12.4 a</td>\n</tr>\n<tr>\n<td>Leaves produced (no.)</td>\n<td>9.1</td>\n<td>10.8</td>\n<td>13.1</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p>The trial also recorded higher soil organic m",
+   "note": false,
+   "rule": "row-leaves-hub-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<div class=\"ev-table-wrap\">"
+   ],
+   "n": 1,
+   "near": "and the control do not differ significantly (Duncan's multiple range test).</p>\n<div class=\"ev-table-wrap\">\n<table>\n<thead><tr>\n<th>Growth measure</th>\n<th>Unfertilized control</th>\n<th>S",
+   "note": false,
+   "rule": "letters-hub-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<th>SoilBoost EA lamang</th>"
+   ],
+   "n": 1,
+   "near": "able>\n<thead><tr>\n<th>Sukatan ng paglaki</th>\n<th>Kontrol na walang pataba</th>\n<th>SoilBoost EA lamang</th>\n<th>Buong pataba + SoilBoost EA</th>\n</tr></thead>\n<tbody>\n<tr>\n<td>Laki ng gir",
+   "note": false,
+   "rule": "head-hub-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<td>10.5</td>\n<td>13.6</td>\n<td>21.5</td>"
+   ],
+   "n": 1,
+   "near": "taba + SoilBoost EA</th>\n</tr></thead>\n<tbody>\n<tr>\n<td>Laki ng girth (cm)</td>\n<td>10.5</td>\n<td>13.6</td>\n<td>21.5</td>\n</tr>\n<tr>\n<td>Taas ng halaman (cm)</td>\n<td>57.9</td>\n<td>86.6</td>\n<td>131.0<",
+   "note": false,
+   "rule": "row-girth-hub-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<td>57.9</td>\n<td>86.6</td>\n<td>131.0</td>"
+   ],
+   "n": 1,
+   "near": "c</td>\n<td>19.7 b</td>\n<td>21.5 a</td>\n</tr>\n<tr>\n<td>Taas ng halaman (cm)</td>\n<td>57.9</td>\n<td>86.6</td>\n<td>131.0</td>\n</tr>\n<tr>\n<td>Buhay na fronds (bilang)</td>\n<td>9.3</td>\n<td>10.7</td>\n<td>12.",
+   "note": false,
+   "rule": "row-height-hub-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<td>9.3</td>\n<td>10.7</td>\n<td>12.4</td>"
+   ],
+   "n": 1,
+   "near": "\n<td>112.2 b</td>\n<td>131.0 a</td>\n</tr>\n<tr>\n<td>Buhay na fronds (bilang)</td>\n<td>9.3</td>\n<td>10.7</td>\n<td>12.4</td>\n</tr>\n<tr>\n<td>Mga dahong nailabas (bilang)</td>\n<td>9.1</td>\n<td>10.8</td>\n<td",
+   "note": false,
+   "rule": "row-fronds-hub-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<td>9.1</td>\n<td>10.8</td>\n<td>13.1</td>"
+   ],
+   "n": 1,
+   "near": "d>12.0 ab</td>\n<td>12.4 a</td>\n</tr>\n<tr>\n<td>Mga dahong nailabas (bilang)</td>\n<td>9.1</td>\n<td>10.8</td>\n<td>13.1</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p>Naitala rin ng trial ang mas mataas na soil o",
+   "note": false,
+   "rule": "row-leaves-hub-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<div class=\"ev-table-wrap\">"
+   ],
+   "n": 1,
+   "near": "aiba ang SoilBoost EA lamang at ang kontrol (Duncan's multiple range test).</p>\n<div class=\"ev-table-wrap\">\n<table>\n<thead><tr>\n<th>Sukatan ng paglaki</th>\n<th>Kontrol na walang pataba</t",
+   "note": false,
+   "rule": "letters-hub-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<th>SoilBoost EA solo</th>"
+   ],
+   "n": 1,
+   "near": "e>\n<thead><tr>\n<th>Variable de crecimiento</th>\n<th>Testigo sin fertilizar</th>\n<th>SoilBoost EA solo</th>\n<th>Fertilización completa + SoilBoost EA</th>\n</tr></thead>\n<tbody>\n<tr>\n<td>P",
+   "note": false,
+   "rule": "head-hub-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<td>10,5</td>\n<td>13,6</td>\n<td>21,5</td>"
+   ],
+   "n": 1,
+   "near": "completa + SoilBoost EA</th>\n</tr></thead>\n<tbody>\n<tr>\n<td>Perímetro (cm)</td>\n<td>10,5</td>\n<td>13,6</td>\n<td>21,5</td>\n</tr>\n<tr>\n<td>Altura de planta (cm)</td>\n<td>57,9</td>\n<td>86,6</td>\n<td>131,0",
+   "note": false,
+   "rule": "row-girth-hub-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<td>57,9</td>\n<td>86,6</td>\n<td>131,0</td>"
+   ],
+   "n": 1,
+   "near": "</td>\n<td>19,7 b</td>\n<td>21,5 a</td>\n</tr>\n<tr>\n<td>Altura de planta (cm)</td>\n<td>57,9</td>\n<td>86,6</td>\n<td>131,0</td>\n</tr>\n<tr>\n<td>Frondas vivas (n.º)</td>\n<td>9,3</td>\n<td>10,7</td>\n<td>12,4</td",
+   "note": false,
+   "rule": "row-height-hub-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<td>9,3</td>\n<td>10,7</td>\n<td>12,4</td>"
+   ],
+   "n": 1,
+   "near": "</td>\n<td>112,2 b</td>\n<td>131,0 a</td>\n</tr>\n<tr>\n<td>Frondas vivas (n.º)</td>\n<td>9,3</td>\n<td>10,7</td>\n<td>12,4</td>\n</tr>\n<tr>\n<td>Hojas producidas (n.º)</td>\n<td>9,1</td>\n<td>10,8</td>\n<td>13,1<",
+   "note": false,
+   "rule": "row-fronds-hub-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<td>9,1</td>\n<td>10,8</td>\n<td>13,1</td>"
+   ],
+   "n": 1,
+   "near": "td>\n<td>12,0 ab</td>\n<td>12,4 a</td>\n</tr>\n<tr>\n<td>Hojas producidas (n.º)</td>\n<td>9,1</td>\n<td>10,8</td>\n<td>13,1</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p>El ensayo también registró mayor materia orgá",
+   "note": false,
+   "rule": "row-leaves-hub-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<div class=\"ev-table-wrap\">"
+   ],
+   "n": 1,
+   "near": "estigo no difieren significativamente (prueba de rango múltiple de Duncan).</p>\n<div class=\"ev-table-wrap\">\n<table>\n<thead><tr>\n<th>Variable de crecimiento</th>\n<th>Testigo sin fertilizar",
+   "note": false,
+   "rule": "letters-hub-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<th>SoilBoost EA saja</th>"
+   ],
+   "n": 1,
+   "near": "\">\n<table>\n<thead><tr>\n<th>Ukuran pertumbuhan</th>\n<th>Kontrol tanpa pupuk</th>\n<th>SoilBoost EA saja</th>\n<th>Pupuk lengkap + SoilBoost EA</th>\n</tr></thead>\n<tbody>\n<tr>\n<td>Lingkar ba",
+   "note": false,
+   "rule": "head-hub-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<td>10,5</td>\n<td>13,6</td>\n<td>21,5</td>"
+   ],
+   "n": 1,
+   "near": "kap + SoilBoost EA</th>\n</tr></thead>\n<tbody>\n<tr>\n<td>Lingkar batang (cm)</td>\n<td>10,5</td>\n<td>13,6</td>\n<td>21,5</td>\n</tr>\n<tr>\n<td>Tinggi tanaman (cm)</td>\n<td>57,9</td>\n<td>86,6</td>\n<td>131,0</",
+   "note": false,
+   "rule": "row-girth-hub-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<td>57,9</td>\n<td>86,6</td>\n<td>131,0</td>"
+   ],
+   "n": 1,
+   "near": " c</td>\n<td>19,7 b</td>\n<td>21,5 a</td>\n</tr>\n<tr>\n<td>Tinggi tanaman (cm)</td>\n<td>57,9</td>\n<td>86,6</td>\n<td>131,0</td>\n</tr>\n<tr>\n<td>Pelepah hidup (jml.)</td>\n<td>9,3</td>\n<td>10,7</td>\n<td>12,4</t",
+   "note": false,
+   "rule": "row-height-hub-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<td>9,3</td>\n<td>10,7</td>\n<td>12,4</td>"
+   ],
+   "n": 1,
+   "near": "/td>\n<td>112,2 b</td>\n<td>131,0 a</td>\n</tr>\n<tr>\n<td>Pelepah hidup (jml.)</td>\n<td>9,3</td>\n<td>10,7</td>\n<td>12,4</td>\n</tr>\n<tr>\n<td>Daun yang dihasilkan (jml.)</td>\n<td>9,1</td>\n<td>10,8</td>\n<td>",
+   "note": false,
+   "rule": "row-fronds-hub-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<td>9,1</td>\n<td>10,8</td>\n<td>13,1</td>"
+   ],
+   "n": 1,
+   "near": "td>12,0 ab</td>\n<td>12,4 a</td>\n</tr>\n<tr>\n<td>Daun yang dihasilkan (jml.)</td>\n<td>9,1</td>\n<td>10,8</td>\n<td>13,1</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p>Percobaan ini juga mencatat bahan organik tan",
+   "note": false,
+   "rule": "row-leaves-hub-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "evidence-hub",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<div class=\"ev-table-wrap\">"
+   ],
+   "n": 1,
+   "near": "lBoost EA saja dan kontrol tidak berbeda nyata (uji jarak berganda Duncan).</p>\n<div class=\"ev-table-wrap\">\n<table>\n<thead><tr>\n<th>Ukuran pertumbuhan</th>\n<th>Kontrol tanpa pupuk</th>\n<t",
+   "note": false,
+   "rule": "letters-hub-id",
+   "type": "page"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "kudzu",
+ "tally": {
+  "head-hub-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "head-hub-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "head-hub-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "head-hub-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "letters-hub-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "letters-hub-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "letters-hub-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "letters-hub-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-fronds-hub-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-fronds-hub-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-fronds-hub-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-fronds-hub-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-girth-hub-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-girth-hub-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-girth-hub-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-girth-hub-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-height-hub-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-height-hub-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-height-hub-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-height-hub-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-leaves-hub-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-leaves-hub-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-leaves-hub-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "row-leaves-hub-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
