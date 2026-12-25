@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/home/runner/work/tropical-plantation-data/tropical-plantation-data/site_patch.py", line 239, in <module>
+    failed += run(f)
+              ^^^^^^
+  File "/home/runner/work/tropical-plantation-data/tropical-plantation-data/site_patch.py", line 209, in run
+    rep = scan(p, name, shop, tok, have, apply)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/tropical-plantation-data/tropical-plantation-data/site_patch.py", line 176, in scan
+    tr = " ".join('t_%s: translations(locale: "%s") { key value outdated }' % (l.replace("-", "_"), l) for l in langs)
+                                                                                                                ^^^^^
+TypeError: 'int' object is not iterable
