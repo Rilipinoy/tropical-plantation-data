@@ -1,0 +1,398 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es"
+ ],
+ "report_outdated": true,
+ "status": "His yes of 25 Dec 2026, 19:50 MYT ('yes to all', point 8). After cs-054. Banana trial page: the treatment \"full fertiliser alone\" (T2) in the table and in the chart, the letters of the Duncan test, and what SoilBoost EA adds to full fertiliser (height 131.0 against 112.2 cm, girth 21.5 against 19.7 cm). Source: terminal report of the trial (FPA EUP 3227), Table 1 and the analysis tables, read on Shaharil's Mac 25 Dec 2026. DRY RUN FIRST.",
+ "refresh": [
+  {
+   "type": "page",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "locale": "es",
+   "key": "body_html"
+  }
+ ],
+ "rules": [
+  {
+   "id": "head-trial-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "(<th[^>]*>)SoilBoost\\ EA\\ alone\\ \\(T6\\)</th>",
+   "put": "\\g<0>\n\\1Full fertiliser alone (T2)</th>",
+   "expected": 1
+  },
+  {
+   "id": "row-girth-trial-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "(<td[^>]*>)10\\.5</td>(\\s*)(<td[^>]*>)13\\.6</td>(\\s*)(<td[^>]*>)21\\.5</td>",
+   "put": "\\g<1>10.5 d</td>\\g<2>\\g<3>13.6 c</td>\\g<4>\\g<3>19.7 b</td>\\g<4>\\g<5>21.5 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "row-height-trial-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "(<td[^>]*>)57\\.9</td>(\\s*)(<td[^>]*>)86\\.6</td>(\\s*)(<td[^>]*>)131\\.0</td>",
+   "put": "\\g<1>57.9 d</td>\\g<2>\\g<3>86.6 c</td>\\g<4>\\g<3>112.2 b</td>\\g<4>\\g<5>131.0 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "row-fronds-trial-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "(<td[^>]*>)9\\.3</td>(\\s*)(<td[^>]*>)10\\.7</td>(\\s*)(<td[^>]*>)12\\.4</td>",
+   "put": "\\g<1>9.3 c</td>\\g<2>\\g<3>10.7 b</td>\\g<4>\\g<3>12.0 ab</td>\\g<4>\\g<5>12.4 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "row-leaves-trial-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "(<td[^>]*>)9\\.1</td>(\\s*)(<td[^>]*>)10\\.8</td>(\\s*)(<td[^>]*>)13\\.1</td>",
+   "put": "\\g<1>9.1 b</td>\\g<2>\\g<3>10.8 b</td>\\g<4>\\g<3>13.2 a</td>\\g<4>\\g<5>13.1 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "best-trial-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "The\\ best\\ combination\\ shown\\ is\\ T4\\ \\(full\\ fertiliser\\ plus\\ SoilBoost\\ EA\\ at\\ 100%\\ rate\\)\\.",
+   "put": "Within one measure, values that share a letter do not differ significantly. Full fertiliser plus SoilBoost EA (T4, 40 g per seedling) gave the tallest and thickest plants: 17% taller and 9% thicker than full fertiliser alone (T2).",
+   "expected": 1
+  },
+  {
+   "id": "bar-trial-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "(<div style=\"margin:0 0 14px\"><div style=\"display:flex;justify-content:space-between;gap:16px\"><span>)SoilBoost\\ EA\\ alone(</span><strong>)86\\.6(</strong></div><div style=\"display:block;height:18px;margin:4px 0 0;width:)66\\.1%;background:#3A8A5E;(border-radius:0 4px 4px 0\"></div></div>)",
+   "put": "\\g<0>\\1Full fertiliser alone\\g<2>112.2\\g<3>85.6%;background:#6F8379;\\4",
+   "expected": 1
+  },
+  {
+   "id": "head-trial-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "(<th[^>]*>)SoilBoost\\ EA\\ sahaja\\ \\(T6\\)</th>",
+   "put": "\\g<0>\n\\1Baja penuh sahaja (T2)</th>",
+   "expected": 1
+  },
+  {
+   "id": "row-girth-trial-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "(<td[^>]*>)10\\.5</td>(\\s*)(<td[^>]*>)13\\.6</td>(\\s*)(<td[^>]*>)21\\.5</td>",
+   "put": "\\g<1>10.5 d</td>\\g<2>\\g<3>13.6 c</td>\\g<4>\\g<3>19.7 b</td>\\g<4>\\g<5>21.5 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "row-height-trial-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "(<td[^>]*>)57\\.9</td>(\\s*)(<td[^>]*>)86\\.6</td>(\\s*)(<td[^>]*>)131\\.0</td>",
+   "put": "\\g<1>57.9 d</td>\\g<2>\\g<3>86.6 c</td>\\g<4>\\g<3>112.2 b</td>\\g<4>\\g<5>131.0 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "row-fronds-trial-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "(<td[^>]*>)9\\.3</td>(\\s*)(<td[^>]*>)10\\.7</td>(\\s*)(<td[^>]*>)12\\.4</td>",
+   "put": "\\g<1>9.3 c</td>\\g<2>\\g<3>10.7 b</td>\\g<4>\\g<3>12.0 ab</td>\\g<4>\\g<5>12.4 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "row-leaves-trial-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "(<td[^>]*>)9\\.1</td>(\\s*)(<td[^>]*>)10\\.8</td>(\\s*)(<td[^>]*>)13\\.1</td>",
+   "put": "\\g<1>9.1 b</td>\\g<2>\\g<3>10.8 b</td>\\g<4>\\g<3>13.2 a</td>\\g<4>\\g<5>13.1 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "best-trial-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "Kombinasi\\ terbaik\\ yang\\ ditunjukkan\\ ialah\\ T4\\ \\(baja\\ penuh\\ ditambah\\ SoilBoost\\ EA\\ pada\\ kadar\\ 100%\\)\\.",
+   "put": "Dalam ukuran yang sama, nilai dengan huruf yang sama tidak berbeza secara signifikan. Baja penuh ditambah SoilBoost EA (T4, 40 g setiap anak benih) memberikan tumbuhan yang paling tinggi dan paling tebal: 17% lebih tinggi dan 9% lebih tebal daripada baja penuh sahaja (T2).",
+   "expected": 1
+  },
+  {
+   "id": "bar-trial-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "(<div style=\"margin:0 0 14px\"><div style=\"display:flex;justify-content:space-between;gap:16px\"><span>)SoilBoost\\ EA\\ sahaja(</span><strong>)86\\.6(</strong></div><div style=\"display:block;height:18px;margin:4px 0 0;width:)66\\.1%;background:#3A8A5E;(border-radius:0 4px 4px 0\"></div></div>)",
+   "put": "\\g<0>\\1Baja penuh sahaja\\g<2>112.2\\g<3>85.6%;background:#6F8379;\\4",
+   "expected": 1
+  },
+  {
+   "id": "head-trial-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "(<th[^>]*>)SoilBoost\\ EA\\ saja\\ \\(T6\\)</th>",
+   "put": "\\g<0>\n\\1Pupuk lengkap saja (T2)</th>",
+   "expected": 1
+  },
+  {
+   "id": "row-girth-trial-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "(<td[^>]*>)10,5</td>(\\s*)(<td[^>]*>)13,6</td>(\\s*)(<td[^>]*>)21,5</td>",
+   "put": "\\g<1>10,5 d</td>\\g<2>\\g<3>13,6 c</td>\\g<4>\\g<3>19,7 b</td>\\g<4>\\g<5>21,5 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "row-height-trial-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "(<td[^>]*>)57,9</td>(\\s*)(<td[^>]*>)86,6</td>(\\s*)(<td[^>]*>)131,0</td>",
+   "put": "\\g<1>57,9 d</td>\\g<2>\\g<3>86,6 c</td>\\g<4>\\g<3>112,2 b</td>\\g<4>\\g<5>131,0 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "row-fronds-trial-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "(<td[^>]*>)9,3</td>(\\s*)(<td[^>]*>)10,7</td>(\\s*)(<td[^>]*>)12,4</td>",
+   "put": "\\g<1>9,3 c</td>\\g<2>\\g<3>10,7 b</td>\\g<4>\\g<3>12,0 ab</td>\\g<4>\\g<5>12,4 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "row-leaves-trial-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "(<td[^>]*>)9,1</td>(\\s*)(<td[^>]*>)10,8</td>(\\s*)(<td[^>]*>)13,1</td>",
+   "put": "\\g<1>9,1 b</td>\\g<2>\\g<3>10,8 b</td>\\g<4>\\g<3>13,2 a</td>\\g<4>\\g<5>13,1 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "best-trial-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "Kombinasi\\ terbaik\\ yang\\ ditunjukkan\\ adalah\\ T4\\ \\(pupuk\\ lengkap\\ ditambah\\ SoilBoost\\ EA\\ dengan\\ tingkat\\ 100%\\)\\.",
+   "put": "Dalam ukuran yang sama, nilai yang diikuti huruf yang sama tidak berbeda nyata. Pupuk lengkap ditambah SoilBoost EA (T4, 40 g per bibit) menghasilkan tanaman tertinggi dengan lingkar terbesar: 17% lebih tinggi dan lingkarnya 9% lebih besar daripada pupuk lengkap saja (T2).",
+   "expected": 1
+  },
+  {
+   "id": "bar-trial-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "(<div style=\"margin:0 0 14px\"><div style=\"display:flex;justify-content:space-between;gap:16px\"><span>)SoilBoost\\ EA\\ saja(</span><strong>)86,6(</strong></div><div style=\"display:block;height:18px;margin:4px 0 0;width:)66\\.1%;background:#3A8A5E;(border-radius:0 4px 4px 0\"></div></div>)",
+   "put": "\\g<0>\\1Pupuk lengkap saja\\g<2>112,2\\g<3>85.6%;background:#6F8379;\\4",
+   "expected": 1
+  },
+  {
+   "id": "head-trial-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "(<th[^>]*>)SoilBoost\\ EA\\ solo\\ \\(T6\\)</th>",
+   "put": "\\g<0>\n\\1Fertilización completa sola (T2)</th>",
+   "expected": 1
+  },
+  {
+   "id": "row-girth-trial-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "(<td[^>]*>)10,5</td>(\\s*)(<td[^>]*>)13,6</td>(\\s*)(<td[^>]*>)21,5</td>",
+   "put": "\\g<1>10,5 d</td>\\g<2>\\g<3>13,6 c</td>\\g<4>\\g<3>19,7 b</td>\\g<4>\\g<5>21,5 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "row-height-trial-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "(<td[^>]*>)57,9</td>(\\s*)(<td[^>]*>)86,6</td>(\\s*)(<td[^>]*>)131,0</td>",
+   "put": "\\g<1>57,9 d</td>\\g<2>\\g<3>86,6 c</td>\\g<4>\\g<3>112,2 b</td>\\g<4>\\g<5>131,0 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "row-fronds-trial-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "(<td[^>]*>)9,3</td>(\\s*)(<td[^>]*>)10,7</td>(\\s*)(<td[^>]*>)12,4</td>",
+   "put": "\\g<1>9,3 c</td>\\g<2>\\g<3>10,7 b</td>\\g<4>\\g<3>12,0 ab</td>\\g<4>\\g<5>12,4 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "row-leaves-trial-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "(<td[^>]*>)9,1</td>(\\s*)(<td[^>]*>)10,8</td>(\\s*)(<td[^>]*>)13,1</td>",
+   "put": "\\g<1>9,1 b</td>\\g<2>\\g<3>10,8 b</td>\\g<4>\\g<3>13,2 a</td>\\g<4>\\g<5>13,1 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "best-trial-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "La\\ mejor\\ combinación\\ que\\ se\\ muestra\\ es\\ T4\\ \\(fertilización\\ completa\\ más\\ SoilBoost\\ EA\\ al\\ 100%\\ de\\ la\\ dosis\\)\\.",
+   "put": "Dentro de una misma medida, los valores que comparten letra no difieren significativamente. La fertilización completa más SoilBoost EA (T4, 40 g por plántula) dio las plantas más altas y de mayor perímetro: 17% más altas y 9% más de perímetro que la fertilización completa sola (T2).",
+   "expected": 1
+  },
+  {
+   "id": "bar-trial-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "(<div style=\"margin:0 0 14px\"><div style=\"display:flex;justify-content:space-between;gap:16px\"><span>)SoilBoost\\ EA\\ solo(</span><strong>)86,6(</strong></div><div style=\"display:block;height:18px;margin:4px 0 0;width:)66\\.1%;background:#3A8A5E;(border-radius:0 4px 4px 0\"></div></div>)",
+   "put": "\\g<0>\\1Fertilización completa sola\\g<2>112,2\\g<3>85.6%;background:#6F8379;\\4",
+   "expected": 1
+  }
+ ]
+}

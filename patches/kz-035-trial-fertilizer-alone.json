@@ -1,0 +1,346 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "fil",
+  "es",
+  "id"
+ ],
+ "report_outdated": true,
+ "status": "His yes of 25 Dec 2026, 19:50 MYT ('yes to all', point 8). After kz-034. Evidence Hub, banana trial table: full fertilizer alone and the letters of the Duncan test. Source: terminal report of the trial (FPA EUP 3227), Table 1 and the analysis tables, read on Shaharil's Mac 25 Dec 2026. DRY RUN FIRST.",
+ "refresh": [
+  {
+   "type": "page",
+   "handle": "evidence-hub",
+   "locale": "fil",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "evidence-hub",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "evidence-hub",
+   "locale": "id",
+   "key": "body_html"
+  }
+ ],
+ "rules": [
+  {
+   "id": "head-hub-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "(<th[^>]*>)SoilBoost\\ EA\\ alone</th>",
+   "put": "\\g<0>\n\\1Full fertilizer alone</th>",
+   "expected": 1
+  },
+  {
+   "id": "row-girth-hub-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "(<td[^>]*>)10\\.5</td>(\\s*)(<td[^>]*>)13\\.6</td>(\\s*)(<td[^>]*>)21\\.5</td>",
+   "put": "\\g<1>10.5 d</td>\\g<2>\\g<3>13.6 c</td>\\g<4>\\g<3>19.7 b</td>\\g<4>\\g<5>21.5 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "row-height-hub-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "(<td[^>]*>)57\\.9</td>(\\s*)(<td[^>]*>)86\\.6</td>(\\s*)(<td[^>]*>)131\\.0</td>",
+   "put": "\\g<1>57.9 d</td>\\g<2>\\g<3>86.6 c</td>\\g<4>\\g<3>112.2 b</td>\\g<4>\\g<5>131.0 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "row-fronds-hub-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "(<td[^>]*>)9\\.3</td>(\\s*)(<td[^>]*>)10\\.7</td>(\\s*)(<td[^>]*>)12\\.4</td>",
+   "put": "\\g<1>9.3 c</td>\\g<2>\\g<3>10.7 b</td>\\g<4>\\g<3>12.0 ab</td>\\g<4>\\g<5>12.4 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "row-leaves-hub-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "(<td[^>]*>)9\\.1</td>(\\s*)(<td[^>]*>)10\\.8</td>(\\s*)(<td[^>]*>)13\\.1</td>",
+   "put": "\\g<1>9.1 b</td>\\g<2>\\g<3>10.8 b</td>\\g<4>\\g<3>13.2 a</td>\\g<4>\\g<5>13.1 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "letters-hub-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "<div class=\"ev-table-wrap\">(?=\\s*<table>\\s*<thead>\\s*<tr>\\s*<th>Growth\\ measure</th>)",
+   "put": "<p>Within one measure, values that share a letter do not differ significantly. Added to full fertilizer, SoilBoost EA gave plants 17% taller and 9% thicker in girth than full fertilizer alone.</p>\n\\g<0>",
+   "expected": 1
+  },
+  {
+   "id": "head-hub-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "(<th[^>]*>)SoilBoost\\ EA\\ lamang</th>",
+   "put": "\\g<0>\n\\1Buong pataba lamang</th>",
+   "expected": 1
+  },
+  {
+   "id": "row-girth-hub-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "(<td[^>]*>)10\\.5</td>(\\s*)(<td[^>]*>)13\\.6</td>(\\s*)(<td[^>]*>)21\\.5</td>",
+   "put": "\\g<1>10.5 d</td>\\g<2>\\g<3>13.6 c</td>\\g<4>\\g<3>19.7 b</td>\\g<4>\\g<5>21.5 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "row-height-hub-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "(<td[^>]*>)57\\.9</td>(\\s*)(<td[^>]*>)86\\.6</td>(\\s*)(<td[^>]*>)131\\.0</td>",
+   "put": "\\g<1>57.9 d</td>\\g<2>\\g<3>86.6 c</td>\\g<4>\\g<3>112.2 b</td>\\g<4>\\g<5>131.0 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "row-fronds-hub-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "(<td[^>]*>)9\\.3</td>(\\s*)(<td[^>]*>)10\\.7</td>(\\s*)(<td[^>]*>)12\\.4</td>",
+   "put": "\\g<1>9.3 c</td>\\g<2>\\g<3>10.7 b</td>\\g<4>\\g<3>12.0 ab</td>\\g<4>\\g<5>12.4 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "row-leaves-hub-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "(<td[^>]*>)9\\.1</td>(\\s*)(<td[^>]*>)10\\.8</td>(\\s*)(<td[^>]*>)13\\.1</td>",
+   "put": "\\g<1>9.1 b</td>\\g<2>\\g<3>10.8 b</td>\\g<4>\\g<3>13.2 a</td>\\g<4>\\g<5>13.1 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "letters-hub-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "<div class=\"ev-table-wrap\">(?=\\s*<table>\\s*<thead>\\s*<tr>\\s*<th>Sukatan\\ ng\\ paglaki</th>)",
+   "put": "<p>Sa loob ng iisang sukat, hindi significant ang pagkakaiba ng mga halagang may parehong titik. Kapag idinagdag ang SoilBoost EA sa buong pataba, mas mataas nang 17% at mas malaki nang 9% ang girth ng mga halaman kaysa sa buong pataba lamang.</p>\n\\g<0>",
+   "expected": 1
+  },
+  {
+   "id": "head-hub-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "(<th[^>]*>)SoilBoost\\ EA\\ solo</th>",
+   "put": "\\g<0>\n\\1Fertilización completa sola</th>",
+   "expected": 1
+  },
+  {
+   "id": "row-girth-hub-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "(<td[^>]*>)10,5</td>(\\s*)(<td[^>]*>)13,6</td>(\\s*)(<td[^>]*>)21,5</td>",
+   "put": "\\g<1>10,5 d</td>\\g<2>\\g<3>13,6 c</td>\\g<4>\\g<3>19,7 b</td>\\g<4>\\g<5>21,5 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "row-height-hub-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "(<td[^>]*>)57,9</td>(\\s*)(<td[^>]*>)86,6</td>(\\s*)(<td[^>]*>)131,0</td>",
+   "put": "\\g<1>57,9 d</td>\\g<2>\\g<3>86,6 c</td>\\g<4>\\g<3>112,2 b</td>\\g<4>\\g<5>131,0 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "row-fronds-hub-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "(<td[^>]*>)9,3</td>(\\s*)(<td[^>]*>)10,7</td>(\\s*)(<td[^>]*>)12,4</td>",
+   "put": "\\g<1>9,3 c</td>\\g<2>\\g<3>10,7 b</td>\\g<4>\\g<3>12,0 ab</td>\\g<4>\\g<5>12,4 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "row-leaves-hub-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "(<td[^>]*>)9,1</td>(\\s*)(<td[^>]*>)10,8</td>(\\s*)(<td[^>]*>)13,1</td>",
+   "put": "\\g<1>9,1 b</td>\\g<2>\\g<3>10,8 b</td>\\g<4>\\g<3>13,2 a</td>\\g<4>\\g<5>13,1 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "letters-hub-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "<div class=\"ev-table-wrap\">(?=\\s*<table>\\s*<thead>\\s*<tr>\\s*<th>Variable\\ de\\ crecimiento</th>)",
+   "put": "<p>Dentro de una misma medida, los valores que comparten letra no difieren significativamente. Añadido a la fertilización completa, SoilBoost EA dio plantas 17% más altas y con 9% más de perímetro que la fertilización completa sola.</p>\n\\g<0>",
+   "expected": 1
+  },
+  {
+   "id": "head-hub-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "(<th[^>]*>)SoilBoost\\ EA\\ saja</th>",
+   "put": "\\g<0>\n\\1Pupuk lengkap saja</th>",
+   "expected": 1
+  },
+  {
+   "id": "row-girth-hub-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "(<td[^>]*>)10,5</td>(\\s*)(<td[^>]*>)13,6</td>(\\s*)(<td[^>]*>)21,5</td>",
+   "put": "\\g<1>10,5 d</td>\\g<2>\\g<3>13,6 c</td>\\g<4>\\g<3>19,7 b</td>\\g<4>\\g<5>21,5 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "row-height-hub-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "(<td[^>]*>)57,9</td>(\\s*)(<td[^>]*>)86,6</td>(\\s*)(<td[^>]*>)131,0</td>",
+   "put": "\\g<1>57,9 d</td>\\g<2>\\g<3>86,6 c</td>\\g<4>\\g<3>112,2 b</td>\\g<4>\\g<5>131,0 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "row-fronds-hub-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "(<td[^>]*>)9,3</td>(\\s*)(<td[^>]*>)10,7</td>(\\s*)(<td[^>]*>)12,4</td>",
+   "put": "\\g<1>9,3 c</td>\\g<2>\\g<3>10,7 b</td>\\g<4>\\g<3>12,0 ab</td>\\g<4>\\g<5>12,4 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "row-leaves-hub-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "(<td[^>]*>)9,1</td>(\\s*)(<td[^>]*>)10,8</td>(\\s*)(<td[^>]*>)13,1</td>",
+   "put": "\\g<1>9,1 b</td>\\g<2>\\g<3>10,8 b</td>\\g<4>\\g<3>13,2 a</td>\\g<4>\\g<5>13,1 a</td>",
+   "expected": 1
+  },
+  {
+   "id": "letters-hub-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "<div class=\"ev-table-wrap\">(?=\\s*<table>\\s*<thead>\\s*<tr>\\s*<th>Ukuran\\ pertumbuhan</th>)",
+   "put": "<p>Dalam ukuran yang sama, nilai yang diikuti huruf yang sama tidak berbeda nyata. Ditambahkan pada pupuk lengkap, SoilBoost EA menghasilkan tanaman 17% lebih tinggi dan lingkar batang 9% lebih besar daripada pupuk lengkap saja.</p>\n\\g<0>",
+   "expected": 1
+  }
+ ]
+}

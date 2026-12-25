@@ -1,12 +1,12 @@
 {
  "store": "chemiseed",
- "active": true,
+ "active": false,
  "apply": true,
  "languages": [
   "id"
  ],
  "report_outdated": true,
- "status": "His yes of 25 Dec 2026, 19:50 MYT ('yes to all', point 7). Indonesian texts of Chemiseed: the word 'kondisioner' (26 places in the texts of 7 pages and 13 articles) becomes 'pembenah tanah', the official term (Permentan 01/2019) and the word our own Indonesian pages use 750 times. No figure, price or claim is changed. The names of the collection, two products, one page and one article change through the connector in the same step (stage 2 table, claude/Indonesia_Fold_Preflight_Results_2026-12-25.md). DRY RUN FIRST: apply only if every rule reports exactly the number in its field expected, and 0 errors. Dry run 25 Dec 20:20: 24 of 26 rules exact, 0 errors; the two rules for the knowledge hub taken out, because the hub only shows the names of the collection, the page and the article, which changed through the connector at 20:07.",
+ "status": "APPLIED 25 Dec 2026, 20:23 MYT: 24 of 24 rules, 26 places, 20 texts saved, 0 errors, 0 left. Switched off. His yes of 25 Dec 2026, 19:50 MYT ('yes to all', point 7). Indonesian texts of Chemiseed: the word 'kondisioner' (26 places in the texts of 7 pages and 13 articles) becomes 'pembenah tanah', the official term (Permentan 01/2019) and the word our own Indonesian pages use 750 times. No figure, price or claim is changed. The names of the collection, two products, one page and one article change through the connector in the same step (stage 2 table, claude/Indonesia_Fold_Preflight_Results_2026-12-25.md). DRY RUN FIRST: apply only if every rule reports exactly the number in its field expected, and 0 errors. Dry run 25 Dec 20:20: 24 of 26 rules exact, 0 errors; the two rules for the knowledge hub taken out, because the hub only shows the names of the collection, the page and the article, which changed through the connector at 20:07.",
  "rules": [
   {
    "id": "id-c-durian-fruit-set-humic-acid-drough",
