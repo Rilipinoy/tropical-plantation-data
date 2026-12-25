@@ -1,0 +1,668 @@
+{
+ "check": [],
+ "errors": [],
+ "left_after": [],
+ "mode": "applied",
+ "outdated": [
+  {
+   "handle": "cover-crop-seeds-southeast-asia",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-southeast-asia",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-latin-america",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-latin-america",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-south-asia-india",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-africa",
+   "key": "body_html",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "the-science-behind-soil-health-a-beginners-guide",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "from-crop-loss-to-crop-boss-conquering-acidic-soil-challenges",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "how-humic-acid-works-in-agriculture",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "from-bare-to-bountiful-cover-crops-for-healthy-soil",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "the-role-of-leguminous-plants-in-soil-fertility",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "benih-cover-crop-reklamasi-tambang-indonesia",
+   "key": "summary_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "humic-acid-soil-conditioner-evidence-tropical-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "humic-acid-soil-conditioner-evidence-tropical-plantations",
+   "key": "meta_title",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "cane-phorus",
+   "key": "body_html",
+   "locale": "id",
+   "type": "product"
+  }
+ ],
+ "patch": "kz-033-data-blocks-own-address",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-southeast-asia",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    " \"https://www.kudzuseeds.com/pages/cover-crop-seeds-southeast-asia\""
+   ],
+   "n": 1,
+   "near": "/www.kudzuseeds.com/pages/cover-crop-seeds-southeast-asia#webpage\",\n      \"url\": \"https://www.kudzuseeds.com/pages/cover-crop-seeds-southeast-asia\",\n      \"name\": \"Supplier ng binhi ng cover crop para sa Timog-Silangang Asya\",\n",
+   "note": false,
+   "rule": "own-cover-crop-seeds-southeast-asia-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-southeast-asia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " \"https://www.kudzuseeds.com/pages/cover-crop-seeds-southeast-asia\""
+   ],
+   "n": 1,
+   "near": "or Southeast Asian Plantations\", \"mainEntityOfPage\": {\"@type\": \"WebPage\", \"@id\": \"https://www.kudzuseeds.com/pages/cover-crop-seeds-southeast-asia\"}, \"datePublished\": \"2026-05-10\", \"dateModified\": \"2026-05-22\", \"inLanguage\": \"e",
+   "note": false,
+   "rule": "own-cover-crop-seeds-southeast-asia-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-southeast-asia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " \"https://kudzuseeds.com/pages/cover-crop-seeds-southeast-asia\""
+   ],
+   "n": 1,
+   "near": " solutions to plantation companies across Southeast Asia and Oceania.\",\n  \"url\": \"https://kudzuseeds.com/pages/cover-crop-seeds-southeast-asia\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"Kudzu Seeds Trading",
+   "note": false,
+   "rule": "own-cover-crop-seeds-southeast-asia-id-b",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-latin-america",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    " \"https://www.kudzuseeds.com/pages/cover-crop-seeds-latin-america\""
+   ],
+   "n": 1,
+   "near": "ps://www.kudzuseeds.com/pages/cover-crop-seeds-latin-america#webpage\",\n   \"url\": \"https://www.kudzuseeds.com/pages/cover-crop-seeds-latin-america\",\n   \"name\": \"Supplier ng Cover Crop Seeds para sa Latin America\",\n   \"descripti",
+   "note": false,
+   "rule": "own-cover-crop-seeds-latin-america-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-latin-america",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " \"https://www.kudzuseeds.com/pages/cover-crop-seeds-latin-america\""
+   ],
+   "n": 1,
+   "near": "for Latin American Plantations\", \"mainEntityOfPage\": {\"@type\": \"WebPage\", \"@id\": \"https://www.kudzuseeds.com/pages/cover-crop-seeds-latin-america\"}, \"datePublished\": \"2026-05-10\", \"dateModified\": \"2026-05-22\", \"inLanguage\": \"e",
+   "note": false,
+   "rule": "own-cover-crop-seeds-latin-america-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-latin-america",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " \"https://kudzuseeds.com/pages/cover-crop-seeds-latin-america\""
+   ],
+   "n": 1,
+   "near": "oil palm, rubber, cacao, and coffee plantations across Latin America.\",\n  \"url\": \"https://kudzuseeds.com/pages/cover-crop-seeds-latin-america\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"Kudzu Seeds Trading",
+   "note": false,
+   "rule": "own-cover-crop-seeds-latin-america-id-b",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-latin-america",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"name\": \"Cover Crop Seeds Supplier for Latin America\""
+   ],
+   "n": 1,
+   "near": "ication/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"WebPage\",\n  \"name\": \"Cover Crop Seeds Supplier for Latin America\",\n  \"description\": \"Kudzu Seeds Trading supplies tropical cover crop seeds and a",
+   "note": false,
+   "rule": "words-cover-crop-seeds-latin-america-id-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-latin-america",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"headline\": \"Cover Crop Seeds for Latin American Plantations\""
+   ],
+   "n": 1,
+   "near": "id\": \"https://www.kudzuseeds.com/pages/cover-crop-seeds-latin-america#article\", \"headline\": \"Cover Crop Seeds for Latin American Plantations\", \"mainEntityOfPage\": {\"@type\": \"WebPage\", \"@id\": \"https://www.kudzuseeds.com/id",
+   "note": false,
+   "rule": "words-cover-crop-seeds-latin-america-id-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-south-asia-india",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    " \"https://www.kudzuseeds.com/pages/cover-crop-seeds-south-asia-india\""
+   ],
+   "n": 1,
+   "near": "ww.kudzuseeds.com/pages/cover-crop-seeds-south-asia-india#webpage\",\n      \"url\": \"https://www.kudzuseeds.com/pages/cover-crop-seeds-south-asia-india\",\n      \"name\": \"Supplier ng Binhi ng Cover Crop para sa India at Timog Asya\",\n ",
+   "note": false,
+   "rule": "own-cover-crop-seeds-south-asia-india-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-south-asia-india",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " \"https://kudzuseeds.com/pages/cover-crop-seeds-south-asia-india\""
+   ],
+   "n": 1,
+   "near": "and spice plantations across India, Sri Lanka, Bangladesh, and Nepal.\",\n  \"url\": \"https://kudzuseeds.com/pages/cover-crop-seeds-south-asia-india\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"Kudzu Seeds Trading",
+   "note": false,
+   "rule": "own-cover-crop-seeds-south-asia-india-id-b",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-south-asia-india",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " \"https://www.kudzuseeds.com/pages/cover-crop-seeds-south-asia-india\""
+   ],
+   "n": 1,
+   "near": "ds for South Asian Plantations\", \"mainEntityOfPage\": {\"@type\": \"WebPage\", \"@id\": \"https://www.kudzuseeds.com/pages/cover-crop-seeds-south-asia-india\"}, \"datePublished\": \"2026-05-10\", \"dateModified\": \"2026-05-22\", \"inLanguage\": \"e",
+   "note": false,
+   "rule": "own-cover-crop-seeds-south-asia-india-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-south-asia-india",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"name\": \"Cover Crop Seeds Supplier for India and South Asia\""
+   ],
+   "n": 1,
+   "near": "ication/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"WebPage\",\n  \"name\": \"Cover Crop Seeds Supplier for India and South Asia\",\n  \"description\": \"Kudzu Seeds Trading supplies tropical cover crop seeds and s",
+   "note": false,
+   "rule": "words-cover-crop-seeds-south-asia-in-id-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-south-asia-india",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"headline\": \"Cover Crop Seeds for South Asian Plantations\""
+   ],
+   "n": 1,
+   "near": ": \"https://www.kudzuseeds.com/pages/cover-crop-seeds-south-asia-india#article\", \"headline\": \"Cover Crop Seeds for South Asian Plantations\", \"mainEntityOfPage\": {\"@type\": \"WebPage\", \"@id\": \"https://www.kudzuseeds.com/id",
+   "note": false,
+   "rule": "words-cover-crop-seeds-south-asia-in-id-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-africa",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"https://www.kudzuseeds.com/pages/cover-crop-seeds-africa\""
+   ],
+   "n": 3,
+   "near": "n/ld+json\">\n{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https://www.kudzuseeds.com/pages/cover-crop-seeds-africa\",\"url\":\"https://www.kudzuseeds.com/pages/cover-crop-seeds-africa\",\"name\":\"Suppli",
+   "note": false,
+   "rule": "own-cover-crop-seeds-africa-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-africa",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " \"https://kudzuseeds.com/pages/cover-crop-seeds-africa\""
+   ],
+   "n": 1,
+   "near": "ns to oil palm, rubber, coconut, and cacao plantations across Africa.\",\n  \"url\": \"https://kudzuseeds.com/pages/cover-crop-seeds-africa\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"Kudzu Seeds Trading",
+   "note": false,
+   "rule": "own-cover-crop-seeds-africa-id-b",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-africa",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " \"https://www.kudzuseeds.com/pages/cover-crop-seeds-africa\""
+   ],
+   "n": 1,
+   "near": " Seeds for African Plantations\", \"mainEntityOfPage\": {\"@type\": \"WebPage\", \"@id\": \"https://www.kudzuseeds.com/pages/cover-crop-seeds-africa\"}, \"datePublished\": \"2026-05-10\", \"dateModified\": \"2026-05-22\", \"inLanguage\": \"e",
+   "note": false,
+   "rule": "own-cover-crop-seeds-africa-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-africa",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"name\": \"Cover Crop Seeds Supplier for Africa | Nigeria, Ghana, Cameroon, Ivory Coast, Tan"
+   ],
+   "n": 1,
+   "near": "ication/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"WebPage\",\n  \"name\": \"Cover Crop Seeds Supplier for Africa | Nigeria, Ghana, Cameroon, Ivory Coast, Tanzania\",\n  \"description\": \"Kudzu Seeds Trading supplies tropical cover crop seeds and p",
+   "note": false,
+   "rule": "words-cover-crop-seeds-africa-id-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds-africa",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"headline\": \"Cover Crop Seeds for African Plantations\""
+   ],
+   "n": 1,
+   "near": "le\", \"@id\": \"https://www.kudzuseeds.com/pages/cover-crop-seeds-africa#article\", \"headline\": \"Cover Crop Seeds for African Plantations\", \"mainEntityOfPage\": {\"@type\": \"WebPage\", \"@id\": \"https://www.kudzuseeds.com/id",
+   "note": false,
+   "rule": "words-cover-crop-seeds-africa-id-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-pueraria-javanica",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    " \"https://www.kudzuseeds.com/pages/about-pueraria-javanica\""
+   ],
+   "n": 1,
+   "near": "Invasive Kudzu: About Our Name\", \"mainEntityOfPage\": {\"@type\": \"WebPage\", \"@id\": \"https://www.kudzuseeds.com/pages/about-pueraria-javanica\"}, \"datePublished\": \"2026-05-21\", \"dateModified\": \"2026-05-22\", \"inLanguage\": \"e",
+   "note": false,
+   "rule": "own-about-pueraria-javanica-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-pueraria-javanica",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"headline\": \"Pueraria javanica vs Invasive Kudzu: About Our Name\""
+   ],
+   "n": 1,
+   "near": "le\", \"@id\": \"https://www.kudzuseeds.com/pages/about-pueraria-javanica#article\", \"headline\": \"Pueraria javanica vs Invasive Kudzu: About Our Name\", \"mainEntityOfPage\": {\"@type\": \"WebPage\", \"@id\": \"https://www.kudzuseeds.com/fi",
+   "note": false,
+   "rule": "words-about-pueraria-javanica-fil-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-pueraria-javanica",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "\"description\": \"Both plants belong to the genus Pueraria, but they are distinct species ad"
+   ],
+   "n": 1,
+   "near": "/files/Kudzuseeds_Logo_01_New.jpg?v=1722306584\", \"width\": 512, \"height\": 512}}, \"description\": \"Both plants belong to the genus Pueraria, but they are distinct species adapted to very different climates and used for very different purposes. Given our company name, the confusion is understandable, so here is a clear comparison.\"}]}\n</script><p style=\"margin-top:1rem;\">Handa nang mag-order? Tingnan ang <a hr",
+   "note": false,
+   "rule": "words-about-pueraria-javanica-fil-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-pueraria-javanica",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    " \"https://www.kudzuseeds.com/pages/about-pueraria-javanica\""
+   ],
+   "n": 1,
+   "near": "Invasive Kudzu: About Our Name\", \"mainEntityOfPage\": {\"@type\": \"WebPage\", \"@id\": \"https://www.kudzuseeds.com/pages/about-pueraria-javanica\"}, \"datePublished\": \"2026-05-21\", \"dateModified\": \"2026-05-22\", \"inLanguage\": \"e",
+   "note": false,
+   "rule": "own-about-pueraria-javanica-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-pueraria-javanica",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"headline\": \"Pueraria javanica vs Invasive Kudzu: About Our Name\""
+   ],
+   "n": 1,
+   "near": "le\", \"@id\": \"https://www.kudzuseeds.com/pages/about-pueraria-javanica#article\", \"headline\": \"Pueraria javanica vs Invasive Kudzu: About Our Name\", \"mainEntityOfPage\": {\"@type\": \"WebPage\", \"@id\": \"https://www.kudzuseeds.com/id",
+   "note": false,
+   "rule": "words-about-pueraria-javanica-id-1",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "about-pueraria-javanica",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "\"description\": \"Both plants belong to the genus Pueraria, but they are distinct species ad"
+   ],
+   "n": 1,
+   "near": "/files/Kudzuseeds_Logo_01_New.jpg?v=1722306584\", \"width\": 512, \"height\": 512}}, \"description\": \"Both plants belong to the genus Pueraria, but they are distinct species adapted to very different climates and used for very different purposes. Given our company name, the confusion is understandable, so here is a clear comparison.\"}]}\n</script><p style=\"margin-top:1rem;\">Siap memesan? Lihat <a href=\"/pages/buy",
+   "note": false,
+   "rule": "words-about-pueraria-javanica-id-2",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "kudzu-rb-lure",
+   "key": "product_type",
+   "locale": "id",
+   "matched": [
+    "Pengendalian Hama"
+   ],
+   "n": 1,
+   "near": "Pengendalian Hama",
+   "note": false,
+   "rule": "hama-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "cane-phorus",
+   "key": "product_type",
+   "locale": "id",
+   "matched": [
+    "Pengendalian Hama"
+   ],
+   "n": 1,
+   "near": "Pengendalian Hama",
+   "note": false,
+   "rule": "hama-1",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "frontpage",
+   "key": "meta_description",
+   "locale": "id",
+   "matched": [
+    "pengendalian hama"
+   ],
+   "n": 1,
+   "near": "Jelajahi benih tanaman penutup tanah, pembenah tanah, dan solusi pengendalian hama dari Kudzu Seeds Trading. Dipasok di Filipina dan untuk ekspor.",
+   "note": false,
+   "rule": "hama-3",
+   "type": "collection"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crop-seeds",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "pengendalian hama"
+   ],
+   "n": 1,
+   "near": " Bhd. yang berbasis di Filipina | Benih tanaman penutup tanah tropis dan solusi pengendalian hama perkebunan</p>\n\n</div><p style=\"margin-top:1rem;\">Ingin <a href=\"/id/pages/buy-",
+   "note": false,
+   "rule": "hama-3",
+   "type": "collection"
+  },
+  {
+   "action": "change",
+   "handle": "pest-management",
+   "key": "title",
+   "locale": "id",
+   "matched": [
+    "Pengendalian hama"
+   ],
+   "n": 1,
+   "near": "Pengendalian hama",
+   "note": false,
+   "rule": "hama-2",
+   "type": "collection"
+  },
+  {
+   "action": "change",
+   "handle": "pest-management",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Pengendalian hama"
+   ],
+   "n": 1,
+   "near": "<p>Pengendalian hama berbasis feromon untuk perkebunan: Kudzu RB Lure, feromon pemikat agregasi untu",
+   "note": false,
+   "rule": "hama-2",
+   "type": "collection"
+  },
+  {
+   "action": "change",
+   "handle": "pest-management",
+   "key": "meta_title",
+   "locale": "id",
+   "matched": [
+    "pengendalian hama"
+   ],
+   "n": 1,
+   "near": "Feromon pemikat untuk pengendalian hama | Kudzu Seeds Trading",
+   "note": false,
+   "rule": "hama-3",
+   "type": "collection"
+  },
+  {
+   "action": "change",
+   "handle": "pest-management",
+   "key": "meta_description",
+   "locale": "id",
+   "matched": [
+    "pengendalian hama"
+   ],
+   "n": 1,
+   "near": "Feromon pemikat untuk pengendalian hama perkebunan: Kudzu RB Lure untuk pemantauan dan perangkap massal kumbang tanduk ",
+   "note": false,
+   "rule": "hama-3",
+   "type": "collection"
+  }
+ ],
+ "saved": 18,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "kudzu",
+ "tally": {
+  "hama-1 | id | product | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "hama-2 | id | collection | change": {
+   "matches": 2,
+   "records": 2
+  },
+  "hama-3 | id | collection | change": {
+   "matches": 4,
+   "records": 4
+  },
+  "own-about-pueraria-javanica-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "own-about-pueraria-javanica-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "own-cover-crop-seeds-africa-fil | fil | page | change": {
+   "matches": 3,
+   "records": 1
+  },
+  "own-cover-crop-seeds-africa-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "own-cover-crop-seeds-africa-id-b | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "own-cover-crop-seeds-latin-america-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "own-cover-crop-seeds-latin-america-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "own-cover-crop-seeds-latin-america-id-b | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "own-cover-crop-seeds-south-asia-india-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "own-cover-crop-seeds-south-asia-india-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "own-cover-crop-seeds-south-asia-india-id-b | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "own-cover-crop-seeds-southeast-asia-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "own-cover-crop-seeds-southeast-asia-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "own-cover-crop-seeds-southeast-asia-id-b | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "words-about-pueraria-javanica-fil-1 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "words-about-pueraria-javanica-fil-2 | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "words-about-pueraria-javanica-id-1 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "words-about-pueraria-javanica-id-2 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "words-cover-crop-seeds-africa-id-1 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "words-cover-crop-seeds-africa-id-2 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "words-cover-crop-seeds-latin-america-id-1 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "words-cover-crop-seeds-latin-america-id-2 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "words-cover-crop-seeds-south-asia-in-id-1 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "words-cover-crop-seeds-south-asia-in-id-2 | id | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
