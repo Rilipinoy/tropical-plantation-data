@@ -1,0 +1,1635 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": 6,
+ "report_outdated": true,
+ "status": "PUSHED 25 Dec 2026 on Shaharil's yes of 25 Dec, 08:11 MYT (\"yes\" to the five Chemiseed points, number 2). PREPARED 25 Dec 2026. Malay, Indonesian, one Spanish and two Portuguese texts of Chemiseed: words left from a machine translation that say something else than the English (price per tonne written as a word that means devil, weevil called borer, bagworm called nettle caterpillar, orange fronds called yellow, colonisation written as colonial rule, water-holding capacity written as electrical conductivity). No figure, price or claim is changed. Waits for the Chemiseed phase and Shaharil's yes. DRY RUN FIRST: apply only if every rule reports exactly the number in its field expected, and 0 errors.",
+ "rules": [
+  {
+   "id": "ms-boss",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "from-crop-loss-to-crop-boss-conquering-acidic-soil-challenges-chemiseed"
+   ],
+   "find": "Daripada\\ kerugian\\ tanaman\\ kepada\\ ketua\\ tanaman:\\ menakluki\\ cabaran\\ tanah\\ berasid",
+   "put": "Daripada kerugian hasil kepada hasil yang baik: menangani cabaran tanah berasid",
+   "expected": 1
+  },
+  {
+   "id": "ms-kstress",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "potassium-stress-tolerance-rubber-malaysia"
+   ],
+   "find": "Kalium\\ adalah\\ nutrien\\ tekanan\\ yang\\ pokok\\ getah\\ anda\\ perlukan",
+   "put": "Kalium: nutrien yang diperlukan pokok getah anda semasa menghadapi tekanan",
+   "expected": 1
+  },
+  {
+   "id": "ms-blackpod-title",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cacao-black-pod-husk-compost-shade"
+   ],
+   "find": "Reput\\ buah\\ koko:\\ kompos\\ sabut\\ buah\\ dan\\ pengurusan\\ teduhan",
+   "put": "Penyakit buah hitam koko: kompos kulit buah dan pengurusan teduhan",
+   "expected": 1
+  },
+  {
+   "id": "ms-husk1",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cacao-black-pod-husk-compost-shade"
+   ],
+   "find": "sabut\\ koko",
+   "put": "kulit buah koko",
+   "expected": 3
+  },
+  {
+   "id": "ms-husk2",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cacao-black-pod-husk-compost-shade"
+   ],
+   "find": "sabut\\ buah",
+   "put": "kulit buah",
+   "expected": 7
+  },
+  {
+   "id": "ms-husk3",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cacao-black-pod-husk-compost-shade"
+   ],
+   "find": "\\bsabut\\b",
+   "put": "kulit buah",
+   "expected": 7
+  },
+  {
+   "id": "ms-husk4",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cacao-black-pod-husk-compost-shade"
+   ],
+   "find": "Kompos\\ kulit\\ buah\\ tersebut\\ daripada\\ membiarkannya\\ bertaburan",
+   "put": "Komposkan kulit buah tersebut dan jangan biarkannya bertaburan",
+   "expected": 1
+  },
+  {
+   "id": "ms-blackpod2",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "disease-suppressive-soil-cacao-biological-approach-black-pod"
+   ],
+   "find": "terhadap\\ tekanan\\ buah\\ koko\\ hitam",
+   "put": "terhadap tekanan penyakit buah hitam",
+   "expected": 1
+  },
+  {
+   "id": "ms-leak1",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "humic-acid-cec-light-soils-malaysia"
+   ],
+   "find": "Tanah\\ berpasir\\ anda\\ membocorkan\\ baja",
+   "put": "Tanah berpasir anda kehilangan baja",
+   "expected": 1
+  },
+  {
+   "id": "ms-leak2",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "humic-acid-cec-light-soils-malaysia"
+   ],
+   "find": "Tanah\\ berpasir\\ bocor\\ baja\\?\\ Maksud\\ CEC\\ rendah",
+   "put": "Tanah berpasir hilang baja? Maksud CEC rendah",
+   "expected": 1
+  },
+  {
+   "id": "ms-pertonne",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ],
+   "find": "pada\\ RM\\ 1,600\\ setan\\ urea\\ dengan\\ kandungan\\ N\\ 46%",
+   "put": "pada RM 1,600 bagi setiap tan urea dengan kandungan N 46%",
+   "expected": 1
+  },
+  {
+   "id": "ms-climb-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ],
+   "find": "untuk\\ mengelakkan\\ pendakian\\ batang",
+   "put": "supaya tanaman tidak memanjat batang pokok",
+   "expected": 1
+  },
+  {
+   "id": "ms-mix-title",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-mix-design-oil-palm"
+   ],
+   "find": "Merekabentuk\\ campuran\\ biji\\ benih\\ tanaman\\ penutup\\ bumi",
+   "put": "Mereka bentuk campuran benih tanaman penutup bumi",
+   "expected": 1
+  },
+  {
+   "id": "ms-mix2",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-mix-design-oil-palm"
+   ],
+   "find": "Merekabentuk\\ campuran\\ dengan",
+   "put": "Mereka bentuk campuran dengan",
+   "expected": 1
+  },
+  {
+   "id": "ms-hero",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-mix-design-oil-palm"
+   ],
+   "find": "jadi\\ ia\\ adalah\\ pasangan\\ yang\\ berterusan\\ berbanding\\ pahlawan\\ litupan\\ awal",
+   "put": "jadi ia ialah pasangan yang kekal lama, bukan tonggak litupan awal",
+   "expected": 1
+  },
+  {
+   "id": "ms-cec-title",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-replanting-soil-structure-cec-whc"
+   ],
+   "find": "KTK\\ dan\\ PKL\\ lebih\\ penting",
+   "put": "KPK dan kapasiti pegangan air lebih penting",
+   "expected": 1
+  },
+  {
+   "id": "ms-cec",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-replanting-soil-structure-cec-whc"
+   ],
+   "find": "\\bKTK\\b",
+   "put": "KPK",
+   "expected": 2
+  },
+  {
+   "id": "ms-cec-b",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "biochar-oil-palm-biomass-tropical-acid-soil-malaysia-emissions"
+   ],
+   "find": "\\bKTK\\b",
+   "put": "KPK",
+   "expected": 2
+  },
+  {
+   "id": "ms-cec-r",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ],
+   "find": "\\bKTK\\b",
+   "put": "KPK",
+   "expected": 1
+  },
+  {
+   "id": "ms-cec-p",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer-difference"
+   ],
+   "find": "\\bKTK\\b",
+   "put": "KPK",
+   "expected": 2
+  },
+  {
+   "id": "ms-leach1",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "from-bare-to-bountiful-the-cover-crop-chemiseed"
+   ],
+   "find": "pelunturan\\ nutrien",
+   "put": "larut lesap nutrien",
+   "expected": 1
+  },
+  {
+   "id": "ms-leach2",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "rubber-tree-interrow-cover-crop-malaysia-hevea-brasiliensis-soil-management"
+   ],
+   "find": "pelunturan\\ kalium",
+   "put": "larut lesap kalium",
+   "expected": 1
+  },
+  {
+   "id": "ms-gano-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "ganoderma-basal-stem-rot-oil-palm-malaysia-biological-control-soil"
+   ],
+   "find": "Reput\\ batang\\ Ganoderma\\ dalam\\ kelapa\\ sawit",
+   "put": "Reput pangkal batang Ganoderma dalam kelapa sawit",
+   "expected": 1
+  },
+  {
+   "id": "ms-flush-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-volatilisation-urea-oil-palm-malaysia-efficiency-organic"
+   ],
+   "find": "siraman\\ ammonium\\ permukaan",
+   "put": "lonjakan ammonium di permukaan",
+   "expected": 1
+  },
+  {
+   "id": "ms-cost-title-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cost-stack-cover-crop-vs-herbicide-vs-manual"
+   ],
+   "find": "Susunan\\ kos:\\ tanaman\\ penutup\\ bumi",
+   "put": "Jumlah kos: tanaman penutup bumi",
+   "expected": 1
+  },
+  {
+   "id": "ms-cost1",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cost-stack-cover-crop-vs-herbicide-vs-manual"
+   ],
+   "find": "cara\\ membina\\ timbunan\\ kos",
+   "put": "cara mengira jumlah kos",
+   "expected": 1
+  },
+  {
+   "id": "ms-cost2",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cost-stack-cover-crop-vs-herbicide-vs-manual"
+   ],
+   "find": "membina\\ timbunan\\ kos",
+   "put": "mengira jumlah kos",
+   "expected": 2
+  },
+  {
+   "id": "ms-cost3",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cost-stack-cover-crop-vs-herbicide-vs-manual"
+   ],
+   "find": "Bina\\ timbunan\\ kos",
+   "put": "Kira jumlah kos",
+   "expected": 1
+  },
+  {
+   "id": "ms-cost4",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cost-stack-cover-crop-vs-herbicide-vs-manual"
+   ],
+   "find": "Jalankan\\ timbunan\\ kos",
+   "put": "Kira jumlah kos",
+   "expected": 1
+  },
+  {
+   "id": "ms-cost5",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cost-stack-cover-crop-vs-herbicide-vs-manual"
+   ],
+   "find": "menjalankan\\ timbunan\\ kos",
+   "put": "mengira jumlah kos",
+   "expected": 1
+  },
+  {
+   "id": "ms-cost6",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cost-stack-cover-crop-vs-herbicide-vs-manual"
+   ],
+   "find": "Timbunan\\ kos",
+   "put": "Jumlah kos",
+   "expected": 1
+  },
+  {
+   "id": "ms-cost7",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cost-stack-cover-crop-vs-herbicide-vs-manual"
+   ],
+   "find": "(?:timbunan|himpunan) kos",
+   "put": "jumlah kos",
+   "expected": 4
+  },
+  {
+   "id": "ms-dot-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover"
+   ],
+   "find": "^(Panduan penubuhan tanaman penutup bumi: daripada penanaman hingga litupan bumi 80%)\\.$",
+   "put": "\\1",
+   "expected": 1
+  },
+  {
+   "id": "ms-place1",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-cover-crop-pairing-malaysia"
+   ],
+   "find": "tanaman\\ tutup\\ bumi\\ mendapat\\ tempatnya\\ berdasarkan",
+   "put": "tanaman tutup bumi wajar digunakan berdasarkan",
+   "expected": 1
+  },
+  {
+   "id": "ms-place2",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "living-mulch-or-irrigation-dry-season"
+   ],
+   "find": "pengairan\\ mendapat\\ tempatnya,\\ sering\\ bersama",
+   "put": "pengairan wajar digunakan, sering bersama",
+   "expected": 1
+  },
+  {
+   "id": "ms-place3",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soil-microbiome-testing-estates"
+   ],
+   "find": "ia\\ memperoleh\\ tempatnya",
+   "put": "ia berguna",
+   "expected": 1
+  },
+  {
+   "id": "ms-lever1",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-replanting-soil-structure-cec-whc"
+   ],
+   "find": "Lubang\\ penanaman\\ semula\\ adalah\\ tuas\\ pembetulan\\ anda",
+   "put": "Lubang penanaman semula ialah peluang anda untuk membaiki tanah",
+   "expected": 1
+  },
+  {
+   "id": "ms-lever2",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mspo-ghg-reporting-fertiliser-programme-malaysia"
+   ],
+   "find": "tuas\\ praktikalnya\\ sama",
+   "put": "langkah praktikalnya sama",
+   "expected": 1
+  },
+  {
+   "id": "ms-lever3",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "iron-toxicity-rice-paddy-soil-management-malaysia"
+   ],
+   "find": "pemilihan\\ varieti\\ dan\\ pembajaan\\ seimbang\\ ialah\\ tuas\\ utama",
+   "put": "pemilihan varieti dan pembajaan seimbang ialah langkah utama",
+   "expected": 1
+  },
+  {
+   "id": "ms-lever4",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pineapple-nutrition-management-site-specific-malaysia"
+   ],
+   "find": "salah\\ satu\\ tuas\\ utama",
+   "put": "salah satu faktor utama",
+   "expected": 1
+  },
+  {
+   "id": "ms-lever5",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "boron-deficiency-oil-palm-unopened-spear-malaysia-management"
+   ],
+   "find": "tuas\\ pencegahan\\ utama\\ adalah",
+   "put": "langkah pencegahan utama ialah",
+   "expected": 1
+  },
+  {
+   "id": "ms-lever6",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-frond-stacking-nutrient-recycling-decomposition-malaysia"
+   ],
+   "find": "Tuil\\ pengurusannya\\ jelas",
+   "put": "Langkah pengurusannya jelas",
+   "expected": 1
+  },
+  {
+   "id": "ms-lever7",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soil-microbiome-testing-estates"
+   ],
+   "find": "Itulah\\ tuil\\ yang\\ harus\\ membantu\\ anda\\ pantau\\ melalui\\ ujian",
+   "put": "Itulah faktor yang perlu dipantau melalui ujian",
+   "expected": 1
+  },
+  {
+   "id": "ms-col1",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-in-tropical-plantations-how-legume-cover-crops-cut-fertiliser-costs"
+   ],
+   "find": "Bakteria\\ ini\\ menjajah\\ sistem\\ akar",
+   "put": "Bakteria ini mengkoloni sistem akar",
+   "expected": 1
+  },
+  {
+   "id": "ms-col2",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-replanting-soil-structure-cec-whc"
+   ],
+   "find": "sempat\\ menjajah\\ matriks",
+   "put": "sempat mengkoloni matriks",
+   "expected": 1
+  },
+  {
+   "id": "ms-col3",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "fusarium-tr4-cant-be-killed-starved-out"
+   ],
+   "find": "Mikroorganisma\\ yang\\ menjajah\\ akar\\ bermanfaat\\ mencetuskan",
+   "put": "Mikroorganisma berfaedah yang mengkoloni akar mencetuskan",
+   "expected": 1
+  },
+  {
+   "id": "ms-col4",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mycorrhizal-fungi-oil-palm-phosphorus-uptake-malaysia"
+   ],
+   "find": "tanah\\ yang\\ dijajah\\ AMF",
+   "put": "tanah yang dikoloni AMF",
+   "expected": 1
+  },
+  {
+   "id": "ms-col5",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mycorrhizal-fungi-oil-palm-phosphorus-uptake-malaysia"
+   ],
+   "find": "penjajahan",
+   "put": "kolonisasi",
+   "expected": 4
+  },
+  {
+   "id": "ms-col6",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mycorrhizal-fungi-oil-palm-phosphorus-uptake-malaysia"
+   ],
+   "find": "menjajah\\ akar",
+   "put": "mengkoloni akar",
+   "expected": 1
+  },
+  {
+   "id": "ms-col7",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ],
+   "find": "tidak\\ dapat\\ dijajah\\ oleh",
+   "put": "tidak dapat dikoloni oleh",
+   "expected": 1
+  },
+  {
+   "id": "ms-col8",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "seed-priming-legume-cover-crops-germination-tropical-malaysia"
+   ],
+   "find": "terdedah\\ kepada\\ penjajahan\\ rumpai",
+   "put": "terdedah kepada serangan rumpai",
+   "expected": 1
+  },
+  {
+   "id": "ms-col9",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "seed-priming-legume-cover-crops-germination-tropical-malaysia"
+   ],
+   "find": "sebagai\\ titik\\ penjajahan",
+   "put": "sebagai titik permulaan",
+   "expected": 1
+  },
+  {
+   "id": "ms-col10",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia"
+   ],
+   "find": "untuk\\ menjajah\\ bulu\\ akar",
+   "put": "untuk mengkoloni bulu akar",
+   "expected": 1
+  },
+  {
+   "id": "ms-col11",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "silicon-nutrition-oil-palm-malaysia-ganoderma-resistance-stem-strength"
+   ],
+   "find": "penjajahan\\ kulat",
+   "put": "kolonisasi kulat",
+   "expected": 1
+  },
+  {
+   "id": "ms-col12",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-weed-suppression-tropical-plantations"
+   ],
+   "find": "sebelum\\ rumpai\\ menjajah",
+   "put": "sebelum rumpai memenuhi",
+   "expected": 1
+  },
+  {
+   "id": "ms-col13",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "organisma\\ ini\\ menjajah\\ tanah",
+   "put": "organisma ini mengkoloni tanah",
+   "expected": 1
+  },
+  {
+   "id": "ms-lure1",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oryctes-rhinoceros-lure-management"
+   ],
+   "find": "gewang\\ feromon",
+   "put": "umpan feromon",
+   "expected": 5
+  },
+  {
+   "id": "ms-lure2",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oryctes-rhinoceros-lure-management"
+   ],
+   "find": "Gewang\\ feromon",
+   "put": "Umpan feromon",
+   "expected": 1
+  },
+  {
+   "id": "ms-lure3",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oryctes-rhinoceros-lure-management"
+   ],
+   "find": "enangkapan\\ gewang",
+   "put": "enangkapan dengan umpan feromon",
+   "expected": 3
+  },
+  {
+   "id": "ms-lure4",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oryctes-rhinoceros-lure-management"
+   ],
+   "find": "\\bgewang\\b",
+   "put": "umpan",
+   "expected": 6
+  },
+  {
+   "id": "ms-lure5",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oryctes-rhinoceros-lure-management"
+   ],
+   "find": "\\bGewang\\b",
+   "put": "Umpan",
+   "expected": 2
+  },
+  {
+   "id": "ms-lure6",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oryctes-rhinoceros-lure-management"
+   ],
+   "find": "Oryctes\\ rhinoceros:\\ Pengurusan\\ berasaskan\\ umpan\\ untuk\\ kelapa\\ sawit",
+   "put": "Oryctes rhinoceros: pengurusan berasaskan umpan feromon untuk kelapa sawit",
+   "expected": 1
+  },
+  {
+   "id": "id-orange",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "magnesium-deficiency-oil-palm-orange-frond-malaysia"
+   ],
+   "find": "Mengapa\\ pelepah\\ kelapa\\ sawit\\ Anda\\ menguning\\ \\(dan\\ itu\\ bukan\\ yang\\ Anda\\ kira\\)",
+   "put": "Mengapa pelepah kelapa sawit Anda berubah oranye (dan penyebabnya bukan yang Anda kira)",
+   "expected": 1
+  },
+  {
+   "id": "id-whc-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-replanting-soil-structure-cec-whc"
+   ],
+   "find": "KTK\\ dan\\ DHL\\ lebih\\ penting\\ dari\\ yang\\ Anda\\ kira",
+   "put": "KTK dan kapasitas menahan air lebih penting dari yang Anda kira",
+   "expected": 1
+  },
+  {
+   "id": "id-weevil1",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "sugarcane-weevil-cane-phorus-ipm"
+   ],
+   "find": "^Penggerek tebu dan Cane-Phorus",
+   "put": "Kumbang moncong tebu dan Cane-Phorus",
+   "expected": 1
+  },
+  {
+   "id": "id-weevil2",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "sugarcane-weevil-cane-phorus-ipm"
+   ],
+   "find": "Hama\\ penggerek\\ tebu\\ dan\\ Cane\\-Phorus",
+   "put": "Kumbang moncong tebu dan Cane-Phorus",
+   "expected": 1
+  },
+  {
+   "id": "id-weevil3",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "sugarcane-weevil-cane-phorus-ipm"
+   ],
+   "find": "kumbang\\ penggerek\\ tebu",
+   "put": "kumbang moncong tebu",
+   "expected": 3
+  },
+  {
+   "id": "id-weevil4",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "sugarcane-weevil-cane-phorus-ipm"
+   ],
+   "find": "kumbang\\ penggerek\\ pada\\ tebu",
+   "put": "kumbang moncong pada tebu",
+   "expected": 1
+  },
+  {
+   "id": "id-bagworm",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "silicon-nutrition-oil-palm-malaysia-ganoderma-resistance-stem-strength"
+   ],
+   "find": "Ganoderma,\\ ulat\\ api,\\ dan\\ kekeringan",
+   "put": "Ganoderma, ulat kantong, dan kekeringan",
+   "expected": 1
+  },
+  {
+   "id": "id-spear1",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "boron-deficiency-oil-palm-unopened-spear-malaysia-management"
+   ],
+   "find": "Mikronutrien\\ di\\ balik\\ tunas\\ yang\\ belum\\ terbuka",
+   "put": "Unsur mikro di balik daun tombak yang tidak membuka",
+   "expected": 1
+  },
+  {
+   "id": "id-spear2",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "boron-deficiency-oil-palm-unopened-spear-malaysia-management"
+   ],
+   "find": "Mikronutrien\\ di\\ balik\\ tunas\\ yang\\ tidak\\ terbuka",
+   "put": "Unsur mikro di balik daun tombak yang tidak membuka",
+   "expected": 1
+  },
+  {
+   "id": "id-spear3",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "boron-deficiency-oil-palm-unopened-spear-malaysia-management"
+   ],
+   "find": "Setiap\\ tunas\\ yang\\ tidak\\ terbuka",
+   "put": "Setiap daun tombak yang tidak membuka",
+   "expected": 1
+  },
+  {
+   "id": "id-order",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-to-choose-cover-crops-malaysian-estate"
+   ],
+   "find": "untuk\\ perkebunan\\ di\\ Malaysia\\ Anda",
+   "put": "untuk perkebunan Anda di Malaysia",
+   "expected": 1
+  },
+  {
+   "id": "id-gano-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "ganoderma-basal-stem-rot-oil-palm-malaysia-biological-control-soil"
+   ],
+   "find": "Pembusukan\\ batang\\ pangkal\\ akibat\\ Ganoderma\\ pada\\ kelapa\\ sawit",
+   "put": "Busuk pangkal batang Ganoderma pada kelapa sawit",
+   "expected": 1
+  },
+  {
+   "id": "id-interrow1",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-dry-spell-management-malaysia-el-nino-moisture-conservation"
+   ],
+   "find": "cara\\ melindungi\\ tanaman\\ sela\\ Anda\\ melalui\\ kondisi\\ El\\ Nino",
+   "put": "cara melindungi gawangan Anda selama kondisi El Nino",
+   "expected": 1
+  },
+  {
+   "id": "id-interrow2",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-mulch-soil-moisture-evapotranspiration-malaysia-water"
+   ],
+   "find": "memberikan\\ naungan\\ interrow\\ yang",
+   "put": "memberikan naungan gawangan yang",
+   "expected": 1
+  },
+  {
+   "id": "id-interrow3",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-mulch-soil-moisture-evapotranspiration-malaysia-water"
+   ],
+   "find": "penguapan\\ tanah\\ interrow\\ yang\\ gundul",
+   "put": "penguapan dari tanah gawangan yang gundul",
+   "expected": 1
+  },
+  {
+   "id": "id-calendar",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "replant-year-cover-crop-establishment-calendar"
+   ],
+   "find": "Kalender\\ penetapan\\ tanaman\\ penutup\\ tanah\\ tahun\\ tanam\\ kembali",
+   "put": "Kalender penanaman tanaman penutup tanah pada tahun peremajaan",
+   "expected": 1
+  },
+  {
+   "id": "id-cost-title-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cost-stack-cover-crop-vs-herbicide-vs-manual"
+   ],
+   "find": "Tumpukan\\ biaya:\\ tanaman\\ penutup\\ vs\\ herbisida",
+   "put": "Total biaya: tanaman penutup tanah vs herbisida",
+   "expected": 1
+  },
+  {
+   "id": "id-ct1",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cost-stack-cover-crop-vs-herbicide-vs-manual"
+   ],
+   "find": "menjalankan\\ tumpukan\\ biaya",
+   "put": "menghitung total biaya",
+   "expected": 2
+  },
+  {
+   "id": "id-ct2",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cost-stack-cover-crop-vs-herbicide-vs-manual"
+   ],
+   "find": "membangun\\ tumpukan\\ biaya",
+   "put": "menghitung total biaya",
+   "expected": 1
+  },
+  {
+   "id": "id-ct3",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cost-stack-cover-crop-vs-herbicide-vs-manual"
+   ],
+   "find": "menyusun\\ tumpukan\\ biaya",
+   "put": "menghitung total biaya",
+   "expected": 2
+  },
+  {
+   "id": "id-ct4",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cost-stack-cover-crop-vs-herbicide-vs-manual"
+   ],
+   "find": "Tumpukan\\ biaya",
+   "put": "Total biaya",
+   "expected": 1
+  },
+  {
+   "id": "id-ct5",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cost-stack-cover-crop-vs-herbicide-vs-manual"
+   ],
+   "find": "tumpukan\\ biaya",
+   "put": "total biaya",
+   "expected": 3
+  },
+  {
+   "id": "id-pair1",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-cover-crop-pairing-malaysia"
+   ],
+   "find": "logika\\ pasangan\\ untuk\\ perkebunan\\ di\\ Malaysia",
+   "put": "alasan memadukan keduanya di perkebunan Malaysia",
+   "expected": 1
+  },
+  {
+   "id": "id-pair2",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-cover-crop-pairing-malaysia"
+   ],
+   "find": "Ini\\ logika\\ pasangannya\\.",
+   "put": "Inilah alasan memadukannya.",
+   "expected": 1
+  },
+  {
+   "id": "id-pair3",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-cover-crop-pairing-malaysia"
+   ],
+   "find": "tanaman\\ penutup\\ tanah\\ mendapatkan\\ tempatnya\\ pada\\ mekanisme",
+   "put": "tanaman penutup tanah layak digunakan berdasarkan mekanisme",
+   "expected": 1
+  },
+  {
+   "id": "id-boss-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "from-crop-loss-to-crop-boss-conquering-acidic-soil-challenges-chemiseed"
+   ],
+   "find": "Dari\\ Kegagalan\\ Panen\\ menjadi\\ Penguasa\\ Panen:\\ Menaklukkan\\ Tantangan\\ Tanah\\ Asam",
+   "put": "Dari gagal panen menjadi panen yang baik: mengatasi tantangan tanah asam",
+   "expected": 1
+  },
+  {
+   "id": "id-climb-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ],
+   "find": "untuk\\ mencegah\\ pendakian\\ batang",
+   "put": "agar tanaman tidak memanjat batang",
+   "expected": 1
+  },
+  {
+   "id": "id-mind",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-mix-design-oil-palm"
+   ],
+   "find": "Merancang\\ campuran\\ dengan\\ ketiga\\ fase\\ ini\\ dalam\\ pikiranlah\\ yang\\ membedakan",
+   "put": "Merancang campuran dengan mempertimbangkan ketiga fase inilah yang membedakan",
+   "expected": 1
+  },
+  {
+   "id": "id-hero-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-seed-mix-design-oil-palm"
+   ],
+   "find": "jadi\\ ia\\ adalah\\ mitra\\ yang\\ persisten\\ daripada\\ pekerja\\ penutup\\ awal",
+   "put": "jadi ia adalah mitra yang persisten, bukan andalan penutup awal",
+   "expected": 1
+  },
+  {
+   "id": "id-colon",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "fusarium-tr4-cant-be-killed-starved-out"
+   ],
+   "find": "Mikroorganisme\\ kolonialis\\ akar\\ yang\\ bermanfaat\\ memicu",
+   "put": "Mikroorganisme bermanfaat yang mengolonisasi akar memicu",
+   "expected": 1
+  },
+  {
+   "id": "id-scout",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "fusarium-tr4-cant-be-killed-starved-out"
+   ],
+   "find": "Pengintaian\\ visual\\ untuk\\ gejala\\ layu",
+   "put": "Pemantauan visual gejala layu",
+   "expected": 1
+  },
+  {
+   "id": "id-chloro",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "paddy-iron-deficiency-humic-acid-malaysia"
+   ],
+   "find": "klorosis\\ intervena",
+   "put": "klorosis antar tulang daun",
+   "expected": 1
+  },
+  {
+   "id": "id-treat",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "foliar-amino-acid-biostimulant-stress-recovery-oil-palm-rubber-malaysia"
+   ],
+   "find": "Karet\\ harus\\ diobati\\ segera\\ setelah",
+   "put": "Karet sebaiknya disemprot segera setelah",
+   "expected": 1
+  },
+  {
+   "id": "id-credit",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "boron-cover-crops-oil-palm"
+   ],
+   "find": "mengkredit\\ tanaman\\ penutup\\ tanah\\ dengan\\ mengoreksi\\ defisiensi\\ mikronutrien",
+   "put": "menganggap tanaman penutup tanah dapat mengoreksi defisiensi mikronutrien",
+   "expected": 1
+  },
+  {
+   "id": "id-scarify",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "why-cover-crop-failed-7-common-mistakes-fix"
+   ],
+   "find": "Scarifikasi\\ tanah",
+   "put": "Skarifikasi tanah",
+   "expected": 1
+  },
+  {
+   "id": "id-lure-a",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oryctes-rhinoceros-lure-management"
+   ],
+   "find": "Pancingan\\ feromon",
+   "put": "Umpan feromon",
+   "expected": 1
+  },
+  {
+   "id": "id-lure-b",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oryctes-rhinoceros-lure-management"
+   ],
+   "find": "tangkapan\\ penarik\\ lebih\\ dari",
+   "put": "tangkapan feromon lebih dari",
+   "expected": 1
+  },
+  {
+   "id": "id-lure-c",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oryctes-rhinoceros-lure-management"
+   ],
+   "find": "Sebuah\\ penarik\\ yang\\ melepaskan",
+   "put": "Umpan feromon yang melepaskan",
+   "expected": 1
+  },
+  {
+   "id": "id-lure-d",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oryctes-rhinoceros-lure-management"
+   ],
+   "find": "penarik\\ ini\\ mencegat",
+   "put": "umpan feromon ini mencegat",
+   "expected": 1
+  },
+  {
+   "id": "id-lure-e",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oryctes-rhinoceros-lure-management"
+   ],
+   "find": "di\\ sekitar\\ penarik",
+   "put": "di sekitar umpan feromon",
+   "expected": 1
+  },
+  {
+   "id": "id-lure-f",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oryctes-rhinoceros-lure-management"
+   ],
+   "find": "ganti\\ penarik\\ sesuai",
+   "put": "ganti umpan feromon sesuai",
+   "expected": 1
+  },
+  {
+   "id": "id-lure-g",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oryctes-rhinoceros-lure-management"
+   ],
+   "find": "erangkap\\ penarik",
+   "put": "erangkap feromon",
+   "expected": 2
+  },
+  {
+   "id": "id-lure-h",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oryctes-rhinoceros-lure-management"
+   ],
+   "find": "Penarik\\ adalah\\ alat\\ pencegat",
+   "put": "Umpan feromon adalah alat pencegat",
+   "expected": 1
+  },
+  {
+   "id": "id-chat1",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "from-bare-to-bountiful-the-cover-crop-chemiseed"
+   ],
+   "find": "Mengobrol\\ di\\ WhatsApp",
+   "put": "Chat di WhatsApp",
+   "expected": 1
+  },
+  {
+   "id": "id-chat2",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "potassium-stress-tolerance-rubber-malaysia"
+   ],
+   "find": "Mengobrol\\ di\\ WhatsApp",
+   "put": "Chat di WhatsApp",
+   "expected": 1
+  },
+  {
+   "id": "id-chat3",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calcium-boron-tropical-fruit-mango-malaysia"
+   ],
+   "find": "Obrolan\\ di\\ WhatsApp",
+   "put": "Chat di WhatsApp",
+   "expected": 1
+  },
+  {
+   "id": "id-chat4",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia"
+   ],
+   "find": "Obrolan\\ di\\ WhatsApp",
+   "put": "Chat di WhatsApp",
+   "expected": 1
+  },
+  {
+   "id": "id-lev1",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-replanting-soil-structure-cec-whc"
+   ],
+   "find": "Lubang\\ tanam\\ kembali\\ adalah\\ tuas\\ korektif\\ Anda",
+   "put": "Lubang tanam kembali adalah kesempatan Anda untuk memperbaiki tanah",
+   "expected": 1
+  },
+  {
+   "id": "id-lev2",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "tr4-banana-fusarium-wilt-soil-recovery-philippines"
+   ],
+   "find": "mengapa\\ pengelolaan\\ tanah\\ menjadi\\ pengungkitnya",
+   "put": "mengapa pengelolaan tanah menjadi kuncinya",
+   "expected": 1
+  },
+  {
+   "id": "id-lev3",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "iron-toxicity-rice-paddy-soil-management-malaysia"
+   ],
+   "find": "pemilihan\\ varietas\\ dan\\ pemupukan\\ berimbang\\ adalah\\ pengungkit\\ utama",
+   "put": "pemilihan varietas dan pemupukan berimbang adalah langkah utama",
+   "expected": 1
+  },
+  {
+   "id": "id-lev4",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "pineapple-nutrition-management-site-specific-malaysia"
+   ],
+   "find": "salah\\ satu\\ pengungkit\\ utama",
+   "put": "salah satu faktor utama",
+   "expected": 1
+  },
+  {
+   "id": "id-lev5",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "boron-deficiency-oil-palm-unopened-spear-malaysia-management"
+   ],
+   "find": "tuas\\ pencegahan\\ utama\\ adalah",
+   "put": "langkah pencegahan utama adalah",
+   "expected": 1
+  },
+  {
+   "id": "id-lev6",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-frond-stacking-nutrient-recycling-decomposition-malaysia"
+   ],
+   "find": "Tuas\\ manajemennya\\ jelas",
+   "put": "Langkah pengelolaannya jelas",
+   "expected": 1
+  },
+  {
+   "id": "id-lev7",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soil-microbiome-testing-estates"
+   ],
+   "find": "Itulah\\ pengungkit\\ yang\\ harus\\ Anda\\ perhatikan",
+   "put": "Itulah faktor yang harus Anda perhatikan",
+   "expected": 1
+  },
+  {
+   "id": "id-pl1",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-vs-mucunoides"
+   ],
+   "find": "kapan\\ masing\\-masing\\ mendapatkan\\ tempatnya",
+   "put": "kapan masing-masing layak dipilih",
+   "expected": 1
+  },
+  {
+   "id": "id-pl2",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "living-mulch-or-irrigation-dry-season"
+   ],
+   "find": "irigasi\\ mendapatkan\\ tempatnya",
+   "put": "irigasi layak digunakan",
+   "expected": 1
+  },
+  {
+   "id": "id-pl3",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soil-microbiome-testing-estates"
+   ],
+   "find": "ia\\ mendapatkan\\ tempatnya",
+   "put": "ia berguna",
+   "expected": 1
+  },
+  {
+   "id": "id-dot-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "cover-crop-establishment-guide-from-planting-to-80-ground-cover"
+   ],
+   "find": "^(Panduan penanaman tanaman penutup tanah: dari penanaman hingga tutupan tanah 80%)\\.$",
+   "put": "\\1",
+   "expected": 1
+  },
+  {
+   "id": "en-llms-trap",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "used\\ with\\ RB\\ Lure\\.\\ It\\ is\\ not\\ a\\ pesticide\\.",
+   "put": "used with RB Lure. It contains no insecticide.",
+   "expected": 1
+  },
+  {
+   "id": "es-llms-trap",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "utilizada\\ con\\ RB\\ Lure\\.\\ No\\ es\\ un\\ plaguicida\\.",
+   "put": "utilizada con RB Lure. No contiene insecticida.",
+   "expected": 1
+  },
+  {
+   "id": "es-lure-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oryctes-rhinoceros-lure-management"
+   ],
+   "find": "Oryctes\\ rhinoceros:\\ manejo\\ con\\ cebos\\ para\\ la\\ palma\\ de\\ aceite",
+   "put": "Oryctes rhinoceros: manejo con cebos de feromona en la palma de aceite",
+   "expected": 1
+  },
+  {
+   "id": "pt-ralear1",
+   "locale": "pt-BR",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "centrosema-pubescens-cp"
+   ],
+   "find": "ralejam\\ quando",
+   "put": "raleiam quando",
+   "expected": 1
+  },
+  {
+   "id": "pt-ralear2",
+   "locale": "pt-BR",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cc"
+   ],
+   "find": "outras\\ coberturas\\ ralejam",
+   "put": "outras coberturas raleiam",
+   "expected": 1
+  }
+ ]
+}
