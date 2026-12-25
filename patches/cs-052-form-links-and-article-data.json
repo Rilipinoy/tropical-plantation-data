@@ -1,0 +1,5723 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es",
+  "fr",
+  "pt-BR",
+  "th"
+ ],
+ "report_outdated": true,
+ "status": "PUSHED 25 Dec 2026 on Shaharil's yes of 25 Dec, 15:49 MYT (\"yes go ahead\" to the six Chemiseed points, number 1). PREPARED 25 Dec 2026. (1) In French, Portuguese and Thai the contact page and the Thailand guide lead people who want to distribute to the contact form in the same language (as theme CS v73 does). (2) A second, incomplete article record out of one article, an empty heading out of another, a picture (and one date) in the article data of two guide pages. (3) The bar chart of the banana trial page as real text with bars, four languages. (4) Data blocks inside the Malay, Indonesian, Spanish and Portuguese texts of 14 guide and tool pages: English headlines, descriptions and terms, two claims that had been taken out of the visible text, the English breadcrumb and the English address. (5) Indonesian: pest management in place of pest control on four pages. (6) The banana trial page says what the records show, an FPA Experimental Use Permit and an FPA-accredited researcher, in place of supervision by the FPA. (7) General sentences that call the published figures typical name the exception, the guaranteed humic acid minimum; the leonardite page gives the figure, at least 82 percent. (8) Three sentences that said in other words that humic acid adds exchange capacity, or that more potassium stays in the soil, use the wording of the other pages (nutrient retention). (9) Sentences on seven pages and five articles that promised more than the records show (more of the fertiliser reaches the crop, yield kept with less fertiliser, better pH buffering, less fruit drop, a headline that says improves crop yields) use Kudzu's wording. (10) The page on humic acid for plantations gives the guaranteed figure (at least 82% by laboratory analysis) in five languages, as his rulings of 24 Nov and 24 Dec say; seven pages whose English says RB Lure is a lure (cs-050) say so in Malay, Indonesian, Spanish and French too. 391 rules, 494 places. After cs-050 and cs-051. DRY RUN FIRST: apply only if every rule reports its expected count and 0 errors.",
+ "refresh": [
+  {
+   "type": "page",
+   "handle": "distributor-application",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "e-catalogue",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "e-catalogue",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "e-catalogue",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "plantation-buyer-cover-crop-seeds",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "plantation-buyer-cover-crop-seeds",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "government-b2g-cover-crop-supply",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "government-b2g-cover-crop-supply",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "government-b2g-cover-crop-supply",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-field-observations",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-field-observations",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "humic-acid-for-plantations",
+   "locale": "ms",
+   "key": "meta_description"
+  },
+  {
+   "type": "page",
+   "handle": "humic-acid-for-plantations",
+   "locale": "id",
+   "key": "meta_description"
+  },
+  {
+   "type": "page",
+   "handle": "humic-acid-for-plantations",
+   "locale": "es",
+   "key": "meta_description"
+  },
+  {
+   "type": "page",
+   "handle": "humic-acid-for-plantations",
+   "locale": "th",
+   "key": "meta_description"
+  },
+  {
+   "type": "page",
+   "handle": "potassium-for-oil-palm",
+   "locale": "ms",
+   "key": "meta_description"
+  },
+  {
+   "type": "page",
+   "handle": "potassium-for-oil-palm",
+   "locale": "id",
+   "key": "meta_description"
+  },
+  {
+   "type": "page",
+   "handle": "potassium-for-oil-palm",
+   "locale": "es",
+   "key": "meta_description"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-nigeria-oil-palm",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-nigeria-oil-palm",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-nigeria-oil-palm",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-africa",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-africa",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-africa",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "locale": "pt-BR",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "locale": "ms",
+   "key": "meta_description"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "locale": "id",
+   "key": "meta_description"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "locale": "es",
+   "key": "meta_description"
+  },
+  {
+   "type": "article",
+   "handle": "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+   "locale": "ms",
+   "key": "title"
+  },
+  {
+   "type": "article",
+   "handle": "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+   "locale": "ms",
+   "key": "meta_title"
+  },
+  {
+   "type": "article",
+   "handle": "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+   "locale": "id",
+   "key": "title"
+  },
+  {
+   "type": "article",
+   "handle": "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+   "locale": "id",
+   "key": "meta_title"
+  },
+  {
+   "type": "article",
+   "handle": "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+   "locale": "es",
+   "key": "title"
+  },
+  {
+   "type": "article",
+   "handle": "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed",
+   "locale": "es",
+   "key": "meta_title"
+  },
+  {
+   "type": "article",
+   "handle": "reducing-urea-oil-palm",
+   "locale": "ms",
+   "key": "meta_description"
+  },
+  {
+   "type": "article",
+   "handle": "reducing-urea-oil-palm",
+   "locale": "id",
+   "key": "meta_description"
+  },
+  {
+   "type": "article",
+   "handle": "reducing-urea-oil-palm",
+   "locale": "es",
+   "key": "meta_description"
+  },
+  {
+   "type": "page",
+   "handle": "llms-txt",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "llms-txt",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-durian-fruit-trees-guide",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-durian-fruit-trees-guide",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-durian-fruit-trees-guide",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "llms-txt",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soil-enhancer-vs-fertilizer-difference",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soil-enhancer-vs-fertilizer-difference",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soil-enhancer-vs-fertilizer-difference",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-vs-compost-humic-acid-comparison",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-vs-compost-humic-acid-comparison",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-vs-compost-humic-acid-comparison",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-field-observations",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "humic-acid-for-soil-guide",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "humic-acid-for-soil-guide",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "humic-acid-for-soil-guide",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soil-health-tropical-plantations-guide",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soil-health-tropical-plantations-guide",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soil-health-tropical-plantations-guide",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "humic-acid-for-plantations",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "humic-acid-for-plantations",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "humic-acid-for-plantations",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "humic-acid-for-plantations",
+   "locale": "th",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "potassium-for-oil-palm",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "potassium-for-oil-palm",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "potassium-for-oil-palm",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "humic-acid-vs-biofertiliser",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "humic-acid-vs-biofertiliser",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "humic-acid-vs-biofertiliser",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "government-cover-crop-supply-malaysia",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "government-cover-crop-supply-malaysia",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "government-cover-crop-supply-malaysia",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-banana-field-trial-fpa-3227",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "mucuna-bracteata-vs-pueraria-javanica",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "best-cover-crops-for-tropical-climates-in-malaysia-chemiseed",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "best-cover-crops-for-tropical-climates-in-malaysia-chemiseed",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "best-cover-crops-for-tropical-climates-in-malaysia-chemiseed",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "coconut-dry-season-bare-soil-evaporation",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "coconut-dry-season-bare-soil-evaporation",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "coconut-dry-season-bare-soil-evaporation",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "sugarcane-acidic-soil-combination-treatments-yields-philippines",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "sugarcane-acidic-soil-combination-treatments-yields-philippines",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "sugarcane-acidic-soil-combination-treatments-yields-philippines",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "why-cover-crop-failed-7-common-mistakes-fix",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "why-cover-crop-failed-7-common-mistakes-fix",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "why-cover-crop-failed-7-common-mistakes-fix",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "calcium-boron-tropical-fruit-mango-malaysia",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "calcium-boron-tropical-fruit-mango-malaysia",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "calcium-boron-tropical-fruit-mango-malaysia",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "water-hyacinth-green-manure-soil-amendment-malaysia-hyacinth-plus",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "water-hyacinth-green-manure-soil-amendment-malaysia-hyacinth-plus",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "water-hyacinth-green-manure-soil-amendment-malaysia-hyacinth-plus",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant",
+   "locale": "es",
+   "key": "body_html"
+  }
+ ],
+ "rules": [
+  {
+   "id": "fr-contact",
+   "locale": "fr",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact-us"
+   ],
+   "find": "Utilisez\\ notre\\ page\\ <a\\ href=\"/pages/how\\-can\\-we\\-help\">How\\ Can\\ We\\ Help</a>\\ pour\\ aller\\ directement\\ à\\ la\\ bonne\\ équipe,\\ ou\\ postulez\\ directement\\ via\\ notre\\ <a\\ href=\"/pages/distributor\\-application\">formulaire\\ de\\ candidature\\ distributeur</a>\\ \\(pages\\ en\\ anglais\\)\\.",
+   "put": "Choisissez le type de demande dans le formulaire ci-dessous. Pour distribuer nos produits, <a href=\"/fr/pages/nous-contacter?enquiry=distributor#contact_form\">ouvrez le formulaire avec le choix « Demande de distribution »</a>.",
+   "expected": 1
+  },
+  {
+   "id": "pt-contact",
+   "locale": "pt-BR",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact-us"
+   ],
+   "find": "Use\\ a\\ nossa\\ página\\ <a\\ href=\"/pages/how\\-can\\-we\\-help\">How\\ Can\\ We\\ Help</a>\\ para\\ ir\\ direto\\ à\\ equipe\\ certa,\\ ou\\ candidate\\-se\\ diretamente\\ pelo\\ nosso\\ <a\\ href=\"/pages/distributor\\-application\">formulário\\ de\\ distribuidor</a>\\ \\(páginas\\ em\\ inglês\\)\\.",
+   "put": "Escolha o tipo de solicitação no formulário abaixo. Para distribuir nossos produtos, <a href=\"/pt/pages/contato?enquiry=distributor#contact_form\">abra o formulário com a opção \"Consulta de distribuição\"</a>.",
+   "expected": 1
+  },
+  {
+   "id": "th-contact",
+   "locale": "th",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "contact-us"
+   ],
+   "find": "ใช้หน้า\\ <a\\ href=\"/pages/how\\-can\\-we\\-help\">How\\ Can\\ We\\ Help</a>\\ เพื่อไปยังทีมที่เหมาะสมโดยตรง\\ หรือสมัครผ่าน<a\\ href=\"/pages/distributor\\-application\">ใบสมัครตัวแทนจำหน่าย</a>ของเรา\\ \\(ภาษาอังกฤษ\\)",
+   "put": "เลือกประเภทคำขอในแบบฟอร์มด้านล่าง หากต้องการเป็นตัวแทนจำหน่ายผลิตภัณฑ์ของเรา <a href=\"/th/pages/contact-us?enquiry=distributor#contact_form\">เปิดแบบฟอร์มพร้อมตัวเลือก \"สอบถามเรื่องการเป็นตัวแทนจำหน่าย\"</a>",
+   "expected": 1
+  },
+  {
+   "id": "th-thailand",
+   "locale": "th",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-thailand"
+   ],
+   "find": "<a\\ href=\"/pages/distributor\\-application\">ใบสมัครตัวแทนจำหน่าย</a>\\ \\(ภาษาอังกฤษ\\)",
+   "put": "<a href=\"/th/pages/contact-us?enquiry=distributor#contact_form\">สมัครเป็นตัวแทนจำหน่าย</a>",
+   "expected": 1
+  },
+  {
+   "id": "dup-article-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "why-cover-crop-failed-7-common-mistakes-fix"
+   ],
+   "find": "(?s)<script type=\"application/ld\\+json\">\\{\"@context\":\"https://schema\\.org\",\"@type\":\"Article\".*?</script>",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "empty-h3-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "best-cover-crops-for-tropical-climates-in-malaysia-chemiseed"
+   ],
+   "find": "<h3><br></h3>\\n",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "img-mbpj-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica"
+   ],
+   "find": "\"datePublished\":\"2026\\-09\\-02\",\"dateModified\"",
+   "put": "\"image\":\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/aerial-view-palms-planted-rows-casting-shadows-bare.jpg\",\"datePublished\":\"2026-09-02\",\"dateModified\"",
+   "expected": 1
+  },
+  {
+   "id": "img-evid-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "\"dateModified\":\"2026\\-10\\-10\",\"author\":\\{\"@type\":\"Organization\",\"name\":\"Chemiseed\\ Sdn\\.\\ Bhd\\.\"\\},\"publisher\"",
+   "put": "\"image\":\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/Mb_Kota_Tinggi_Banner-03.jpg\",\"datePublished\":\"2026-05-09\",\"dateModified\":\"2026-10-10\",\"author\":{\"@type\":\"Organization\",\"name\":\"Chemiseed Sdn. Bhd.\"},\"publisher\"",
+   "expected": 1
+  },
+  {
+   "id": "dup-article-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "why-cover-crop-failed-7-common-mistakes-fix"
+   ],
+   "find": "(?s)<script type=\"application/ld\\+json\">\\{\"@context\":\"https://schema\\.org\",\"@type\":\"Article\".*?</script>",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "empty-h3-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "best-cover-crops-for-tropical-climates-in-malaysia-chemiseed"
+   ],
+   "find": "<h3><br></h3>\\n",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "img-mbpj-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica"
+   ],
+   "find": "\"datePublished\":\"2026\\-09\\-02\",\"dateModified\"",
+   "put": "\"image\":\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/aerial-view-palms-planted-rows-casting-shadows-bare.jpg\",\"datePublished\":\"2026-09-02\",\"dateModified\"",
+   "expected": 1
+  },
+  {
+   "id": "img-evid-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "\"dateModified\":\"2026\\-10\\-10\",\"author\":\\{\"@type\":\"Organization\",\"name\":\"Chemiseed\\ Sdn\\.\\ Bhd\\.\"\\},\"publisher\"",
+   "put": "\"image\":\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/Mb_Kota_Tinggi_Banner-03.jpg\",\"datePublished\":\"2026-05-09\",\"dateModified\":\"2026-10-10\",\"author\":{\"@type\":\"Organization\",\"name\":\"Chemiseed Sdn. Bhd.\"},\"publisher\"",
+   "expected": 1
+  },
+  {
+   "id": "dup-article-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "why-cover-crop-failed-7-common-mistakes-fix"
+   ],
+   "find": "(?s)<script type=\"application/ld\\+json\">\\{\"@context\":\"https://schema\\.org\",\"@type\":\"Article\".*?</script>",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "empty-h3-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "best-cover-crops-for-tropical-climates-in-malaysia-chemiseed"
+   ],
+   "find": "<h3><br></h3>\\n",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "img-mbpj-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica"
+   ],
+   "find": "\"datePublished\":\"2026\\-09\\-02\",\"dateModified\"",
+   "put": "\"image\":\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/aerial-view-palms-planted-rows-casting-shadows-bare.jpg\",\"datePublished\":\"2026-09-02\",\"dateModified\"",
+   "expected": 1
+  },
+  {
+   "id": "img-evid-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "\"dateModified\":\"2026\\-10\\-10\",\"author\":\\{\"@type\":\"Organization\",\"name\":\"Chemiseed\\ Sdn\\.\\ Bhd\\.\"\\},\"publisher\"",
+   "put": "\"image\":\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/Mb_Kota_Tinggi_Banner-03.jpg\",\"datePublished\":\"2026-05-09\",\"dateModified\":\"2026-10-10\",\"author\":{\"@type\":\"Organization\",\"name\":\"Chemiseed Sdn. Bhd.\"},\"publisher\"",
+   "expected": 1
+  },
+  {
+   "id": "dup-article-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "why-cover-crop-failed-7-common-mistakes-fix"
+   ],
+   "find": "(?s)<script type=\"application/ld\\+json\">\\{\"@context\":\"https://schema\\.org\",\"@type\":\"Article\".*?</script>",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "empty-h3-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "best-cover-crops-for-tropical-climates-in-malaysia-chemiseed"
+   ],
+   "find": "<h3><br></h3>\\n",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "img-mbpj-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica"
+   ],
+   "find": "\"datePublished\":\"2026\\-09\\-02\",\"dateModified\"",
+   "put": "\"image\":\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/aerial-view-palms-planted-rows-casting-shadows-bare.jpg\",\"datePublished\":\"2026-09-02\",\"dateModified\"",
+   "expected": 1
+  },
+  {
+   "id": "img-evid-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "\"dateModified\":\"2026\\-10\\-10\",\"author\":\\{\"@type\":\"Organization\",\"name\":\"Chemiseed\\ Sdn\\.\\ Bhd\\.\"\\},\"publisher\"",
+   "put": "\"image\":\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/Mb_Kota_Tinggi_Banner-03.jpg\",\"datePublished\":\"2026-05-09\",\"dateModified\":\"2026-10-10\",\"author\":{\"@type\":\"Organization\",\"name\":\"Chemiseed Sdn. Bhd.\"},\"publisher\"",
+   "expected": 1
+  },
+  {
+   "id": "chart-banana-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "(?s)<svg viewbox=\"0 0 640 300\".*?</svg>",
+   "put": "<div style=\"max-width:520px;margin:0 auto 14px;text-align:left;font-size:16px;line-height:1.5;letter-spacing:0\"><div style=\"font-weight:700;color:#0F4C3A;margin:0 0 12px\">Plant height at 3 months (cm)</div><div style=\"margin:0 0 14px\"><div style=\"display:flex;justify-content:space-between;gap:16px\"><span>Control</span><strong>57.9</strong></div><div style=\"display:block;height:18px;margin:4px 0 0;width:44.2%;background:#6F8379;border-radius:0 4px 4px 0\"></div></div><div style=\"margin:0 0 14px\"><div style=\"display:flex;justify-content:space-between;gap:16px\"><span>SoilBoost EA alone</span><strong>86.6</strong></div><div style=\"display:block;height:18px;margin:4px 0 0;width:66.1%;background:#3A8A5E;border-radius:0 4px 4px 0\"></div></div><div style=\"margin:0 0 14px\"><div style=\"display:flex;justify-content:space-between;gap:16px\"><span>Full fertiliser + SoilBoost EA</span><strong>131.0</strong></div><div style=\"display:block;height:18px;margin:4px 0 0;width:100.0%;background:#0F4C3A;border-radius:0 4px 4px 0\"></div></div></div>",
+   "expected": 1
+  },
+  {
+   "id": "chart-banana-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "(?s)<svg viewbox=\"0 0 640 300\".*?</svg>",
+   "put": "<div style=\"max-width:520px;margin:0 auto 14px;text-align:left;font-size:16px;line-height:1.5;letter-spacing:0\"><div style=\"font-weight:700;color:#0F4C3A;margin:0 0 12px\">Ketinggian pokok pada 3 bulan (cm)</div><div style=\"margin:0 0 14px\"><div style=\"display:flex;justify-content:space-between;gap:16px\"><span>Kawalan</span><strong>57.9</strong></div><div style=\"display:block;height:18px;margin:4px 0 0;width:44.2%;background:#6F8379;border-radius:0 4px 4px 0\"></div></div><div style=\"margin:0 0 14px\"><div style=\"display:flex;justify-content:space-between;gap:16px\"><span>SoilBoost EA sahaja</span><strong>86.6</strong></div><div style=\"display:block;height:18px;margin:4px 0 0;width:66.1%;background:#3A8A5E;border-radius:0 4px 4px 0\"></div></div><div style=\"margin:0 0 14px\"><div style=\"display:flex;justify-content:space-between;gap:16px\"><span>Baja penuh + SoilBoost EA</span><strong>131.0</strong></div><div style=\"display:block;height:18px;margin:4px 0 0;width:100.0%;background:#0F4C3A;border-radius:0 4px 4px 0\"></div></div></div>",
+   "expected": 1
+  },
+  {
+   "id": "chart-banana-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "(?s)<svg viewbox=\"0 0 640 300\".*?</svg>",
+   "put": "<div style=\"max-width:520px;margin:0 auto 14px;text-align:left;font-size:16px;line-height:1.5;letter-spacing:0\"><div style=\"font-weight:700;color:#0F4C3A;margin:0 0 12px\">Tinggi tanaman pada 3 bulan (cm)</div><div style=\"margin:0 0 14px\"><div style=\"display:flex;justify-content:space-between;gap:16px\"><span>Kontrol</span><strong>57,9</strong></div><div style=\"display:block;height:18px;margin:4px 0 0;width:44.2%;background:#6F8379;border-radius:0 4px 4px 0\"></div></div><div style=\"margin:0 0 14px\"><div style=\"display:flex;justify-content:space-between;gap:16px\"><span>SoilBoost EA saja</span><strong>86,6</strong></div><div style=\"display:block;height:18px;margin:4px 0 0;width:66.1%;background:#3A8A5E;border-radius:0 4px 4px 0\"></div></div><div style=\"margin:0 0 14px\"><div style=\"display:flex;justify-content:space-between;gap:16px\"><span>Pupuk lengkap + SoilBoost EA</span><strong>131,0</strong></div><div style=\"display:block;height:18px;margin:4px 0 0;width:100.0%;background:#0F4C3A;border-radius:0 4px 4px 0\"></div></div></div>",
+   "expected": 1
+  },
+  {
+   "id": "chart-banana-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "(?s)<svg viewbox=\"0 0 640 300\".*?</svg>",
+   "put": "<div style=\"max-width:520px;margin:0 auto 14px;text-align:left;font-size:16px;line-height:1.5;letter-spacing:0\"><div style=\"font-weight:700;color:#0F4C3A;margin:0 0 12px\">Altura de la planta a los 3 meses (cm)</div><div style=\"margin:0 0 14px\"><div style=\"display:flex;justify-content:space-between;gap:16px\"><span>Testigo</span><strong>57,9</strong></div><div style=\"display:block;height:18px;margin:4px 0 0;width:44.2%;background:#6F8379;border-radius:0 4px 4px 0\"></div></div><div style=\"margin:0 0 14px\"><div style=\"display:flex;justify-content:space-between;gap:16px\"><span>SoilBoost EA solo</span><strong>86,6</strong></div><div style=\"display:block;height:18px;margin:4px 0 0;width:66.1%;background:#3A8A5E;border-radius:0 4px 4px 0\"></div></div><div style=\"margin:0 0 14px\"><div style=\"display:flex;justify-content:space-between;gap:16px\"><span>Fertilización completa + SoilBoost EA</span><strong>131,0</strong></div><div style=\"display:block;height:18px;margin:4px 0 0;width:100.0%;background:#0F4C3A;border-radius:0 4px 4px 0\"></div></div></div>",
+   "expected": 1
+  },
+  {
+   "id": "fpa-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "In\\ an\\ FPA\\-supervised\\ field\\ trial\\ on\\ Lacatan\\ banana,\\ commissioned\\ by",
+   "put": "In a field trial on Lacatan banana, run by an FPA-accredited researcher and commissioned by",
+   "expected": 1
+  },
+  {
+   "id": "fpa-en-2",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "To\\ document\\ its\\ effect\\ under\\ FPA\\ supervision,\\ it\\ was\\ evaluated",
+   "put": "To document its effect, it was evaluated",
+   "expected": 1
+  },
+  {
+   "id": "fpa-en-3",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "Evaluated\\ in\\ an\\ FPA\\-supervised\\ efficacy\\ trial\\ \\(EUP\\ No\\.\\ 3227\\)",
+   "put": "Evaluated in an efficacy trial under an FPA Experimental Use Permit (EUP No. 3227)",
+   "expected": 1
+  },
+  {
+   "id": "fpa-en-4",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "FPA\\-supervised\\ bioefficacy\\ field\\ trial\\ of\\ SoilBoost\\ EA",
+   "put": "Bioefficacy field trial, under FPA Experimental Use Permit No. 3227, of SoilBoost EA",
+   "expected": 1
+  },
+  {
+   "id": "fpa-es-1",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "sede\\ del\\ ensayo\\ de\\ campo\\ de\\ SoilBoost\\ EA\\ supervisado\\ por\\ la\\ FPA\\ \\(EUP\\ 3227\\)",
+   "put": "sede del ensayo de campo de SoilBoost EA con permiso de la FPA (EUP 3227)",
+   "expected": 1
+  },
+  {
+   "id": "fpa-es-2",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "En\\ un\\ ensayo\\ de\\ campo\\ supervisado\\ por\\ la\\ FPA\\ en\\ banano\\ Lacatan,\\ encargado\\ por\\ la\\ empresa\\ registrante",
+   "put": "En un ensayo de campo en banano Lacatan, realizado por una investigadora acreditada por la FPA y encargado por la empresa registrante",
+   "expected": 1
+  },
+  {
+   "id": "fpa-es-3",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "Para\\ documentar\\ su\\ efecto\\ bajo\\ la\\ supervisión\\ de\\ la\\ FPA,\\ se\\ evaluó",
+   "put": "Para documentar su efecto, se evaluó",
+   "expected": 1
+  },
+  {
+   "id": "fpa-es-4",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "en\\ un\\ ensayo\\ de\\ eficacia\\ supervisado\\ por\\ la\\ FPA\\ \\(EUP\\ No\\.\\ 3227\\)",
+   "put": "en un ensayo de eficacia con permiso de uso experimental de la FPA (EUP No. 3227)",
+   "expected": 1
+  },
+  {
+   "id": "fpa-es-5",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "Ensayo\\ de\\ campo\\ de\\ bioeficacia\\ supervisado\\ por\\ la\\ FPA\\ del\\ acondicionador",
+   "put": "Ensayo de campo de bioeficacia, con el permiso de uso experimental No. 3227 de la FPA, del acondicionador",
+   "expected": 1
+  },
+  {
+   "id": "fpa-es-6",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "Ensayo\\ supervisado\\ por\\ la\\ FPA\\ \\(EUP\\ 3227\\)\\ de\\ SoilBoost\\ EA",
+   "put": "Ensayo con permiso de la FPA (EUP 3227) de SoilBoost EA",
+   "expected": 1
+  },
+  {
+   "id": "fpa-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "Dalam\\ uji\\ lapangan\\ yang\\ diawasi\\ FPA\\ dan\\ didanai\\ oleh\\ pendaftar\\ Kudzu\\ Seeds\\ Trading\\ pada\\ pisang\\ Lacatan",
+   "put": "Dalam uji lapangan pada pisang Lacatan, yang dilaksanakan oleh peneliti terakreditasi FPA dan didanai oleh pendaftar Kudzu Seeds Trading",
+   "expected": 1
+  },
+  {
+   "id": "fpa-id-2",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "Untuk\\ mendokumentasikan\\ efeknya\\ di\\ bawah\\ pengawasan\\ FPA,\\ ini\\ dievaluasi",
+   "put": "Untuk mendokumentasikan efeknya, produk ini dievaluasi",
+   "expected": 1
+  },
+  {
+   "id": "fpa-id-3",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "dalam\\ uji\\ efikasi\\ yang\\ diawasi\\ FPA\\ \\(EUP\\ No\\.\\ 3227\\)",
+   "put": "dalam uji efikasi dengan izin penggunaan eksperimental FPA (EUP No. 3227)",
+   "expected": 1
+  },
+  {
+   "id": "fpa-id-4",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "Uji\\ coba\\ diawasi\\ FPA\\ \\(EUP\\ 3227\\)\\ SoilBoost\\ EA",
+   "put": "Uji coba dengan izin FPA (EUP 3227) untuk SoilBoost EA",
+   "expected": 1
+  },
+  {
+   "id": "fpa-ms-1",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "Dalam\\ ujian\\ lapangan\\ yang\\ diselia\\ oleh\\ FPA\\ dan\\ ditaja\\ oleh\\ pendaftar\\ Kudzu\\ Seeds\\ Trading\\ ke\\ atas\\ pisang\\ Lacatan",
+   "put": "Dalam ujian lapangan ke atas pisang Lacatan, yang dijalankan oleh penyelidik bertauliah FPA dan ditaja oleh pendaftar Kudzu Seeds Trading",
+   "expected": 1
+  },
+  {
+   "id": "fpa-ms-2",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "Untuk\\ mendokumentasikan\\ kesannya\\ di\\ bawah\\ penyeliaan\\ FPA,\\ ia\\ dinilai",
+   "put": "Untuk mendokumentasikan kesannya, ia dinilai",
+   "expected": 1
+  },
+  {
+   "id": "fpa-ms-3",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "dalam\\ percubaan\\ keberkesanan\\ yang\\ diselia\\ FPA\\ \\(EUP\\ No\\.\\ 3227\\)",
+   "put": "dalam percubaan keberkesanan di bawah permit penggunaan eksperimen FPA (EUP No. 3227)",
+   "expected": 1
+  },
+  {
+   "id": "fpa-ms-4",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "Ujian\\ diselia\\ FPA\\ \\(EUP\\ 3227\\)\\ SoilBoost\\ EA",
+   "put": "Ujian di bawah permit FPA (EUP 3227) bagi SoilBoost EA",
+   "expected": 1
+  },
+  {
+   "id": "words-mucuna-bracteata-cover-crop-gu-ms-1",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Plantation\\ managers,\\ agronomists,\\ distributors,\\ government\\ agencies,\\ smallholders\"",
+   "put": "\\1\"Pengurus ladang, ahli agronomi, pengedar, agensi kerajaan, pekebun kecil\"",
+   "expected": 1
+  },
+  {
+   "id": "words-mucuna-bracteata-cover-crop-gu-ms-2",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Mucuna\\ bracteata\\ cover\\ crop\"",
+   "put": "\\1\"Tanaman penutup bumi Mucuna bracteata\"",
+   "expected": 2
+  },
+  {
+   "id": "words-mucuna-bracteata-cover-crop-gu-ms-3",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Mucuna\\ bracteata\\ \\(MB\\):\\ Cover\\ Crop\\ Guide\\ for\\ Tropical\\ Plantations\"",
+   "put": "\\1\"Mucuna bracteata (MB): panduan tanaman penutup bumi untuk perladangan tropika\"",
+   "expected": 3
+  },
+  {
+   "id": "words-mucuna-bracteata-cover-crop-gu-ms-4",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Guide\\ to\\ Mucuna\\ bracteata\\ \\(MB\\)\\ cover\\ crop\\ for\\ tropical\\ plantations:\\ establishment\\ \\(drilled\\ or\\ in\\ holes,\\ or\\ nursery\\ transplant\\),\\ nitrogen\\ fixation,\\ biomass,\\ and\\ oil\\ palm\\ and\\ rubber\\ use\\.\"",
+   "put": "\\1\"Panduan Mucuna bracteata (MB) untuk ladang tropika: penubuhan melalui semaian dan anak benih, pengikatan nitrogen, biojisim, di sawit dan getah.\"",
+   "expected": 2
+  },
+  {
+   "id": "words-mucuna-bracteata-cover-crop-gu-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Plantation\\ managers,\\ agronomists,\\ distributors,\\ government\\ agencies,\\ smallholders\"",
+   "put": "\\1\"Manajer perkebunan, agronom, distributor, instansi pemerintah, petani kecil\"",
+   "expected": 1
+  },
+  {
+   "id": "words-mucuna-bracteata-cover-crop-gu-id-2",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Mucuna\\ bracteata\\ cover\\ crop\"",
+   "put": "\\1\"Tanaman penutup tanah Mucuna bracteata\"",
+   "expected": 2
+  },
+  {
+   "id": "words-mucuna-bracteata-cover-crop-gu-id-3",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Mucuna\\ bracteata\\ \\(MB\\):\\ Cover\\ Crop\\ Guide\\ for\\ Tropical\\ Plantations\"",
+   "put": "\\1\"Mucuna bracteata (MB): panduan tanaman penutup tanah untuk perkebunan tropis\"",
+   "expected": 3
+  },
+  {
+   "id": "words-mucuna-bracteata-cover-crop-gu-id-4",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Guide\\ to\\ Mucuna\\ bracteata\\ \\(MB\\)\\ cover\\ crop\\ for\\ tropical\\ plantations:\\ establishment\\ \\(drilled\\ or\\ in\\ holes,\\ or\\ nursery\\ transplant\\),\\ nitrogen\\ fixation,\\ biomass,\\ and\\ oil\\ palm\\ and\\ rubber\\ use\\.\"",
+   "put": "\\1\"Panduan Mucuna bracteata (MB) untuk perkebunan tropis: pembibitan dan pindah tanam, fiksasi nitrogen, biomassa, serta penggunaannya pada kelapa sawit dan karet.\"",
+   "expected": 2
+  },
+  {
+   "id": "words-cover-crops-guide-ms-1",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Plantation\\ managers,\\ agronomists,\\ distributors,\\ government\\ agencies,\\ smallholders\"",
+   "put": "\\1\"Pengurus ladang, ahli agronomi, pengedar, agensi kerajaan, pekebun kecil\"",
+   "expected": 1
+  },
+  {
+   "id": "words-cover-crops-guide-ms-2",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Tropical\\ legume\\ cover\\ crops\"",
+   "put": "\\1\"Kekacang penutup bumi tropika\"",
+   "expected": 2
+  },
+  {
+   "id": "words-cover-crops-guide-ms-3",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Cover\\ Crops\\ for\\ Tropical\\ Plantations:\\ The\\ Complete\\ Guide\"",
+   "put": "\\1\"Tanaman penutup bumi untuk ladang tropika: panduan lengkap\"",
+   "expected": 2
+  },
+  {
+   "id": "words-cover-crops-guide-ms-4",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"How\\ to\\ use\\ leguminous\\ cover\\ crops\\ \\(MB,\\ PJ,\\ CM,\\ CP,\\ CC\\)\\ in\\ oil\\ palm\\ and\\ rubber:\\ benefits,\\ nitrogen\\ fixation,\\ seeding\\ rates,\\ and\\ how\\ to\\ choose\\ a\\ species\\.\"",
+   "put": "\\1\"Cara guna kekacang penutup bumi (MB, PJ, CM, CP, CC) di ladang sawit dan getah: manfaat, pengikatan nitrogen, kadar benih, dan pilihan spesies.\"",
+   "expected": 2
+  },
+  {
+   "id": "words-cover-crops-guide-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Plantation\\ managers,\\ agronomists,\\ distributors,\\ government\\ agencies,\\ smallholders\"",
+   "put": "\\1\"Manajer perkebunan, agronom, distributor, instansi pemerintah, petani kecil\"",
+   "expected": 1
+  },
+  {
+   "id": "words-cover-crops-guide-id-2",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Tropical\\ legume\\ cover\\ crops\"",
+   "put": "\\1\"Legum penutup tanah tropis\"",
+   "expected": 2
+  },
+  {
+   "id": "words-cover-crops-guide-id-3",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Cover\\ Crops\\ for\\ Tropical\\ Plantations:\\ The\\ Complete\\ Guide\"",
+   "put": "\\1\"Tanaman penutup tanah untuk perkebunan tropis: panduan lengkap\"",
+   "expected": 2
+  },
+  {
+   "id": "words-cover-crops-guide-id-4",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"How\\ to\\ use\\ leguminous\\ cover\\ crops\\ \\(MB,\\ PJ,\\ CM,\\ CP,\\ CC\\)\\ in\\ oil\\ palm\\ and\\ rubber:\\ benefits,\\ nitrogen\\ fixation,\\ seeding\\ rates,\\ and\\ how\\ to\\ choose\\ a\\ species\\.\"",
+   "put": "\\1\"Panduan tanaman penutup tanah (MB, PJ, CM, CP, CC) untuk kelapa sawit dan karet: manfaat, fiksasi nitrogen, takaran benih, dan cara memilih spesies yang tepat.\"",
+   "expected": 2
+  },
+  {
+   "id": "words-centrosema-pubescens-cover-cro-ms-1",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Plantation\\ managers,\\ agronomists,\\ distributors,\\ government\\ agencies,\\ smallholders\"",
+   "put": "\\1\"Pengurus ladang, ahli agronomi, pengedar, agensi kerajaan, pekebun kecil\"",
+   "expected": 1
+  },
+  {
+   "id": "words-centrosema-pubescens-cover-cro-ms-2",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Centrosema\\ pubescens\\ cover\\ crop\"",
+   "put": "\\1\"Tanaman penutup bumi Centrosema pubescens\"",
+   "expected": 2
+  },
+  {
+   "id": "words-centrosema-pubescens-cover-cro-ms-3",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Centrosema\\ pubescens\\ \\(CP\\):\\ Cover\\ Crop\\ Guide\\ for\\ Tropical\\ Plantations\"",
+   "put": "\\1\"Centrosema pubescens (CP): Panduan Tanaman Penutup Bumi untuk Ladang Tropika\"",
+   "expected": 3
+  },
+  {
+   "id": "words-centrosema-pubescens-cover-cro-ms-4",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Guide\\ to\\ Centrosema\\ pubescens\\ \\(CP\\),\\ a\\ shade\\-tolerant\\ perennial\\ legume\\ cover\\ crop\\ for\\ mature\\ oil\\ palm\\ and\\ rubber:\\ seeding\\ rates,\\ nitrogen\\ contribution,\\ and\\ where\\ it\\ fits\\.\"",
+   "put": "\\1\"Panduan Centrosema pubescens (CP), kekacang penutup bumi saka yang tahan teduhan: apa yang ditunjukkan bukti nitrogen dan kadar semaian untuk sawit dan getah.\"",
+   "expected": 2
+  },
+  {
+   "id": "words-centrosema-pubescens-cover-cro-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Plantation\\ managers,\\ agronomists,\\ distributors,\\ government\\ agencies,\\ smallholders\"",
+   "put": "\\1\"Manajer perkebunan, agronom, distributor, instansi pemerintah, petani kecil\"",
+   "expected": 1
+  },
+  {
+   "id": "words-centrosema-pubescens-cover-cro-id-2",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Centrosema\\ pubescens\\ cover\\ crop\"",
+   "put": "\\1\"Tanaman penutup tanah Centrosema pubescens\"",
+   "expected": 2
+  },
+  {
+   "id": "words-centrosema-pubescens-cover-cro-id-3",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Centrosema\\ pubescens\\ \\(CP\\):\\ Cover\\ Crop\\ Guide\\ for\\ Tropical\\ Plantations\"",
+   "put": "\\1\"Centrosema pubescens (CP): Panduan Tanaman Penutup Tanah untuk Perkebunan Tropis\"",
+   "expected": 3
+  },
+  {
+   "id": "words-centrosema-pubescens-cover-cro-id-4",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Guide\\ to\\ Centrosema\\ pubescens\\ \\(CP\\),\\ a\\ shade\\-tolerant\\ perennial\\ legume\\ cover\\ crop\\ for\\ mature\\ oil\\ palm\\ and\\ rubber:\\ seeding\\ rates,\\ nitrogen\\ contribution,\\ and\\ where\\ it\\ fits\\.\"",
+   "put": "\\1\"Panduan Centrosema pubescens (CP): legum tahunan toleran naungan, apa kata bukti nitrogennya, dan takaran benih untuk kelapa sawit dan karet dewasa.\"",
+   "expected": 2
+  },
+  {
+   "id": "words-calopogonium-mucunoides-cover--ms-1",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Plantation\\ managers,\\ agronomists,\\ distributors,\\ government\\ agencies,\\ smallholders\"",
+   "put": "\\1\"Pengurus ladang, ahli agronomi, pengedar, agensi kerajaan, pekebun kecil\"",
+   "expected": 1
+  },
+  {
+   "id": "words-calopogonium-mucunoides-cover--ms-2",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Calopogonium\\ mucunoides\\ cover\\ crop\"",
+   "put": "\\1\"Tanaman penutup bumi Calopogonium mucunoides\"",
+   "expected": 2
+  },
+  {
+   "id": "words-calopogonium-mucunoides-cover--ms-3",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Calopogonium\\ mucunoides\\ \\(CM\\):\\ Cover\\ Crop\\ Guide\\ for\\ Tropical\\ Plantations\"",
+   "put": "\\1\"Calopogonium mucunoides (CM): Panduan Tanaman Penutup Bumi untuk Perladangan Tropika\"",
+   "expected": 3
+  },
+  {
+   "id": "words-calopogonium-mucunoides-cover--ms-4",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Guide\\ to\\ Calopogonium\\ mucunoides\\ \\(CM\\),\\ a\\ fast\\-establishing\\ pioneer\\ legume\\ cover\\ crop\\ for\\ young\\ oil\\ palm\\ and\\ rubber:\\ seeding\\ rates,\\ nitrogen,\\ erosion\\ control,\\ and\\ mixtures\\.\"",
+   "put": "\\1\"Panduan Calopogonium mucunoides (CM): kekacang perintis yang cepat tumbuh, apa yang ditunjukkan bukti nitrogen, dan kawalan hakisan di ladang kelapa sawit muda.\"",
+   "expected": 2
+  },
+  {
+   "id": "words-calopogonium-mucunoides-cover--id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Plantation\\ managers,\\ agronomists,\\ distributors,\\ government\\ agencies,\\ smallholders\"",
+   "put": "\\1\"Manajer perkebunan, agronom, distributor, instansi pemerintah, petani kecil\"",
+   "expected": 1
+  },
+  {
+   "id": "words-calopogonium-mucunoides-cover--id-2",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Calopogonium\\ mucunoides\\ cover\\ crop\"",
+   "put": "\\1\"Tanaman penutup tanah Calopogonium mucunoides\"",
+   "expected": 2
+  },
+  {
+   "id": "words-calopogonium-mucunoides-cover--id-3",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Calopogonium\\ mucunoides\\ \\(CM\\):\\ Cover\\ Crop\\ Guide\\ for\\ Tropical\\ Plantations\"",
+   "put": "\\1\"Calopogonium mucunoides (CM): Panduan Tanaman Penutup Tanah untuk Perkebunan Tropis\"",
+   "expected": 3
+  },
+  {
+   "id": "words-calopogonium-mucunoides-cover--id-4",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Guide\\ to\\ Calopogonium\\ mucunoides\\ \\(CM\\),\\ a\\ fast\\-establishing\\ pioneer\\ legume\\ cover\\ crop\\ for\\ young\\ oil\\ palm\\ and\\ rubber:\\ seeding\\ rates,\\ nitrogen,\\ erosion\\ control,\\ and\\ mixtures\\.\"",
+   "put": "\\1\"Panduan Calopogonium mucunoides (CM): legum perintis yang cepat tumbuh, apa kata bukti nitrogennya, dan pengendalian erosi di kebun kelapa sawit muda.\"",
+   "expected": 2
+  },
+  {
+   "id": "words-calopogonium-caeruleum-cover-c-ms-1",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Plantation\\ managers,\\ agronomists,\\ distributors,\\ government\\ agencies,\\ smallholders\"",
+   "put": "\\1\"Pengurus ladang, ahli agronomi, pengedar, agensi kerajaan, pekebun kecil\"",
+   "expected": 1
+  },
+  {
+   "id": "words-calopogonium-caeruleum-cover-c-ms-2",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Calopogonium\\ caeruleum\\ cover\\ crop\"",
+   "put": "\\1\"Tanaman penutup bumi Calopogonium caeruleum\"",
+   "expected": 2
+  },
+  {
+   "id": "words-calopogonium-caeruleum-cover-c-ms-3",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Calopogonium\\ caeruleum\\ \\(CC\\):\\ Cover\\ Crop\\ Guide\\ for\\ Tropical\\ Plantations\"",
+   "put": "\\1\"Calopogonium caeruleum (CC): Panduan Tanaman Penutup Bumi untuk Perladangan Tropika\"",
+   "expected": 3
+  },
+  {
+   "id": "words-calopogonium-caeruleum-cover-c-ms-4",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Guide\\ to\\ Calopogonium\\ caeruleum\\ \\(CC\\),\\ a\\ hardy\\ perennial\\ legume\\ cover\\ crop\\ for\\ long\\-term\\ ground\\ cover\\ in\\ maturing\\ oil\\ palm\\ and\\ rubber:\\ seeding\\ rates,\\ persistence,\\ and\\ mixtures\\.\"",
+   "put": "\\1\"Panduan Calopogonium caeruleum (CC): kekacang saka yang lasak dan kekal di bawah teduhan, untuk litupan jangka panjang di ladang sawit dan getah yang matang.\"",
+   "expected": 2
+  },
+  {
+   "id": "words-calopogonium-caeruleum-cover-c-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Plantation\\ managers,\\ agronomists,\\ distributors,\\ government\\ agencies,\\ smallholders\"",
+   "put": "\\1\"Manajer perkebunan, agronom, distributor, instansi pemerintah, petani kecil\"",
+   "expected": 1
+  },
+  {
+   "id": "words-calopogonium-caeruleum-cover-c-id-2",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Calopogonium\\ caeruleum\\ cover\\ crop\"",
+   "put": "\\1\"Tanaman penutup tanah Calopogonium caeruleum\"",
+   "expected": 2
+  },
+  {
+   "id": "words-calopogonium-caeruleum-cover-c-id-3",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Calopogonium\\ caeruleum\\ \\(CC\\):\\ Cover\\ Crop\\ Guide\\ for\\ Tropical\\ Plantations\"",
+   "put": "\\1\"Calopogonium caeruleum (CC): Panduan Tanaman Penutup Tanah untuk Perkebunan Tropis\"",
+   "expected": 3
+  },
+  {
+   "id": "words-calopogonium-caeruleum-cover-c-id-4",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Guide\\ to\\ Calopogonium\\ caeruleum\\ \\(CC\\),\\ a\\ hardy\\ perennial\\ legume\\ cover\\ crop\\ for\\ long\\-term\\ ground\\ cover\\ in\\ maturing\\ oil\\ palm\\ and\\ rubber:\\ seeding\\ rates,\\ persistence,\\ and\\ mixtures\\.\"",
+   "put": "\\1\"Panduan Calopogonium caeruleum (CC): legum penutup tanah tahunan yang tangguh dan tahan naungan untuk penutupan jangka panjang di kebun sawit dan karet dewasa.\"",
+   "expected": 2
+  },
+  {
+   "id": "words-humic-acid-for-soil-guide-ms-1",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Humic\\ acid\"",
+   "put": "\\1\"Asid humik\"",
+   "expected": 1
+  },
+  {
+   "id": "words-humic-acid-for-soil-guide-ms-2",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Fulvic\\ acid\"",
+   "put": "\\1\"Asid fulvik\"",
+   "expected": 1
+  },
+  {
+   "id": "words-humic-acid-for-soil-guide-ms-3",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Chelation\"",
+   "put": "\\1\"Pengkelatan\"",
+   "expected": 1
+  },
+  {
+   "id": "words-humic-acid-for-soil-guide-ms-4",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Cation\\ exchange\\ capacity\"",
+   "put": "\\1\"Kapasiti pertukaran kation (KPK)\"",
+   "expected": 1
+  },
+  {
+   "id": "words-humic-acid-for-soil-guide-ms-5",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Humic\\ acid\\ and\\ leonardite\\ glossary\"",
+   "put": "\\1\"Glosari asid humik dan leonardite\"",
+   "expected": 1
+  },
+  {
+   "id": "words-humic-acid-for-soil-guide-ms-6",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"A\\ lower\\ molecular\\ weight,\\ mobile\\ fraction\\ of\\ humic\\ substances\\ that\\ may\\ help\\ carry\\ micronutrients\\ into\\ the\\ plant\\.\"",
+   "put": "\\1\"Pecahan bahan humik yang lebih ringan dan mudah bergerak, yang mungkin membantu membawa mikronutrien ke dalam tumbuhan.\"",
+   "expected": 1
+  },
+  {
+   "id": "words-humic-acid-for-soil-guide-ms-7",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"A\\ soft,\\ highly\\ oxidised\\ form\\ of\\ lignite\\ that\\ is\\ the\\ richest\\ natural\\ source\\ of\\ humic\\ and\\ fulvic\\ acids;\\ the\\ source\\ material\\ for\\ SoilBoost\\ EA\\.\"",
+   "put": "\\1\"Bentuk lignit yang lembut dan sangat teroksida, salah satu sumber semula jadi asid humik dan fulvik yang paling kaya; bahan sumber SoilBoost EA.\"",
+   "expected": 1
+  },
+  {
+   "id": "words-humic-acid-for-soil-guide-ms-8",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"The\\ process\\ by\\ which\\ humic\\ and\\ fulvic\\ molecules\\ form\\ stable,\\ water\\-soluble\\ complexes\\ with\\ micronutrients\\ such\\ as\\ iron,\\ zinc,\\ and\\ copper,\\ keeping\\ them\\ available\\ to\\ roots\\.\"",
+   "put": "\\1\"Proses apabila molekul humik dan fulvik membentuk kompleks yang stabil dan larut air dengan mikronutrien seperti besi, zink dan kuprum, supaya nutrien itu kekal tersedia untuk akar.\"",
+   "expected": 1
+  },
+  {
+   "id": "words-humic-acid-for-soil-guide-ms-9",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"The\\ major,\\ higher\\ molecular\\ weight\\ fraction\\ of\\ humic\\ substances;\\ improves\\ soil\\ structure,\\ cation\\ exchange\\ capacity,\\ and\\ nutrient\\ availability\\.\\ SoilBoost\\ EA\\ is\\ a\\ leonardite\\-derived\\ humic\\ acid\\ soil\\ conditioner\\.\"",
+   "put": "\\1\"Pecahan utama bahan humik yang lebih berat; menyokong struktur tanah dan ketersediaan nutrien. SoilBoost EA ialah perapi tanah asid humik daripada leonardite.\"",
+   "expected": 1
+  },
+  {
+   "id": "words-humic-acid-for-soil-guide-ms-10",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"A\\ measure\\ of\\ how\\ many\\ nutrient\\ cations\\ a\\ soil\\ can\\ hold\\ and\\ exchange;\\ humic\\ acid\\ raises\\ effective\\ cation\\ exchange\\ capacity\\ and\\ reduces\\ leaching\\.\"",
+   "put": "\\1\"Ukuran berapa banyak kation nutrien yang boleh dipegang dan ditukar oleh tanah; tanah dengan kapasiti pertukaran kation yang lebih tinggi kehilangan lebih sedikit nutrien melalui larut lesap.\"",
+   "expected": 1
+  },
+  {
+   "id": "words-humic-acid-for-soil-guide-ms-11",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Humic\\ Acid\\ for\\ Soil:\\ What\\ It\\ Is\\ and\\ How\\ It\\ Works\"",
+   "put": "\\1\"Asid Humik untuk Tanah: Apakah Itu dan Bagaimana Ia Berfungsi\"",
+   "expected": 1
+  },
+  {
+   "id": "words-humic-acid-for-soil-guide-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Humic\\ acid\"",
+   "put": "\\1\"Asam humat\"",
+   "expected": 1
+  },
+  {
+   "id": "words-humic-acid-for-soil-guide-id-2",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Fulvic\\ acid\"",
+   "put": "\\1\"Asam fulvat\"",
+   "expected": 1
+  },
+  {
+   "id": "words-humic-acid-for-soil-guide-id-3",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Leonardite\"",
+   "put": "\\1\"Leonardit\"",
+   "expected": 1
+  },
+  {
+   "id": "words-humic-acid-for-soil-guide-id-4",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Chelation\"",
+   "put": "\\1\"Khelasi\"",
+   "expected": 1
+  },
+  {
+   "id": "words-humic-acid-for-soil-guide-id-5",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Cation\\ exchange\\ capacity\"",
+   "put": "\\1\"Kapasitas tukar kation (KTK)\"",
+   "expected": 1
+  },
+  {
+   "id": "words-humic-acid-for-soil-guide-id-6",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Humic\\ acid\\ and\\ leonardite\\ glossary\"",
+   "put": "\\1\"Glosarium asam humat dan leonardit\"",
+   "expected": 1
+  },
+  {
+   "id": "words-humic-acid-for-soil-guide-id-7",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"A\\ lower\\ molecular\\ weight,\\ mobile\\ fraction\\ of\\ humic\\ substances\\ that\\ may\\ help\\ carry\\ micronutrients\\ into\\ the\\ plant\\.\"",
+   "put": "\\1\"Fraksi zat humat yang lebih ringan dan mudah bergerak, yang dapat membantu membawa unsur mikro ke dalam tanaman.\"",
+   "expected": 1
+  },
+  {
+   "id": "words-humic-acid-for-soil-guide-id-8",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"A\\ soft,\\ highly\\ oxidised\\ form\\ of\\ lignite\\ that\\ is\\ the\\ richest\\ natural\\ source\\ of\\ humic\\ and\\ fulvic\\ acids;\\ the\\ source\\ material\\ for\\ SoilBoost\\ EA\\.\"",
+   "put": "\\1\"Bentuk lignit yang lunak dan sangat teroksidasi, salah satu sumber alami asam humat dan asam fulvat yang paling kaya; bahan baku SoilBoost EA.\"",
+   "expected": 1
+  },
+  {
+   "id": "words-humic-acid-for-soil-guide-id-9",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"The\\ process\\ by\\ which\\ humic\\ and\\ fulvic\\ molecules\\ form\\ stable,\\ water\\-soluble\\ complexes\\ with\\ micronutrients\\ such\\ as\\ iron,\\ zinc,\\ and\\ copper,\\ keeping\\ them\\ available\\ to\\ roots\\.\"",
+   "put": "\\1\"Proses ketika molekul humat dan fulvat membentuk kompleks yang stabil dan larut air dengan unsur mikro seperti besi, seng, dan tembaga, sehingga tetap tersedia bagi akar.\"",
+   "expected": 1
+  },
+  {
+   "id": "words-humic-acid-for-soil-guide-id-10",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"The\\ major,\\ higher\\ molecular\\ weight\\ fraction\\ of\\ humic\\ substances;\\ improves\\ soil\\ structure,\\ cation\\ exchange\\ capacity,\\ and\\ nutrient\\ availability\\.\\ SoilBoost\\ EA\\ is\\ a\\ leonardite\\-derived\\ humic\\ acid\\ soil\\ conditioner\\.\"",
+   "put": "\\1\"Fraksi utama zat humat yang lebih berat; mendukung struktur tanah dan ketersediaan hara. SoilBoost EA adalah pembenah tanah asam humat dari leonardit.\"",
+   "expected": 1
+  },
+  {
+   "id": "words-humic-acid-for-soil-guide-id-11",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"A\\ measure\\ of\\ how\\ many\\ nutrient\\ cations\\ a\\ soil\\ can\\ hold\\ and\\ exchange;\\ humic\\ acid\\ raises\\ effective\\ cation\\ exchange\\ capacity\\ and\\ reduces\\ leaching\\.\"",
+   "put": "\\1\"Ukuran berapa banyak kation hara yang dapat ditahan dan dipertukarkan tanah; tanah dengan kapasitas tukar kation yang lebih tinggi kehilangan lebih sedikit hara akibat pencucian.\"",
+   "expected": 1
+  },
+  {
+   "id": "words-humic-acid-for-soil-guide-id-12",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Humic\\ Acid\\ for\\ Soil:\\ What\\ It\\ Is\\ and\\ How\\ It\\ Works\"",
+   "put": "\\1\"Asam Humat untuk Tanah: Apa Itu dan Bagaimana Cara Kerjanya\"",
+   "expected": 1
+  },
+  {
+   "id": "richest-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "that\\ is\\ the\\ richest\\ natural\\ source\\ of\\ humic\\ and\\ fulvic\\ acids",
+   "put": "that is one of the richest natural sources of humic and fulvic acids",
+   "expected": 1
+  },
+  {
+   "id": "richest-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "que\\ es\\ la\\ fuente\\ natural\\ más\\ rica\\ en\\ ácidos\\ húmicos\\ y\\ fúlvicos",
+   "put": "que es una de las fuentes naturales más ricas en ácidos húmicos y fúlvicos",
+   "expected": 1
+  },
+  {
+   "id": "words-green-manure-guide-ms-1",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "green-manure-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Plantation\\ managers,\\ agronomists,\\ distributors,\\ government\\ agencies,\\ smallholders\"",
+   "put": "\\1\"Pengurus ladang, ahli agronomi, pengedar, agensi kerajaan, pekebun kecil\"",
+   "expected": 1
+  },
+  {
+   "id": "words-green-manure-guide-ms-2",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "green-manure-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Tropical\\ green\\ manure\"",
+   "put": "\\1\"Baja hijau tropika\"",
+   "expected": 2
+  },
+  {
+   "id": "words-green-manure-guide-ms-3",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "green-manure-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Green\\ Manure:\\ What\\ It\\ Is\\ and\\ the\\ Best\\ Crops\\ for\\ the\\ Tropics\"",
+   "put": "\\1\"Baja Hijau: Apakah Itu dan Tanaman Terbaik untuk Kawasan Tropika\"",
+   "expected": 3
+  },
+  {
+   "id": "words-green-manure-guide-ms-4",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "green-manure-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"What\\ green\\ manure\\ is\\ and\\ how\\ it\\ builds\\ soil\\ fertility:\\ nitrogen,\\ organic\\ matter,\\ and\\ the\\ best\\ tropical\\ legume\\ green\\ manure\\ crops\\ \\(Mucuna,\\ Pueraria,\\ Calopogonium,\\ Centrosema\\)\\.\"",
+   "put": "\\1\"Panduan baja hijau: cara ia membina kesuburan tanah tropika, nitrogen dan bahan organik. Tanaman kekacang terbaik: Mucuna, Pueraria, Calopogonium, Centrosema.\"",
+   "expected": 2
+  },
+  {
+   "id": "words-green-manure-guide-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "green-manure-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Plantation\\ managers,\\ agronomists,\\ distributors,\\ government\\ agencies,\\ smallholders\"",
+   "put": "\\1\"Manajer perkebunan, agronom, distributor, instansi pemerintah, petani kecil\"",
+   "expected": 1
+  },
+  {
+   "id": "words-green-manure-guide-id-2",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "green-manure-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Tropical\\ green\\ manure\"",
+   "put": "\\1\"Pupuk hijau tropis\"",
+   "expected": 2
+  },
+  {
+   "id": "words-green-manure-guide-id-3",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "green-manure-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Green\\ Manure:\\ What\\ It\\ Is\\ and\\ the\\ Best\\ Crops\\ for\\ the\\ Tropics\"",
+   "put": "\\1\"Pupuk Hijau: Apa Itu dan Tanaman Terbaik untuk Daerah Tropis\"",
+   "expected": 3
+  },
+  {
+   "id": "words-green-manure-guide-id-4",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "green-manure-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"What\\ green\\ manure\\ is\\ and\\ how\\ it\\ builds\\ soil\\ fertility:\\ nitrogen,\\ organic\\ matter,\\ and\\ the\\ best\\ tropical\\ legume\\ green\\ manure\\ crops\\ \\(Mucuna,\\ Pueraria,\\ Calopogonium,\\ Centrosema\\)\\.\"",
+   "put": "\\1\"Panduan pupuk hijau: cara membangun kesuburan tanah tropis, nitrogen dan bahan organik, dengan legum Mucuna, Pueraria, Calopogonium dan Centrosema.\"",
+   "expected": 2
+  },
+  {
+   "id": "words-soil-health-tropical-plantatio-ms-1",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-health-tropical-plantations-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Plantation\\ managers,\\ agronomists,\\ distributors,\\ government\\ agencies,\\ smallholders\"",
+   "put": "\\1\"Pengurus ladang, ahli agronomi, pengedar, agensi kerajaan, pekebun kecil\"",
+   "expected": 1
+  },
+  {
+   "id": "words-soil-health-tropical-plantatio-ms-2",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-health-tropical-plantations-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Tropical\\ plantation\\ soil\\ health\"",
+   "put": "\\1\"Kesihatan tanah ladang tropika\"",
+   "expected": 2
+  },
+  {
+   "id": "words-soil-health-tropical-plantatio-ms-3",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-health-tropical-plantations-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Soil\\ Health\\ for\\ Tropical\\ Plantations:\\ A\\ Practical\\ Guide\"",
+   "put": "\\1\"Kesihatan Tanah untuk Ladang Tropika: Panduan Praktikal\"",
+   "expected": 3
+  },
+  {
+   "id": "words-soil-health-tropical-plantatio-ms-4",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-health-tropical-plantations-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"How\\ to\\ build\\ soil\\ health\\ on\\ tropical\\ plantations:\\ organic\\ matter,\\ nitrogen\\-fixing\\ cover\\ crops,\\ humic\\ acid\\ soil\\ conditioning,\\ structure,\\ and\\ biology,\\ with\\ practical\\ steps\\.\"",
+   "put": "\\1\"Cara membina kesihatan tanah di ladang tropika: bahan organik, kekacang penutup pengikat nitrogen, perapi tanah asid humik, dan biologi tanah.\"",
+   "expected": 2
+  },
+  {
+   "id": "words-soil-health-tropical-plantatio-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-health-tropical-plantations-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Plantation\\ managers,\\ agronomists,\\ distributors,\\ government\\ agencies,\\ smallholders\"",
+   "put": "\\1\"Manajer perkebunan, agronom, distributor, instansi pemerintah, petani kecil\"",
+   "expected": 1
+  },
+  {
+   "id": "words-soil-health-tropical-plantatio-id-2",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-health-tropical-plantations-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Tropical\\ plantation\\ soil\\ health\"",
+   "put": "\\1\"Kesehatan tanah perkebunan tropis\"",
+   "expected": 2
+  },
+  {
+   "id": "words-soil-health-tropical-plantatio-id-3",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-health-tropical-plantations-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Soil\\ Health\\ for\\ Tropical\\ Plantations:\\ A\\ Practical\\ Guide\"",
+   "put": "\\1\"Kesehatan Tanah untuk Perkebunan Tropis: Panduan Praktis\"",
+   "expected": 3
+  },
+  {
+   "id": "words-soil-health-tropical-plantatio-id-4",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-health-tropical-plantations-guide"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"How\\ to\\ build\\ soil\\ health\\ on\\ tropical\\ plantations:\\ organic\\ matter,\\ nitrogen\\-fixing\\ cover\\ crops,\\ humic\\ acid\\ soil\\ conditioning,\\ structure,\\ and\\ biology,\\ with\\ practical\\ steps\\.\"",
+   "put": "\\1\"Kesehatan tanah perkebunan tropis: bahan organik, tanaman penutup tanah pengikat nitrogen, asam humat, struktur dan biologi tanah, dengan langkah praktis.\"",
+   "expected": 2
+  },
+  {
+   "id": "words-leonardite-humic-acid-soil-con-ms-1",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Humic\\ acid\"",
+   "put": "\\1\"Asid humik\"",
+   "expected": 1
+  },
+  {
+   "id": "words-leonardite-humic-acid-soil-con-ms-2",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Fulvic\\ acid\"",
+   "put": "\\1\"Asid fulvik\"",
+   "expected": 1
+  },
+  {
+   "id": "words-leonardite-humic-acid-soil-con-ms-3",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Chelation\"",
+   "put": "\\1\"Pengkelatan\"",
+   "expected": 1
+  },
+  {
+   "id": "words-leonardite-humic-acid-soil-con-ms-4",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Cation\\ exchange\\ capacity\"",
+   "put": "\\1\"Kapasiti pertukaran kation (KPK)\"",
+   "expected": 1
+  },
+  {
+   "id": "words-leonardite-humic-acid-soil-con-ms-5",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Leonardite\\ and\\ humic\\ acid\\ glossary\"",
+   "put": "\\1\"Glosari leonardite dan asid humik\"",
+   "expected": 1
+  },
+  {
+   "id": "words-leonardite-humic-acid-soil-con-ms-6",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Leonardite\\ humic\\ acid\\ soil\\ conditioner\"",
+   "put": "\\1\"Perapi tanah asid humik leonardite\"",
+   "expected": 1
+  },
+  {
+   "id": "words-leonardite-humic-acid-soil-con-ms-7",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"A\\ lower\\ molecular\\ weight,\\ mobile\\ fraction\\ of\\ humic\\ substances\\ that\\ may\\ help\\ carry\\ micronutrients\\ into\\ the\\ plant\\.\"",
+   "put": "\\1\"Pecahan bahan humik yang lebih ringan dan mudah bergerak, yang mungkin membantu membawa mikronutrien ke dalam tumbuhan.\"",
+   "expected": 1
+  },
+  {
+   "id": "words-leonardite-humic-acid-soil-con-ms-8",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"A\\ soft,\\ naturally\\ oxidised\\ form\\ of\\ lignite\\ \\(brown\\ coal\\)\\ that\\ is\\ one\\ of\\ the\\ richest\\ natural\\ sources\\ of\\ humic\\ and\\ fulvic\\ acids\\.\\ SoilBoost\\ EA\\ is\\ produced\\ from\\ leonardite\\ ore\\.\"",
+   "put": "\\1\"Bentuk lignit (arang batu perang) yang lembut dan teroksida secara semula jadi, salah satu sumber semula jadi asid humik dan fulvik yang paling kaya. SoilBoost EA dihasilkan daripada bijih leonardite.\"",
+   "expected": 1
+  },
+  {
+   "id": "words-leonardite-humic-acid-soil-con-ms-9",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"The\\ process\\ by\\ which\\ humic\\ and\\ fulvic\\ molecules\\ form\\ stable,\\ water\\-soluble\\ complexes\\ with\\ micronutrients\\ such\\ as\\ iron,\\ zinc,\\ and\\ copper,\\ keeping\\ them\\ available\\ to\\ roots\\.\"",
+   "put": "\\1\"Proses apabila molekul humik dan fulvik membentuk kompleks yang stabil dan larut air dengan mikronutrien seperti besi, zink dan kuprum, supaya nutrien itu kekal tersedia untuk akar.\"",
+   "expected": 1
+  },
+  {
+   "id": "words-leonardite-humic-acid-soil-con-ms-10",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"The\\ major,\\ higher\\ molecular\\ weight\\ fraction\\ of\\ humic\\ substances;\\ improves\\ soil\\ structure,\\ cation\\ exchange\\ capacity,\\ and\\ nutrient\\ availability\\.\"",
+   "put": "\\1\"Pecahan utama bahan humik yang lebih berat; menyokong struktur tanah dan ketersediaan nutrien.\"",
+   "expected": 1
+  },
+  {
+   "id": "words-leonardite-humic-acid-soil-con-ms-11",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"A\\ measure\\ of\\ how\\ many\\ nutrient\\ cations\\ a\\ soil\\ can\\ hold\\ and\\ exchange;\\ humic\\ acid\\ raises\\ effective\\ cation\\ exchange\\ capacity\\ and\\ reduces\\ nutrient\\ leaching\\.\"",
+   "put": "\\1\"Ukuran berapa banyak kation nutrien yang boleh dipegang dan ditukar oleh tanah; tanah dengan kapasiti pertukaran kation yang lebih tinggi kehilangan lebih sedikit nutrien melalui larut lesap.\"",
+   "expected": 1
+  },
+  {
+   "id": "words-leonardite-humic-acid-soil-con-ms-12",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Leonardite\\ Humic\\ Acid\\ Soil\\ Conditioner:\\ Source,\\ Composition,\\ and\\ How\\ It\\ Works\"",
+   "put": "\\1\"Perapi Tanah Asid Humik Leonardite: Sumber, Komposisi, dan Cara Ia Berfungsi\"",
+   "expected": 1
+  },
+  {
+   "id": "words-leonardite-humic-acid-soil-con-ms-13",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"What\\ leonardite\\ is,\\ why\\ it\\ is\\ one\\ of\\ the\\ richest\\ natural\\ sources\\ of\\ humic\\ and\\ fulvic\\ acids,\\ and\\ how\\ SoilBoost\\ EA,\\ a\\ leonardite\\ soil\\ conditioner\\ manufactured\\ exclusively\\ for\\ Chemiseed\\ Sdn\\.\\ Bhd\\.\\ and\\ Kudzu\\ Seeds\\ Trading,\\ conditions\\ tropical\\ plantation\\ soils\\.\"",
+   "put": "\\1\"Apakah leonardite, cara asid humik dan fulviknya memperbaiki tanah ladang tropika, dan cara SoilBoost EA (perapi tanah leonardite) berfungsi.\"",
+   "expected": 1
+  },
+  {
+   "id": "words-leonardite-humic-acid-soil-con-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Humic\\ acid\"",
+   "put": "\\1\"Asam humat\"",
+   "expected": 1
+  },
+  {
+   "id": "words-leonardite-humic-acid-soil-con-id-2",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Fulvic\\ acid\"",
+   "put": "\\1\"Asam fulvat\"",
+   "expected": 1
+  },
+  {
+   "id": "words-leonardite-humic-acid-soil-con-id-3",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Leonardite\"",
+   "put": "\\1\"Leonardit\"",
+   "expected": 1
+  },
+  {
+   "id": "words-leonardite-humic-acid-soil-con-id-4",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Chelation\"",
+   "put": "\\1\"Khelasi\"",
+   "expected": 1
+  },
+  {
+   "id": "words-leonardite-humic-acid-soil-con-id-5",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Cation\\ exchange\\ capacity\"",
+   "put": "\\1\"Kapasitas tukar kation (KTK)\"",
+   "expected": 1
+  },
+  {
+   "id": "words-leonardite-humic-acid-soil-con-id-6",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Leonardite\\ and\\ humic\\ acid\\ glossary\"",
+   "put": "\\1\"Glosarium leonardit dan asam humat\"",
+   "expected": 1
+  },
+  {
+   "id": "words-leonardite-humic-acid-soil-con-id-7",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Leonardite\\ humic\\ acid\\ soil\\ conditioner\"",
+   "put": "\\1\"Pembenah tanah asam humat dari leonardit\"",
+   "expected": 1
+  },
+  {
+   "id": "words-leonardite-humic-acid-soil-con-id-8",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"A\\ lower\\ molecular\\ weight,\\ mobile\\ fraction\\ of\\ humic\\ substances\\ that\\ may\\ help\\ carry\\ micronutrients\\ into\\ the\\ plant\\.\"",
+   "put": "\\1\"Fraksi zat humat yang lebih ringan dan mudah bergerak, yang dapat membantu membawa unsur mikro ke dalam tanaman.\"",
+   "expected": 1
+  },
+  {
+   "id": "words-leonardite-humic-acid-soil-con-id-9",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"A\\ soft,\\ naturally\\ oxidised\\ form\\ of\\ lignite\\ \\(brown\\ coal\\)\\ that\\ is\\ one\\ of\\ the\\ richest\\ natural\\ sources\\ of\\ humic\\ and\\ fulvic\\ acids\\.\\ SoilBoost\\ EA\\ is\\ produced\\ from\\ leonardite\\ ore\\.\"",
+   "put": "\\1\"Bentuk lignit (batu bara cokelat) yang lunak dan teroksidasi secara alami, salah satu sumber alami asam humat dan asam fulvat yang paling kaya. SoilBoost EA diproduksi dari bijih leonardit.\"",
+   "expected": 1
+  },
+  {
+   "id": "words-leonardite-humic-acid-soil-con-id-10",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"The\\ process\\ by\\ which\\ humic\\ and\\ fulvic\\ molecules\\ form\\ stable,\\ water\\-soluble\\ complexes\\ with\\ micronutrients\\ such\\ as\\ iron,\\ zinc,\\ and\\ copper,\\ keeping\\ them\\ available\\ to\\ roots\\.\"",
+   "put": "\\1\"Proses ketika molekul humat dan fulvat membentuk kompleks yang stabil dan larut air dengan unsur mikro seperti besi, seng, dan tembaga, sehingga tetap tersedia bagi akar.\"",
+   "expected": 1
+  },
+  {
+   "id": "words-leonardite-humic-acid-soil-con-id-11",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"The\\ major,\\ higher\\ molecular\\ weight\\ fraction\\ of\\ humic\\ substances;\\ improves\\ soil\\ structure,\\ cation\\ exchange\\ capacity,\\ and\\ nutrient\\ availability\\.\"",
+   "put": "\\1\"Fraksi utama zat humat yang lebih berat; mendukung struktur tanah dan ketersediaan hara.\"",
+   "expected": 1
+  },
+  {
+   "id": "words-leonardite-humic-acid-soil-con-id-12",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"A\\ measure\\ of\\ how\\ many\\ nutrient\\ cations\\ a\\ soil\\ can\\ hold\\ and\\ exchange;\\ humic\\ acid\\ raises\\ effective\\ cation\\ exchange\\ capacity\\ and\\ reduces\\ nutrient\\ leaching\\.\"",
+   "put": "\\1\"Ukuran berapa banyak kation hara yang dapat ditahan dan dipertukarkan tanah; tanah dengan kapasitas tukar kation yang lebih tinggi kehilangan lebih sedikit hara akibat pencucian.\"",
+   "expected": 1
+  },
+  {
+   "id": "words-leonardite-humic-acid-soil-con-id-13",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Leonardite\\ Humic\\ Acid\\ Soil\\ Conditioner:\\ Source,\\ Composition,\\ and\\ How\\ It\\ Works\"",
+   "put": "\\1\"Kondisioner Tanah Asam Humat Leonardit: Sumber, Komposisi, dan Cara Kerjanya\"",
+   "expected": 1
+  },
+  {
+   "id": "words-leonardite-humic-acid-soil-con-id-14",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"What\\ leonardite\\ is,\\ why\\ it\\ is\\ one\\ of\\ the\\ richest\\ natural\\ sources\\ of\\ humic\\ and\\ fulvic\\ acids,\\ and\\ how\\ SoilBoost\\ EA,\\ a\\ leonardite\\ soil\\ conditioner\\ manufactured\\ exclusively\\ for\\ Chemiseed\\ Sdn\\.\\ Bhd\\.\\ and\\ Kudzu\\ Seeds\\ Trading,\\ conditions\\ tropical\\ plantation\\ soils\\.\"",
+   "put": "\\1\"Apa itu leonardit, cara asam humat dan fulvatnya memperbaiki tanah perkebunan tropis, dan cara kerja SoilBoost EA, pembenah tanah dari leonardit.\"",
+   "expected": 1
+  },
+  {
+   "id": "words-mucuna-bracteata-vs-pueraria-j-ms-1",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Cover\\ crop\"",
+   "put": "\\1\"Tanaman penutup bumi\"",
+   "expected": 1
+  },
+  {
+   "id": "words-mucuna-bracteata-vs-pueraria-j-id-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-vs-pueraria-javanica"
+   ],
+   "find": "(\"(?:headline|name|description|audienceType)\":\\s*)\"Cover\\ crop\"",
+   "put": "\\1\"Tanaman penutup tanah\"",
+   "expected": 1
+  },
+  {
+   "id": "dataset-banana-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "(?s)(<script[^>]*ld\\+json[^>]*>)\\s*\\{\"@context\":\\s*\"https://schema\\.org\",\\s*\"@type\":\\s*\"Dataset\"(?:(?!</script>).)*</script>",
+   "put": "\\1{\"@context\":\"https://schema.org\",\"@type\":\"Dataset\",\"name\":\"Percubaan biokeberkesanan SoilBoost EA pada pisang Lacatan (FPA EUP No. 3227)\",\"description\":\"Percubaan lapangan biokeberkesanan perapi tanah asid humik SoilBoost EA pada anak benih pisang Lacatan kultur tisu, di bawah permit penggunaan eksperimen FPA dan ditugaskan oleh pendaftar Kudzu Seeds Trading: pertumbuhan (lilitan, ketinggian, pelepah, daun), kandungan nutrien daun dan sifat tanah, tiga bulan selepas aplikasi. Reka bentuk blok lengkap rawak, 6 rawatan, 3 replikasi. Laporan pendaftaran yang tidak diterbitkan.\",\"creator\":{\"@type\":\"Organization\",\"name\":\"Kudzu Seeds Trading\"},\"contributor\":{\"@type\":\"Person\",\"name\":\"Marianita N. Eroy\",\"jobTitle\":\"Penyelidik baja bertauliah FPA (PNT #179), PCA-Davao Research Center\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Chemiseed Sdn. Bhd.\",\"url\":\"https://chemiseed.com\"},\"temporalCoverage\":\"2018-11/2019-02\",\"spatialCoverage\":\"Ula, Tugbok, Davao City, Filipina\",\"keywords\":[\"SoilBoost EA\",\"asid humik\",\"perapi tanah\",\"pisang Lacatan\",\"FPA EUP 3227\",\"percubaan biokeberkesanan\"],\"variableMeasured\":[\"lilitan batang (cm)\",\"ketinggian pokok (cm)\",\"pelepah hidup\",\"daun yang dihasilkan\",\"kalium daun (%)\",\"pH tanah\",\"bahan organik tanah\",\"kapasiti pegangan air (%)\"],\"isAccessibleForFree\":false}</script>",
+   "expected": 1
+  },
+  {
+   "id": "dataset-banana-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": "(?s)(<script[^>]*ld\\+json[^>]*>)\\s*\\{\"@context\":\\s*\"https://schema\\.org\",\\s*\"@type\":\\s*\"Dataset\"(?:(?!</script>).)*</script>",
+   "put": "\\1{\"@context\":\"https://schema.org\",\"@type\":\"Dataset\",\"name\":\"Uji bioefikasi SoilBoost EA pada pisang Lacatan (FPA EUP No. 3227)\",\"description\":\"Uji lapangan bioefikasi pembenah tanah asam humat SoilBoost EA pada bibit pisang Lacatan hasil kultur jaringan, dengan izin penggunaan eksperimental FPA dan atas permintaan pendaftar Kudzu Seeds Trading: pertumbuhan (lingkar batang, tinggi, pelepah, daun), kandungan hara daun, dan sifat tanah, tiga bulan setelah aplikasi. Rancangan acak kelompok lengkap, 6 perlakuan, 3 ulangan. Laporan registrasi yang tidak diterbitkan.\",\"creator\":{\"@type\":\"Organization\",\"name\":\"Kudzu Seeds Trading\"},\"contributor\":{\"@type\":\"Person\",\"name\":\"Marianita N. Eroy\",\"jobTitle\":\"Peneliti pupuk terakreditasi FPA (PNT #179), PCA-Davao Research Center\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Chemiseed Sdn. Bhd.\",\"url\":\"https://chemiseed.com\"},\"temporalCoverage\":\"2018-11/2019-02\",\"spatialCoverage\":\"Ula, Tugbok, Davao City, Filipina\",\"keywords\":[\"SoilBoost EA\",\"asam humat\",\"pembenah tanah\",\"pisang Lacatan\",\"FPA EUP 3227\",\"uji bioefikasi\"],\"variableMeasured\":[\"lingkar batang (cm)\",\"tinggi tanaman (cm)\",\"pelepah hidup\",\"daun yang dihasilkan\",\"kalium daun (%)\",\"pH tanah\",\"bahan organik tanah\",\"kapasitas menahan air (%)\"],\"isAccessibleForFree\":false}</script>",
+   "expected": 1
+  },
+  {
+   "id": "own-distributor-soilboost-indonesia-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/distributor\\-soilboost\\-indonesia\"",
+   "put": "\\1\"https://chemiseed.com/ms/pages/distributor-soilboost-indonesia\"",
+   "expected": 1
+  },
+  {
+   "id": "own-distributor-soilboost-indonesia-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/distributor\\-soilboost\\-indonesia\"",
+   "put": "\\1\"https://chemiseed.com/id/pages/distributor-soilboost-indonesia\"",
+   "expected": 1
+  },
+  {
+   "id": "own-distributor-soilboost-indonesia-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/distributor\\-soilboost\\-indonesia\"",
+   "put": "\\1\"https://chemiseed.com/es/pages/distribuidor-soilboost-indonesia\"",
+   "expected": 1
+  },
+  {
+   "id": "own-soilboost-distributor-borneo-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-distributor-borneo"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/soilboost\\-distributor\\-borneo\"",
+   "put": "\\1\"https://chemiseed.com/ms/pages/soilboost-distributor-borneo\"",
+   "expected": 1
+  },
+  {
+   "id": "own-soilboost-distributor-borneo-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-distributor-borneo"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/soilboost\\-distributor\\-borneo\"",
+   "put": "\\1\"https://chemiseed.com/id/pages/soilboost-distributor-borneo\"",
+   "expected": 1
+  },
+  {
+   "id": "own-soilboost-distributor-borneo-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-distributor-borneo"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/soilboost\\-distributor\\-borneo\"",
+   "put": "\\1\"https://chemiseed.com/es/pages/distribuidor-soilboost-borneo\"",
+   "expected": 1
+  },
+  {
+   "id": "own-advanced-cover-crop-calculator-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "advanced-cover-crop-calculator"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/advanced\\-cover\\-crop\\-calculator\"",
+   "put": "\\1\"https://chemiseed.com/ms/pages/advanced-cover-crop-calculator\"",
+   "expected": 1
+  },
+  {
+   "id": "own-advanced-cover-crop-calculator-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "advanced-cover-crop-calculator"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/advanced\\-cover\\-crop\\-calculator\"",
+   "put": "\\1\"https://chemiseed.com/id/pages/advanced-cover-crop-calculator\"",
+   "expected": 1
+  },
+  {
+   "id": "own-advanced-cover-crop-calculator-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "advanced-cover-crop-calculator"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/advanced\\-cover\\-crop\\-calculator\"",
+   "put": "\\1\"https://chemiseed.com/es/pages/calculadora-avanzada-cultivos-de-cobertura\"",
+   "expected": 1
+  },
+  {
+   "id": "own-climate-suitability-calculator-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-calculator"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/climate\\-suitability\\-calculator\"",
+   "put": "\\1\"https://chemiseed.com/ms/pages/climate-suitability-calculator\"",
+   "expected": 1
+  },
+  {
+   "id": "own-climate-suitability-calculator-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-calculator"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/climate\\-suitability\\-calculator\"",
+   "put": "\\1\"https://chemiseed.com/id/pages/climate-suitability-calculator\"",
+   "expected": 1
+  },
+  {
+   "id": "own-climate-suitability-calculator-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "climate-suitability-calculator"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/climate\\-suitability\\-calculator\"",
+   "put": "\\1\"https://chemiseed.com/es/pages/calculadora-idoneidad-climatica\"",
+   "expected": 1
+  },
+  {
+   "id": "crumb-mucuna-bracteata-cover-crop-guide-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide"
+   ],
+   "find": "(?s)<script[^>]*ld\\+json[^>]*>\\s*\\{(?:(?!</script>).)*?\"BreadcrumbList\"(?:(?!</script>).)*?</script>\\n?",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "own-mucuna-bracteata-cover-crop-guide-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/mucuna\\-bracteata\\-cover\\-crop\\-guide\"",
+   "put": "\\1\"https://chemiseed.com/ms/pages/panduan-mb-kekacang-penutup\"",
+   "expected": 2
+  },
+  {
+   "id": "crumb-mucuna-bracteata-cover-crop-guide-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide"
+   ],
+   "find": "(?s)<script[^>]*ld\\+json[^>]*>\\s*\\{(?:(?!</script>).)*?\"BreadcrumbList\"(?:(?!</script>).)*?</script>\\n?",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "own-mucuna-bracteata-cover-crop-guide-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/mucuna\\-bracteata\\-cover\\-crop\\-guide\"",
+   "put": "\\1\"https://chemiseed.com/id/pages/panduan-mucuna-bracteata\"",
+   "expected": 2
+  },
+  {
+   "id": "crumb-mucuna-bracteata-cover-crop-guide-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide"
+   ],
+   "find": "(?s)<script[^>]*ld\\+json[^>]*>\\s*\\{(?:(?!</script>).)*?\"BreadcrumbList\"(?:(?!</script>).)*?</script>\\n?",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "own-mucuna-bracteata-cover-crop-guide-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "mucuna-bracteata-cover-crop-guide"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/mucuna\\-bracteata\\-cover\\-crop\\-guide\"",
+   "put": "\\1\"https://chemiseed.com/es/pages/guia-cultivo-de-cobertura-mucuna-bracteata\"",
+   "expected": 2
+  },
+  {
+   "id": "crumb-cover-crops-guide-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-guide"
+   ],
+   "find": "(?s)<script[^>]*ld\\+json[^>]*>\\s*\\{(?:(?!</script>).)*?\"BreadcrumbList\"(?:(?!</script>).)*?</script>\\n?",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "own-cover-crops-guide-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-guide"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/cover\\-crops\\-guide\"",
+   "put": "\\1\"https://chemiseed.com/ms/pages/panduan-kekacang-penutup-bumi\"",
+   "expected": 2
+  },
+  {
+   "id": "crumb-cover-crops-guide-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-guide"
+   ],
+   "find": "(?s)<script[^>]*ld\\+json[^>]*>\\s*\\{(?:(?!</script>).)*?\"BreadcrumbList\"(?:(?!</script>).)*?</script>\\n?",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "own-cover-crops-guide-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-guide"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/cover\\-crops\\-guide\"",
+   "put": "\\1\"https://chemiseed.com/id/pages/panduan-tanaman-penutup-tanah\"",
+   "expected": 2
+  },
+  {
+   "id": "crumb-cover-crops-guide-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-guide"
+   ],
+   "find": "(?s)<script[^>]*ld\\+json[^>]*>\\s*\\{(?:(?!</script>).)*?\"BreadcrumbList\"(?:(?!</script>).)*?</script>\\n?",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "own-cover-crops-guide-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-guide"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/cover\\-crops\\-guide\"",
+   "put": "\\1\"https://chemiseed.com/es/pages/guia-cultivos-de-cobertura\"",
+   "expected": 2
+  },
+  {
+   "id": "crumb-centrosema-pubescens-cover-crop-gu-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide"
+   ],
+   "find": "(?s)<script[^>]*ld\\+json[^>]*>\\s*\\{(?:(?!</script>).)*?\"BreadcrumbList\"(?:(?!</script>).)*?</script>\\n?",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "own-centrosema-pubescens-cover-crop-guid-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/centrosema\\-pubescens\\-cover\\-crop\\-guide\"",
+   "put": "\\1\"https://chemiseed.com/ms/pages/centrosema-pubescens-cover-crop-guide\"",
+   "expected": 2
+  },
+  {
+   "id": "crumb-centrosema-pubescens-cover-crop-gu-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide"
+   ],
+   "find": "(?s)<script[^>]*ld\\+json[^>]*>\\s*\\{(?:(?!</script>).)*?\"BreadcrumbList\"(?:(?!</script>).)*?</script>\\n?",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "own-centrosema-pubescens-cover-crop-guid-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/centrosema\\-pubescens\\-cover\\-crop\\-guide\"",
+   "put": "\\1\"https://chemiseed.com/id/pages/centrosema-pubescens-cover-crop-guide\"",
+   "expected": 2
+  },
+  {
+   "id": "crumb-centrosema-pubescens-cover-crop-gu-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide"
+   ],
+   "find": "(?s)<script[^>]*ld\\+json[^>]*>\\s*\\{(?:(?!</script>).)*?\"BreadcrumbList\"(?:(?!</script>).)*?</script>\\n?",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "own-centrosema-pubescens-cover-crop-guid-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-guide"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/centrosema\\-pubescens\\-cover\\-crop\\-guide\"",
+   "put": "\\1\"https://chemiseed.com/es/pages/guia-cultivo-de-cobertura-centrosema-pubescens\"",
+   "expected": 2
+  },
+  {
+   "id": "crumb-calopogonium-mucunoides-cover-crop-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cover-crop-guide"
+   ],
+   "find": "(?s)<script[^>]*ld\\+json[^>]*>\\s*\\{(?:(?!</script>).)*?\"BreadcrumbList\"(?:(?!</script>).)*?</script>\\n?",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "own-calopogonium-mucunoides-cover-crop-g-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cover-crop-guide"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/calopogonium\\-mucunoides\\-cover\\-crop\\-guide\"",
+   "put": "\\1\"https://chemiseed.com/ms/pages/calopogonium-mucunoides-cover-crop-guide\"",
+   "expected": 2
+  },
+  {
+   "id": "crumb-calopogonium-mucunoides-cover-crop-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cover-crop-guide"
+   ],
+   "find": "(?s)<script[^>]*ld\\+json[^>]*>\\s*\\{(?:(?!</script>).)*?\"BreadcrumbList\"(?:(?!</script>).)*?</script>\\n?",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "own-calopogonium-mucunoides-cover-crop-g-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cover-crop-guide"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/calopogonium\\-mucunoides\\-cover\\-crop\\-guide\"",
+   "put": "\\1\"https://chemiseed.com/id/pages/calopogonium-mucunoides-cover-crop-guide\"",
+   "expected": 2
+  },
+  {
+   "id": "crumb-calopogonium-mucunoides-cover-crop-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cover-crop-guide"
+   ],
+   "find": "(?s)<script[^>]*ld\\+json[^>]*>\\s*\\{(?:(?!</script>).)*?\"BreadcrumbList\"(?:(?!</script>).)*?</script>\\n?",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "own-calopogonium-mucunoides-cover-crop-g-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-mucunoides-cover-crop-guide"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/calopogonium\\-mucunoides\\-cover\\-crop\\-guide\"",
+   "put": "\\1\"https://chemiseed.com/es/pages/guia-cultivo-de-cobertura-calopogonium-mucunoides\"",
+   "expected": 2
+  },
+  {
+   "id": "crumb-calopogonium-caeruleum-cover-crop--ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide"
+   ],
+   "find": "(?s)<script[^>]*ld\\+json[^>]*>\\s*\\{(?:(?!</script>).)*?\"BreadcrumbList\"(?:(?!</script>).)*?</script>\\n?",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "own-calopogonium-caeruleum-cover-crop-gu-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/calopogonium\\-caeruleum\\-cover\\-crop\\-guide\"",
+   "put": "\\1\"https://chemiseed.com/ms/pages/calopogonium-caeruleum-cover-crop-guide\"",
+   "expected": 2
+  },
+  {
+   "id": "crumb-calopogonium-caeruleum-cover-crop--id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide"
+   ],
+   "find": "(?s)<script[^>]*ld\\+json[^>]*>\\s*\\{(?:(?!</script>).)*?\"BreadcrumbList\"(?:(?!</script>).)*?</script>\\n?",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "own-calopogonium-caeruleum-cover-crop-gu-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/calopogonium\\-caeruleum\\-cover\\-crop\\-guide\"",
+   "put": "\\1\"https://chemiseed.com/id/pages/calopogonium-caeruleum-cover-crop-guide\"",
+   "expected": 2
+  },
+  {
+   "id": "crumb-calopogonium-caeruleum-cover-crop--es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide"
+   ],
+   "find": "(?s)<script[^>]*ld\\+json[^>]*>\\s*\\{(?:(?!</script>).)*?\"BreadcrumbList\"(?:(?!</script>).)*?</script>\\n?",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "own-calopogonium-caeruleum-cover-crop-gu-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "calopogonium-caeruleum-cover-crop-guide"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/calopogonium\\-caeruleum\\-cover\\-crop\\-guide\"",
+   "put": "\\1\"https://chemiseed.com/es/pages/guia-cultivo-de-cobertura-calopogonium-caeruleum\"",
+   "expected": 2
+  },
+  {
+   "id": "crumb-humic-acid-for-soil-guide-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "(?s)<script[^>]*ld\\+json[^>]*>\\s*\\{(?:(?!</script>).)*?\"BreadcrumbList\"(?:(?!</script>).)*?</script>\\n?",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "crumb-humic-acid-for-soil-guide-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "(?s)<script[^>]*ld\\+json[^>]*>\\s*\\{(?:(?!</script>).)*?\"BreadcrumbList\"(?:(?!</script>).)*?</script>\\n?",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "crumb-humic-acid-for-soil-guide-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "(?s)<script[^>]*ld\\+json[^>]*>\\s*\\{(?:(?!</script>).)*?\"BreadcrumbList\"(?:(?!</script>).)*?</script>\\n?",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "own-humic-acid-for-soil-guide-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/humic\\-acid\\-for\\-soil\\-guide\"",
+   "put": "\\1\"https://chemiseed.com/es/pages/guia-acido-humico-para-el-suelo\"",
+   "expected": 2
+  },
+  {
+   "id": "crumb-green-manure-guide-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "green-manure-guide"
+   ],
+   "find": "(?s)<script[^>]*ld\\+json[^>]*>\\s*\\{(?:(?!</script>).)*?\"BreadcrumbList\"(?:(?!</script>).)*?</script>\\n?",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "own-green-manure-guide-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "green-manure-guide"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/green\\-manure\\-guide\"",
+   "put": "\\1\"https://chemiseed.com/ms/pages/baja-hijau-tropika\"",
+   "expected": 2
+  },
+  {
+   "id": "crumb-green-manure-guide-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "green-manure-guide"
+   ],
+   "find": "(?s)<script[^>]*ld\\+json[^>]*>\\s*\\{(?:(?!</script>).)*?\"BreadcrumbList\"(?:(?!</script>).)*?</script>\\n?",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "own-green-manure-guide-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "green-manure-guide"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/green\\-manure\\-guide\"",
+   "put": "\\1\"https://chemiseed.com/id/pages/pupuk-hijau-tropis\"",
+   "expected": 2
+  },
+  {
+   "id": "crumb-green-manure-guide-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "green-manure-guide"
+   ],
+   "find": "(?s)<script[^>]*ld\\+json[^>]*>\\s*\\{(?:(?!</script>).)*?\"BreadcrumbList\"(?:(?!</script>).)*?</script>\\n?",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "own-green-manure-guide-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "green-manure-guide"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/green\\-manure\\-guide\"",
+   "put": "\\1\"https://chemiseed.com/es/pages/guia-abono-verde\"",
+   "expected": 2
+  },
+  {
+   "id": "crumb-soil-health-tropical-plantations-g-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-health-tropical-plantations-guide"
+   ],
+   "find": "(?s)<script[^>]*ld\\+json[^>]*>\\s*\\{(?:(?!</script>).)*?\"BreadcrumbList\"(?:(?!</script>).)*?</script>\\n?",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "own-soil-health-tropical-plantations-gui-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-health-tropical-plantations-guide"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/soil\\-health\\-tropical\\-plantations\\-guide\"",
+   "put": "\\1\"https://chemiseed.com/ms/pages/kesihatan-tanah-ladang\"",
+   "expected": 2
+  },
+  {
+   "id": "crumb-soil-health-tropical-plantations-g-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-health-tropical-plantations-guide"
+   ],
+   "find": "(?s)<script[^>]*ld\\+json[^>]*>\\s*\\{(?:(?!</script>).)*?\"BreadcrumbList\"(?:(?!</script>).)*?</script>\\n?",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "own-soil-health-tropical-plantations-gui-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-health-tropical-plantations-guide"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/soil\\-health\\-tropical\\-plantations\\-guide\"",
+   "put": "\\1\"https://chemiseed.com/id/pages/kesehatan-tanah-perkebunan\"",
+   "expected": 2
+  },
+  {
+   "id": "crumb-soil-health-tropical-plantations-g-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-health-tropical-plantations-guide"
+   ],
+   "find": "(?s)<script[^>]*ld\\+json[^>]*>\\s*\\{(?:(?!</script>).)*?\"BreadcrumbList\"(?:(?!</script>).)*?</script>\\n?",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "own-soil-health-tropical-plantations-gui-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-health-tropical-plantations-guide"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/soil\\-health\\-tropical\\-plantations\\-guide\"",
+   "put": "\\1\"https://chemiseed.com/es/pages/guia-salud-del-suelo-plantaciones-tropicales\"",
+   "expected": 2
+  },
+  {
+   "id": "own-cover-crops-soil-glossary-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-soil-glossary"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/cover\\-crops\\-soil\\-glossary\"",
+   "put": "\\1\"https://chemiseed.com/ms/pages/cover-crops-soil-glossary\"",
+   "expected": 1
+  },
+  {
+   "id": "own-cover-crops-soil-glossary-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-soil-glossary"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/cover\\-crops\\-soil\\-glossary\"",
+   "put": "\\1\"https://chemiseed.com/id/pages/cover-crops-soil-glossary\"",
+   "expected": 1
+  },
+  {
+   "id": "own-cover-crops-soil-glossary-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-soil-glossary"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/cover\\-crops\\-soil\\-glossary\"",
+   "put": "\\1\"https://chemiseed.com/es/pages/glosario-cultivos-cobertura-suelo\"",
+   "expected": 1
+  },
+  {
+   "id": "crumbg-leonardite-humic-acid-soil-conditi-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": ",\\s*\\{\"@type\":\\s*\"BreadcrumbList\",\\s*\"itemListElement\":\\s*\\[[^\\]]*\\]\\}",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "own-leonardite-humic-acid-soil-condition-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/leonardite\\-humic\\-acid\\-soil\\-conditioner\"",
+   "put": "\\1\"https://chemiseed.com/ms/pages/leonardite-humic-acid-soil-conditioner\"",
+   "expected": 1
+  },
+  {
+   "id": "crumbg-leonardite-humic-acid-soil-conditi-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": ",\\s*\\{\"@type\":\\s*\"BreadcrumbList\",\\s*\"itemListElement\":\\s*\\[[^\\]]*\\]\\}",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "own-leonardite-humic-acid-soil-condition-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/leonardite\\-humic\\-acid\\-soil\\-conditioner\"",
+   "put": "\\1\"https://chemiseed.com/id/pages/leonardite-humic-acid-soil-conditioner\"",
+   "expected": 1
+  },
+  {
+   "id": "crumbg-leonardite-humic-acid-soil-conditi-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": ",\\s*\\{\"@type\":\\s*\"BreadcrumbList\",\\s*\"itemListElement\":\\s*\\[[^\\]]*\\]\\}",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "own-leonardite-humic-acid-soil-condition-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/leonardite\\-humic\\-acid\\-soil\\-conditioner\"",
+   "put": "\\1\"https://chemiseed.com/es/pages/acondicionador-suelo-acido-humico-leonardita\"",
+   "expected": 1
+  },
+  {
+   "id": "crumbg-leonardite-humic-acid-soil-conditi-pt",
+   "locale": "pt-BR",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": ",\\s*\\{\"@type\":\\s*\"BreadcrumbList\",\\s*\"itemListElement\":\\s*\\[[^\\]]*\\]\\}",
+   "put": "",
+   "expected": 1
+  },
+  {
+   "id": "own-leonardite-humic-acid-soil-condition-pt",
+   "locale": "pt-BR",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(?<=\":)(\\s*)\"https://chemiseed\\.com/pages/leonardite\\-humic\\-acid\\-soil\\-conditioner\"",
+   "put": "\\1\"https://chemiseed.com/pt/pages/leonardita-acido-humico-condicionador-de-solo\"",
+   "expected": 1
+  },
+  {
+   "id": "hama-1",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "about-us",
+    "consultation-request",
+    "cover-crop-seeds-supplier-southeast-asia",
+    "privacy-policy"
+   ],
+   "find": "pengendalian hama(?! terpadu)",
+   "put": "pengelolaan hama",
+   "expected": 5
+  },
+  {
+   "id": "typical-en-01",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": "published\\ figures\\ are\\ typical,\\ not\\ guaranteed\\ constants",
+   "put": "published figures, apart from the guaranteed humic acid minimum, are typical, not guaranteed constants",
+   "expected": 1
+  },
+  {
+   "id": "typical-en-02",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "Published\\ figures\\ are\\ TYPICAL\\ values,\\ never\\ guaranteed\\ constants\\.",
+   "put": "Apart from the guaranteed humic acid minimum, published figures are TYPICAL values, never guaranteed constants.",
+   "expected": 1
+  },
+  {
+   "id": "typical-en-03",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer-difference"
+   ],
+   "find": "Published\\ SoilBoost\\ EA\\ specification\\ values\\ are\\ typical\\ analysis,",
+   "put": "Apart from the guaranteed humic acid minimum, published SoilBoost EA specification values are typical analysis,",
+   "expected": 1
+  },
+  {
+   "id": "typical-en-04",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "though\\ published\\ analytical\\ values\\ are\\ typical\\ rather\\ than\\ guaranteed",
+   "put": "though published analytical values, apart from the guaranteed humic acid minimum, are typical rather than guaranteed",
+   "expected": 1
+  },
+  {
+   "id": "typical-en-05",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "but\\ its\\ published\\ analytical\\ values\\ are\\ typical\\ rather\\ than\\ guaranteed\\ constants",
+   "put": "but its published analytical values, apart from the guaranteed humic acid minimum, are typical rather than guaranteed constants",
+   "expected": 1
+  },
+  {
+   "id": "typical-en-06",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "government-cover-crop-supply-malaysia"
+   ],
+   "find": "Published\\ specification\\ values\\ are\\ typical\\ analysis,",
+   "put": "Apart from the guaranteed humic acid minimum, published specification values are typical analysis,",
+   "expected": 2
+  },
+  {
+   "id": "typical-en-07",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "so\\ published\\ figures\\ are\\ typical\\ values\\ rather\\ than\\ guaranteed\\ constants",
+   "put": "so published figures, apart from the guaranteed humic acid minimum, are typical values rather than guaranteed constants",
+   "expected": 2
+  },
+  {
+   "id": "typical-en-08",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": ":\\ published\\ specification\\ values\\ are\\ typical\\ rather\\ than\\ guaranteed\\ constants",
+   "put": ": published specification values, apart from the guaranteed humic acid minimum, are typical rather than guaranteed constants",
+   "expected": 1
+  },
+  {
+   "id": "typical-en-09",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "leonardite\\-derived\\ humic\\ acid\\ plus\\ an\\ active\\ fulvic\\ fraction,\\ described\\ qualitatively",
+   "put": "leonardite-derived humic acid, guaranteed at least 82% by laboratory analysis, plus an active fulvic fraction",
+   "expected": 1
+  },
+  {
+   "id": "typical-en-10",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "Extractable\\ humic\\ figures\\ vary\\ substantially\\ with\\ the\\ laboratory\\ method\\ used,\\ so\\ a\\ percentage\\ only\\ means\\ something\\ alongside\\ the\\ method\\ that\\ produced\\ it,\\ and\\ the\\ humic\\ content\\ here\\ is\\ described\\ qualitatively\\ rather\\ than\\ as\\ a\\ single\\ headline\\ number\\.\\ Analysis\\ is\\ run\\ per\\ batch,\\ on\\ request,\\ so\\ the\\ values\\ below\\ are\\ typical",
+   "put": "Extractable humic figures vary substantially with the laboratory method used. The humic acid content of SoilBoost EA is guaranteed at least 82% by laboratory analysis. Analysis is run per batch, on request, and the values below are typical",
+   "expected": 1
+  },
+  {
+   "id": "typical-ms-01",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ],
+   "find": "Angka\\ di\\ atas\\ ialah\\ nilai\\ tipikal,\\ bukan\\ nilai\\ tetap\\ yang\\ dijamin",
+   "put": "Selain kandungan minimum asid humik yang dijamin, angka di atas ialah nilai tipikal, bukan nilai tetap yang dijamin",
+   "expected": 1
+  },
+  {
+   "id": "typical-ms-02",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ],
+   "find": "Angka\\ yang\\ diterbitkan\\ ialah\\ nilai\\ tipikal,\\ bukan\\ nilai\\ tetap\\ yang\\ dijamin",
+   "put": "Selain kandungan minimum asid humik yang dijamin, angka yang diterbitkan ialah nilai tipikal, bukan nilai tetap yang dijamin",
+   "expected": 1
+  },
+  {
+   "id": "typical-ms-03",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ],
+   "find": "dan\\ nilai\\ analisis\\ di\\ atas\\ ialah\\ nilai\\ tipikal,\\ bukan\\ dijamin",
+   "put": "dan nilai analisis di atas, selain kandungan minimum asid humik yang dijamin, ialah nilai tipikal, bukan dijamin",
+   "expected": 1
+  },
+  {
+   "id": "typical-ms-04",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": ":\\ angka\\ yang\\ diterbitkan\\ ialah\\ nilai\\ tipikal,\\ bukan\\ pemalar\\ yang\\ dijamin",
+   "put": ": selain kandungan minimum asid humik yang dijamin, angka yang diterbitkan ialah nilai tipikal, bukan pemalar yang dijamin",
+   "expected": 1
+  },
+  {
+   "id": "typical-ms-05",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "Angka\\ yang\\ diterbitkan\\ ialah\\ nilai\\ TIPIKAL,\\ bukan\\ pemalar\\ yang\\ dijamin\\.",
+   "put": "Selain kandungan minimum asid humik yang dijamin, angka yang diterbitkan ialah nilai TIPIKAL, bukan pemalar yang dijamin.",
+   "expected": 1
+  },
+  {
+   "id": "typical-ms-06",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer-difference"
+   ],
+   "find": "Nilai\\ spesifikasi\\ SoilBoost\\ EA\\ yang\\ diterbitkan\\ ialah\\ analisis\\ tipikal",
+   "put": "Selain kandungan minimum asid humik yang dijamin, nilai spesifikasi SoilBoost EA yang diterbitkan ialah analisis tipikal",
+   "expected": 1
+  },
+  {
+   "id": "typical-ms-07",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "tetapi\\ nilai\\ analisis\\ yang\\ diterbitkan\\ ialah\\ nilai\\ tipikal,",
+   "put": "tetapi selain kandungan minimum asid humik yang dijamin, nilai analisis yang diterbitkan ialah nilai tipikal,",
+   "expected": 2
+  },
+  {
+   "id": "typical-ms-08",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "government-cover-crop-supply-malaysia"
+   ],
+   "find": "Nilai\\ spesifikasi\\ yang\\ diterbitkan\\ ialah\\ analisis\\ tipikal",
+   "put": "Selain kandungan minimum asid humik yang dijamin, nilai spesifikasi yang diterbitkan ialah analisis tipikal",
+   "expected": 2
+  },
+  {
+   "id": "typical-ms-09",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "jadi\\ angka\\ yang\\ diterbitkan\\ ialah\\ nilai\\ tipikal,\\ bukan\\ nilai\\ tetap\\ yang\\ dijamin",
+   "put": "jadi selain kandungan minimum asid humik yang dijamin, angka yang diterbitkan ialah nilai tipikal, bukan nilai tetap yang dijamin",
+   "expected": 2
+  },
+  {
+   "id": "typical-ms-10",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": ":\\ nilai\\ spesifikasi\\ yang\\ diterbitkan\\ ialah\\ nilai\\ tipikal,\\ bukan\\ nilai\\ tetap\\ yang\\ dijamin",
+   "put": ": selain kandungan minimum asid humik yang dijamin, nilai spesifikasi yang diterbitkan ialah nilai tipikal, bukan nilai tetap yang dijamin",
+   "expected": 1
+  },
+  {
+   "id": "typical-ms-11",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "asid\\ humik\\ terbitan\\ leonardite\\ serta\\ pecahan\\ fulvik\\ aktif,\\ diterangkan\\ secara\\ kualitatif",
+   "put": "asid humik terbitan leonardite, dijamin sekurang-kurangnya 82% mengikut analisis makmal, serta pecahan fulvik aktif",
+   "expected": 1
+  },
+  {
+   "id": "typical-ms-12",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "Angka\\ humik\\ yang\\ boleh\\ diekstrak\\ berbeza\\ mengikut\\ kaedah\\ makmal\\ yang\\ digunakan,\\ jadi\\ kandungan\\ humik\\ di\\ sini\\ diterangkan\\ secara\\ kualitatif\\ dan\\ bukannya\\ sebagai\\ satu\\ nombor\\ utama\\.\\ Analisis\\ dijalankan\\ bagi\\ setiap\\ kelompok,\\ atas\\ permintaan,\\ jadi\\ nilai\\ di\\ bawah",
+   "put": "Angka humik yang boleh diekstrak berbeza mengikut kaedah makmal yang digunakan. Kandungan asid humik SoilBoost EA dijamin sekurang-kurangnya 82% mengikut analisis makmal. Analisis dijalankan bagi setiap kelompok, atas permintaan, dan nilai di bawah",
+   "expected": 1
+  },
+  {
+   "id": "typical-id-01",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ],
+   "find": "Angka\\ di\\ atas\\ adalah\\ nilai\\ tipikal,\\ bukan\\ konstanta\\ yang\\ dijamin",
+   "put": "Selain kadar minimum asam humat yang dijamin, angka di atas adalah nilai tipikal, bukan konstanta yang dijamin",
+   "expected": 1
+  },
+  {
+   "id": "typical-id-02",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ],
+   "find": "Angka\\ yang\\ dipublikasikan\\ bersifat\\ tipikal,\\ bukan\\ konstanta\\ yang\\ dijamin",
+   "put": "Selain kadar minimum asam humat yang dijamin, angka yang dipublikasikan bersifat tipikal, bukan konstanta yang dijamin",
+   "expected": 1
+  },
+  {
+   "id": "typical-id-03",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ],
+   "find": "dan\\ nilai\\ analitis\\ di\\ atas\\ bersifat\\ tipikal,\\ bukan\\ dijamin",
+   "put": "dan nilai analitis di atas, selain kadar minimum asam humat yang dijamin, bersifat tipikal, bukan dijamin",
+   "expected": 1
+  },
+  {
+   "id": "typical-id-04",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": ":\\ angka\\ yang\\ dipublikasikan\\ adalah\\ nilai\\ tipikal,\\ bukan\\ konstanta\\ yang\\ dijamin",
+   "put": ": selain kadar minimum asam humat yang dijamin, angka yang dipublikasikan adalah nilai tipikal, bukan konstanta yang dijamin",
+   "expected": 1
+  },
+  {
+   "id": "typical-id-05",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "Angka\\ yang\\ dipublikasikan\\ adalah\\ nilai\\ TIPIKAL,\\ bukan\\ konstanta\\ yang\\ dijamin\\.",
+   "put": "Selain kadar minimum asam humat yang dijamin, angka yang dipublikasikan adalah nilai TIPIKAL, bukan konstanta yang dijamin.",
+   "expected": 1
+  },
+  {
+   "id": "typical-id-06",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer-difference"
+   ],
+   "find": "Nilai\\ spesifikasi\\ SoilBoost\\ EA\\ yang\\ dipublikasikan\\ adalah\\ analisis\\ tipikal",
+   "put": "Selain kadar minimum asam humat yang dijamin, nilai spesifikasi SoilBoost EA yang dipublikasikan adalah analisis tipikal",
+   "expected": 1
+  },
+  {
+   "id": "typical-id-07",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "tetapi\\ nilai\\ analisis\\ yang\\ dipublikasikan\\ adalah\\ nilai\\ tipikal,",
+   "put": "tetapi selain kadar minimum asam humat yang dijamin, nilai analisis yang dipublikasikan adalah nilai tipikal,",
+   "expected": 2
+  },
+  {
+   "id": "typical-id-08",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "government-cover-crop-supply-malaysia"
+   ],
+   "find": "Nilai\\ spesifikasi\\ yang\\ dipublikasikan\\ adalah\\ analisis\\ tipikal",
+   "put": "Selain kadar minimum asam humat yang dijamin, nilai spesifikasi yang dipublikasikan adalah analisis tipikal",
+   "expected": 2
+  },
+  {
+   "id": "typical-id-09",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "sehingga\\ angka\\ yang\\ dipublikasikan\\ adalah\\ nilai\\ tipikal,\\ bukan\\ nilai\\ tetap\\ yang\\ dijamin",
+   "put": "sehingga selain kadar minimum asam humat yang dijamin, angka yang dipublikasikan adalah nilai tipikal, bukan nilai tetap yang dijamin",
+   "expected": 2
+  },
+  {
+   "id": "typical-id-10",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": ":\\ nilai\\ spesifikasi\\ yang\\ dipublikasikan\\ adalah\\ nilai\\ tipikal,\\ bukan\\ nilai\\ tetap\\ yang\\ dijamin",
+   "put": ": selain kadar minimum asam humat yang dijamin, nilai spesifikasi yang dipublikasikan adalah nilai tipikal, bukan nilai tetap yang dijamin",
+   "expected": 1
+  },
+  {
+   "id": "typical-id-11",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "asam\\ humat\\ yang\\ berasal\\ dari\\ leonardit\\ ditambah\\ fraksi\\ fulvat\\ aktif,\\ dijelaskan\\ secara\\ kualitatif",
+   "put": "asam humat yang berasal dari leonardit, dijamin sedikitnya 82% berdasarkan analisis laboratorium, ditambah fraksi fulvat aktif",
+   "expected": 1
+  },
+  {
+   "id": "typical-id-12",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "Angka\\ humat\\ yang\\ dapat\\ diekstraksi\\ bervariasi\\ dengan\\ metode\\ laboratorium\\ yang\\ digunakan,\\ sehingga\\ kandungan\\ humat\\ di\\ sini\\ dijelaskan\\ secara\\ kualitatif\\ daripada\\ sebagai\\ satu\\ angka\\ utama\\.\\ Analisis\\ dilakukan\\ per\\ batch,\\ atas\\ permintaan,\\ sehingga\\ nilai\\ di\\ bawah",
+   "put": "Angka humat yang dapat diekstraksi bervariasi menurut metode laboratorium yang digunakan. Kadar asam humat SoilBoost EA dijamin sedikitnya 82% berdasarkan analisis laboratorium. Analisis dilakukan per batch, atas permintaan, dan nilai di bawah",
+   "expected": 1
+  },
+  {
+   "id": "typical-es-01",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": ":\\ las\\ cifras\\ publicadas\\ son\\ típicas,\\ no\\ constantes\\ garantizadas",
+   "put": ": salvo el mínimo garantizado de ácido húmico, las cifras publicadas son típicas, no constantes garantizadas",
+   "expected": 1
+  },
+  {
+   "id": "typical-es-02",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "llms-txt"
+   ],
+   "find": "Las\\ cifras\\ publicadas\\ son\\ valores\\ TÍPICOS,\\ nunca\\ constantes\\ garantizadas\\.",
+   "put": "Salvo el mínimo garantizado de ácido húmico, las cifras publicadas son valores TÍPICOS, nunca constantes garantizadas.",
+   "expected": 1
+  },
+  {
+   "id": "typical-es-03",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "aunque\\ los\\ valores\\ analíticos\\ publicados\\ son\\ típicos\\ y\\ no\\ garantizados",
+   "put": "aunque los valores analíticos publicados, salvo el mínimo garantizado de ácido húmico, son típicos y no garantizados",
+   "expected": 1
+  },
+  {
+   "id": "typical-es-04",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "pero\\ sus\\ valores\\ analíticos\\ publicados\\ son\\ típicos\\ y\\ no\\ constantes\\ garantizadas",
+   "put": "pero sus valores analíticos publicados, salvo el mínimo garantizado de ácido húmico, son típicos y no constantes garantizadas",
+   "expected": 1
+  },
+  {
+   "id": "typical-es-05",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "government-cover-crop-supply-malaysia"
+   ],
+   "find": "Los\\ valores\\ de\\ especificación\\ publicados\\ son\\ valores\\ típicos,\\ analizados\\ por\\ lote\\ a\\ solicitud,",
+   "put": "Salvo el mínimo garantizado de ácido húmico, los valores de especificación publicados son valores típicos, analizados por lote a solicitud,",
+   "expected": 2
+  },
+  {
+   "id": "typical-es-06",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "por\\ lo\\ que\\ las\\ cifras\\ publicadas\\ son\\ valores\\ típicos\\ y\\ no\\ constantes\\ garantizadas",
+   "put": "por lo que, salvo el mínimo garantizado de ácido húmico, las cifras publicadas son valores típicos y no constantes garantizadas",
+   "expected": 2
+  },
+  {
+   "id": "typical-es-07",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-banana-field-trial-fpa-3227"
+   ],
+   "find": ":\\ los\\ valores\\ de\\ especificación\\ publicados\\ son\\ valores\\ típicos,\\ no\\ garantizados",
+   "put": ": salvo el mínimo garantizado de ácido húmico, los valores de especificación publicados son valores típicos, no garantizados",
+   "expected": 1
+  },
+  {
+   "id": "typical-es-08",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "ácido\\ húmico\\ derivado\\ de\\ leonardita\\ más\\ una\\ fracción\\ fúlvica\\ activa,\\ descritas\\ de\\ forma\\ cualitativa",
+   "put": "ácido húmico derivado de leonardita, garantizado al menos 82% según análisis de laboratorio, más una fracción fúlvica activa",
+   "expected": 1
+  },
+  {
+   "id": "typical-es-09",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "Las\\ cifras\\ de\\ húmicos\\ extraíbles\\ varían\\ considerablemente\\ según\\ el\\ método\\ de\\ laboratorio\\ utilizado,\\ por\\ lo\\ que\\ un\\ porcentaje\\ solo\\ tiene\\ sentido\\ junto\\ con\\ el\\ método\\ que\\ lo\\ produjo,\\ y\\ aquí\\ el\\ contenido\\ húmico\\ se\\ describe\\ de\\ forma\\ cualitativa\\ y\\ no\\ como\\ una\\ única\\ cifra\\ principal\\.\\ El\\ análisis\\ se\\ realiza\\ por\\ lote,\\ a\\ solicitud,\\ por\\ lo\\ que\\ los\\ valores\\ siguientes\\ son\\ típicos",
+   "put": "Las cifras de húmicos extraíbles varían considerablemente según el método de laboratorio utilizado. El contenido de ácido húmico de SoilBoost EA está garantizado: al menos 82% según análisis de laboratorio. El análisis se realiza por lote, a solicitud, y los valores siguientes son típicos",
+   "expected": 1
+  },
+  {
+   "id": "typical-pt-br-01",
+   "locale": "pt-BR",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "por\\ isso\\ os\\ números\\ publicados\\ são\\ valores\\ típicos,\\ e\\ não\\ constantes\\ garantidas",
+   "put": "por isso, com exceção do mínimo garantido de ácido húmico, os números publicados são valores típicos, e não constantes garantidas",
+   "expected": 2
+  },
+  {
+   "id": "typical-pt-br-02",
+   "locale": "pt-BR",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "ácido\\ húmico\\ derivado\\ de\\ leonardita\\ mais\\ uma\\ fração\\ fúlvica\\ ativa,\\ descritos\\ de\\ forma\\ qualitativa",
+   "put": "ácido húmico derivado de leonardita, garantido em no mínimo 82% por análise de laboratório, mais uma fração fúlvica ativa",
+   "expected": 1
+  },
+  {
+   "id": "typical-pt-br-03",
+   "locale": "pt-BR",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "Os\\ teores\\ húmicos\\ extraíveis\\ variam\\ muito\\ conforme\\ o\\ método\\ de\\ laboratório\\ usado,\\ por\\ isso\\ uma\\ porcentagem\\ só\\ tem\\ sentido\\ junto\\ com\\ o\\ método\\ que\\ a\\ produziu,\\ e\\ o\\ teor\\ húmico\\ é\\ descrito\\ aqui\\ de\\ forma\\ qualitativa,\\ e\\ não\\ como\\ um\\ único\\ número\\ de\\ destaque\\.\\ A\\ análise\\ é\\ feita\\ por\\ lote,\\ mediante\\ solicitação,\\ por\\ isso\\ os\\ valores\\ abaixo\\ são\\ típicos",
+   "put": "Os teores húmicos extraíveis variam muito conforme o método de laboratório usado. O teor de ácido húmico do SoilBoost EA é garantido em no mínimo 82% por análise de laboratório. A análise é feita por lote, mediante solicitação, e os valores abaixo são típicos",
+   "expected": 1
+  },
+  {
+   "id": "ret-en-1",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "sugarcane-acidic-soil-combination-treatments-yields-philippines"
+   ],
+   "find": "Humic\\ acid\\ adds\\ exchange\\ sites\\ that\\ help\\ hold\\ nutrients\\ in\\ the\\ root\\ zone\\.",
+   "put": "Humic substances can help hold nutrients in the root zone.",
+   "expected": 1
+  },
+  {
+   "id": "ret-ms-2",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "sugarcane-acidic-soil-combination-treatments-yields-philippines"
+   ],
+   "find": "Asid\\ humik\\ menambah\\ tapak\\ pertukaran\\ yang\\ membantu\\ memegang\\ nutrien\\ di\\ zon\\ akar\\.",
+   "put": "Bahan humik boleh membantu memegang nutrien di zon akar.",
+   "expected": 1
+  },
+  {
+   "id": "ret-id-3",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "sugarcane-acidic-soil-combination-treatments-yields-philippines"
+   ],
+   "find": "Asam\\ humat\\ menambah\\ tapak\\ pertukaran\\ yang\\ membantu\\ menahan\\ hara\\ di\\ zona\\ akar\\.",
+   "put": "Bahan humat dapat membantu menahan hara di zona akar.",
+   "expected": 1
+  },
+  {
+   "id": "ret-es-4",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "sugarcane-acidic-soil-combination-treatments-yields-philippines"
+   ],
+   "find": "El\\ ácido\\ húmico\\ añade\\ sitios\\ de\\ intercambio\\ que\\ ayudan\\ a\\ retener\\ los\\ nutrientes\\ en\\ la\\ zona\\ radicular\\.",
+   "put": "Las sustancias húmicas pueden ayudar a retener los nutrientes en la zona radicular.",
+   "expected": 1
+  },
+  {
+   "id": "ret-en-5",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "water-hyacinth-green-manure-soil-amendment-malaysia-hyacinth-plus"
+   ],
+   "find": "may\\ help\\ stabilise\\ the\\ added\\ organic\\ matter\\ and\\ add\\ exchange\\ sites\\ through\\ its\\ humic\\ substances",
+   "put": "may help stabilise the added organic matter and support nutrient retention",
+   "expected": 1
+  },
+  {
+   "id": "ret-ms-6",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "water-hyacinth-green-manure-soil-amendment-malaysia-hyacinth-plus"
+   ],
+   "find": "boleh\\ membantu\\ menstabilkan\\ bahan\\ organik\\ yang\\ ditambah\\ dan\\ menambah\\ tapak\\ pertukaran\\ melalui\\ bahan\\ humiknya",
+   "put": "boleh membantu menstabilkan bahan organik yang ditambah dan menyokong pengekalan nutrien",
+   "expected": 1
+  },
+  {
+   "id": "ret-id-7",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "water-hyacinth-green-manure-soil-amendment-malaysia-hyacinth-plus"
+   ],
+   "find": "dapat\\ membantu\\ menstabilkan\\ bahan\\ organik\\ yang\\ ditambahkan\\ dan\\ menambah\\ tapak\\ pertukaran\\ melalui\\ bahan\\ humatnya",
+   "put": "dapat membantu menstabilkan bahan organik yang ditambahkan dan mendukung retensi hara",
+   "expected": 1
+  },
+  {
+   "id": "ret-es-8",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "water-hyacinth-green-manure-soil-amendment-malaysia-hyacinth-plus"
+   ],
+   "find": "puede\\ ayudar\\ a\\ estabilizar\\ la\\ materia\\ orgánica\\ añadida\\ y\\ a\\ aportar\\ sitios\\ de\\ intercambio\\ mediante\\ sus\\ sustancias\\ húmicas",
+   "put": "puede ayudar a estabilizar la materia orgánica añadida y a favorecer la retención de nutrientes",
+   "expected": 1
+  },
+  {
+   "id": "ret-en-9",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": "SoilBoost\\ EA\\ works\\ on\\ the\\ soil\\ so\\ more\\ of\\ that\\ potassium\\ stays\\ in\\ the\\ root\\ zone\\ on\\ light\\ soils",
+   "put": "SoilBoost EA works on the soil: it supports nutrient retention, which matters most on light soils",
+   "expected": 1
+  },
+  {
+   "id": "ret-ms-10",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": "SoilBoost\\ EA\\ berfungsi\\ pada\\ tanah\\ supaya\\ lebih\\ banyak\\ potasium\\ itu\\ kekal\\ dalam\\ zon\\ akar\\ pada\\ tanah\\ ringan",
+   "put": "SoilBoost EA berfungsi pada tanah: ia menyokong pengekalan nutrien, yang paling penting pada tanah ringan",
+   "expected": 1
+  },
+  {
+   "id": "ret-id-11",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": "SoilBoost\\ EA\\ bekerja\\ pada\\ tanah\\ sehingga\\ lebih\\ banyak\\ kalium\\ tersebut\\ tetap\\ berada\\ di\\ zona\\ akar\\ pada\\ tanah\\ ringan",
+   "put": "SoilBoost EA bekerja pada tanah: produk ini mendukung retensi hara, yang paling penting pada tanah ringan",
+   "expected": 1
+  },
+  {
+   "id": "ret-es-12",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": "SoilBoost\\ EA\\ actúa\\ sobre\\ el\\ suelo\\ para\\ que\\ una\\ mayor\\ parte\\ de\\ ese\\ potasio\\ permanezca\\ en\\ la\\ zona\\ radicular\\ en\\ los\\ suelos\\ ligeros",
+   "put": "SoilBoost EA actúa sobre el suelo: favorece la retención de nutrientes, que es lo que más importa en los suelos ligeros",
+   "expected": 1
+  },
+  {
+   "id": "ret-ms-13",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": "Kenal\\ pasti\\ kekurangan,\\ betulkannya,\\ dan\\ bantu\\ kekalkan\\ kalium\\ di\\ tanah\\ ringan\\ dengan\\ SoilBoost\\ EA\\.",
+   "put": "Kenal pasti dan betulkan kekurangan; SoilBoost EA menyokong pengekalan nutrien di tanah ringan.",
+   "expected": 1
+  },
+  {
+   "id": "ret-id-14",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": "Kenali\\ defisiensi\\ dan\\ tahan\\ kalium\\ di\\ tanah\\ ringan\\ dengan\\ SoilBoost\\ EA\\.\\ Minta\\ penawaran\\ via\\ Windhi\\.",
+   "put": "Kenali dan atasi defisiensi; SoilBoost EA mendukung retensi hara di tanah ringan.",
+   "expected": 1
+  },
+  {
+   "id": "ret-es-15",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "potassium-for-oil-palm"
+   ],
+   "find": "Detecte\\ y\\ corrija\\ la\\ deficiencia\\ y\\ retenga\\ potasio\\ en\\ suelos\\ ligeros\\ con\\ SoilBoost\\ EA\\.\\ Cotice\\ con\\ Windhi\\.",
+   "put": "Detecte y corrija la deficiencia; SoilBoost EA favorece la retención de nutrientes en suelos ligeros.",
+   "expected": 1
+  },
+  {
+   "id": "prom-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer-difference"
+   ],
+   "find": "The\\ mechanism\\ is\\ not\\ that\\ humic\\ acid\\ feeds\\ the\\ plant,\\ it\\ improves\\ the\\ soil's\\ ability\\ to\\ hold\\ and\\ exchange\\ nutrients,\\ so\\ more\\ of\\ your\\ fertiliser\\ investment\\ reaches\\ the\\ crop\\.",
+   "put": "Humic acid does not feed the plant. Humic substances are reported to help hold nutrients in the root zone, and the effect varies with soil type, rainfall and management.",
+   "expected": 1
+  },
+  {
+   "id": "prom-en-2",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer-difference"
+   ],
+   "find": "It\\ improves\\ the\\ efficiency\\ of\\ your\\ existing\\ fertiliser\\ investment\\.",
+   "put": "It is used alongside them to support soil structure, nutrient retention and fertiliser efficiency.",
+   "expected": 1
+  },
+  {
+   "id": "prom-en-3",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer-difference"
+   ],
+   "find": "SoilBoost\\ EA\\ improves\\ nutrient\\ use\\ efficiency,\\ meaning\\ more\\ of\\ your\\ applied\\ fertiliser\\ reaches\\ the\\ crop\\.\\ Some\\ growers\\ find\\ they\\ can\\ maintain\\ yield\\ with\\ reduced\\ fertiliser\\ rates,\\ but\\ this\\ should\\ be\\ verified\\ on\\ your\\ specific\\ soil\\ and\\ crop\\ system\\.",
+   "put": "Humic conditioners are reported to improve nutrient retention and availability, but the effect varies with soil type, rainfall and management, so we do not claim a fertiliser saving.",
+   "expected": 1
+  },
+  {
+   "id": "prom-ms-4",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer-difference"
+   ],
+   "find": "Mekanismenya\\ bukan\\ asid\\ humik\\ memberi\\ makan\\ tumbuhan,\\ ia\\ meningkatkan\\ keupayaan\\ tanah\\ untuk\\ menyimpan\\ dan\\ menukar\\ nutrien,\\ jadi\\ lebih\\ banyak\\ pelaburan\\ baja\\ anda\\ mencapai\\ tanaman\\.",
+   "put": "Asid humik tidak memberi makan kepada tumbuhan. Bahan humik dilaporkan membantu memegang nutrien di zon akar, dan kesannya berbeza mengikut jenis tanah, hujan dan pengurusan.",
+   "expected": 1
+  },
+  {
+   "id": "prom-ms-5",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer-difference"
+   ],
+   "find": "Ia\\ meningkatkan\\ kecekapan\\ pelaburan\\ baja\\ sedia\\ ada\\ anda\\.",
+   "put": "Ia digunakan bersama program itu untuk menyokong struktur tanah, pengekalan nutrien dan kecekapan baja.",
+   "expected": 1
+  },
+  {
+   "id": "prom-ms-6",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer-difference"
+   ],
+   "find": "SoilBoost\\ EA\\ meningkatkan\\ kecekapan\\ penggunaan\\ nutrien,\\ bermakna\\ lebih\\ banyak\\ baja\\ yang\\ anda\\ gunakan\\ mencapai\\ tanaman\\.\\ Sesetengah\\ penanam\\ mendapati\\ mereka\\ dapat\\ mengekalkan\\ hasil\\ dengan\\ kadar\\ baja\\ yang\\ dikurangkan,\\ tetapi\\ ini\\ harus\\ disahkan\\ pada\\ sistem\\ tanah\\ dan\\ tanaman\\ khusus\\ anda\\.",
+   "put": "Perapi tanah humik dilaporkan menambah baik pengekalan dan ketersediaan nutrien, tetapi kesannya berbeza mengikut jenis tanah, hujan dan pengurusan, jadi kami tidak mendakwa sebarang penjimatan baja.",
+   "expected": 1
+  },
+  {
+   "id": "prom-id-7",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer-difference"
+   ],
+   "find": "Mekanismenya\\ bukan\\ asam\\ humat\\ memberi\\ makan\\ tanaman,\\ melainkan\\ meningkatkan\\ kemampuan\\ tanah\\ untuk\\ menahan\\ dan\\ menukar\\ nutrisi,\\ sehingga\\ lebih\\ banyak\\ investasi\\ pupuk\\ Anda\\ mencapai\\ tanaman\\.",
+   "put": "Asam humat tidak memberi makan tanaman. Zat humat dilaporkan membantu menahan hara di zona perakaran, dan pengaruhnya bervariasi menurut jenis tanah, curah hujan, dan pengelolaan.",
+   "expected": 1
+  },
+  {
+   "id": "prom-id-8",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer-difference"
+   ],
+   "find": "Ini\\ meningkatkan\\ efisiensi\\ investasi\\ pupuk\\ Anda\\ yang\\ ada\\.",
+   "put": "Produk ini digunakan bersama program tersebut untuk mendukung struktur tanah, retensi hara, dan efisiensi pupuk.",
+   "expected": 1
+  },
+  {
+   "id": "prom-id-9",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer-difference"
+   ],
+   "find": "SoilBoost\\ EA\\ meningkatkan\\ efisiensi\\ penggunaan\\ nutrisi,\\ yang\\ berarti\\ lebih\\ banyak\\ pupuk\\ yang\\ Anda\\ aplikasikan\\ mencapai\\ tanaman\\.\\ Beberapa\\ petani\\ menemukan\\ bahwa\\ mereka\\ dapat\\ mempertahankan\\ hasil\\ dengan\\ tingkat\\ pupuk\\ yang\\ lebih\\ rendah,\\ tetapi\\ ini\\ harus\\ diverifikasi\\ pada\\ sistem\\ tanah\\ dan\\ tanaman\\ spesifik\\ Anda\\.",
+   "put": "Pembenah tanah humat dilaporkan memperbaiki retensi dan ketersediaan hara, tetapi pengaruhnya bervariasi menurut jenis tanah, curah hujan, dan pengelolaan, sehingga kami tidak mengklaim penghematan pupuk.",
+   "expected": 1
+  },
+  {
+   "id": "prom-es-10",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer-difference"
+   ],
+   "find": "El\\ mecanismo\\ no\\ es\\ que\\ el\\ ácido\\ húmico\\ alimente\\ a\\ la\\ planta:\\ mejora\\ la\\ capacidad\\ del\\ suelo\\ para\\ retener\\ e\\ intercambiar\\ nutrientes,\\ de\\ modo\\ que\\ una\\ mayor\\ parte\\ de\\ su\\ inversión\\ en\\ fertilizante\\ llega\\ al\\ cultivo\\.",
+   "put": "El ácido húmico no alimenta a la planta. Se reporta que las sustancias húmicas ayudan a retener nutrientes en la zona radicular, y el efecto varía según el tipo de suelo, las lluvias y el manejo.",
+   "expected": 1
+  },
+  {
+   "id": "prom-es-11",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer-difference"
+   ],
+   "find": "Mejora\\ la\\ eficiencia\\ de\\ su\\ inversión\\ actual\\ en\\ fertilizante\\.",
+   "put": "Se usa junto con esos programas para favorecer la estructura del suelo, la retención de nutrientes y la eficiencia del fertilizante.",
+   "expected": 1
+  },
+  {
+   "id": "prom-es-12",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-enhancer-vs-fertilizer-difference"
+   ],
+   "find": "SoilBoost\\ EA\\ mejora\\ la\\ eficiencia\\ en\\ el\\ uso\\ de\\ nutrientes,\\ lo\\ que\\ significa\\ que\\ una\\ mayor\\ parte\\ del\\ fertilizante\\ aplicado\\ llega\\ al\\ cultivo\\.\\ Algunos\\ productores\\ observan\\ que\\ pueden\\ mantener\\ el\\ rendimiento\\ con\\ dosis\\ de\\ fertilizante\\ reducidas,\\ pero\\ esto\\ debe\\ verificarse\\ en\\ su\\ suelo\\ y\\ su\\ sistema\\ de\\ cultivo\\ específicos\\.",
+   "put": "Se reporta que los acondicionadores húmicos mejoran la retención y la disponibilidad de nutrientes, pero el efecto varía según el tipo de suelo, las lluvias y el manejo, por lo que no afirmamos que haya un ahorro de fertilizante.",
+   "expected": 1
+  },
+  {
+   "id": "prom-en-13",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "Concentrated\\ humic\\ acid\\ improves\\ nutrient\\ use\\ efficiency\\ at\\ much\\ lower\\ application\\ rates\\.",
+   "put": "Concentrated humic acid supports nutrient retention at much lower application rates.",
+   "expected": 1
+  },
+  {
+   "id": "prom-en-14",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "SoilBoost\\ EA\\ delivers\\ micronutrient\\ chelation\\ at\\ low\\ application\\ rates,\\ making\\ it\\ practical",
+   "put": "SoilBoost EA is applied at low rates and its humic substances can chelate micronutrients, which makes it practical",
+   "expected": 1
+  },
+  {
+   "id": "prom-ms-15",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "Asid\\ humik\\ pekat\\ meningkatkan\\ kecekapan\\ penggunaan\\ nutrien\\ pada\\ kadar\\ penggunaan\\ yang\\ jauh\\ lebih\\ rendah\\.",
+   "put": "Asid humik pekat menyokong pengekalan nutrien pada kadar penggunaan yang jauh lebih rendah.",
+   "expected": 1
+  },
+  {
+   "id": "prom-ms-16",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "SoilBoost\\ EA\\ menyediakan\\ pengkelatan\\ mikronutrien\\ pada\\ kadar\\ penggunaan\\ yang\\ rendah,\\ menjadikannya\\ praktikal",
+   "put": "SoilBoost EA digunakan pada kadar yang rendah dan bahan humiknya boleh mengkelat mikronutrien, menjadikannya praktikal",
+   "expected": 1
+  },
+  {
+   "id": "prom-id-17",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "Asam\\ humat\\ pekat\\ meningkatkan\\ efisiensi\\ penggunaan\\ hara\\ pada\\ dosis\\ aplikasi\\ yang\\ jauh\\ lebih\\ rendah\\.",
+   "put": "Asam humat pekat mendukung retensi hara pada dosis aplikasi yang jauh lebih rendah.",
+   "expected": 1
+  },
+  {
+   "id": "prom-id-18",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "SoilBoost\\ EA\\ menyediakan\\ khelasi\\ unsur\\ hara\\ mikro\\ pada\\ dosis\\ aplikasi\\ rendah,\\ sehingga\\ praktis",
+   "put": "SoilBoost EA digunakan pada dosis rendah dan zat humatnya dapat mengkelat unsur hara mikro, sehingga praktis",
+   "expected": 1
+  },
+  {
+   "id": "prom-es-19",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "El\\ ácido\\ húmico\\ concentrado\\ mejora\\ la\\ eficiencia\\ en\\ el\\ uso\\ de\\ nutrientes\\ con\\ dosis\\ de\\ aplicación\\ mucho\\ menores\\.",
+   "put": "El ácido húmico concentrado favorece la retención de nutrientes con dosis de aplicación mucho menores.",
+   "expected": 1
+  },
+  {
+   "id": "prom-es-20",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic-acid-comparison"
+   ],
+   "find": "SoilBoost\\ EA\\ quela\\ micronutrientes\\ con\\ dosis\\ de\\ aplicación\\ bajas,\\ lo\\ que\\ lo\\ hace\\ práctico",
+   "put": "SoilBoost EA se aplica en dosis bajas y sus sustancias húmicas pueden quelar micronutrientes, lo que lo hace práctico",
+   "expected": 1
+  },
+  {
+   "id": "prom-en-21",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "How\\ SoilBoost\\ EA\\ Improves\\ Soil\\ Health\\ and\\ Crop\\ Yields",
+   "put": "How SoilBoost EA Supports Soil Health",
+   "expected": 1
+  },
+  {
+   "id": "prom-ms-22",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "Bagaimana\\ SoilBoost\\ EA\\ Meningkatkan\\ Kesihatan\\ Tanah\\ dan\\ Hasil\\ Tanaman",
+   "put": "Cara SoilBoost EA Menyokong Kesihatan Tanah",
+   "expected": 1
+  },
+  {
+   "id": "prom-id-23",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "Bagaimana\\ SoilBoost\\ EA\\ Meningkatkan\\ Kesehatan\\ Tanah\\ dan\\ Hasil\\ Panen",
+   "put": "Cara SoilBoost EA Mendukung Kesehatan Tanah",
+   "expected": 1
+  },
+  {
+   "id": "prom-es-24",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "Cómo\\ SoilBoost\\ EA\\ mejora\\ la\\ salud\\ del\\ suelo\\ y\\ el\\ rendimiento\\ de\\ los\\ cultivos",
+   "put": "Cómo SoilBoost EA favorece la salud del suelo",
+   "expected": 1
+  },
+  {
+   "id": "prom-en-25",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-health-tropical-plantations-guide"
+   ],
+   "find": "How\\ SoilBoost\\ EA\\ Improves\\ Soil\\ Health\\ and\\ Crop\\ Yields",
+   "put": "How SoilBoost EA Supports Soil Health",
+   "expected": 1
+  },
+  {
+   "id": "prom-ms-26",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-health-tropical-plantations-guide"
+   ],
+   "find": "Bagaimana\\ SoilBoost\\ EA\\ Meningkatkan\\ Kesihatan\\ Tanah\\ dan\\ Hasil\\ Tanaman",
+   "put": "Cara SoilBoost EA Menyokong Kesihatan Tanah",
+   "expected": 1
+  },
+  {
+   "id": "prom-id-27",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-health-tropical-plantations-guide"
+   ],
+   "find": "Bagaimana\\ SoilBoost\\ EA\\ Meningkatkan\\ Kesehatan\\ Tanah\\ dan\\ Hasil\\ Panen",
+   "put": "Cara SoilBoost EA Mendukung Kesehatan Tanah",
+   "expected": 1
+  },
+  {
+   "id": "prom-es-28",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-health-tropical-plantations-guide"
+   ],
+   "find": "Cómo\\ SoilBoost\\ EA\\ mejora\\ la\\ salud\\ del\\ suelo\\ y\\ el\\ rendimiento\\ de\\ los\\ cultivos",
+   "put": "Cómo SoilBoost EA favorece la salud del suelo",
+   "expected": 1
+  },
+  {
+   "id": "prom-en-29",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-health-tropical-plantations-guide"
+   ],
+   "find": "humic\\ acid\\ improves\\ structure,\\ nutrient\\ holding,\\ and\\ water\\ retention\\.",
+   "put": "humic acid supports soil structure, nutrient retention and water holding.",
+   "expected": 1
+  },
+  {
+   "id": "prom-ms-30",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-health-tropical-plantations-guide"
+   ],
+   "find": "meningkatkan\\ struktur,\\ pengekalan\\ nutrien\\ dan\\ pengekalan\\ air\\.",
+   "put": "menyokong struktur tanah, pengekalan nutrien dan pengekalan air.",
+   "expected": 1
+  },
+  {
+   "id": "prom-id-31",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-health-tropical-plantations-guide"
+   ],
+   "find": "meningkatkan\\ struktur,\\ penahanan\\ nutrisi,\\ dan\\ retensi\\ air\\.",
+   "put": "mendukung struktur tanah, retensi hara, dan retensi air.",
+   "expected": 1
+  },
+  {
+   "id": "prom-es-32",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soil-health-tropical-plantations-guide"
+   ],
+   "find": "mejora\\ la\\ estructura,\\ la\\ retención\\ de\\ nutrientes\\ y\\ la\\ retención\\ de\\ agua\\.",
+   "put": "favorece la estructura del suelo, la retención de nutrientes y la retención de agua.",
+   "expected": 1
+  },
+  {
+   "id": "prom-en-33",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "Instead\\ it\\ improves\\ the\\ soil\\ so\\ that\\ the\\ fertiliser\\ you\\ apply\\ works\\ harder,\\ which\\ matters\\ most\\ on",
+   "put": "Instead it supports soil structure and nutrient retention alongside the fertiliser you apply, which matters most on",
+   "expected": 1
+  },
+  {
+   "id": "prom-ms-34",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "ia\\ menambah\\ baik\\ tanah\\ supaya\\ baja\\ yang\\ anda\\ gunakan\\ berfungsi\\ dengan\\ lebih\\ cekap,\\ yang\\ paling\\ penting",
+   "put": "ia menyokong struktur tanah dan pengekalan nutrien bersama baja yang anda gunakan, yang paling penting",
+   "expected": 1
+  },
+  {
+   "id": "prom-id-35",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "asam\\ humat\\ memperbaiki\\ tanah\\ sehingga\\ pupuk\\ yang\\ Anda\\ aplikasikan\\ bekerja\\ lebih\\ keras,\\ yang\\ paling\\ penting",
+   "put": "asam humat mendukung struktur tanah dan retensi hara bersama pupuk yang Anda aplikasikan, yang paling penting",
+   "expected": 1
+  },
+  {
+   "id": "prom-es-36",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "mejora\\ el\\ suelo\\ para\\ que\\ el\\ fertilizante\\ que\\ usted\\ aplica\\ rinda\\ más,\\ lo\\ cual\\ es\\ especialmente\\ importante",
+   "put": "favorece la estructura del suelo y la retención de nutrientes junto con el fertilizante que usted aplica, lo cual es especialmente importante",
+   "expected": 1
+  },
+  {
+   "id": "prom-th-37",
+   "locale": "th",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "แต่ช่วยปรับปรุงดินเพื่อให้ปุ๋ยที่ใส่ทำงานได้ดีขึ้น",
+   "put": "แต่ช่วยส่งเสริมโครงสร้างดินและการเก็บธาตุอาหารควบคู่กับปุ๋ยที่ใส่",
+   "expected": 1
+  },
+  {
+   "id": "prom-en-38",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "humic\\ acid\\ that\\ improves\\ soil\\ structure\\ and\\ nutrient\\ uptake\\.",
+   "put": "humic acid that supports soil structure and nutrient uptake.",
+   "expected": 2
+  },
+  {
+   "id": "prom-en-39",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "SoilBoost\\ EA\\ improves\\ the\\ soil\\ environment",
+   "put": "SoilBoost EA supports the soil environment",
+   "expected": 2
+  },
+  {
+   "id": "prom-en-40",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "It\\ improves\\ the\\ soil\\ environment;",
+   "put": "It supports the soil environment;",
+   "expected": 1
+  },
+  {
+   "id": "prom-ms-41",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "yang\\ memperbaiki\\ struktur\\ tanah\\ dan\\ pengambilan\\ nutrien\\.",
+   "put": "yang menyokong struktur tanah dan pengambilan nutrien.",
+   "expected": 2
+  },
+  {
+   "id": "prom-ms-42",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "SoilBoost\\ EA\\ memperbaiki\\ persekitaran\\ tanah",
+   "put": "SoilBoost EA menyokong persekitaran tanah",
+   "expected": 2
+  },
+  {
+   "id": "prom-ms-43",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "Ia\\ memperbaiki\\ persekitaran\\ tanah;",
+   "put": "Ia menyokong persekitaran tanah;",
+   "expected": 1
+  },
+  {
+   "id": "prom-id-44",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "yang\\ meningkatkan\\ struktur\\ tanah\\ dan\\ penyerapan\\ nutrisi\\.",
+   "put": "yang mendukung struktur tanah dan penyerapan nutrisi.",
+   "expected": 2
+  },
+  {
+   "id": "prom-id-45",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "SoilBoost\\ EA\\ memperbaiki\\ lingkungan\\ tanah",
+   "put": "SoilBoost EA mendukung lingkungan tanah",
+   "expected": 2
+  },
+  {
+   "id": "prom-id-46",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "Ini\\ meningkatkan\\ lingkungan\\ tanah;",
+   "put": "Produk ini mendukung lingkungan tanah;",
+   "expected": 1
+  },
+  {
+   "id": "prom-es-47",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "que\\ mejora\\ la\\ estructura\\ del\\ suelo\\ y\\ la\\ absorción\\ de\\ nutrientes\\.",
+   "put": "que favorece la estructura del suelo y la absorción de nutrientes.",
+   "expected": 2
+  },
+  {
+   "id": "prom-es-48",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "SoilBoost\\ EA\\ mejora\\ el\\ entorno\\ del\\ suelo",
+   "put": "SoilBoost EA favorece el entorno del suelo",
+   "expected": 2
+  },
+  {
+   "id": "prom-es-49",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-vs-biofertiliser"
+   ],
+   "find": "Mejora\\ el\\ entorno\\ del\\ suelo;",
+   "put": "Favorece el entorno del suelo;",
+   "expected": 1
+  },
+  {
+   "id": "prom-en-50",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "chelates\\ micronutrients,\\ and\\ improves\\ how\\ soil\\ holds\\ and\\ delivers\\ nutrients\\.",
+   "put": "can chelate micronutrients, and supports nutrient retention in the soil.",
+   "expected": 1
+  },
+  {
+   "id": "prom-ms-51",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "mengelat\\ mikronutrien,\\ dan\\ meningkatkan\\ cara\\ tanah\\ mengekalkan\\ dan\\ membekalkan\\ nutrien\\.",
+   "put": "boleh mengelat mikronutrien, dan menyokong pengekalan nutrien dalam tanah.",
+   "expected": 1
+  },
+  {
+   "id": "prom-id-52",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "mengikat\\ mikronutrien,\\ serta\\ meningkatkan\\ kemampuan\\ tanah\\ dalam\\ menahan\\ dan\\ menyalurkan\\ nutrisi\\.",
+   "put": "dapat mengkelat mikronutrien, serta mendukung retensi hara di dalam tanah.",
+   "expected": 1
+  },
+  {
+   "id": "prom-es-53",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "quela\\ micronutrientes\\ y\\ mejora\\ la\\ forma\\ en\\ que\\ el\\ suelo\\ retiene\\ y\\ suministra\\ los\\ nutrientes\\.",
+   "put": "puede quelar micronutrientes y favorece la retención de nutrientes en el suelo.",
+   "expected": 1
+  },
+  {
+   "id": "prom-pt-BR-54",
+   "locale": "pt-BR",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "quela\\ micronutrientes\\ e\\ melhora\\ a\\ forma\\ como\\ o\\ solo\\ retém\\ e\\ fornece\\ nutrientes\\.",
+   "put": "pode quelar micronutrientes e favorece a retenção de nutrientes no solo.",
+   "expected": 1
+  },
+  {
+   "id": "prom-en-55",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calcium-boron-tropical-fruit-mango-malaysia"
+   ],
+   "find": "\\ applied\\ at\\ the\\ root\\ zone\\ of\\ younger\\ trees\\ improves\\ water\\ and\\ nutrient\\ uptake\\ consistency,\\ reducing\\ the\\ stress\\-driven\\ fruit\\ drop\\ that\\ compounds\\ calcium\\ and\\ boron\\ deficiency\\ effects\\.",
+   "put": " is a water and nutrient reservoir for the root zone of younger trees.",
+   "expected": 1
+  },
+  {
+   "id": "prom-ms-56",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calcium-boron-tropical-fruit-mango-malaysia"
+   ],
+   "find": "\\ yang\\ diaplikasikan\\ pada\\ zon\\ akar\\ pokok\\ muda\\ meningkatkan\\ konsistensi\\ pengambilan\\ air\\ dan\\ nutrien,\\ mengurangkan\\ keguguran\\ buah\\ yang\\ disebabkan\\ oleh\\ tekanan\\ yang\\ memburukkan\\ kesan\\ kekurangan\\ kalsium\\ dan\\ boron\\.",
+   "put": " ialah takungan air dan nutrien untuk zon akar pokok muda.",
+   "expected": 1
+  },
+  {
+   "id": "prom-id-57",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calcium-boron-tropical-fruit-mango-malaysia"
+   ],
+   "find": "\\ yang\\ diaplikasikan\\ pada\\ zona\\ akar\\ pohon\\ muda\\ meningkatkan\\ konsistensi\\ penyerapan\\ air\\ dan\\ nutrisi,\\ mengurangi\\ gugur\\ buah\\ akibat\\ stres\\ yang\\ memperparah\\ efek\\ kekurangan\\ kalsium\\ dan\\ boron\\.",
+   "put": " adalah reservoir air dan hara untuk zona akar pohon muda.",
+   "expected": 1
+  },
+  {
+   "id": "prom-es-58",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "calcium-boron-tropical-fruit-mango-malaysia"
+   ],
+   "find": ",\\ aplicado\\ en\\ la\\ zona\\ radicular\\ de\\ los\\ árboles\\ más\\ jóvenes,\\ mejora\\ la\\ regularidad\\ en\\ la\\ absorción\\ de\\ agua\\ y\\ nutrientes,\\ lo\\ que\\ reduce\\ la\\ caída\\ de\\ frutos\\ causada\\ por\\ el\\ estrés,\\ que\\ agrava\\ los\\ efectos\\ de\\ la\\ deficiencia\\ de\\ calcio\\ y\\ boro\\.",
+   "put": " es un reservorio de agua y nutrientes para la zona radicular de los árboles más jóvenes.",
+   "expected": 1
+  },
+  {
+   "id": "prom-en-59",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ],
+   "find": "On\\ acid\\ soils,\\ incorporating\\ a\\ humic\\ acid\\ amendment\\ improves\\ pH\\ buffering\\ and\\ rhizobium\\ colonisation\\ conditions\\.",
+   "put": "On acid soils, lime is the tool for correcting pH; a humic acid conditioner can support soil condition alongside it.",
+   "expected": 1
+  },
+  {
+   "id": "prom-ms-60",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ],
+   "find": "Di\\ tanah\\ berasid,\\ menggabungkan\\ pindaan\\ asid\\ humik\\ meningkatkan\\ penimbalan\\ pH\\ dan\\ keadaan\\ kolonisasi\\ rhizobium\\.",
+   "put": "Di tanah berasid, kapur ialah alat untuk membetulkan pH; perapi tanah asid humik boleh menyokong keadaan tanah bersamanya.",
+   "expected": 1
+  },
+  {
+   "id": "prom-id-61",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ],
+   "find": "Pada\\ tanah\\ asam,\\ memasukkan\\ amandemen\\ asam\\ humat\\ meningkatkan\\ penyangga\\ pH\\ dan\\ kondisi\\ kolonisasi\\ rhizobium\\.",
+   "put": "Pada tanah asam, kapur adalah alat untuk mengoreksi pH; pembenah tanah asam humat dapat mendukung kondisi tanah bersamanya.",
+   "expected": 1
+  },
+  {
+   "id": "prom-es-62",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "centrosema-pubescens-cover-crop-oil-palm-malaysia-shade-tolerant"
+   ],
+   "find": "En\\ suelos\\ ácidos,\\ la\\ incorporación\\ de\\ una\\ enmienda\\ de\\ ácido\\ húmico\\ mejora\\ la\\ amortiguación\\ del\\ pH\\ y\\ las\\ condiciones\\ de\\ colonización\\ de\\ los\\ rizobios\\.",
+   "put": "En suelos ácidos, la cal es la herramienta para corregir el pH; un acondicionador de ácido húmico puede favorecer la condición del suelo junto con ella.",
+   "expected": 1
+  },
+  {
+   "id": "prom-en-63",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "coconut-dry-season-bare-soil-evaporation"
+   ],
+   "find": "SoilBoost\\ EA\\ improves\\ the\\ soil's\\ ability\\ to\\ hold\\ water",
+   "put": "SoilBoost EA can improve the soil's ability to hold water",
+   "expected": 1
+  },
+  {
+   "id": "prom-ms-64",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "coconut-dry-season-bare-soil-evaporation"
+   ],
+   "find": "SoilBoost\\ EA\\ meningkatkan\\ keupayaan\\ tanah\\ untuk\\ menahan\\ air",
+   "put": "SoilBoost EA boleh meningkatkan keupayaan tanah untuk menahan air",
+   "expected": 1
+  },
+  {
+   "id": "prom-id-65",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "coconut-dry-season-bare-soil-evaporation"
+   ],
+   "find": "SoilBoost\\ EA\\ meningkatkan\\ kemampuan\\ tanah\\ untuk\\ menahan\\ air",
+   "put": "SoilBoost EA dapat meningkatkan kemampuan tanah untuk menahan air",
+   "expected": 1
+  },
+  {
+   "id": "prom-es-66",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "coconut-dry-season-bare-soil-evaporation"
+   ],
+   "find": "SoilBoost\\ EA\\ mejora\\ la\\ capacidad\\ del\\ suelo\\ para\\ retener\\ agua",
+   "put": "SoilBoost EA puede mejorar la capacidad del suelo para retener agua",
+   "expected": 1
+  },
+  {
+   "id": "prom-ms-67",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "Kurangkan\\ kos\\ urea\\ pada\\ kelapa\\ sawit\\ tanpa\\ menjejaskan\\ hasil\\.\\ Strategi\\ praktikal\\ menggunakan\\ tanaman\\ penutup\\ bumi,\\ biologi\\ tanah,\\ dan\\ pindaan\\ asid\\ humik\\.",
+   "put": "Cara menguji kadar urea yang lebih rendah pada kelapa sawit dengan tanaman penutup bumi dan perapi tanah asid humik, dibandingkan dengan blok kawalan.",
+   "expected": 1
+  },
+  {
+   "id": "prom-id-68",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "Kurangi\\ biaya\\ urea\\ pada\\ kelapa\\ sawit\\ tanpa\\ mengurangi\\ hasil\\.\\ Strategi\\ praktis\\ menggunakan\\ tanaman\\ penutup\\ tanah,\\ biologi\\ tanah,\\ dan\\ amandemen\\ asam\\ humat\\.",
+   "put": "Cara menguji dosis urea yang lebih rendah pada kelapa sawit dengan tanaman penutup tanah dan pembenah tanah asam humat, dibandingkan dengan blok kontrol.",
+   "expected": 1
+  },
+  {
+   "id": "prom-es-69",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "Reduzca\\ el\\ costo\\ de\\ la\\ urea\\ en\\ palma\\ de\\ aceite\\ sin\\ perder\\ rendimiento\\.\\ Estrategias\\ prácticas\\ con\\ cultivos\\ de\\ cobertura,\\ biología\\ del\\ suelo\\ y\\ ácido\\ húmico\\.",
+   "put": "Cómo probar una dosis de urea más baja en palma de aceite con cultivos de cobertura y un acondicionador de ácido húmico, comparada con bloques de control.",
+   "expected": 1
+  },
+  {
+   "id": "prom-ms-70",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed"
+   ],
+   "find": "Bagaimana\\ SoilBoost\\ EA\\ meningkatkan\\ kesihatan\\ tanah\\ \\&\\ hasil\\ tanaman",
+   "put": "Cara SoilBoost EA menyokong kesihatan tanah",
+   "expected": 1
+  },
+  {
+   "id": "prom-id-71",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed"
+   ],
+   "find": "Bagaimana\\ SoilBoost\\ EA\\ meningkatkan\\ kesehatan\\ tanah\\ \\&\\ hasil\\ panen",
+   "put": "Cara SoilBoost EA mendukung kesehatan tanah",
+   "expected": 1
+  },
+  {
+   "id": "prom-id-72",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed"
+   ],
+   "find": "Cara\\ SoilBoost\\ EA\\ Meningkatkan\\ Kesehatan\\ Tanah\\ \\|\\ Chemiseed",
+   "put": "Cara SoilBoost EA Mendukung Kesehatan Tanah | Chemiseed",
+   "expected": 1
+  },
+  {
+   "id": "prom-es-73",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed"
+   ],
+   "find": "Cómo\\ SoilBoost\\ EA\\ mejora\\ la\\ salud\\ del\\ suelo\\ y\\ el\\ rendimiento\\ de\\ los\\ cultivos",
+   "put": "Cómo SoilBoost EA favorece la salud del suelo",
+   "expected": 1
+  },
+  {
+   "id": "prom-es-74",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed"
+   ],
+   "find": "Cómo\\ SoilBoost\\ EA\\ mejora\\ la\\ salud\\ del\\ suelo\\ \\|\\ Chemiseed",
+   "put": "Cómo SoilBoost EA favorece la salud del suelo | Chemiseed",
+   "expected": 1
+  },
+  {
+   "id": "fig-en-1",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "the\\ major\\ active\\ fraction\\ \\(Leonardite\\-derived\\)",
+   "put": "guaranteed at least 82% by laboratory analysis (Leonardite-derived)",
+   "expected": 1
+  },
+  {
+   "id": "fig-en-2",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "The\\ values\\ above\\ are\\ typical,\\ not\\ guaranteed\\ constants",
+   "put": "Apart from the guaranteed humic acid minimum, the values above are typical, not guaranteed constants",
+   "expected": 1
+  },
+  {
+   "id": "fig-ms-3",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "pecahan\\ aktif\\ utama\\ \\(berasal\\ daripada\\ Leonardite\\)",
+   "put": "dijamin sekurang-kurangnya 82% mengikut analisis makmal (berasal daripada Leonardite)",
+   "expected": 1
+  },
+  {
+   "id": "fig-ms-4",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "Nilai\\ di\\ atas\\ ialah\\ nilai\\ tipikal,\\ bukan\\ nilai\\ tetap\\ yang\\ dijamin",
+   "put": "Selain minimum asid humik yang dijamin, nilai di atas ialah nilai tipikal, bukan nilai tetap yang dijamin",
+   "expected": 1
+  },
+  {
+   "id": "fig-id-5",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "fraksi\\ aktif\\ utama\\ \\(turunan\\ Leonardite\\)",
+   "put": "dijamin sedikitnya 82% berdasarkan analisis laboratorium (turunan Leonardite)",
+   "expected": 1
+  },
+  {
+   "id": "fig-id-6",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "Nilai\\ di\\ atas\\ adalah\\ nilai\\ tipikal,\\ bukan\\ nilai\\ tetap\\ yang\\ dijamin",
+   "put": "Selain kadar minimum asam humat yang dijamin, nilai di atas adalah nilai tipikal, bukan nilai tetap yang dijamin",
+   "expected": 1
+  },
+  {
+   "id": "fig-es-7",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "la\\ principal\\ fracción\\ activa\\ \\(derivada\\ de\\ leonardita\\)",
+   "put": "garantizado al menos 82% según análisis de laboratorio (derivado de leonardita)",
+   "expected": 1
+  },
+  {
+   "id": "fig-es-8",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "Los\\ valores\\ anteriores\\ son\\ valores\\ típicos,\\ no\\ garantizados,\\ no\\ constantes\\ fijas",
+   "put": "Salvo el mínimo garantizado de ácido húmico, los valores anteriores son valores típicos, no garantizados, no constantes fijas",
+   "expected": 1
+  },
+  {
+   "id": "fig-th-9",
+   "locale": "th",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "ส่วนออกฤทธิ์หลัก\\ \\(ได้จากลีโอนาร์ไดต์\\)",
+   "put": "รับประกันขั้นต่ำ 82% โดยการวิเคราะห์ในห้องปฏิบัติการ (ได้จากลีโอนาร์ไดต์)",
+   "expected": 1
+  },
+  {
+   "id": "fig-th-10",
+   "locale": "th",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-plantations"
+   ],
+   "find": "ค่าข้างต้นเป็นค่าโดยทั่วไป\\ ไม่ใช่ค่าคงที่ที่รับประกัน",
+   "put": "นอกจากค่ากรดฮิวมิกขั้นต่ำที่รับประกัน ค่าข้างต้นเป็นค่าโดยทั่วไป ไม่ใช่ค่าคงที่ที่รับประกัน",
+   "expected": 1
+  },
+  {
+   "id": "fig-es-11",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-application"
+   ],
+   "find": "Trampa\\ con\\ feromona\\ RB\\ Lure",
+   "put": "Cebo de feromona RB Lure",
+   "expected": 1
+  },
+  {
+   "id": "fig-ms-12",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "e-catalogue"
+   ],
+   "find": "Perangkap\\ feromon\\ kumbang\\ badak\\ RB\\ Lure",
+   "put": "Umpan feromon kumbang badak RB Lure",
+   "expected": 1
+  },
+  {
+   "id": "fig-id-13",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "e-catalogue"
+   ],
+   "find": "Perangkap\\ feromon\\ kumbang\\ tanduk\\ RB\\ Lure",
+   "put": "Umpan feromon kumbang tanduk RB Lure",
+   "expected": 1
+  },
+  {
+   "id": "fig-es-14",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "e-catalogue"
+   ],
+   "find": "Trampas\\ con\\ feromona\\ RB\\ Lure",
+   "put": "Cebos de feromona RB Lure",
+   "expected": 1
+  },
+  {
+   "id": "fig-ms-15",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "plantation-buyer-cover-crop-seeds"
+   ],
+   "find": "perangkap\\ feromon\\ RB\\ Lure",
+   "put": "umpan feromon RB Lure",
+   "expected": 2
+  },
+  {
+   "id": "fig-id-16",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "plantation-buyer-cover-crop-seeds"
+   ],
+   "find": "perangkap\\ feromon\\ RB\\ Lure",
+   "put": "umpan feromon RB Lure",
+   "expected": 2
+  },
+  {
+   "id": "fig-es-17",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "plantation-buyer-cover-crop-seeds"
+   ],
+   "find": "trampas\\ de\\ feromona\\ RB\\ Lure",
+   "put": "cebos de feromona RB Lure",
+   "expected": 1
+  },
+  {
+   "id": "fig-ms-18",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "government-b2g-cover-crop-supply"
+   ],
+   "find": "perangkap\\ feromon\\ RB\\ Lure",
+   "put": "umpan feromon RB Lure",
+   "expected": 1
+  },
+  {
+   "id": "fig-id-19",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "government-b2g-cover-crop-supply"
+   ],
+   "find": "perangkap\\ feromon\\ RB\\ Lure",
+   "put": "umpan feromon RB Lure",
+   "expected": 1
+  },
+  {
+   "id": "fig-es-20",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "government-b2g-cover-crop-supply"
+   ],
+   "find": "trampas\\ de\\ feromona\\ RB\\ Lure",
+   "put": "cebos de feromona RB Lure",
+   "expected": 1
+  },
+  {
+   "id": "fig-ms-21",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-west-africa-oil-palm"
+   ],
+   "find": "Perangkap\\ feromon\\ kumbang\\ badak\\ \\(RB\\ Lure\\)",
+   "put": "Umpan feromon kumbang badak (RB Lure)",
+   "expected": 1
+  },
+  {
+   "id": "fig-id-22",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-west-africa-oil-palm"
+   ],
+   "find": "Perangkap\\ feromon\\ kumbang\\ tanduk\\ \\(RB\\ Lure\\)",
+   "put": "Umpan feromon kumbang tanduk (RB Lure)",
+   "expected": 1
+  },
+  {
+   "id": "fig-es-23",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-west-africa-oil-palm"
+   ],
+   "find": "Trampas\\ de\\ feromonas\\ para\\ el\\ escarabajo\\ rinoceronte\\ \\(RB\\ Lure\\)",
+   "put": "Cebo de feromona para el escarabajo rinoceronte (RB Lure)",
+   "expected": 1
+  },
+  {
+   "id": "fig-fr-24",
+   "locale": "fr",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-west-africa-oil-palm"
+   ],
+   "find": "Pièges\\ à\\ phéromone\\ pour\\ l'oryctès\\ \\(RB\\ Lure\\)",
+   "put": "Leurre à phéromone pour l'oryctès (RB Lure)",
+   "expected": 1
+  },
+  {
+   "id": "fig-ms-25",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-nigeria-oil-palm"
+   ],
+   "find": "Perangkap\\ feromon\\ kumbang\\ badak\\ \\(RB\\ Lure\\)",
+   "put": "Umpan feromon kumbang badak (RB Lure)",
+   "expected": 1
+  },
+  {
+   "id": "fig-id-26",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-nigeria-oil-palm"
+   ],
+   "find": "Perangkap\\ feromon\\ kumbang\\ tanduk\\ \\(RB\\ Lure\\)",
+   "put": "Umpan feromon kumbang tanduk (RB Lure)",
+   "expected": 1
+  },
+  {
+   "id": "fig-es-27",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-nigeria-oil-palm"
+   ],
+   "find": "Trampas\\ de\\ feromona\\ para\\ el\\ escarabajo\\ rinoceronte\\ \\(RB\\ Lure\\)",
+   "put": "Cebo de feromona para el escarabajo rinoceronte (RB Lure)",
+   "expected": 1
+  },
+  {
+   "id": "fig-ms-28",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-africa"
+   ],
+   "find": "Perangkap\\ feromon\\ kumbang\\ badak\\ \\(RB\\ Lure\\)",
+   "put": "Umpan feromon kumbang badak (RB Lure)",
+   "expected": 1
+  },
+  {
+   "id": "fig-id-29",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-africa"
+   ],
+   "find": "Perangkap\\ feromon\\ kumbang\\ tanduk\\ \\(RB\\ Lure\\)",
+   "put": "Umpan feromon kumbang tanduk (RB Lure)",
+   "expected": 1
+  },
+  {
+   "id": "fig-es-30",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-africa"
+   ],
+   "find": "Trampas\\ de\\ feromona\\ para\\ el\\ escarabajo\\ rinoceronte\\ \\(RB\\ Lure\\)",
+   "put": "Cebo de feromona para el escarabajo rinoceronte (RB Lure)",
+   "expected": 1
+  },
+  {
+   "id": "fig-pt-BR-31",
+   "locale": "pt-BR",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "que\\ leva\\ micronutrientes\\ para\\ a\\ planta",
+   "put": "que pode ajudar a levar micronutrientes para a planta",
+   "expected": 2
+  },
+  {
+   "id": "fig-pt-BR-32",
+   "locale": "pt-BR",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "que\\ ajuda\\ a\\ levar\\ micronutrientes\\ para\\ a\\ planta",
+   "put": "que pode ajudar a levar micronutrientes para a planta",
+   "expected": 2
+  }
+ ]
+}
