@@ -1,0 +1,560 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "fil",
+  "es",
+  "id",
+  "ar",
+  "fr"
+ ],
+ "report_outdated": true,
+ "refresh": [
+  {
+   "type": "article",
+   "handle": "soilboost-ea-cover-crop-pairing-guide",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "soilboost-ea-cover-crop-pairing-guide",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "soilboost-ea-rates-timing-ph-crops",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "soilboost-ea-rates-timing-ph-crops",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-field-evidence",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-field-evidence",
+   "locale": "fr",
+   "key": "body_html"
+  }
+ ],
+ "status": "PREPARED 26 Dec 2026, NOT PUSHED, needs Shaharil's yes. (1) Wherever we quote the average of all humic substances (22% more shoot weight, Rose et al. 2014), the figure of the same study for brown coal and leonardite, our raw material, stands beside it: 12%. (2) The article on SoilBoost EA with cover crops gets the Indonesian trials of humic acid on the legumes themselves. (3) The registered label says not to use SoilBoost EA with urea: said on the product pages and in the articles on rates; on Chemiseed one article told readers to spread both together, corrected. Record: claude/Leonardite_Figure_and_Legume_Trials_2026-12-26.md. DRY RUN FIRST: apply only if every rule reports exactly the number in its field expected, and 0 errors.",
+ "rules": [
+  {
+   "id": "product-text-en",
+   "locale": "en",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "(a third of the root studies showed gains of 5% or less\\.(?= These figures))(?!\\ For\\ humic\\ substances\\ from\\ brown\\ coal,\\ leonardite\\ included,\\ the\\ average\\ rise\\ in\\ shoot\\ weight\\ was\\ about\\ 12%\\.)",
+   "put": "\\1 For humic substances from brown coal, leonardite included, the average rise in shoot weight was about 12%.",
+   "expected": 1
+  },
+  {
+   "id": "product-text-es",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "(un tercio de los estudios de raíz mostraron aumentos de 5% o menos\\.(?= Estas cifras))(?!\\ Con\\ sustancias\\ húmicas\\ de\\ carbón\\ pardo,\\ incluida\\ la\\ leonardita,\\ el\\ aumento\\ promedio\\ del\\ peso\\ de\\ la\\ parte\\ aérea\\ fue\\ de\\ alrededor\\ de\\ 12%\\.)",
+   "put": "\\1 Con sustancias húmicas de carbón pardo, incluida la leonardita, el aumento promedio del peso de la parte aérea fue de alrededor de 12%.",
+   "expected": 1
+  },
+  {
+   "id": "product-text-fil",
+   "locale": "fil",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "(mga pag-aaral sa ugat ay nagpakita ng pagtaas na 5% o mas mababa\\.(?= Inilalarawan))(?!\\ Para\\ sa\\ humic\\ substances\\ mula\\ sa\\ brown\\ coal,\\ kasama\\ ang\\ leonardite,\\ mga\\ 12%\\ ang\\ karaniwang\\ pagtaas\\ ng\\ bigat\\ ng\\ shoot\\.)",
+   "put": "\\1 Para sa humic substances mula sa brown coal, kasama ang leonardite, mga 12% ang karaniwang pagtaas ng bigat ng shoot.",
+   "expected": 1
+  },
+  {
+   "id": "product-text-id",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "(sepertiga studi akar menunjukkan kenaikan 5% atau kurang\\.(?= Angka-angka ini))(?!\\ Untuk\\ zat\\ humat\\ dari\\ batu\\ bara\\ muda,\\ termasuk\\ leonardite,\\ kenaikan\\ rata\\-rata\\ bobot\\ tajuk\\ sekitar\\ 12%\\.)",
+   "put": "\\1 Untuk zat humat dari batu bara muda, termasuk leonardite, kenaikan rata-rata bobot tajuk sekitar 12%.",
+   "expected": 1
+  },
+  {
+   "id": "product-text-ar",
+   "locale": "ar",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "(وثلث دراسات الجذور أظهرت زيادات بنسبة 5% أو أقل\\.(?= هذه الأرقام))(?!\\ أما\\ المواد\\ الهيومية\\ المستخرجة\\ من\\ الفحم\\ البني،\\ ومنه\\ الليونارديت،\\ فبلغ\\ متوسط\\ زيادة\\ وزن\\ المجموع\\ الخضري\\ معها\\ نحو\\ 12%\\.)",
+   "put": "\\1 أما المواد الهيومية المستخرجة من الفحم البني، ومنه الليونارديت، فبلغ متوسط زيادة وزن المجموع الخضري معها نحو 12%.",
+   "expected": 1
+  },
+  {
+   "id": "product-text-fr",
+   "locale": "fr",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "(un tiers des études sur les racines montraient des gains de 5\\s%\\sou moins\\.(?= Ces chiffres))(?!\\ Pour\\ les\\ substances\\ humiques\\ issues\\ du\\ lignite,\\ dont\\ la\\ léonardite,\\ la\\ hausse\\ moyenne\\ du\\ poids\\ des\\ parties\\ aériennes\\ était\\ d'environ\\ 12 %\\.)",
+   "put": "\\1 Pour les substances humiques issues du lignite, dont la léonardite, la hausse moyenne du poids des parties aériennes était d'environ 12 %.",
+   "expected": 1
+  },
+  {
+   "id": "product-box-en",
+   "locale": "en",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "((?<=<div class=\"crs-ctx\">)Meta-analysis of 81 studies with more than 700 observations;)(?!\\ 12%\\ for\\ material\\ from\\ brown\\ coal\\ and\\ leonardite;)",
+   "put": "\\1 12% for material from brown coal and leonardite;",
+   "expected": 1
+  },
+  {
+   "id": "product-box-es",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "((?<=<div class=\"crs-ctx\">)Metaanálisis de 81 estudios con más de 700 observaciones;)(?!\\ 12%\\ con\\ material\\ de\\ carbón\\ pardo\\ y\\ leonardita;)",
+   "put": "\\1 12% con material de carbón pardo y leonardita;",
+   "expected": 1
+  },
+  {
+   "id": "product-box-fil",
+   "locale": "fil",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "((?<=<div class=\"crs-ctx\">)Meta-analysis ng 81 pag-aaral na may higit sa 700 obserbasyon;)(?!\\ 12%\\ para\\ sa\\ materyal\\ mula\\ sa\\ brown\\ coal\\ at\\ leonardite;)",
+   "put": "\\1 12% para sa materyal mula sa brown coal at leonardite;",
+   "expected": 1
+  },
+  {
+   "id": "product-box-id",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "((?<=<div class=\"crs-ctx\">)Meta-analisis terhadap 81 studi dengan lebih dari 700 pengamatan;)(?!\\ 12%\\ untuk\\ bahan\\ dari\\ batu\\ bara\\ muda\\ dan\\ leonardite;)",
+   "put": "\\1 12% untuk bahan dari batu bara muda dan leonardite;",
+   "expected": 1
+  },
+  {
+   "id": "product-box-ar",
+   "locale": "ar",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "((?<=<div class=\"crs-ctx\">)تحليل تلوي شمل 81 دراسة وأكثر من 700 ملاحظة؛(?= نحو نصف دراسات المجموع الخضري))(?!\\ 12%\\ للمواد\\ المستخرجة\\ من\\ الفحم\\ البني\\ والليونارديت؛)",
+   "put": "\\1 12% للمواد المستخرجة من الفحم البني والليونارديت؛",
+   "expected": 1
+  },
+  {
+   "id": "product-box-fr",
+   "locale": "fr",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "((?<=<div class=\"crs-ctx\">)Méta-analyse de 81 études et plus de 700 observations\\s;(?= environ la moitié des études sur les parties aériennes))(?!\\ 12 %\\ pour\\ les\\ matières\\ issues\\ du\\ lignite\\ et\\ de\\ la\\ léonardite ;)",
+   "put": "\\1 12 % pour les matières issues du lignite et de la léonardite ;",
+   "expected": 1
+  },
+  {
+   "id": "evidence-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "(28 percent under highly stressful conditions and 18 percent otherwise\\.)(?!\\ For\\ material\\ from\\ brown\\ coal,\\ leonardite\\ included,\\ it\\ was\\ 12\\ percent\\.)",
+   "put": "\\1 For material from brown coal, leonardite included, it was 12 percent.",
+   "expected": 1
+  },
+  {
+   "id": "evidence-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "(de 28 por ciento en condiciones de alto estrés y de 18 por ciento en los demás casos\\.)(?!\\ Con\\ material\\ de\\ carbón\\ pardo,\\ incluida\\ la\\ leonardita,\\ fue\\ de\\ 12\\ por\\ ciento\\.)",
+   "put": "\\1 Con material de carbón pardo, incluida la leonardita, fue de 12 por ciento.",
+   "expected": 1
+  },
+  {
+   "id": "evidence-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "(28 porsiyento sa ilalim ng matinding stress at 18 porsiyento kung wala nito\\.)(?!\\ Para\\ sa\\ materyal\\ mula\\ sa\\ brown\\ coal,\\ kasama\\ ang\\ leonardite,\\ 12\\ porsiyento\\ ito\\.)",
+   "put": "\\1 Para sa materyal mula sa brown coal, kasama ang leonardite, 12 porsiyento ito.",
+   "expected": 1
+  },
+  {
+   "id": "evidence-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "(28 persen pada kondisi cekaman tinggi dan 18 persen pada kondisi lainnya\\.)(?!\\ Untuk\\ bahan\\ dari\\ batu\\ bara\\ muda,\\ termasuk\\ leonardite,\\ angkanya\\ 12\\ persen\\.)",
+   "put": "\\1 Untuk bahan dari batu bara muda, termasuk leonardite, angkanya 12 persen.",
+   "expected": 1
+  },
+  {
+   "id": "product-urea-en",
+   "locale": "en",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "(The rate for your site is confirmed on the quotation\\.(?=</p>))(?!\\ Keep\\ it\\ apart\\ from\\ urea:\\ the\\ product\\ label\\ says\\ not\\ to\\ use\\ SoilBoost\\ EA\\ with\\ urea\\.)",
+   "put": "\\1 Keep it apart from urea: the product label says not to use SoilBoost EA with urea.",
+   "expected": 1
+  },
+  {
+   "id": "product-urea-es",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "(La dosis para su terreno se confirma en la cotización\\.(?=</p>))(?!\\ Manténgalo\\ separado\\ de\\ la\\ urea:\\ la\\ etiqueta\\ del\\ producto\\ indica\\ que\\ SoilBoost\\ EA\\ no\\ se\\ usa\\ con\\ urea\\.)",
+   "put": "\\1 Manténgalo separado de la urea: la etiqueta del producto indica que SoilBoost EA no se usa con urea.",
+   "expected": 1
+  },
+  {
+   "id": "product-urea-fil",
+   "locale": "fil",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "(Kinukumpirma sa quotation ang rate para sa iyong site\\.(?=</p>))(?!\\ Huwag\\ itong\\ isabay\\ sa\\ urea:\\ nakasaad\\ sa\\ label\\ ng\\ produkto\\ na\\ hindi\\ ginagamit\\ ang\\ SoilBoost\\ EA\\ kasama\\ ng\\ urea\\.)",
+   "put": "\\1 Huwag itong isabay sa urea: nakasaad sa label ng produkto na hindi ginagamit ang SoilBoost EA kasama ng urea.",
+   "expected": 1
+  },
+  {
+   "id": "product-urea-id",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "(Dosis untuk lahan Anda dikonfirmasi dalam penawaran\\.(?=</p>))(?!\\ Pisahkan\\ dari\\ urea:\\ label\\ produk\\ menyatakan\\ SoilBoost\\ EA\\ tidak\\ digunakan\\ bersama\\ urea\\.)",
+   "put": "\\1 Pisahkan dari urea: label produk menyatakan SoilBoost EA tidak digunakan bersama urea.",
+   "expected": 1
+  },
+  {
+   "id": "product-urea-ar",
+   "locale": "ar",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "(يُؤكَّد المعدل المناسب لمزرعتكم في عرض السعر\\.(?= الهكتار يساوي))(?!\\ لا\\ تجمعوا\\ بينه\\ وبين\\ اليوريا:\\ يذكر\\ ملصق\\ المنتج\\ عدم\\ استخدام\\ SoilBoost\\ EA\\ مع\\ اليوريا\\.)",
+   "put": "\\1 لا تجمعوا بينه وبين اليوريا: يذكر ملصق المنتج عدم استخدام SoilBoost EA مع اليوريا.",
+   "expected": 1
+  },
+  {
+   "id": "product-urea-fr",
+   "locale": "fr",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "(La dose pour votre parcelle est confirmée sur le devis\\.(?=</p>\\s*<style>\\s*\\.crs-wrap))(?!\\ Ne\\ l'associez\\ pas\\ à\\ l'urée :\\ l'étiquette\\ du\\ produit\\ indique\\ de\\ ne\\ pas\\ utiliser\\ SoilBoost\\ EA\\ avec\\ de\\ l'urée\\.)",
+   "put": "\\1 Ne l'associez pas à l'urée : l'étiquette du produit indique de ne pas utiliser SoilBoost EA avec de l'urée.",
+   "expected": 1
+  },
+  {
+   "id": "timing-urea-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-rates-timing-ph-crops"
+   ],
+   "find": "(Apply it with or near your fertilizer applications\\.)(?!\\ Urea\\ is\\ the\\ exception:\\ the\\ product\\ label\\ says\\ not\\ to\\ use\\ SoilBoost\\ EA\\ with\\ urea,\\ so\\ keep\\ the\\ two\\ apart\\.)",
+   "put": "\\1 Urea is the exception: the product label says not to use SoilBoost EA with urea, so keep the two apart.",
+   "expected": 1
+  },
+  {
+   "id": "timing-urea-fil",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-rates-timing-ph-crops"
+   ],
+   "find": "(Ilagay ito kasama o malapit sa iyong mga aplikasyon ng pataba\\.)(?!\\ Hindi\\ kasama\\ rito\\ ang\\ urea:\\ nakasaad\\ sa\\ label\\ ng\\ produkto\\ na\\ hindi\\ ginagamit\\ ang\\ SoilBoost\\ EA\\ kasama\\ ng\\ urea,\\ kaya\\ paghiwalayin\\ ang\\ dalawa\\.)",
+   "put": "\\1 Hindi kasama rito ang urea: nakasaad sa label ng produkto na hindi ginagamit ang SoilBoost EA kasama ng urea, kaya paghiwalayin ang dalawa.",
+   "expected": 1
+  },
+  {
+   "id": "timing-urea-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-rates-timing-ph-crops"
+   ],
+   "find": "(Aplíquelo junto con sus aplicaciones de fertilizante o cerca de ellas\\.)(?!\\ La\\ urea\\ es\\ la\\ excepción:\\ la\\ etiqueta\\ del\\ producto\\ indica\\ que\\ SoilBoost\\ EA\\ no\\ se\\ usa\\ con\\ urea,\\ así\\ que\\ mantenga\\ los\\ dos\\ separados\\.)",
+   "put": "\\1 La urea es la excepción: la etiqueta del producto indica que SoilBoost EA no se usa con urea, así que mantenga los dos separados.",
+   "expected": 1
+  },
+  {
+   "id": "timing-urea-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-rates-timing-ph-crops"
+   ],
+   "find": "(Aplikasikan bersama atau berdekatan dengan aplikasi pupuk Anda\\.)(?!\\ Urea\\ adalah\\ pengecualian:\\ label\\ produk\\ menyatakan\\ SoilBoost\\ EA\\ tidak\\ digunakan\\ bersama\\ urea,\\ jadi\\ pisahkan\\ keduanya\\.)",
+   "put": "\\1 Urea adalah pengecualian: label produk menyatakan SoilBoost EA tidak digunakan bersama urea, jadi pisahkan keduanya.",
+   "expected": 1
+  },
+  {
+   "id": "calculator-urea-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "(used alongside a normal fertilizer program, not a fertilizer substitute\\.(?= Pack sizes))(?!\\ Do\\ not\\ use\\ it\\ with\\ urea:\\ the\\ product\\ label\\ says\\ so\\.)",
+   "put": "\\1 Do not use it with urea: the product label says so.",
+   "expected": 1
+  },
+  {
+   "id": "calculator-urea-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "(junto con un programa normal de fertilización, no un sustituto del fertilizante\\.(?= Los tamaños))(?!\\ No\\ lo\\ use\\ con\\ urea:\\ así\\ lo\\ indica\\ la\\ etiqueta\\ del\\ producto\\.)",
+   "put": "\\1 No lo use con urea: así lo indica la etiqueta del producto.",
+   "expected": 1
+  },
+  {
+   "id": "calculator-urea-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "(kasabay ng karaniwang fertilizer program, hindi kapalit ng pataba\\.(?= Ang laki))(?!\\ Huwag\\ itong\\ gamitin\\ kasama\\ ng\\ urea:\\ iyon\\ ang\\ nakasaad\\ sa\\ label\\ ng\\ produkto\\.)",
+   "put": "\\1 Huwag itong gamitin kasama ng urea: iyon ang nakasaad sa label ng produkto.",
+   "expected": 1
+  },
+  {
+   "id": "calculator-urea-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "(bersama program pemupukan normal, bukan pengganti pupuk\\.(?= Ukuran))(?!\\ Jangan\\ gunakan\\ bersama\\ urea:\\ itu\\ tertulis\\ pada\\ label\\ produk\\.)",
+   "put": "\\1 Jangan gunakan bersama urea: itu tertulis pada label produk.",
+   "expected": 1
+  },
+  {
+   "id": "pairing-section-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-cover-crop-pairing-guide"
+   ],
+   "find": "(?<!<h2>What\\ Trials\\ on\\ Cover\\ Crop\\ Legumes\\ Show</h2><p>Researchers\\ in\\ Indonesia\\ have\\ tested\\ humic\\ acid\\ on\\ several\\ of\\ the\\ legumes\\ we\\ sell\\.\\ These\\ were\\ pot\\ and\\ greenhouse\\ trials\\ with\\ other\\ humic\\ products,\\ not\\ SoilBoost\\ EA,\\ so\\ read\\ them\\ as\\ a\\ guide\\ to\\ what\\ to\\ test,\\ not\\ as\\ a\\ promised\\ result\\.</p><ul><li><strong>Tropical\\ kudzu\\ \\(<em>Pueraria\\ phaseoloides</em>,\\ sold\\ as\\ <em>Pueraria\\ javanica</em>\\)\\.</strong>\\ Phosphate\\ decided\\ the\\ outcome\\.\\ Without\\ phosphate\\ fertilizer,\\ humic\\ acid\\ made\\ no\\ difference\\ to\\ shoot\\ weight\\.\\ With\\ 200\\ kg\\ P<sub>2</sub>O<sub>5</sub>\\ per\\ hectare,\\ plants\\ had\\ 4\\.49\\ g\\ of\\ shoots\\ after\\ three\\ months\\ with\\ humic\\ acid,\\ against\\ 0\\.62\\ g\\ without\\ it\\ \\(Roni\\ et\\ al\\.,\\ 2005\\)\\.</li><li><strong>Four\\ legumes\\ on\\ acid\\ mineral\\ soil\\ \\(CM,\\ CC,\\ CP,\\ PJ\\)\\.</strong>\\ Shoots\\ and\\ roots\\ grew\\ more\\ with\\ humic\\ acid,\\ and\\ how\\ much\\ more\\ depended\\ on\\ the\\ species\\.\\ The\\ gain\\ was\\ significantly\\ better\\ where\\ rhizobium\\ and\\ mycorrhiza\\ were\\ given\\ as\\ well\\ \\(Utama\\ and\\ Yahya,\\ 2003,\\ abstract\\)\\.</li><li><strong><em>Centrosema\\ pubescens</em>\\ and\\ tropical\\ kudzu\\ with\\ soil\\ microbes\\.</strong>\\ A\\ mixed\\ result:\\ no\\ extra\\ shoot\\ weight\\ beside\\ mycorrhiza\\ alone,\\ and\\ a\\ little\\ more\\ beside\\ a\\ full\\ mix\\ of\\ microbes\\ at\\ the\\ second\\ harvest\\ \\(Karti\\ et\\ al\\.,\\ 2009\\)\\.</li><li><strong>Sand\\ left\\ by\\ tin\\ mining\\.</strong>\\ A\\ humic\\ acid\\ powder\\ could\\ replace\\ topsoil\\ for\\ <em>Centrosema\\ pubescens</em>\\ and\\ <em>Calopogonium\\ mucunoides</em>\\.\\ Tropical\\ kudzu\\ grew\\ well\\ with\\ mycorrhiza\\ alone\\ \\(Wandasari,\\ 2005,\\ abstract\\)\\.</li></ul><p>The\\ practical\\ point:\\ keep\\ phosphate\\ in\\ the\\ plan\\ when\\ you\\ add\\ a\\ humic\\ acid\\ conditioner\\ at\\ planting\\.</p>)(<h2>Species\\-Specific\\ Pairing\\ Notes</h2>)",
+   "put": "<h2>What Trials on Cover Crop Legumes Show</h2><p>Researchers in Indonesia have tested humic acid on several of the legumes we sell. These were pot and greenhouse trials with other humic products, not SoilBoost EA, so read them as a guide to what to test, not as a promised result.</p><ul><li><strong>Tropical kudzu (<em>Pueraria phaseoloides</em>, sold as <em>Pueraria javanica</em>).</strong> Phosphate decided the outcome. Without phosphate fertilizer, humic acid made no difference to shoot weight. With 200 kg P<sub>2</sub>O<sub>5</sub> per hectare, plants had 4.49 g of shoots after three months with humic acid, against 0.62 g without it (Roni et al., 2005).</li><li><strong>Four legumes on acid mineral soil (CM, CC, CP, PJ).</strong> Shoots and roots grew more with humic acid, and how much more depended on the species. The gain was significantly better where rhizobium and mycorrhiza were given as well (Utama and Yahya, 2003, abstract).</li><li><strong><em>Centrosema pubescens</em> and tropical kudzu with soil microbes.</strong> A mixed result: no extra shoot weight beside mycorrhiza alone, and a little more beside a full mix of microbes at the second harvest (Karti et al., 2009).</li><li><strong>Sand left by tin mining.</strong> A humic acid powder could replace topsoil for <em>Centrosema pubescens</em> and <em>Calopogonium mucunoides</em>. Tropical kudzu grew well with mycorrhiza alone (Wandasari, 2005, abstract).</li></ul><p>The practical point: keep phosphate in the plan when you add a humic acid conditioner at planting.</p>\\1",
+   "expected": 1
+  },
+  {
+   "id": "pairing-sources-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-cover-crop-pairing-guide"
+   ],
+   "find": "(TOT/TT-501\\.pdf\">MPOB PDF</a>\\s*</li>)(?!<li>Karti,\\ P\\.D\\.M\\.H\\.,\\ Budi,\\ S\\.W\\.\\ and\\ Mardatin,\\ N\\.F\\.\\ \\(2009\\)\\.\\ Optimalisasi\\ kerja\\ Mycofer\\ dengan\\ augmentasi\\ mikroorganisme\\ tanah\\ potensial\\ dan\\ asam\\ humat\\ untuk\\ rehabilitasi\\ lahan\\ marginal\\ dan\\ terdegradasi\\ di\\ Indonesia\\.\\ <em>Jurnal\\ Ilmu\\ Pertanian\\ Indonesia</em>\\ 14\\(2\\):\\ 118\\-131\\.\\ <a\\ href=\"https://journal\\.ipb\\.ac\\.id/index\\.php/JIPI/article/download/6515/5036\"\\ target=\"_blank\"\\ rel=\"noopener\">journal\\.ipb\\.ac\\.id</a></li><li>Roni,\\ N\\.G\\.K\\.,\\ Soedarmadi,\\ H\\.\\ and\\ Setiadi,\\ Y\\.\\ \\(2005\\)\\.\\ Pertumbuhan\\ dan\\ produksi\\ kudzu\\ tropika\\ \\(<em>Pueraria\\ phaseoloides</em>\\ Benth\\.\\)\\ yang\\ diberi\\ asam\\ humat\\ dan\\ pupuk\\ fosfat\\.\\ <em>Majalah\\ Ilmiah\\ Peternakan</em>\\ 8\\(2\\)\\.\\ <a\\ href=\"https://ojs\\.unud\\.ac\\.id/index\\.php/mip/article/view/1684\"\\ target=\"_blank\"\\ rel=\"noopener\">ojs\\.unud\\.ac\\.id</a></li><li>Utama,\\ M\\.Z\\.H\\.\\ and\\ Yahya,\\ S\\.\\ \\(2003\\)\\.\\ Peranan\\ mikoriza\\ VA,\\ rhizobium\\ dan\\ asam\\ humat\\ pada\\ pertumbuhan\\ dan\\ kadar\\ hara\\ beberapa\\ spesies\\ legum\\ penutup\\ tanah\\.\\ <em>Buletin\\ Agronomi</em>\\ 31\\(3\\):\\ 94\\-99\\.\\ <a\\ href=\"https://journal\\.ipb\\.ac\\.id/index\\.php/jurnalagronomi/article/view/1474\"\\ target=\"_blank\"\\ rel=\"noopener\">journal\\.ipb\\.ac\\.id</a></li><li>Wandasari,\\ R\\.\\ \\(2005\\)\\.\\ Peranan\\ mikoriza\\ dan\\ pembenah\\ tanah\\ terhadap\\ produksi\\ beberapa\\ leguminosa\\ pada\\ tailing\\ berupa\\ pasir\\ pasca\\ penambangan\\ timah\\.\\ Undergraduate\\ thesis,\\ IPB\\ University\\.\\ <a\\ href=\"https://agris\\.fao\\.org/search/en/records/65fc22d9ce216acd4b80deac\"\\ target=\"_blank\"\\ rel=\"noopener\">agris\\.fao\\.org</a></li>)",
+   "put": "\\1<li>Karti, P.D.M.H., Budi, S.W. and Mardatin, N.F. (2009). Optimalisasi kerja Mycofer dengan augmentasi mikroorganisme tanah potensial dan asam humat untuk rehabilitasi lahan marginal dan terdegradasi di Indonesia. <em>Jurnal Ilmu Pertanian Indonesia</em> 14(2): 118-131. <a href=\"https://journal.ipb.ac.id/index.php/JIPI/article/download/6515/5036\" target=\"_blank\" rel=\"noopener\">journal.ipb.ac.id</a></li><li>Roni, N.G.K., Soedarmadi, H. and Setiadi, Y. (2005). Pertumbuhan dan produksi kudzu tropika (<em>Pueraria phaseoloides</em> Benth.) yang diberi asam humat dan pupuk fosfat. <em>Majalah Ilmiah Peternakan</em> 8(2). <a href=\"https://ojs.unud.ac.id/index.php/mip/article/view/1684\" target=\"_blank\" rel=\"noopener\">ojs.unud.ac.id</a></li><li>Utama, M.Z.H. and Yahya, S. (2003). Peranan mikoriza VA, rhizobium dan asam humat pada pertumbuhan dan kadar hara beberapa spesies legum penutup tanah. <em>Buletin Agronomi</em> 31(3): 94-99. <a href=\"https://journal.ipb.ac.id/index.php/jurnalagronomi/article/view/1474\" target=\"_blank\" rel=\"noopener\">journal.ipb.ac.id</a></li><li>Wandasari, R. (2005). Peranan mikoriza dan pembenah tanah terhadap produksi beberapa leguminosa pada tailing berupa pasir pasca penambangan timah. Undergraduate thesis, IPB University. <a href=\"https://agris.fao.org/search/en/records/65fc22d9ce216acd4b80deac\" target=\"_blank\" rel=\"noopener\">agris.fao.org</a></li>",
+   "expected": 1
+  },
+  {
+   "id": "pairing-section-fil",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-cover-crop-pairing-guide"
+   ],
+   "find": "(?<!<h2>Ano\\ ang\\ Ipinapakita\\ ng\\ mga\\ Trial\\ sa\\ Legume\\ Cover\\ Crop</h2><p>Sinubukan\\ ng\\ mga\\ mananaliksik\\ sa\\ Indonesia\\ ang\\ humic\\ acid\\ sa\\ ilan\\ sa\\ mga\\ legume\\ na\\ ibinebenta\\ namin\\.\\ Mga\\ trial\\ ito\\ sa\\ paso\\ at\\ greenhouse\\ na\\ gumamit\\ ng\\ ibang\\ produktong\\ humic,\\ hindi\\ SoilBoost\\ EA,\\ kaya\\ gabay\\ ito\\ sa\\ kung\\ ano\\ ang\\ susubukan\\ at\\ hindi\\ ipinangakong\\ resulta\\.</p><ul><li><strong>Tropical\\ kudzu\\ \\(<em>Pueraria\\ phaseoloides</em>,\\ ibinebenta\\ bilang\\ <em>Pueraria\\ javanica</em>\\)\\.</strong>\\ Phosphate\\ ang\\ nagpasya\\ sa\\ resulta\\.\\ Kapag\\ walang\\ phosphate\\ na\\ pataba,\\ walang\\ naidagdag\\ ang\\ humic\\ acid\\ sa\\ bigat\\ ng\\ shoot\\.\\ Sa\\ 200\\ kg\\ P<sub>2</sub>O<sub>5</sub>\\ bawat\\ hektarya,\\ umabot\\ sa\\ 4\\.49\\ g\\ ang\\ shoot\\ pagkaraan\\ ng\\ tatlong\\ buwan\\ kapag\\ may\\ humic\\ acid,\\ kumpara\\ sa\\ 0\\.62\\ g\\ kapag\\ wala\\ \\(Roni\\ et\\ al\\.,\\ 2005\\)\\.</li><li><strong>Apat\\ na\\ legume\\ sa\\ maasim\\ na\\ mineral\\ na\\ lupa\\ \\(CM,\\ CC,\\ CP,\\ PJ\\)\\.</strong>\\ Mas\\ lumago\\ ang\\ shoot\\ at\\ ugat\\ kapag\\ may\\ humic\\ acid,\\ at\\ nakadepende\\ sa\\ species\\ ang\\ laki\\ ng\\ dagdag\\.\\ Makabuluhang\\ mas\\ mahusay\\ ang\\ resulta\\ kapag\\ nilagyan\\ din\\ ng\\ rhizobium\\ at\\ mycorrhiza\\ \\(Utama\\ at\\ Yahya,\\ 2003,\\ abstract\\)\\.</li><li><strong><em>Centrosema\\ pubescens</em>\\ at\\ tropical\\ kudzu\\ kasama\\ ang\\ mga\\ mikrobyo\\ sa\\ lupa\\.</strong>\\ Magkahalo\\ ang\\ resulta:\\ walang\\ dagdag\\ na\\ bigat\\ ng\\ shoot\\ kapag\\ mycorrhiza\\ lang\\ ang\\ kasama,\\ at\\ kaunting\\ dagdag\\ sa\\ ikalawang\\ ani\\ kapag\\ kumpletong\\ halo\\ ng\\ mikrobyo\\ ang\\ kasama\\ \\(Karti\\ et\\ al\\.,\\ 2009\\)\\.</li><li><strong>Buhanging\\ naiwan\\ ng\\ pagmimina\\ ng\\ estanyo\\ \\(tin\\)\\.</strong>\\ Kayang\\ palitan\\ ng\\ pulbos\\ na\\ humic\\ acid\\ ang\\ topsoil\\ para\\ sa\\ <em>Centrosema\\ pubescens</em>\\ at\\ <em>Calopogonium\\ mucunoides</em>\\.\\ Mahusay\\ na\\ tumubo\\ ang\\ tropical\\ kudzu\\ kahit\\ mycorrhiza\\ lang\\ \\(Wandasari,\\ 2005,\\ abstract\\)\\.</li></ul><p>Sa\\ praktika:\\ panatilihin\\ ang\\ phosphate\\ sa\\ plano\\ kapag\\ nagdaragdag\\ ng\\ humic\\ acid\\ conditioner\\ sa\\ pagtatanim\\.</p>)(<h2>Mga\\ Tala\\ sa\\ Pagpapares\\ na\\ Tiyak\\ sa\\ Species</h2>)",
+   "put": "<h2>Ano ang Ipinapakita ng mga Trial sa Legume Cover Crop</h2><p>Sinubukan ng mga mananaliksik sa Indonesia ang humic acid sa ilan sa mga legume na ibinebenta namin. Mga trial ito sa paso at greenhouse na gumamit ng ibang produktong humic, hindi SoilBoost EA, kaya gabay ito sa kung ano ang susubukan at hindi ipinangakong resulta.</p><ul><li><strong>Tropical kudzu (<em>Pueraria phaseoloides</em>, ibinebenta bilang <em>Pueraria javanica</em>).</strong> Phosphate ang nagpasya sa resulta. Kapag walang phosphate na pataba, walang naidagdag ang humic acid sa bigat ng shoot. Sa 200 kg P<sub>2</sub>O<sub>5</sub> bawat hektarya, umabot sa 4.49 g ang shoot pagkaraan ng tatlong buwan kapag may humic acid, kumpara sa 0.62 g kapag wala (Roni et al., 2005).</li><li><strong>Apat na legume sa maasim na mineral na lupa (CM, CC, CP, PJ).</strong> Mas lumago ang shoot at ugat kapag may humic acid, at nakadepende sa species ang laki ng dagdag. Makabuluhang mas mahusay ang resulta kapag nilagyan din ng rhizobium at mycorrhiza (Utama at Yahya, 2003, abstract).</li><li><strong><em>Centrosema pubescens</em> at tropical kudzu kasama ang mga mikrobyo sa lupa.</strong> Magkahalo ang resulta: walang dagdag na bigat ng shoot kapag mycorrhiza lang ang kasama, at kaunting dagdag sa ikalawang ani kapag kumpletong halo ng mikrobyo ang kasama (Karti et al., 2009).</li><li><strong>Buhanging naiwan ng pagmimina ng estanyo (tin).</strong> Kayang palitan ng pulbos na humic acid ang topsoil para sa <em>Centrosema pubescens</em> at <em>Calopogonium mucunoides</em>. Mahusay na tumubo ang tropical kudzu kahit mycorrhiza lang (Wandasari, 2005, abstract).</li></ul><p>Sa praktika: panatilihin ang phosphate sa plano kapag nagdaragdag ng humic acid conditioner sa pagtatanim.</p>\\1",
+   "expected": 1
+  },
+  {
+   "id": "pairing-sources-fil",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-cover-crop-pairing-guide"
+   ],
+   "find": "(TOT/TT-501\\.pdf\">MPOB PDF</a>\\s*</li>)(?!<li>Karti,\\ P\\.D\\.M\\.H\\.,\\ Budi,\\ S\\.W\\.\\ at\\ Mardatin,\\ N\\.F\\.\\ \\(2009\\)\\.\\ Optimalisasi\\ kerja\\ Mycofer\\ dengan\\ augmentasi\\ mikroorganisme\\ tanah\\ potensial\\ dan\\ asam\\ humat\\ untuk\\ rehabilitasi\\ lahan\\ marginal\\ dan\\ terdegradasi\\ di\\ Indonesia\\.\\ <em>Jurnal\\ Ilmu\\ Pertanian\\ Indonesia</em>\\ 14\\(2\\):\\ 118\\-131\\.\\ <a\\ href=\"https://journal\\.ipb\\.ac\\.id/index\\.php/JIPI/article/download/6515/5036\"\\ target=\"_blank\"\\ rel=\"noopener\">journal\\.ipb\\.ac\\.id</a></li><li>Roni,\\ N\\.G\\.K\\.,\\ Soedarmadi,\\ H\\.\\ at\\ Setiadi,\\ Y\\.\\ \\(2005\\)\\.\\ Pertumbuhan\\ dan\\ produksi\\ kudzu\\ tropika\\ \\(<em>Pueraria\\ phaseoloides</em>\\ Benth\\.\\)\\ yang\\ diberi\\ asam\\ humat\\ dan\\ pupuk\\ fosfat\\.\\ <em>Majalah\\ Ilmiah\\ Peternakan</em>\\ 8\\(2\\)\\.\\ <a\\ href=\"https://ojs\\.unud\\.ac\\.id/index\\.php/mip/article/view/1684\"\\ target=\"_blank\"\\ rel=\"noopener\">ojs\\.unud\\.ac\\.id</a></li><li>Utama,\\ M\\.Z\\.H\\.\\ at\\ Yahya,\\ S\\.\\ \\(2003\\)\\.\\ Peranan\\ mikoriza\\ VA,\\ rhizobium\\ dan\\ asam\\ humat\\ pada\\ pertumbuhan\\ dan\\ kadar\\ hara\\ beberapa\\ spesies\\ legum\\ penutup\\ tanah\\.\\ <em>Buletin\\ Agronomi</em>\\ 31\\(3\\):\\ 94\\-99\\.\\ <a\\ href=\"https://journal\\.ipb\\.ac\\.id/index\\.php/jurnalagronomi/article/view/1474\"\\ target=\"_blank\"\\ rel=\"noopener\">journal\\.ipb\\.ac\\.id</a></li><li>Wandasari,\\ R\\.\\ \\(2005\\)\\.\\ Peranan\\ mikoriza\\ dan\\ pembenah\\ tanah\\ terhadap\\ produksi\\ beberapa\\ leguminosa\\ pada\\ tailing\\ berupa\\ pasir\\ pasca\\ penambangan\\ timah\\.\\ Undergraduate\\ thesis,\\ IPB\\ University\\.\\ <a\\ href=\"https://agris\\.fao\\.org/search/en/records/65fc22d9ce216acd4b80deac\"\\ target=\"_blank\"\\ rel=\"noopener\">agris\\.fao\\.org</a></li>)",
+   "put": "\\1<li>Karti, P.D.M.H., Budi, S.W. at Mardatin, N.F. (2009). Optimalisasi kerja Mycofer dengan augmentasi mikroorganisme tanah potensial dan asam humat untuk rehabilitasi lahan marginal dan terdegradasi di Indonesia. <em>Jurnal Ilmu Pertanian Indonesia</em> 14(2): 118-131. <a href=\"https://journal.ipb.ac.id/index.php/JIPI/article/download/6515/5036\" target=\"_blank\" rel=\"noopener\">journal.ipb.ac.id</a></li><li>Roni, N.G.K., Soedarmadi, H. at Setiadi, Y. (2005). Pertumbuhan dan produksi kudzu tropika (<em>Pueraria phaseoloides</em> Benth.) yang diberi asam humat dan pupuk fosfat. <em>Majalah Ilmiah Peternakan</em> 8(2). <a href=\"https://ojs.unud.ac.id/index.php/mip/article/view/1684\" target=\"_blank\" rel=\"noopener\">ojs.unud.ac.id</a></li><li>Utama, M.Z.H. at Yahya, S. (2003). Peranan mikoriza VA, rhizobium dan asam humat pada pertumbuhan dan kadar hara beberapa spesies legum penutup tanah. <em>Buletin Agronomi</em> 31(3): 94-99. <a href=\"https://journal.ipb.ac.id/index.php/jurnalagronomi/article/view/1474\" target=\"_blank\" rel=\"noopener\">journal.ipb.ac.id</a></li><li>Wandasari, R. (2005). Peranan mikoriza dan pembenah tanah terhadap produksi beberapa leguminosa pada tailing berupa pasir pasca penambangan timah. Undergraduate thesis, IPB University. <a href=\"https://agris.fao.org/search/en/records/65fc22d9ce216acd4b80deac\" target=\"_blank\" rel=\"noopener\">agris.fao.org</a></li>",
+   "expected": 1
+  },
+  {
+   "id": "pairing-section-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-cover-crop-pairing-guide"
+   ],
+   "find": "(?<!<h2>Qué\\ muestran\\ los\\ ensayos\\ con\\ leguminosas\\ de\\ cobertura</h2><p>Investigadores\\ de\\ Indonesia\\ han\\ probado\\ ácido\\ húmico\\ en\\ varias\\ de\\ las\\ leguminosas\\ que\\ vendemos\\.\\ Fueron\\ ensayos\\ en\\ maceta\\ y\\ en\\ invernadero\\ con\\ otros\\ productos\\ húmicos,\\ no\\ con\\ SoilBoost\\ EA;\\ tómelos\\ como\\ una\\ guía\\ de\\ qué\\ probar,\\ no\\ como\\ un\\ resultado\\ prometido\\.</p><ul><li><strong>Kudzú\\ tropical\\ \\(<em>Pueraria\\ phaseoloides</em>,\\ vendido\\ como\\ <em>Pueraria\\ javanica</em>\\)\\.</strong>\\ El\\ fosfato\\ decidió\\ el\\ resultado\\.\\ Sin\\ fertilizante\\ fosfatado,\\ el\\ ácido\\ húmico\\ no\\ cambió\\ el\\ peso\\ de\\ la\\ parte\\ aérea\\.\\ Con\\ 200\\ kg\\ de\\ P<sub>2</sub>O<sub>5</sub>\\ por\\ hectárea,\\ las\\ plantas\\ tenían\\ 4,49\\ g\\ de\\ parte\\ aérea\\ a\\ los\\ tres\\ meses\\ con\\ ácido\\ húmico,\\ frente\\ a\\ 0,62\\ g\\ sin\\ él\\ \\(Roni\\ et\\ al\\.,\\ 2005\\)\\.</li><li><strong>Cuatro\\ leguminosas\\ en\\ suelo\\ mineral\\ ácido\\ \\(CM,\\ CC,\\ CP,\\ PJ\\)\\.</strong>\\ La\\ parte\\ aérea\\ y\\ las\\ raíces\\ crecieron\\ más\\ con\\ ácido\\ húmico,\\ y\\ la\\ diferencia\\ dependió\\ de\\ la\\ especie\\.\\ El\\ efecto\\ fue\\ significativamente\\ mejor\\ cuando\\ también\\ se\\ aplicaron\\ rizobio\\ y\\ micorriza\\ \\(Utama\\ y\\ Yahya,\\ 2003,\\ resumen\\)\\.</li><li><strong><em>Centrosema\\ pubescens</em>\\ y\\ kudzú\\ tropical\\ con\\ microbios\\ del\\ suelo\\.</strong>\\ Un\\ resultado\\ dispar:\\ sin\\ peso\\ adicional\\ de\\ la\\ parte\\ aérea\\ junto\\ con\\ micorriza\\ sola,\\ y\\ un\\ poco\\ más\\ junto\\ con\\ una\\ mezcla\\ completa\\ de\\ microbios\\ en\\ la\\ segunda\\ cosecha\\ \\(Karti\\ et\\ al\\.,\\ 2009\\)\\.</li><li><strong>Arena\\ que\\ deja\\ la\\ minería\\ de\\ estaño\\.</strong>\\ Un\\ polvo\\ de\\ ácido\\ húmico\\ pudo\\ reemplazar\\ la\\ capa\\ superficial\\ de\\ suelo\\ para\\ <em>Centrosema\\ pubescens</em>\\ y\\ <em>Calopogonium\\ mucunoides</em>\\.\\ El\\ kudzú\\ tropical\\ creció\\ bien\\ con\\ micorriza\\ sola\\ \\(Wandasari,\\ 2005,\\ resumen\\)\\.</li></ul><p>En\\ la\\ práctica:\\ mantenga\\ el\\ fosfato\\ en\\ el\\ plan\\ cuando\\ agregue\\ un\\ acondicionador\\ de\\ ácido\\ húmico\\ en\\ la\\ siembra\\.</p>)(<h2>Notas\\ de\\ combinación\\ por\\ especie</h2>)",
+   "put": "<h2>Qué muestran los ensayos con leguminosas de cobertura</h2><p>Investigadores de Indonesia han probado ácido húmico en varias de las leguminosas que vendemos. Fueron ensayos en maceta y en invernadero con otros productos húmicos, no con SoilBoost EA; tómelos como una guía de qué probar, no como un resultado prometido.</p><ul><li><strong>Kudzú tropical (<em>Pueraria phaseoloides</em>, vendido como <em>Pueraria javanica</em>).</strong> El fosfato decidió el resultado. Sin fertilizante fosfatado, el ácido húmico no cambió el peso de la parte aérea. Con 200 kg de P<sub>2</sub>O<sub>5</sub> por hectárea, las plantas tenían 4,49 g de parte aérea a los tres meses con ácido húmico, frente a 0,62 g sin él (Roni et al., 2005).</li><li><strong>Cuatro leguminosas en suelo mineral ácido (CM, CC, CP, PJ).</strong> La parte aérea y las raíces crecieron más con ácido húmico, y la diferencia dependió de la especie. El efecto fue significativamente mejor cuando también se aplicaron rizobio y micorriza (Utama y Yahya, 2003, resumen).</li><li><strong><em>Centrosema pubescens</em> y kudzú tropical con microbios del suelo.</strong> Un resultado dispar: sin peso adicional de la parte aérea junto con micorriza sola, y un poco más junto con una mezcla completa de microbios en la segunda cosecha (Karti et al., 2009).</li><li><strong>Arena que deja la minería de estaño.</strong> Un polvo de ácido húmico pudo reemplazar la capa superficial de suelo para <em>Centrosema pubescens</em> y <em>Calopogonium mucunoides</em>. El kudzú tropical creció bien con micorriza sola (Wandasari, 2005, resumen).</li></ul><p>En la práctica: mantenga el fosfato en el plan cuando agregue un acondicionador de ácido húmico en la siembra.</p>\\1",
+   "expected": 1
+  },
+  {
+   "id": "pairing-sources-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-cover-crop-pairing-guide"
+   ],
+   "find": "(TOT/TT-501\\.pdf\">MPOB PDF</a>\\s*</li>)(?!<li>Karti,\\ P\\.D\\.M\\.H\\.,\\ Budi,\\ S\\.W\\.\\ y\\ Mardatin,\\ N\\.F\\.\\ \\(2009\\)\\.\\ Optimalisasi\\ kerja\\ Mycofer\\ dengan\\ augmentasi\\ mikroorganisme\\ tanah\\ potensial\\ dan\\ asam\\ humat\\ untuk\\ rehabilitasi\\ lahan\\ marginal\\ dan\\ terdegradasi\\ di\\ Indonesia\\.\\ <em>Jurnal\\ Ilmu\\ Pertanian\\ Indonesia</em>\\ 14\\(2\\):\\ 118\\-131\\.\\ <a\\ href=\"https://journal\\.ipb\\.ac\\.id/index\\.php/JIPI/article/download/6515/5036\"\\ target=\"_blank\"\\ rel=\"noopener\">journal\\.ipb\\.ac\\.id</a></li><li>Roni,\\ N\\.G\\.K\\.,\\ Soedarmadi,\\ H\\.\\ y\\ Setiadi,\\ Y\\.\\ \\(2005\\)\\.\\ Pertumbuhan\\ dan\\ produksi\\ kudzu\\ tropika\\ \\(<em>Pueraria\\ phaseoloides</em>\\ Benth\\.\\)\\ yang\\ diberi\\ asam\\ humat\\ dan\\ pupuk\\ fosfat\\.\\ <em>Majalah\\ Ilmiah\\ Peternakan</em>\\ 8\\(2\\)\\.\\ <a\\ href=\"https://ojs\\.unud\\.ac\\.id/index\\.php/mip/article/view/1684\"\\ target=\"_blank\"\\ rel=\"noopener\">ojs\\.unud\\.ac\\.id</a></li><li>Utama,\\ M\\.Z\\.H\\.\\ y\\ Yahya,\\ S\\.\\ \\(2003\\)\\.\\ Peranan\\ mikoriza\\ VA,\\ rhizobium\\ dan\\ asam\\ humat\\ pada\\ pertumbuhan\\ dan\\ kadar\\ hara\\ beberapa\\ spesies\\ legum\\ penutup\\ tanah\\.\\ <em>Buletin\\ Agronomi</em>\\ 31\\(3\\):\\ 94\\-99\\.\\ <a\\ href=\"https://journal\\.ipb\\.ac\\.id/index\\.php/jurnalagronomi/article/view/1474\"\\ target=\"_blank\"\\ rel=\"noopener\">journal\\.ipb\\.ac\\.id</a></li><li>Wandasari,\\ R\\.\\ \\(2005\\)\\.\\ Peranan\\ mikoriza\\ dan\\ pembenah\\ tanah\\ terhadap\\ produksi\\ beberapa\\ leguminosa\\ pada\\ tailing\\ berupa\\ pasir\\ pasca\\ penambangan\\ timah\\.\\ Tesis\\ de\\ grado,\\ IPB\\ University\\.\\ <a\\ href=\"https://agris\\.fao\\.org/search/en/records/65fc22d9ce216acd4b80deac\"\\ target=\"_blank\"\\ rel=\"noopener\">agris\\.fao\\.org</a></li>)",
+   "put": "\\1<li>Karti, P.D.M.H., Budi, S.W. y Mardatin, N.F. (2009). Optimalisasi kerja Mycofer dengan augmentasi mikroorganisme tanah potensial dan asam humat untuk rehabilitasi lahan marginal dan terdegradasi di Indonesia. <em>Jurnal Ilmu Pertanian Indonesia</em> 14(2): 118-131. <a href=\"https://journal.ipb.ac.id/index.php/JIPI/article/download/6515/5036\" target=\"_blank\" rel=\"noopener\">journal.ipb.ac.id</a></li><li>Roni, N.G.K., Soedarmadi, H. y Setiadi, Y. (2005). Pertumbuhan dan produksi kudzu tropika (<em>Pueraria phaseoloides</em> Benth.) yang diberi asam humat dan pupuk fosfat. <em>Majalah Ilmiah Peternakan</em> 8(2). <a href=\"https://ojs.unud.ac.id/index.php/mip/article/view/1684\" target=\"_blank\" rel=\"noopener\">ojs.unud.ac.id</a></li><li>Utama, M.Z.H. y Yahya, S. (2003). Peranan mikoriza VA, rhizobium dan asam humat pada pertumbuhan dan kadar hara beberapa spesies legum penutup tanah. <em>Buletin Agronomi</em> 31(3): 94-99. <a href=\"https://journal.ipb.ac.id/index.php/jurnalagronomi/article/view/1474\" target=\"_blank\" rel=\"noopener\">journal.ipb.ac.id</a></li><li>Wandasari, R. (2005). Peranan mikoriza dan pembenah tanah terhadap produksi beberapa leguminosa pada tailing berupa pasir pasca penambangan timah. Tesis de grado, IPB University. <a href=\"https://agris.fao.org/search/en/records/65fc22d9ce216acd4b80deac\" target=\"_blank\" rel=\"noopener\">agris.fao.org</a></li>",
+   "expected": 1
+  },
+  {
+   "id": "pairing-section-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-cover-crop-pairing-guide"
+   ],
+   "find": "(?<!<h2>Apa\\ yang\\ ditunjukkan\\ uji\\ pada\\ legum\\ penutup\\ tanah</h2><p>Peneliti\\ di\\ Indonesia\\ telah\\ menguji\\ asam\\ humat\\ pada\\ beberapa\\ legum\\ yang\\ kami\\ jual\\.\\ Semuanya\\ uji\\ pot\\ dan\\ rumah\\ kaca\\ dengan\\ produk\\ humat\\ lain,\\ bukan\\ SoilBoost\\ EA,\\ jadi\\ gunakan\\ sebagai\\ petunjuk\\ tentang\\ apa\\ yang\\ perlu\\ diuji,\\ bukan\\ sebagai\\ hasil\\ yang\\ dijanjikan\\.</p><ul><li><strong>Kudzu\\ tropis\\ \\(<em>Pueraria\\ phaseoloides</em>,\\ dijual\\ sebagai\\ <em>Pueraria\\ javanica</em>\\)\\.</strong>\\ Fosfat\\ yang\\ menentukan\\ hasilnya\\.\\ Tanpa\\ pupuk\\ fosfat,\\ asam\\ humat\\ tidak\\ mengubah\\ bobot\\ tajuk\\.\\ Dengan\\ 200\\ kg\\ P<sub>2</sub>O<sub>5</sub>\\ per\\ hektare,\\ bobot\\ tajuk\\ setelah\\ tiga\\ bulan\\ mencapai\\ 4,49\\ g\\ dengan\\ asam\\ humat,\\ dibandingkan\\ 0,62\\ g\\ tanpa\\ asam\\ humat\\ \\(Roni\\ et\\ al\\.,\\ 2005\\)\\.</li><li><strong>Empat\\ legum\\ di\\ tanah\\ mineral\\ masam\\ \\(CM,\\ CC,\\ CP,\\ PJ\\)\\.</strong>\\ Tajuk\\ dan\\ akar\\ tumbuh\\ lebih\\ besar\\ dengan\\ asam\\ humat,\\ dan\\ besarnya\\ perbedaan\\ bergantung\\ pada\\ spesies\\.\\ Hasilnya\\ nyata\\ lebih\\ baik\\ bila\\ rhizobium\\ dan\\ mikoriza\\ juga\\ diberikan\\ \\(Utama\\ dan\\ Yahya,\\ 2003,\\ abstrak\\)\\.</li><li><strong><em>Centrosema\\ pubescens</em>\\ dan\\ kudzu\\ tropis\\ bersama\\ mikroba\\ tanah\\.</strong>\\ Hasilnya\\ beragam:\\ tidak\\ ada\\ tambahan\\ bobot\\ tajuk\\ bila\\ hanya\\ bersama\\ mikoriza,\\ dan\\ sedikit\\ lebih\\ tinggi\\ bersama\\ campuran\\ mikroba\\ lengkap\\ pada\\ panen\\ kedua\\ \\(Karti\\ et\\ al\\.,\\ 2009\\)\\.</li><li><strong>Pasir\\ tailing\\ timah\\.</strong>\\ Serbuk\\ asam\\ humat\\ dapat\\ menggantikan\\ tanah\\ pucuk\\ untuk\\ <em>Centrosema\\ pubescens</em>\\ dan\\ <em>Calopogonium\\ mucunoides</em>\\.\\ Kudzu\\ tropis\\ tumbuh\\ baik\\ dengan\\ mikoriza\\ saja\\ \\(Wandasari,\\ 2005,\\ abstrak\\)\\.</li></ul><p>Dalam\\ praktik:\\ tetap\\ masukkan\\ fosfat\\ dalam\\ rencana\\ bila\\ Anda\\ menambahkan\\ pembenah\\ tanah\\ asam\\ humat\\ saat\\ tanam\\.</p>)(<h2>Catatan\\ perpaduan\\ per\\ spesies</h2>)",
+   "put": "<h2>Apa yang ditunjukkan uji pada legum penutup tanah</h2><p>Peneliti di Indonesia telah menguji asam humat pada beberapa legum yang kami jual. Semuanya uji pot dan rumah kaca dengan produk humat lain, bukan SoilBoost EA, jadi gunakan sebagai petunjuk tentang apa yang perlu diuji, bukan sebagai hasil yang dijanjikan.</p><ul><li><strong>Kudzu tropis (<em>Pueraria phaseoloides</em>, dijual sebagai <em>Pueraria javanica</em>).</strong> Fosfat yang menentukan hasilnya. Tanpa pupuk fosfat, asam humat tidak mengubah bobot tajuk. Dengan 200 kg P<sub>2</sub>O<sub>5</sub> per hektare, bobot tajuk setelah tiga bulan mencapai 4,49 g dengan asam humat, dibandingkan 0,62 g tanpa asam humat (Roni et al., 2005).</li><li><strong>Empat legum di tanah mineral masam (CM, CC, CP, PJ).</strong> Tajuk dan akar tumbuh lebih besar dengan asam humat, dan besarnya perbedaan bergantung pada spesies. Hasilnya nyata lebih baik bila rhizobium dan mikoriza juga diberikan (Utama dan Yahya, 2003, abstrak).</li><li><strong><em>Centrosema pubescens</em> dan kudzu tropis bersama mikroba tanah.</strong> Hasilnya beragam: tidak ada tambahan bobot tajuk bila hanya bersama mikoriza, dan sedikit lebih tinggi bersama campuran mikroba lengkap pada panen kedua (Karti et al., 2009).</li><li><strong>Pasir tailing timah.</strong> Serbuk asam humat dapat menggantikan tanah pucuk untuk <em>Centrosema pubescens</em> dan <em>Calopogonium mucunoides</em>. Kudzu tropis tumbuh baik dengan mikoriza saja (Wandasari, 2005, abstrak).</li></ul><p>Dalam praktik: tetap masukkan fosfat dalam rencana bila Anda menambahkan pembenah tanah asam humat saat tanam.</p>\\1",
+   "expected": 1
+  },
+  {
+   "id": "pairing-sources-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-cover-crop-pairing-guide"
+   ],
+   "find": "(TOT/TT-501\\.pdf\">MPOB PDF</a>\\s*</li>)(?!<li>Karti,\\ P\\.D\\.M\\.H\\.,\\ Budi,\\ S\\.W\\.\\ dan\\ Mardatin,\\ N\\.F\\.\\ \\(2009\\)\\.\\ Optimalisasi\\ kerja\\ Mycofer\\ dengan\\ augmentasi\\ mikroorganisme\\ tanah\\ potensial\\ dan\\ asam\\ humat\\ untuk\\ rehabilitasi\\ lahan\\ marginal\\ dan\\ terdegradasi\\ di\\ Indonesia\\.\\ <em>Jurnal\\ Ilmu\\ Pertanian\\ Indonesia</em>\\ 14\\(2\\):\\ 118\\-131\\.\\ <a\\ href=\"https://journal\\.ipb\\.ac\\.id/index\\.php/JIPI/article/download/6515/5036\"\\ target=\"_blank\"\\ rel=\"noopener\">journal\\.ipb\\.ac\\.id</a></li><li>Roni,\\ N\\.G\\.K\\.,\\ Soedarmadi,\\ H\\.\\ dan\\ Setiadi,\\ Y\\.\\ \\(2005\\)\\.\\ Pertumbuhan\\ dan\\ produksi\\ kudzu\\ tropika\\ \\(<em>Pueraria\\ phaseoloides</em>\\ Benth\\.\\)\\ yang\\ diberi\\ asam\\ humat\\ dan\\ pupuk\\ fosfat\\.\\ <em>Majalah\\ Ilmiah\\ Peternakan</em>\\ 8\\(2\\)\\.\\ <a\\ href=\"https://ojs\\.unud\\.ac\\.id/index\\.php/mip/article/view/1684\"\\ target=\"_blank\"\\ rel=\"noopener\">ojs\\.unud\\.ac\\.id</a></li><li>Utama,\\ M\\.Z\\.H\\.\\ dan\\ Yahya,\\ S\\.\\ \\(2003\\)\\.\\ Peranan\\ mikoriza\\ VA,\\ rhizobium\\ dan\\ asam\\ humat\\ pada\\ pertumbuhan\\ dan\\ kadar\\ hara\\ beberapa\\ spesies\\ legum\\ penutup\\ tanah\\.\\ <em>Buletin\\ Agronomi</em>\\ 31\\(3\\):\\ 94\\-99\\.\\ <a\\ href=\"https://journal\\.ipb\\.ac\\.id/index\\.php/jurnalagronomi/article/view/1474\"\\ target=\"_blank\"\\ rel=\"noopener\">journal\\.ipb\\.ac\\.id</a></li><li>Wandasari,\\ R\\.\\ \\(2005\\)\\.\\ Peranan\\ mikoriza\\ dan\\ pembenah\\ tanah\\ terhadap\\ produksi\\ beberapa\\ leguminosa\\ pada\\ tailing\\ berupa\\ pasir\\ pasca\\ penambangan\\ timah\\.\\ Skripsi,\\ IPB\\ University\\.\\ <a\\ href=\"https://agris\\.fao\\.org/search/en/records/65fc22d9ce216acd4b80deac\"\\ target=\"_blank\"\\ rel=\"noopener\">agris\\.fao\\.org</a></li>)",
+   "put": "\\1<li>Karti, P.D.M.H., Budi, S.W. dan Mardatin, N.F. (2009). Optimalisasi kerja Mycofer dengan augmentasi mikroorganisme tanah potensial dan asam humat untuk rehabilitasi lahan marginal dan terdegradasi di Indonesia. <em>Jurnal Ilmu Pertanian Indonesia</em> 14(2): 118-131. <a href=\"https://journal.ipb.ac.id/index.php/JIPI/article/download/6515/5036\" target=\"_blank\" rel=\"noopener\">journal.ipb.ac.id</a></li><li>Roni, N.G.K., Soedarmadi, H. dan Setiadi, Y. (2005). Pertumbuhan dan produksi kudzu tropika (<em>Pueraria phaseoloides</em> Benth.) yang diberi asam humat dan pupuk fosfat. <em>Majalah Ilmiah Peternakan</em> 8(2). <a href=\"https://ojs.unud.ac.id/index.php/mip/article/view/1684\" target=\"_blank\" rel=\"noopener\">ojs.unud.ac.id</a></li><li>Utama, M.Z.H. dan Yahya, S. (2003). Peranan mikoriza VA, rhizobium dan asam humat pada pertumbuhan dan kadar hara beberapa spesies legum penutup tanah. <em>Buletin Agronomi</em> 31(3): 94-99. <a href=\"https://journal.ipb.ac.id/index.php/jurnalagronomi/article/view/1474\" target=\"_blank\" rel=\"noopener\">journal.ipb.ac.id</a></li><li>Wandasari, R. (2005). Peranan mikoriza dan pembenah tanah terhadap produksi beberapa leguminosa pada tailing berupa pasir pasca penambangan timah. Skripsi, IPB University. <a href=\"https://agris.fao.org/search/en/records/65fc22d9ce216acd4b80deac\" target=\"_blank\" rel=\"noopener\">agris.fao.org</a></li>",
+   "expected": 1
+  }
+ ]
+}
