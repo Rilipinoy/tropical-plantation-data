@@ -1,0 +1,1352 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "outdated": [],
+ "patch": "cs-058-soilboost-accuracy",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "improved growth by less than 5%."
+   ],
+   "n": 2,
+   "near": "d +19 to +22% biomass, while about half the trials in the largest meta-analysis improved growth by less than 5%. Source material matters more than dose, and overdosing reduces the response rat",
+   "note": false,
+   "rule": "faq-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "meningkatkan pertumbuhan kurang daripada 5%."
+   ],
+   "n": 2,
+   "near": "sim, manakala kira-kira separuh daripada percubaan dalam meta-analisis terbesar meningkatkan pertumbuhan kurang daripada 5%. Bahan sumber lebih penting daripada dos, dan dos berlebihan mengurangkan tindak",
+   "note": false,
+   "rule": "faq-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "meningkatkan pertumbuhan kurang dari 5%."
+   ],
+   "n": 2,
+   "near": " +22% biomassa, sementara sekitar separuh uji coba dalam meta-analisis terbesar meningkatkan pertumbuhan kurang dari 5%. Bahan sumber lebih penting daripada dosis, dan dosis berlebih justru mengurangi",
+   "note": false,
+   "rule": "faq-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "mejoraron el crecimiento en menos de 5%."
+   ],
+   "n": 2,
+   "near": "masa, mientras que cerca de la mitad de los ensayos del metaanálisis más amplio mejoraron el crecimiento en menos de 5%. El material de origen importa más que la dosis, y la sobredosificación reduce l",
+   "note": false,
+   "rule": "faq-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-durian-fruit-trees-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "SoilBoost EA is normally used alongside NPK fertilisers and micronutrients."
+   ],
+   "n": 1,
+   "near": "ummary>Can I mix SoilBoost EA with other fertilisers?</summary><p>Usually, yes. SoilBoost EA is normally used alongside NPK fertilisers and micronutrients. Humic solutions can form deposits with some products, so do a jar test with you",
+   "note": false,
+   "rule": "durian-question-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-durian-fruit-trees-guide",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "SoilBoost EA lazimnya digunakan bersama baja NPK dan mikronutrien."
+   ],
+   "n": 1,
+   "near": "ah saya mencampurkan SoilBoost EA dengan baja lain?</summary><p>Biasanya boleh. SoilBoost EA lazimnya digunakan bersama baja NPK dan mikronutrien. Larutan humik boleh membentuk mendapan dengan sesetengah produk, jadi buat ujia",
+   "note": false,
+   "rule": "durian-question-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-durian-fruit-trees-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "SoilBoost EA umumnya digunakan bersama pupuk NPK dan unsur mikro."
+   ],
+   "n": 1,
+   "near": "ary>Bisakah SoilBoost EA dicampur dengan pupuk lain?</summary><p>Biasanya bisa. SoilBoost EA umumnya digunakan bersama pupuk NPK dan unsur mikro. Larutan humat dapat membentuk endapan dengan beberapa produk, jadi lakukan uji ",
+   "note": false,
+   "rule": "durian-question-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-durian-fruit-trees-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "SoilBoost EA se utiliza normalmente junto con fertilizantes NPK y micronutrientes."
+   ],
+   "n": 1,
+   "near": "o mezclar SoilBoost EA con otros fertilizantes?</summary><p>Por lo general, sí. SoilBoost EA se utiliza normalmente junto con fertilizantes NPK y micronutrientes. Las soluciones húmicas pueden formar depósitos con algunos productos, así que h",
+   "note": false,
+   "rule": "durian-question-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "averaged 28 to 29% response while peat-derived"
+   ],
+   "n": 2,
+   "near": " significant. Source material matters greatly: compost-derived humic substances averaged 28 to 29% response while peat-derived averaged a non-significant 4%. Dose response is not linear, and higher rates ca",
+   "note": false,
+   "rule": "research-faq-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "mencatat purata tindak balas 28 hingga 29% manakala yang daripada gambut"
+   ],
+   "n": 2,
+   "near": "an dari segi agronomi. Bahan sumber sangat penting: bahan humik daripada kompos mencatat purata tindak balas 28 hingga 29% manakala yang daripada gambut mencatat purata 4% yang tidak signifikan. Tindak balas dos tidak linear, dan ka",
+   "note": false,
+   "rule": "research-faq-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "rata-rata memberi respons 28 sampai 29%, sedangkan yang dari gambut"
+   ],
+   "n": 2,
+   "near": "nifikan secara agronomis. Bahan asal sangat menentukan: bahan humat dari kompos rata-rata memberi respons 28 sampai 29%, sedangkan yang dari gambut rata-rata 4% dan tidak signifikan. Respons dosis tidak linear, dan dosis yang l",
+   "note": false,
+   "rule": "research-faq-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-observations",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "promediaron una respuesta del 28 a 29%, mientras que las derivadas de turba"
+   ],
+   "n": 2,
+   "near": "l material de origen importa mucho: las sustancias húmicas derivadas de compost promediaron una respuesta del 28 a 29%, mientras que las derivadas de turba promediaron un 4% no significativo. La relación dosis-respuesta no es lineal, y",
+   "note": false,
+   "rule": "research-faq-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "used alongside a normal fertiliser programme, not a fertiliser substitute, and it is not a"
+   ],
+   "n": 1,
+   "near": "crop-specific figures are planning defaults. SoilBoost EA is a soil conditioner used alongside a normal fertiliser programme, not a fertiliser substitute, and it is not a fungicide or pesticide. Humic acid is guaranteed at least 82 percent by laboratory analysis. Typical an",
+   "note": false,
+   "rule": "calculator-urea-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "digunakan bersama program baja biasa, bukan pengganti baja, dan bukan racun kulat atau rac"
+   ],
+   "n": 1,
+   "near": "kut tanaman ialah nilai lalai perancangan. SoilBoost EA ialah perapi tanah yang digunakan bersama program baja biasa, bukan pengganti baja, dan bukan racun kulat atau racun perosak. Asid humik dijamin sekurang-kurangnya 82 peratus mengikut analisis makmal. Anal",
+   "note": false,
+   "rule": "calculator-urea-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "digunakan bersama program pemupukan biasa, bukan pengganti pupuk, dan bukan fungisida atau"
+   ],
+   "n": 1,
+   "near": "anaman adalah nilai bawaan perencanaan. SoilBoost EA adalah pembenah tanah yang digunakan bersama program pemupukan biasa, bukan pengganti pupuk, dan bukan fungisida atau pestisida. Asam humat dijamin sedikitnya 82 persen berdasarkan analisis laboratorium. Anal",
+   "note": false,
+   "rule": "calculator-urea-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "junto con un programa de fertilización normal, no sustituye al fertilizante, y no es un fu"
+   ],
+   "n": 1,
+   "near": "minados de planificación. SoilBoost EA es un acondicionador de suelo que se usa junto con un programa de fertilización normal, no sustituye al fertilizante, y no es un fungicida ni un plaguicida. Ácido húmico garantizado: al menos 82 por ciento de ácido húmico según análisis",
+   "note": false,
+   "rule": "calculator-urea-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "application rate, plant type and growing conditions."
+   ],
+   "n": 1,
+   "near": "ght by roughly 21% on average, with the response depending on the humic source, application rate, plant type and growing conditions. These figures come from the wider humic-acid literature, not from SoilBoost EA ",
+   "note": false,
+   "rule": "leonardite-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "kadar aplikasi, jenis tanaman dan keadaan pertumbuhan."
+   ],
+   "n": 1,
+   "near": "21% secara purata, dengan tindak balas yang bergantung pada sumber bahan humik, kadar aplikasi, jenis tanaman dan keadaan pertumbuhan. Angka-angka ini berasal dari literatur asid humik yang lebih luas, bukan dari u",
+   "note": false,
+   "rule": "leonardite-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "dosis aplikasi, jenis tanaman, dan kondisi pertumbuhan."
+   ],
+   "n": 1,
+   "near": "tar 21% secara rata-rata, dengan respons yang bergantung pada sumber zat humat, dosis aplikasi, jenis tanaman, dan kondisi pertumbuhan. Angka-angka ini berasal dari literatur asam humat yang lebih luas, bukan dari u",
+   "note": false,
+   "rule": "leonardite-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "la dosis de aplicación, el tipo de planta y las condiciones de cultivo."
+   ],
+   "n": 1,
+   "near": "adamente un 21% en promedio, con una respuesta que depende de la fuente húmica, la dosis de aplicación, el tipo de planta y las condiciones de cultivo. Estas cifras provienen de la literatura general sobre ácido húmico, no de ensay",
+   "note": false,
+   "rule": "leonardite-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "key": "body_html",
+   "locale": "pt-BR",
+   "matched": [
+    "da dose, do tipo de planta e das condições de cultivo."
+   ],
+   "n": 1,
+   "near": "ssa seca das raízes em cerca de 21%, com a resposta dependendo da fonte húmica, da dose, do tipo de planta e das condições de cultivo. Esses números vêm da literatura geral sobre ácido húmico, e não de ensaios com ",
+   "note": false,
+   "rule": "leonardite-pt-BR",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "humic-acid-for-coconut",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "root dry weight by 21% on average (Rose et al. 2014)."
+   ],
+   "n": 1,
+   "near": " of 81 papers found that humic substances increased shoot dry weight by 22% and root dry weight by 21% on average (Rose et al. 2014). The source of the humic material and the application rate mattered most, the re",
+   "note": false,
+   "rule": "coconut-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Apply SoilBoost EA at the label rate in May and again in August."
+   ],
+   "n": 1,
+   "near": "ion, 2026 catalogue; the quantity for your site is confirmed on the quotation). Apply SoilBoost EA at the label rate in May and again in August. Keep the urea programme split into four applications (April, June, August, Octo",
+   "note": false,
+   "rule": "urea-article-plan-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "(Year 1, May and August):"
+   ],
+   "n": 1,
+   "near": "osing palm canopy or in a dry spell.</p>\n\n  <p><strong>SoilBoost EA Application (Year 1, May and August):</strong><br>\n  • Apply SoilBoost EA at the label rate, in May and August.<br>\n ",
+   "note": false,
+   "rule": "urea-article-heading-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Apply SoilBoost EA at the label rate, in May and August."
+   ],
+   "n": 1,
+   "near": "><strong>SoilBoost EA Application (Year 1, May and September):</strong><br>\n  • Apply SoilBoost EA at the label rate, in May and August.<br>\n  • Scatter uniformly across the interrow space and beneath the palm canopy",
+   "note": false,
+   "rule": "urea-article-list-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "August: third dose, together with the second SoilBoost EA application."
+   ],
+   "n": 1,
+   "near": "ter PJ emergence.<br>\n  • June: second dose, after the PJ canopy flush.<br>\n  • August: third dose, together with the second SoilBoost EA application.<br>\n  • October: fourth dose, applied before the monsoon to spread the leaching",
+   "note": false,
+   "rule": "urea-article-august-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Gunakan SoilBoost EA pada kadar label pada Mei dan sekali lagi pada Ogos."
+   ],
+   "n": 1,
+   "near": "Chemiseed, katalog 2026; kuantiti untuk tapak anda disahkan dalam sebut harga). Gunakan SoilBoost EA pada kadar label pada Mei dan sekali lagi pada Ogos. Kekalkan program urea yang dibahagikan kepada empat aplikasi (April, Jun, Ogos,",
+   "note": false,
+   "rule": "urea-article-plan-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "(Tahun 1, Mei dan Ogos):"
+   ],
+   "n": 1,
+   "near": "kin tertutup atau semasa musim kering.</p>\n\n\n  <p><strong>Aplikasi SoilBoost EA (Tahun 1, Mei dan Ogos):</strong><br>\n  • Gunakan SoilBoost EA pada kadar label, pada Mei dan Ogos.<br>\n",
+   "note": false,
+   "rule": "urea-article-heading-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Gunakan SoilBoost EA pada kadar label, pada Mei dan Ogos."
+   ],
+   "n": 1,
+   "near": "<p><strong>Aplikasi SoilBoost EA (Tahun 1, Mei dan September):</strong><br>\n  • Gunakan SoilBoost EA pada kadar label, pada Mei dan Ogos.<br>\n  • Taburkan secara seragam di ruang antara barisan dan di bawah kanopi kel",
+   "note": false,
+   "rule": "urea-article-list-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Ogos: dos ketiga, serentak dengan aplikasi SoilBoost EA kedua."
+   ],
+   "n": 1,
+   "near": "pas PJ bercambah.<br>\n  • Jun: dos kedua, selepas kanopi PJ berkembang.<br>\n  • Ogos: dos ketiga, serentak dengan aplikasi SoilBoost EA kedua.<br>\n  • Oktober: dos keempat, dibekalkan sebelum monsun untuk menyebarkan risik",
+   "note": false,
+   "rule": "urea-article-august-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Aplikasikan SoilBoost EA dengan dosis sesuai label pada bulan Mei dan sekali lagi pada bul"
+   ],
+   "n": 1,
+   "near": "hemiseed, katalog 2026; jumlah untuk lokasi Anda dikonfirmasi dalam penawaran). Aplikasikan SoilBoost EA dengan dosis sesuai label pada bulan Mei dan sekali lagi pada bulan Agustus. Pertahankan program urea yang dibagi menjadi empat aplikasi (April, Juni, Agust",
+   "note": false,
+   "rule": "urea-article-plan-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "(Tahun 1, Mei dan Agustus):"
+   ],
+   "n": 1,
+   "near": " mulai menutup atau saat musim kering.</p>\n\n\n  <p><strong>Aplikasi SoilBoost EA (Tahun 1, Mei dan Agustus):</strong><br>\n  • Aplikasikan SoilBoost EA dengan dosis sesuai label, pada bulan",
+   "note": false,
+   "rule": "urea-article-heading-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Aplikasikan SoilBoost EA dengan dosis sesuai label, pada bulan Mei dan Agustus."
+   ],
+   "n": 1,
+   "near": "<p><strong>Aplikasi SoilBoost EA (Tahun 1, Mei dan September):</strong><br>\n  • Aplikasikan SoilBoost EA dengan dosis sesuai label, pada bulan Mei dan Agustus.<br>\n  • Sebarkan secara merata di sela-sela barisan dan di bawah kanopi kelapa ",
+   "note": false,
+   "rule": "urea-article-list-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Agustus: dosis ketiga, bersamaan dengan aplikasi SoilBoost EA kedua."
+   ],
+   "n": 1,
+   "near": "setelah PJ muncul.<br>\n  • Juni: dosis kedua, setelah kanopi PJ tumbuh.<br>\n  • Agustus: dosis ketiga, bersamaan dengan aplikasi SoilBoost EA kedua.<br>\n  • Oktober: dosis keempat, diaplikasikan sebelum musim hujan untuk menyeba",
+   "note": false,
+   "rule": "urea-article-august-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Aplique SoilBoost EA a la dosis de la etiqueta en mayo y nuevamente en agosto."
+   ],
+   "n": 1,
+   "near": "endación de Chemiseed; la cantidad para su sitio se confirma en la cotización). Aplique SoilBoost EA a la dosis de la etiqueta en mayo y nuevamente en agosto. Mantenga el programa de urea fraccionado en cuatro aplicaciones (abril, junio, ",
+   "note": false,
+   "rule": "urea-article-plan-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "(año 1, mayo y agosto):"
+   ],
+   "n": 1,
+   "near": "errando o durante un período seco.</p>\n\n  <p><strong>Aplicación de SoilBoost EA (año 1, mayo y agosto):</strong><br>\n  • Aplique SoilBoost EA a la dosis de la etiqueta, en mayo y agos",
+   "note": false,
+   "rule": "urea-article-heading-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Aplique SoilBoost EA a la dosis de la etiqueta, en mayo y agosto."
+   ],
+   "n": 1,
+   "near": "<strong>Aplicación de SoilBoost EA (año 1, mayo y septiembre):</strong><br>\n  • Aplique SoilBoost EA a la dosis de la etiqueta, en mayo y agosto.<br>\n  • Distribúyalo de manera uniforme en la entrelínea y bajo el dosel de la ",
+   "note": false,
+   "rule": "urea-article-list-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "reducing-urea-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Agosto: tercera dosis, junto con la segunda aplicación de SoilBoost EA."
+   ],
+   "n": 1,
+   "near": "br>\n  • Junio: segunda dosis, después del rebrote del follaje de la PJ.<br>\n  • Agosto: tercera dosis, junto con la segunda aplicación de SoilBoost EA.<br>\n  • Octubre: cuarta dosis, aplicada antes del monzón para repartir el riesg",
+   "note": false,
+   "rule": "urea-article-august-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "maximize-soilboost-ea-application-tips-plantation-managers",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "unless your agronomist has confirmed that a tank mix or blend is compatible."
+   ],
+   "n": 1,
+   "near": "before mixing. Apply SoilBoost EA separately from pesticides and other products unless your agronomist has confirmed that a tank mix or blend is compatible.</p><p>Store properly. Keep bags sealed, dry and out of direct sunlight, and fol",
+   "note": false,
+   "rule": "tips-urea-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "maximize-soilboost-ea-application-tips-plantation-managers",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "bahawa campuran tangki atau adunan itu serasi."
+   ],
+   "n": 1,
+   "near": "da racun perosak dan produk lain melainkan ahli agronomi anda telah mengesahkan bahawa campuran tangki atau adunan itu serasi.</p><p>Simpan dengan betul. Pastikan beg tertutup rapat, kering dan jauh daripad",
+   "note": false,
+   "rule": "tips-urea-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "maximize-soilboost-ea-application-tips-plantation-managers",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "bahwa campuran tangki atau campuran bahan tersebut kompatibel."
+   ],
+   "n": 1,
+   "near": "A terpisah dari pestisida dan produk lain kecuali agronom Anda telah memastikan bahwa campuran tangki atau campuran bahan tersebut kompatibel.</p><p>Simpan dengan benar. Jaga kemasan tetap tertutup, kering, dan jauh dari s",
+   "note": false,
+   "rule": "tips-urea-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "maximize-soilboost-ea-application-tips-plantation-managers",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "que una mezcla en tanque o un mezclado es compatible."
+   ],
+   "n": 1,
+   "near": "e los plaguicidas y de otros productos, a menos que su agrónomo haya confirmado que una mezcla en tanque o un mezclado es compatible.</p><p>Almacénelo correctamente. Mantenga los sacos cerrados, secos y lejos de l",
+   "note": false,
+   "rule": "tips-urea-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-cover-crop-pairing-malaysia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<h2>A sensible pairing programme</h2>"
+   ],
+   "n": 1,
+   "near": "ld be measured locally rather than assumed from the meta-analysis averages.</p>\n<h2>A sensible pairing programme</h2>\n<ul>\n<li>Establish and maintain the legume cover crop as the nitrogen and organ",
+   "note": false,
+   "rule": "pairing-section-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-cover-crop-pairing-malaysia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "10.3390/agronomy14122763</a>\n</li>"
+   ],
+   "n": 1,
+   "near": "4(12): 2763. <a href=\"https://doi.org/10.3390/agronomy14122763\">https://doi.org/10.3390/agronomy14122763</a>\n</li>\n</ul>",
+   "note": false,
+   "rule": "pairing-sources-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-cover-crop-pairing-malaysia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<h2>Program gandingan yang masuk akal</h2>"
+   ],
+   "n": 1,
+   "near": "ukur secara tempatan dan bukannya diandaikan daripada purata analisis meta.</p>\n<h2>Program gandingan yang masuk akal</h2>\n<ul>\n\n<li>Wujudkan dan kekalkan tanaman tutup bumi kekacang sebagai asas nitrog",
+   "note": false,
+   "rule": "pairing-section-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-cover-crop-pairing-malaysia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "10.3390/agronomy14122763</a></li>"
+   ],
+   "n": 1,
+   "near": "4(12): 2763. <a href=\"https://doi.org/10.3390/agronomy14122763\">https://doi.org/10.3390/agronomy14122763</a></li>\n\n\n</ul>",
+   "note": false,
+   "rule": "pairing-sources-ms",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-cover-crop-pairing-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<h2>Program pasangan yang masuk akal</h2>"
+   ],
+   "n": 1,
+   "near": " harus diukur secara lokal, bukan diasumsikan dari rata-rata meta-analisis.</p>\n<h2>Program pasangan yang masuk akal</h2>\n<ul>\n\n<li>Membangun dan memelihara tanaman penutup tanah legum sebagai dasar ni",
+   "note": false,
+   "rule": "pairing-section-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-cover-crop-pairing-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "10.3390/agronomy14122763</a></li>"
+   ],
+   "n": 1,
+   "near": "4(12): 2763. <a href=\"https://doi.org/10.3390/agronomy14122763\">https://doi.org/10.3390/agronomy14122763</a></li>\n\n\n</ul>",
+   "note": false,
+   "rule": "pairing-sources-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-cover-crop-pairing-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<h2>Un programa de combinación razonable</h2>"
+   ],
+   "n": 1,
+   "near": "ocalmente en lugar de suponerse a partir de los promedios del metaanálisis.</p>\n<h2>Un programa de combinación razonable</h2>\n<ul>\n<li>Establezca y mantenga la leguminosa de cobertura como base de nitrógen",
+   "note": false,
+   "rule": "pairing-section-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-cover-crop-pairing-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "10.3390/agronomy14122763</a>\n</li>"
+   ],
+   "n": 1,
+   "near": "4(12): 2763. <a href=\"https://doi.org/10.3390/agronomy14122763\">https://doi.org/10.3390/agronomy14122763</a>\n</li>\n</ul>",
+   "note": false,
+   "rule": "pairing-sources-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "mature tree as an annual top-up.</li>"
+   ],
+   "n": 1,
+   "near": "\n<strong>Tree crops:</strong> 20 to 50 g per planting hole, or 100 to 200 g per mature tree as an annual top-up.</li>\n</ul>\n<p>Reapply every 3 to 6 months through the growing season. Available in 2",
+   "note": false,
+   "rule": "product-25kg-urea-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "setiap pokok matang sebagai tambahan tahunan.</li>"
+   ],
+   "n": 1,
+   "near": "naman pokok:</strong> 20 hingga 50 g setiap lubang tanam, atau 100 hingga 200 g setiap pokok matang sebagai tambahan tahunan.</li>\n</ul>\n<p>Gunakan semula setiap 3 hingga 6 bulan sepanjang musim pertumbuhan. Di",
+   "note": false,
+   "rule": "product-25kg-urea-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "per pohon dewasa sebagai tambahan tahunan.</li>"
+   ],
+   "n": 1,
+   "near": ">Tanaman pohon:</strong> 20 sampai 50 g per lubang tanam, atau 100 sampai 200 g per pohon dewasa sebagai tambahan tahunan.</li>\n</ul>\n<p>Aplikasikan ulang setiap 3 sampai 6 bulan selama musim tanam. Tersedia",
+   "note": false,
+   "rule": "product-25kg-urea-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "por árbol adulto como refuerzo anual.</li>"
+   ],
+   "n": 1,
+   "near": "ong>Cultivos arbóreos:</strong> 20 a 50 g por hoyo de plantación, o 100 a 200 g por árbol adulto como refuerzo anual.</li>\n</ul>\n<p>Vuelva a aplicar cada 3 a 6 meses durante la temporada de crecimiento.",
+   "note": false,
+   "rule": "product-25kg-urea-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "par arbre adulte en apport annuel d'entretien.</li>"
+   ],
+   "n": 1,
+   "near": "g>Cultures arborées :</strong> 20 à 50 g par trou de plantation, ou 100 à 200 g par arbre adulte en apport annuel d'entretien.</li>\n</ul>\n<p>Renouvelez l'application tous les 3 à 6 mois pendant la saison de croi",
+   "note": false,
+   "rule": "product-25kg-urea-fr",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "pt-BR",
+   "matched": [
+    "por árvore adulta como reforço anual.</li>"
+   ],
+   "n": 1,
+   "near": "trong>Culturas arbóreas:</strong> 20 a 50 g por cova de plantio, ou 100 a 200 g por árvore adulta como reforço anual.</li>\n</ul>\n<p>Reaplique a cada 3 a 6 meses durante a safra. Disponível em sacos de 2",
+   "note": false,
+   "rule": "product-25kg-urea-pt-BR",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "th",
+   "matched": [
+    "ต่อต้นที่โตแล้ว เป็นการใส่เสริมรายปี</li>"
+   ],
+   "n": 1,
+   "near": ">\n<li>\n<strong>ไม้ยืนต้น:</strong> 20 ถึง 50 ก. ต่อหลุมปลูก หรือ 100 ถึง 200 ก. ต่อต้นที่โตแล้ว เป็นการใส่เสริมรายปี</li>\n</ul>\n<p>ใส่ซ้ำทุก 3 ถึง 6 เดือนตลอดฤดูปลูก มีขนาดถุง 25 กก. (40 ถุงต่อพาเลท) ส",
+   "note": false,
+   "rule": "product-25kg-urea-th",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "ar",
+   "matched": [
+    "للشجرة البالغة إضافةً سنوية.</li>"
+   ],
+   "n": 1,
+   "near": "ng>الأشجار:</strong> من 20 إلى 50 جراماً لكل حفرة زراعة، أو من 100 إلى 200 جرام للشجرة البالغة إضافةً سنوية.</li>\n</ul>\n<p>تُكرَّر الإضافة كل 3 إلى 6 أشهر خلال موسم النمو. متاح في عبوات 25 كجم ",
+   "note": false,
+   "rule": "product-25kg-urea-ar",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "which the authors describe as agronomically insignificant."
+   ],
+   "n": 1,
+   "near": "udies and a third of the root studies failed to improve growth by more than 5%, which the authors describe as agronomically insignificant. None of these figures is a claim for SoilBoost EA or a prediction for your site",
+   "note": false,
+   "rule": "product-1kg-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "100 to 200 g per mature tree annually</li>"
+   ],
+   "n": 1,
+   "near": "olution</li>\n<li>\n<strong>Tree crops:</strong> 20 to 50 g per planting hole, or 100 to 200 g per mature tree annually</li>\n</ul>\n<p>Best results when used in combination with established leguminous cove",
+   "note": false,
+   "rule": "product-1kg-urea-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Best results when used in combination with established leguminous cover crops."
+   ],
+   "n": 1,
+   "near": "strong> the product label says not to use SoilBoost EA with urea.</li>\n</ul>\n<p>Best results when used in combination with established leguminous cover crops. For a site-specific rate plan, contact our agronomy team.</p>\n<div style=\"margi",
+   "note": false,
+   "rule": "product-1kg-best-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "yang disifatkan oleh penulisnya sebagai tidak signifikan dari segi agronomi."
+   ],
+   "n": 1,
+   "near": "n satu pertiga daripada kajian akar tidak meningkatkan pertumbuhan melebihi 5%, yang disifatkan oleh penulisnya sebagai tidak signifikan dari segi agronomi. Tiada satu pun angka ini merupakan dakwaan untuk SoilBoost EA atau ramalan bagi",
+   "note": false,
+   "rule": "product-1kg-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "setiap pokok matang setiap tahun</li>"
+   ],
+   "n": 1,
+   "near": "naman pokok:</strong> 20 hingga 50 g setiap lubang tanam, atau 100 hingga 200 g setiap pokok matang setiap tahun</li>\n</ul>\n<p>Hasil terbaik apabila digunakan bersama tanaman penutup bumi kekacang ",
+   "note": false,
+   "rule": "product-1kg-urea-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Hasil terbaik apabila digunakan bersama tanaman penutup bumi kekacang yang sudah mantap."
+   ],
+   "n": 1,
+   "near": "abel produk menyatakan SoilBoost EA tidak digunakan bersama urea.</li>\n</ul>\n<p>Hasil terbaik apabila digunakan bersama tanaman penutup bumi kekacang yang sudah mantap. Untuk pelan kadar khusus bagi tapak anda, hubungi pasukan agronomi kami.</p>\n<d",
+   "note": false,
+   "rule": "product-1kg-best-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "yang oleh para penulis disebut tidak signifikan secara agronomis."
+   ],
+   "n": 1,
+   "near": "ng tajuk dan sepertiga studi akar tidak meningkatkan pertumbuhan lebih dari 5%, yang oleh para penulis disebut tidak signifikan secara agronomis. Tidak satu pun angka ini merupakan klaim untuk SoilBoost EA atau prediksi untuk",
+   "note": false,
+   "rule": "product-1kg-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "per pohon dewasa per tahun</li>"
+   ],
+   "n": 1,
+   "near": ">Tanaman pohon:</strong> 20 sampai 50 g per lubang tanam, atau 100 sampai 200 g per pohon dewasa per tahun</li>\n</ul>\n<p>Hasil terbaik diperoleh bila digunakan bersama tanaman penutup tanah k",
+   "note": false,
+   "rule": "product-1kg-urea-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Hasil terbaik diperoleh bila digunakan bersama tanaman penutup tanah kacang-kacangan yang "
+   ],
+   "n": 1,
+   "near": "abel produk menyatakan SoilBoost EA tidak digunakan bersama urea.</li>\n</ul>\n<p>Hasil terbaik diperoleh bila digunakan bersama tanaman penutup tanah kacang-kacangan yang sudah mapan. Untuk rencana dosis khusus lokasi Anda, hubungi tim agronomi kami.</p>\n<div sty",
+   "note": false,
+   "rule": "product-1kg-best-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "lo que los autores describen como agronómicamente insignificante."
+   ],
+   "n": 1,
+   "near": "rcio de los estudios de raíces no lograron mejorar el crecimiento en más de 5%, lo que los autores describen como agronómicamente insignificante. Ninguna de estas cifras es una afirmación sobre SoilBoost EA ni una predicción ",
+   "note": false,
+   "rule": "product-1kg-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "por árbol adulto al año</li>"
+   ],
+   "n": 1,
+   "near": "ong>Cultivos arbóreos:</strong> 20 a 50 g por hoyo de plantación, o 100 a 200 g por árbol adulto al año</li>\n</ul>\n<p>Los mejores resultados se obtienen en combinación con leguminosas de c",
+   "note": false,
+   "rule": "product-1kg-urea-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Los mejores resultados se obtienen en combinación con leguminosas de cobertura ya establec"
+   ],
+   "n": 1,
+   "near": "etiqueta del producto indica que SoilBoost EA no se usa con urea.</li>\n</ul>\n<p>Los mejores resultados se obtienen en combinación con leguminosas de cobertura ya establecidas. Para un plan de dosis específico para su sitio, contacte a nuestro equipo agron",
+   "note": false,
+   "rule": "product-1kg-best-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soil-conditioner-soilboost-ea-500g",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Dissolve in water and apply to the root zone.</li>"
+   ],
+   "n": 1,
+   "near": "y 50 grams per square metre per season.</li>\n<li>\n<strong>Soil drench:</strong> Dissolve in water and apply to the root zone.</li>\n</ul>\n<p>For plantation-scale application rates and methods, see the <a href=\"/",
+   "note": false,
+   "rule": "product-500g-urea-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soil-conditioner-soilboost-ea-500g",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Larutkan dalam air dan siram ke zon akar.</li>"
+   ],
+   "n": 1,
+   "near": "am setiap meter persegi setiap musim.</li>\n<li>\n<strong>Siraman tanah:</strong> Larutkan dalam air dan siram ke zon akar.</li>\n</ul>\n<p>Untuk kadar dan kaedah aplikasi berskala ladang, lihat halaman <a href",
+   "note": false,
+   "rule": "product-500g-urea-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soil-conditioner-soilboost-ea-500g",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Larutkan dalam air dan siramkan ke zona akar.</li>"
+   ],
+   "n": 1,
+   "near": "an 50 gram per meter persegi per musim.</li>\n<li>\n<strong>Siram tanah:</strong> Larutkan dalam air dan siramkan ke zona akar.</li>\n</ul>\n<p>Untuk dosis dan metode aplikasi skala perkebunan, lihat halaman <a hre",
+   "note": false,
+   "rule": "product-500g-urea-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soil-conditioner-soilboost-ea-500g",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Disuelva en agua y aplique a la zona radicular.</li>"
+   ],
+   "n": 1,
+   "near": "rado por temporada.</li>\n<li>\n<strong>Aplicación al suelo en solución:</strong> Disuelva en agua y aplique a la zona radicular.</li>\n</ul>\n<p>Para dosis y métodos de aplicación a escala de plantación, consulte la",
+   "note": false,
+   "rule": "product-500g-urea-es",
+   "type": "product"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "calculator-urea-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "calculator-urea-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "calculator-urea-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "calculator-urea-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "coconut-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "durian-question-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "durian-question-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "durian-question-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "durian-question-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "faq-en | en | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "faq-es | es | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "faq-id | id | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "faq-ms | ms | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "leonardite-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "leonardite-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "leonardite-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "leonardite-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "leonardite-pt-BR | pt-BR | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "pairing-section-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "pairing-section-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "pairing-section-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "pairing-section-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "pairing-sources-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "pairing-sources-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "pairing-sources-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "pairing-sources-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-1kg-best-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-1kg-best-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-1kg-best-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-1kg-best-ms | ms | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-1kg-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-1kg-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-1kg-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-1kg-ms | ms | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-1kg-urea-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-1kg-urea-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-1kg-urea-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-1kg-urea-ms | ms | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-25kg-urea-ar | ar | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-25kg-urea-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-25kg-urea-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-25kg-urea-fr | fr | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-25kg-urea-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-25kg-urea-ms | ms | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-25kg-urea-pt-BR | pt-BR | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-25kg-urea-th | th | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-500g-urea-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-500g-urea-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-500g-urea-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-500g-urea-ms | ms | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "research-faq-en | en | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "research-faq-es | es | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "research-faq-id | id | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "research-faq-ms | ms | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "tips-urea-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tips-urea-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tips-urea-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "tips-urea-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "urea-article-august-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "urea-article-august-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "urea-article-august-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "urea-article-august-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "urea-article-heading-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "urea-article-heading-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "urea-article-heading-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "urea-article-heading-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "urea-article-list-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "urea-article-list-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "urea-article-list-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "urea-article-list-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "urea-article-plan-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "urea-article-plan-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "urea-article-plan-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "urea-article-plan-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
