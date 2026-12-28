@@ -1,0 +1,772 @@
+{
+ "check": [],
+ "errors": [],
+ "left_after": [],
+ "mode": "applied",
+ "outdated": [
+  {
+   "handle": "cover-crop-seeds-southeast-asia",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "cover-crop-seeds-latin-america",
+   "key": "meta_description",
+   "locale": "id",
+   "type": "page"
+  },
+  {
+   "handle": "the-science-behind-soil-health-a-beginners-guide",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "from-crop-loss-to-crop-boss-conquering-acidic-soil-challenges",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "how-humic-acid-works-in-agriculture",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "from-bare-to-bountiful-cover-crops-for-healthy-soil",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "the-role-of-leguminous-plants-in-soil-fertility",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "benih-cover-crop-reklamasi-tambang-indonesia",
+   "key": "summary_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "humic-acid-soil-conditioner-evidence-tropical-plantations",
+   "key": "body_html",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "humic-acid-soil-conditioner-evidence-tropical-plantations",
+   "key": "meta_title",
+   "locale": "id",
+   "type": "article"
+  },
+  {
+   "handle": "cane-phorus",
+   "key": "body_html",
+   "locale": "id",
+   "type": "product"
+  }
+ ],
+ "patch": "kz-036-soilboost-accuracy",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "used alongside a normal fertilizer program, not a fertilizer substitute."
+   ],
+   "n": 1,
+   "near": "of a range on soils with low organic matter. SoilBoost EA is a soil conditioner used alongside a normal fertilizer program, not a fertilizer substitute. Pack sizes, minimum order and lead time are confirmed on the quotation.</p>\n  <",
+   "note": false,
+   "rule": "calculator-urea-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "kasabay ng karaniwang fertilizer program, hindi kapalit ng pataba."
+   ],
+   "n": 1,
+   "near": "ng mababa ang organic matter. Ang SoilBoost EA ay soil conditioner na ginagamit kasabay ng karaniwang fertilizer program, hindi kapalit ng pataba. Ang laki ng pakete, minimum na order at lead time ay kinukumpirma sa quotation.",
+   "note": false,
+   "rule": "calculator-urea-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "junto con un programa normal de fertilización, no un sustituto del fertilizante."
+   ],
+   "n": 1,
+   "near": "on baja materia orgánica. SoilBoost EA es un acondicionador de suelo que se usa junto con un programa normal de fertilización, no un sustituto del fertilizante. Los tamaños de empaque, el pedido mínimo y el plazo de entrega se confirman en ",
+   "note": false,
+   "rule": "calculator-urea-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "bersama program pemupukan normal, bukan pengganti pupuk."
+   ],
+   "n": 1,
+   "near": " dengan bahan organik rendah. SoilBoost EA adalah pembenah tanah yang digunakan bersama program pemupukan normal, bukan pengganti pupuk. Ukuran kemasan, pesanan minimum, dan waktu tunggu dikonfirmasi dalam penawaran.",
+   "note": false,
+   "rule": "calculator-urea-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-evidence",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "28 percent under highly stressful conditions and 18 percent otherwise."
+   ],
+   "n": 1,
+   "near": "on average, across 81 studies and over 700 observations. The shoot response was 28 percent under highly stressful conditions and 18 percent otherwise. About half of the shoot studies and a third of the root studies showed gains of",
+   "note": false,
+   "rule": "evidence-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-evidence",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "28 porsiyento sa ilalim ng matinding stress at 18 porsiyento kung wala nito."
+   ],
+   "n": 1,
+   "near": "raniwan, mula sa 81 pag-aaral at mahigit 700 obserbasyon. Ang tugon ng shoot ay 28 porsiyento sa ilalim ng matinding stress at 18 porsiyento kung wala nito. Mga kalahati ng mga pag-aaral sa shoot at ikatlo ng mga pag-aaral sa ugat ang n",
+   "note": false,
+   "rule": "evidence-fil",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-evidence",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "de 28 por ciento en condiciones de alto estrés y de 18 por ciento en los demás casos."
+   ],
+   "n": 1,
+   "near": ", en 81 estudios y más de 700 observaciones. La respuesta de la parte aérea fue de 28 por ciento en condiciones de alto estrés y de 18 por ciento en los demás casos. Aproximadamente la mitad de los estudios de parte aérea y un tercio de los de r",
+   "note": false,
+   "rule": "evidence-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-field-evidence",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "28 persen pada kondisi cekaman tinggi dan 18 persen pada kondisi lainnya."
+   ],
+   "n": 1,
+   "near": "a-rata, dari 81 penelitian dan lebih dari 700 pengamatan. Respons tajuk sebesar 28 persen pada kondisi cekaman tinggi dan 18 persen pada kondisi lainnya. Sekitar separuh penelitian tajuk dan sepertiga penelitian akar menunjukkan kena",
+   "note": false,
+   "rule": "evidence-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-cover-crop-pairing-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<h2>Species-Specific Pairing Notes</h2>"
+   ],
+   "n": 1,
+   "near": "ly after soil and leaf analysis shows what the cover supplies on your block.</p><h2>Species-Specific Pairing Notes</h2><p>For <a href=\"/products/mucuna-bracteata-mb\">Mucuna bracteata</a>, some grower",
+   "note": false,
+   "rule": "pairing-section-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-cover-crop-pairing-guide",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "TOT/TT-501.pdf\">MPOB PDF</a> </li>"
+   ],
+   "n": 1,
+   "near": ". Malaysian Palm Oil Board. <a href=\"https://palmoilis.mpob.gov.my/publications/TOT/TT-501.pdf\">MPOB PDF</a> </li>\n</ul><p><em>Cover crops are not a disease treatment. SoilBoost EA is a soil con",
+   "note": false,
+   "rule": "pairing-sources-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-cover-crop-pairing-guide",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<h2>Mga Tala sa Pagpapares na Tiyak sa Species</h2>"
+   ],
+   "n": 1,
+   "near": " pagsusuri ng lupa at dahon kung ano ang naibibigay ng cover sa iyong block.</p><h2>Mga Tala sa Pagpapares na Tiyak sa Species</h2><p>Para sa <a href=\"/fil/products/mucuna-bracteata-mb\">Mucuna bracteata</a>, nag",
+   "note": false,
+   "rule": "pairing-section-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-cover-crop-pairing-guide",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "TOT/TT-501.pdf\">MPOB PDF</a> </li>"
+   ],
+   "n": 1,
+   "near": ". Malaysian Palm Oil Board. <a href=\"https://palmoilis.mpob.gov.my/publications/TOT/TT-501.pdf\">MPOB PDF</a> </li>\n</ul><p><em>Hindi panggagamot sa sakit ang mga cover crop. Ang SoilBoost EA ay ",
+   "note": false,
+   "rule": "pairing-sources-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-cover-crop-pairing-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<h2>Notas de combinación por especie</h2>"
+   ],
+   "n": 1,
+   "near": "análisis de suelo y foliares muestren lo que la cobertura aporta en su lote.</p><h2>Notas de combinación por especie</h2><p>En el caso de <a href=\"/es/products/mucuna-bracteata-mb\">Mucuna bracteata</a>",
+   "note": false,
+   "rule": "pairing-section-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-cover-crop-pairing-guide",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "TOT/TT-501.pdf\">MPOB PDF</a> </li>"
+   ],
+   "n": 1,
+   "near": ". Malaysian Palm Oil Board. <a href=\"https://palmoilis.mpob.gov.my/publications/TOT/TT-501.pdf\">MPOB PDF</a> </li>\n</ul><p><em>Los cultivos de cobertura no son un tratamiento contra enfermedades",
+   "note": false,
+   "rule": "pairing-sources-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-cover-crop-pairing-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<h2>Catatan perpaduan per spesies</h2>"
+   ],
+   "n": 1,
+   "near": "h dan daun menunjukkan apa yang dipasok penutup tanah tersebut di blok Anda.</p><h2>Catatan perpaduan per spesies</h2><p>Untuk <a href=\"/id/products/mucuna-bracteata-mb\">Mucuna bracteata</a>, sebagi",
+   "note": false,
+   "rule": "pairing-section-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-cover-crop-pairing-guide",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "TOT/TT-501.pdf\">MPOB PDF</a> </li>"
+   ],
+   "n": 1,
+   "near": ". Malaysian Palm Oil Board. <a href=\"https://palmoilis.mpob.gov.my/publications/TOT/TT-501.pdf\">MPOB PDF</a> </li>\n</ul><p><em>Tanaman penutup tanah bukan pengobatan penyakit. SoilBoost EA adala",
+   "note": false,
+   "rule": "pairing-sources-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-rates-timing-ph-crops",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Apply it with or near your fertilizer applications."
+   ],
+   "n": 1,
+   "near": "; for a perennial, around the active-growth and fertilizer-application windows. Apply it with or near your fertilizer applications. Specific application timings and splits per Philippine crop should follow the p",
+   "note": false,
+   "rule": "timing-urea-en",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-rates-timing-ph-crops",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Ilagay ito kasama o malapit sa iyong mga aplikasyon ng pataba."
+   ],
+   "n": 1,
+   "near": " sa isang perennial, sa panahon ng aktibong paglago at ng paglalagay ng pataba. Ilagay ito kasama o malapit sa iyong mga aplikasyon ng pataba. Ang tiyak na mga oras ng aplikasyon at mga paghahati sa bawat pananim sa Pilipi",
+   "note": false,
+   "rule": "timing-urea-fil",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-rates-timing-ph-crops",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Aplíquelo junto con sus aplicaciones de fertilizante o cerca de ellas."
+   ],
+   "n": 1,
+   "near": " en torno a las ventanas de crecimiento activo y de aplicación de fertilizante. Aplíquelo junto con sus aplicaciones de fertilizante o cerca de ellas. Los momentos de aplicación y los fraccionamientos específicos para cada cultivo",
+   "note": false,
+   "rule": "timing-urea-es",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-rates-timing-ph-crops",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Aplikasikan bersama atau berdekatan dengan aplikasi pupuk Anda."
+   ],
+   "n": 1,
+   "near": "untuk tanaman tahunan, di sekitar jendela pertumbuhan aktif dan aplikasi pupuk. Aplikasikan bersama atau berdekatan dengan aplikasi pupuk Anda. Waktu aplikasi dan pembagian dosis yang spesifik untuk tiap jenis tanaman di Fi",
+   "note": false,
+   "rule": "timing-urea-id",
+   "type": "article"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "a third of the root studies showed gains of 5% or less."
+   ],
+   "n": 1,
+   "near": "thout stress). The same authors report that about half of the shoot studies and a third of the root studies showed gains of 5% or less. These figures describe humic substances in general; they are not a promised res",
+   "note": false,
+   "rule": "product-text-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Meta-analysis of 81 studies with more than 700 observations;"
+   ],
+   "n": 1,
+   "near": "  <div class=\"crs-tag\">Shoot dry weight increase</div>\n    <div class=\"crs-ctx\">Meta-analysis of 81 studies with more than 700 observations; about half of the shoot studies showed gains of 5% or less.</div>\n    <a class=",
+   "note": false,
+   "rule": "product-box-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "The rate for your site is confirmed on the quotation."
+   ],
+   "n": 1,
+   "near": "established leguminous <a href=\"/collections/cover-crop-seeds\">cover crops</a>. The rate for your site is confirmed on the quotation.</p>\n<style>\n.crs-wrap{margin:2.5rem 0;font-family:-apple-system,BlinkMacSystemF",
+   "note": false,
+   "rule": "product-urea-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "mga pag-aaral sa ugat ay nagpakita ng pagtaas na 5% o mas mababa."
+   ],
+   "n": 1,
+   "near": "in ng mga awtor na halos kalahati ng mga pag-aaral sa shoot at mga sangkatlo ng mga pag-aaral sa ugat ay nagpakita ng pagtaas na 5% o mas mababa. Inilalarawan ng mga bilang na ito ang humic substances sa pangkalahatan; hindi ",
+   "note": false,
+   "rule": "product-text-fil",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Meta-analysis ng 81 pag-aaral na may higit sa 700 obserbasyon;"
+   ],
+   "n": 1,
+   "near": "lass=\"crs-tag\">Pagtaas ng tuyong bigat ng usbong</div>\n    <div class=\"crs-ctx\">Meta-analysis ng 81 pag-aaral na may higit sa 700 obserbasyon; halos kalahati ng mga pag-aaral sa shoot ay nagpakita ng pagtaas na 5% o mas ma",
+   "note": false,
+   "rule": "product-box-fil",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "Kinukumpirma sa quotation ang rate para sa iyong site."
+   ],
+   "n": 1,
+   "near": "atag na leguminous <a href=\"/fil/collections/cover-crop-seeds\">cover crops</a>. Kinukumpirma sa quotation ang rate para sa iyong site.</p>\n<style>\n.crs-wrap{margin:2.5rem 0;font-family:-apple-system,BlinkMacSystemF",
+   "note": false,
+   "rule": "product-urea-fil",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "un tercio de los estudios de raíz mostraron aumentos de 5% o menos."
+   ],
+   "n": 1,
+   "near": " mismos autores informan que cerca de la mitad de los estudios de parte aérea y un tercio de los estudios de raíz mostraron aumentos de 5% o menos. Estas cifras describen las sustancias húmicas en general; no son un resultado p",
+   "note": false,
+   "rule": "product-text-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Metaanálisis de 81 estudios con más de 700 observaciones;"
+   ],
+   "n": 1,
+   "near": "crs-tag\">Aumento del peso seco de la parte aérea</div>\n    <div class=\"crs-ctx\">Metaanálisis de 81 estudios con más de 700 observaciones; cerca de la mitad de los estudios de parte aérea mostraron aumentos de 5% o men",
+   "note": false,
+   "rule": "product-box-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "La dosis para su terreno se confirma en la cotización."
+   ],
+   "n": 1,
+   "near": "ctions/cover-crop-seeds\">cultivos de cobertura</a> leguminosos ya establecidos. La dosis para su terreno se confirma en la cotización.</p>\n<style>\n.crs-wrap{margin:2.5rem 0;font-family:-apple-system,BlinkMacSystemF",
+   "note": false,
+   "rule": "product-urea-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "sepertiga studi akar menunjukkan kenaikan 5% atau kurang."
+   ],
+   "n": 1,
+   "near": "pa cekaman). Penulis yang sama melaporkan bahwa sekitar separuh studi tajuk dan sepertiga studi akar menunjukkan kenaikan 5% atau kurang. Angka-angka ini menggambarkan zat humat secara umum; angka tersebut bukan hasil",
+   "note": false,
+   "rule": "product-text-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Meta-analisis terhadap 81 studi dengan lebih dari 700 pengamatan;"
+   ],
+   "n": 1,
+   "near": "<div class=\"crs-tag\">Kenaikan bobot kering tajuk</div>\n    <div class=\"crs-ctx\">Meta-analisis terhadap 81 studi dengan lebih dari 700 pengamatan; sekitar separuh studi tajuk menunjukkan kenaikan 5% atau kurang.</div>\n    <a c",
+   "note": false,
+   "rule": "product-box-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Dosis untuk lahan Anda dikonfirmasi dalam penawaran."
+   ],
+   "n": 1,
+   "near": "ns/cover-crop-seeds\">tanaman penutup tanah</a> jenis kacangan yang sudah mapan. Dosis untuk lahan Anda dikonfirmasi dalam penawaran.</p>\n<style>\n.crs-wrap{margin:2.5rem 0;font-family:-apple-system,BlinkMacSystemF",
+   "note": false,
+   "rule": "product-urea-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "ar",
+   "matched": [
+    "وثلث دراسات الجذور أظهرت زيادات بنسبة 5% أو أقل."
+   ],
+   "n": 1,
+   "near": "%، مقابل 18% دون إجهاد). ويذكر المؤلفون أنفسهم أن نحو نصف دراسات المجموع الخضري وثلث دراسات الجذور أظهرت زيادات بنسبة 5% أو أقل. هذه الأرقام تصف المواد الهيومية عموماً، وليست نتيجة موعودة لـ SoilBoost EA في م",
+   "note": false,
+   "rule": "product-text-ar",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "ar",
+   "matched": [
+    "تحليل تلوي شمل 81 دراسة وأكثر من 700 ملاحظة؛"
+   ],
+   "n": 1,
+   "near": "=\"crs-tag\">الزيادة في الوزن الجاف للمجموع الخضري</div>\n    <div class=\"crs-ctx\">تحليل تلوي شمل 81 دراسة وأكثر من 700 ملاحظة؛ نحو نصف دراسات المجموع الخضري أظهرت زيادات بنسبة 5% أو أقل.</div>\n    <a class=",
+   "note": false,
+   "rule": "product-box-ar",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "ar",
+   "matched": [
+    "يُؤكَّد المعدل المناسب لمزرعتكم في عرض السعر."
+   ],
+   "n": 1,
+   "near": "-seeds\" hreflang=\"en\">محاصيل التغطية</a> البقولية القائمة (الصفحة بالإنجليزية). يُؤكَّد المعدل المناسب لمزرعتكم في عرض السعر. الهكتار يساوي 10,000 متر مربع، أي 10 دونمات (الدونم 1,000 متر مربع).</p>\n<style",
+   "note": false,
+   "rule": "product-urea-ar",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "un tiers des études sur les racines montraient des gains de 5 % ou moins."
+   ],
+   "n": 1,
+   "near": " auteurs indiquent qu'environ la moitié des études sur les parties aériennes et un tiers des études sur les racines montraient des gains de 5 % ou moins. Ces chiffres décrivent les substances humiques en général ; ils ne sont pas un ",
+   "note": false,
+   "rule": "product-text-fr",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "Méta-analyse de 81 études et plus de 700 observations ;"
+   ],
+   "n": 1,
+   "near": "s-tag\">Hausse du poids sec des parties aériennes</div>\n    <div class=\"crs-ctx\">Méta-analyse de 81 études et plus de 700 observations ; environ la moitié des études sur les parties aériennes montraient des gains de ",
+   "note": false,
+   "rule": "product-box-fr",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "La dose pour votre parcelle est confirmée sur le devis."
+   ],
+   "n": 1,
+   "near": "=\"en\">plantes de couverture</a> légumineuses déjà installées (page en anglais). La dose pour votre parcelle est confirmée sur le devis.</p>\n<style>\n.crs-wrap{margin:2.5rem 0;font-family:-apple-system,BlinkMacSystemF",
+   "note": false,
+   "rule": "product-urea-fr",
+   "type": "product"
+  }
+ ],
+ "saved": 22,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "kudzu",
+ "tally": {
+  "calculator-urea-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "calculator-urea-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "calculator-urea-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "calculator-urea-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "evidence-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "evidence-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "evidence-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "evidence-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "pairing-section-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "pairing-section-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "pairing-section-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "pairing-section-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "pairing-sources-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "pairing-sources-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "pairing-sources-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "pairing-sources-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-box-ar | ar | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-box-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-box-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-box-fil | fil | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-box-fr | fr | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-box-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-text-ar | ar | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-text-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-text-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-text-fil | fil | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-text-fr | fr | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-text-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-urea-ar | ar | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-urea-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-urea-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-urea-fil | fil | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-urea-fr | fr | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "product-urea-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "timing-urea-en | en | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "timing-urea-es | es | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "timing-urea-fil | fil | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "timing-urea-id | id | article | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
