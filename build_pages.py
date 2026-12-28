@@ -11,6 +11,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = "Rilipinoy/tropical-plantation-data"
 RAW = "https://raw.githubusercontent.com/%s/main/data/" % REPO
 CDN = "https://cdn.jsdelivr.net/gh/%s@main/data/" % REPO
+# gj() in the page scripts: when jsDelivr refuses a file (28 Dec 2026: robot checks, 403, on part of the requests), the same file is asked for at GitHub itself (RAW).
 GH = "https://github.com/%s" % REPO
 EMB = "https://cdn.jsdelivr.net/gh/%s@main/site/embed/" % REPO
 EMBEDS = []  # (brand, page key, file name, English SVG) filled by the page builders, written by main
@@ -839,7 +840,7 @@ function show(n){cur=n;var rows='',ch='',first;O.forEach(function(k){if(!has(k,n
 rows+='<tr><td>'+cr.name+'</td><td>'+f(v)+'</td><td>'+r+' of '+t+'</td><td>'+(v/cr.world[y]*100).toFixed(1)+'%</td><td class=pd-hide>'+pc(v,cr.countries[n][String(y-10)])+'</td><td class=pd-hide>'+(FL[cr.flags[n]]||'')+'</td></tr>';
 ch+='<li><button type=button class=pd-chip data-k='+k+'>'+cr.name+'</button></li>'});
 QV('Crop area: '+disp(n));document.getElementById('pd-cn').textContent=disp(n);document.getElementById('pd-cr').innerHTML=rows;document.getElementById('pd-crops').innerHTML=ch;draw(first);var pf=document.getElementById('pd-pf'),ps=PR[sl(n)];pf.hidden=!ps;if(ps){pf.setAttribute('href','/pages/@@HUB@@?country='+ps);pf.textContent=disp(n)+' country profile'}history.replaceState(null,'','#country='+sl(n))}
-function load(cb){if(D){if(cb){cb()}return}if(cb){wait.push(cb)}if(busy){return}busy=1;fetch(U).then(function(r){return r.json()}).then(function(j){D=j;var s={},a=[];O.forEach(function(k){var c=j.crops[k],n;for(n in c.countries){if(c.countries[n][c.latest_year]!=null){(s[n]=s[n]||[]).push(c.name.toLowerCase())}}});
+function gj(u){function j(r){if(!r.ok){throw r.status}return r.json()}return fetch(u).then(j).catch(function(){return fetch(u.replace('cdn.jsdelivr.net/gh/','raw.githubusercontent.com/').replace('@main/','/main/')).then(j)})}function load(cb){if(D){if(cb){cb()}return}if(cb){wait.push(cb)}if(busy){return}busy=1;gj(U).then(function(j){D=j;var s={},a=[];O.forEach(function(k){var c=j.crops[k],n;for(n in c.countries){if(c.countries[n][c.latest_year]!=null){(s[n]=s[n]||[]).push(c.name.toLowerCase())}}});
 names=Object.keys(s).sort();names.forEach(function(n){a.push({t:disp(n),s:s[n].join(', '),k:fold(n)+' '+(AL[sl(n)]||''),kind:'country',n:n})});F.set(a);wait.forEach(function(g){g()});wait=[]}).catch(function(){busy=0;F.fail()})}
 var F=finder({page:'crop area',none:'Try the English name of the country.',load:load,pick:function(it){show(it.n)}});
 document.getElementById('pd-crops').addEventListener('click',function(ev){var b=ev.target.closest('button');if(b){load(function(){draw(b.dataset.k)})}});
@@ -1021,7 +1022,7 @@ D.places.forEach(function(x,k){if(x[0]==p[0]){ch+='<li><button type=button class
 document.getElementById('pd-plist').innerHTML=ch;document.getElementById('pd-ct').textContent='Places in '+c[1];
 a=document.getElementById('pd-all');a.setAttribute('href','#c-'+c[0].toLowerCase());a.textContent='See the table for '+c[1];a=document.getElementById('pd-pf');a.setAttribute('href','/pages/@@HUB@@?country='+fold(c[1]).replace(/ /g,'-'));a.textContent=c[1]+' country profile';
 history.replaceState(null,'','#place='+sl(p[1],c[0]))}
-function load(cb){if(D){if(cb){cb()}return}if(cb){wait.push(cb)}if(busy){return}busy=1;fetch(U).then(function(r){return r.json()}).then(function(j){D=j;var a=[],n={},i,p,c;
+function gj(u){function j(r){if(!r.ok){throw r.status}return r.json()}return fetch(u).then(j).catch(function(){return fetch(u.replace('cdn.jsdelivr.net/gh/','raw.githubusercontent.com/').replace('@main/','/main/')).then(j)})}function load(cb){if(D){if(cb){cb()}return}if(cb){wait.push(cb)}if(busy){return}busy=1;gj(U).then(function(j){D=j;var a=[],n={},i,p,c;
 for(i=0;i<j.places.length;i++){n[j.places[i][0]]=(n[j.places[i][0]]||0)+1}
 for(i=0;i<j.countries.length;i++){c=j.countries[i];a.push({t:c[1],s:n[i]+(n[i]==1?' place, ':' places, ')+c[2],k:fold(c[1])+' '+(AL[c[0]]||''),kind:'country',c:i})}
 var rg={},ro=[];for(i=0;i<j.places.length;i++){p=j.places[i];if(p[2]){var rk=p[0]+'|'+p[2];if(!rg[rk]){rg[rk]={c:p[0],r:p[2],i:i,n:0,same:0};ro.push(rk)}rg[rk].n++;if(fold(p[1])==fold(p[2])){rg[rk].same=1}}}
@@ -1178,7 +1179,7 @@ def page_hub(brand):
 var T=track('data hub'),QV=quote('data hub'),U='@@URL@@',P,busy,wait=[],a=[],H0=document.getElementById('pd-ho').innerHTML,N0=document.getElementById('pd-hn').textContent,T0=document.title;
 Array.prototype.forEach.call(document.querySelectorAll('.pd-ctry a'),function(l){a.push({t:l.textContent,s:l.dataset.s,k:fold(l.textContent)+' '+(l.dataset.k||''),kind:'country',c:l.dataset.c})});
 function f(v){return Math.round(v).toLocaleString('en-US')}
-function load(cb){if(P){cb();return}wait.push(cb);if(busy){return}busy=1;fetch(U).then(function(r){return r.json()}).then(function(j){P=j;wait.forEach(function(g){g()});wait=[]}).catch(function(){busy=0;wait=[];F.fail()})}
+function gj(u){function j(r){if(!r.ok){throw r.status}return r.json()}return fetch(u).then(j).catch(function(){return fetch(u.replace('cdn.jsdelivr.net/gh/','raw.githubusercontent.com/').replace('@main/','/main/')).then(j)})}function load(cb){if(P){cb();return}wait.push(cb);if(busy){return}busy=1;gj(U).then(function(j){P=j;wait.forEach(function(g){g()});wait=[]}).catch(function(){busy=0;wait=[];F.fail()})}
 function show(cc,how){load(function(){var c=P.c[cc];if(!c){return}var v=c.lead[3],m=Math.max.apply(null,v)||1,h='',rows='',t=0,j,b,o;
 for(j=0;j<12;j++){t+=v[j];b=v[j]/m*176;h+=`<rect x=${8+j*53} y=${(180-b).toFixed(1)} width=38 height=${b.toFixed(1)} rx=3 fill=var(--b) />`}
 c.crops.forEach(function(r){rows+='<tr><td>'+r[0]+'</td><td>'+f(r[1])+'</td><td>'+r[2]+' of '+r[3]+'</td><td>'+r[4]+'%</td></tr>'});
