@@ -1,0 +1,1018 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "fil",
+  "es",
+  "id",
+  "ar",
+  "fr"
+ ],
+ "report_outdated": true,
+ "refresh": [
+  {
+   "type": "page",
+   "handle": "faqs",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "faqs",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "faqs",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "faqs",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-durian-fruit-trees-philippines",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-durian-fruit-trees-philippines",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-durian-fruit-trees-philippines",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-durian-fruit-trees-philippines",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "evidence-hub",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "evidence-hub",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "evidence-hub",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "evidence-hub",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-vs-compost-humic",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-vs-compost-humic",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-vs-compost-humic",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-vs-compost-humic",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crop-seeds-mindanao",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crop-seeds-mindanao",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crop-seeds-mindanao",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crop-seeds-mindanao",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crop-seeds-davao",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crop-seeds-davao",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crop-seeds-davao",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crop-seeds-davao",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-for-philippine-oil-palm",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-for-philippine-oil-palm",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-for-philippine-oil-palm",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-for-philippine-oil-palm",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-for-philippine-sugarcane",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-for-philippine-sugarcane",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-for-philippine-sugarcane",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-for-philippine-sugarcane",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-for-philippine-rice",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-for-philippine-rice",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-for-philippine-rice",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-for-philippine-rice",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-for-philippine-durian",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-for-philippine-durian",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-for-philippine-durian",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-for-philippine-durian",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-for-philippine-rubber",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-for-philippine-rubber",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-for-philippine-rubber",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "cover-crops-for-philippine-rubber",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-field-evidence",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-field-evidence",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-field-evidence",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-field-evidence",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "typhoon-ready-soil-philippines",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "typhoon-ready-soil-philippines",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "typhoon-ready-soil-philippines",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "typhoon-ready-soil-philippines",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "soil-biology-philippine-rice",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "soil-biology-philippine-rice",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "soil-biology-philippine-rice",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "soil-biology-philippine-rice",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "sugarcane-phosphorus-mobilization-negros",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "sugarcane-phosphorus-mobilization-negros",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "sugarcane-phosphorus-mobilization-negros",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "sugarcane-phosphorus-mobilization-negros",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "nitrogen-fixation-cover-crop-selection-guide",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "nitrogen-fixation-cover-crop-selection-guide",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "nitrogen-fixation-cover-crop-selection-guide",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "nitrogen-fixation-cover-crop-selection-guide",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "oil-palm-expansion-mindanao-soil-management-success",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "oil-palm-expansion-mindanao-soil-management-success",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "oil-palm-expansion-mindanao-soil-management-success",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "oil-palm-expansion-mindanao-soil-management-success",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "soilboost-ea-rates-timing-ph-crops",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "soilboost-ea-rates-timing-ph-crops",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "soilboost-ea-rates-timing-ph-crops",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "soilboost-ea-rates-timing-ph-crops",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "product",
+   "handle": "soilboost-ea",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "product",
+   "handle": "soilboost-ea",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "product",
+   "handle": "soilboost-ea",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "product",
+   "handle": "soilboost-ea",
+   "locale": "fr",
+   "key": "body_html"
+  }
+ ],
+ "status": "PREPARED 26 Dec 2026, NOT PUSHED, needs Shaharil's yes. Links in English and Filipino to the new page humic-acid-philippines. The page must be live first. Record: claude/Kudzu_Humic_Acid_Page_Philippines_2026-12-26.md. DRY RUN FIRST: apply only if every rule reports exactly the number in its field expected, and 0 errors.",
+ "rules": [
+  {
+   "id": "link-faqs-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs"
+   ],
+   "find": "(\\ EA\\ and\\ what\\ is\\ in\\ it\\?</summary><div>\\\n<p>SoilBoost\\ EA\\ is\\ a\\ )(humic\\ acid)(?=\\ soil\\ conditioner\\ )",
+   "put": "\\1<a href=\"/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-faqs-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "faqs"
+   ],
+   "find": "(\\ laman\\ nito\\?</summary><div>\\\n<p>Ang\\ SoilBoost\\ EA\\ ay\\ isang\\ )(humic\\ acid)(?=\\ soil\\ conditioner\\ )",
+   "put": "\\1<a href=\"/fil/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-soilboost-ea-durian-fruit-trees-ph-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-philippines"
+   ],
+   "find": "(\\ is\\ SoilBoost\\ EA\\?</h2>\\\n<p>SoilBoost\\ EA\\ is\\ a\\ concentrated\\ )(humic\\ acid)(?=\\ soil\\ conditioner\\ )",
+   "put": "\\1<a href=\"/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-soilboost-ea-durian-fruit-trees-ph-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-philippines"
+   ],
+   "find": "(\\ EA\\?</h2>\\\n<p>Ang\\ SoilBoost\\ EA\\ ay\\ isang\\ concentrated\\ na\\ )(humic\\ acid)(?=\\ soil\\ conditioner\\ )",
+   "put": "\\1<a href=\"/fil/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-evidence-hub-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "(\\ published\\ a\\ meta\\-analysis\\ in\\ <em>Agronomy</em>\\ pooling\\ )(humic\\ acid)(?=\\ fertilizer\\ trials)",
+   "put": "\\1<a href=\"/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-evidence-hub-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "evidence-hub"
+   ],
+   "find": "(\\ sa\\ <em>Agronomy</em>\\ na\\ pinagsama\\-sama\\ ang\\ mga\\ trial\\ ng\\ )(humic\\ acid)(?=\\ fertilizer\\.\\ Sa\\ bu)",
+   "put": "\\1<a href=\"/fil/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-soilboost-ea-vs-compost-humic-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic"
+   ],
+   "find": "(>What\\ it\\ is</td>\\\n<td>A\\ concentrated\\ Leonardite\\-derived\\ )(humic\\ acid)(?=\\ soil\\ conditioner\\ )",
+   "put": "\\1<a href=\"/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-soilboost-ea-vs-compost-humic-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-vs-compost-humic"
+   ],
+   "find": "(>Ano\\ ito</td>\\\n<td>Isang\\ concentrated\\ na\\ )(humic\\ acid)(?=\\ soil\\ conditioner\\ )",
+   "put": "\\1<a href=\"/fil/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-cover-crop-seeds-mindanao-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-mindanao"
+   ],
+   "find": "(\\ the\\ quotation\\ says\\ otherwise\\.</p>\\\n<p>SoilBoost\\ EA,\\ the\\ )(humic\\ acid)(?=\\ soil\\ conditioner\\ )",
+   "put": "\\1<a href=\"/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-cover-crop-seeds-mindanao-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-mindanao"
+   ],
+   "find": "(\\ ang\\ sinasabi\\ ng\\ quotation\\.</p>\\\n<p>Ang\\ SoilBoost\\ EA,\\ ang\\ )(humic\\ acid)(?=\\ soil\\ conditioner\\ )",
+   "put": "\\1<a href=\"/fil/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-cover-crop-seeds-davao-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-davao"
+   ],
+   "find": "(\\ documentation\\ packages\\.</li>\\\n</ul>\\\n<p>SoilBoost\\ EA\\ is\\ the\\ )(humic\\ acid)(?=\\ soil\\ conditioner\\ )",
+   "put": "\\1<a href=\"/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-cover-crop-seeds-davao-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-davao"
+   ],
+   "find": "(\\ pakete\\ ng\\ dokumento\\.</li>\\\n</ul>\\\n<p>Ang\\ SoilBoost\\ EA\\ ay\\ ang\\ )(humic\\ acid)(?=\\ soil\\ conditioner\\ )",
+   "put": "\\1<a href=\"/fil/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-cover-crops-for-philippine-oil-pal-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-oil-palm"
+   ],
+   "find": "(>\\\n<h3>SoilBoost\\ EA</h3>\\\n<p>Leonardite\\-derived\\ )(humic\\ acid)(?=\\ soil\\ conditioner\\ )",
+   "put": "\\1<a href=\"/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-cover-crops-for-philippine-oil-pal-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-oil-palm"
+   ],
+   "find": "(a</p>\\\n</div>\\\n<div\\ class=\"ks\\-card\">\\\n<h3>SoilBoost\\ EA</h3>\\\n<p>)(Humic\\ acid)(?=\\ soil\\ conditioner\\ )",
+   "put": "\\1<a href=\"/fil/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-cover-crops-for-philippine-sugarca-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-sugarcane"
+   ],
+   "find": "(>\\\n<h3>SoilBoost\\ EA</h3>\\\n<p>Leonardite\\-derived\\ )(humic\\ acid)(?=\\ soil\\ conditioner,)",
+   "put": "\\1<a href=\"/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-cover-crops-for-philippine-sugarca-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-sugarcane"
+   ],
+   "find": "(s</p>\\\n</div>\\\n<div\\ class=\"ks\\-card\">\\\n<h3>SoilBoost\\ EA</h3>\\\n<p>)(Humic\\ acid)(?=\\ soil\\ conditioner\\ )",
+   "put": "\\1<a href=\"/fil/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-cover-crops-for-philippine-rice-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ],
+   "find": "(>\\\n<h3>SoilBoost\\ EA</h3>\\\n<p>Leonardite\\-derived\\ )(humic\\ acid)(?=\\ soil\\ conditioner\\ )",
+   "put": "\\1<a href=\"/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-cover-crops-for-philippine-rice-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rice"
+   ],
+   "find": "(s</p>\\\n</div>\\\n<div\\ class=\"ks\\-card\">\\\n<h3>SoilBoost\\ EA</h3>\\\n<p>)(Humic\\ acid)(?=\\ soil\\ conditioner\\ )",
+   "put": "\\1<a href=\"/fil/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-cover-crops-for-philippine-durian-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-durian"
+   ],
+   "find": "(\\ supplies\\ tropical\\ legume\\ cover\\ crops\\ and\\ SoilBoost\\ EA\\ )(humic\\ acid)(?=\\ soil\\ conditioner\\ )",
+   "put": "\\1<a href=\"/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-cover-crops-for-philippine-durian-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-durian"
+   ],
+   "find": "(\\ ng\\ mga\\ tropical\\ legume\\ cover\\ crop\\ at\\ SoilBoost\\ EA\\ )(humic\\ acid)(?=\\ soil\\ conditioner\\ )",
+   "put": "\\1<a href=\"/fil/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-cover-crops-for-philippine-rubber-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rubber"
+   ],
+   "find": "(t\\.</li>\\\n<li>\\\n<strong>Soil\\ support:</strong>\\ SoilBoost\\ EA,\\ a\\ )(humic\\ acid)(?=\\ soil\\ conditioner\\ )",
+   "put": "\\1<a href=\"/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-cover-crops-for-philippine-rubber-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-for-philippine-rubber"
+   ],
+   "find": "(>\\\n<strong>Suporta\\ sa\\ lupa:</strong>\\ Ang\\ SoilBoost\\ EA,\\ isang\\ )(humic\\ acid)(?=\\ soil\\ conditioner\\ )",
+   "put": "\\1<a href=\"/fil/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-leonardite-humic-acid-soil-conditi-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\\ of\\ humic\\ substances\\.\\ SoilBoost\\ EA\\ is\\ a\\ Leonardite\\-derived\\ )(humic\\ acid)(?=\\ soil\\ conditioner,)",
+   "put": "\\1<a href=\"/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-leonardite-humic-acid-soil-conditi-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(\\ ng\\ humic\\ substances\\.\\ Ang\\ SoilBoost\\ EA\\ ay\\ isang\\ )(humic\\ acid)(?=\\ soil\\ conditioner\\ )",
+   "put": "\\1<a href=\"/fil/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-soilboost-ea-field-evidence-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "(\\ Actually\\ Show</h1>\\\n<p>SoilBoost\\ EA\\ is\\ a\\ leonardite\\-derived\\ )(humic\\ acid)(?=\\ soil\\ conditioner\\.)",
+   "put": "\\1<a href=\"/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-soilboost-ea-field-evidence-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-evidence"
+   ],
+   "find": "(\\ Trial\\ at\\ ng\\ Pananaliksik</h1>\\\n<p>Ang\\ SoilBoost\\ EA\\ ay\\ isang\\ )(humic\\ acid)(?=\\ soil\\ conditioner\\ )",
+   "put": "\\1<a href=\"/fil/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-typhoon-ready-soil-philippines-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "typhoon-ready-soil-philippines"
+   ],
+   "find": "(\\ <a\\ href=\"/products/soilboost\\-ea\">SoilBoost\\ EA</a>\\ is\\ a\\ )(humic\\ acid)(?=\\ soil\\ conditioner\\ )",
+   "put": "\\1<a href=\"/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-typhoon-ready-soil-philippines-fil",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "typhoon-ready-soil-philippines"
+   ],
+   "find": "(>SoilBoost\\ EA</a>\\ ay\\ isang\\ )(humic\\ acid)(?=\\ soil\\ conditioner\\ )",
+   "put": "\\1<a href=\"/fil/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-soil-biology-philippine-rice-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soil-biology-philippine-rice"
+   ],
+   "find": "(\\ \\ <p><a\\ href=\"/products/soilboost\\-ea\">SoilBoost\\ EA</a>\\ is\\ a\\ )(humic\\ acid)(?=\\ soil\\ conditioner\\.)",
+   "put": "\\1<a href=\"/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-soil-biology-philippine-rice-fil",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soil-biology-philippine-rice"
+   ],
+   "find": "(>SoilBoost\\ EA</a>\\ ay\\ isang\\ )(humic\\ acid)(?=\\ soil\\ conditioner\\.)",
+   "put": "\\1<a href=\"/fil/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-sugarcane-phosphorus-mobilization--en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "sugarcane-phosphorus-mobilization-negros"
+   ],
+   "find": "(\\ Locked\\ Phosphorus\\?\\ What\\ the\\ Evidence\\ Says</h3>\\\n\\\n\\ \\ <p>)(Humic\\ acid)(?=\\ molecules\\ carry\\ c)",
+   "put": "\\1<a href=\"/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-sugarcane-phosphorus-mobilization--fil",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "sugarcane-phosphorus-mobilization-negros"
+   ],
+   "find": "(\\ ang\\ Sinasabi\\ ng\\ Ebidensya</h3>\\\n\\\n\\\n\\ \\ <p>Ang\\ mga\\ molekula\\ ng\\ )(humic\\ acid)(?=\\ ay\\ may\\ carboxyl\\ g)",
+   "put": "\\1<a href=\"/fil/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-nitrogen-fixation-cover-crop-selec-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-cover-crop-selection-guide"
+   ],
+   "find": "(\\ also\\ use\\ <a\\ href=\"/products/soilboost\\-ea\">SoilBoost\\ EA</a>\\ )(humic\\ acid)(?=\\ soil\\ conditioner\\ )",
+   "put": "\\1<a href=\"/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-nitrogen-fixation-cover-crop-selec-fil",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "nitrogen-fixation-cover-crop-selection-guide"
+   ],
+   "find": "(\\ ang\\ <a\\ href=\"/fil/products/soilboost\\-ea\">SoilBoost\\ EA</a>\\ )(humic\\ acid)(?=\\ soil\\ conditioner\\ )",
+   "put": "\\1<a href=\"/fil/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-oil-palm-expansion-mindanao-soil-m-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-expansion-mindanao-soil-management-success"
+   ],
+   "find": "(><p><a\\ href=\"/products/soilboost\\-ea\">SoilBoost\\ EA</a>\\ is\\ a\\ )(humic\\ acid)(?=\\ soil\\ conditioner;)",
+   "put": "\\1<a href=\"/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-oil-palm-expansion-mindanao-soil-m-fil",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-expansion-mindanao-soil-management-success"
+   ],
+   "find": "(>SoilBoost\\ EA</a>\\ ay\\ isang\\ )(humic\\ acid)(?=\\ soil\\ conditioner;)",
+   "put": "\\1<a href=\"/fil/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-soilboost-ea-rates-timing-ph-crops-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-rates-timing-ph-crops"
+   ],
+   "find": "(\\ against\\ the\\ product\\ label\\ and\\ your\\ crop\\.\\ SoilBoost\\ EA\\ is\\ a\\ )(humic\\ acid)(?=\\ soil\\ amendment,\\ a)",
+   "put": "\\1<a href=\"/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-soilboost-ea-rates-timing-ph-crops-fil",
+   "locale": "fil",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-rates-timing-ph-crops"
+   ],
+   "find": "(\\ pananim\\.\\ Ang\\ SoilBoost\\ EA\\ ay\\ isang\\ soil\\ amendment\\ na\\ may\\ )(humic\\ acid)(?=,\\ at\\ ang\\ paraan\\ up)",
+   "put": "\\1<a href=\"/fil/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-soilboost-ea-en",
+   "locale": "en",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "(\\ EA\\?</strong></p>\\\n<p>SoilBoost\\ EA\\ is\\ a\\ concentrated\\ )(humic\\ acid)(?=\\ soil\\ conditioner\\ )",
+   "put": "\\1<a href=\"/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  },
+  {
+   "id": "link-soilboost-ea-fil",
+   "locale": "fil",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea"
+   ],
+   "find": "(\\ EA\\?</strong></p>\\\n<p>Ang\\ SoilBoost\\ EA\\ ay\\ isang\\ concentrated\\ )(humic\\ acid)(?=\\ soil\\ conditioner\\ )",
+   "put": "\\1<a href=\"/fil/pages/humic-acid-philippines\">\\2</a>",
+   "expected": 1
+  }
+ ]
+}
