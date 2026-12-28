@@ -1,0 +1,309 @@
+{
+ "check": [],
+ "errors": [],
+ "left_after": [],
+ "mode": "applied",
+ "outdated": [],
+ "patch": "cs-059-trial-over-fertiliser",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "The strongest growth came from combining a balanced fertiliser programme with SoilBoost EA"
+   ],
+   "n": 1,
+   "near": "ings with greater girth and more leaves than the unfertilised control.</li>\n<li>The strongest growth came from combining a balanced fertiliser programme with SoilBoost EA, consistent with its role as a soil conditioner that helps fertiliser work harder, not a fertiliser replacement.</li>\n<li>SoilBoost EA raised soil organic matter, available phosphorus and pota",
+   "note": false,
+   "rule": "trial-plant-boost-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Pertumbuhan terbaik diperoleh daripada gabungan program baja seimbang dengan SoilBoost EA,"
+   ],
+   "n": 1,
+   "near": "litan lebih besar dan lebih banyak daun berbanding kawalan tanpa baja.</li>\n<li>Pertumbuhan terbaik diperoleh daripada gabungan program baja seimbang dengan SoilBoost EA, selaras dengan peranannya sebagai perapi tanah yang membantu baja berfungsi dengan lebih berkesan, bukan pengganti baja.</li>\n<li>SoilBoost EA meningkatkan bahan organik tanah serta fosforus dan kaliu",
+   "note": false,
+   "rule": "trial-plant-boost-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Pertumbuhan terbaik diperoleh dari kombinasi program pupuk berimbang dengan SoilBoost EA, "
+   ],
+   "n": 1,
+   "near": "ng lebih besar dan daun lebih banyak dibandingkan kontrol tanpa pupuk.</li>\n<li>Pertumbuhan terbaik diperoleh dari kombinasi program pupuk berimbang dengan SoilBoost EA, sejalan dengan perannya sebagai pembenah tanah yang membantu pupuk bekerja lebih efektif, bukan pengganti pupuk.</li>\n<li>SoilBoost EA meningkatkan bahan organik tanah serta fosfor dan kalium ",
+   "note": false,
+   "rule": "trial-plant-boost-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "El mayor crecimiento se obtuvo al combinar un programa de fertilización equilibrado con So"
+   ],
+   "n": 1,
+   "near": " con mayor grosor del tallo y más hojas que el testigo sin fertilizar.</li>\n<li>El mayor crecimiento se obtuvo al combinar un programa de fertilización equilibrado con SoilBoost EA, lo que concuerda con su función de acondicionador de suelo que ayuda a que el fertilizante rinda más, no de reemplazo del fertilizante.</li>\n<li>SoilBoost EA aumentó la materia orgánica del suelo y el fósforo y el p",
+   "note": false,
+   "rule": "trial-plant-boost-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "SoilBoost EA, ce qui correspond à son rôle d'amendement du sol qui aide l'engrais à mieux "
+   ],
+   "n": 1,
+   "near": "sance est venue de l'association d'un programme de fertilisation équilibré avec SoilBoost EA, ce qui correspond à son rôle d'amendement du sol qui aide l'engrais à mieux agir, et non de substitut à l'engrais.</li>\n<li>SoilBoost EA a augmenté la matière organique du sol, le phosphore et l",
+   "note": false,
+   "rule": "trial-plant-boost-fr",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "pt-BR",
+   "matched": [
+    "O maior crescimento veio da combinação de um programa de adubação equilibrado com o SoilBo"
+   ],
+   "n": 1,
+   "near": "ltas, com maior diâmetro e mais folhas do que o controle sem adubação.</li>\n<li>O maior crescimento veio da combinação de um programa de adubação equilibrado com o SoilBoost EA, o que condiz com o seu papel de condicionador de solo que ajuda o fertilizante a render mais, e não de substituto do fertilizante.</li>\n<li>O SoilBoost EA aumentou a matéria orgânica do solo, o fósforo e o potá",
+   "note": false,
+   "rule": "trial-plant-boost-pt-BR",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "th",
+   "matched": [
+    "การเติบโตที่ดีที่สุดมาจากการใช้โปรแกรมปุ๋ยที่สมดุลร่วมกับ SoilBoost EA ซึ่งสอดคล้องกับบทบา"
+   ],
+   "n": 1,
+   "near": "ำให้ต้นกล้าสูงกว่า ลำต้นใหญ่กว่า และมีใบมากกว่าแปลงควบคุมที่ไม่ใส่ปุ๋ย</li>\n<li>การเติบโตที่ดีที่สุดมาจากการใช้โปรแกรมปุ๋ยที่สมดุลร่วมกับ SoilBoost EA ซึ่งสอดคล้องกับบทบาทของสารปรับปรุงดินที่ช่วยให้ปุ๋ยทำงานได้ดีขึ้น ไม่ใช่การทดแทนปุ๋ย</li>\n<li>SoilBoost EA เพิ่มอินทรียวัตถุในดิน ฟอสฟอรัสและโพแทสเซียมที่เป็นประโยช",
+   "note": false,
+   "rule": "trial-plant-boost-th",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "plant-boost",
+   "key": "body_html",
+   "locale": "ar",
+   "matched": [
+    "جاء أقوى نمو من الجمع بين برنامج تسميد متوازن و SoilBoost EA، بما يتفق مع دوره محسّناً للت"
+   ],
+   "n": 1,
+   "near": "امه وحده شتلات أطول وأكبر محيطاً وأكثر أوراقاً من الشاهد غير المسمَّد.</li>\n<li>جاء أقوى نمو من الجمع بين برنامج تسميد متوازن و SoilBoost EA، بما يتفق مع دوره محسّناً للتربة يساعد السماد على أن يعمل بكفاءة أعلى، لا بديلاً عن السماد.</li>\n<li>رفع SoilBoost EA المادة العضوية في التربة والفوسفور والبوتاسيوم المتاح",
+   "note": false,
+   "rule": "trial-plant-boost-ar",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "The strongest growth came from combining a balanced fertiliser programme with SoilBoost EA"
+   ],
+   "n": 1,
+   "near": "ings with greater girth and more leaves than the unfertilised control.</li>\n<li>The strongest growth came from combining a balanced fertiliser programme with SoilBoost EA, consistent with its role as a soil conditioner that helps fertiliser work harder, not a fertiliser replacement.</li>\n<li>SoilBoost EA raised soil organic matter, available phosphorus and pota",
+   "note": false,
+   "rule": "trial-soilboost-ea-1kg-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Pertumbuhan terbaik diperoleh daripada gabungan program baja seimbang dengan SoilBoost EA,"
+   ],
+   "n": 1,
+   "near": "litan lebih besar dan lebih banyak daun berbanding kawalan tanpa baja.</li>\n<li>Pertumbuhan terbaik diperoleh daripada gabungan program baja seimbang dengan SoilBoost EA, selaras dengan peranannya sebagai perapi tanah yang membantu baja berfungsi dengan lebih berkesan, bukan pengganti baja.</li>\n<li>SoilBoost EA meningkatkan bahan organik tanah serta fosforus dan kaliu",
+   "note": false,
+   "rule": "trial-soilboost-ea-1kg-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Pertumbuhan terbaik diperoleh dari kombinasi program pupuk berimbang dengan SoilBoost EA, "
+   ],
+   "n": 1,
+   "near": "ng lebih besar dan daun lebih banyak dibandingkan kontrol tanpa pupuk.</li>\n<li>Pertumbuhan terbaik diperoleh dari kombinasi program pupuk berimbang dengan SoilBoost EA, sejalan dengan perannya sebagai pembenah tanah yang membantu pupuk bekerja lebih efektif, bukan pengganti pupuk.</li>\n<li>SoilBoost EA meningkatkan bahan organik tanah serta fosfor dan kalium ",
+   "note": false,
+   "rule": "trial-soilboost-ea-1kg-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soilboost-ea-1kg",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "El mayor crecimiento se obtuvo al combinar un programa de fertilización equilibrado con So"
+   ],
+   "n": 1,
+   "near": " con mayor grosor del tallo y más hojas que el testigo sin fertilizar.</li>\n<li>El mayor crecimiento se obtuvo al combinar un programa de fertilización equilibrado con SoilBoost EA, lo que concuerda con su función de acondicionador de suelo que ayuda a que el fertilizante rinda más, no de reemplazo del fertilizante.</li>\n<li>SoilBoost EA aumentó la materia orgánica del suelo y el fósforo y el p",
+   "note": false,
+   "rule": "trial-soilboost-ea-1kg-es",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soil-conditioner-soilboost-ea-500g",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "The strongest growth came from combining a balanced fertiliser programme with SoilBoost EA"
+   ],
+   "n": 1,
+   "near": "ings with greater girth and more leaves than the unfertilised control.</li>\n<li>The strongest growth came from combining a balanced fertiliser programme with SoilBoost EA, consistent with its role as a soil conditioner that helps fertiliser work harder, not a fertiliser replacement.</li>\n<li>SoilBoost EA raised soil organic matter, available phosphorus and pota",
+   "note": false,
+   "rule": "trial-soil-conditioner-soilboo-en",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soil-conditioner-soilboost-ea-500g",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Pertumbuhan terbaik diperoleh daripada gabungan program baja seimbang dengan SoilBoost EA,"
+   ],
+   "n": 1,
+   "near": "litan lebih besar dan lebih banyak daun berbanding kawalan tanpa baja.</li>\n<li>Pertumbuhan terbaik diperoleh daripada gabungan program baja seimbang dengan SoilBoost EA, selaras dengan peranannya sebagai perapi tanah yang membantu baja berfungsi dengan lebih berkesan, bukan pengganti baja.</li>\n<li>SoilBoost EA meningkatkan bahan organik tanah serta fosforus dan kaliu",
+   "note": false,
+   "rule": "trial-soil-conditioner-soilboo-ms",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soil-conditioner-soilboost-ea-500g",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Pertumbuhan terbaik diperoleh dari kombinasi program pupuk berimbang dengan SoilBoost EA, "
+   ],
+   "n": 1,
+   "near": "ng lebih besar dan daun lebih banyak dibandingkan kontrol tanpa pupuk.</li>\n<li>Pertumbuhan terbaik diperoleh dari kombinasi program pupuk berimbang dengan SoilBoost EA, sejalan dengan perannya sebagai pembenah tanah yang membantu pupuk bekerja lebih efektif, bukan pengganti pupuk.</li>\n<li>SoilBoost EA meningkatkan bahan organik tanah serta fosfor dan kalium ",
+   "note": false,
+   "rule": "trial-soil-conditioner-soilboo-id",
+   "type": "product"
+  },
+  {
+   "action": "change",
+   "handle": "soil-conditioner-soilboost-ea-500g",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "El mayor crecimiento se obtuvo al combinar un programa de fertilización equilibrado con So"
+   ],
+   "n": 1,
+   "near": " con mayor grosor del tallo y más hojas que el testigo sin fertilizar.</li>\n<li>El mayor crecimiento se obtuvo al combinar un programa de fertilización equilibrado con SoilBoost EA, lo que concuerda con su función de acondicionador de suelo que ayuda a que el fertilizante rinda más, no de reemplazo del fertilizante.</li>\n<li>SoilBoost EA aumentó la materia orgánica del suelo y el fósforo y el p",
+   "note": false,
+   "rule": "trial-soil-conditioner-soilboo-es",
+   "type": "product"
+  }
+ ],
+ "saved": 16,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "trial-plant-boost-ar | ar | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "trial-plant-boost-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "trial-plant-boost-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "trial-plant-boost-fr | fr | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "trial-plant-boost-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "trial-plant-boost-ms | ms | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "trial-plant-boost-pt-BR | pt-BR | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "trial-plant-boost-th | th | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "trial-soil-conditioner-soilboo-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "trial-soil-conditioner-soilboo-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "trial-soil-conditioner-soilboo-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "trial-soil-conditioner-soilboo-ms | ms | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "trial-soilboost-ea-1kg-en | en | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "trial-soilboost-ea-1kg-es | es | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "trial-soilboost-ea-1kg-id | id | product | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "trial-soilboost-ea-1kg-ms | ms | product | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
