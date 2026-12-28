@@ -1,0 +1,56 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "outdated": [],
+ "patch": "kz-039-humic-acid-page",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "humic-acid-philippines",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<p>KS-HUMIC-PAGE-EN</p>"
+   ],
+   "n": 1,
+   "near": "<p>KS-HUMIC-PAGE-EN</p>",
+   "note": false,
+   "rule": "hum-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "humic-acid-philippines",
+   "key": "body_html",
+   "locale": "fil",
+   "matched": [
+    "<p>KS-HUMIC-PAGE-FIL</p>"
+   ],
+   "n": 1,
+   "near": "<p>KS-HUMIC-PAGE-FIL</p>",
+   "note": false,
+   "rule": "hum-fil",
+   "type": "page"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "kudzu",
+ "tally": {
+  "hum-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "hum-fil | fil | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
