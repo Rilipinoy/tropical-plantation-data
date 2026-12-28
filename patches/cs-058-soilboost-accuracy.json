@@ -1,0 +1,1258 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es",
+  "fr",
+  "pt-BR",
+  "th",
+  "ar"
+ ],
+ "report_outdated": true,
+ "refresh": [
+  {
+   "type": "article",
+   "handle": "maximize-soilboost-ea-application-tips-plantation-managers",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "maximize-soilboost-ea-application-tips-plantation-managers",
+   "locale": "pt-BR",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "maximize-soilboost-ea-application-tips-plantation-managers",
+   "locale": "th",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "maximize-soilboost-ea-application-tips-plantation-managers",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "reducing-urea-oil-palm",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "reducing-urea-oil-palm",
+   "locale": "pt-BR",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "reducing-urea-oil-palm",
+   "locale": "th",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "reducing-urea-oil-palm",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "soilboost-ea-cover-crop-pairing-malaysia",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "soilboost-ea-cover-crop-pairing-malaysia",
+   "locale": "pt-BR",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "soilboost-ea-cover-crop-pairing-malaysia",
+   "locale": "th",
+   "key": "body_html"
+  },
+  {
+   "type": "article",
+   "handle": "soilboost-ea-cover-crop-pairing-malaysia",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "locale": "pt-BR",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "locale": "th",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "humic-acid-for-coconut",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "humic-acid-for-coconut",
+   "locale": "id",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "humic-acid-for-coconut",
+   "locale": "es",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "humic-acid-for-coconut",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "humic-acid-for-coconut",
+   "locale": "pt-BR",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "humic-acid-for-coconut",
+   "locale": "th",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "humic-acid-for-coconut",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "locale": "th",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "leonardite-humic-acid-soil-conditioner",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "locale": "pt-BR",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "locale": "th",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-application-rate-calculator",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-durian-fruit-trees-guide",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-durian-fruit-trees-guide",
+   "locale": "pt-BR",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-durian-fruit-trees-guide",
+   "locale": "th",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-durian-fruit-trees-guide",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-field-observations",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-field-observations",
+   "locale": "pt-BR",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-field-observations",
+   "locale": "th",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "soilboost-ea-field-observations",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "product",
+   "handle": "soil-conditioner-soilboost-ea-500g",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "product",
+   "handle": "soil-conditioner-soilboost-ea-500g",
+   "locale": "pt-BR",
+   "key": "body_html"
+  },
+  {
+   "type": "product",
+   "handle": "soil-conditioner-soilboost-ea-500g",
+   "locale": "th",
+   "key": "body_html"
+  },
+  {
+   "type": "product",
+   "handle": "soil-conditioner-soilboost-ea-500g",
+   "locale": "ar",
+   "key": "body_html"
+  },
+  {
+   "type": "product",
+   "handle": "soilboost-ea-1kg",
+   "locale": "fr",
+   "key": "body_html"
+  },
+  {
+   "type": "product",
+   "handle": "soilboost-ea-1kg",
+   "locale": "pt-BR",
+   "key": "body_html"
+  },
+  {
+   "type": "product",
+   "handle": "soilboost-ea-1kg",
+   "locale": "th",
+   "key": "body_html"
+  },
+  {
+   "type": "product",
+   "handle": "soilboost-ea-1kg",
+   "locale": "ar",
+   "key": "body_html"
+  }
+ ],
+ "status": "PREPARED 26 Dec 2026, NOT PUSHED, needs Shaharil's yes. (1) Wherever we quote the average of all humic substances (22% more shoot weight, Rose et al. 2014), the figure of the same study for brown coal and leonardite, our raw material, stands beside it: 12%. (2) The article on SoilBoost EA with cover crops gets the Indonesian trials of humic acid on the legumes themselves. (3) The registered label says not to use SoilBoost EA with urea: said on the product pages and in the articles on rates; on Chemiseed one article told readers to spread both together, corrected. Record: claude/Leonardite_Figure_and_Legume_Trials_2026-12-26.md. DRY RUN FIRST: apply only if every rule reports exactly the number in its field expected, and 0 errors.",
+ "rules": [
+  {
+   "id": "product-1kg-en",
+   "locale": "en",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea-1kg"
+   ],
+   "find": "(which the authors describe as agronomically insignificant\\.)(?!\\ For\\ humic\\ substances\\ from\\ brown\\ coal,\\ leonardite\\ included,\\ the\\ average\\ rise\\ in\\ shoot\\ weight\\ was\\ about\\ 12%\\.)",
+   "put": "\\1 For humic substances from brown coal, leonardite included, the average rise in shoot weight was about 12%.",
+   "expected": 1
+  },
+  {
+   "id": "product-1kg-ms",
+   "locale": "ms",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea-1kg"
+   ],
+   "find": "(yang disifatkan oleh penulisnya sebagai tidak signifikan dari segi agronomi\\.)(?!\\ Bagi\\ bahan\\ humik\\ daripada\\ arang\\ batu\\ muda,\\ termasuk\\ leonardite,\\ purata\\ kenaikan\\ berat\\ pucuk\\ ialah\\ kira\\-kira\\ 12%\\.)",
+   "put": "\\1 Bagi bahan humik daripada arang batu muda, termasuk leonardite, purata kenaikan berat pucuk ialah kira-kira 12%.",
+   "expected": 1
+  },
+  {
+   "id": "product-1kg-id",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea-1kg"
+   ],
+   "find": "(yang oleh para penulis disebut tidak signifikan secara agronomis\\.)(?!\\ Untuk\\ zat\\ humat\\ dari\\ batu\\ bara\\ muda,\\ termasuk\\ leonardite,\\ kenaikan\\ rata\\-rata\\ bobot\\ tajuk\\ sekitar\\ 12%\\.)",
+   "put": "\\1 Untuk zat humat dari batu bara muda, termasuk leonardite, kenaikan rata-rata bobot tajuk sekitar 12%.",
+   "expected": 1
+  },
+  {
+   "id": "product-1kg-es",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea-1kg"
+   ],
+   "find": "(lo que los autores describen como agronómicamente insignificante\\.)(?!\\ Con\\ sustancias\\ húmicas\\ de\\ carbón\\ pardo,\\ incluida\\ la\\ leonardita,\\ el\\ aumento\\ promedio\\ del\\ peso\\ de\\ la\\ parte\\ aérea\\ fue\\ de\\ alrededor\\ de\\ 12%\\.)",
+   "put": "\\1 Con sustancias húmicas de carbón pardo, incluida la leonardita, el aumento promedio del peso de la parte aérea fue de alrededor de 12%.",
+   "expected": 1
+  },
+  {
+   "id": "faq-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "(improved growth by less than 5%\\.(?= Source material))(?!\\ Material\\ from\\ brown\\ coal,\\ leonardite\\ included,\\ averaged\\ about\\ \\+12%\\ in\\ shoot\\ growth\\.)",
+   "put": "\\1 Material from brown coal, leonardite included, averaged about +12% in shoot growth.",
+   "expected": 2
+  },
+  {
+   "id": "faq-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "(meningkatkan pertumbuhan kurang daripada 5%\\.(?= Bahan sumber))(?!\\ Bahan\\ daripada\\ arang\\ batu\\ muda,\\ termasuk\\ leonardite,\\ mencatat\\ purata\\ kira\\-kira\\ \\+12%\\ bagi\\ pertumbuhan\\ pucuk\\.)",
+   "put": "\\1 Bahan daripada arang batu muda, termasuk leonardite, mencatat purata kira-kira +12% bagi pertumbuhan pucuk.",
+   "expected": 2
+  },
+  {
+   "id": "faq-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "(meningkatkan pertumbuhan kurang dari 5%\\.(?= Bahan sumber))(?!\\ Bahan\\ dari\\ batu\\ bara\\ muda,\\ termasuk\\ leonardite,\\ rata\\-rata\\ memberi\\ sekitar\\ \\+12%\\ pada\\ pertumbuhan\\ tajuk\\.)",
+   "put": "\\1 Bahan dari batu bara muda, termasuk leonardite, rata-rata memberi sekitar +12% pada pertumbuhan tajuk.",
+   "expected": 2
+  },
+  {
+   "id": "faq-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "comprehensive-faq-about-chemiseed-cover-crops-growth-soil-sustainability-more"
+   ],
+   "find": "(mejoraron el crecimiento en menos de 5%\\.(?= El material de origen))(?!\\ El\\ material\\ de\\ carbón\\ pardo,\\ incluida\\ la\\ leonardita,\\ promedió\\ alrededor\\ de\\ \\+12%\\ en\\ el\\ crecimiento\\ de\\ la\\ parte\\ aérea\\.)",
+   "put": "\\1 El material de carbón pardo, incluida la leonardita, promedió alrededor de +12% en el crecimiento de la parte aérea.",
+   "expected": 2
+  },
+  {
+   "id": "research-faq-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "(averaged 28 to 29% response)( while peat-derived)",
+   "put": "\\1, brown coal-derived ones (leonardite is among them) 12%,\\2",
+   "expected": 2
+  },
+  {
+   "id": "research-faq-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "(mencatat purata tindak balas 28 hingga 29%)( manakala yang daripada gambut)",
+   "put": "\\1, yang daripada arang batu muda (termasuk leonardite) 12%,\\2",
+   "expected": 2
+  },
+  {
+   "id": "research-faq-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "(rata-rata memberi respons 28 sampai 29%,)( sedangkan yang dari gambut)",
+   "put": "\\1 yang dari batu bara muda (termasuk leonardite) 12%,\\2",
+   "expected": 2
+  },
+  {
+   "id": "research-faq-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "(promediaron una respuesta del 28 a 29%,)( mientras que las derivadas de turba)",
+   "put": "\\1 las derivadas de carbón pardo (entre ellas la leonardita) un 12%,\\2",
+   "expected": 2
+  },
+  {
+   "id": "leonardite-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(application rate, plant type and growing conditions\\.(?= These figures))(?!\\ For\\ material\\ from\\ brown\\ coal,\\ leonardite\\ included,\\ the\\ average\\ rise\\ in\\ shoot\\ weight\\ was\\ about\\ 12%\\.)",
+   "put": "\\1 For material from brown coal, leonardite included, the average rise in shoot weight was about 12%.",
+   "expected": 1
+  },
+  {
+   "id": "leonardite-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(kadar aplikasi, jenis tanaman dan keadaan pertumbuhan\\.(?= Angka-angka ini))(?!\\ Bagi\\ bahan\\ daripada\\ arang\\ batu\\ muda,\\ termasuk\\ leonardite,\\ purata\\ kenaikan\\ berat\\ pucuk\\ ialah\\ kira\\-kira\\ 12%\\.)",
+   "put": "\\1 Bagi bahan daripada arang batu muda, termasuk leonardite, purata kenaikan berat pucuk ialah kira-kira 12%.",
+   "expected": 1
+  },
+  {
+   "id": "leonardite-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(dosis aplikasi, jenis tanaman, dan kondisi pertumbuhan\\.(?= Angka-angka ini))(?!\\ Untuk\\ bahan\\ dari\\ batu\\ bara\\ muda,\\ termasuk\\ leonardite,\\ kenaikan\\ rata\\-rata\\ bobot\\ tajuk\\ sekitar\\ 12%\\.)",
+   "put": "\\1 Untuk bahan dari batu bara muda, termasuk leonardite, kenaikan rata-rata bobot tajuk sekitar 12%.",
+   "expected": 1
+  },
+  {
+   "id": "leonardite-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(la dosis de aplicación, el tipo de planta y las condiciones de cultivo\\.(?= Estas cifras))(?!\\ Con\\ material\\ de\\ carbón\\ pardo,\\ incluida\\ la\\ leonardita,\\ el\\ aumento\\ promedio\\ de\\ los\\ brotes\\ fue\\ de\\ alrededor\\ de\\ un\\ 12%\\.)",
+   "put": "\\1 Con material de carbón pardo, incluida la leonardita, el aumento promedio de los brotes fue de alrededor de un 12%.",
+   "expected": 1
+  },
+  {
+   "id": "leonardite-pt-BR",
+   "locale": "pt-BR",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "leonardite-humic-acid-soil-conditioner"
+   ],
+   "find": "(da dose, do tipo de planta e das condições de cultivo\\.(?= Esses números))(?!\\ Com\\ material\\ de\\ linhito,\\ incluída\\ a\\ leonardita,\\ o\\ aumento\\ médio\\ da\\ parte\\ aérea\\ foi\\ de\\ cerca\\ de\\ 12%\\.)",
+   "put": "\\1 Com material de linhito, incluída a leonardita, o aumento médio da parte aérea foi de cerca de 12%.",
+   "expected": 1
+  },
+  {
+   "id": "coconut-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-coconut"
+   ],
+   "find": "(root dry weight by 21% on average \\(Rose et al\\. 2014\\)\\.)(?!\\ For\\ material\\ from\\ brown\\ coal,\\ leonardite\\ included,\\ the\\ rise\\ in\\ shoots\\ was\\ 12%\\.)",
+   "put": "\\1 For material from brown coal, leonardite included, the rise in shoots was 12%.",
+   "expected": 1
+  },
+  {
+   "id": "pairing-section-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-cover-crop-pairing-malaysia"
+   ],
+   "find": "(?<!<h2>What\\ did\\ trials\\ on\\ the\\ cover\\ crops\\ themselves\\ find\\?</h2><p>Four\\ Indonesian\\ studies\\ gave\\ humic\\ acid\\ to\\ the\\ legumes\\ we\\ supply\\.\\ All\\ were\\ pot\\ or\\ greenhouse\\ trials,\\ and\\ all\\ used\\ other\\ products,\\ not\\ SoilBoost\\ EA\\.\\ They\\ show\\ a\\ direction,\\ not\\ a\\ result\\ for\\ your\\ estate\\.</p><ul><li><strong>PJ\\ \\(<em>Pueraria\\ phaseoloides</em>,\\ sold\\ as\\ <em>Pueraria\\ javanica</em>\\)\\.</strong>\\ In\\ a\\ greenhouse\\ trial\\ in\\ Bogor,\\ humic\\ acid\\ added\\ nothing\\ to\\ shoot\\ weight\\ without\\ phosphate\\ fertiliser\\.\\ With\\ phosphate\\ at\\ 200\\ kg\\ P<sub>2</sub>O<sub>5</sub>\\ per\\ hectare,\\ shoots\\ weighed\\ 4\\.49\\ g\\ after\\ three\\ months\\ with\\ humic\\ acid\\ and\\ 0\\.62\\ g\\ without\\ it\\ \\(Roni\\ et\\ al\\.,\\ 2005\\)\\.</li><li><strong>CM,\\ CC,\\ CP\\ and\\ PJ\\ on\\ acid\\ mineral\\ soil\\.</strong>\\ Humic\\ acid\\ raised\\ shoot\\ and\\ root\\ growth,\\ to\\ a\\ different\\ degree\\ in\\ each\\ species\\.\\ It\\ did\\ significantly\\ better\\ where\\ the\\ legumes\\ had\\ received\\ both\\ rhizobium\\ and\\ mycorrhiza\\ \\(Utama\\ and\\ Yahya,\\ 2003,\\ abstract\\)\\.</li><li><strong>CP\\ and\\ PJ\\ with\\ soil\\ microbes\\.</strong>\\ Here\\ the\\ result\\ was\\ mixed\\.\\ Beside\\ mycorrhiza\\ alone,\\ shoots\\ with\\ humic\\ acid\\ weighed\\ no\\ more\\.\\ Beside\\ a\\ full\\ mix\\ of\\ microbes,\\ they\\ weighed\\ a\\ little\\ more\\ at\\ the\\ second\\ harvest\\ \\(Karti\\ et\\ al\\.,\\ 2009\\)\\.</li><li><strong>CP,\\ CM\\ and\\ PJ\\ on\\ sand\\ left\\ by\\ tin\\ mining\\.</strong>\\ A\\ humic\\ acid\\ powder\\ could\\ stand\\ in\\ for\\ topsoil\\ for\\ CP\\ and\\ CM\\.\\ PJ\\ grew\\ well\\ with\\ mycorrhiza\\ alone\\ \\(Wandasari,\\ 2005,\\ abstract\\)\\.</li></ul><p>For\\ a\\ replant,\\ plan\\ phosphate\\ and\\ humic\\ acid\\ together\\.\\ Do\\ not\\ count\\ on\\ humic\\ acid\\ to\\ make\\ up\\ for\\ missing\\ phosphate\\.</p>)(<h2>A\\ sensible\\ pairing\\ programme</h2>)",
+   "put": "<h2>What did trials on the cover crops themselves find?</h2><p>Four Indonesian studies gave humic acid to the legumes we supply. All were pot or greenhouse trials, and all used other products, not SoilBoost EA. They show a direction, not a result for your estate.</p><ul><li><strong>PJ (<em>Pueraria phaseoloides</em>, sold as <em>Pueraria javanica</em>).</strong> In a greenhouse trial in Bogor, humic acid added nothing to shoot weight without phosphate fertiliser. With phosphate at 200 kg P<sub>2</sub>O<sub>5</sub> per hectare, shoots weighed 4.49 g after three months with humic acid and 0.62 g without it (Roni et al., 2005).</li><li><strong>CM, CC, CP and PJ on acid mineral soil.</strong> Humic acid raised shoot and root growth, to a different degree in each species. It did significantly better where the legumes had received both rhizobium and mycorrhiza (Utama and Yahya, 2003, abstract).</li><li><strong>CP and PJ with soil microbes.</strong> Here the result was mixed. Beside mycorrhiza alone, shoots with humic acid weighed no more. Beside a full mix of microbes, they weighed a little more at the second harvest (Karti et al., 2009).</li><li><strong>CP, CM and PJ on sand left by tin mining.</strong> A humic acid powder could stand in for topsoil for CP and CM. PJ grew well with mycorrhiza alone (Wandasari, 2005, abstract).</li></ul><p>For a replant, plan phosphate and humic acid together. Do not count on humic acid to make up for missing phosphate.</p>\\1",
+   "expected": 1
+  },
+  {
+   "id": "pairing-sources-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-cover-crop-pairing-malaysia"
+   ],
+   "find": "(10\\.3390/agronomy14122763</a>\\s*</li>)(?!<li>Karti,\\ P\\.D\\.M\\.H\\.,\\ Budi,\\ S\\.W\\.\\ and\\ Mardatin,\\ N\\.F\\.\\ \\(2009\\)\\.\\ Optimalisasi\\ kerja\\ Mycofer\\ dengan\\ augmentasi\\ mikroorganisme\\ tanah\\ potensial\\ dan\\ asam\\ humat\\ untuk\\ rehabilitasi\\ lahan\\ marginal\\ dan\\ terdegradasi\\ di\\ Indonesia\\.\\ <em>Jurnal\\ Ilmu\\ Pertanian\\ Indonesia</em>\\ 14\\(2\\):\\ 118\\-131\\.\\ <a\\ href=\"https://journal\\.ipb\\.ac\\.id/index\\.php/JIPI/article/download/6515/5036\"\\ target=\"_blank\"\\ rel=\"noopener\">journal\\.ipb\\.ac\\.id</a></li><li>Roni,\\ N\\.G\\.K\\.,\\ Soedarmadi,\\ H\\.\\ and\\ Setiadi,\\ Y\\.\\ \\(2005\\)\\.\\ Pertumbuhan\\ dan\\ produksi\\ kudzu\\ tropika\\ \\(<em>Pueraria\\ phaseoloides</em>\\ Benth\\.\\)\\ yang\\ diberi\\ asam\\ humat\\ dan\\ pupuk\\ fosfat\\.\\ <em>Majalah\\ Ilmiah\\ Peternakan</em>\\ 8\\(2\\)\\.\\ <a\\ href=\"https://ojs\\.unud\\.ac\\.id/index\\.php/mip/article/view/1684\"\\ target=\"_blank\"\\ rel=\"noopener\">ojs\\.unud\\.ac\\.id</a></li><li>Utama,\\ M\\.Z\\.H\\.\\ and\\ Yahya,\\ S\\.\\ \\(2003\\)\\.\\ Peranan\\ mikoriza\\ VA,\\ rhizobium\\ dan\\ asam\\ humat\\ pada\\ pertumbuhan\\ dan\\ kadar\\ hara\\ beberapa\\ spesies\\ legum\\ penutup\\ tanah\\.\\ <em>Buletin\\ Agronomi</em>\\ 31\\(3\\):\\ 94\\-99\\.\\ <a\\ href=\"https://journal\\.ipb\\.ac\\.id/index\\.php/jurnalagronomi/article/view/1474\"\\ target=\"_blank\"\\ rel=\"noopener\">journal\\.ipb\\.ac\\.id</a></li><li>Wandasari,\\ R\\.\\ \\(2005\\)\\.\\ Peranan\\ mikoriza\\ dan\\ pembenah\\ tanah\\ terhadap\\ produksi\\ beberapa\\ leguminosa\\ pada\\ tailing\\ berupa\\ pasir\\ pasca\\ penambangan\\ timah\\.\\ Undergraduate\\ thesis,\\ IPB\\ University\\.\\ <a\\ href=\"https://agris\\.fao\\.org/search/en/records/65fc22d9ce216acd4b80deac\"\\ target=\"_blank\"\\ rel=\"noopener\">agris\\.fao\\.org</a></li>)",
+   "put": "\\1<li>Karti, P.D.M.H., Budi, S.W. and Mardatin, N.F. (2009). Optimalisasi kerja Mycofer dengan augmentasi mikroorganisme tanah potensial dan asam humat untuk rehabilitasi lahan marginal dan terdegradasi di Indonesia. <em>Jurnal Ilmu Pertanian Indonesia</em> 14(2): 118-131. <a href=\"https://journal.ipb.ac.id/index.php/JIPI/article/download/6515/5036\" target=\"_blank\" rel=\"noopener\">journal.ipb.ac.id</a></li><li>Roni, N.G.K., Soedarmadi, H. and Setiadi, Y. (2005). Pertumbuhan dan produksi kudzu tropika (<em>Pueraria phaseoloides</em> Benth.) yang diberi asam humat dan pupuk fosfat. <em>Majalah Ilmiah Peternakan</em> 8(2). <a href=\"https://ojs.unud.ac.id/index.php/mip/article/view/1684\" target=\"_blank\" rel=\"noopener\">ojs.unud.ac.id</a></li><li>Utama, M.Z.H. and Yahya, S. (2003). Peranan mikoriza VA, rhizobium dan asam humat pada pertumbuhan dan kadar hara beberapa spesies legum penutup tanah. <em>Buletin Agronomi</em> 31(3): 94-99. <a href=\"https://journal.ipb.ac.id/index.php/jurnalagronomi/article/view/1474\" target=\"_blank\" rel=\"noopener\">journal.ipb.ac.id</a></li><li>Wandasari, R. (2005). Peranan mikoriza dan pembenah tanah terhadap produksi beberapa leguminosa pada tailing berupa pasir pasca penambangan timah. Undergraduate thesis, IPB University. <a href=\"https://agris.fao.org/search/en/records/65fc22d9ce216acd4b80deac\" target=\"_blank\" rel=\"noopener\">agris.fao.org</a></li>",
+   "expected": 1
+  },
+  {
+   "id": "pairing-section-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-cover-crop-pairing-malaysia"
+   ],
+   "find": "(?<!<h2>Apakah\\ dapatan\\ ujian\\ pada\\ tanaman\\ penutup\\ bumi\\ itu\\ sendiri\\?</h2><p>Empat\\ kajian\\ di\\ Indonesia\\ memberi\\ asid\\ humik\\ kepada\\ kekacang\\ yang\\ kami\\ bekalkan\\.\\ Semuanya\\ ujian\\ dalam\\ pasu\\ atau\\ rumah\\ hijau\\ dan\\ menggunakan\\ produk\\ lain,\\ bukan\\ SoilBoost\\ EA\\.\\ Kajian\\ ini\\ menunjukkan\\ arah,\\ bukan\\ hasil\\ untuk\\ estet\\ anda\\.</p><ul><li><strong>PJ\\ \\(<em>Pueraria\\ phaseoloides</em>,\\ dijual\\ sebagai\\ <em>Pueraria\\ javanica</em>\\)\\.</strong>\\ Dalam\\ ujian\\ rumah\\ hijau\\ di\\ Bogor,\\ asid\\ humik\\ tidak\\ menambah\\ berat\\ pucuk\\ tanpa\\ baja\\ fosfat\\.\\ Dengan\\ fosfat\\ pada\\ 200\\ kg\\ P<sub>2</sub>O<sub>5</sub>\\ sehektar,\\ berat\\ pucuk\\ selepas\\ tiga\\ bulan\\ ialah\\ 4\\.49\\ g\\ dengan\\ asid\\ humik\\ dan\\ 0\\.62\\ g\\ tanpanya\\ \\(Roni\\ et\\ al\\.,\\ 2005\\)\\.</li><li><strong>CM,\\ CC,\\ CP\\ dan\\ PJ\\ di\\ tanah\\ mineral\\ berasid\\.</strong>\\ Asid\\ humik\\ menaikkan\\ pertumbuhan\\ pucuk\\ dan\\ akar\\ pada\\ tahap\\ yang\\ berbeza\\ bagi\\ setiap\\ spesies\\.\\ Kesannya\\ lebih\\ baik\\ secara\\ signifikan\\ apabila\\ kekacang\\ itu\\ turut\\ menerima\\ rhizobium\\ dan\\ mikoriza\\ \\(Utama\\ dan\\ Yahya,\\ 2003,\\ abstrak\\)\\.</li><li><strong>CP\\ dan\\ PJ\\ dengan\\ mikrob\\ tanah\\.</strong>\\ Di\\ sini\\ hasilnya\\ bercampur\\.\\ Bersama\\ mikoriza\\ sahaja,\\ berat\\ pucuk\\ dengan\\ asid\\ humik\\ tidak\\ lebih\\ tinggi\\.\\ Bersama\\ campuran\\ mikrob\\ yang\\ lengkap,\\ beratnya\\ lebih\\ tinggi\\ sedikit\\ pada\\ tuaian\\ kedua\\ \\(Karti\\ et\\ al\\.,\\ 2009\\)\\.</li><li><strong>CP,\\ CM\\ dan\\ PJ\\ pada\\ pasir\\ bekas\\ lombong\\ bijih\\ timah\\.</strong>\\ Serbuk\\ asid\\ humik\\ boleh\\ menggantikan\\ tanah\\ atas\\ bagi\\ CP\\ dan\\ CM\\.\\ PJ\\ tumbuh\\ dengan\\ baik\\ dengan\\ mikoriza\\ sahaja\\ \\(Wandasari,\\ 2005,\\ abstrak\\)\\.</li></ul><p>Untuk\\ penanaman\\ semula,\\ rancang\\ fosfat\\ dan\\ asid\\ humik\\ bersama\\-sama\\.\\ Jangan\\ bergantung\\ pada\\ asid\\ humik\\ untuk\\ menampung\\ kekurangan\\ fosfat\\.</p>)(<h2>Program\\ gandingan\\ yang\\ masuk\\ akal</h2>)",
+   "put": "<h2>Apakah dapatan ujian pada tanaman penutup bumi itu sendiri?</h2><p>Empat kajian di Indonesia memberi asid humik kepada kekacang yang kami bekalkan. Semuanya ujian dalam pasu atau rumah hijau dan menggunakan produk lain, bukan SoilBoost EA. Kajian ini menunjukkan arah, bukan hasil untuk estet anda.</p><ul><li><strong>PJ (<em>Pueraria phaseoloides</em>, dijual sebagai <em>Pueraria javanica</em>).</strong> Dalam ujian rumah hijau di Bogor, asid humik tidak menambah berat pucuk tanpa baja fosfat. Dengan fosfat pada 200 kg P<sub>2</sub>O<sub>5</sub> sehektar, berat pucuk selepas tiga bulan ialah 4.49 g dengan asid humik dan 0.62 g tanpanya (Roni et al., 2005).</li><li><strong>CM, CC, CP dan PJ di tanah mineral berasid.</strong> Asid humik menaikkan pertumbuhan pucuk dan akar pada tahap yang berbeza bagi setiap spesies. Kesannya lebih baik secara signifikan apabila kekacang itu turut menerima rhizobium dan mikoriza (Utama dan Yahya, 2003, abstrak).</li><li><strong>CP dan PJ dengan mikrob tanah.</strong> Di sini hasilnya bercampur. Bersama mikoriza sahaja, berat pucuk dengan asid humik tidak lebih tinggi. Bersama campuran mikrob yang lengkap, beratnya lebih tinggi sedikit pada tuaian kedua (Karti et al., 2009).</li><li><strong>CP, CM dan PJ pada pasir bekas lombong bijih timah.</strong> Serbuk asid humik boleh menggantikan tanah atas bagi CP dan CM. PJ tumbuh dengan baik dengan mikoriza sahaja (Wandasari, 2005, abstrak).</li></ul><p>Untuk penanaman semula, rancang fosfat dan asid humik bersama-sama. Jangan bergantung pada asid humik untuk menampung kekurangan fosfat.</p>\\1",
+   "expected": 1
+  },
+  {
+   "id": "pairing-sources-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-cover-crop-pairing-malaysia"
+   ],
+   "find": "(10\\.3390/agronomy14122763</a>\\s*</li>)(?!<li>Karti,\\ P\\.D\\.M\\.H\\.,\\ Budi,\\ S\\.W\\.\\ dan\\ Mardatin,\\ N\\.F\\.\\ \\(2009\\)\\.\\ Optimalisasi\\ kerja\\ Mycofer\\ dengan\\ augmentasi\\ mikroorganisme\\ tanah\\ potensial\\ dan\\ asam\\ humat\\ untuk\\ rehabilitasi\\ lahan\\ marginal\\ dan\\ terdegradasi\\ di\\ Indonesia\\.\\ <em>Jurnal\\ Ilmu\\ Pertanian\\ Indonesia</em>\\ 14\\(2\\):\\ 118\\-131\\.\\ <a\\ href=\"https://journal\\.ipb\\.ac\\.id/index\\.php/JIPI/article/download/6515/5036\"\\ target=\"_blank\"\\ rel=\"noopener\">journal\\.ipb\\.ac\\.id</a></li><li>Roni,\\ N\\.G\\.K\\.,\\ Soedarmadi,\\ H\\.\\ dan\\ Setiadi,\\ Y\\.\\ \\(2005\\)\\.\\ Pertumbuhan\\ dan\\ produksi\\ kudzu\\ tropika\\ \\(<em>Pueraria\\ phaseoloides</em>\\ Benth\\.\\)\\ yang\\ diberi\\ asam\\ humat\\ dan\\ pupuk\\ fosfat\\.\\ <em>Majalah\\ Ilmiah\\ Peternakan</em>\\ 8\\(2\\)\\.\\ <a\\ href=\"https://ojs\\.unud\\.ac\\.id/index\\.php/mip/article/view/1684\"\\ target=\"_blank\"\\ rel=\"noopener\">ojs\\.unud\\.ac\\.id</a></li><li>Utama,\\ M\\.Z\\.H\\.\\ dan\\ Yahya,\\ S\\.\\ \\(2003\\)\\.\\ Peranan\\ mikoriza\\ VA,\\ rhizobium\\ dan\\ asam\\ humat\\ pada\\ pertumbuhan\\ dan\\ kadar\\ hara\\ beberapa\\ spesies\\ legum\\ penutup\\ tanah\\.\\ <em>Buletin\\ Agronomi</em>\\ 31\\(3\\):\\ 94\\-99\\.\\ <a\\ href=\"https://journal\\.ipb\\.ac\\.id/index\\.php/jurnalagronomi/article/view/1474\"\\ target=\"_blank\"\\ rel=\"noopener\">journal\\.ipb\\.ac\\.id</a></li><li>Wandasari,\\ R\\.\\ \\(2005\\)\\.\\ Peranan\\ mikoriza\\ dan\\ pembenah\\ tanah\\ terhadap\\ produksi\\ beberapa\\ leguminosa\\ pada\\ tailing\\ berupa\\ pasir\\ pasca\\ penambangan\\ timah\\.\\ Tesis\\ sarjana\\ muda,\\ IPB\\ University\\.\\ <a\\ href=\"https://agris\\.fao\\.org/search/en/records/65fc22d9ce216acd4b80deac\"\\ target=\"_blank\"\\ rel=\"noopener\">agris\\.fao\\.org</a></li>)",
+   "put": "\\1<li>Karti, P.D.M.H., Budi, S.W. dan Mardatin, N.F. (2009). Optimalisasi kerja Mycofer dengan augmentasi mikroorganisme tanah potensial dan asam humat untuk rehabilitasi lahan marginal dan terdegradasi di Indonesia. <em>Jurnal Ilmu Pertanian Indonesia</em> 14(2): 118-131. <a href=\"https://journal.ipb.ac.id/index.php/JIPI/article/download/6515/5036\" target=\"_blank\" rel=\"noopener\">journal.ipb.ac.id</a></li><li>Roni, N.G.K., Soedarmadi, H. dan Setiadi, Y. (2005). Pertumbuhan dan produksi kudzu tropika (<em>Pueraria phaseoloides</em> Benth.) yang diberi asam humat dan pupuk fosfat. <em>Majalah Ilmiah Peternakan</em> 8(2). <a href=\"https://ojs.unud.ac.id/index.php/mip/article/view/1684\" target=\"_blank\" rel=\"noopener\">ojs.unud.ac.id</a></li><li>Utama, M.Z.H. dan Yahya, S. (2003). Peranan mikoriza VA, rhizobium dan asam humat pada pertumbuhan dan kadar hara beberapa spesies legum penutup tanah. <em>Buletin Agronomi</em> 31(3): 94-99. <a href=\"https://journal.ipb.ac.id/index.php/jurnalagronomi/article/view/1474\" target=\"_blank\" rel=\"noopener\">journal.ipb.ac.id</a></li><li>Wandasari, R. (2005). Peranan mikoriza dan pembenah tanah terhadap produksi beberapa leguminosa pada tailing berupa pasir pasca penambangan timah. Tesis sarjana muda, IPB University. <a href=\"https://agris.fao.org/search/en/records/65fc22d9ce216acd4b80deac\" target=\"_blank\" rel=\"noopener\">agris.fao.org</a></li>",
+   "expected": 1
+  },
+  {
+   "id": "pairing-section-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-cover-crop-pairing-malaysia"
+   ],
+   "find": "(?<!<h2>Apa\\ hasil\\ uji\\ pada\\ tanaman\\ penutup\\ tanah\\ itu\\ sendiri\\?</h2><p>Empat\\ penelitian\\ di\\ Indonesia\\ memberi\\ asam\\ humat\\ pada\\ legum\\ yang\\ kami\\ pasok\\.\\ Semuanya\\ uji\\ pot\\ atau\\ rumah\\ kaca\\ dengan\\ produk\\ lain,\\ bukan\\ SoilBoost\\ EA\\.\\ Hasilnya\\ menunjukkan\\ arah,\\ bukan\\ janji\\ untuk\\ kebun\\ Anda\\.</p><ul><li><strong>PJ\\ \\(<em>Pueraria\\ phaseoloides</em>,\\ dijual\\ sebagai\\ <em>Pueraria\\ javanica</em>\\)\\.</strong>\\ Dalam\\ uji\\ rumah\\ kaca\\ di\\ Bogor,\\ asam\\ humat\\ tidak\\ menambah\\ bobot\\ tajuk\\ tanpa\\ pupuk\\ fosfat\\.\\ Dengan\\ fosfat\\ 200\\ kg\\ P<sub>2</sub>O<sub>5</sub>\\ per\\ hektare,\\ bobot\\ tajuk\\ setelah\\ tiga\\ bulan\\ adalah\\ 4,49\\ g\\ dengan\\ asam\\ humat\\ dan\\ 0,62\\ g\\ tanpa\\ asam\\ humat\\ \\(Roni\\ et\\ al\\.,\\ 2005\\)\\.</li><li><strong>CM,\\ CC,\\ CP,\\ dan\\ PJ\\ di\\ tanah\\ mineral\\ masam\\.</strong>\\ Asam\\ humat\\ meningkatkan\\ pertumbuhan\\ tajuk\\ dan\\ akar,\\ dengan\\ tingkat\\ yang\\ berbeda\\ pada\\ setiap\\ spesies\\.\\ Hasilnya\\ nyata\\ lebih\\ baik\\ bila\\ legum\\ juga\\ mendapat\\ rhizobium\\ dan\\ mikoriza\\ \\(Utama\\ dan\\ Yahya,\\ 2003,\\ abstrak\\)\\.</li><li><strong>CP\\ dan\\ PJ\\ dengan\\ mikroba\\ tanah\\.</strong>\\ Di\\ sini\\ hasilnya\\ beragam\\.\\ Bersama\\ mikoriza\\ saja,\\ bobot\\ tajuk\\ dengan\\ asam\\ humat\\ tidak\\ lebih\\ tinggi\\.\\ Bersama\\ campuran\\ mikroba\\ lengkap,\\ bobotnya\\ sedikit\\ lebih\\ tinggi\\ pada\\ panen\\ kedua\\ \\(Karti\\ et\\ al\\.,\\ 2009\\)\\.</li><li><strong>CP,\\ CM,\\ dan\\ PJ\\ pada\\ pasir\\ tailing\\ timah\\.</strong>\\ Serbuk\\ asam\\ humat\\ dapat\\ menggantikan\\ tanah\\ pucuk\\ untuk\\ CP\\ dan\\ CM\\.\\ PJ\\ tumbuh\\ baik\\ dengan\\ mikoriza\\ saja\\ \\(Wandasari,\\ 2005,\\ abstrak\\)\\.</li></ul><p>Untuk\\ peremajaan\\ kebun,\\ rencanakan\\ fosfat\\ dan\\ asam\\ humat\\ bersama\\-sama\\.\\ Jangan\\ mengandalkan\\ asam\\ humat\\ untuk\\ menutup\\ kekurangan\\ fosfat\\.</p>)(<h2>Program\\ pasangan\\ yang\\ masuk\\ akal</h2>)",
+   "put": "<h2>Apa hasil uji pada tanaman penutup tanah itu sendiri?</h2><p>Empat penelitian di Indonesia memberi asam humat pada legum yang kami pasok. Semuanya uji pot atau rumah kaca dengan produk lain, bukan SoilBoost EA. Hasilnya menunjukkan arah, bukan janji untuk kebun Anda.</p><ul><li><strong>PJ (<em>Pueraria phaseoloides</em>, dijual sebagai <em>Pueraria javanica</em>).</strong> Dalam uji rumah kaca di Bogor, asam humat tidak menambah bobot tajuk tanpa pupuk fosfat. Dengan fosfat 200 kg P<sub>2</sub>O<sub>5</sub> per hektare, bobot tajuk setelah tiga bulan adalah 4,49 g dengan asam humat dan 0,62 g tanpa asam humat (Roni et al., 2005).</li><li><strong>CM, CC, CP, dan PJ di tanah mineral masam.</strong> Asam humat meningkatkan pertumbuhan tajuk dan akar, dengan tingkat yang berbeda pada setiap spesies. Hasilnya nyata lebih baik bila legum juga mendapat rhizobium dan mikoriza (Utama dan Yahya, 2003, abstrak).</li><li><strong>CP dan PJ dengan mikroba tanah.</strong> Di sini hasilnya beragam. Bersama mikoriza saja, bobot tajuk dengan asam humat tidak lebih tinggi. Bersama campuran mikroba lengkap, bobotnya sedikit lebih tinggi pada panen kedua (Karti et al., 2009).</li><li><strong>CP, CM, dan PJ pada pasir tailing timah.</strong> Serbuk asam humat dapat menggantikan tanah pucuk untuk CP dan CM. PJ tumbuh baik dengan mikoriza saja (Wandasari, 2005, abstrak).</li></ul><p>Untuk peremajaan kebun, rencanakan fosfat dan asam humat bersama-sama. Jangan mengandalkan asam humat untuk menutup kekurangan fosfat.</p>\\1",
+   "expected": 1
+  },
+  {
+   "id": "pairing-sources-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-cover-crop-pairing-malaysia"
+   ],
+   "find": "(10\\.3390/agronomy14122763</a>\\s*</li>)(?!<li>Karti,\\ P\\.D\\.M\\.H\\.,\\ Budi,\\ S\\.W\\.\\ dan\\ Mardatin,\\ N\\.F\\.\\ \\(2009\\)\\.\\ Optimalisasi\\ kerja\\ Mycofer\\ dengan\\ augmentasi\\ mikroorganisme\\ tanah\\ potensial\\ dan\\ asam\\ humat\\ untuk\\ rehabilitasi\\ lahan\\ marginal\\ dan\\ terdegradasi\\ di\\ Indonesia\\.\\ <em>Jurnal\\ Ilmu\\ Pertanian\\ Indonesia</em>\\ 14\\(2\\):\\ 118\\-131\\.\\ <a\\ href=\"https://journal\\.ipb\\.ac\\.id/index\\.php/JIPI/article/download/6515/5036\"\\ target=\"_blank\"\\ rel=\"noopener\">journal\\.ipb\\.ac\\.id</a></li><li>Roni,\\ N\\.G\\.K\\.,\\ Soedarmadi,\\ H\\.\\ dan\\ Setiadi,\\ Y\\.\\ \\(2005\\)\\.\\ Pertumbuhan\\ dan\\ produksi\\ kudzu\\ tropika\\ \\(<em>Pueraria\\ phaseoloides</em>\\ Benth\\.\\)\\ yang\\ diberi\\ asam\\ humat\\ dan\\ pupuk\\ fosfat\\.\\ <em>Majalah\\ Ilmiah\\ Peternakan</em>\\ 8\\(2\\)\\.\\ <a\\ href=\"https://ojs\\.unud\\.ac\\.id/index\\.php/mip/article/view/1684\"\\ target=\"_blank\"\\ rel=\"noopener\">ojs\\.unud\\.ac\\.id</a></li><li>Utama,\\ M\\.Z\\.H\\.\\ dan\\ Yahya,\\ S\\.\\ \\(2003\\)\\.\\ Peranan\\ mikoriza\\ VA,\\ rhizobium\\ dan\\ asam\\ humat\\ pada\\ pertumbuhan\\ dan\\ kadar\\ hara\\ beberapa\\ spesies\\ legum\\ penutup\\ tanah\\.\\ <em>Buletin\\ Agronomi</em>\\ 31\\(3\\):\\ 94\\-99\\.\\ <a\\ href=\"https://journal\\.ipb\\.ac\\.id/index\\.php/jurnalagronomi/article/view/1474\"\\ target=\"_blank\"\\ rel=\"noopener\">journal\\.ipb\\.ac\\.id</a></li><li>Wandasari,\\ R\\.\\ \\(2005\\)\\.\\ Peranan\\ mikoriza\\ dan\\ pembenah\\ tanah\\ terhadap\\ produksi\\ beberapa\\ leguminosa\\ pada\\ tailing\\ berupa\\ pasir\\ pasca\\ penambangan\\ timah\\.\\ Skripsi,\\ IPB\\ University\\.\\ <a\\ href=\"https://agris\\.fao\\.org/search/en/records/65fc22d9ce216acd4b80deac\"\\ target=\"_blank\"\\ rel=\"noopener\">agris\\.fao\\.org</a></li>)",
+   "put": "\\1<li>Karti, P.D.M.H., Budi, S.W. dan Mardatin, N.F. (2009). Optimalisasi kerja Mycofer dengan augmentasi mikroorganisme tanah potensial dan asam humat untuk rehabilitasi lahan marginal dan terdegradasi di Indonesia. <em>Jurnal Ilmu Pertanian Indonesia</em> 14(2): 118-131. <a href=\"https://journal.ipb.ac.id/index.php/JIPI/article/download/6515/5036\" target=\"_blank\" rel=\"noopener\">journal.ipb.ac.id</a></li><li>Roni, N.G.K., Soedarmadi, H. dan Setiadi, Y. (2005). Pertumbuhan dan produksi kudzu tropika (<em>Pueraria phaseoloides</em> Benth.) yang diberi asam humat dan pupuk fosfat. <em>Majalah Ilmiah Peternakan</em> 8(2). <a href=\"https://ojs.unud.ac.id/index.php/mip/article/view/1684\" target=\"_blank\" rel=\"noopener\">ojs.unud.ac.id</a></li><li>Utama, M.Z.H. dan Yahya, S. (2003). Peranan mikoriza VA, rhizobium dan asam humat pada pertumbuhan dan kadar hara beberapa spesies legum penutup tanah. <em>Buletin Agronomi</em> 31(3): 94-99. <a href=\"https://journal.ipb.ac.id/index.php/jurnalagronomi/article/view/1474\" target=\"_blank\" rel=\"noopener\">journal.ipb.ac.id</a></li><li>Wandasari, R. (2005). Peranan mikoriza dan pembenah tanah terhadap produksi beberapa leguminosa pada tailing berupa pasir pasca penambangan timah. Skripsi, IPB University. <a href=\"https://agris.fao.org/search/en/records/65fc22d9ce216acd4b80deac\" target=\"_blank\" rel=\"noopener\">agris.fao.org</a></li>",
+   "expected": 1
+  },
+  {
+   "id": "pairing-section-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-cover-crop-pairing-malaysia"
+   ],
+   "find": "(?<!<h2>¿Qué\\ encontraron\\ los\\ ensayos\\ con\\ las\\ propias\\ coberturas\\?</h2><p>Cuatro\\ estudios\\ de\\ Indonesia\\ aplicaron\\ ácido\\ húmico\\ a\\ las\\ leguminosas\\ que\\ suministramos\\.\\ Todos\\ fueron\\ ensayos\\ en\\ maceta\\ o\\ invernadero\\ y\\ usaron\\ otros\\ productos,\\ no\\ SoilBoost\\ EA\\.\\ Muestran\\ una\\ dirección,\\ no\\ un\\ resultado\\ para\\ su\\ plantación\\.</p><ul><li><strong>PJ\\ \\(<em>Pueraria\\ phaseoloides</em>,\\ que\\ se\\ vende\\ como\\ <em>Pueraria\\ javanica</em>\\)\\.</strong>\\ En\\ un\\ ensayo\\ de\\ invernadero\\ en\\ Bogor,\\ el\\ ácido\\ húmico\\ no\\ añadió\\ peso\\ a\\ la\\ parte\\ aérea\\ sin\\ fertilizante\\ fosfatado\\.\\ Con\\ fosfato,\\ a\\ razón\\ de\\ 200\\ kg\\ de\\ P<sub>2</sub>O<sub>5</sub>\\ por\\ hectárea,\\ la\\ parte\\ aérea\\ pesó\\ 4,49\\ g\\ a\\ los\\ tres\\ meses\\ con\\ ácido\\ húmico\\ y\\ 0,62\\ g\\ sin\\ él\\ \\(Roni\\ et\\ al\\.,\\ 2005\\)\\.</li><li><strong>CM,\\ CC,\\ CP\\ y\\ PJ\\ en\\ suelo\\ mineral\\ ácido\\.</strong>\\ El\\ ácido\\ húmico\\ aumentó\\ el\\ crecimiento\\ de\\ la\\ parte\\ aérea\\ y\\ de\\ las\\ raíces,\\ en\\ distinta\\ medida\\ según\\ la\\ especie\\.\\ Funcionó\\ significativamente\\ mejor\\ donde\\ las\\ leguminosas\\ también\\ habían\\ recibido\\ rizobio\\ y\\ micorriza\\ \\(Utama\\ y\\ Yahya,\\ 2003,\\ resumen\\)\\.</li><li><strong>CP\\ y\\ PJ\\ con\\ microbios\\ del\\ suelo\\.</strong>\\ Aquí\\ el\\ resultado\\ fue\\ dispar\\.\\ Junto\\ con\\ micorriza\\ sola,\\ la\\ parte\\ aérea\\ no\\ pesó\\ más\\ con\\ ácido\\ húmico\\.\\ Junto\\ con\\ una\\ mezcla\\ completa\\ de\\ microbios,\\ pesó\\ un\\ poco\\ más\\ en\\ la\\ segunda\\ cosecha\\ \\(Karti\\ et\\ al\\.,\\ 2009\\)\\.</li><li><strong>CP,\\ CM\\ y\\ PJ\\ en\\ arena\\ de\\ la\\ minería\\ de\\ estaño\\.</strong>\\ Un\\ polvo\\ de\\ ácido\\ húmico\\ pudo\\ reemplazar\\ la\\ capa\\ superficial\\ de\\ suelo\\ para\\ CP\\ y\\ CM\\.\\ PJ\\ creció\\ bien\\ con\\ micorriza\\ sola\\ \\(Wandasari,\\ 2005,\\ resumen\\)\\.</li></ul><p>En\\ una\\ replantación,\\ planifique\\ el\\ fosfato\\ y\\ el\\ ácido\\ húmico\\ juntos\\.\\ No\\ cuente\\ con\\ el\\ ácido\\ húmico\\ para\\ suplir\\ la\\ falta\\ de\\ fosfato\\.</p>)(<h2>Un\\ programa\\ de\\ combinación\\ razonable</h2>)",
+   "put": "<h2>¿Qué encontraron los ensayos con las propias coberturas?</h2><p>Cuatro estudios de Indonesia aplicaron ácido húmico a las leguminosas que suministramos. Todos fueron ensayos en maceta o invernadero y usaron otros productos, no SoilBoost EA. Muestran una dirección, no un resultado para su plantación.</p><ul><li><strong>PJ (<em>Pueraria phaseoloides</em>, que se vende como <em>Pueraria javanica</em>).</strong> En un ensayo de invernadero en Bogor, el ácido húmico no añadió peso a la parte aérea sin fertilizante fosfatado. Con fosfato, a razón de 200 kg de P<sub>2</sub>O<sub>5</sub> por hectárea, la parte aérea pesó 4,49 g a los tres meses con ácido húmico y 0,62 g sin él (Roni et al., 2005).</li><li><strong>CM, CC, CP y PJ en suelo mineral ácido.</strong> El ácido húmico aumentó el crecimiento de la parte aérea y de las raíces, en distinta medida según la especie. Funcionó significativamente mejor donde las leguminosas también habían recibido rizobio y micorriza (Utama y Yahya, 2003, resumen).</li><li><strong>CP y PJ con microbios del suelo.</strong> Aquí el resultado fue dispar. Junto con micorriza sola, la parte aérea no pesó más con ácido húmico. Junto con una mezcla completa de microbios, pesó un poco más en la segunda cosecha (Karti et al., 2009).</li><li><strong>CP, CM y PJ en arena de la minería de estaño.</strong> Un polvo de ácido húmico pudo reemplazar la capa superficial de suelo para CP y CM. PJ creció bien con micorriza sola (Wandasari, 2005, resumen).</li></ul><p>En una replantación, planifique el fosfato y el ácido húmico juntos. No cuente con el ácido húmico para suplir la falta de fosfato.</p>\\1",
+   "expected": 1
+  },
+  {
+   "id": "pairing-sources-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-cover-crop-pairing-malaysia"
+   ],
+   "find": "(10\\.3390/agronomy14122763</a>\\s*</li>)(?!<li>Karti,\\ P\\.D\\.M\\.H\\.,\\ Budi,\\ S\\.W\\.\\ y\\ Mardatin,\\ N\\.F\\.\\ \\(2009\\)\\.\\ Optimalisasi\\ kerja\\ Mycofer\\ dengan\\ augmentasi\\ mikroorganisme\\ tanah\\ potensial\\ dan\\ asam\\ humat\\ untuk\\ rehabilitasi\\ lahan\\ marginal\\ dan\\ terdegradasi\\ di\\ Indonesia\\.\\ <em>Jurnal\\ Ilmu\\ Pertanian\\ Indonesia</em>\\ 14\\(2\\):\\ 118\\-131\\.\\ <a\\ href=\"https://journal\\.ipb\\.ac\\.id/index\\.php/JIPI/article/download/6515/5036\"\\ target=\"_blank\"\\ rel=\"noopener\">journal\\.ipb\\.ac\\.id</a></li><li>Roni,\\ N\\.G\\.K\\.,\\ Soedarmadi,\\ H\\.\\ y\\ Setiadi,\\ Y\\.\\ \\(2005\\)\\.\\ Pertumbuhan\\ dan\\ produksi\\ kudzu\\ tropika\\ \\(<em>Pueraria\\ phaseoloides</em>\\ Benth\\.\\)\\ yang\\ diberi\\ asam\\ humat\\ dan\\ pupuk\\ fosfat\\.\\ <em>Majalah\\ Ilmiah\\ Peternakan</em>\\ 8\\(2\\)\\.\\ <a\\ href=\"https://ojs\\.unud\\.ac\\.id/index\\.php/mip/article/view/1684\"\\ target=\"_blank\"\\ rel=\"noopener\">ojs\\.unud\\.ac\\.id</a></li><li>Utama,\\ M\\.Z\\.H\\.\\ y\\ Yahya,\\ S\\.\\ \\(2003\\)\\.\\ Peranan\\ mikoriza\\ VA,\\ rhizobium\\ dan\\ asam\\ humat\\ pada\\ pertumbuhan\\ dan\\ kadar\\ hara\\ beberapa\\ spesies\\ legum\\ penutup\\ tanah\\.\\ <em>Buletin\\ Agronomi</em>\\ 31\\(3\\):\\ 94\\-99\\.\\ <a\\ href=\"https://journal\\.ipb\\.ac\\.id/index\\.php/jurnalagronomi/article/view/1474\"\\ target=\"_blank\"\\ rel=\"noopener\">journal\\.ipb\\.ac\\.id</a></li><li>Wandasari,\\ R\\.\\ \\(2005\\)\\.\\ Peranan\\ mikoriza\\ dan\\ pembenah\\ tanah\\ terhadap\\ produksi\\ beberapa\\ leguminosa\\ pada\\ tailing\\ berupa\\ pasir\\ pasca\\ penambangan\\ timah\\.\\ Tesis\\ de\\ grado,\\ IPB\\ University\\.\\ <a\\ href=\"https://agris\\.fao\\.org/search/en/records/65fc22d9ce216acd4b80deac\"\\ target=\"_blank\"\\ rel=\"noopener\">agris\\.fao\\.org</a></li>)",
+   "put": "\\1<li>Karti, P.D.M.H., Budi, S.W. y Mardatin, N.F. (2009). Optimalisasi kerja Mycofer dengan augmentasi mikroorganisme tanah potensial dan asam humat untuk rehabilitasi lahan marginal dan terdegradasi di Indonesia. <em>Jurnal Ilmu Pertanian Indonesia</em> 14(2): 118-131. <a href=\"https://journal.ipb.ac.id/index.php/JIPI/article/download/6515/5036\" target=\"_blank\" rel=\"noopener\">journal.ipb.ac.id</a></li><li>Roni, N.G.K., Soedarmadi, H. y Setiadi, Y. (2005). Pertumbuhan dan produksi kudzu tropika (<em>Pueraria phaseoloides</em> Benth.) yang diberi asam humat dan pupuk fosfat. <em>Majalah Ilmiah Peternakan</em> 8(2). <a href=\"https://ojs.unud.ac.id/index.php/mip/article/view/1684\" target=\"_blank\" rel=\"noopener\">ojs.unud.ac.id</a></li><li>Utama, M.Z.H. y Yahya, S. (2003). Peranan mikoriza VA, rhizobium dan asam humat pada pertumbuhan dan kadar hara beberapa spesies legum penutup tanah. <em>Buletin Agronomi</em> 31(3): 94-99. <a href=\"https://journal.ipb.ac.id/index.php/jurnalagronomi/article/view/1474\" target=\"_blank\" rel=\"noopener\">journal.ipb.ac.id</a></li><li>Wandasari, R. (2005). Peranan mikoriza dan pembenah tanah terhadap produksi beberapa leguminosa pada tailing berupa pasir pasca penambangan timah. Tesis de grado, IPB University. <a href=\"https://agris.fao.org/search/en/records/65fc22d9ce216acd4b80deac\" target=\"_blank\" rel=\"noopener\">agris.fao.org</a></li>",
+   "expected": 1
+  },
+  {
+   "id": "urea-article-plan-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "Apply SoilBoost EA at the label rate in May and again in August\\.",
+   "put": "Split the label rate of SoilBoost EA for the first year (100 kg/ha) into two applications, in May and in September. Keep it apart from urea: the product label says not to use SoilBoost EA with urea.",
+   "expected": 1
+  },
+  {
+   "id": "urea-article-heading-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "\\(Year 1, May and August\\):",
+   "put": "(Year 1, May and September):",
+   "expected": 1
+  },
+  {
+   "id": "urea-article-list-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "Apply SoilBoost EA at the label rate, in May and August\\.",
+   "put": "Spread half of the first-year label rate (100 kg/ha) in May and the other half in September.",
+   "expected": 1
+  },
+  {
+   "id": "urea-article-august-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "August: third dose, together with the second SoilBoost EA application\\.",
+   "put": "August: third dose. Do not combine it with SoilBoost EA, which follows in September.",
+   "expected": 1
+  },
+  {
+   "id": "urea-article-plan-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "Gunakan SoilBoost EA pada kadar label pada Mei dan sekali lagi pada Ogos\\.",
+   "put": "Bahagikan kadar label SoilBoost EA bagi tahun pertama (100 kg/ha) kepada dua aplikasi, pada Mei dan September. Asingkan daripada urea: label produk menyatakan SoilBoost EA tidak digunakan bersama urea.",
+   "expected": 1
+  },
+  {
+   "id": "urea-article-heading-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "\\(Tahun 1, Mei dan Ogos\\):",
+   "put": "(Tahun 1, Mei dan September):",
+   "expected": 1
+  },
+  {
+   "id": "urea-article-list-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "Gunakan SoilBoost EA pada kadar label, pada Mei dan Ogos\\.",
+   "put": "Taburkan separuh daripada kadar label tahun pertama (100 kg/ha) pada Mei dan separuh lagi pada September.",
+   "expected": 1
+  },
+  {
+   "id": "urea-article-august-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "Ogos: dos ketiga, serentak dengan aplikasi SoilBoost EA kedua\\.",
+   "put": "Ogos: dos ketiga. Jangan gabungkan dengan SoilBoost EA, yang menyusul pada September.",
+   "expected": 1
+  },
+  {
+   "id": "urea-article-plan-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "Aplikasikan SoilBoost EA dengan dosis sesuai label pada bulan Mei dan sekali lagi pada bulan Agustus\\.",
+   "put": "Bagi dosis label SoilBoost EA untuk tahun pertama (100 kg/ha) menjadi dua aplikasi, pada bulan Mei dan September. Pisahkan dari urea: label produk menyatakan SoilBoost EA tidak digunakan bersama urea.",
+   "expected": 1
+  },
+  {
+   "id": "urea-article-heading-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "\\(Tahun 1, Mei dan Agustus\\):",
+   "put": "(Tahun 1, Mei dan September):",
+   "expected": 1
+  },
+  {
+   "id": "urea-article-list-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "Aplikasikan SoilBoost EA dengan dosis sesuai label, pada bulan Mei dan Agustus\\.",
+   "put": "Sebarkan separuh dosis label tahun pertama (100 kg/ha) pada bulan Mei dan separuh lagi pada bulan September.",
+   "expected": 1
+  },
+  {
+   "id": "urea-article-august-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "Agustus: dosis ketiga, bersamaan dengan aplikasi SoilBoost EA kedua\\.",
+   "put": "Agustus: dosis ketiga. Jangan digabung dengan SoilBoost EA, yang menyusul pada bulan September.",
+   "expected": 1
+  },
+  {
+   "id": "urea-article-plan-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "Aplique SoilBoost EA a la dosis de la etiqueta en mayo y nuevamente en agosto\\.",
+   "put": "Divida la dosis de etiqueta de SoilBoost EA para el primer año (100 kg/ha) en dos aplicaciones, en mayo y en septiembre. Manténgalo separado de la urea: la etiqueta del producto indica que SoilBoost EA no se usa con urea.",
+   "expected": 1
+  },
+  {
+   "id": "urea-article-heading-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "\\(año 1, mayo y agosto\\):",
+   "put": "(año 1, mayo y septiembre):",
+   "expected": 1
+  },
+  {
+   "id": "urea-article-list-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "Aplique SoilBoost EA a la dosis de la etiqueta, en mayo y agosto\\.",
+   "put": "Aplique la mitad de la dosis de etiqueta del primer año (100 kg/ha) en mayo y la otra mitad en septiembre.",
+   "expected": 1
+  },
+  {
+   "id": "urea-article-august-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "reducing-urea-oil-palm"
+   ],
+   "find": "Agosto: tercera dosis, junto con la segunda aplicación de SoilBoost EA\\.",
+   "put": "Agosto: tercera dosis. No la combine con SoilBoost EA, que sigue en septiembre.",
+   "expected": 1
+  },
+  {
+   "id": "durian-question-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": "(SoilBoost EA is normally used alongside NPK fertilisers and micronutrients\\.)(?!\\ Urea\\ is\\ the\\ exception:\\ the\\ product\\ label\\ says\\ not\\ to\\ use\\ SoilBoost\\ EA\\ with\\ urea\\.)",
+   "put": "\\1 Urea is the exception: the product label says not to use SoilBoost EA with urea.",
+   "expected": 1
+  },
+  {
+   "id": "durian-question-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": "(SoilBoost EA lazimnya digunakan bersama baja NPK dan mikronutrien\\.)(?!\\ Urea\\ ialah\\ pengecualian:\\ label\\ produk\\ menyatakan\\ SoilBoost\\ EA\\ tidak\\ digunakan\\ bersama\\ urea\\.)",
+   "put": "\\1 Urea ialah pengecualian: label produk menyatakan SoilBoost EA tidak digunakan bersama urea.",
+   "expected": 1
+  },
+  {
+   "id": "durian-question-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": "(SoilBoost EA umumnya digunakan bersama pupuk NPK dan unsur mikro\\.)(?!\\ Urea\\ adalah\\ pengecualian:\\ label\\ produk\\ menyatakan\\ SoilBoost\\ EA\\ tidak\\ digunakan\\ bersama\\ urea\\.)",
+   "put": "\\1 Urea adalah pengecualian: label produk menyatakan SoilBoost EA tidak digunakan bersama urea.",
+   "expected": 1
+  },
+  {
+   "id": "durian-question-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-durian-fruit-trees-guide"
+   ],
+   "find": "(SoilBoost EA se utiliza normalmente junto con fertilizantes NPK y micronutrientes\\.)(?!\\ La\\ urea\\ es\\ la\\ excepción:\\ la\\ etiqueta\\ del\\ producto\\ indica\\ que\\ SoilBoost\\ EA\\ no\\ se\\ usa\\ con\\ urea\\.)",
+   "put": "\\1 La urea es la excepción: la etiqueta del producto indica que SoilBoost EA no se usa con urea.",
+   "expected": 1
+  },
+  {
+   "id": "product-25kg-urea-en",
+   "locale": "en",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "plant-boost"
+   ],
+   "find": "(mature tree as an annual top-up\\.</li>)(?!<li><strong>Not\\ with\\ urea:</strong>\\ the\\ product\\ label\\ says\\ not\\ to\\ use\\ SoilBoost\\ EA\\ with\\ urea\\.</li>)",
+   "put": "\\1<li><strong>Not with urea:</strong> the product label says not to use SoilBoost EA with urea.</li>",
+   "expected": 1
+  },
+  {
+   "id": "product-25kg-urea-ms",
+   "locale": "ms",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "plant-boost"
+   ],
+   "find": "(setiap pokok matang sebagai tambahan tahunan\\.</li>)(?!<li><strong>Bukan\\ bersama\\ urea:</strong>\\ label\\ produk\\ menyatakan\\ SoilBoost\\ EA\\ tidak\\ digunakan\\ bersama\\ urea\\.</li>)",
+   "put": "\\1<li><strong>Bukan bersama urea:</strong> label produk menyatakan SoilBoost EA tidak digunakan bersama urea.</li>",
+   "expected": 1
+  },
+  {
+   "id": "product-25kg-urea-id",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "plant-boost"
+   ],
+   "find": "(per pohon dewasa sebagai tambahan tahunan\\.</li>)(?!<li><strong>Tidak\\ bersama\\ urea:</strong>\\ label\\ produk\\ menyatakan\\ SoilBoost\\ EA\\ tidak\\ digunakan\\ bersama\\ urea\\.</li>)",
+   "put": "\\1<li><strong>Tidak bersama urea:</strong> label produk menyatakan SoilBoost EA tidak digunakan bersama urea.</li>",
+   "expected": 1
+  },
+  {
+   "id": "product-25kg-urea-es",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "plant-boost"
+   ],
+   "find": "(por árbol adulto como refuerzo anual\\.</li>)(?!<li><strong>No\\ con\\ urea:</strong>\\ la\\ etiqueta\\ del\\ producto\\ indica\\ que\\ SoilBoost\\ EA\\ no\\ se\\ usa\\ con\\ urea\\.</li>)",
+   "put": "\\1<li><strong>No con urea:</strong> la etiqueta del producto indica que SoilBoost EA no se usa con urea.</li>",
+   "expected": 1
+  },
+  {
+   "id": "product-25kg-urea-fr",
+   "locale": "fr",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "plant-boost"
+   ],
+   "find": "(par arbre adulte en apport annuel d'entretien\\.</li>)(?!<li><strong>Pas\\ avec\\ de\\ l'urée :</strong>\\ l'étiquette\\ du\\ produit\\ indique\\ de\\ ne\\ pas\\ utiliser\\ SoilBoost\\ EA\\ avec\\ de\\ l'urée\\.</li>)",
+   "put": "\\1<li><strong>Pas avec de l'urée :</strong> l'étiquette du produit indique de ne pas utiliser SoilBoost EA avec de l'urée.</li>",
+   "expected": 1
+  },
+  {
+   "id": "product-25kg-urea-pt-BR",
+   "locale": "pt-BR",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "plant-boost"
+   ],
+   "find": "(por árvore adulta como reforço anual\\.</li>)(?!<li><strong>Não\\ com\\ ureia:</strong>\\ o\\ rótulo\\ do\\ produto\\ indica\\ que\\ o\\ SoilBoost\\ EA\\ não\\ deve\\ ser\\ usado\\ com\\ ureia\\.</li>)",
+   "put": "\\1<li><strong>Não com ureia:</strong> o rótulo do produto indica que o SoilBoost EA não deve ser usado com ureia.</li>",
+   "expected": 1
+  },
+  {
+   "id": "product-25kg-urea-th",
+   "locale": "th",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "plant-boost"
+   ],
+   "find": "(ต่อต้นที่โตแล้ว เป็นการใส่เสริมรายปี</li>)(?!<li><strong>ไม่ใช้ร่วมกับยูเรีย:</strong>\\ ฉลากผลิตภัณฑ์ระบุว่าไม่ให้ใช้\\ SoilBoost\\ EA\\ ร่วมกับปุ๋ยยูเรีย</li>)",
+   "put": "\\1<li><strong>ไม่ใช้ร่วมกับยูเรีย:</strong> ฉลากผลิตภัณฑ์ระบุว่าไม่ให้ใช้ SoilBoost EA ร่วมกับปุ๋ยยูเรีย</li>",
+   "expected": 1
+  },
+  {
+   "id": "product-25kg-urea-ar",
+   "locale": "ar",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "plant-boost"
+   ],
+   "find": "(للشجرة البالغة إضافةً سنوية\\.</li>)(?!<li><strong>ليس\\ مع\\ اليوريا:</strong>\\ يذكر\\ ملصق\\ المنتج\\ عدم\\ استخدام\\ SoilBoost\\ EA\\ مع\\ اليوريا\\.</li>)",
+   "put": "\\1<li><strong>ليس مع اليوريا:</strong> يذكر ملصق المنتج عدم استخدام SoilBoost EA مع اليوريا.</li>",
+   "expected": 1
+  },
+  {
+   "id": "product-1kg-urea-en",
+   "locale": "en",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea-1kg"
+   ],
+   "find": "(100 to 200 g per mature tree annually</li>)(?!<li><strong>Not\\ with\\ urea:</strong>\\ the\\ product\\ label\\ says\\ not\\ to\\ use\\ SoilBoost\\ EA\\ with\\ urea\\.</li>)",
+   "put": "\\1<li><strong>Not with urea:</strong> the product label says not to use SoilBoost EA with urea.</li>",
+   "expected": 1
+  },
+  {
+   "id": "product-500g-urea-en",
+   "locale": "en",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soil-conditioner-soilboost-ea-500g"
+   ],
+   "find": "(Dissolve in water and apply to the root zone\\.</li>)(?!<li><strong>Not\\ with\\ urea:</strong>\\ the\\ product\\ label\\ says\\ not\\ to\\ use\\ SoilBoost\\ EA\\ with\\ urea\\.</li>)",
+   "put": "\\1<li><strong>Not with urea:</strong> the product label says not to use SoilBoost EA with urea.</li>",
+   "expected": 1
+  },
+  {
+   "id": "product-1kg-urea-ms",
+   "locale": "ms",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea-1kg"
+   ],
+   "find": "(setiap pokok matang setiap tahun</li>)(?!<li><strong>Bukan\\ bersama\\ urea:</strong>\\ label\\ produk\\ menyatakan\\ SoilBoost\\ EA\\ tidak\\ digunakan\\ bersama\\ urea\\.</li>)",
+   "put": "\\1<li><strong>Bukan bersama urea:</strong> label produk menyatakan SoilBoost EA tidak digunakan bersama urea.</li>",
+   "expected": 1
+  },
+  {
+   "id": "product-500g-urea-ms",
+   "locale": "ms",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soil-conditioner-soilboost-ea-500g"
+   ],
+   "find": "(Larutkan dalam air dan siram ke zon akar\\.</li>)(?!<li><strong>Bukan\\ bersama\\ urea:</strong>\\ label\\ produk\\ menyatakan\\ SoilBoost\\ EA\\ tidak\\ digunakan\\ bersama\\ urea\\.</li>)",
+   "put": "\\1<li><strong>Bukan bersama urea:</strong> label produk menyatakan SoilBoost EA tidak digunakan bersama urea.</li>",
+   "expected": 1
+  },
+  {
+   "id": "product-1kg-urea-id",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea-1kg"
+   ],
+   "find": "(per pohon dewasa per tahun</li>)(?!<li><strong>Tidak\\ bersama\\ urea:</strong>\\ label\\ produk\\ menyatakan\\ SoilBoost\\ EA\\ tidak\\ digunakan\\ bersama\\ urea\\.</li>)",
+   "put": "\\1<li><strong>Tidak bersama urea:</strong> label produk menyatakan SoilBoost EA tidak digunakan bersama urea.</li>",
+   "expected": 1
+  },
+  {
+   "id": "product-500g-urea-id",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soil-conditioner-soilboost-ea-500g"
+   ],
+   "find": "(Larutkan dalam air dan siramkan ke zona akar\\.</li>)(?!<li><strong>Tidak\\ bersama\\ urea:</strong>\\ label\\ produk\\ menyatakan\\ SoilBoost\\ EA\\ tidak\\ digunakan\\ bersama\\ urea\\.</li>)",
+   "put": "\\1<li><strong>Tidak bersama urea:</strong> label produk menyatakan SoilBoost EA tidak digunakan bersama urea.</li>",
+   "expected": 1
+  },
+  {
+   "id": "product-1kg-urea-es",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea-1kg"
+   ],
+   "find": "(por árbol adulto al año</li>)(?!<li><strong>No\\ con\\ urea:</strong>\\ la\\ etiqueta\\ del\\ producto\\ indica\\ que\\ SoilBoost\\ EA\\ no\\ se\\ usa\\ con\\ urea\\.</li>)",
+   "put": "\\1<li><strong>No con urea:</strong> la etiqueta del producto indica que SoilBoost EA no se usa con urea.</li>",
+   "expected": 1
+  },
+  {
+   "id": "product-500g-urea-es",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soil-conditioner-soilboost-ea-500g"
+   ],
+   "find": "(Disuelva en agua y aplique a la zona radicular\\.</li>)(?!<li><strong>No\\ con\\ urea:</strong>\\ la\\ etiqueta\\ del\\ producto\\ indica\\ que\\ SoilBoost\\ EA\\ no\\ se\\ usa\\ con\\ urea\\.</li>)",
+   "put": "\\1<li><strong>No con urea:</strong> la etiqueta del producto indica que SoilBoost EA no se usa con urea.</li>",
+   "expected": 1
+  },
+  {
+   "id": "tips-urea-en",
+   "locale": "en",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "maximize-soilboost-ea-application-tips-plantation-managers"
+   ],
+   "find": "(unless your agronomist has confirmed that a tank mix or blend is compatible\\.)(?!\\ Never\\ combine\\ it\\ with\\ urea:\\ the\\ product\\ label\\ says\\ not\\ to\\ use\\ SoilBoost\\ EA\\ with\\ urea\\.)",
+   "put": "\\1 Never combine it with urea: the product label says not to use SoilBoost EA with urea.",
+   "expected": 1
+  },
+  {
+   "id": "tips-urea-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "maximize-soilboost-ea-application-tips-plantation-managers"
+   ],
+   "find": "(bahawa campuran tangki atau adunan itu serasi\\.)(?!\\ Jangan\\ sekali\\-kali\\ gabungkan\\ dengan\\ urea:\\ label\\ produk\\ menyatakan\\ SoilBoost\\ EA\\ tidak\\ digunakan\\ bersama\\ urea\\.)",
+   "put": "\\1 Jangan sekali-kali gabungkan dengan urea: label produk menyatakan SoilBoost EA tidak digunakan bersama urea.",
+   "expected": 1
+  },
+  {
+   "id": "tips-urea-id",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "maximize-soilboost-ea-application-tips-plantation-managers"
+   ],
+   "find": "(bahwa campuran tangki atau campuran bahan tersebut kompatibel\\.)(?!\\ Jangan\\ pernah\\ mencampurnya\\ dengan\\ urea:\\ label\\ produk\\ menyatakan\\ SoilBoost\\ EA\\ tidak\\ digunakan\\ bersama\\ urea\\.)",
+   "put": "\\1 Jangan pernah mencampurnya dengan urea: label produk menyatakan SoilBoost EA tidak digunakan bersama urea.",
+   "expected": 1
+  },
+  {
+   "id": "tips-urea-es",
+   "locale": "es",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "maximize-soilboost-ea-application-tips-plantation-managers"
+   ],
+   "find": "(que una mezcla en tanque o un mezclado es compatible\\.)(?!\\ No\\ lo\\ combine\\ nunca\\ con\\ urea:\\ la\\ etiqueta\\ del\\ producto\\ indica\\ que\\ SoilBoost\\ EA\\ no\\ se\\ usa\\ con\\ urea\\.)",
+   "put": "\\1 No lo combine nunca con urea: la etiqueta del producto indica que SoilBoost EA no se usa con urea.",
+   "expected": 1
+  },
+  {
+   "id": "calculator-urea-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "(used alongside a normal fertiliser programme, not a fertiliser substitute, and it is not a fungicide or pesticide\\.)(?!\\ Do\\ not\\ use\\ it\\ with\\ urea:\\ the\\ product\\ label\\ says\\ so\\.)",
+   "put": "\\1 Do not use it with urea: the product label says so.",
+   "expected": 1
+  },
+  {
+   "id": "calculator-urea-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "(digunakan bersama program baja biasa, bukan pengganti baja, dan bukan racun kulat atau racun perosak\\.)(?!\\ Jangan\\ gunakannya\\ bersama\\ urea:\\ itulah\\ yang\\ dinyatakan\\ pada\\ label\\ produk\\.)",
+   "put": "\\1 Jangan gunakannya bersama urea: itulah yang dinyatakan pada label produk.",
+   "expected": 1
+  },
+  {
+   "id": "calculator-urea-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "(digunakan bersama program pemupukan biasa, bukan pengganti pupuk, dan bukan fungisida atau pestisida\\.)(?!\\ Jangan\\ gunakan\\ bersama\\ urea:\\ itu\\ tertulis\\ pada\\ label\\ produk\\.)",
+   "put": "\\1 Jangan gunakan bersama urea: itu tertulis pada label produk.",
+   "expected": 1
+  },
+  {
+   "id": "calculator-urea-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-application-rate-calculator"
+   ],
+   "find": "(junto con un programa de fertilización normal, no sustituye al fertilizante, y no es un fungicida ni un plaguicida\\.)(?!\\ No\\ lo\\ use\\ con\\ urea:\\ así\\ lo\\ indica\\ la\\ etiqueta\\ del\\ producto\\.)",
+   "put": "\\1 No lo use con urea: así lo indica la etiqueta del producto.",
+   "expected": 1
+  },
+  {
+   "id": "product-1kg-best-en",
+   "locale": "en",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea-1kg"
+   ],
+   "find": "Best results when used in combination with established leguminous cover crops\\.",
+   "put": "It can be used alongside established leguminous cover crops.",
+   "expected": 1
+  },
+  {
+   "id": "product-1kg-best-ms",
+   "locale": "ms",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea-1kg"
+   ],
+   "find": "Hasil terbaik apabila digunakan bersama tanaman penutup bumi kekacang yang sudah mantap\\.",
+   "put": "Ia boleh digunakan bersama tanaman penutup bumi kekacang yang sudah mantap.",
+   "expected": 1
+  },
+  {
+   "id": "product-1kg-best-id",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea-1kg"
+   ],
+   "find": "Hasil terbaik diperoleh bila digunakan bersama tanaman penutup tanah kacang-kacangan yang sudah mapan\\.",
+   "put": "Produk ini dapat digunakan bersama tanaman penutup tanah kacang-kacangan yang sudah mapan.",
+   "expected": 1
+  },
+  {
+   "id": "product-1kg-best-es",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea-1kg"
+   ],
+   "find": "Los mejores resultados se obtienen en combinación con leguminosas de cobertura ya establecidas\\.",
+   "put": "Puede usarse junto con leguminosas de cobertura ya establecidas.",
+   "expected": 1
+  }
+ ]
+}

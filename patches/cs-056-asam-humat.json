@@ -1,0 +1,364 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "id"
+ ],
+ "report_outdated": true,
+ "status": "PREPARED 26 Dec 2026, NOT PUSHED, needs Shaharil's yes. New Indonesian text of the page 'asam humat' (title, search title, search text, page text) and 23 links to it from Indonesian articles and pages. Sources and checks: claude/Asam_Humat_Page_Indonesia_2026-12-26.md. DRY RUN FIRST: apply only if every rule reports exactly the number in its field expected, and 0 errors.",
+ "rules": [
+  {
+   "id": "page-title",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "\\AAsam Humat untuk Tanah: Apa Itu dan Bagaimana Cara Kerjanya\\Z",
+   "put": "Asam Humat: Fungsi, Dosis, dan Cara Pakai untuk Tanaman",
+   "expected": 1
+  },
+  {
+   "id": "page-search-title",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "\\AApa Itu Asam Humat\\? Fungsi dan Cara Aplikasinya ke Tanah\\Z",
+   "put": "Asam Humat: Fungsi, Dosis, dan Cara Pakai untuk Tanaman",
+   "expected": 1
+  },
+  {
+   "id": "page-search-text",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "find": "\\AAsam humat adalah fraksi zat humat dari leonardit[^\\n]*\\Z",
+   "put": "Apa itu asam humat, terbuat dari apa, fungsi, dosis per liter dan per hektare, cara pakai, boleh dicampur apa, dan hasil uji di Indonesia.",
+   "expected": 1
+  },
+  {
+   "id": "page-body",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "humic-acid-for-soil-guide"
+   ],
+   "dotall": true,
+   "find": "\\A\\s*<figure style=\"margin:0 0 1\\.5em;\">.*Fakta singkat.*\"DefinedTerm\".*</script>\\s*\\Z",
+   "put": "<style>.cs-reg{max-width:960px;margin:0 auto;padding:4px 0 24px;line-height:1.65;font-size:16px;color:#1a1a1a}.cs-reg h2{font-size:22px;line-height:1.3;color:#1a3a4a;margin:32px 0 12px;padding-bottom:6px;border-bottom:2px solid #b8d4e3}.cs-reg h3{font-size:18px;line-height:1.35;color:#1a3a4a;margin:22px 0 8px}.cs-reg p,.cs-reg li{font-size:16px}.cs-reg p{margin:0 0 14px}.cs-reg ul,.cs-reg ol{margin:0 0 16px;padding-left:22px}.cs-reg li{margin-bottom:6px}.cs-reg .cs-lede{font-size:17px}.cs-reg .cs-cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0 20px}.cs-reg .cs-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border-radius:6px;font-size:16px;font-weight:600;line-height:1.2;text-decoration:none;box-sizing:border-box}.cs-reg .cs-btn-primary{background:#1B5E20;color:#fff}.cs-reg .cs-btn-secondary{background:#fff;color:#1B5E20;border:2px solid #1B5E20}.cs-reg .cs-btn-light{background:#fff;color:#1a3a4a}.cs-reg .cs-btn-outline-light{background:transparent;color:#fff;border:2px solid #fff}.cs-reg .cs-quick a{display:inline-flex;align-items:center;min-height:44px}.cs-reg .cs-hero{margin:0 0 24px}.cs-reg .cs-hero img{width:100%;height:auto;max-height:340px;object-fit:cover;border-radius:10px}.cs-reg .cs-box{background:#f5f9fc;border:1px solid #b8d4e3;border-radius:8px;padding:16px 20px;margin:16px 0 24px}.cs-reg .cs-order{background:#f1f8f2;border:1px solid #a5d6a7;border-radius:8px;padding:16px 20px;margin:16px 0 24px}.cs-reg .cs-note{background:#fefce8;border:1px solid #fde68a;border-radius:8px;padding:16px 20px;margin:16px 0 24px}.cs-reg .cs-tw{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:12px 0 20px}.cs-reg table{width:100%;border-collapse:collapse;font-size:16px;min-width:560px}.cs-reg th{background:#1a3a4a;color:#fff;padding:10px 12px;text-align:left;vertical-align:top}.cs-reg td{padding:10px 12px;border-bottom:1px solid #e0e0e0;vertical-align:top}.cs-reg details{border:1px solid #b8d4e3;border-radius:8px;margin:8px 0}.cs-reg summary{min-height:44px;padding:12px 16px;cursor:pointer;font-weight:600;font-size:16px;box-sizing:border-box}.cs-reg details>div{padding:4px 16px 12px}.cs-reg .cs-refs li{font-size:16px;overflow-wrap:anywhere}.cs-reg .cs-end{background:#1a3a4a;color:#fff;border-radius:8px;padding:20px;margin:28px 0 8px}.cs-reg .cs-end h2{color:#fff;border:0;margin-top:0}.cs-reg .cs-end p{color:#fff}.cs-reg .cs-end a:not(.cs-btn){color:#fff;text-decoration:underline}.cs-reg img{max-width:100%;height:auto}.cs-reg a:focus-visible,.cs-reg summary:focus-visible{outline:3px solid #10B981;outline-offset:2px}.cs-reg,.cs-reg li{font-size:inherit}.cs-reg th,.cs-reg td{letter-spacing:0}.cs-reg figure.ah-pic{max-width:420px}.cs-reg .ah-pic figcaption{margin:8px 0 0}.cs-reg .cs-src{white-space:nowrap}.cs-reg table.ah-num{min-width:0}.cs-reg table.ah-num td{font-variant-numeric:tabular-nums}.cs-reg .ah-bars{margin:0;padding:0}.cs-reg .ah-g{margin:0 0 16px}.cs-reg .ah-g>p{margin:0 0 6px;font-weight:600}.cs-reg .ah-r{display:grid;grid-template-columns:minmax(0,1fr) 5.2em;gap:4px 10px;align-items:center;margin:0 0 6px}.cs-reg .ah-r span{font-size:16px;line-height:1.35;letter-spacing:0}.cs-reg .ah-r .ah-n{grid-column:1/-1}.cs-reg .ah-r .ah-v{font-weight:600;font-variant-numeric:tabular-nums}.cs-reg .ah-r svg{display:block;width:100%;height:18px}.cs-reg figure{margin:16px 0 24px;padding:16px 18px;border:1px solid #E3DED4;border-radius:10px}.cs-reg figcaption{margin:0 0 12px}</style><div class=\"cs-reg\">\n<p class=\"cs-lede\"><strong>Asam humat</strong> adalah bagian dari bahan organik yang sudah terurai lama, berwarna cokelat tua sampai hitam. Di pertanian ia dipakai sebagai pembenah tanah: mendukung struktur tanah dan ketersediaan hara, terutama fosfat di tanah masam. Asam humat bukan pupuk, jadi pemupukan tetap diperlukan. Dosisnya mengikuti label, karena kadar setiap produk berbeda.</p>\n<div class=\"cs-box\"><h2>Ringkasnya</h2><ul><li><strong>Terbuat dari:</strong> leonardit, batu bara muda, gambut, tanah, atau kompos</li><li><strong>Golongan:</strong> pembenah tanah, bukan pupuk NPK</li><li><strong>Bentuk:</strong> butiran, bubuk larut air, dan cair</li><li><strong>Yang paling didukung uji:</strong> fosfat tersedia di tanah masam dan pertumbuhan akar, bila pupuk juga diberikan</li><li><strong>Dosis:</strong> sesuai label; <a href=\"#soilboost-ea\">SoilBoost EA</a> 50 sampai 100 kg/ha, ditebar</li><li><strong>Yang tidak bisa dilakukannya:</strong> menggantikan pupuk, menggantikan kapur atau dolomit, atau mengobati penyakit tanaman</li></ul></div>\n<h2 id=\"terbuat-dari\">Asam humat terbuat dari apa?</h2>\n<p>Zat humat terbentuk ketika sisa tanaman, hewan, dan mikroba terurai dalam waktu lama <span class=\"cs-src\"><a href=\"#ref-1\">[1]</a></span>. Bahan ini terdapat di tanah, kompos, gambut, dan batu bara muda. Produk untuk pertanian paling sering dibuat dari batu bara muda <span class=\"cs-src\"><a href=\"#ref-1\">[1]</a></span>, termasuk leonardit, yaitu lignit yang lunak dan sangat teroksidasi. Baca juga <a href=\"/id/pages/leonardite-humic-acid-soil-conditioner\">asam humat leonardit: sumber dan komposisinya</a>.</p>\n<figure class=\"ah-pic\"><img src=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/products/Plantboost.png?width=1200\" width=\"640\" height=\"446\" loading=\"lazy\" alt=\"Butiran asam humat dari leonardit berwarna cokelat tua kehitaman (SoilBoost EA)\"><figcaption>Butiran asam humat dari leonardit (SoilBoost EA).</figcaption></figure>\n<p>Zat humat dipisahkan dengan larutan basa, lalu dibagi menurut kelarutannya:</p><ul><li><strong>Asam humat</strong> larut dalam larutan basa dan mengendap dalam larutan yang sangat masam.</li><li><strong>Asam fulvat</strong> larut pada semua pH, dengan molekul yang lebih kecil.</li><li><strong>Humin</strong> tidak larut pada pH berapa pun.</li></ul>\n<h3>Bisakah asam humat dibuat sendiri?</h3><p>Bisa di laboratorium, tetapi hasilnya sedikit. Dengan larutan natrium hidroksida (NaOH) 0,1 N, peneliti Universitas Andalas memperoleh 1,5% asam humat dari pupuk kandang, 1,4% dari kompos sampah kota, 5% dari kompos jerami padi, dan 9,2% dari gambut <span class=\"cs-src\"><a href=\"#ref-2\">[2]</a></span>. NaOH dan KOH juga korosif: berbahaya bagi kulit dan mata. Di kebun, kompos matang adalah cara yang lebih aman untuk menambah zat humat.</p>\n<h2 id=\"pupuk-atau-bukan\">Asam humat itu pupuk atau bukan?</h2>\n<p>Bukan. Pupuk memasok nitrogen, fosfor, kalium, dan hara lain. Asam humat membantu tanah menyediakan hara itu bagi akar, sehingga program pemupukan Anda tetap berjalan. Peraturan Menteri Pertanian Nomor 01 Tahun 2019 mencatat senyawa humat sebagai jenis produk tersendiri, di samping pupuk organik, pupuk hayati, dan pembenah tanah organik <span class=\"cs-src\"><a href=\"#ref-3\">[3]</a></span>.</p>\n<p><strong>Organik atau kimia?</strong> Bahan asalnya organik, tetapi produk jadinya sering melewati ekstraksi dengan larutan basa. Bila kebun Anda bersertifikat organik, tanyakan status produk itu kepada lembaga sertifikasi Anda sebelum membeli.</p>\n<h2 id=\"fungsi\">Fungsi asam humat untuk tanah dan tanaman</h2>\n<p>Daftar manfaat asam humat biasanya panjang. Berikut apa yang benar-benar diukur dalam penelitian.</p>\n<ul><li><strong>Menambah fosfat tersedia di tanah masam.</strong> Dalam uji pot pada Ultisol, P tersedia naik dari 14,5 menjadi 44,8 ppm dan aluminium tertukar turun sekitar 30%. Dosisnya 1.200 ppm, jauh di atas takaran lapangan <span class=\"cs-src\"><a href=\"#ref-4\">[4]</a></span>. Di lahan pesisir Bengkulu, 8 L/ha menaikkan P tersedia 27,55% <span class=\"cs-src\"><a href=\"#ref-5\">[5]</a></span>. Seberapa besar pengaruh asam humat dengan sendirinya belum jelas: dalam sebuah penelitian laboratorium, zat humat hanya berpengaruh terbatas pada pengikatan fosfat oleh tanah. Lihat <a href=\"/id/blogs/cover-crops-seeds/phosphorus-fixation-acid-soils-malaysia-ultisols-management\">fiksasi fosfor di tanah masam</a>.</li><li><strong>Mendukung pertumbuhan akar dan tajuk.</strong> Rata-rata dari 81 artikel ilmiah: bobot kering tajuk naik 22% dan akar 21%. Untuk bahan dari batu bara muda dan leonardit, kenaikan tajuknya 12%. Tanaman berkayu tidak menunjukkan kenaikan tajuk yang nyata <span class=\"cs-src\"><a href=\"#ref-1\">[1]</a></span>.</li><li><strong>Memperbaiki struktur tanah.</strong> Dalam uji laboratorium pada tiga tanah Italia, dosis rendah asam humat dari batu bara menaikkan kestabilan agregat 40 sampai 120%. Data lapangan di tanah tropis masih sedikit. Lihat <a href=\"/id/pages/soilboost-ea-field-observations\">ulasan penelitian kami</a>.</li><li><strong>Menahan air.</strong> Dalam uji laboratorium yang sama, kapasitas air tersedia naik 10 sampai 30%. Dosis di atas 0,05 g per kg tanah tidak menambah pengaruh yang nyata.</li><li><strong>Menaikkan kapasitas tukar kation (KTK).</strong> Hasil penelitian beragam. Kami tidak membuat klaim KTK untuk SoilBoost EA.</li></ul>\n<p>Angka rata-rata menutupi perbedaan yang besar. Banyak uji berlangsung kurang dari tiga bulan, dan hanya sedikit yang berupa uji lapangan sampai panen <span class=\"cs-src\"><a href=\"#ref-1\">[1]</a></span>.</p>\n<h2 id=\"dosis\">Dosis asam humat</h2>\n<p>Tidak ada satu dosis untuk semua produk. Produk cair dalam uji yang kami kutip berkadar 6% dan 25%, sedangkan produk padatnya 85% dan 90% <span class=\"cs-src\"><a href=\"#ref-6\">[6]</a> <a href=\"#ref-7\">[7]</a> <a href=\"#ref-8\">[8]</a> <a href=\"#ref-9\">[9]</a></span>. Jadi mulailah dari label produk Anda, lalu hitung kebutuhan per tangki atau per drum.</p>\n<div class=\"cs-tw cp-keep\"><table class=\"ah-num\"><caption class=\"visually-hidden\">Mengubah takaran per liter menjadi takaran per tangki dan per drum</caption><thead><tr><th scope=\"col\">Label, per liter air (g atau mL)</th><th scope=\"col\">Tangki 16 liter (g atau mL)</th><th scope=\"col\">Drum 200 liter (g atau mL)</th></tr></thead><tbody><tr><td>1</td><td>16</td><td>200</td></tr><tr><td>2</td><td>32</td><td>400</td></tr><tr><td>3</td><td>48</td><td>600</td></tr><tr><td>5</td><td>80</td><td>1.000</td></tr><tr><td>10</td><td>160</td><td>2.000</td></tr></tbody></table></div>\n<p>Contoh: bila label menulis 3 mL per liter, tangki 16 liter memerlukan 3 × 16 = 48 mL. Drum 200 liter pada 5 g per liter memerlukan 1.000 g, atau 1 kg.</p>\n<h3>Dosis SoilBoost EA</h3><p>SoilBoost EA berbentuk butiran kering dengan takaran label 50 sampai 100 kg/ha, ditebar: 100 kg/ha pada tahun pertama, 70 kg/ha pada tahun kedua, dan 50 kg/ha pada tahun ketiga. Untuk 10 hektare pada tahun pertama, itu berarti 1.000 kg, atau 40 karung 25 kg. Untuk tanaman dan luas lahan Anda, pakai <a href=\"/id/pages/soilboost-ea-application-rate-calculator\">kalkulator takaran SoilBoost EA</a>.</p>\n<h3>Bila dosisnya berlebihan</h3><p>Lebih banyak tidak selalu lebih baik. Pada bibit kopi robusta dalam polybag 3 kg, dosis 5 sampai 15 g tidak berbeda nyata dari kontrol. Pada 20 dan 25 g, bobot kering akar turun nyata: 0,49 dan 0,29 g, dibandingkan 0,76 g pada kontrol <span class=\"cs-src\"><a href=\"#ref-9\">[9]</a></span>. Pada bibit kakao, larutan 7,5 g per liter juga menurunkan bobot kering akar, dari 7,63 menjadi 5,00 g <span class=\"cs-src\"><a href=\"#ref-10\">[10]</a></span>. Bibit dalam polybag perlu perhatian khusus karena volume tanahnya kecil.</p>\n<h2 id=\"cara-pakai\">Cara pakai asam humat</h2><ul><li><strong>Tabur, untuk butiran.</strong> Tebar merata di piringan, pangkal pohon, atau barisan tanam saat tanah lembap, lalu benamkan sedikit. Di lereng, jangan menebar tepat sebelum hujan lebat.</li><li><strong>Kocor atau siram, untuk bubuk larut air dan produk cair.</strong> Larutkan sesuai label, lalu siramkan ke tanah di sekitar akar.</li><li><strong>Semprot daun.</strong> Hanya bila label produk memuat petunjuk semprot daun.</li><li><strong>Lubang tanam dan polybag.</strong> Campur rata dengan tanah sebelum tanam, dan jangan melebihi takaran label.</li></ul>\n<p>Waktu yang praktis adalah saat tanam atau awal musim hujan, ketika tanah lembap. Sisakan satu petak tanpa asam humat dengan pemupukan yang sama. Itu cara paling jujur untuk menilai manfaatnya di lahan Anda.</p>\n<h2 id=\"campuran\">Asam humat boleh dicampur dengan apa?</h2>\n<p>Ikuti label kedua produk. Bila label tidak menyebut campuran itu, berikan terpisah, atau uji dulu dalam wadah kecil: bila larutannya menggumpal atau mengendap, jangan masukkan ke tangki.</p>\n<ul><li><strong>NPK dan pupuk fosfat.</strong> Cocok dalam satu program. Di tanah masam, beberapa uji justru menunjukkan hasil terbaik bila asam humat diberikan bersama fosfat <span class=\"cs-src\"><a href=\"#ref-6\">[6]</a> <a href=\"#ref-11\">[11]</a></span>. Untuk campuran dalam satu tangki, ikuti label.</li><li><strong>Urea.</strong> Ikuti label produk Anda. Label SoilBoost EA menyebut produk ini tidak dipakai bersama urea.</li><li><strong>Dolomit, kapur, dan kalsium nitrat.</strong> Jangan satukan dalam satu larutan. Ion kalsium paling kuat membuat asam humat menggumpal, disusul magnesium, kalium, dan natrium <span class=\"cs-src\"><a href=\"#ref-12\">[12]</a></span>. Berikan pada waktu yang berbeda.</li><li><strong>Herbisida, fungisida, dan insektisida.</strong> Berikan terpisah, kecuali label pestisidanya mengizinkan campuran itu. SoilBoost EA juga diberikan terpisah dari pestisida.</li><li><strong>EM4 dan Trichoderma.</strong> Keduanya mikroba hidup. Satu uji padi di Deli Serdang memakai asam humat gambut yang diperkaya Trichoderma, dan tinggi serta jumlah anakannya naik <span class=\"cs-src\"><a href=\"#ref-13\">[13]</a></span>. Untuk merek yang Anda pakai, ikuti labelnya.</li></ul>\n<h2 id=\"ph-tanah\">Apakah asam humat menaikkan pH tanah?</h2>\n<p>Tidak secara berarti. Untuk menaikkan pH, pakai dolomit atau kapur pertanian. Dalam uji kedelai di tanah masam Purworejo, pH dan aluminium tertukar berubah karena dolomit, sedangkan asam humat mengubah P tersedia dan bobot tajuk <span class=\"cs-src\"><a href=\"#ref-14\">[14]</a></span>. Pada bibit kopi, pH tanah akhir 4,56 tanpa asam humat dan 3,86 pada dosis 25 g <span class=\"cs-src\"><a href=\"#ref-9\">[9]</a></span>. SoilBoost EA sendiri bersifat masam, dengan pH 3,84. Baca <a href=\"/id/blogs/cover-crops-seeds/liming-acid-soils-tropical-malaysia-guide\">panduan pengapuran tanah masam</a>.</p>\n<h2 id=\"hasil-uji\">Hasil uji asam humat di Indonesia</h2>\n<p>Uji yang diterbitkan di Indonesia memberi hasil yang beragam. Semua uji di bawah memakai produk lain, bukan SoilBoost EA, dan tidak menjanjikan hasil di kebun Anda.</p>\n<div class=\"cs-tw\"><table><caption class=\"visually-hidden\">Hasil uji asam humat pada padi, jagung, cabai, kelapa sawit, karet, kopi, dan kakao di Indonesia</caption><thead><tr><th scope=\"col\">Tanaman dan tempat</th><th scope=\"col\">Dosis yang diuji</th><th scope=\"col\">Hasil</th></tr></thead><tbody><tr><td>Padi gogo, lahan pesisir Bengkulu</td><td>8 L/ha</td><td>Anakan produktif naik 15,72% dan bobot gabah per tanaman 31,50% <span class=\"cs-src\"><a href=\"#ref-5\">[5]</a></span></td></tr><tr><td>Padi dan jagung, Bogor</td><td>5, 10, dan 15 L/ha dengan zeolit</td><td>Angka hasil panen lebih tinggi, tetapi tidak berbeda nyata dari kontrol <span class=\"cs-src\"><a href=\"#ref-15\">[15]</a></span></td></tr><tr><td>Jagung dalam pot, Oxisol Sumatera Barat</td><td>400 sampai 1.200 ppm</td><td>P tersedia naik hampir tiga kali, tetapi bobot biji tidak berbeda nyata <span class=\"cs-src\"><a href=\"#ref-2\">[2]</a></span></td></tr><tr><td>Cabai, Cianjur</td><td>10 mL per liter, 500 L/ha, dua kali</td><td>Hasil per tanaman naik 27,56%; perkiraan hasil per hektare naik 47,58% <span class=\"cs-src\"><a href=\"#ref-7\">[7]</a></span></td></tr><tr><td>Cabai dalam polybag, Semarang</td><td>sampai 0,4 g per polybag</td><td>Tinggi, jumlah buah, dan bobot buah tidak berbeda nyata <span class=\"cs-src\"><a href=\"#ref-8\">[8]</a></span></td></tr><tr><td>Kelapa sawit, pembibitan utama, Pekanbaru</td><td>25 dan 50 g per polybag</td><td>Pada 25 g, diameter batang dan jumlah daun naik; tinggi dan bobot kering tidak berbeda nyata; 50 g tidak lebih baik <span class=\"cs-src\"><a href=\"#ref-16\">[16]</a></span></td></tr><tr><td>Kelapa sawit, pembibitan, tanah sulfat masam</td><td>100, 200, dan 300 g per bibit</td><td>Tidak berpengaruh nyata pada pertumbuhan <span class=\"cs-src\"><a href=\"#ref-17\">[17]</a></span></td></tr><tr><td>Karet, pembibitan, Salatiga</td><td>3 mL per liter, 100 mL per bibit, dua kali</td><td>Tanpa pupuk, tidak berbeda nyata dari kontrol <span class=\"cs-src\"><a href=\"#ref-18\">[18]</a></span></td></tr><tr><td>Kopi robusta, pembibitan, Jambi</td><td>5 sampai 25 g per polybag</td><td>5 sampai 15 g tidak berbeda nyata dari kontrol; pada 20 dan 25 g bobot akar turun <span class=\"cs-src\"><a href=\"#ref-9\">[9]</a></span></td></tr><tr><td>Kakao, pembibitan, Lampung</td><td>5 dan 7,5 g per liter</td><td>Tinggi dan diameter batang tidak berbeda nyata; bobot akar turun pada 7,5 g <span class=\"cs-src\"><a href=\"#ref-10\">[10]</a></span></td></tr></tbody></table></div>\n<h3>Asam humat bekerja bersama fosfat</h3>\n<p>Sebuah uji rumah kaca di Bogor memberi asam humat pada kudzu tropika (Pueraria phaseoloides), tanaman penutup tanah yang juga dikenal sebagai <a href=\"/id/products/pueraria-javanica-pj\">Pueraria javanica (PJ)</a>. Tanpa fosfat, asam humat tidak menambah bobot tajuk. Bersama fosfat, bobot tajuk naik nyata <span class=\"cs-src\"><a href=\"#ref-6\">[6]</a></span>. Uji jagung di tanah masam dari Universitas Gadjah Mada juga mencatat hasil terbaik saat asam humat diberikan bersama pupuk P <span class=\"cs-src\"><a href=\"#ref-11\">[11]</a></span>.</p>\n<figure><figcaption><strong>Bobot kering tajuk kudzu tropika umur 3 bulan</strong><br>Uji rumah kaca, Latosol Darmaga, Bogor; asam humat cair 6%, setara 120 L/ha <span class=\"cs-src\"><a href=\"#ref-6\">[6]</a></span></figcaption><div class=\"ah-bars\"><div class=\"ah-g\"><p>Tanpa pupuk fosfat</p><div class=\"ah-r\"><span class=\"ah-n\">tanpa asam humat</span><svg viewBox=\"0 0 100 10\" preserveAspectRatio=\"none\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"0\" y=\"0\" width=\"1.34\" height=\"10\" fill=\"#B07A3C\"></rect></svg><span class=\"ah-v\">0,06 g</span></div><div class=\"ah-r\"><span class=\"ah-n\">dengan asam humat</span><svg viewBox=\"0 0 100 10\" preserveAspectRatio=\"none\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"0\" y=\"0\" width=\"1.56\" height=\"10\" fill=\"#0F4C3A\"></rect></svg><span class=\"ah-v\">0,07 g</span></div></div><div class=\"ah-g\"><p>Fosfat setara 100 kg P<sub>2</sub>O<sub>5</sub>/ha</p><div class=\"ah-r\"><span class=\"ah-n\">tanpa asam humat</span><svg viewBox=\"0 0 100 10\" preserveAspectRatio=\"none\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"0\" y=\"0\" width=\"13.59\" height=\"10\" fill=\"#B07A3C\"></rect></svg><span class=\"ah-v\">0,61 g</span></div><div class=\"ah-r\"><span class=\"ah-n\">dengan asam humat</span><svg viewBox=\"0 0 100 10\" preserveAspectRatio=\"none\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"0\" y=\"0\" width=\"31.63\" height=\"10\" fill=\"#0F4C3A\"></rect></svg><span class=\"ah-v\">1,42 g</span></div></div><div class=\"ah-g\"><p>Fosfat setara 200 kg P<sub>2</sub>O<sub>5</sub>/ha</p><div class=\"ah-r\"><span class=\"ah-n\">tanpa asam humat</span><svg viewBox=\"0 0 100 10\" preserveAspectRatio=\"none\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"0\" y=\"0\" width=\"13.81\" height=\"10\" fill=\"#B07A3C\"></rect></svg><span class=\"ah-v\">0,62 g</span></div><div class=\"ah-r\"><span class=\"ah-n\">dengan asam humat</span><svg viewBox=\"0 0 100 10\" preserveAspectRatio=\"none\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"0\" y=\"0\" width=\"100.00\" height=\"10\" fill=\"#0F4C3A\"></rect></svg><span class=\"ah-v\">4,49 g</span></div></div></div></figure>\n<p>Berencana menanam penutup tanah? Baca <a href=\"/id/blogs/cover-crops-seeds/soilboost-ea-cover-crop-pairing-malaysia\">SoilBoost EA dan tanaman penutup tanah</a>.</p>\n<h2 id=\"beda\">Beda asam humat dengan bahan lain</h2>\n<ul><li><strong>Asam fulvat.</strong> Zat humat dengan molekul lebih kecil. Larut pada semua pH, sedangkan asam humat mengendap dalam larutan yang sangat masam.</li><li><strong>Kalium humat.</strong> Garam kalium dari asam humat. Larut air, jadi cocok untuk kocor dan fertigasi.</li><li><strong>Natrium humat.</strong> Garam natrium dari asam humat. Larut air, tetapi membawa natrium: hati-hati di tanah atau air yang asin.</li><li><strong>Asam amino.</strong> Penyusun protein yang mengandung nitrogen. Bukan zat humat.</li><li><strong>Dolomit.</strong> Kapur yang mengandung kalsium dan magnesium. Menaikkan pH tanah; asam humat tidak.</li><li><strong>Kompos dan pupuk kandang.</strong> Bahan organik utuh. Diberikan dalam hitungan ton per hektare dan ikut memasok hara; asam humat padat diberikan dalam hitungan kilogram.</li><li><strong>Pupuk hayati, EM4, dan Trichoderma.</strong> Mikroba hidup yang bekerja di sekitar akar. Asam humat bukan mikroba.</li></ul>\n<p>Perbandingan lebih rinci: <a href=\"/id/pages/soilboost-ea-vs-compost-humic-acid-comparison\">asam humat, kompos, dan produk humat lain</a>, <a href=\"/id/pages/soilboost-vs-pupuk-hayati\">asam humat dan pupuk hayati</a>, serta <a href=\"/id/pages/soil-enhancer-vs-fertilizer-difference\">pembenah tanah dan pupuk</a>.</p>\n<h2 id=\"memilih\">Cara memilih produk asam humat</h2><ol><li><strong>Lihat kadarnya.</strong> Label atau penawaran harus mencantumkan persentase asam humat, bukan hanya kata humat.</li><li><strong>Minta sertifikat analisis untuk batch yang Anda beli.</strong> Sebuah ulasan menyebut survei atas sepuluh produk humat komersial yang isinya berbeda dari label, dalam beberapa kasus lebih dari 800% <span class=\"cs-src\"><a href=\"#ref-19\">[19]</a></span>.</li><li><strong>Tanyakan bahan asalnya.</strong> Asam humat dari kompos, batu bara muda, dan gambut memberi respons tanaman yang berbeda <span class=\"cs-src\"><a href=\"#ref-1\">[1]</a></span>.</li><li><strong>Bandingkan harga per kilogram asam humat, bukan per kilogram produk.</strong> Bagi harga per kilogram dengan kadarnya. Satu kilogram produk berkadar 82% memuat 820 g asam humat, sedangkan satu kilogram produk cair 12% memuat 120 g: selisihnya hampir tujuh kali.</li><li><strong>Periksa klaimnya.</strong> Angka kenaikan hasil tanpa lokasi, dosis, dan petak pembanding tidak bisa dinilai.</li></ol>\n<h2 id=\"soilboost-ea\">SoilBoost EA, asam humat butiran dari Chemiseed</h2><div class=\"cs-order\">\n<p>SoilBoost EA adalah pembenah tanah asam humat dari leonardit yang diproduksi secara eksklusif untuk Chemiseed Sdn. Bhd. dan Kudzu Seeds Trading. Asam humat dijamin sedikitnya 82% berdasarkan analisis laboratorium, dan sertifikat analisis untuk batch yang dipasok tersedia atas permintaan. Produk ini bukan pupuk, bukan pestisida, dan bukan pengobatan penyakit. Kami tidak membuat klaim hasil panen.</p>\n<ul><li><a href=\"/id/products/plant-boost\">SoilBoost EA 25 kg</a> untuk kebun dan perkebunan</li><li><a href=\"/id/products/soilboost-ea-1kg\">SoilBoost EA 1 kg</a> dan <a href=\"/id/products/soil-conditioner-soilboost-ea-500g\">500 g</a> untuk uji coba</li><li><a href=\"/id/pages/asam-humat-untuk-perkebunan\">Asam humat untuk kelapa sawit dan karet</a></li><li><a href=\"/id/pages/soilboost-ea-durian-fruit-trees-guide\">SoilBoost EA untuk durian dan pohon buah</a></li></ul>\n<p>Windhi, perwakilan kami di Indonesia, mendampingi Anda dalam Bahasa Indonesia dari penawaran sampai pengiriman. Lihat <a href=\"/id/pages/cara-memesan-dari-indonesia\">cara memesan dari Indonesia</a>. Izin impor dan persyaratan label di Indonesia menjadi tanggung jawab pembeli.</p>\n<div class=\"cs-cta-row\"><a class=\"cs-btn cs-btn-primary\" href=\"/id/pages/contact-us?product=plant-boost\">Minta penawaran</a><a class=\"cs-btn cs-btn-secondary\" href=\"https://wa.me/6287778374714?text=Halo%20Chemiseed%2C%20saya%20ingin%20bertanya%20tentang%20asam%20humat%20SoilBoost%20EA.\">WhatsApp Windhi</a></div></div>\n<h2 id=\"tanya-jawab\">Pertanyaan yang sering diajukan</h2><details><summary>Apa itu asam humat?</summary><div><p>Asam humat adalah bagian dari bahan organik yang sudah terurai lama. Dalam pertanian ia dipakai sebagai pembenah tanah, biasanya dari leonardit atau batu bara muda.</p></div></details><details><summary>Berapa dosis asam humat untuk padi?</summary><div><p>Uji di lahan pesisir Bengkulu memakai 8 L/ha, dan uji di Bogor 5 sampai 15 L/ha. Itu produk cair dengan kadar masing-masing, jadi bukan takaran umum. Ikuti label produk Anda. Bila daun padi menguning, <a href=\"/id/blogs/cover-crops-seeds/paddy-iron-deficiency-humic-acid-malaysia\">periksa dulu penyebabnya</a>.</p></div></details><details><summary>Berapa dosis asam humat untuk cabai?</summary><div><p>Uji di Cianjur memakai larutan 10 mL per liter, 500 L/ha, sebanyak dua kali. Uji polybag di Semarang tidak menemukan perbedaan nyata. Mulailah dari takaran label dan sisakan beberapa tanaman sebagai pembanding.</p></div></details><details><summary>Berapa dosis asam humat untuk kelapa sawit?</summary><div><p>Di pembibitan utama, 25 g per polybag menaikkan diameter batang dan jumlah daun, sedangkan 50 g tidak lebih baik. Untuk kebun, takaran label SoilBoost EA adalah 50 sampai 100 kg/ha, ditebar.</p></div></details><details><summary>Apakah asam humat bisa dicampur NPK atau urea?</summary><div><p>Asam humat cocok dalam satu program dengan NPK dan fosfat. Untuk campuran dalam satu tangki, ikuti label. SoilBoost EA tidak dipakai bersama urea.</p></div></details><details><summary>Berapa lama asam humat bekerja?</summary><div><p>Tidak ada waktu yang pasti. Sebagian besar penelitian mengukur tanaman muda selama kurang dari tiga bulan, jadi data jangka panjang masih sedikit. Bandingkan petak yang diberi dan yang tidak diberi dari musim ke musim.</p></div></details><details><summary>Apakah asam humat cocok untuk tanah gambut?</summary><div><p>Gambut sudah kaya bahan organik dan termasuk bahan asal asam humat. Kendalanya biasanya pH rendah, sekitar 3,5 sampai 4,5, dan hara mikro seperti tembaga dan seng. Mulailah dari uji tanah dan <a href=\"/id/blogs/cover-crops-seeds/liming-acid-soils-tropical-malaysia-guide\">pengapuran yang hati-hati</a>.</p></div></details><details><summary>Berapa harga asam humat?</summary><div><p>Harga bergantung pada kadar, bentuk, dan jumlah pesanan. Bandingkan harga per kilogram asam humat, bukan per kilogram produk. Untuk SoilBoost EA, setiap pesanan melalui penawaran.</p></div></details>\n<h2 id=\"referensi\">Referensi</h2><ol class=\"cs-refs\"><li id=\"ref-1\">Rose, M.T., Patti, A.F., Little, K.R., Brown, A.L., Jackson, W.R. dan Cavagnaro, T.R. (2014). A meta-analysis and review of plant-growth response to humic substances: practical implications for agriculture. Advances in Agronomy 124: 37-89. <a href=\"https://doi.org/10.1016/B978-0-12-800138-7.00002-4\">doi:10.1016/B978-0-12-800138-7.00002-4</a></li><li id=\"ref-2\">Herviyanti, Anche, C., Gusnidar dan Darfis, I. (2012). Perbaikan sifat kimia Oxisol dengan pemberian bahan humat dan pupuk P untuk meningkatkan serapan hara dan produksi tanaman jagung (Zea mays, L.). Jurnal Solum 9(2): 51-60. Angka hasil ekstraksi dikutip dari Herviyanti dkk. (2007). <a href=\"https://core.ac.uk/download/295416491.pdf\">core.ac.uk/download/295416491.pdf</a></li><li id=\"ref-3\">Peraturan Menteri Pertanian Republik Indonesia Nomor 01 Tahun 2019 tentang Pendaftaran Pupuk Organik, Pupuk Hayati, dan Pembenah Tanah. <a href=\"https://peraturan.bpk.go.id/Details/161054\">peraturan.bpk.go.id/Details/161054</a></li><li id=\"ref-4\">Herviyanti, Ahmad, F., Sofyani, R., Darmawan, Gusnidar dan Saidi, A. (2012). Pengaruh pemberian bahan humat dari ekstrak batubara muda (Subbituminus) dan pupuk P terhadap sifat kimia Ultisol serta produksi tanaman jagung (Zea mays L.). Jurnal Solum 9(1): 15-24. <a href=\"https://doi.org/10.25077/js.9.1.15-24.2012\">doi:10.25077/js.9.1.15-24.2012</a></li><li id=\"ref-5\">Bertham, Y.H., Ningrum, E.E. dan Adiprasetyo, R.T. (2022). Pengaruh pupuk mikro majemuk dan asam humat terhadap ketersediaan P dan hasil padi gogo di lahan pesisir. Jurnal Ilmu-Ilmu Pertanian Indonesia 24(2): 75-81. <a href=\"https://doi.org/10.31186/jipi.24.2.75-81\">doi:10.31186/jipi.24.2.75-81</a></li><li id=\"ref-6\">Roni, N.G.K., Soedarmadi, H. dan Setiadi, Y. (2005). Pertumbuhan dan produksi kudzu tropika (Pueraria phaseoloides Benth.) yang diberi asam humat dan pupuk fosfat. Majalah Ilmiah Peternakan 8(2). <a href=\"https://ojs.unud.ac.id/index.php/mip/article/view/1684\">ojs.unud.ac.id/index.php/mip/article/view/1684</a></li><li id=\"ref-7\">Rini, E.P. dan Sugiyanta (2022). Humic compound application against soil quality improvement and enhancement of pepper plant growth. Jurnal Ilmu-Ilmu Pertanian Indonesia 24(1): 49-54. <a href=\"https://doi.org/10.31186/jipi.24.1.49-54\">doi:10.31186/jipi.24.1.49-54</a></li><li id=\"ref-8\">Fatikha, M.I.N., Purbajanti, E.D. dan Budiyanto, S. (2026). Pertumbuhan dan produksi tanaman cabai (Capsicum annuum L.) akibat pemberian asam humat dan pupuk NPK pada tanah Regosol. Jurnal Media Pertanian 11(2): 101-110. <a href=\"https://doi.org/10.33087/jagro.v11i2.216\">doi:10.33087/jagro.v11i2.216</a></li><li id=\"ref-9\">Rosimarsela, Nasamsir dan Hartawan, R. (2026). Aplikasi asam humat untuk mendukung pertumbuhan bibit kopi robusta (Coffea canephora) pada media tanam Ultisol. Jurnal Media Pertanian 11(1): 59-68. <a href=\"https://doi.org/10.33087/jagro.v11i1.317\">doi:10.33087/jagro.v11i1.317</a></li><li id=\"ref-10\">Sari, R.P.K., Utoyo, B., Permatasari, N., Airlangga, T.A., Nurmayanti, S. dan Lesmana, A.I. (2026). Efektivitas asam humat dan plant growth promoting rhizobacteria terhadap pertumbuhan bibit kakao pada media tanam subsoil. Jurnal Agrikultura 37(1): 101-112. <a href=\"https://doi.org/10.24198/agrikultura.v37i1.68757\">doi:10.24198/agrikultura.v37i1.68757</a></li><li id=\"ref-11\">Purwanto, B.H., Wulandari, P., Sulistyaningsih, E., Utami, S.N.H. dan Handayani, S. (2021). Improved corn yields when humic acid extracted from composted manure is applied to acid soils with phosphorus fertilizer. Applied and Environmental Soil Science 2021: 8838420. <a href=\"https://doi.org/10.1155/2021/8838420\">doi:10.1155/2021/8838420</a></li><li id=\"ref-12\">Wang, C., Xu, C., Ma, R., Li, Q., Hu, F., Zhao, S. dan Bol, R. (2025). Comparison for colloidal stability and aggregation behavior of fulvic and humic acids: effects of cations and pH. Frontiers in Soil Science 5: 1452870. <a href=\"https://doi.org/10.3389/fsoil.2025.1452870\">doi:10.3389/fsoil.2025.1452870</a></li><li id=\"ref-13\">Luta, D.A., Hasibuan, H.A. dan Marsyabilla, C. (2026). Respons pertumbuhan tanaman padi terhadap pemberian asam humat gambut yang diperkaya Trichoderma. Jurnal Ilmiah Mahasiswa Agrokomplek 5(4): 959-964. <a href=\"https://doi.org/10.29303/1f5znz54\">doi:10.29303/1f5znz54</a></li><li id=\"ref-14\">Putri, V.F. (2021). Pengaruh asam humat dan dolomit terhadap serapan P kedelai pada tanah masam di Desa Rebug, Kemiri, Purworejo. Skripsi, Universitas Gadjah Mada. <a href=\"https://etd.repository.ugm.ac.id/penelitian/detail/201334\">etd.repository.ugm.ac.id/penelitian/detail/201334</a></li><li id=\"ref-15\">Suwardi dan Wijaya, H. (2013). Peningkatan produksi tanaman pangan dengan bahan aktif asam humat dengan zeolit sebagai pembawa. Jurnal Ilmu Pertanian Indonesia 18(2): 79-84. <a href=\"https://journal.ipb.ac.id/index.php/JIPI/article/view/8374\">journal.ipb.ac.id/index.php/JIPI/article/view/8374</a></li><li id=\"ref-16\">Pangaribuan, L.H., Wawan dan Ariani, E. (2016). Pengaruh asam humat dan abu TKKS pada medium sub soil Ultisol terhadap pertumbuhan bibit kelapa sawit (Elaeis guineensis Jacq.) di main nursery. JOM Faperta 3(2): 1-13. <a href=\"https://garuda.kemdiktisaintek.go.id/documents/detail/464402\">garuda.kemdiktisaintek.go.id/documents/detail/464402</a></li><li id=\"ref-17\">Simorangkir, E.B. (2026). Pemanfaatan asam humat pada pembibitan kelapa sawit di lahan sulfat masam dengan budidaya jenuh air. Skripsi, IPB University. <a href=\"https://repository.ipb.ac.id/handle/123456789/179856\">repository.ipb.ac.id/handle/123456789/179856</a></li><li id=\"ref-18\">Putra, R.C. dan Pamungkas, A.S. (2022). Peningkatan efektivitas pupuk anorganik tunggal dengan pemberian asam humat di pembibitan tanaman karet. Prosiding Seminar Nasional Pembangunan dan Pendidikan Vokasi Pertanian 3(1): 655-669. <a href=\"https://doi.org/10.47687/snppvp.v3i1.344\">doi:10.47687/snppvp.v3i1.344</a></li><li id=\"ref-19\">Lyons, G. dan Genc, Y. (2016). Commercial humates in agriculture: real substance or smoke and mirrors? Agronomy 6(4): 50. <a href=\"https://doi.org/10.3390/agronomy6040050\">doi:10.3390/agronomy6040050</a></li></ol>\n<p><strong>Catatan:</strong> Kami menjual produk asam humat, jadi bacalah halaman ini dengan mempertimbangkan hal itu. Hasil bergantung pada tanah, bahan asal, dosis, tanaman, dan pengelolaan. Terakhir ditinjau Desember 2026.</p>\n</div>\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"Article\",\"@id\":\"https://chemiseed.com/id/pages/apa-itu-asam-humat#article\",\"headline\":\"Asam Humat: Fungsi, Dosis, dan Cara Pakai untuk Tanaman\",\"description\":\"Apa itu asam humat, terbuat dari apa, fungsi, dosis per liter dan per hektare, cara pakai, boleh dicampur apa, dan hasil uji di Indonesia.\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://chemiseed.com/id/pages/apa-itu-asam-humat\"},\"datePublished\":\"2026-05-28\",\"dateModified\":\"2026-12-26\",\"inLanguage\":\"id\",\"author\":{\"@type\":\"Organization\",\"@id\":\"https://chemiseed.com/#organization\",\"name\":\"Chemiseed Sdn. Bhd.\",\"url\":\"https://chemiseed.com\"},\"publisher\":{\"@type\":\"Organization\",\"@id\":\"https://chemiseed.com/#organization\",\"name\":\"Chemiseed Sdn. Bhd.\",\"url\":\"https://chemiseed.com\"},\"image\":\"https://cdn.shopify.com/s/files/1/0015/5992/0727/products/Plantboost.png\",\"about\":{\"@type\":\"Thing\",\"name\":\"Asam humat\"}}</script>\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"@id\":\"https://chemiseed.com/id/pages/apa-itu-asam-humat#faq\",\"inLanguage\":\"id\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Apa itu asam humat?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Asam humat adalah bagian dari bahan organik yang sudah terurai lama. Dalam pertanian ia dipakai sebagai pembenah tanah, biasanya dari leonardit atau batu bara muda.\"}},{\"@type\":\"Question\",\"name\":\"Berapa dosis asam humat untuk padi?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Uji di lahan pesisir Bengkulu memakai 8 L/ha, dan uji di Bogor 5 sampai 15 L/ha. Itu produk cair dengan kadar masing-masing, jadi bukan takaran umum. Ikuti label produk Anda. Bila daun padi menguning, periksa dulu penyebabnya.\"}},{\"@type\":\"Question\",\"name\":\"Berapa dosis asam humat untuk cabai?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Uji di Cianjur memakai larutan 10 mL per liter, 500 L/ha, sebanyak dua kali. Uji polybag di Semarang tidak menemukan perbedaan nyata. Mulailah dari takaran label dan sisakan beberapa tanaman sebagai pembanding.\"}},{\"@type\":\"Question\",\"name\":\"Berapa dosis asam humat untuk kelapa sawit?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Di pembibitan utama, 25 g per polybag menaikkan diameter batang dan jumlah daun, sedangkan 50 g tidak lebih baik. Untuk kebun, takaran label SoilBoost EA adalah 50 sampai 100 kg/ha, ditebar.\"}},{\"@type\":\"Question\",\"name\":\"Apakah asam humat bisa dicampur NPK atau urea?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Asam humat cocok dalam satu program dengan NPK dan fosfat. Untuk campuran dalam satu tangki, ikuti label. SoilBoost EA tidak dipakai bersama urea.\"}},{\"@type\":\"Question\",\"name\":\"Berapa lama asam humat bekerja?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Tidak ada waktu yang pasti. Sebagian besar penelitian mengukur tanaman muda selama kurang dari tiga bulan, jadi data jangka panjang masih sedikit. Bandingkan petak yang diberi dan yang tidak diberi dari musim ke musim.\"}},{\"@type\":\"Question\",\"name\":\"Apakah asam humat cocok untuk tanah gambut?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Gambut sudah kaya bahan organik dan termasuk bahan asal asam humat. Kendalanya biasanya pH rendah, sekitar 3,5 sampai 4,5, dan hara mikro seperti tembaga dan seng. Mulailah dari uji tanah dan pengapuran yang hati-hati.\"}},{\"@type\":\"Question\",\"name\":\"Berapa harga asam humat?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Harga bergantung pada kadar, bentuk, dan jumlah pesanan. Bandingkan harga per kilogram asam humat, bukan per kilogram produk. Untuk SoilBoost EA, setiap pesanan melalui penawaran.\"}}]}</script>\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"DefinedTermSet\",\"name\":\"Istilah asam humat\",\"inLanguage\":\"id\",\"hasDefinedTerm\":[{\"@type\":\"DefinedTerm\",\"name\":\"Asam humat\",\"description\":\"Bagian zat humat yang larut dalam larutan basa dan mengendap dalam larutan yang sangat masam; dipakai sebagai pembenah tanah.\"},{\"@type\":\"DefinedTerm\",\"name\":\"Asam fulvat\",\"description\":\"Bagian zat humat dengan molekul lebih kecil yang larut pada semua pH.\"},{\"@type\":\"DefinedTerm\",\"name\":\"Humin\",\"description\":\"Bagian zat humat yang tidak larut pada pH berapa pun.\"},{\"@type\":\"DefinedTerm\",\"name\":\"Leonardit\",\"description\":\"Lignit yang lunak dan sangat teroksidasi; bahan baku SoilBoost EA.\"}]}</script>",
+   "expected": 1
+  },
+  {
+   "id": "link-01",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-humic-acid-works-in-agriculture-chemiseed"
+   ],
+   "find": "(Asam\\ humat)\\ adalah\\ zat\\ organik\\ alami\\ yang\\ terbentuk",
+   "put": "<a href=\"/id/pages/apa-itu-asam-humat\">\\1</a> adalah zat organik alami yang terbentuk",
+   "expected": 1
+  },
+  {
+   "id": "link-02",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "humic-acid-tropical-acid-soils-meta-analysis"
+   ],
+   "find": "menemukan\\ bahwa\\ aplikasi\\ (asam\\ humat)\\ meningkatkan\\ hasil\\ panen",
+   "put": "menemukan bahwa aplikasi <a href=\"/id/pages/apa-itu-asam-humat\">\\1</a> meningkatkan hasil panen",
+   "expected": 1
+  },
+  {
+   "id": "link-03",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "organic-matter-decomposition-tropical-soil-humic-acid-stability-malaysia"
+   ],
+   "find": "Molekul\\ (asam\\ humat)\\ berukuran\\ besar",
+   "put": "Molekul <a href=\"/id/pages/apa-itu-asam-humat\">\\1</a> berukuran besar",
+   "expected": 1
+  },
+  {
+   "id": "link-04",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soilboost-ea-cover-crop-pairing-malaysia"
+   ],
+   "find": "hidup,\\ sementara\\ (asam\\ humat)\\ bekerja\\ pada\\ efisiensi",
+   "put": "hidup, sementara <a href=\"/id/pages/apa-itu-asam-humat\">\\1</a> bekerja pada efisiensi",
+   "expected": 1
+  },
+  {
+   "id": "link-05",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "oil-palm-replanting-soil-structure-cec-whc"
+   ],
+   "find": "(asam\\ humat)\\ dan\\ fulvat\\ \\(bahan\\ yang",
+   "put": "<a href=\"/id/pages/apa-itu-asam-humat\">\\1</a> dan fulvat (bahan yang",
+   "expected": 1
+  },
+  {
+   "id": "link-06",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "humic-acid-cec-light-soils-malaysia"
+   ],
+   "find": "(Asam\\ humat)\\ adalah\\ molekul\\ organik\\ besar",
+   "put": "<a href=\"/id/pages/apa-itu-asam-humat\">\\1</a> adalah molekul organik besar",
+   "expected": 1
+  },
+  {
+   "id": "link-07",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "paddy-iron-deficiency-humic-acid-malaysia"
+   ],
+   "find": "(Asam\\ humat)\\ dapat\\ mengkhelasi\\ besi",
+   "put": "<a href=\"/id/pages/apa-itu-asam-humat\">\\1</a> dapat mengkhelasi besi",
+   "expected": 1
+  },
+  {
+   "id": "link-08",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "humic-acid-soil-conditioners-for-degraded-plantation-soils"
+   ],
+   "find": "(Asam\\ humat)\\ dapat\\ membentuk\\ kompleks\\ organo\\-mineral",
+   "put": "<a href=\"/id/pages/apa-itu-asam-humat\">\\1</a> dapat membentuk kompleks organo-mineral",
+   "expected": 1
+  },
+  {
+   "id": "link-09",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "organic-vs-chemical-fertilizers-research-based-guide-chemiseed"
+   ],
+   "find": "Amandemen\\ organik\\ seperti\\ (asam\\ humat)\\ mendukung\\ biologi\\ tanah",
+   "put": "Amandemen organik seperti <a href=\"/id/pages/apa-itu-asam-humat\">\\1</a> mendukung biologi tanah",
+   "expected": 1
+  },
+  {
+   "id": "link-10",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soil-biology-malaysian-paddy-systems"
+   ],
+   "find": "\\ adalah\\ pembenah\\ tanah\\ (asam\\ humat)\\ yang\\ berasal\\ dari\\ leonardit\\.\\ Literatur",
+   "put": " adalah pembenah tanah <a href=\"/id/pages/apa-itu-asam-humat\">\\1</a> yang berasal dari leonardit. Literatur",
+   "expected": 1
+  },
+  {
+   "id": "link-11",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "phosphorus-fixation-acid-soils-malaysia-ultisols-management"
+   ],
+   "find": "Bahan\\ organik,\\ termasuk\\ (asam\\ humat)\\ dalam\\ ",
+   "put": "Bahan organik, termasuk <a href=\"/id/pages/apa-itu-asam-humat\">\\1</a> dalam ",
+   "expected": 1
+  },
+  {
+   "id": "link-12",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "how-soilboost-ea-improves-soil-health-crop-yields-chemiseed"
+   ],
+   "find": "sumber\\ alami\\ (asam\\ humat)\\ dan\\ fulvat",
+   "put": "sumber alami <a href=\"/id/pages/apa-itu-asam-humat\">\\1</a> dan fulvat",
+   "expected": 1
+  },
+  {
+   "id": "link-13",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "green-manure-rice-nitrogen-hack-not-fertilizer"
+   ],
+   "find": "(Asam\\ humat)\\ tidak\\ memasok\\ nitrogen",
+   "put": "<a href=\"/id/pages/apa-itu-asam-humat\">\\1</a> tidak memasok nitrogen",
+   "expected": 1
+  },
+  {
+   "id": "link-14",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "sugarcane-acidic-soil-combination-treatments-yields-philippines"
+   ],
+   "find": "Pembenah\\ tanah\\ (asam\\ humat)\\ dapat\\ mengikat\\ sebagian",
+   "put": "Pembenah tanah <a href=\"/id/pages/apa-itu-asam-humat\">\\1</a> dapat mengikat sebagian",
+   "expected": 1
+  },
+  {
+   "id": "link-15",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "the-science-behind-soil-health-a-beginners-guide-chemiseed"
+   ],
+   "find": "SoilBoost\\ EA\\ adalah\\ pembenah\\ tanah\\ (asam\\ humat)\\ berbahan\\ dasar\\ leonardit",
+   "put": "SoilBoost EA adalah pembenah tanah <a href=\"/id/pages/apa-itu-asam-humat\">\\1</a> berbahan dasar leonardit",
+   "expected": 1
+  },
+  {
+   "id": "link-16",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "coconut-dry-season-bare-soil-evaporation"
+   ],
+   "find": "(Asam\\ humat)\\ mengatasi\\ hal\\ ini\\ secara\\ langsung",
+   "put": "<a href=\"/id/pages/apa-itu-asam-humat\">\\1</a> mengatasi hal ini secara langsung",
+   "expected": 1
+  },
+  {
+   "id": "link-17",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "mucuna-bracteata-in-oil-palm-a-field-guide-for-distributors-and-estate-managers"
+   ],
+   "find": "Bukti\\ terkuat\\ untuk\\ (asam\\ humat)\\ secara\\ umum",
+   "put": "Bukti terkuat untuk <a href=\"/id/pages/apa-itu-asam-humat\">\\1</a> secara umum",
+   "expected": 1
+  },
+  {
+   "id": "link-18",
+   "locale": "id",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "durian-fruit-set-humic-acid-drought-resilience"
+   ],
+   "find": "berbasis\\ humat\\.\\ (Bahan\\ humat)\\ dapat\\ membantu\\ menahan\\ hara",
+   "put": "berbasis humat. <a href=\"/id/pages/apa-itu-asam-humat\">\\1</a> dapat membantu menahan hara",
+   "expected": 1
+  },
+  {
+   "id": "link-19",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-ea-field-observations"
+   ],
+   "find": "menguji\\ produk\\ (asam\\ humat)\\ sebagai\\ satu\\ kelompok,\\ dan\\ Ma",
+   "put": "menguji produk <a href=\"/id/pages/apa-itu-asam-humat\">\\1</a> sebagai satu kelompok, dan Ma",
+   "expected": 1
+  },
+  {
+   "id": "link-20",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-soil-glossary"
+   ],
+   "find": "ketersediaan\\ hara\\.\\ (Asam\\ humat)\\ adalah\\ bahan\\ aktif\\ dasar\\ SoilBoost\\ EA",
+   "put": "ketersediaan hara. <a href=\"/id/pages/apa-itu-asam-humat\">\\1</a> adalah bahan aktif dasar SoilBoost EA",
+   "expected": 1
+  },
+  {
+   "id": "link-21",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ],
+   "find": "granular\\ berbasis\\ (asam\\ humat)\\ yang\\ berasal\\ dari\\ leonardite",
+   "put": "granular berbasis <a href=\"/id/pages/apa-itu-asam-humat\">\\1</a> yang berasal dari leonardite",
+   "expected": 1
+  },
+  {
+   "id": "link-22",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-indonesian-oil-palm"
+   ],
+   "find": "SoilBoost\\ EA\\ adalah\\ pembenah\\ tanah\\ (asam\\ humat)\\ berbahan\\ Leonardite\\ yang",
+   "put": "SoilBoost EA adalah pembenah tanah <a href=\"/id/pages/apa-itu-asam-humat\">\\1</a> berbahan Leonardite yang",
+   "expected": 1
+  },
+  {
+   "id": "link-23",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-indonesian-rubber"
+   ],
+   "find": "SoilBoost\\ EA\\ adalah\\ pembenah\\ tanah\\ (asam\\ humat)\\ berbahan\\ Leonardite\\ yang",
+   "put": "SoilBoost EA adalah pembenah tanah <a href=\"/id/pages/apa-itu-asam-humat\">\\1</a> berbahan Leonardite yang",
+   "expected": 1
+  }
+ ]
+}
