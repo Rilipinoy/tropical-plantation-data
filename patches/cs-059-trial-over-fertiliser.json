@@ -1,0 +1,227 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es",
+  "fr",
+  "pt-BR",
+  "th",
+  "ar"
+ ],
+ "report_outdated": true,
+ "refresh": [],
+ "status": "On Shaharil's yes of 28 Dec 2026, 17:49 MYT (\"Add the trial sentence\": SoilBoost EA product pages, both stores: 17% taller and 9% thicker than full fertiliser alone). Figures approved 25 Dec (131.0 against 112.2 cm, 21.5 against 19.7 cm). Record: claude/Banana_Trial_Statistics_Correction_2026-12-25.md.",
+ "rules": [
+  {
+   "id": "trial-plant-boost-en",
+   "locale": "en",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "plant-boost"
+   ],
+   "find": "(The strongest growth came from[^<]*?not a fertili[sz]er replacement\\.)(?=\\s*</li>)",
+   "put": "\\1 Seedlings with full fertiliser and SoilBoost EA were 17% taller and 9% thicker in girth than seedlings with full fertiliser alone.",
+   "expected": 1
+  },
+  {
+   "id": "trial-plant-boost-ms",
+   "locale": "ms",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "plant-boost"
+   ],
+   "find": "(Pertumbuhan terbaik diperoleh daripada gabungan[^<]*?bukan pengganti baja\\.)(?=\\s*</li>)",
+   "put": "\\1 Anak benih dengan baja penuh dan SoilBoost EA adalah 17% lebih tinggi dan 9% lebih tebal daripada anak benih dengan baja penuh sahaja.",
+   "expected": 1
+  },
+  {
+   "id": "trial-plant-boost-id",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "plant-boost"
+   ],
+   "find": "(Pertumbuhan (?:terkuat|terbaik) diperoleh dari kombinasi[^<]*?bukan pengganti pupuk\\.)(?=\\s*</li>)",
+   "put": "\\1 Bibit dengan pupuk lengkap dan SoilBoost EA 17% lebih tinggi dan lingkar batangnya 9% lebih besar daripada bibit dengan pupuk lengkap saja.",
+   "expected": 1
+  },
+  {
+   "id": "trial-plant-boost-es",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "plant-boost"
+   ],
+   "find": "(El mayor crecimiento se obtuvo al combinar[^<]*?(?:sustituto|reemplazo) del fertilizante\\.)(?=\\s*</li>)",
+   "put": "\\1 Las plántulas con fertilización completa y SoilBoost EA fueron 17% más altas y tuvieron 9% más de perímetro que las de fertilización completa sola.",
+   "expected": 1
+  },
+  {
+   "id": "trial-plant-boost-fr",
+   "locale": "fr",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "plant-boost"
+   ],
+   "find": "(SoilBoost EA, ce qui correspond à son rôle d'amendement du sol qui aide l'engrais à mieux agir, et non de substitut (?:d|à l)'engrais\\.)(?=\\s*</li>)",
+   "put": "\\1 Les plants ayant reçu la fertilisation complète et SoilBoost EA étaient 17 % plus hauts et leur circonférence 9 % plus grande qu'avec la fertilisation complète seule.",
+   "expected": 1
+  },
+  {
+   "id": "trial-plant-boost-pt-BR",
+   "locale": "pt-BR",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "plant-boost"
+   ],
+   "find": "(O maior crescimento veio da combinação[^<]*?não de substituto do fertilizante\\.)(?=\\s*</li>)",
+   "put": "\\1 As mudas com adubação completa e SoilBoost EA ficaram 17% mais altas e com circunferência 9% maior do que as mudas só com adubação completa.",
+   "expected": 1
+  },
+  {
+   "id": "trial-plant-boost-th",
+   "locale": "th",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "plant-boost"
+   ],
+   "find": "(การเติบโตที่ดีที่สุดมาจากการใช้โปรแกรมปุ๋ย[^<]*?ไม่ใช่การทดแทนปุ๋ย)(?=\\s*</li>)",
+   "put": "\\1 ต้นกล้าที่ได้รับปุ๋ยเต็มอัตราร่วมกับ SoilBoost EA สูงกว่า 17% และมีเส้นรอบวงมากกว่า 9% เมื่อเทียบกับต้นกล้าที่ได้รับปุ๋ยเต็มอัตราเพียงอย่างเดียว",
+   "expected": 1
+  },
+  {
+   "id": "trial-plant-boost-ar",
+   "locale": "ar",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "plant-boost"
+   ],
+   "find": "(جاء أقوى نمو من الجمع بين[^<]*?يساعد السماد على أن يعمل بكفاءة أعلى، لا بديلاً عن السماد\\.)(?=\\s*</li>)",
+   "put": "\\1 وكانت الشتلات التي تلقت التسميد الكامل مع SoilBoost EA أطول بنسبة 17% ومحيطها أكبر بنسبة 9% من الشتلات التي تلقت التسميد الكامل وحده.",
+   "expected": 1
+  },
+  {
+   "id": "trial-soilboost-ea-1kg-en",
+   "locale": "en",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea-1kg"
+   ],
+   "find": "(The strongest growth came from[^<]*?not a fertili[sz]er replacement\\.)(?=\\s*</li>)",
+   "put": "\\1 Seedlings with full fertiliser and SoilBoost EA were 17% taller and 9% thicker in girth than seedlings with full fertiliser alone.",
+   "expected": 1
+  },
+  {
+   "id": "trial-soilboost-ea-1kg-ms",
+   "locale": "ms",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea-1kg"
+   ],
+   "find": "(Pertumbuhan terbaik diperoleh daripada gabungan[^<]*?bukan pengganti baja\\.)(?=\\s*</li>)",
+   "put": "\\1 Anak benih dengan baja penuh dan SoilBoost EA adalah 17% lebih tinggi dan 9% lebih tebal daripada anak benih dengan baja penuh sahaja.",
+   "expected": 1
+  },
+  {
+   "id": "trial-soilboost-ea-1kg-id",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea-1kg"
+   ],
+   "find": "(Pertumbuhan (?:terkuat|terbaik) diperoleh dari kombinasi[^<]*?bukan pengganti pupuk\\.)(?=\\s*</li>)",
+   "put": "\\1 Bibit dengan pupuk lengkap dan SoilBoost EA 17% lebih tinggi dan lingkar batangnya 9% lebih besar daripada bibit dengan pupuk lengkap saja.",
+   "expected": 1
+  },
+  {
+   "id": "trial-soilboost-ea-1kg-es",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soilboost-ea-1kg"
+   ],
+   "find": "(El mayor crecimiento se obtuvo al combinar[^<]*?(?:sustituto|reemplazo) del fertilizante\\.)(?=\\s*</li>)",
+   "put": "\\1 Las plántulas con fertilización completa y SoilBoost EA fueron 17% más altas y tuvieron 9% más de perímetro que las de fertilización completa sola.",
+   "expected": 1
+  },
+  {
+   "id": "trial-soil-conditioner-soilboo-en",
+   "locale": "en",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soil-conditioner-soilboost-ea-500g"
+   ],
+   "find": "(The strongest growth came from[^<]*?not a fertili[sz]er replacement\\.)(?=\\s*</li>)",
+   "put": "\\1 Seedlings with full fertiliser and SoilBoost EA were 17% taller and 9% thicker in girth than seedlings with full fertiliser alone.",
+   "expected": 1
+  },
+  {
+   "id": "trial-soil-conditioner-soilboo-ms",
+   "locale": "ms",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soil-conditioner-soilboost-ea-500g"
+   ],
+   "find": "(Pertumbuhan terbaik diperoleh daripada gabungan[^<]*?bukan pengganti baja\\.)(?=\\s*</li>)",
+   "put": "\\1 Anak benih dengan baja penuh dan SoilBoost EA adalah 17% lebih tinggi dan 9% lebih tebal daripada anak benih dengan baja penuh sahaja.",
+   "expected": 1
+  },
+  {
+   "id": "trial-soil-conditioner-soilboo-id",
+   "locale": "id",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soil-conditioner-soilboost-ea-500g"
+   ],
+   "find": "(Pertumbuhan (?:terkuat|terbaik) diperoleh dari kombinasi[^<]*?bukan pengganti pupuk\\.)(?=\\s*</li>)",
+   "put": "\\1 Bibit dengan pupuk lengkap dan SoilBoost EA 17% lebih tinggi dan lingkar batangnya 9% lebih besar daripada bibit dengan pupuk lengkap saja.",
+   "expected": 1
+  },
+  {
+   "id": "trial-soil-conditioner-soilboo-es",
+   "locale": "es",
+   "types": [
+    "product"
+   ],
+   "handles": [
+    "soil-conditioner-soilboost-ea-500g"
+   ],
+   "find": "(El mayor crecimiento se obtuvo al combinar[^<]*?(?:sustituto|reemplazo) del fertilizante\\.)(?=\\s*</li>)",
+   "put": "\\1 Las plántulas con fertilización completa y SoilBoost EA fueron 17% más altas y tuvieron 9% más de perímetro que las de fertilización completa sola.",
+   "expected": 1
+  }
+ ]
+}
