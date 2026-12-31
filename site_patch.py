@@ -7,7 +7,7 @@ Reads each patches/*.json whose "active" is true:
    "rules": [{"id": "n1-en", "locale": "en", "find": "<regular expression>", "put": "<replacement>"}]}
 
 A rule's "locale" is a language code or "*". "types" (page, article, product, collection,
-metafield) and "handles" (a list of handles the rule is limited to) are optional. A rule with "note": true only reports and never changes text.
+metafield, policy) and "handles" (a list of handles the rule is limited to) are optional. A rule with "note": true only reports and never changes text.
 
 "refresh": [{"type": "page", "handle": "<handle>", "locale": "es"}] (optional "key", default body_html)
 registers that translation again, unchanged, against the current default-language text. It clears the
@@ -25,7 +25,9 @@ It signs in the same way as push_shopify.py. What the app's scopes do not cover 
 and left alone: pages need write_online_store_pages or write_content, articles write_content,
 products and collections write_products, other languages read_translations and
 write_translations. Titles, search titles and descriptions, and metafields in the default
-language are reported only, never written.
+language are reported only, never written. Policies (type "policy", handle = the number at the end
+of the policy's id): other languages only; the default-language policy text is reported, never
+written (1 Jan 2027).
 """
 import json, os, re, sys, glob, time
 from push_shopify import token, gql, ROOT
@@ -41,6 +43,7 @@ KINDS = {
     "COLLECTION": ("collection", "collections", "descriptionHtml", ("write_products",), "collectionUpdate",
                    "mutation($id: ID!, $v: String!) { collectionUpdate(input: {id: $id, descriptionHtml: $v}) { userErrors { field message } } }"),
     "METAFIELD": ("metafield", None, None, (), None, None),
+    "SHOP_POLICY": ("policy", None, None, (), None, None),
 }
 TR_GET = "query($id: ID!) { translatableResource(resourceId: $id) { translatableContent { key digest } } }"
 TR_SET = "mutation($id: ID!, $t: [TranslationInput!]!) { translationsRegister(resourceId: $id, translations: $t) { userErrors { field message } } }"
