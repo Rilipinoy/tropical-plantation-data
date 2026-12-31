@@ -1,0 +1,656 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es",
+  "fr",
+  "pt-BR",
+  "th",
+  "ar"
+ ],
+ "report_outdated": true,
+ "refresh": [
+  {
+   "type": "page",
+   "handle": "distributor-soilboost-indonesia",
+   "locale": "ms",
+   "key": "body_html"
+  },
+  {
+   "type": "page",
+   "handle": "distributor-soilboost-indonesia",
+   "locale": "es",
+   "key": "body_html"
+  }
+ ],
+ "status": "On Shaharil's word of 1 Jan 2027, 03:40 MYT (\"Yes perfect, go ahead\"): the phytosanitary certificate is tied to seed in the two sentences of the institutional intake page (en, ms, id, es) and in the documents sentence of nine country pages (en, ms, id, es; fr on two, pt-BR on one, ar on one). Refresh: the Malay and Spanish texts of distributor-soilboost-indonesia, left marked outdated by cs-061 (the default text changed only in the spelling of one Indonesian word). Record: claude/CS_v77_Go_Live_and_cs-062_2027-01-01.md.",
+ "rules": [
+  {
+   "id": "intake-consignment-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "institutional-buyer-intake"
+   ],
+   "find": "Chemiseed exports from Malaysia, so a phytosanitary certificate for your consignment is issued by the Department of Agriculture Malaysia \\(DOA\\) for export, on request\\.",
+   "put": "Chemiseed exports from Malaysia, so for a seed consignment a phytosanitary certificate is issued by the Department of Agriculture Malaysia (DOA) for export, on request.",
+   "expected": 1
+  },
+  {
+   "id": "intake-available-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "institutional-buyer-intake"
+   ],
+   "find": "A phytosanitary certificate issued by the Department of Agriculture Malaysia \\(DOA\\) for export is available on request\\.",
+   "put": "For seed, a phytosanitary certificate issued by the Department of Agriculture Malaysia (DOA) for export is available on request.",
+   "expected": 1
+  },
+  {
+   "id": "intake-consignment-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "institutional-buyer-intake"
+   ],
+   "find": "Chemiseed mengeksport dari Malaysia, oleh itu sijil fitosanitari bagi konsainan anda dikeluarkan oleh Jabatan Pertanian Malaysia \\(DOA\\) untuk eksport, atas permintaan\\.",
+   "put": "Chemiseed mengeksport dari Malaysia, oleh itu bagi konsainan benih, sijil fitosanitari dikeluarkan oleh Jabatan Pertanian Malaysia (DOA) untuk eksport, atas permintaan.",
+   "expected": 1
+  },
+  {
+   "id": "intake-available-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "institutional-buyer-intake"
+   ],
+   "find": "Sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia \\(DOA\\) untuk eksport tersedia atas permintaan\\.",
+   "put": "Untuk benih, sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia (DOA) untuk eksport tersedia atas permintaan.",
+   "expected": 1
+  },
+  {
+   "id": "intake-consignment-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "institutional-buyer-intake"
+   ],
+   "find": "Chemiseed mengekspor dari Malaysia, sehingga sertifikat fitosanitari untuk kiriman Anda diterbitkan oleh Departemen Pertanian Malaysia \\(DOA\\) untuk ekspor, atas permintaan\\.",
+   "put": "Chemiseed mengekspor dari Malaysia, sehingga untuk kiriman benih, sertifikat fitosanitari diterbitkan oleh Departemen Pertanian Malaysia (DOA) untuk ekspor, atas permintaan.",
+   "expected": 1
+  },
+  {
+   "id": "intake-available-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "institutional-buyer-intake"
+   ],
+   "find": "Sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia \\(DOA\\) untuk ekspor tersedia atas permintaan\\.",
+   "put": "Untuk benih, sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia (DOA) untuk ekspor tersedia atas permintaan.",
+   "expected": 1
+  },
+  {
+   "id": "intake-consignment-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "institutional-buyer-intake"
+   ],
+   "find": "Chemiseed exporta desde Malasia, por lo que el certificado fitosanitario de su envío lo emite el Departamento de Agricultura de Malasia \\(DOA\\) para exportación, bajo solicitud\\.",
+   "put": "Chemiseed exporta desde Malasia, por lo que, para un envío de semillas, el certificado fitosanitario lo emite el Departamento de Agricultura de Malasia (DOA) para exportación, bajo solicitud.",
+   "expected": 1
+  },
+  {
+   "id": "intake-available-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "institutional-buyer-intake"
+   ],
+   "find": "Bajo solicitud, está disponible un certificado fitosanitario emitido por el Departamento de Agricultura de Malasia \\(DOA\\) para exportación\\.",
+   "put": "Para las semillas, está disponible bajo solicitud un certificado fitosanitario emitido por el Departamento de Agricultura de Malasia (DOA) para exportación.",
+   "expected": 1
+  },
+  {
+   "id": "docs-africa-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-africa"
+   ],
+   "find": "A Certificate of Analysis \\(COA\\) and a phytosanitary certificate issued by the Department of Agriculture Malaysia \\(DOA\\) for export are available on request\\.",
+   "put": "For seed, a Certificate of Analysis (COA) and a phytosanitary certificate issued by the Department of Agriculture Malaysia (DOA) for export are available on request.",
+   "expected": 1
+  },
+  {
+   "id": "docs-africa-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-africa"
+   ],
+   "find": "(?<!Untuk benih, )Sijil Analisis \\(COA\\) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia \\(DOA\\) untuk eksport boleh didapati atas permintaan\\.",
+   "put": "Untuk benih, Sijil Analisis (COA) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia (DOA) untuk eksport boleh didapati atas permintaan.",
+   "expected": 1
+  },
+  {
+   "id": "docs-africa-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-africa"
+   ],
+   "find": "(?<!Untuk benih, )Sertifikat Analisis \\(COA\\) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia \\(DOA\\) untuk ekspor tersedia atas permintaan\\.",
+   "put": "Untuk benih, Sertifikat Analisis (COA) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia (DOA) untuk ekspor tersedia atas permintaan.",
+   "expected": 1
+  },
+  {
+   "id": "docs-africa-es-a",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-africa"
+   ],
+   "find": "El certificado de análisis \\(COA\\) y el certificado fitosanitario emitido para la exportación por el Departamento de Agricultura de Malasia \\(DOA\\) están disponibles bajo solicitud\\.",
+   "put": "Para las semillas, el certificado de análisis (COA) y el certificado fitosanitario emitido para la exportación por el Departamento de Agricultura de Malasia (DOA) están disponibles bajo solicitud.",
+   "expected": 1
+  },
+  {
+   "id": "docs-mena-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-mena"
+   ],
+   "find": "A Certificate of Analysis \\(COA\\) and a phytosanitary certificate issued by the Department of Agriculture Malaysia \\(DOA\\) for export are available on request\\.",
+   "put": "For seed, a Certificate of Analysis (COA) and a phytosanitary certificate issued by the Department of Agriculture Malaysia (DOA) for export are available on request.",
+   "expected": 1
+  },
+  {
+   "id": "docs-mena-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-mena"
+   ],
+   "find": "(?<!Untuk benih, )Sijil Analisis \\(COA\\) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia \\(DOA\\) untuk eksport boleh didapati atas permintaan\\.",
+   "put": "Untuk benih, Sijil Analisis (COA) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia (DOA) untuk eksport boleh didapati atas permintaan.",
+   "expected": 1
+  },
+  {
+   "id": "docs-mena-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-mena"
+   ],
+   "find": "(?<!Untuk benih, )Sertifikat Analisis \\(COA\\) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia \\(DOA\\) untuk ekspor tersedia atas permintaan\\.",
+   "put": "Untuk benih, Sertifikat Analisis (COA) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia (DOA) untuk ekspor tersedia atas permintaan.",
+   "expected": 1
+  },
+  {
+   "id": "docs-mena-es-a",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-mena"
+   ],
+   "find": "El certificado de análisis \\(COA\\) y el certificado fitosanitario emitido para la exportación por el Departamento de Agricultura de Malasia \\(DOA\\) están disponibles bajo solicitud\\.",
+   "put": "Para las semillas, el certificado de análisis (COA) y el certificado fitosanitario emitido para la exportación por el Departamento de Agricultura de Malasia (DOA) están disponibles bajo solicitud.",
+   "expected": 1
+  },
+  {
+   "id": "docs-mena-ar",
+   "locale": "ar",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-mena"
+   ],
+   "find": "وتتوفر عند الطلب شهادة تحليل \\(COA\\) وشهادة صحة نباتية للتصدير صادرة عن إدارة الزراعة الماليزية \\(Department of Agriculture Malaysia, DOA\\)\\.",
+   "put": "وتتوفر للبذور عند الطلب شهادة تحليل (COA) وشهادة صحة نباتية للتصدير صادرة عن إدارة الزراعة الماليزية (Department of Agriculture Malaysia, DOA).",
+   "expected": 1
+  },
+  {
+   "id": "docs-west-africa-oil-palm-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-west-africa-oil-palm"
+   ],
+   "find": "A Certificate of Analysis \\(COA\\) and a phytosanitary certificate issued by the Department of Agriculture Malaysia \\(DOA\\) for export are available on request\\.",
+   "put": "For seed, a Certificate of Analysis (COA) and a phytosanitary certificate issued by the Department of Agriculture Malaysia (DOA) for export are available on request.",
+   "expected": 2
+  },
+  {
+   "id": "docs-west-africa-oil-palm-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-west-africa-oil-palm"
+   ],
+   "find": "(?<!Untuk benih, )Sijil Analisis \\(COA\\) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia \\(DOA\\) untuk eksport boleh didapati atas permintaan\\.",
+   "put": "Untuk benih, Sijil Analisis (COA) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia (DOA) untuk eksport boleh didapati atas permintaan.",
+   "expected": 2
+  },
+  {
+   "id": "docs-west-africa-oil-palm-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-west-africa-oil-palm"
+   ],
+   "find": "(?<!Untuk benih, )Sertifikat Analisis \\(COA\\) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia \\(DOA\\) untuk ekspor tersedia atas permintaan\\.",
+   "put": "Untuk benih, Sertifikat Analisis (COA) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia (DOA) untuk ekspor tersedia atas permintaan.",
+   "expected": 2
+  },
+  {
+   "id": "docs-west-africa-oil-palm-es-b",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-west-africa-oil-palm"
+   ],
+   "find": "Hay disponibles a solicitud un certificado de análisis \\(COA\\) y un certificado fitosanitario de exportación emitido por el Departamento de Agricultura de Malasia \\(DOA\\)\\.",
+   "put": "Para las semillas, hay disponibles a solicitud un certificado de análisis (COA) y un certificado fitosanitario de exportación emitido por el Departamento de Agricultura de Malasia (DOA).",
+   "expected": 2
+  },
+  {
+   "id": "docs-west-africa-oil-palm-fr",
+   "locale": "fr",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-west-africa-oil-palm"
+   ],
+   "find": "Un certificat d.analyse \\(COA\\) et un certificat phytosanitaire délivré pour l.exportation par le Department of Agriculture Malaysia \\(DOA\\) sont disponibles sur demande\\.",
+   "put": "Pour les semences, un certificat d'analyse (COA) et un certificat phytosanitaire délivré pour l'exportation par le Department of Agriculture Malaysia (DOA) sont disponibles sur demande.",
+   "expected": 2
+  },
+  {
+   "id": "docs-cocoa-west-africa-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-cocoa-west-africa"
+   ],
+   "find": "A Certificate of Analysis \\(COA\\) and a phytosanitary certificate issued by the Department of Agriculture Malaysia \\(DOA\\) for export are available on request\\.",
+   "put": "For seed, a Certificate of Analysis (COA) and a phytosanitary certificate issued by the Department of Agriculture Malaysia (DOA) for export are available on request.",
+   "expected": 1
+  },
+  {
+   "id": "docs-cocoa-west-africa-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-cocoa-west-africa"
+   ],
+   "find": "(?<!Untuk benih, )Sijil Analisis \\(COA\\) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia \\(DOA\\) untuk eksport boleh didapati atas permintaan\\.",
+   "put": "Untuk benih, Sijil Analisis (COA) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia (DOA) untuk eksport boleh didapati atas permintaan.",
+   "expected": 1
+  },
+  {
+   "id": "docs-cocoa-west-africa-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-cocoa-west-africa"
+   ],
+   "find": "(?<!Untuk benih, )Sertifikat Analisis \\(COA\\) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia \\(DOA\\) untuk ekspor tersedia atas permintaan\\.",
+   "put": "Untuk benih, Sertifikat Analisis (COA) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia (DOA) untuk ekspor tersedia atas permintaan.",
+   "expected": 1
+  },
+  {
+   "id": "docs-cocoa-west-africa-es-c",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-cocoa-west-africa"
+   ],
+   "find": "Un certificado de análisis \\(COA\\) y un certificado fitosanitario de exportación emitido por el Departamento de Agricultura de Malasia \\(DOA\\) están disponibles previa solicitud\\.",
+   "put": "Para las semillas, un certificado de análisis (COA) y un certificado fitosanitario de exportación emitido por el Departamento de Agricultura de Malasia (DOA) están disponibles previa solicitud.",
+   "expected": 1
+  },
+  {
+   "id": "docs-cocoa-west-africa-fr",
+   "locale": "fr",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-cocoa-west-africa"
+   ],
+   "find": "Un certificat d.analyse \\(COA\\) et un certificat phytosanitaire délivré pour l.exportation par le Department of Agriculture Malaysia \\(DOA\\) sont disponibles sur demande\\.",
+   "put": "Pour les semences, un certificat d'analyse (COA) et un certificat phytosanitaire délivré pour l'exportation par le Department of Agriculture Malaysia (DOA) sont disponibles sur demande.",
+   "expected": 1
+  },
+  {
+   "id": "docs-nigeria-oil-palm-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-nigeria-oil-palm"
+   ],
+   "find": "A Certificate of Analysis \\(COA\\) and a phytosanitary certificate issued by the Department of Agriculture Malaysia \\(DOA\\) for export are available on request\\.",
+   "put": "For seed, a Certificate of Analysis (COA) and a phytosanitary certificate issued by the Department of Agriculture Malaysia (DOA) for export are available on request.",
+   "expected": 2
+  },
+  {
+   "id": "docs-nigeria-oil-palm-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-nigeria-oil-palm"
+   ],
+   "find": "(?<!Untuk benih, )Sijil Analisis \\(COA\\) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia \\(DOA\\) untuk eksport boleh didapati atas permintaan\\.",
+   "put": "Untuk benih, Sijil Analisis (COA) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia (DOA) untuk eksport boleh didapati atas permintaan.",
+   "expected": 2
+  },
+  {
+   "id": "docs-nigeria-oil-palm-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-nigeria-oil-palm"
+   ],
+   "find": "(?<!Untuk benih, )Sertifikat Analisis \\(COA\\) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia \\(DOA\\) untuk ekspor tersedia atas permintaan\\.",
+   "put": "Untuk benih, Sertifikat Analisis (COA) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia (DOA) untuk ekspor tersedia atas permintaan.",
+   "expected": 2
+  },
+  {
+   "id": "docs-nigeria-oil-palm-es-c",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-nigeria-oil-palm"
+   ],
+   "find": "Un certificado de análisis \\(COA\\) y un certificado fitosanitario de exportación emitido por el Departamento de Agricultura de Malasia \\(DOA\\) están disponibles previa solicitud\\.",
+   "put": "Para las semillas, un certificado de análisis (COA) y un certificado fitosanitario de exportación emitido por el Departamento de Agricultura de Malasia (DOA) están disponibles previa solicitud.",
+   "expected": 2
+  },
+  {
+   "id": "docs-latin-america-oil-palm-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-latin-america-oil-palm"
+   ],
+   "find": "A Certificate of Analysis \\(COA\\) and a phytosanitary certificate issued by the Department of Agriculture Malaysia \\(DOA\\) for export are available on request\\.",
+   "put": "For seed, a Certificate of Analysis (COA) and a phytosanitary certificate issued by the Department of Agriculture Malaysia (DOA) for export are available on request.",
+   "expected": 2
+  },
+  {
+   "id": "docs-latin-america-oil-palm-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-latin-america-oil-palm"
+   ],
+   "find": "(?<!Untuk benih, )Sijil Analisis \\(COA\\) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia \\(DOA\\) untuk eksport boleh didapati atas permintaan\\.",
+   "put": "Untuk benih, Sijil Analisis (COA) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia (DOA) untuk eksport boleh didapati atas permintaan.",
+   "expected": 2
+  },
+  {
+   "id": "docs-latin-america-oil-palm-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-latin-america-oil-palm"
+   ],
+   "find": "(?<!Untuk benih, )Sertifikat Analisis \\(COA\\) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia \\(DOA\\) untuk ekspor tersedia atas permintaan\\.",
+   "put": "Untuk benih, Sertifikat Analisis (COA) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia (DOA) untuk ekspor tersedia atas permintaan.",
+   "expected": 2
+  },
+  {
+   "id": "docs-latin-america-oil-palm-es-c",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-latin-america-oil-palm"
+   ],
+   "find": "Un certificado de análisis \\(COA\\) y un certificado fitosanitario de exportación emitido por el Departamento de Agricultura de Malasia \\(DOA\\) están disponibles previa solicitud\\.",
+   "put": "Para las semillas, un certificado de análisis (COA) y un certificado fitosanitario de exportación emitido por el Departamento de Agricultura de Malasia (DOA) están disponibles previa solicitud.",
+   "expected": 2
+  },
+  {
+   "id": "docs-colombia-oil-palm-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-colombia-oil-palm"
+   ],
+   "find": "A Certificate of Analysis \\(COA\\) and a phytosanitary certificate issued by the Department of Agriculture Malaysia \\(DOA\\) for export are available on request\\.",
+   "put": "For seed, a Certificate of Analysis (COA) and a phytosanitary certificate issued by the Department of Agriculture Malaysia (DOA) for export are available on request.",
+   "expected": 2
+  },
+  {
+   "id": "docs-colombia-oil-palm-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-colombia-oil-palm"
+   ],
+   "find": "(?<!Untuk benih, )Sijil Analisis \\(COA\\) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia \\(DOA\\) untuk eksport boleh didapati atas permintaan\\.",
+   "put": "Untuk benih, Sijil Analisis (COA) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia (DOA) untuk eksport boleh didapati atas permintaan.",
+   "expected": 2
+  },
+  {
+   "id": "docs-colombia-oil-palm-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-colombia-oil-palm"
+   ],
+   "find": "(?<!Untuk benih, )Sertifikat Analisis \\(COA\\) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia \\(DOA\\) untuk ekspor tersedia atas permintaan\\.",
+   "put": "Untuk benih, Sertifikat Analisis (COA) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia (DOA) untuk ekspor tersedia atas permintaan.",
+   "expected": 2
+  },
+  {
+   "id": "docs-colombia-oil-palm-es-c",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-colombia-oil-palm"
+   ],
+   "find": "Un certificado de análisis \\(COA\\) y un certificado fitosanitario de exportación emitido por el Departamento de Agricultura de Malasia \\(DOA\\) están disponibles previa solicitud\\.",
+   "put": "Para las semillas, un certificado de análisis (COA) y un certificado fitosanitario de exportación emitido por el Departamento de Agricultura de Malasia (DOA) están disponibles previa solicitud.",
+   "expected": 2
+  },
+  {
+   "id": "docs-central-america-oil-palm-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-central-america-oil-palm"
+   ],
+   "find": "A Certificate of Analysis \\(COA\\) and a phytosanitary certificate issued by the Department of Agriculture Malaysia \\(DOA\\) for export are available on request\\.",
+   "put": "For seed, a Certificate of Analysis (COA) and a phytosanitary certificate issued by the Department of Agriculture Malaysia (DOA) for export are available on request.",
+   "expected": 2
+  },
+  {
+   "id": "docs-central-america-oil-palm-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-central-america-oil-palm"
+   ],
+   "find": "(?<!Untuk benih, )Sijil Analisis \\(COA\\) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia \\(DOA\\) untuk eksport boleh didapati atas permintaan\\.",
+   "put": "Untuk benih, Sijil Analisis (COA) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia (DOA) untuk eksport boleh didapati atas permintaan.",
+   "expected": 2
+  },
+  {
+   "id": "docs-central-america-oil-palm-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-central-america-oil-palm"
+   ],
+   "find": "(?<!Untuk benih, )Sertifikat Analisis \\(COA\\) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia \\(DOA\\) untuk ekspor tersedia atas permintaan\\.",
+   "put": "Untuk benih, Sertifikat Analisis (COA) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia (DOA) untuk ekspor tersedia atas permintaan.",
+   "expected": 2
+  },
+  {
+   "id": "docs-central-america-oil-palm-es-c",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-central-america-oil-palm"
+   ],
+   "find": "Un certificado de análisis \\(COA\\) y un certificado fitosanitario de exportación emitido por el Departamento de Agricultura de Malasia \\(DOA\\) están disponibles previa solicitud\\.",
+   "put": "Para las semillas, un certificado de análisis (COA) y un certificado fitosanitario de exportación emitido por el Departamento de Agricultura de Malasia (DOA) están disponibles previa solicitud.",
+   "expected": 2
+  },
+  {
+   "id": "docs-green-manure-brazil-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-green-manure-brazil"
+   ],
+   "find": "A Certificate of Analysis \\(COA\\) and a phytosanitary certificate issued by the Department of Agriculture Malaysia \\(DOA\\) for export are available on request\\.",
+   "put": "For seed, a Certificate of Analysis (COA) and a phytosanitary certificate issued by the Department of Agriculture Malaysia (DOA) for export are available on request.",
+   "expected": 1
+  },
+  {
+   "id": "docs-green-manure-brazil-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-green-manure-brazil"
+   ],
+   "find": "(?<!Untuk benih, )Sijil Analisis \\(COA\\) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia \\(DOA\\) untuk eksport boleh didapati atas permintaan\\.",
+   "put": "Untuk benih, Sijil Analisis (COA) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia (DOA) untuk eksport boleh didapati atas permintaan.",
+   "expected": 1
+  },
+  {
+   "id": "docs-green-manure-brazil-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-green-manure-brazil"
+   ],
+   "find": "(?<!Untuk benih, )Sertifikat Analisis \\(COA\\) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia \\(DOA\\) untuk ekspor tersedia atas permintaan\\.",
+   "put": "Untuk benih, Sertifikat Analisis (COA) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia (DOA) untuk ekspor tersedia atas permintaan.",
+   "expected": 1
+  },
+  {
+   "id": "docs-green-manure-brazil-es-c",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-green-manure-brazil"
+   ],
+   "find": "Un certificado de análisis \\(COA\\) y un certificado fitosanitario de exportación emitido por el Departamento de Agricultura de Malasia \\(DOA\\) están disponibles previa solicitud\\.",
+   "put": "Para las semillas, un certificado de análisis (COA) y un certificado fitosanitario de exportación emitido por el Departamento de Agricultura de Malasia (DOA) están disponibles previa solicitud.",
+   "expected": 1
+  },
+  {
+   "id": "docs-green-manure-brazil-pt",
+   "locale": "pt-BR",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crops-green-manure-brazil"
+   ],
+   "find": "Um certificado de análise \\(COA\\) e um certificado fitossanitário emitido para exportação pelo Department of Agriculture Malaysia \\(DOA\\) estão disponíveis mediante solicitação\\.",
+   "put": "Para as sementes, um certificado de análise (COA) e um certificado fitossanitário emitido para exportação pelo Department of Agriculture Malaysia (DOA) estão disponíveis mediante solicitação.",
+   "expected": 1
+  }
+ ]
+}
