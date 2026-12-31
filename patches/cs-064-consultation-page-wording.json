@@ -1,0 +1,123 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es",
+  "fr",
+  "pt-BR",
+  "th",
+  "ar"
+ ],
+ "report_outdated": true,
+ "refresh": [],
+ "status": "On Shaharil's word of 1 Jan 2027, 06:02 MYT ('1. yes reword'): the consultation page no longer says 'free' in its heading and on its button (en, es, ms, id; eight places). Its search titles and descriptions were changed through the Shopify connection the same morning. DRY RUN: nothing is changed.",
+ "rules": [
+  {
+   "id": "heading-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "consultation-request"
+   ],
+   "find": "<h2>Book a free consultation</h2>",
+   "put": "<h2>Book a consultation</h2>",
+   "expected": 1
+  },
+  {
+   "id": "button-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "consultation-request"
+   ],
+   "find": "<button type=\"submit\">Request free consultation</button>",
+   "put": "<button type=\"submit\">Request consultation</button>",
+   "expected": 1
+  },
+  {
+   "id": "heading-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "consultation-request"
+   ],
+   "find": "<h2>Reserve una consulta gratuita</h2>",
+   "put": "<h2>Reserve una consulta</h2>",
+   "expected": 1
+  },
+  {
+   "id": "button-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "consultation-request"
+   ],
+   "find": "<button type=\"submit\">Solicitar consulta gratuita</button>",
+   "put": "<button type=\"submit\">Solicitar consulta</button>",
+   "expected": 1
+  },
+  {
+   "id": "heading-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "consultation-request"
+   ],
+   "find": "<h2>Tempah konsultasi percuma</h2>",
+   "put": "<h2>Tempah konsultasi</h2>",
+   "expected": 1
+  },
+  {
+   "id": "button-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "consultation-request"
+   ],
+   "find": "<button type=\"submit\">Minta konsultasi percuma</button>",
+   "put": "<button type=\"submit\">Minta konsultasi</button>",
+   "expected": 1
+  },
+  {
+   "id": "heading-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "consultation-request"
+   ],
+   "find": "<h2>Jadwalkan konsultasi gratis</h2>",
+   "put": "<h2>Jadwalkan konsultasi</h2>",
+   "expected": 1
+  },
+  {
+   "id": "button-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "consultation-request"
+   ],
+   "find": "<button type=\"submit\">Minta konsultasi gratis</button>",
+   "put": "<button type=\"submit\">Minta konsultasi</button>",
+   "expected": 1
+  }
+ ]
+}
