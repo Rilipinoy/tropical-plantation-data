@@ -1,0 +1,251 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "fil",
+  "es",
+  "id",
+  "ar",
+  "fr"
+ ],
+ "report_outdated": true,
+ "refresh": [],
+ "status": "On Shaharil's \"Yes to all\" of 31 Dec 2026, 22:12 MYT: the export page names Hyacinth Plus and the Kudzu RB Lure beside SoilBoost EA, in six languages (lead sentence, two new product cards, first point of the quotation list). Wording taken from the live product pages and the page's own lure sentence. Record: claude/Kudzu_Export_Page_Hyacinth_Plus_Wording_Proposal_2026-12-31.md.",
+ "rules": [
+  {
+   "id": "export-lead-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "below and the SoilBoost EA soil conditioner\\. Species, quantity and packing are confirmed on the quotation\\.",
+   "put": "below, the SoilBoost EA soil conditioner, the Hyacinth Plus organic soil amendment and the Kudzu RB Lure pheromone lure. Species or product, quantity and packing are confirmed on the quotation.",
+   "expected": 1
+  },
+  {
+   "id": "export-cards-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "(<h3>SoilBoost EA</h3>\\s*<p>[^<]*</p>\\s*<a href=\"(/(?:[a-z]{2,3}/)?)products/soilboost-ea\"[^>]*>[^<]*</a>\\s*</div>)(?!\\s*<div class=\"ks-card\">\\s*<h3>(?:<bdi dir=\"ltr\">)?Hyacinth Plus)",
+   "put": "\\1\n<div class=\"ks-card\">\n<h3>Hyacinth Plus</h3>\n<p>An organic soil amendment made from fully decomposed water hyacinth. It is applied to the soil; it is not a foliar spray. It is suited to both organic and conventional farming.</p>\n<a href=\"\\2products/hyacinth-plus\">View Hyacinth Plus</a>\n</div>\n<div class=\"ks-card\">\n<h3>Kudzu RB Lure</h3>\n<p>A pheromone lure for monitoring and mass trapping of rhinoceros beetle in coconut and oil palm. It hangs inside the Kudzu RB Trap.</p>\n<a href=\"\\2products/kudzu-rb-lure\">View Kudzu RB Lure</a>\n</div>",
+   "expected": 1
+  },
+  {
+   "id": "export-send-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "(<strong>What to send us:</strong>) species, quantity,",
+   "put": "\\1 species or product, quantity,",
+   "expected": 1
+  },
+  {
+   "id": "export-lead-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "sa ibaba at ang SoilBoost EA soil conditioner\\. Kinukumpirma sa quotation ang species, dami at pag-iimpake\\.",
+   "put": "sa ibaba, ang SoilBoost EA soil conditioner, ang Hyacinth Plus na organic na pampabuti ng lupa at ang Kudzu RB Lure na pheromone lure. Kinukumpirma sa quotation ang species o produkto, dami at pag-iimpake.",
+   "expected": 1
+  },
+  {
+   "id": "export-cards-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "(<h3>SoilBoost EA</h3>\\s*<p>[^<]*</p>\\s*<a href=\"(/(?:[a-z]{2,3}/)?)products/soilboost-ea\"[^>]*>[^<]*</a>\\s*</div>)(?!\\s*<div class=\"ks-card\">\\s*<h3>(?:<bdi dir=\"ltr\">)?Hyacinth Plus)",
+   "put": "\\1\n<div class=\"ks-card\">\n<h3>Hyacinth Plus</h3>\n<p>Organic na pampabuti ng lupa (soil amendment) na gawa sa ganap na nabulok na water hyacinth. Inilalagay ito sa lupa; hindi ito foliar spray. Angkop ito sa parehong organic at karaniwang pagsasaka.</p>\n<a href=\"\\2products/hyacinth-plus\">Tingnan ang Hyacinth Plus</a>\n</div>\n<div class=\"ks-card\">\n<h3>Kudzu RB Lure</h3>\n<p>Pheromone lure para sa monitoring at mass trapping ng uwang (rhinoceros beetle) sa niyog at oil palm. Isinasabit ito sa loob ng Kudzu RB Trap.</p>\n<a href=\"\\2products/kudzu-rb-lure\">Tingnan ang Kudzu RB Lure</a>\n</div>",
+   "expected": 1
+  },
+  {
+   "id": "export-send-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "(<strong>Ano ang ipapadala sa amin:</strong>) species, dami,",
+   "put": "\\1 species o produkto, dami,",
+   "expected": 1
+  },
+  {
+   "id": "export-lead-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "abajo y el acondicionador de suelo SoilBoost EA\\. La especie, la cantidad y el embalaje se confirman en la cotización\\.",
+   "put": "abajo, el acondicionador de suelo SoilBoost EA, la enmienda orgánica de suelo Hyacinth Plus y el señuelo de feromona Kudzu RB Lure. La especie o el producto, la cantidad y el embalaje se confirman en la cotización.",
+   "expected": 1
+  },
+  {
+   "id": "export-cards-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "(<h3>SoilBoost EA</h3>\\s*<p>[^<]*</p>\\s*<a href=\"(/(?:[a-z]{2,3}/)?)products/soilboost-ea\"[^>]*>[^<]*</a>\\s*</div>)(?!\\s*<div class=\"ks-card\">\\s*<h3>(?:<bdi dir=\"ltr\">)?Hyacinth Plus)",
+   "put": "\\1\n<div class=\"ks-card\">\n<h3>Hyacinth Plus</h3>\n<p>Enmienda orgánica de suelo elaborada con jacinto de agua totalmente descompuesto. Se aplica al suelo; no es un producto para aspersión foliar. Es apto tanto para la agricultura orgánica como para la convencional.</p>\n<a href=\"\\2products/hyacinth-plus\">Ver Hyacinth Plus</a>\n</div>\n<div class=\"ks-card\">\n<h3>Kudzu RB Lure</h3>\n<p>Señuelo de feromona para monitoreo y trampeo masivo del escarabajo rinoceronte en cocotero y palma de aceite. Se cuelga dentro de la Kudzu RB Trap.</p>\n<a href=\"\\2products/kudzu-rb-lure\">Ver Kudzu RB Lure</a>\n</div>",
+   "expected": 1
+  },
+  {
+   "id": "export-send-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "(<strong>Qué debe enviarnos:</strong>) especie, cantidad,",
+   "put": "\\1 especie o producto, cantidad,",
+   "expected": 1
+  },
+  {
+   "id": "export-lead-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "di bawah ini dan pembenah tanah SoilBoost EA\\. Spesies, jumlah, dan pengemasan dikonfirmasi dalam penawaran\\.",
+   "put": "di bawah ini, pembenah tanah SoilBoost EA, pembenah tanah organik Hyacinth Plus, dan umpan feromon Kudzu RB Lure. Spesies atau produk, jumlah, dan pengemasan dikonfirmasi dalam penawaran.",
+   "expected": 1
+  },
+  {
+   "id": "export-cards-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "(<h3>SoilBoost EA</h3>\\s*<p>[^<]*</p>\\s*<a href=\"(/(?:[a-z]{2,3}/)?)products/soilboost-ea\"[^>]*>[^<]*</a>\\s*</div>)(?!\\s*<div class=\"ks-card\">\\s*<h3>(?:<bdi dir=\"ltr\">)?Hyacinth Plus)",
+   "put": "\\1\n<div class=\"ks-card\">\n<h3>Hyacinth Plus</h3>\n<p>Bahan pembenah tanah organik yang dibuat dari eceng gondok yang telah terdekomposisi sempurna. Produk ini diaplikasikan ke tanah; produk ini bukan semprotan daun. Produk ini cocok untuk pertanian organik maupun konvensional.</p>\n<a href=\"\\2products/hyacinth-plus\">Lihat Hyacinth Plus</a>\n</div>\n<div class=\"ks-card\">\n<h3>Kudzu RB Lure</h3>\n<p>Umpan feromon untuk pemantauan dan penangkapan massal kumbang tanduk di kelapa dan kelapa sawit. Digantung di dalam Kudzu RB Trap.</p>\n<a href=\"\\2products/kudzu-rb-lure\">Lihat Kudzu RB Lure</a>\n</div>",
+   "expected": 1
+  },
+  {
+   "id": "export-send-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "(<strong>Yang perlu Anda kirimkan:</strong>) spesies, jumlah,",
+   "put": "\\1 spesies atau produk, jumlah,",
+   "expected": 1
+  },
+  {
+   "id": "export-lead-fr",
+   "locale": "fr",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "ci-dessous et l'amendement du sol SoilBoost EA\\. L'espèce, la quantité et le conditionnement sont confirmés sur le devis\\.",
+   "put": "ci-dessous, l'amendement du sol SoilBoost EA, l'amendement organique du sol Hyacinth Plus et le leurre à phéromone Kudzu RB Lure. L'espèce ou le produit, la quantité et le conditionnement sont confirmés sur le devis.",
+   "expected": 1
+  },
+  {
+   "id": "export-cards-fr",
+   "locale": "fr",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "(<h3>SoilBoost EA</h3>\\s*<p>[^<]*</p>\\s*<a href=\"(/(?:[a-z]{2,3}/)?)products/soilboost-ea\"[^>]*>[^<]*</a>\\s*</div>)(?!\\s*<div class=\"ks-card\">\\s*<h3>(?:<bdi dir=\"ltr\">)?Hyacinth Plus)",
+   "put": "\\1\n<div class=\"ks-card\">\n<h3>Hyacinth Plus</h3>\n<p>Un amendement organique du sol fabriqué à partir de jacinthe d'eau entièrement décomposée. Il s'applique au sol ; ce n'est pas une pulvérisation foliaire. Il convient à l'agriculture biologique comme à l'agriculture conventionnelle.</p>\n<a href=\"\\2products/hyacinth-plus\">Voir Hyacinth Plus</a>\n</div>\n<div class=\"ks-card\">\n<h3>Kudzu RB Lure</h3>\n<p>Un leurre à phéromone pour la surveillance et le piégeage de masse du scarabée rhinocéros dans les cocotiers et les palmiers à huile. À suspendre dans le piège Kudzu RB Trap.</p>\n<a href=\"\\2products/kudzu-rb-lure\" hreflang=\"en\">Voir Kudzu RB Lure</a> (en anglais)\n</div>",
+   "expected": 1
+  },
+  {
+   "id": "export-send-fr",
+   "locale": "fr",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "(<strong>Ce qu.il faut nous envoyer[^<]{0,3}</strong> l.espèce), la quantité,",
+   "put": "\\1 ou le produit, la quantité,",
+   "expected": 1
+  },
+  {
+   "id": "export-lead-ar",
+   "locale": "ar",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "أدناه ومحسّن التربة SoilBoost EA \\(سويل بوست\\)\\. يُؤكَّد النوع والكمية والتعبئة في عرض السعر\\.",
+   "put": "أدناه، ومحسّن التربة SoilBoost EA (سويل بوست)، ومحسّن التربة العضوي Hyacinth Plus (هاياسينث بلس)، والجاذب الفرموني Kudzu RB Lure. يُؤكَّد النوع أو المنتج والكمية والتعبئة في عرض السعر.",
+   "expected": 1
+  },
+  {
+   "id": "export-cards-ar",
+   "locale": "ar",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "(<h3><bdi dir=\"ltr\">SoilBoost EA</bdi></h3>\\s*<p>[^<]*</p>\\s*<a href=\"(/(?:[a-z]{2,3}/)?)products/soilboost-ea\"[^>]*>[^<]*</a>\\s*</div>)(?!\\s*<div class=\"ks-card\">\\s*<h3>(?:<bdi dir=\"ltr\">)?Hyacinth Plus)",
+   "put": "\\1\n<div class=\"ks-card\">\n<h3><bdi dir=\"ltr\">Hyacinth Plus</bdi></h3>\n<p>محسّن تربة عضوي مصنوع من ورد النيل المتحلل تماماً. يُضاف إلى التربة، وليس رشاً ورقياً. يناسب الزراعة العضوية والتقليدية.</p>\n<a href=\"\\2products/hyacinth-plus\">اطّلعوا على Hyacinth Plus</a>\n</div>\n<div class=\"ks-card\">\n<h3><bdi dir=\"ltr\">Kudzu RB Lure</bdi></h3>\n<p>جاذب فرموني للرصد والاصطياد الجماعي لخنفساء وحيد القرن في جوز الهند ونخيل الزيت. يُعلَّق داخل مصيدة Kudzu RB Trap.</p>\n<a href=\"\\2products/kudzu-rb-lure\" hreflang=\"en\">اطّلعوا على Kudzu RB Lure</a> (بالإنجليزية)\n</div>",
+   "expected": 1
+  },
+  {
+   "id": "export-send-ar",
+   "locale": "ar",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "(<strong>ما ترسلونه إلينا:</strong>) النوع، والكمية،",
+   "put": "\\1 النوع أو المنتج، والكمية،",
+   "expected": 1
+  }
+ ]
+}
