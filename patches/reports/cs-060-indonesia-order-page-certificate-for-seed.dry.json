@@ -1,0 +1,236 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "outdated": [],
+ "patch": "cs-060-indonesia-order-page-certificate-for-seed",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "how-to-order-from-indonesia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "arranges export phytosanitary certification, and coordinates"
+   ],
+   "n": 1,
+   "near": "ve, with your crop, planted area, and product. She prepares a quotation in USD, arranges export phytosanitary certification, and coordinates freight to your nearest Indonesian port. The whole process is supported in Baha",
+   "note": false,
+   "rule": "order-id-intro-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-order-from-indonesia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<strong>Documentation:</strong> phytosanitary certificate issued by"
+   ],
+   "n": 1,
+   "near": "> prepared in USD, based on species, quantity, and destination port</li>\n  <li>\n<strong>Documentation:</strong> phytosanitary certificate issued by the Department of Agriculture Malaysia (DOA) for export, on request</li>\n  <li>",
+   "note": false,
+   "rule": "order-id-glance-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-order-from-indonesia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Chemiseed arranges the export phytosanitary certificate from the Department of Agriculture"
+   ],
+   "n": 1,
+   "near": ".</li>\n  <li>\n<strong>Confirm and prepare documents.</strong> Once you confirm, Chemiseed arranges the export phytosanitary certificate from the Department of Agriculture Malaysia and the supporting commercial documents.</li>\n  <li>\n<strong>Shipment and delivery.</strong> Goods are dispatched by sea",
+   "note": false,
+   "rule": "order-id-step-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-order-from-indonesia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "menguruskan pensijilan fitosanitari eksport, dan menyelaraskan"
+   ],
+   "n": 1,
+   "near": "eluasan yang ditanam dan produk anda. Beliau menyediakan sebut harga dalam USD, menguruskan pensijilan fitosanitari eksport, dan menyelaraskan penghantaran ke pelabuhan Indonesia yang terdekat dengan anda. Keseluruhan pros",
+   "note": false,
+   "rule": "order-id-intro-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-order-from-indonesia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<strong>Dokumentasi:</strong> sijil fitosanitari yang dikeluarkan oleh"
+   ],
+   "n": 1,
+   "near": "an dalam USD, berdasarkan spesies, kuantiti dan pelabuhan destinasi</li>\n  <li>\n<strong>Dokumentasi:</strong> sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia (DOA) untuk eksport, atas permintaan</li>\n  <li>\n<st",
+   "note": false,
+   "rule": "order-id-glance-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-order-from-indonesia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Chemiseed menguruskan sijil fitosanitari eksport daripada Jabatan Pertanian Malaysia serta"
+   ],
+   "n": 1,
+   "near": "\n  <li>\n<strong>Sahkan dan sediakan dokumen.</strong> Setelah anda mengesahkan, Chemiseed menguruskan sijil fitosanitari eksport daripada Jabatan Pertanian Malaysia serta dokumen komersial sokongan.</li>\n  <li>\n<strong>Penghantaran dan serahan.</strong> Barangan dihantar melalu",
+   "note": false,
+   "rule": "order-id-step-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-order-from-indonesia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "mengurus sertifikasi fitosanitari ekspor, dan mengoordinasikan"
+   ],
+   "n": 1,
+   "near": " tanaman, luas areal tanam, dan produk Anda. Ia menyiapkan penawaran dalam USD, mengurus sertifikasi fitosanitari ekspor, dan mengoordinasikan pengiriman ke pelabuhan Indonesia terdekat. Seluruh proses didukung dalam Bahas",
+   "note": false,
+   "rule": "order-id-intro-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-order-from-indonesia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<strong>Dokumentasi:</strong> sertifikat fitosanitari yang diterbitkan oleh"
+   ],
+   "n": 1,
+   "near": "iapkan dalam USD, berdasarkan spesies, jumlah, dan pelabuhan tujuan</li>\n  <li>\n<strong>Dokumentasi:</strong> sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia (DOA) untuk ekspor, atas permintaan</li>\n  <li>\n<",
+   "note": false,
+   "rule": "order-id-glance-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-order-from-indonesia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Chemiseed mengurus sertifikat fitosanitari ekspor dari Departemen Pertanian Malaysia serta"
+   ],
+   "n": 1,
+   "near": "i>\n<strong>Konfirmasi dan siapkan dokumen.</strong> Setelah Anda mengonfirmasi, Chemiseed mengurus sertifikat fitosanitari ekspor dari Departemen Pertanian Malaysia serta dokumen komersial pendukung.</li>\n  <li>\n<strong>Pengiriman dan penyerahan.</strong> Barang dikirim melalui ",
+   "note": false,
+   "rule": "order-id-step-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-order-from-indonesia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "gestiona la certificación fitosanitaria de exportación y coordina"
+   ],
+   "n": 1,
+   "near": "ivo, la superficie a sembrar y el producto. Ella prepara una cotización en USD, gestiona la certificación fitosanitaria de exportación y coordina el flete hasta el puerto indonesio más cercano a usted. Todo el proceso cuenta ",
+   "note": false,
+   "rule": "order-id-intro-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-order-from-indonesia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<strong>Documentación:</strong> certificado fitosanitario de exportación emitido por"
+   ],
+   "n": 1,
+   "near": "repara en USD, según la especie, la cantidad y el puerto de destino</li>\n  <li>\n<strong>Documentación:</strong> certificado fitosanitario de exportación emitido por el Departamento de Agricultura de Malasia (DOA), a solicitud</li>\n  <li>\n<stron",
+   "note": false,
+   "rule": "order-id-glance-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "how-to-order-from-indonesia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Chemiseed tramita el certificado fitosanitario de exportación ante el Departamento de Agri"
+   ],
+   "n": 1,
+   "near": "<strong>Confirme y prepare los documentos.</strong> Una vez que usted confirma, Chemiseed tramita el certificado fitosanitario de exportación ante el Departamento de Agricultura de Malasia y los documentos comerciales de respaldo.</li>\n  <li>\n<strong>Envío y entrega.</strong> La mercancía se despacha por flet",
+   "note": false,
+   "rule": "order-id-step-es",
+   "type": "page"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "order-id-glance-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "order-id-glance-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "order-id-glance-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "order-id-glance-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "order-id-intro-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "order-id-intro-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "order-id-intro-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "order-id-intro-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "order-id-step-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "order-id-step-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "order-id-step-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "order-id-step-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
