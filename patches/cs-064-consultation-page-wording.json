@@ -1,6 +1,6 @@
 {
  "store": "chemiseed",
- "active": true,
+ "active": false,
  "apply": true,
  "languages": [
   "ms",
@@ -13,7 +13,7 @@
  ],
  "report_outdated": true,
  "refresh": [],
- "status": "On Shaharil's word of 1 Jan 2027, 06:02 MYT ('1. yes reword'): the consultation page no longer says 'free' in its heading and on its button (en, es, ms, id; eight places). Its search titles and descriptions were changed through the Shopify connection the same morning. APPLY: the dry run was exact (8 of 8 rows, one place each, errors none, check empty; report 608e7c2).",
+ "status": "On Shaharil's word of 1 Jan 2027, 06:02 MYT ('1. yes reword'): the consultation page no longer says 'free' in its heading and on its button (en, es, ms, id; eight places). Its search titles and descriptions were changed through the Shopify connection the same morning. APPLIED 1 Jan 2027 06:10 MYT (4 records saved, errors none, nothing left; report c6d5bc7) and switched off. The dry run was exact (8 of 8 rows, one place each, errors none, check empty; report 608e7c2).",
  "rules": [
   {
    "id": "heading-en",
