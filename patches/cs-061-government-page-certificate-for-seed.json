@@ -1,0 +1,93 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es"
+ ],
+ "report_outdated": true,
+ "refresh": [],
+ "status": "On Shaharil's word of 31 Dec 2026, 23:37 MYT (\"Go ahead to this others\"): the one sentence of the government supply page for Indonesia ties the phytosanitary certificate to seed (en, ms, id, es); on the SoilBoost distributor page for Indonesia 'sertifikat fitosanitasi' becomes 'sertifikat fitosanitari' (default text and Indonesian translation, 2 places each). Record: claude/Chemiseed_Certificate_Wording_All_Pages_Read_and_cs-061_2026-12-31.md.",
+ "rules": [
+  {
+   "id": "gov-cert-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "government-cover-crop-supply-indonesia"
+   ],
+   "find": "exporting to Indonesia with a phytosanitary certificate issued by the Department of Agriculture Malaysia \\(DOA\\) for export, on request, and a dedicated Indonesia representative for local support\\.",
+   "put": "exporting to Indonesia with a dedicated Indonesia representative for local support and, for seed, a phytosanitary certificate issued by the Department of Agriculture Malaysia (DOA) for export, on request.",
+   "expected": 1
+  },
+  {
+   "id": "gov-cert-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "government-cover-crop-supply-indonesia"
+   ],
+   "find": "mengeksport ke Indonesia dengan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia \\(DOA\\) untuk eksport, atas permintaan, serta wakil khusus di Indonesia untuk sokongan setempat\\.",
+   "put": "mengeksport ke Indonesia dengan wakil khusus di Indonesia untuk sokongan setempat dan, untuk benih, sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia (DOA) untuk eksport, atas permintaan.",
+   "expected": 1
+  },
+  {
+   "id": "gov-cert-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "government-cover-crop-supply-indonesia"
+   ],
+   "find": "mengekspor ke Indonesia dengan sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia \\(DOA\\) untuk ekspor, atas permintaan, serta memiliki perwakilan khusus di Indonesia untuk dukungan lokal\\.",
+   "put": "mengekspor ke Indonesia dengan perwakilan khusus di Indonesia untuk dukungan lokal dan, untuk benih, sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia (DOA) untuk ekspor, atas permintaan.",
+   "expected": 1
+  },
+  {
+   "id": "gov-cert-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "government-cover-crop-supply-indonesia"
+   ],
+   "find": "que exporta a Indonesia con un certificado fitosanitario de exportación emitido por el Departamento de Agricultura de Malasia \\(DOA\\), a solicitud, y con una representante dedicada en Indonesia para el apoyo local\\.",
+   "put": "que exporta a Indonesia con una representante dedicada en Indonesia para el apoyo local y, para las semillas, con un certificado fitosanitario de exportación emitido por el Departamento de Agricultura de Malasia (DOA), a solicitud.",
+   "expected": 1
+  },
+  {
+   "id": "dist-spelling-default",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ],
+   "find": "sertifikat fitosanitasi",
+   "put": "sertifikat fitosanitari",
+   "expected": 2
+  },
+  {
+   "id": "dist-spelling-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "distributor-soilboost-indonesia"
+   ],
+   "find": "sertifikat fitosanitasi",
+   "put": "sertifikat fitosanitari",
+   "expected": 2
+  }
+ ]
+}
