@@ -1,0 +1,930 @@
+{
+ "check": [],
+ "errors": [],
+ "left_after": [],
+ "mode": "applied",
+ "outdated": [
+  {
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "ms",
+   "type": "page"
+  },
+  {
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "es",
+   "type": "page"
+  }
+ ],
+ "patch": "cs-062-certificate-for-seed-intake-and-country-pages",
+ "rows": [
+  {
+   "action": "refresh",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [],
+   "n": 1,
+   "near": "",
+   "note": false,
+   "rule": "refresh",
+   "type": "page"
+  },
+  {
+   "action": "refresh",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [],
+   "n": 1,
+   "near": "",
+   "note": false,
+   "rule": "refresh",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "A Certificate of Analysis (COA) and a phytosanitary certificate issued by the Department o"
+   ],
+   "n": 2,
+   "near": "/strong> Seed lots are germination- and purity-tested to ISTA and AOSA methods. A Certificate of Analysis (COA) and a phytosanitary certificate issued by the Department of Agriculture Malaysia (DOA) for export are available on request.</li>\n<li>\n<strong>Import rules.</strong> The importer is responsible for the im",
+   "note": false,
+   "rule": "docs-west-africa-oil-palm-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Sijil Analisis (COA) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malays"
+   ],
+   "n": 2,
+   "near": "trong> Lot benih diuji percambahan dan ketulenan mengikut kaedah ISTA dan AOSA. Sijil Analisis (COA) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia (DOA) untuk eksport boleh didapati atas permintaan.</li><li><strong>Peraturan import.</strong> Pengimport bertanggungjawab mendapat",
+   "note": false,
+   "rule": "docs-west-africa-oil-palm-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Sertifikat Analisis (COA) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Per"
+   ],
+   "n": 2,
+   "near": "ng> Lot benih diuji daya kecambah dan kemurniannya dengan metode ISTA dan AOSA. Sertifikat Analisis (COA) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia (DOA) untuk ekspor tersedia atas permintaan.</li><li><strong>Aturan impor.</strong> Importir bertanggung jawab atas izin imp",
+   "note": false,
+   "rule": "docs-west-africa-oil-palm-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Hay disponibles a solicitud un certificado de análisis (COA) y un certificado fitosanitari"
+   ],
+   "n": 2,
+   "near": "s de semilla se analizan en germinación y pureza según los métodos ISTA y AOSA. Hay disponibles a solicitud un certificado de análisis (COA) y un certificado fitosanitario de exportación emitido por el Departamento de Agricultura de Malasia (DOA).</li>\n<li>\n<strong>Normas de importación.</strong> El importador es responsable ",
+   "note": false,
+   "rule": "docs-west-africa-oil-palm-es-b",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-west-africa-oil-palm",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "Un certificat d'analyse (COA) et un certificat phytosanitaire délivré pour l'exportation p"
+   ],
+   "n": 2,
+   "near": "s sont testés pour la germination et la pureté selon les méthodes ISTA et AOSA. Un certificat d'analyse (COA) et un certificat phytosanitaire délivré pour l'exportation par le Department of Agriculture Malaysia (DOA) sont disponibles sur demande.</li>\n<li>\n<strong>Règles d'importation.</strong> L'importateur est responsable ",
+   "note": false,
+   "rule": "docs-west-africa-oil-palm-fr",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-cocoa-west-africa",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "A Certificate of Analysis (COA) and a phytosanitary certificate issued by the Department o"
+   ],
+   "n": 1,
+   "near": "/strong> Seed lots are germination- and purity-tested to ISTA and AOSA methods. A Certificate of Analysis (COA) and a phytosanitary certificate issued by the Department of Agriculture Malaysia (DOA) for export are available on request.</li>\n<li>\n<strong>Import rules.</strong> The importer is responsible for the im",
+   "note": false,
+   "rule": "docs-cocoa-west-africa-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-cocoa-west-africa",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Sijil Analisis (COA) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malays"
+   ],
+   "n": 1,
+   "near": "trong> Lot benih diuji percambahan dan ketulenan mengikut kaedah ISTA dan AOSA. Sijil Analisis (COA) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia (DOA) untuk eksport boleh didapati atas permintaan.</li><li><strong>Peraturan import.</strong> Pengimport bertanggungjawab mendapat",
+   "note": false,
+   "rule": "docs-cocoa-west-africa-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-cocoa-west-africa",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Sertifikat Analisis (COA) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Per"
+   ],
+   "n": 1,
+   "near": "ng> Lot benih diuji daya kecambah dan kemurniannya dengan metode ISTA dan AOSA. Sertifikat Analisis (COA) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia (DOA) untuk ekspor tersedia atas permintaan.</li><li><strong>Aturan impor.</strong> Importir bertanggung jawab atas izin imp",
+   "note": false,
+   "rule": "docs-cocoa-west-africa-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-cocoa-west-africa",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Un certificado de análisis (COA) y un certificado fitosanitario de exportación emitido por"
+   ],
+   "n": 1,
+   "near": "e semilla son analizados en germinación y pureza según los métodos ISTA y AOSA. Un certificado de análisis (COA) y un certificado fitosanitario de exportación emitido por el Departamento de Agricultura de Malasia (DOA) están disponibles previa solicitud.</li>\n<li>\n<strong>Normas de importación.</strong> El importador es responsable ",
+   "note": false,
+   "rule": "docs-cocoa-west-africa-es-c",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-cocoa-west-africa",
+   "key": "body_html",
+   "locale": "fr",
+   "matched": [
+    "Un certificat d'analyse (COA) et un certificat phytosanitaire délivré pour l'exportation p"
+   ],
+   "n": 1,
+   "near": "s sont testés pour la germination et la pureté selon les méthodes ISTA et AOSA. Un certificat d'analyse (COA) et un certificat phytosanitaire délivré pour l'exportation par le Department of Agriculture Malaysia (DOA) sont disponibles sur demande.</li>\n<li>\n<strong>Règles d'importation.</strong> L'importateur est responsable ",
+   "note": false,
+   "rule": "docs-cocoa-west-africa-fr",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-nigeria-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "A Certificate of Analysis (COA) and a phytosanitary certificate issued by the Department o"
+   ],
+   "n": 2,
+   "near": "/strong> Seed lots are germination- and purity-tested to ISTA and AOSA methods. A Certificate of Analysis (COA) and a phytosanitary certificate issued by the Department of Agriculture Malaysia (DOA) for export are available on request.</li>\n<li>\n<strong>Import rules.</strong> The importer is responsible for the im",
+   "note": false,
+   "rule": "docs-nigeria-oil-palm-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-nigeria-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Sijil Analisis (COA) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malays"
+   ],
+   "n": 2,
+   "near": "trong> Lot benih diuji percambahan dan ketulenan mengikut kaedah ISTA dan AOSA. Sijil Analisis (COA) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia (DOA) untuk eksport boleh didapati atas permintaan.</li><li><strong>Peraturan import.</strong> Pengimport bertanggungjawab mendapat",
+   "note": false,
+   "rule": "docs-nigeria-oil-palm-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-nigeria-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Sertifikat Analisis (COA) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Per"
+   ],
+   "n": 2,
+   "near": "ng> Lot benih diuji daya kecambah dan kemurniannya dengan metode ISTA dan AOSA. Sertifikat Analisis (COA) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia (DOA) untuk ekspor tersedia atas permintaan.</li><li><strong>Aturan impor.</strong> Importir bertanggung jawab atas izin imp",
+   "note": false,
+   "rule": "docs-nigeria-oil-palm-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-nigeria-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Un certificado de análisis (COA) y un certificado fitosanitario de exportación emitido por"
+   ],
+   "n": 2,
+   "near": "e semilla son analizados en germinación y pureza según los métodos ISTA y AOSA. Un certificado de análisis (COA) y un certificado fitosanitario de exportación emitido por el Departamento de Agricultura de Malasia (DOA) están disponibles previa solicitud.</li>\n<li>\n<strong>Normas de importación.</strong> El importador es responsable ",
+   "note": false,
+   "rule": "docs-nigeria-oil-palm-es-c",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "A Certificate of Analysis (COA) and a phytosanitary certificate issued by the Department o"
+   ],
+   "n": 2,
+   "near": "/strong> Seed lots are germination- and purity-tested to ISTA and AOSA methods. A Certificate of Analysis (COA) and a phytosanitary certificate issued by the Department of Agriculture Malaysia (DOA) for export are available on request.</li>\n<li>\n<strong>Import rules.</strong> The importer is responsible for the im",
+   "note": false,
+   "rule": "docs-latin-america-oil-palm-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Sijil Analisis (COA) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malays"
+   ],
+   "n": 2,
+   "near": "trong> Lot benih diuji percambahan dan ketulenan mengikut kaedah ISTA dan AOSA. Sijil Analisis (COA) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia (DOA) untuk eksport boleh didapati atas permintaan.</li><li><strong>Peraturan import.</strong> Pengimport bertanggungjawab mendapat",
+   "note": false,
+   "rule": "docs-latin-america-oil-palm-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Sertifikat Analisis (COA) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Per"
+   ],
+   "n": 2,
+   "near": "ng> Lot benih diuji daya kecambah dan kemurniannya dengan metode ISTA dan AOSA. Sertifikat Analisis (COA) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia (DOA) untuk ekspor tersedia atas permintaan.</li><li><strong>Aturan impor.</strong> Importir bertanggung jawab atas izin imp",
+   "note": false,
+   "rule": "docs-latin-america-oil-palm-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-latin-america-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Un certificado de análisis (COA) y un certificado fitosanitario de exportación emitido por"
+   ],
+   "n": 2,
+   "near": "e semilla son analizados en germinación y pureza según los métodos ISTA y AOSA. Un certificado de análisis (COA) y un certificado fitosanitario de exportación emitido por el Departamento de Agricultura de Malasia (DOA) están disponibles previa solicitud.</li>\n<li>\n<strong>Normas de importación.</strong> El importador es responsable ",
+   "note": false,
+   "rule": "docs-latin-america-oil-palm-es-c",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "A Certificate of Analysis (COA) and a phytosanitary certificate issued by the Department o"
+   ],
+   "n": 2,
+   "near": "/strong> Seed lots are germination- and purity-tested to ISTA and AOSA methods. A Certificate of Analysis (COA) and a phytosanitary certificate issued by the Department of Agriculture Malaysia (DOA) for export are available on request.</li>\n<li>\n<strong>Import rules.</strong> The importer is responsible for the im",
+   "note": false,
+   "rule": "docs-colombia-oil-palm-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Sijil Analisis (COA) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malays"
+   ],
+   "n": 2,
+   "near": "trong> Lot benih diuji percambahan dan ketulenan mengikut kaedah ISTA dan AOSA. Sijil Analisis (COA) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia (DOA) untuk eksport boleh didapati atas permintaan.</li><li><strong>Peraturan import.</strong> Pengimport bertanggungjawab mendapat",
+   "note": false,
+   "rule": "docs-colombia-oil-palm-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Sertifikat Analisis (COA) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Per"
+   ],
+   "n": 2,
+   "near": "ng> Lot benih diuji daya kecambah dan kemurniannya dengan metode ISTA dan AOSA. Sertifikat Analisis (COA) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia (DOA) untuk ekspor tersedia atas permintaan.</li><li><strong>Aturan impor.</strong> Importir bertanggung jawab atas izin imp",
+   "note": false,
+   "rule": "docs-colombia-oil-palm-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-colombia-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Un certificado de análisis (COA) y un certificado fitosanitario de exportación emitido por"
+   ],
+   "n": 2,
+   "near": "e semilla son analizados en germinación y pureza según los métodos ISTA y AOSA. Un certificado de análisis (COA) y un certificado fitosanitario de exportación emitido por el Departamento de Agricultura de Malasia (DOA) están disponibles previa solicitud.</li>\n<li>\n<strong>Normas de importación.</strong> El importador es responsable ",
+   "note": false,
+   "rule": "docs-colombia-oil-palm-es-c",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-central-america-oil-palm",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "A Certificate of Analysis (COA) and a phytosanitary certificate issued by the Department o"
+   ],
+   "n": 2,
+   "near": "/strong> Seed lots are germination- and purity-tested to ISTA and AOSA methods. A Certificate of Analysis (COA) and a phytosanitary certificate issued by the Department of Agriculture Malaysia (DOA) for export are available on request.</li>\n<li>\n<strong>Import rules.</strong> The importer is responsible for the im",
+   "note": false,
+   "rule": "docs-central-america-oil-palm-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-central-america-oil-palm",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Sijil Analisis (COA) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malays"
+   ],
+   "n": 2,
+   "near": "trong> Lot benih diuji percambahan dan ketulenan mengikut kaedah ISTA dan AOSA. Sijil Analisis (COA) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia (DOA) untuk eksport boleh didapati atas permintaan.</li><li><strong>Peraturan import.</strong> Pengimport bertanggungjawab mendapat",
+   "note": false,
+   "rule": "docs-central-america-oil-palm-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-central-america-oil-palm",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Sertifikat Analisis (COA) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Per"
+   ],
+   "n": 2,
+   "near": "ng> Lot benih diuji daya kecambah dan kemurniannya dengan metode ISTA dan AOSA. Sertifikat Analisis (COA) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia (DOA) untuk ekspor tersedia atas permintaan.</li><li><strong>Aturan impor.</strong> Importir bertanggung jawab atas izin imp",
+   "note": false,
+   "rule": "docs-central-america-oil-palm-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-central-america-oil-palm",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Un certificado de análisis (COA) y un certificado fitosanitario de exportación emitido por"
+   ],
+   "n": 2,
+   "near": "e semilla son analizados en germinación y pureza según los métodos ISTA y AOSA. Un certificado de análisis (COA) y un certificado fitosanitario de exportación emitido por el Departamento de Agricultura de Malasia (DOA) están disponibles previa solicitud.</li>\n<li>\n<strong>Normas de importación.</strong> El importador es responsable ",
+   "note": false,
+   "rule": "docs-central-america-oil-palm-es-c",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "A Certificate of Analysis (COA) and a phytosanitary certificate issued by the Department o"
+   ],
+   "n": 1,
+   "near": "/strong> Seed lots are germination- and purity-tested to ISTA and AOSA methods. A Certificate of Analysis (COA) and a phytosanitary certificate issued by the Department of Agriculture Malaysia (DOA) for export are available on request.</li>\n<li>\n<strong>Import rules.</strong> The importer is responsible for the im",
+   "note": false,
+   "rule": "docs-green-manure-brazil-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Sijil Analisis (COA) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malays"
+   ],
+   "n": 1,
+   "near": "trong> Lot benih diuji percambahan dan ketulenan mengikut kaedah ISTA dan AOSA. Sijil Analisis (COA) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia (DOA) untuk eksport boleh didapati atas permintaan.</li><li><strong>Peraturan import.</strong> Pengimport bertanggungjawab mendapat",
+   "note": false,
+   "rule": "docs-green-manure-brazil-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Sertifikat Analisis (COA) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Per"
+   ],
+   "n": 1,
+   "near": "ng> Lot benih diuji daya kecambah dan kemurniannya dengan metode ISTA dan AOSA. Sertifikat Analisis (COA) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia (DOA) untuk ekspor tersedia atas permintaan.</li><li><strong>Aturan impor.</strong> Importir bertanggung jawab atas izin imp",
+   "note": false,
+   "rule": "docs-green-manure-brazil-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Un certificado de análisis (COA) y un certificado fitosanitario de exportación emitido por"
+   ],
+   "n": 1,
+   "near": "e semilla son analizados en germinación y pureza según los métodos ISTA y AOSA. Un certificado de análisis (COA) y un certificado fitosanitario de exportación emitido por el Departamento de Agricultura de Malasia (DOA) están disponibles previa solicitud.</li>\n<li>\n<strong>Normas de importación.</strong> El importador es responsable ",
+   "note": false,
+   "rule": "docs-green-manure-brazil-es-c",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-green-manure-brazil",
+   "key": "body_html",
+   "locale": "pt-BR",
+   "matched": [
+    "Um certificado de análise (COA) e um certificado fitossanitário emitido para exportação pe"
+   ],
+   "n": 1,
+   "near": "sementes são testados quanto à germinação e à pureza pelos métodos ISTA e AOSA. Um certificado de análise (COA) e um certificado fitossanitário emitido para exportação pelo Department of Agriculture Malaysia (DOA) estão disponíveis mediante solicitação.</li>\n<li>\n<strong>Regras de importação.</strong> O importador é responsável pel",
+   "note": false,
+   "rule": "docs-green-manure-brazil-pt",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Chemiseed exports from Malaysia, so a phytosanitary certificate for your consignment is is"
+   ],
+   "n": 1,
+   "near": "s\"> Physical sample</label>\n<p style=\"font-size:13px;color:#555;margin:8px 0 0\">Chemiseed exports from Malaysia, so a phytosanitary certificate for your consignment is issued by the Department of Agriculture Malaysia (DOA) for export, on request. If your tender asks for documents from another authority, such as the Philippin",
+   "note": false,
+   "rule": "intake-consignment-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "A phytosanitary certificate issued by the Department of Agriculture Malaysia (DOA) for exp"
+   ],
+   "n": 1,
+   "near": "]\" value=\"yes\"> COA</label>\n<p style=\"font-size:13px;color:#555;margin:8px 0 0\">A phytosanitary certificate issued by the Department of Agriculture Malaysia (DOA) for export is available on request. Import permits and admissibility in your destination country remain your respon",
+   "note": false,
+   "rule": "intake-available-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Chemiseed mengeksport dari Malaysia, oleh itu sijil fitosanitari bagi konsainan anda dikel"
+   ],
+   "n": 1,
+   "near": "es\"> Sampel fizikal</label>\n<p style=\"font-size:13px;color:#555;margin:8px 0 0\">Chemiseed mengeksport dari Malaysia, oleh itu sijil fitosanitari bagi konsainan anda dikeluarkan oleh Jabatan Pertanian Malaysia (DOA) untuk eksport, atas permintaan. Jika tender anda meminta dokumen daripada pihak berkuasa lain, seperti Bureau o",
+   "note": false,
+   "rule": "intake-consignment-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia (DOA) untuk eksport te"
+   ],
+   "n": 1,
+   "near": "]\" value=\"yes\"> COA</label>\n<p style=\"font-size:13px;color:#555;margin:8px 0 0\">Sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia (DOA) untuk eksport tersedia atas permintaan. Permit import dan kebenaran kemasukan di negara destinasi anda kekal menjadi ta",
+   "note": false,
+   "rule": "intake-available-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Chemiseed mengekspor dari Malaysia, sehingga sertifikat fitosanitari untuk kiriman Anda di"
+   ],
+   "n": 1,
+   "near": "\"yes\"> Sampel fisik</label>\n<p style=\"font-size:13px;color:#555;margin:8px 0 0\">Chemiseed mengekspor dari Malaysia, sehingga sertifikat fitosanitari untuk kiriman Anda diterbitkan oleh Departemen Pertanian Malaysia (DOA) untuk ekspor, atas permintaan. Jika tender Anda meminta dokumen dari otoritas lain, seperti Bureau of Plant In",
+   "note": false,
+   "rule": "intake-consignment-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia (DOA) untuk ek"
+   ],
+   "n": 1,
+   "near": "]\" value=\"yes\"> COA</label>\n<p style=\"font-size:13px;color:#555;margin:8px 0 0\">Sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia (DOA) untuk ekspor tersedia atas permintaan. Izin impor dan ketentuan masuk di negara tujuan Anda tetap menjadi tanggung jaw",
+   "note": false,
+   "rule": "intake-available-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Chemiseed exporta desde Malasia, por lo que el certificado fitosanitario de su envío lo em"
+   ],
+   "n": 1,
+   "near": "es\"> Muestra física</label>\n<p style=\"font-size:13px;color:#555;margin:8px 0 0\">Chemiseed exporta desde Malasia, por lo que el certificado fitosanitario de su envío lo emite el Departamento de Agricultura de Malasia (DOA) para exportación, bajo solicitud. Si su licitación exige documentos de otra autoridad, como el Bureau of Plant In",
+   "note": false,
+   "rule": "intake-consignment-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "institutional-buyer-intake",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Bajo solicitud, está disponible un certificado fitosanitario emitido por el Departamento d"
+   ],
+   "n": 1,
+   "near": "]\" value=\"yes\"> COA</label>\n<p style=\"font-size:13px;color:#555;margin:8px 0 0\">Bajo solicitud, está disponible un certificado fitosanitario emitido por el Departamento de Agricultura de Malasia (DOA) para exportación. Los permisos de importación y la admisibilidad en su país de destino siguen sie",
+   "note": false,
+   "rule": "intake-available-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-africa",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "A Certificate of Analysis (COA) and a phytosanitary certificate issued by the Department o"
+   ],
+   "n": 1,
+   "near": "/strong> Seed lots are germination- and purity-tested to ISTA and AOSA methods. A Certificate of Analysis (COA) and a phytosanitary certificate issued by the Department of Agriculture Malaysia (DOA) for export are available on request.</li>\n<li>\n<strong>Import rules.</strong> The importer is responsible for the im",
+   "note": false,
+   "rule": "docs-africa-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-africa",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Sijil Analisis (COA) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malays"
+   ],
+   "n": 1,
+   "near": "trong> Lot benih diuji percambahan dan ketulenan mengikut kaedah ISTA dan AOSA. Sijil Analisis (COA) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia (DOA) untuk eksport boleh didapati atas permintaan.</li><li><strong>Peraturan import.</strong> Pengimport bertanggungjawab mendapat",
+   "note": false,
+   "rule": "docs-africa-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-africa",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Sertifikat Analisis (COA) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Per"
+   ],
+   "n": 1,
+   "near": "ng> Lot benih diuji daya kecambah dan kemurniannya dengan metode ISTA dan AOSA. Sertifikat Analisis (COA) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia (DOA) untuk ekspor tersedia atas permintaan.</li><li><strong>Aturan impor.</strong> Importir bertanggung jawab atas izin imp",
+   "note": false,
+   "rule": "docs-africa-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-africa",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "El certificado de análisis (COA) y el certificado fitosanitario emitido para la exportació"
+   ],
+   "n": 1,
+   "near": "s de semilla se analizan en germinación y pureza según los métodos ISTA y AOSA. El certificado de análisis (COA) y el certificado fitosanitario emitido para la exportación por el Departamento de Agricultura de Malasia (DOA) están disponibles bajo solicitud.</li>\n<li>\n<strong>Normas de importación.</strong> El importador es responsable ",
+   "note": false,
+   "rule": "docs-africa-es-a",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-mena",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "A Certificate of Analysis (COA) and a phytosanitary certificate issued by the Department o"
+   ],
+   "n": 1,
+   "near": "/strong> Seed lots are germination- and purity-tested to ISTA and AOSA methods. A Certificate of Analysis (COA) and a phytosanitary certificate issued by the Department of Agriculture Malaysia (DOA) for export are available on request.</li>\n<li>\n<strong>Import rules.</strong> The importer is responsible for the im",
+   "note": false,
+   "rule": "docs-mena-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-mena",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Sijil Analisis (COA) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malays"
+   ],
+   "n": 1,
+   "near": "trong> Lot benih diuji percambahan dan ketulenan mengikut kaedah ISTA dan AOSA. Sijil Analisis (COA) dan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia (DOA) untuk eksport boleh didapati atas permintaan.</li><li><strong>Peraturan import.</strong> Pengimport bertanggungjawab mendapat",
+   "note": false,
+   "rule": "docs-mena-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-mena",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Sertifikat Analisis (COA) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Per"
+   ],
+   "n": 1,
+   "near": "ng> Lot benih diuji daya kecambah dan kemurniannya dengan metode ISTA dan AOSA. Sertifikat Analisis (COA) dan sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia (DOA) untuk ekspor tersedia atas permintaan.</li><li><strong>Aturan impor.</strong> Importir bertanggung jawab atas izin imp",
+   "note": false,
+   "rule": "docs-mena-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-mena",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "El certificado de análisis (COA) y el certificado fitosanitario emitido para la exportació"
+   ],
+   "n": 1,
+   "near": "s de semilla se analizan en germinación y pureza según los métodos ISTA y AOSA. El certificado de análisis (COA) y el certificado fitosanitario emitido para la exportación por el Departamento de Agricultura de Malasia (DOA) están disponibles bajo solicitud.</li>\n<li>\n<strong>Normas de importación.</strong> El importador es responsable ",
+   "note": false,
+   "rule": "docs-mena-es-a",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "cover-crops-mena",
+   "key": "body_html",
+   "locale": "ar",
+   "matched": [
+    "وتتوفر عند الطلب شهادة تحليل (COA) وشهادة صحة نباتية للتصدير صادرة عن إدارة الزراعة المالي"
+   ],
+   "n": 1,
+   "near": ">المستندات.</strong> دفعات البذور مختبَرة للإنبات والنقاوة وفق طرق ISTA و AOSA. وتتوفر عند الطلب شهادة تحليل (COA) وشهادة صحة نباتية للتصدير صادرة عن إدارة الزراعة الماليزية (Department of Agriculture Malaysia, DOA).</li>\n<li>\n<strong>قواعد الاستيراد.</strong> المستورد مسؤول عن تصريح الاستيراد و",
+   "note": false,
+   "rule": "docs-mena-ar",
+   "type": "page"
+  }
+ ],
+ "saved": 46,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "docs-africa-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "docs-africa-es-a | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "docs-africa-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "docs-africa-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "docs-central-america-oil-palm-en | en | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "docs-central-america-oil-palm-es-c | es | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "docs-central-america-oil-palm-id | id | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "docs-central-america-oil-palm-ms | ms | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "docs-cocoa-west-africa-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "docs-cocoa-west-africa-es-c | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "docs-cocoa-west-africa-fr | fr | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "docs-cocoa-west-africa-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "docs-cocoa-west-africa-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "docs-colombia-oil-palm-en | en | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "docs-colombia-oil-palm-es-c | es | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "docs-colombia-oil-palm-id | id | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "docs-colombia-oil-palm-ms | ms | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "docs-green-manure-brazil-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "docs-green-manure-brazil-es-c | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "docs-green-manure-brazil-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "docs-green-manure-brazil-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "docs-green-manure-brazil-pt | pt-BR | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "docs-latin-america-oil-palm-en | en | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "docs-latin-america-oil-palm-es-c | es | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "docs-latin-america-oil-palm-id | id | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "docs-latin-america-oil-palm-ms | ms | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "docs-mena-ar | ar | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "docs-mena-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "docs-mena-es-a | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "docs-mena-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "docs-mena-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "docs-nigeria-oil-palm-en | en | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "docs-nigeria-oil-palm-es-c | es | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "docs-nigeria-oil-palm-id | id | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "docs-nigeria-oil-palm-ms | ms | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "docs-west-africa-oil-palm-en | en | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "docs-west-africa-oil-palm-es-b | es | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "docs-west-africa-oil-palm-fr | fr | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "docs-west-africa-oil-palm-id | id | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "docs-west-africa-oil-palm-ms | ms | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "intake-available-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "intake-available-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "intake-available-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "intake-available-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "intake-consignment-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "intake-consignment-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "intake-consignment-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "intake-consignment-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "refresh | es | page | refresh": {
+   "matches": 1,
+   "records": 1
+  },
+  "refresh | ms | page | refresh": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
