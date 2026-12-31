@@ -1,0 +1,140 @@
+{
+ "check": [
+  {
+   "handle": "distributor-soilboost-indonesia",
+   "locale": "ms",
+   "type": "page"
+  },
+  {
+   "handle": "distributor-soilboost-indonesia",
+   "locale": "es",
+   "type": "page"
+  }
+ ],
+ "errors": [],
+ "left_after": [],
+ "mode": "applied",
+ "outdated": [],
+ "patch": "cs-061-government-page-certificate-for-seed",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "sertifikat fitosanitasi"
+   ],
+   "n": 2,
+   "near": "SoilBoost EA adalah produk mineral hasil tambang, bukan bahan tanaman, sehingga sertifikat fitosanitasi umumnya bukan dokumen yang berlaku untuknya; produk dikirim dengan spesifikasi ",
+   "note": false,
+   "rule": "dist-spelling-default",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "distributor-soilboost-indonesia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "sertifikat fitosanitasi"
+   ],
+   "n": 2,
+   "near": "SoilBoost EA adalah produk mineral hasil tambang, bukan bahan tanaman, sehingga sertifikat fitosanitasi umumnya bukan dokumen yang berlaku untuknya; produk dikirim dengan spesifikasi ",
+   "note": false,
+   "rule": "dist-spelling-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-cover-crop-supply-indonesia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "exporting to Indonesia with a phytosanitary certificate issued by the Department of Agricu"
+   ],
+   "n": 1,
+   "near": "#333;\">A Malaysian supplier (Sdn. Bhd.) headquartered in Subang Jaya, Selangor, exporting to Indonesia with a phytosanitary certificate issued by the Department of Agriculture Malaysia (DOA) for export, on request, and a dedicated Indonesia representative for local support.</p>\n</div>\n</div>\n<h3 style=\"color: #0F4C3A; font-size: 1.3em; border-bottom: 2",
+   "note": false,
+   "rule": "gov-cert-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-cover-crop-supply-indonesia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "mengeksport ke Indonesia dengan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian"
+   ],
+   "n": 1,
+   "near": "3;\">Pembekal Malaysia (Sdn. Bhd.) yang beribu pejabat di Subang Jaya, Selangor, mengeksport ke Indonesia dengan sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia (DOA) untuk eksport, atas permintaan, serta wakil khusus di Indonesia untuk sokongan setempat.</p>\n</div>\n</div>\n<h3 style=\"color: #0F4C3A; font-size: 1.3em; border-bottom: 2",
+   "note": false,
+   "rule": "gov-cert-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-cover-crop-supply-indonesia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "mengekspor ke Indonesia dengan sertifikat fitosanitari yang diterbitkan oleh Departemen Pe"
+   ],
+   "n": 1,
+   "near": "emasok asal Malaysia (Sdn. Bhd.) yang berkantor pusat di Subang Jaya, Selangor, mengekspor ke Indonesia dengan sertifikat fitosanitari yang diterbitkan oleh Departemen Pertanian Malaysia (DOA) untuk ekspor, atas permintaan, serta memiliki perwakilan khusus di Indonesia untuk dukungan lokal.</p>\n</div>\n</div>\n<h3 style=\"color: #0F4C3A; font-size: 1.3em; border-bottom: 2",
+   "note": false,
+   "rule": "gov-cert-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "government-cover-crop-supply-indonesia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "que exporta a Indonesia con un certificado fitosanitario de exportación emitido por el Dep"
+   ],
+   "n": 1,
+   "near": "lor: #333;\">Un proveedor malasio (Sdn. Bhd.) con sede en Subang Jaya, Selangor, que exporta a Indonesia con un certificado fitosanitario de exportación emitido por el Departamento de Agricultura de Malasia (DOA), a solicitud, y con una representante dedicada en Indonesia para el apoyo local.</p>\n</div>\n</div>\n<h3 style=\"color: #0F4C3A; font-size: 1.3em; border-bottom: 2",
+   "note": false,
+   "rule": "gov-cert-es",
+   "type": "page"
+  }
+ ],
+ "saved": 6,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "dist-spelling-default | en | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "dist-spelling-id | id | page | change": {
+   "matches": 2,
+   "records": 1
+  },
+  "gov-cert-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "gov-cert-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "gov-cert-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "gov-cert-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
