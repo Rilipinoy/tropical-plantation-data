@@ -1,0 +1,165 @@
+{
+ "check": [],
+ "errors": [],
+ "left_after": [],
+ "mode": "applied",
+ "outdated": [],
+ "patch": "cs-064-consultation-page-wording",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<h2>Book a free consultation</h2>"
+   ],
+   "n": 1,
+   "near": "20Chemiseed%2C%20I%20just%20requested%20a%20consultation\">WhatsApp</a>.\n</div>\n\n<h2>Book a free consultation</h2>\n\n<p class=\"cs-cr-lead\">Our agronomists help you choose the right species, seedi",
+   "note": false,
+   "rule": "heading-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "<button type=\"submit\">Request free consultation</button>"
+   ],
+   "n": 1,
+   "near": "ay. See our <a href=\"/pages/privacy-policy\">privacy policy</a>.</label>\n</div>\n\n<button type=\"submit\">Request free consultation</button>\n<p class=\"cs-cr-note\">We typically respond within 1 business day. We use your d",
+   "note": false,
+   "rule": "button-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<h2>Tempah konsultasi percuma</h2>"
+   ],
+   "n": 1,
+   "near": "Helo%20Chemiseed%2C%20saya%20baru%20meminta%20konsultasi\">WhatsApp</a>.\n</div>\n\n<h2>Tempah konsultasi percuma</h2>\n\n<p class=\"cs-cr-lead\">Ahli agronomi kami membantu anda memilih spesies, kadar ",
+   "note": false,
+   "rule": "heading-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "<button type=\"submit\">Minta konsultasi percuma</button>"
+   ],
+   "n": 1,
+   "near": "ihat <a href=\"/ms/pages/privacy-policy\">dasar privasi kami</a>.</label>\n</div>\n\n<button type=\"submit\">Minta konsultasi percuma</button>\n<p class=\"cs-cr-note\">Kami biasanya membalas dalam tempoh 1 hari bekerja. Kami ",
+   "note": false,
+   "rule": "button-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<h2>Jadwalkan konsultasi gratis</h2>"
+   ],
+   "n": 1,
+   "near": "Chemiseed%2C%20saya%20baru%20saja%20meminta%20konsultasi\">WhatsApp</a>.\n</div>\n\n<h2>Jadwalkan konsultasi gratis</h2>\n\n<p class=\"cs-cr-lead\">Agronom kami membantu Anda memilih spesies, takaran beni",
+   "note": false,
+   "rule": "heading-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "<button type=\"submit\">Minta konsultasi gratis</button>"
+   ],
+   "n": 1,
+   "near": " <a href=\"/id/pages/privacy-policy\">kebijakan privasi kami</a>.</label>\n</div>\n\n<button type=\"submit\">Minta konsultasi gratis</button>\n<p class=\"cs-cr-note\">Kami biasanya membalas dalam 1 hari kerja. Kami menggunak",
+   "note": false,
+   "rule": "button-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<h2>Reserve una consulta gratuita</h2>"
+   ],
+   "n": 1,
+   "near": "20Chemiseed%2C%20acabo%20de%20solicitar%20una%20consulta\">WhatsApp</a>.\n</div>\n\n<h2>Reserve una consulta gratuita</h2>\n\n<p class=\"cs-cr-lead\">Nuestros agrónomos le ayudan a elegir la especie, la dos",
+   "note": false,
+   "rule": "heading-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "consultation-request",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "<button type=\"submit\">Solicitar consulta gratuita</button>"
+   ],
+   "n": 1,
+   "near": "=\"/es/pages/politica-de-privacidad\">política de privacidad</a>.</label>\n</div>\n\n<button type=\"submit\">Solicitar consulta gratuita</button>\n<p class=\"cs-cr-note\">Normalmente respondemos en un plazo de 1 día hábil. Utili",
+   "note": false,
+   "rule": "button-es",
+   "type": "page"
+  }
+ ],
+ "saved": 4,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "button-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "button-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "button-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "button-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "heading-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "heading-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "heading-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "heading-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
