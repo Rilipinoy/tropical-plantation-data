@@ -1,7 +1,7 @@
 {
  "store": "chemiseed",
  "active": true,
- "apply": false,
+ "apply": true,
  "languages": [
   "ms",
   "id",
@@ -13,7 +13,7 @@
  ],
  "report_outdated": true,
  "refresh": [],
- "status": "On Shaharil's answer of 1 Jan 2027, about 06:42 MYT ('All 11, by the patch program'): the Malay certificate spelling in the three policies (Privacy, Terms of service, Shipping): 'sijil/pensijilan fitosanitari' becomes 'fitosanitasi' in the stored texts of every language (the Privacy policy's Malay half stands in all seven languages; Terms ms once; Shipping ms twice). The same rule as cs-063; it cannot match again after it has run. The Privacy policy's default-language text is changed through the Shopify connection, not by this program. DRY RUN: nothing is changed.",
+ "status": "On Shaharil's answer of 1 Jan 2027, about 06:42 MYT ('All 11, by the patch program'): the Malay certificate spelling in the three policies (Privacy, Terms of service, Shipping): 'sijil/pensijilan fitosanitari' becomes 'fitosanitasi' in the stored texts of every language (the Privacy policy's Malay half stands in all seven languages; Terms ms once; Shipping ms twice). The same rule as cs-063; it cannot match again after it has run. The Privacy policy's default-language text is NOT changed by this patch (reported 'by hand'): neither this program's app nor the Shopify connection has the write_legal_policies permission, so that one word is changed in Shopify admin, Settings, Policies. APPLY after an exact dry run (10 rows, 11 places, 9 texts to change, errors none; report 460d5f0).",
  "rules": [
   {
    "id": "policy-malay-certificate",
