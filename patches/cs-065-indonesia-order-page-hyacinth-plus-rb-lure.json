@@ -1,7 +1,7 @@
 {
  "store": "chemiseed",
  "active": true,
- "apply": false,
+ "apply": true,
  "languages": [
   "ms",
   "id",
@@ -13,7 +13,7 @@
  ],
  "report_outdated": true,
  "refresh": [],
- "status": "On Shaharil's answer of 1 Jan 2027, about 06:23 MYT ('Yes, add them'): Hyacinth Plus and the RB Lure are named on Chemiseed's Indonesia order page (en, ms, id, es; three places each, twelve in all): a second sentence in the opening, the list of what can be ordered, and a paragraph before the import requirements. DRY RUN: nothing is changed.",
+ "status": "On Shaharil's answer of 1 Jan 2027, about 06:23 MYT ('Yes, add them'): Hyacinth Plus and the RB Lure are named on Chemiseed's Indonesia order page (en, ms, id, es; three places each, twelve in all): a second sentence in the opening, the list of what can be ordered, and a paragraph before the import requirements. APPLY after an exact dry run (12 of 12 rows, errors none, check empty; report c26db7e).",
  "rules": [
   {
    "id": "opening-en",
