@@ -1,0 +1,171 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es"
+ ],
+ "report_outdated": true,
+ "refresh": [],
+ "status": "On Shaharil's \"Yes go ahead\" of 31 Dec 2026, 23:20 MYT: on the page How to order from Indonesia three sentences (intro, At a glance, step 3) say that the phytosanitary certificate is for seed, as the page's own certification section already states; English, Malay, Indonesian, Spanish. Record: claude/Chemiseed_Indonesia_Order_Page_Certificate_For_Seed_2026-12-31.md.",
+ "rules": [
+  {
+   "id": "order-id-intro-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-to-order-from-indonesia"
+   ],
+   "find": "arranges export phytosanitary certification, and coordinates",
+   "put": "arranges export phytosanitary certification for seed, and coordinates",
+   "expected": 1
+  },
+  {
+   "id": "order-id-glance-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-to-order-from-indonesia"
+   ],
+   "find": "(<strong>Documentation:</strong>)\\s+phytosanitary certificate issued by",
+   "put": "\\1 for seed, a phytosanitary certificate issued by",
+   "expected": 1
+  },
+  {
+   "id": "order-id-step-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-to-order-from-indonesia"
+   ],
+   "find": "Chemiseed arranges the export phytosanitary certificate from the Department of Agriculture Malaysia and the supporting commercial documents\\.",
+   "put": "Chemiseed arranges the supporting commercial documents and, for seed, the export phytosanitary certificate from the Department of Agriculture Malaysia.",
+   "expected": 1
+  },
+  {
+   "id": "order-id-intro-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-to-order-from-indonesia"
+   ],
+   "find": "menguruskan pensijilan fitosanitari eksport, dan menyelaraskan",
+   "put": "menguruskan pensijilan fitosanitari eksport untuk benih, dan menyelaraskan",
+   "expected": 1
+  },
+  {
+   "id": "order-id-glance-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-to-order-from-indonesia"
+   ],
+   "find": "(<strong>Dokumentasi:</strong>)\\s+sijil fitosanitari yang dikeluarkan oleh",
+   "put": "\\1 untuk benih, sijil fitosanitari yang dikeluarkan oleh",
+   "expected": 1
+  },
+  {
+   "id": "order-id-step-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-to-order-from-indonesia"
+   ],
+   "find": "Chemiseed menguruskan sijil fitosanitari eksport daripada Jabatan Pertanian Malaysia serta dokumen komersial sokongan\\.",
+   "put": "Chemiseed menguruskan dokumen komersial sokongan dan, untuk benih, sijil fitosanitari eksport daripada Jabatan Pertanian Malaysia.",
+   "expected": 1
+  },
+  {
+   "id": "order-id-intro-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-to-order-from-indonesia"
+   ],
+   "find": "mengurus sertifikasi fitosanitari ekspor, dan mengoordinasikan",
+   "put": "mengurus sertifikasi fitosanitari ekspor untuk benih, dan mengoordinasikan",
+   "expected": 1
+  },
+  {
+   "id": "order-id-glance-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-to-order-from-indonesia"
+   ],
+   "find": "(<strong>Dokumentasi:</strong>)\\s+sertifikat fitosanitari yang diterbitkan oleh",
+   "put": "\\1 untuk benih, sertifikat fitosanitari yang diterbitkan oleh",
+   "expected": 1
+  },
+  {
+   "id": "order-id-step-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-to-order-from-indonesia"
+   ],
+   "find": "Chemiseed mengurus sertifikat fitosanitari ekspor dari Departemen Pertanian Malaysia serta dokumen komersial pendukung\\.",
+   "put": "Chemiseed mengurus dokumen komersial pendukung dan, untuk benih, sertifikat fitosanitari ekspor dari Departemen Pertanian Malaysia.",
+   "expected": 1
+  },
+  {
+   "id": "order-id-intro-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-to-order-from-indonesia"
+   ],
+   "find": "gestiona la certificación fitosanitaria de exportación y coordina",
+   "put": "gestiona la certificación fitosanitaria de exportación para las semillas y coordina",
+   "expected": 1
+  },
+  {
+   "id": "order-id-glance-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-to-order-from-indonesia"
+   ],
+   "find": "(<strong>Documentación:</strong>)\\s+certificado fitosanitario de exportación emitido por",
+   "put": "\\1 para las semillas, certificado fitosanitario de exportación emitido por",
+   "expected": 1
+  },
+  {
+   "id": "order-id-step-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-to-order-from-indonesia"
+   ],
+   "find": "Chemiseed tramita el certificado fitosanitario de exportación ante el Departamento de Agricultura de Malasia y los documentos comerciales de respaldo\\.",
+   "put": "Chemiseed tramita los documentos comerciales de respaldo y, para las semillas, el certificado fitosanitario de exportación ante el Departamento de Agricultura de Malasia.",
+   "expected": 1
+  }
+ ]
+}
