@@ -1,0 +1,329 @@
+{
+ "store": "kudzu",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "fil",
+  "es",
+  "id",
+  "ar",
+  "fr"
+ ],
+ "report_outdated": true,
+ "refresh": [],
+ "status": "On Shaharil's \"Yes\" of 31 Dec 2026, 22:33 MYT, to three follow-up changes on the export page in six languages: the page's own data block for search engines gets the description that is live as the search description since 22:26 and the date 2026-12-31; the opening sentence ties the BPI phytosanitary certificate to seed; \"species or product\" above the form. Record: claude/Kudzu_Export_Page_Hyacinth_Plus_and_RB_Lure_Go_Live_2026-12-31.md, section 7.",
+ "rules": [
+  {
+   "id": "export-cert-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "Davao City, Philippines, with a phytosanitary certificate issued by",
+   "put": "Davao City, Philippines. Seed is shipped with a phytosanitary certificate issued by",
+   "expected": 1
+  },
+  {
+   "id": "export-form-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "Tell us the species, quantity and destination port\\.",
+   "put": "Tell us the species or product, quantity and destination port.",
+   "expected": 1
+  },
+  {
+   "id": "export-data-desc-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "(\"description\":\\s?\")(?!Legume\\ cover\\ crop\\ seed,\\ SoilBoost\\ EA\\ and\\ Hyacinth\\ Plus\\ exported\\ from\\ Davao\\ City\\.\\ Seed\\ ships\\ with\\ a\\ BPI\\ phytosanitary\\ certificate\\.\\ Quotations\\ in\\ USD,\\ FOB\\ or\\ CIF\\.\")[^\"]*(\",\\s?\"inLanguage\")",
+   "put": "\\1Legume cover crop seed, SoilBoost EA and Hyacinth Plus exported from Davao City. Seed ships with a BPI phytosanitary certificate. Quotations in USD, FOB or CIF.\\2",
+   "expected": 1
+  },
+  {
+   "id": "export-data-date-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "\"2026-11-24\"(?=,\\s?\"publisher\")",
+   "put": "\"2026-12-31\"",
+   "expected": 1
+  },
+  {
+   "id": "export-cert-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "Davao City, Pilipinas, kasama ang phytosanitary certificate na inisyu ng",
+   "put": "Davao City, Pilipinas. Ipinapadala ang binhi kasama ang phytosanitary certificate na inisyu ng",
+   "expected": 1
+  },
+  {
+   "id": "export-form-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "Sabihin sa amin ang species, dami at destination port\\.",
+   "put": "Sabihin sa amin ang species o produkto, dami at destination port.",
+   "expected": 1
+  },
+  {
+   "id": "export-data-desc-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "(\"description\":\\s?\")(?!Binhi\\ ng\\ legume\\ cover\\ crop,\\ SoilBoost\\ EA\\ at\\ Hyacinth\\ Plus\\ mula\\ sa\\ Davao\\ City\\.\\ May\\ BPI\\ phytosanitary\\ certificate\\ ang\\ binhi\\.\\ Export\\ quotation\\ sa\\ USD,\\ FOB\\ o\\ CIF\\.\")[^\"]*(\",\\s?\"inLanguage\")",
+   "put": "\\1Binhi ng legume cover crop, SoilBoost EA at Hyacinth Plus mula sa Davao City. May BPI phytosanitary certificate ang binhi. Export quotation sa USD, FOB o CIF.\\2",
+   "expected": 1
+  },
+  {
+   "id": "export-data-date-fil",
+   "locale": "fil",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "\"2026-11-24\"(?=,\\s?\"publisher\")",
+   "put": "\"2026-12-31\"",
+   "expected": 1
+  },
+  {
+   "id": "export-cert-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "la ciudad de Davao, Filipinas, con un certificado fitosanitario emitido por",
+   "put": "la ciudad de Davao, Filipinas. La semilla se despacha con un certificado fitosanitario emitido por",
+   "expected": 1
+  },
+  {
+   "id": "export-form-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "Indíquenos la especie, la cantidad y el puerto de destino\\.",
+   "put": "Indíquenos la especie o el producto, la cantidad y el puerto de destino.",
+   "expected": 1
+  },
+  {
+   "id": "export-data-desc-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "(\"description\":\\s?\")(?!Semillas\\ de\\ leguminosas\\ de\\ cobertura,\\ SoilBoost\\ EA\\ y\\ Hyacinth\\ Plus\\ desde\\ Davao\\.\\ Semilla\\ con\\ certificado\\ fitosanitario\\ del\\ BPI\\.\\ Cotización\\ en\\ USD,\\ FOB\\ o\\ CIF\\.\")[^\"]*(\",\\s?\"inLanguage\")",
+   "put": "\\1Semillas de leguminosas de cobertura, SoilBoost EA y Hyacinth Plus desde Davao. Semilla con certificado fitosanitario del BPI. Cotización en USD, FOB o CIF.\\2",
+   "expected": 1
+  },
+  {
+   "id": "export-data-date-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "\"2026-11-24\"(?=,\\s?\"publisher\")",
+   "put": "\"2026-12-31\"",
+   "expected": 1
+  },
+  {
+   "id": "export-cert-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "Davao City, Filipina, dengan sertifikat fitosanitari yang diterbitkan oleh",
+   "put": "Davao City, Filipina. Benih dikirim dengan sertifikat fitosanitari yang diterbitkan oleh",
+   "expected": 1
+  },
+  {
+   "id": "export-form-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "Beri tahu kami spesies, jumlah, dan pelabuhan tujuan\\.",
+   "put": "Beri tahu kami spesies atau produk, jumlah, dan pelabuhan tujuan.",
+   "expected": 1
+  },
+  {
+   "id": "export-data-desc-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "(\"description\":\\s?\")(?!Benih\\ kacangan\\ penutup\\ tanah,\\ SoilBoost\\ EA,\\ dan\\ Hyacinth\\ Plus\\ dari\\ Davao\\.\\ Benih\\ dikirim\\ dengan\\ sertifikat\\ fitosanitari\\ BPI\\.\\ Penawaran\\ dalam\\ USD,\\ FOB\\ atau\\ CIF\\.\")[^\"]*(\",\\s?\"inLanguage\")",
+   "put": "\\1Benih kacangan penutup tanah, SoilBoost EA, dan Hyacinth Plus dari Davao. Benih dikirim dengan sertifikat fitosanitari BPI. Penawaran dalam USD, FOB atau CIF.\\2",
+   "expected": 1
+  },
+  {
+   "id": "export-data-date-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "\"2026-11-24\"(?=,\\s?\"publisher\")",
+   "put": "\"2026-12-31\"",
+   "expected": 1
+  },
+  {
+   "id": "export-cert-ar",
+   "locale": "ar",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "مدينة دافاو في الفلبين، مع شهادة صحة نباتية صادرة عن",
+   "put": "مدينة دافاو في الفلبين. تُشحن البذور مع شهادة صحة نباتية صادرة عن",
+   "expected": 1
+  },
+  {
+   "id": "export-form-ar",
+   "locale": "ar",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "أخبرونا بالنوع والكمية وميناء الوجهة\\.",
+   "put": "أخبرونا بالنوع أو المنتج والكمية وميناء الوجهة.",
+   "expected": 1
+  },
+  {
+   "id": "export-data-desc-ar",
+   "locale": "ar",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "(\"description\":\\s?\")(?!بذور\\ محاصيل\\ التغطية\\ البقولية\\ و\\ SoilBoost\\ EA\\ و\\ Hyacinth\\ Plus\\ من\\ مدينة\\ دافاو\\.\\ تُشحن\\ البذور\\ مع\\ شهادة\\ صحة\\ نباتية\\ من\\ BPI\\.\\ عروض\\ الأسعار\\ بالدولار\\ الأمريكي،\\ FOB\\ أو\\ CIF\\.\")[^\"]*(\",\\s?\"inLanguage\")",
+   "put": "\\1بذور محاصيل التغطية البقولية و SoilBoost EA و Hyacinth Plus من مدينة دافاو. تُشحن البذور مع شهادة صحة نباتية من BPI. عروض الأسعار بالدولار الأمريكي، FOB أو CIF.\\2",
+   "expected": 1
+  },
+  {
+   "id": "export-data-date-ar",
+   "locale": "ar",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "\"2026-11-24\"(?=,\\s?\"publisher\")",
+   "put": "\"2026-12-31\"",
+   "expected": 1
+  },
+  {
+   "id": "export-cert-fr",
+   "locale": "fr",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "Davao City, aux Philippines, avec un certificat phytosanitaire délivré par",
+   "put": "Davao City, aux Philippines. Les semences sont expédiées avec un certificat phytosanitaire délivré par",
+   "expected": 1
+  },
+  {
+   "id": "export-form-fr",
+   "locale": "fr",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "(Indiquez-nous l.espèce), la quantité et le port de destination\\.",
+   "put": "\\1 ou le produit, la quantité et le port de destination.",
+   "expected": 1
+  },
+  {
+   "id": "export-data-desc-fr",
+   "locale": "fr",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "(\"description\":\\s?\")(?!Semences\\ de\\ légumineuses\\ de\\ couverture,\\ SoilBoost\\ EA\\ et\\ Hyacinth\\ Plus\\ depuis\\ Davao\\.\\ Semences\\ avec\\ certificat\\ phytosanitaire\\ du\\ BPI\\.\\ Devis\\ en\\ USD,\\ FOB\\ ou\\ CIF\\.\")[^\"]*(\",\\s?\"inLanguage\")",
+   "put": "\\1Semences de légumineuses de couverture, SoilBoost EA et Hyacinth Plus depuis Davao. Semences avec certificat phytosanitaire du BPI. Devis en USD, FOB ou CIF.\\2",
+   "expected": 1
+  },
+  {
+   "id": "export-data-date-fr",
+   "locale": "fr",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "cover-crop-seeds-export"
+   ],
+   "find": "\"2026-11-24\"(?=,\\s?\"publisher\")",
+   "put": "\"2026-12-31\"",
+   "expected": 1
+  }
+ ]
+}
