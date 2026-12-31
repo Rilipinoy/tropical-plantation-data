@@ -1,0 +1,175 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es",
+  "fr",
+  "pt-BR",
+  "th",
+  "ar"
+ ],
+ "report_outdated": true,
+ "refresh": [],
+ "status": "On Shaharil's answer of 1 Jan 2027, about 06:23 MYT ('Yes, add them'): Hyacinth Plus and the RB Lure are named on Chemiseed's Indonesia order page (en, ms, id, es; three places each, twelve in all): a second sentence in the opening, the list of what can be ordered, and a paragraph before the import requirements. DRY RUN: nothing is changed.",
+ "rules": [
+  {
+   "id": "opening-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-to-order-from-indonesia"
+   ],
+   "find": "directly from Malaysia\\.</strong> Contact Windhi,",
+   "put": "directly from Malaysia.</strong> Hyacinth Plus and the RB Lure pheromone lure can be quoted for Indonesia as well. Contact Windhi,",
+   "expected": 1
+  },
+  {
+   "id": "list-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-to-order-from-indonesia"
+   ],
+   "find": "Mucuna bracteata\\) and SoilBoost EA humic acid soil conditioner</li>",
+   "put": "Mucuna bracteata), SoilBoost EA humic acid soil conditioner, Hyacinth Plus composted water hyacinth soil conditioner and the RB Lure pheromone lure for rhinoceros beetle</li>",
+   "expected": 1
+  },
+  {
+   "id": "paragraph-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-to-order-from-indonesia"
+   ],
+   "find": "<p>Import requirements differ by country and can change\\.",
+   "put": "<p>Hyacinth Plus and RB Lure are quoted on request. Depending on the product, the order is supplied from Malaysia by Chemiseed or from the Philippines by our sister company, Kudzu Seeds Trading; the quotation states which, and the documents that come with it. For both products, confirm Indonesian import and registration requirements with the relevant authorities before ordering.</p>\n<p>Import requirements differ by country and can change.",
+   "expected": 1
+  },
+  {
+   "id": "opening-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-to-order-from-indonesia"
+   ],
+   "find": "terus dari Malaysia\\.</strong> Hubungi Windhi,",
+   "put": "terus dari Malaysia.</strong> Sebut harga untuk Hyacinth Plus dan umpan feromon RB Lure juga boleh disediakan untuk Indonesia. Hubungi Windhi,",
+   "expected": 1
+  },
+  {
+   "id": "list-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-to-order-from-indonesia"
+   ],
+   "find": "Mucuna bracteata\\) dan perapi tanah asid humik SoilBoost EA</li>",
+   "put": "Mucuna bracteata), perapi tanah asid humik SoilBoost EA, Hyacinth Plus (bahan pembaik tanah daripada kompos keladi bunting) dan umpan feromon RB Lure untuk kumbang badak</li>",
+   "expected": 1
+  },
+  {
+   "id": "paragraph-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-to-order-from-indonesia"
+   ],
+   "find": "<p>Keperluan import berbeza mengikut negara dan boleh berubah\\.",
+   "put": "<p>Hyacinth Plus dan RB Lure disebut harga atas permintaan. Bergantung pada produk, pesanan dibekalkan dari Malaysia oleh Chemiseed atau dari Filipina oleh syarikat saudara kami, Kudzu Seeds Trading; sebut harga menyatakan pembekalnya dan dokumen yang disertakan. Bagi kedua-dua produk, sahkan keperluan import dan pendaftaran Indonesia dengan pihak berkuasa yang berkaitan sebelum memesan.</p>\n<p>Keperluan import berbeza mengikut negara dan boleh berubah.",
+   "expected": 1
+  },
+  {
+   "id": "opening-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-to-order-from-indonesia"
+   ],
+   "find": "langsung dari Malaysia\\.</strong> Hubungi Windhi,",
+   "put": "langsung dari Malaysia.</strong> Penawaran untuk Hyacinth Plus dan umpan feromon RB Lure juga dapat disiapkan untuk Indonesia. Hubungi Windhi,",
+   "expected": 1
+  },
+  {
+   "id": "list-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-to-order-from-indonesia"
+   ],
+   "find": "Mucuna bracteata\\) dan pembenah tanah asam humat SoilBoost EA</li>",
+   "put": "Mucuna bracteata), pembenah tanah asam humat SoilBoost EA, Hyacinth Plus (pembenah tanah dari kompos eceng gondok), dan umpan feromon RB Lure untuk kumbang tanduk</li>",
+   "expected": 1
+  },
+  {
+   "id": "paragraph-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-to-order-from-indonesia"
+   ],
+   "find": "<p>Persyaratan impor berbeda di setiap negara dan dapat berubah\\.",
+   "put": "<p>Hyacinth Plus dan RB Lure ditawarkan atas permintaan. Tergantung produknya, pesanan dipasok dari Malaysia oleh Chemiseed atau dari Filipina oleh perusahaan saudara kami, Kudzu Seeds Trading; penawaran menyebutkan pemasoknya beserta dokumen yang menyertainya. Untuk kedua produk, pastikan persyaratan impor dan pendaftaran di Indonesia dengan instansi terkait sebelum memesan.</p>\n<p>Persyaratan impor berbeda di setiap negara dan dapat berubah.",
+   "expected": 1
+  },
+  {
+   "id": "opening-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-to-order-from-indonesia"
+   ],
+   "find": "directamente desde Malasia\\.</strong> Contacte a Windhi,",
+   "put": "directamente desde Malasia.</strong> Hyacinth Plus y el cebo de feromona RB Lure también pueden cotizarse para Indonesia. Contacte a Windhi,",
+   "expected": 1
+  },
+  {
+   "id": "list-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-to-order-from-indonesia"
+   ],
+   "find": "Mucuna bracteata\\) y SoilBoost EA, acondicionador de suelo a base de ácido húmico</li>",
+   "put": "Mucuna bracteata), SoilBoost EA (acondicionador de suelo a base de ácido húmico), Hyacinth Plus (enmienda de suelo de jacinto de agua compostado) y el cebo de feromona RB Lure para el escarabajo rinoceronte</li>",
+   "expected": 1
+  },
+  {
+   "id": "paragraph-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "how-to-order-from-indonesia"
+   ],
+   "find": "<p>Los requisitos de importación varían según el país y pueden cambiar\\.",
+   "put": "<p>Hyacinth Plus y RB Lure se cotizan a solicitud. Según el producto, el pedido se suministra desde Malasia por Chemiseed o desde Filipinas por nuestra empresa hermana, Kudzu Seeds Trading; la cotización indica quién suministra y qué documentos acompañan el envío. Para ambos productos, confirme los requisitos indonesios de importación y registro con las autoridades competentes antes de hacer el pedido.</p>\n<p>Los requisitos de importación varían según el país y pueden cambiar.",
+   "expected": 1
+  }
+ ]
+}
