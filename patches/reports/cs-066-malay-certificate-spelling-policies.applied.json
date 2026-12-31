@@ -1,0 +1,208 @@
+{
+ "check": [],
+ "errors": [],
+ "left_after": [
+  {
+   "action": "by hand",
+   "handle": "25207078999",
+   "key": "body",
+   "locale": "en",
+   "matched": [
+    "pensijilan fitosanitari"
+   ],
+   "n": 1,
+   "near": "\n<li>\n<strong>Pihak berkuasa kerajaan</strong>, termasuk Jabatan Pertanian bagi pensijilan fitosanitari, dan apabila pendedahan dikehendaki oleh undang-undang</li>\n<li>\n<strong>Penasi",
+   "note": false,
+   "rule": "policy-malay-certificate",
+   "type": "policy"
+  }
+ ],
+ "mode": "applied",
+ "outdated": [],
+ "patch": "cs-066-malay-certificate-spelling-policies",
+ "rows": [
+  {
+   "action": "by hand",
+   "handle": "25207078999",
+   "key": "body",
+   "locale": "en",
+   "matched": [
+    "pensijilan fitosanitari"
+   ],
+   "n": 1,
+   "near": "\n<li>\n<strong>Pihak berkuasa kerajaan</strong>, termasuk Jabatan Pertanian bagi pensijilan fitosanitari, dan apabila pendedahan dikehendaki oleh undang-undang</li>\n<li>\n<strong>Penasi",
+   "note": false,
+   "rule": "policy-malay-certificate",
+   "type": "policy"
+  },
+  {
+   "action": "change",
+   "handle": "25207078999",
+   "key": "body",
+   "locale": "ms",
+   "matched": [
+    "pensijilan fitosanitari"
+   ],
+   "n": 1,
+   "near": "\n<li>\n<strong>Pihak berkuasa kerajaan</strong>, termasuk Jabatan Pertanian bagi pensijilan fitosanitari, dan apabila pendedahan dikehendaki oleh undang-undang</li>\n<li>\n<strong>Penasi",
+   "note": false,
+   "rule": "policy-malay-certificate",
+   "type": "policy"
+  },
+  {
+   "action": "change",
+   "handle": "25207078999",
+   "key": "body",
+   "locale": "id",
+   "matched": [
+    "pensijilan fitosanitari"
+   ],
+   "n": 1,
+   "near": "\n<li>\n<strong>Pihak berkuasa kerajaan</strong>, termasuk Jabatan Pertanian bagi pensijilan fitosanitari, dan apabila pendedahan dikehendaki oleh undang-undang</li>\n<li>\n<strong>Penasi",
+   "note": false,
+   "rule": "policy-malay-certificate",
+   "type": "policy"
+  },
+  {
+   "action": "change",
+   "handle": "25207078999",
+   "key": "body",
+   "locale": "es",
+   "matched": [
+    "pensijilan fitosanitari"
+   ],
+   "n": 1,
+   "near": "\n<li>\n<strong>Pihak berkuasa kerajaan</strong>, termasuk Jabatan Pertanian bagi pensijilan fitosanitari, dan apabila pendedahan dikehendaki oleh undang-undang</li>\n<li>\n<strong>Penasi",
+   "note": false,
+   "rule": "policy-malay-certificate",
+   "type": "policy"
+  },
+  {
+   "action": "change",
+   "handle": "25207078999",
+   "key": "body",
+   "locale": "fr",
+   "matched": [
+    "pensijilan fitosanitari"
+   ],
+   "n": 1,
+   "near": "\n<li>\n<strong>Pihak berkuasa kerajaan</strong>, termasuk Jabatan Pertanian bagi pensijilan fitosanitari, dan apabila pendedahan dikehendaki oleh undang-undang</li>\n<li>\n<strong>Penasi",
+   "note": false,
+   "rule": "policy-malay-certificate",
+   "type": "policy"
+  },
+  {
+   "action": "change",
+   "handle": "25207078999",
+   "key": "body",
+   "locale": "pt-BR",
+   "matched": [
+    "pensijilan fitosanitari"
+   ],
+   "n": 1,
+   "near": "\n<li>\n<strong>Pihak berkuasa kerajaan</strong>, termasuk Jabatan Pertanian bagi pensijilan fitosanitari, dan apabila pendedahan dikehendaki oleh undang-undang</li>\n<li>\n<strong>Penasi",
+   "note": false,
+   "rule": "policy-malay-certificate",
+   "type": "policy"
+  },
+  {
+   "action": "change",
+   "handle": "25207078999",
+   "key": "body",
+   "locale": "th",
+   "matched": [
+    "pensijilan fitosanitari"
+   ],
+   "n": 1,
+   "near": "\n<li>\n<strong>Pihak berkuasa kerajaan</strong>, termasuk Jabatan Pertanian bagi pensijilan fitosanitari, dan apabila pendedahan dikehendaki oleh undang-undang</li>\n<li>\n<strong>Penasi",
+   "note": false,
+   "rule": "policy-malay-certificate",
+   "type": "policy"
+  },
+  {
+   "action": "change",
+   "handle": "25207078999",
+   "key": "body",
+   "locale": "ar",
+   "matched": [
+    "pensijilan fitosanitari"
+   ],
+   "n": 1,
+   "near": "\n<li>\n<strong>Pihak berkuasa kerajaan</strong>, termasuk Jabatan Pertanian bagi pensijilan fitosanitari, dan apabila pendedahan dikehendaki oleh undang-undang</li>\n<li>\n<strong>Penasi",
+   "note": false,
+   "rule": "policy-malay-certificate",
+   "type": "policy"
+  },
+  {
+   "action": "change",
+   "handle": "25207111767",
+   "key": "body",
+   "locale": "ms",
+   "matched": [
+    "sijil fitosanitari"
+   ],
+   "n": 1,
+   "near": "nyediakan:</p>\n<ul>\n<li>Sijil Analisis (COA) bagi lot yang dibekalkan;</li>\n<li>sijil fitosanitari yang dikeluarkan oleh Jabatan Pertanian Malaysia (DOA) untuk eksport, bagi beni",
+   "note": false,
+   "rule": "policy-malay-certificate",
+   "type": "policy"
+  },
+  {
+   "action": "change",
+   "handle": "25207144535",
+   "key": "body",
+   "locale": "ms",
+   "matched": [
+    "sijil fitosanitari"
+   ],
+   "n": 2,
+   "near": " berubah.</li>\n<li>Dokumen yang memerlukan pemeriksaan atau temu janji, seperti sijil fitosanitari, boleh menambah masa. Kami akan memaklumkan anda semasa kami memberikan sebut h",
+   "note": false,
+   "rule": "policy-malay-certificate",
+   "type": "policy"
+  }
+ ],
+ "saved": 9,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "policy-malay-certificate | ar | policy | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "policy-malay-certificate | en | policy | by hand": {
+   "matches": 1,
+   "records": 1
+  },
+  "policy-malay-certificate | es | policy | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "policy-malay-certificate | fr | policy | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "policy-malay-certificate | id | policy | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "policy-malay-certificate | ms | policy | change": {
+   "matches": 4,
+   "records": 3
+  },
+  "policy-malay-certificate | pt-BR | policy | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "policy-malay-certificate | th | policy | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
