@@ -1,0 +1,50 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es",
+  "fr",
+  "pt-BR",
+  "th",
+  "ar"
+ ],
+ "report_outdated": true,
+ "refresh": [],
+ "status": "On Shaharil's word of 1 Jan 2027, 04:12 MYT ('3. yes change', '4. Yes'): in Malay the certificate is written as the Department of Agriculture writes it, 'sijil fitosanitasi' and 'pensijilan fitosanitasi' (was 'fitosanitari'), in every Malay text and in the Malay half of the two legal pages; on the Borneo distributor page the Indonesian 'tahapan fitosanitasi' becomes 'tahapan fitosanitari'. The adjective in 'keperluan / dokumentasi / langkah fitosanitari' stays. Record: claude/Chemiseed_Malay_Certificate_Spelling_cs-063_2027-01-01.md.",
+ "rules": [
+  {
+   "id": "ms-certificate",
+   "locale": "ms",
+   "find": "\\b([Ss]ijil|[Pp]ensijilan) ([Ff])itosanitari\\b",
+   "put": "\\1 \\2itosanitasi"
+  },
+  {
+   "id": "legal-pages-malay-half",
+   "locale": "*",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "terms-of-service",
+    "privacy-policy"
+   ],
+   "find": "\\b([Ss]ijil|[Pp]ensijilan) ([Ff])itosanitari\\b",
+   "put": "\\1 \\2itosanitasi"
+  },
+  {
+   "id": "borneo-id-word",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "soilboost-distributor-borneo"
+   ],
+   "find": "tahapan fitosanitasi",
+   "put": "tahapan fitosanitari"
+  }
+ ]
+}
