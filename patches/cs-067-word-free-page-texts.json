@@ -1,0 +1,206 @@
+{
+ "store": "chemiseed",
+ "active": true,
+ "apply": false,
+ "languages": [
+  "ms",
+  "id",
+  "es",
+  "fr",
+  "pt-BR",
+  "th",
+  "ar"
+ ],
+ "report_outdated": true,
+ "refresh": [],
+ "status": "On Shaharil's word of 1 Jan 2027, 23:08 MYT ('You can use my computer and do everything'): the word 'free' in its offer sense is taken out of the remaining page texts: the consultation link of the sample request page, the download line of the e-catalogue page and of the become-a-distributor page (en, ms, id, es each), and one Malay article. Three report-only rules list what is left store-wide. DRY RUN: nothing is changed.",
+ "rules": [
+  {
+   "id": "sample-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "sample-request"
+   ],
+   "find": ">Book a free consultation</a>",
+   "put": ">Book a consultation</a>",
+   "expected": 1
+  },
+  {
+   "id": "sample-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "sample-request"
+   ],
+   "find": ">Tempah konsultasi percuma</a>",
+   "put": ">Tempah konsultasi</a>",
+   "expected": 1
+  },
+  {
+   "id": "sample-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "sample-request"
+   ],
+   "find": ">Jadwalkan konsultasi gratis</a>",
+   "put": ">Jadwalkan konsultasi</a>",
+   "expected": 1
+  },
+  {
+   "id": "sample-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "sample-request"
+   ],
+   "find": ">Reserve una consulta gratuita</a>",
+   "put": ">Reserve una consulta</a>",
+   "expected": 1
+  },
+  {
+   "id": "catalogue-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "e-catalogue"
+   ],
+   "find": "Free to download, no registration needed\\.",
+   "put": "No registration is needed to download it.",
+   "expected": 1
+  },
+  {
+   "id": "catalogue-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "e-catalogue"
+   ],
+   "find": "Percuma untuk dimuat turun, tanpa pendaftaran\\.",
+   "put": "Boleh dimuat turun tanpa pendaftaran.",
+   "expected": 1
+  },
+  {
+   "id": "catalogue-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "e-catalogue"
+   ],
+   "find": "Gratis diunduh, tanpa pendaftaran\\.",
+   "put": "Dapat diunduh tanpa pendaftaran.",
+   "expected": 1
+  },
+  {
+   "id": "catalogue-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "e-catalogue"
+   ],
+   "find": "Descarga gratuita, sin necesidad de registro\\.",
+   "put": "Descarga sin necesidad de registro.",
+   "expected": 1
+  },
+  {
+   "id": "distributor-en",
+   "locale": "en",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "become-a-distributor"
+   ],
+   "find": "12\\.6 MB, free to download\\.",
+   "put": "12.6 MB, ready to download.",
+   "expected": 1
+  },
+  {
+   "id": "distributor-ms",
+   "locale": "ms",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "become-a-distributor"
+   ],
+   "find": "12\\.6 MB, percuma untuk dimuat turun\\.",
+   "put": "12.6 MB, sedia untuk dimuat turun.",
+   "expected": 1
+  },
+  {
+   "id": "distributor-id",
+   "locale": "id",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "become-a-distributor"
+   ],
+   "find": "12,6 MB, gratis untuk diunduh\\.",
+   "put": "12,6 MB, siap diunduh.",
+   "expected": 1
+  },
+  {
+   "id": "distributor-es",
+   "locale": "es",
+   "types": [
+    "page"
+   ],
+   "handles": [
+    "become-a-distributor"
+   ],
+   "find": "12,6 MB, descarga gratuita\\.",
+   "put": "12,6 MB, descarga directa.",
+   "expected": 1
+  },
+  {
+   "id": "article-ms",
+   "locale": "ms",
+   "types": [
+    "article"
+   ],
+   "handles": [
+    "soil-health-assessment-checklist-resource-guide-estate-managers"
+   ],
+   "find": "tersedia secara percuma di laman web kami",
+   "put": "tersedia tanpa kos di laman web kami",
+   "expected": 1
+  },
+  {
+   "id": "left-free-en",
+   "locale": "*",
+   "note": true,
+   "find": "(?i)\\bfree (?:consultation|download|sample|trial|quote|advice|tools?|catalogue|catalog|shipping|delivery|of charge|to download|to use|planning|agronomy|unit)|\\bfor free\\b|\\bfree,? no registration"
+  },
+  {
+   "id": "left-percuma-ms",
+   "locale": "ms",
+   "note": true,
+   "find": "(?i)\\bpercuma\\b"
+  },
+  {
+   "id": "left-gratis",
+   "locale": "*",
+   "note": true,
+   "find": "(?i)\\bgratis\\b|\\bgratuit\\w*|\\bgr\\u00e1tis\\b"
+  }
+ ]
+}
