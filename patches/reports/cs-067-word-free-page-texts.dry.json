@@ -1,0 +1,386 @@
+{
+ "check": [],
+ "errors": [],
+ "mode": "dry",
+ "outdated": [],
+ "patch": "cs-067-word-free-page-texts",
+ "rows": [
+  {
+   "action": "change",
+   "handle": "sample-request",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    ">Book a free consultation</a>"
+   ],
+   "n": 1,
+   "near": "p>Want advice before you choose a product? <a href=\"/pages/consultation-request\">Book a free consultation</a> with an agronomist, use the <a href=\"/pages/contact-us\">general enquiry form</a",
+   "note": false,
+   "rule": "sample-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "sample-request",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    ">Tempah konsultasi percuma</a>"
+   ],
+   "n": 1,
+   "near": "erlukan nasihat sebelum memilih produk? <a href=\"/ms/pages/consultation-request\">Tempah konsultasi percuma</a> dengan ahli agronomi, gunakan <a href=\"/ms/pages/contact-us\">borang pertanyaan ",
+   "note": false,
+   "rule": "sample-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "sample-request",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    ">Jadwalkan konsultasi gratis</a>"
+   ],
+   "n": 1,
+   "near": "ndapatkan saran sebelum memilih produk? <a href=\"/id/pages/consultation-request\">Jadwalkan konsultasi gratis</a> dengan agronom, gunakan <a href=\"/id/pages/contact-us\">formulir pertanyaan umum",
+   "note": false,
+   "rule": "sample-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "sample-request",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    ">Reserve una consulta gratuita</a>"
+   ],
+   "n": 1,
+   "near": " asesoría antes de elegir un producto? <a href=\"/es/pages/solicitud-de-consulta\">Reserve una consulta gratuita</a> con un agrónomo, utilice el <a href=\"/es/pages/contacto\">formulario de consulta",
+   "note": false,
+   "rule": "sample-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "e-catalogue",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "Free to download, no registration needed."
+   ],
+   "n": 1,
+   "near": "p>The Chemiseed product range in one document, covering all nine product lines. Free to download, no registration needed. Batch-specific technical documents are issued with your enquiry.</p>\n</div>\n\n<d",
+   "note": false,
+   "rule": "catalogue-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "e-catalogue",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "Percuma untuk dimuat turun, tanpa pendaftaran."
+   ],
+   "n": 1,
+   "near": "roduk Chemiseed dalam satu dokumen, merangkumi kesemua sembilan barisan produk. Percuma untuk dimuat turun, tanpa pendaftaran. Dokumen teknikal khusus kelompok dikeluarkan bersama pertanyaan anda.</p>\n</div",
+   "note": false,
+   "rule": "catalogue-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "e-catalogue",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "Gratis diunduh, tanpa pendaftaran."
+   ],
+   "n": 1,
+   "near": "Rangkaian produk Chemiseed dalam satu dokumen, mencakup kesembilan lini produk. Gratis diunduh, tanpa pendaftaran. Dokumen teknis khusus batch diterbitkan bersama pertanyaan Anda.</p>\n</div>\n\n<d",
+   "note": false,
+   "rule": "catalogue-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "e-catalogue",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "Descarga gratuita, sin necesidad de registro."
+   ],
+   "n": 1,
+   "near": "uctos Chemiseed en un solo documento, que abarca las nueve líneas de productos. Descarga gratuita, sin necesidad de registro. Los documentos técnicos específicos de cada lote se emiten con su consulta.</p>",
+   "note": false,
+   "rule": "catalogue-es",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "become-a-distributor",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "12.6 MB, free to download."
+   ],
+   "n": 1,
+   "near": "s, application rates and field evidence for every product line above. 40 pages, 12.6 MB, free to download.</p>\n<a href=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/Chemiseed_P",
+   "note": false,
+   "rule": "distributor-en",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "become-a-distributor",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "12.6 MB, percuma untuk dimuat turun."
+   ],
+   "n": 1,
+   "near": "r penggunaan dan bukti lapangan bagi setiap barisan produk di atas. 40 halaman, 12.6 MB, percuma untuk dimuat turun.</p>\n<a href=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/Chemiseed_P",
+   "note": false,
+   "rule": "distributor-ms",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "become-a-distributor",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "12,6 MB, gratis untuk diunduh."
+   ],
+   "n": 1,
+   "near": "osis aplikasi, dan bukti lapangan untuk setiap lini produk di atas. 40 halaman, 12,6 MB, gratis untuk diunduh.</p>\n<a href=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/Chemiseed_P",
+   "note": false,
+   "rule": "distributor-id",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "become-a-distributor",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "12,6 MB, descarga gratuita."
+   ],
+   "n": 1,
+   "near": "ón y evidencia de campo de cada línea de productos indicada arriba. 40 páginas, 12,6 MB, descarga gratuita.</p>\n<a href=\"https://cdn.shopify.com/s/files/1/0015/5992/0727/files/Chemiseed_P",
+   "note": false,
+   "rule": "distributor-es",
+   "type": "page"
+  },
+  {
+   "action": "note",
+   "handle": "internal-lead-scoring-map",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "gratis"
+   ],
+   "n": 2,
+   "near": "y-pitch</td>\n\n\n</tr>\n\n<tr>\n\n<td style=\"padding:8px;border:1px solid #ccc\">Email gratis (gmail.com dll.) + tanpa nama perusahaan</td>\n\n<td style=\"padding:8px;border:1p",
+   "note": true,
+   "rule": "left-gratis",
+   "type": "page"
+  },
+  {
+   "action": "change",
+   "handle": "soil-health-assessment-checklist-resource-guide-estate-managers",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "tersedia secara percuma di laman web kami"
+   ],
+   "n": 1,
+   "near": "ebabkan penubuhan yang buruk dan pembaziran pelaburan.</p><p>Kedua-dua alat ini tersedia secara percuma di laman web kami dan boleh digunakan sebagai sebahagian daripada proses perancangan pra-penanama",
+   "note": false,
+   "rule": "article-ms",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "mycorrhizal-fungi-oil-palm-phosphorus-uptake-malaysia",
+   "key": "summary_html",
+   "locale": "ms",
+   "matched": [
+    "percuma"
+   ],
+   "n": 1,
+   "near": " Pengurusan input tinggi menekan populasi KMA, menjejaskan perkhidmatan biologi percuma ini.",
+   "note": true,
+   "rule": "left-percuma-ms",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "mycorrhizal-fungi-oil-palm-phosphorus-uptake-malaysia",
+   "key": "summary_html",
+   "locale": "id",
+   "matched": [
+    "gratis"
+   ],
+   "n": 1,
+   "near": "gelolaan masukan tinggi menekan populasi JMA, sehingga merusak layanan biologis gratis ini.",
+   "note": true,
+   "rule": "left-gratis",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "mycorrhizal-fungi-oil-palm-phosphorus-uptake-malaysia",
+   "key": "summary_html",
+   "locale": "es",
+   "matched": [
+    "gratuito"
+   ],
+   "n": 1,
+   "near": "sumos reduce las poblaciones de estos hongos y debilita este servicio biológico gratuito.",
+   "note": true,
+   "rule": "left-gratis",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "body_html",
+   "locale": "en",
+   "matched": [
+    "for free"
+   ],
+   "n": 1,
+   "near": "anagement. Plant Mucuna bracteata, the marketing says, and it will fix nitrogen for free. What the promotional materials rarely mention is the condition this depends on",
+   "note": true,
+   "rule": "left-free-en",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "body_html",
+   "locale": "ms",
+   "matched": [
+    "percuma"
+   ],
+   "n": 1,
+   "near": "am Mucuna bracteata, kata bahan pemasaran, dan ia akan mengikat nitrogen secara percuma. Apa yang jarang disebutkan oleh bahan promosi ialah keadaan yang bergantung pa",
+   "note": true,
+   "rule": "left-percuma-ms",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "body_html",
+   "locale": "id",
+   "matched": [
+    "gratis"
+   ],
+   "n": 1,
+   "near": "bracteata, kata materi pemasaran, dan tanaman ini akan mengikat nitrogen secara gratis. Yang jarang disebutkan oleh materi promosi adalah kondisi yang mendasarinya: t",
+   "note": true,
+   "rule": "left-gratis",
+   "type": "article"
+  },
+  {
+   "action": "note",
+   "handle": "bradyrhizobium-rhizobium-inoculation-legume-cover-crops-acid-soils-malaysia",
+   "key": "body_html",
+   "locale": "es",
+   "matched": [
+    "gratis"
+   ],
+   "n": 1,
+   "near": " plantaciones. Siembre Mucuna bracteata, dice la publicidad, y fijará nitrógeno gratis. Lo que los materiales promocionales rara vez mencionan es la condición de la q",
+   "note": true,
+   "rule": "left-gratis",
+   "type": "article"
+  }
+ ],
+ "saved": 0,
+ "scopes": [
+  "write_content",
+  "write_online_store_pages",
+  "write_products",
+  "write_translations"
+ ],
+ "skipped": [],
+ "store": "chemiseed",
+ "tally": {
+  "article-ms | ms | article | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "catalogue-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "catalogue-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "catalogue-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "catalogue-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "distributor-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "distributor-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "distributor-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "distributor-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "left-free-en | en | article | note": {
+   "matches": 1,
+   "records": 1
+  },
+  "left-gratis | es | article | note": {
+   "matches": 2,
+   "records": 2
+  },
+  "left-gratis | id | article | note": {
+   "matches": 2,
+   "records": 2
+  },
+  "left-gratis | id | page | note": {
+   "matches": 2,
+   "records": 1
+  },
+  "left-percuma-ms | ms | article | note": {
+   "matches": 2,
+   "records": 2
+  },
+  "sample-en | en | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sample-es | es | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sample-id | id | page | change": {
+   "matches": 1,
+   "records": 1
+  },
+  "sample-ms | ms | page | change": {
+   "matches": 1,
+   "records": 1
+  }
+ }
+}
