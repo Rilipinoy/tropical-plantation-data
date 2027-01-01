@@ -1,7 +1,7 @@
 {
  "store": "chemiseed",
  "active": true,
- "apply": false,
+ "apply": true,
  "languages": [
   "ms",
   "id",
@@ -13,7 +13,7 @@
  ],
  "report_outdated": true,
  "refresh": [],
- "status": "On Shaharil's word of 1 Jan 2027, 23:08 MYT ('You can use my computer and do everything'): the word 'free' in its offer sense is taken out of the remaining page texts: the consultation link of the sample request page, the download line of the e-catalogue page and of the become-a-distributor page (en, ms, id, es each), and one Malay article. Three report-only rules list what is left store-wide. DRY RUN: nothing is changed.",
+ "status": "On Shaharil's word of 1 Jan 2027, 23:08 MYT ('You can use my computer and do everything'): the word 'free' in its offer sense is taken out of the remaining page texts: the consultation link of the sample request page, the download line of the e-catalogue page and of the become-a-distributor page (en, ms, id, es each), and one Malay article. Three report-only rules list what is left store-wide. Dry run of 1 Jan 2027 23:19 MYT (report 88c1626) was exact: 13 changing rows, one place each, no errors. APPLY.",
  "rules": [
   {
    "id": "sample-en",
